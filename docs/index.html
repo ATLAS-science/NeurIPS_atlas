@@ -1403,7 +1403,7 @@ function atlasBoot(A, API) {
           `<h3>${L.topCo}</h3><div class="links">${N.top_coauthors.map(btn).join("")}</div>`;
         kpis = `<h3>${L.nums}</h3><div class="kpis">${kpi(N.authors, L.kAuthors)}${kpi(N.papers, L.kPapers)}` +
           WORK.slice(1).map(x => NKIND[x] ? kpi(NKIND[x], L.kinds[x][2]) : "").join("") + `${kpi(N.links, L.kLinks)}${kpi(N.groups, L.kGroups)}${kpi(N.largest, L.kBig)}` +
-          `${kpi(withData + " / " + S.length, L.kSym)}` + (N.talks ? kpi(N.talks, L.kTalks) : "") + (N.sessions ? kpi(N.sessions, L.kSess) : "") + `</div>`;
+          `${kpi(withData + " / " + S.length, L.kSym)}` + (N.talks ? kpi(N.talks, KON.has("panel") ? L.kTalks : L.kTalks.replace(/, panels$/, "")) : "") + (N.sessions ? kpi(N.sessions, L.kSess) : "") + `</div>`;
       } else {
         kpis = `<h3>${L.nums}${which}</h3><p class="muted">Loading the data of the ticked conferences…</p>`; tops = "";
       }
