@@ -13,7 +13,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install pyyaml
+      - run: pip install pyyaml pillow==13.0.0
       - name: Check the data files
         run: python3 tools/check_atlas.py
       - name: Build the atlas again

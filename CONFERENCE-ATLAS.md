@@ -11,7 +11,7 @@ across all conferences.
 
 | File | Same everywhere? |
 |---|---|
-| `tools/atlas_lib.py`, `tools/build_atlas.py`, `tools/check_atlas.py` | yes, copied as they are |
+| `tools/atlas_lib.py`, `tools/atlas_parts.py`, `tools/build_atlas.py`, `tools/check_atlas.py` | yes, copied as they are |
 | `docs/index.html` | yes (the build writes only the title into it) |
 | `data/programs/README.md` | the format part is the same |
 | `data/atlas.yaml` | no: the name, links and texts of this conference |
