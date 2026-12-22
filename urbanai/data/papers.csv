@@ -1,0 +1,58 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,LLM-Raft: Enhancing Urban Traffic Efficiency and Safety through Decentralized Coordination of Autonomous Vehicles,Lingfeng Zhou; Shuaixing Chen; Jin Gao; Dequan Wang,,,urbanai2025.txt
+1,2025,paper,Higher-Order Action Regularization in Deep Reinforcement Learning: From Continuous Control to Building Energy Management,Faizan Ahmed; Aniket Dixit; James Brusey,,,urbanai2025.txt
+1,2025,paper,A Knowledge-Based Framework for Urban Event Detection via Temporal Knowledge Graphs and Large Language Models,Aleksandr Antonov; Liubov Tupikina,,,urbanai2025.txt
+1,2025,paper,PMA-Diffusion: A Physics-guided Mask Aware Diffusion Framework for Traffic State Estimation from Sparse Observations,lindong liu; Seongjin Choi,,,urbanai2025.txt
+1,2025,paper,Multi-fidelity Data Reconstruction for Wind Pressure on Building,Yanyu Ke; Yifan Wang; Junle Liu; Wenliang CHEN; Tim Tse; Gang Hu,,,urbanai2025.txt
+1,2025,paper,From Counts to Choice: Choice-Driven Spatial-Temporal Counting Process Models,Chao Yang; Yiling Kuang; Shuang Li,,,urbanai2025.txt
+1,2025,paper,LLM-Powered Digital Twins for Interactive Urban Mobility Simulation: Integrating SUMO with AI Agents,Yiming Xu; Jihyung Park; Junfeng Jiao,,,urbanai2025.txt
+1,2025,paper,The Subtle Art of Problem Formulation: Fusing Physics into Graph Structures for GNN-Based Pressure Monitoring in Water Distribution Networks,Amin Ebrahim Bakhshipour; Mahta Bakhshizadeh; Sven Krumke; Ulrich Dittmer; Ali Haghighi,,,urbanai2025.txt
+1,2025,paper,OSMGen: Highly Controllable Satellite Image Synthesis using OpenStreetMap Data,Amir Ziashahabi; Narges Ghasemi; Sajjad Shahabi; John Krumm; Salman Avestimehr; Cyrus Shahabi,,,urbanai2025.txt
+1,2025,paper,Physics-Guided Dual Neural ODEs with Bidirectional Information Exchange for Air Quality Prediction,Jiaxu Feng; Jindong Tian; Yan Cen; Xinyuan Wei; Yun Xiong; Bin Yang,,,urbanai2025.txt
+1,2025,paper,HeLoFusion: An Efficient and Scalable Encoder for Modeling Heterogeneous and Multi-Scale Interactions in Trajectory Prediction,Bingqing Wei; Lianmin Chen; Zhongyu Xia; Yongtao Wang,,,urbanai2025.txt
+1,2025,paper,Unlocking the Invisible Urban Traffic Dynamics under Extreme Weather: A New Physics-Constrained Hamiltonian Learning Algorithm,Xuhui Lin; Qiuchen Lu,,,urbanai2025.txt
+1,2025,paper,From Walled Gardens to Open Streets: A Pipeline for Cross-City Data Harmonization,Sean Hardesty Lewis; Junfeng Jiao,,,urbanai2025.txt
+1,2025,paper,PresCast: Physics-Constrained Fourier Kolmogorov-Arnold Networks for Bluff Bodies Spatiotemporal Wall Pressure Forecast,Junle Liu; Yanyu Ke; Haoyan Li; Wenliang CHEN; Tianle Niu; Tim Tse; Gang Hu,,,urbanai2025.txt
+1,2025,paper,Quantile-SMPC for Grid-Interactive Buildings with Multivariate Temporal Fusion Transformers,Spencer Hutchinson; Abraham Vinod; François Germain; Stefano Di Cairano; Christopher Laughman; Ankush Chakrabarty,,,urbanai2025.txt
+1,2025,paper,Duo-View Pedestrian Behavior Prediction via Multi-modal Cross-Attentive Fusion,Zhengming Zhang; TAOTAO JING; Zhengming Ding; Renran Tian,,,urbanai2025.txt
+1,2025,paper,Physics-Informed Learning via Diffusion Framework for System State Estimation,Tianyi Zeng; Tianyi Wang; Jiaru Zhang; Yajie Zou; Yangyang Wang; Junfeng Jiao; Christian Claudel; Chenxinbo,,,urbanai2025.txt
+1,2025,paper,ShadeBench: A Benchmark Dataset and Method for Shade Simulation in Sustainable Society,Longchao Da; Xiangrui Liu; Mithun Shivakoti; T Kutralingam; 'YZ' Yezhou Yang; Hua Wei,,,urbanai2025.txt
+1,2025,paper,Enhancing Demand-Oriented Regionalization with Agentic AI and Local Heterogeneous Data for Adaptation Planning,SeyedehMobina Noorani; Shangde Gao; Changjie Chen; Karla Saldana Ochoa,,,urbanai2025.txt
+1,2025,paper,InsFusion: Rethink Instance-level LiDAR-Camera Fusion for 3D Object Detection,Zhongyu Xia; Hansong Yang; Yongtao Wang,,,urbanai2025.txt
+1,2025,paper,teLLMe Why (Ain’t Nothing but a Jam): Exploratory Causal Analysis of Urban Driving Data,Qiwei Li; Jorge Ortiz,,,urbanai2025.txt
+1,2025,paper,Generative Floor Plan Design with LLMs via Reinforcement Learning with Verifiable Rewards,Luis Lara; Zhi Hao Luo; Aristides Milios; Aditya Sharma; Ge Ya Luo; Christopher Beckham; Florian Golemo; Chris Pal,,,urbanai2025.txt
+1,2025,paper,Real-time Prediction of Urban Sound Propagation with Conditioned Normalizing Flows,Achim von Stryk; Martin Spitznagel; Janis Keuper,,,urbanai2025.txt
+1,2025,paper,Embedding Building Operation Cycles into Transformer Models for Indoor Temperature Prediction,Shundong Li; Nan Ma,,,urbanai2025.txt
+1,2025,paper,Origin-Conditional Trajectory Encoding: Measuring Urban Configurational Asymmetries through Neural Decomposition,stephen law; Tao yang; Nanjiang Chen; Xuhui Lin,,,urbanai2025.txt
+1,2025,paper,Physics-Informed Large Language Models for HVAC Anomaly Detection with Autonomous Rule Generation,Subin Lin; Chuanbo Hua,,,urbanai2025.txt
+1,2025,paper,CoolShift: Lightweight modeling of building cooling demand with causal machine learning,Tong Xiao; Peng Xu,,,urbanai2025.txt
+1,2025,paper,A Two-Stage Hierarchical Optimization framework for Efficient Generative Urban Design,Xiao Hu; Dayi Lai,,,urbanai2025.txt
+1,2025,paper,Beyond Shortest Path: Agentic Vehicular Routing with Semantic Context,Carnot Braun; Rafael Jarczewski; Gabriel Talasso; Leandro Villas; Allan de Souza,,,urbanai2025.txt
+1,2025,paper,From Image Generation to Infrastructure Design: a Multi-agent Pipeline for Street Design Generation,Chenguang Wang; Xiang Yan; Yilong Dai; Ziyi Wang; Susu Xu,,,urbanai2025.txt
+1,2025,paper,HVAC-SPICE: Value-Uncertainty In-Context RL with Thompson Sampling for Zero-Shot HVAC Control,Anaïs Berkes; Vincent Taboga; Donna Vakalis; David Rolnick; Yoshua Bengio,,,urbanai2025.txt
+1,2025,paper,UrbanAI 2025 Challenge: Linear vs Transformer Models for Long-Horizon Exogenous Temperature Forecasting,Ruslan Gokhman,,,urbanai2025.txt
+1,2025,paper,LLM-Powered Report-Driven Markov Modelling for Large-Scale Predictive Bridge Maintenance in Japan,Takayuki Shinohara; J-katagiri; Hidetaka Saomoto,,,urbanai2025.txt
+1,2025,paper,Spatiotemporal AI Modeling of Remote Sensor Data for Accurate Prediction and Anomaly Detection in Urban Underground Water Systems,Qiming Guo; Bishal Khatri; Hua Zhang; Wenlu Wang,,,urbanai2025.txt
+1,2025,paper,Plug In For Lunch: Exploring Dining Options Around American EV Charging Stations,Seung Gyu Baik; Ahyoung Chang; Junfeng Jiao,,,urbanai2025.txt
+1,2025,paper,Recovering Origin–Destination Flows from Bus CCTV: Early Results from Nairobi and Kigali,Mercy Nthenya Kyatha; Jay Taneja,,,urbanai2025.txt
+1,2025,paper,Demographics-Informed Neural Network for Multi-Modal Spatiotemporal Forecasting of Urban Growth and Travel Patterns Using Satellite Imagery,Eugene Denteh; Andrews Danyo; Joshua Asamoah; Blessing Agyei Kyem; Armstrong Aboah,,,urbanai2025.txt
+1,2025,paper,Enhancing Rural Autonomous Driving Performance with Diffusion-Augmented Synthetic Datasets,Siddharth Arun; Trisha Panchangmath; Saanvi Celamkoti; Vayden Wong; Charles Duong; Vasu Sharma; Sean O'Brien; Kevin Zhu,,,urbanai2025.txt
+1,2025,paper,AutoDrive-QA: A Multiple-Choice Benchmark for Vision–Language Evaluation in Urban Autonomous Driving,Boshra Khalili; Andrew Smyth,,,urbanai2025.txt
+1,2025,paper,A Glass-Box AI Framework for Predicting and Explaining Urban Solar Energy Generation,Yumin Zhou; Whye Tung; Hiok Quek,,,urbanai2025.txt
+1,2025,paper,Hybrid MPC for Building Heat Pump Demand Flexibility under Unmeasured Disturbances,Sang woo Ham; Donghun Kim,,,urbanai2025.txt
+1,2025,paper,Trust-Based Multi-Agent Framework for On-Ramp Merging Integrating Large Language Models,Tianyi Wang; Tianyi Zeng; Yangyang Wang; Junfeng Jiao; Christian Claudel,,,urbanai2025.txt
+1,2025,paper,Graph Neural Networks for Predicting Wastewater Service Type At A Land Parcel Level,Sylvia Imanirakiza; Nana Akua Agyemang Sereboo; Nelson da Luz; Emily Kumpel; Jay Taneja,,,urbanai2025.txt
+1,2025,paper,StreetTransformer: A Large Scale Multimodal Benchmark for Change Detection in Urban Streets,Jon Atkins; Joao Rulff; Claudio Silva; Maryam Hosseini,,,urbanai2025.txt
+1,2025,paper,Joint Cooling and Computing Optimization for Language Model Serving,Nardos Abera; Yize Chen,,,urbanai2025.txt
+1,2025,paper,Hybrid XGBoost-PINN Multi-Stage Framework for Scalable Building Temperature Prediction,Tushar Shinde; Rohan Saha,,,urbanai2025.txt
+1,2025,paper,Multi-Band Fusion Framework Using Hybrid Predictors for Indoor Temperature Forecasting,Kanxuan He; Hongshan Guo,,,urbanai2025.txt
+1,2025,session,Talks and panels,,,,urbanai2025.txt
+1,2025,talk,Physics-Informed Probabilistic Learning of Low-Altitude Urban Wind from Onboard Motion Data,Minghao Chen,Talks and panels,,urbanai2025.txt
+1,2025,talk,Towards Energy-Efficient Buildings,Timothy Mulumba,Talks and panels,,urbanai2025.txt
+1,2025,talk,XGBoost with physics-informed features and residual regressor for the SBCS benchmark,Vladimir Pyltsov,Talks and panels,,urbanai2025.txt
+1,2025,talk,Smart Building Temperature Forecasting with Probabilistic Temporal Fusion Transformers,Abhinav Sagar,Talks and panels,,urbanai2025.txt
+1,2025,talk,A scalable and transferable approach for spatio-temporal indoor air temperature forecasting in multi-zone buildings exploiting knowledge graph contextual information,Rocco Giudice,Talks and panels,,urbanai2025.txt
+1,2025,talk,Advancing Building Autonomy with LLM-Based Fault Detection and Preventive Maintenance,Sagar Sudhakara,Talks and panels,,urbanai2025.txt
+1,2025,talk,CoSSA: Correlation-Structure Shift Adapter for Cross-City Urban Forecasting,Md Muntaqim Meherab,Talks and panels,,urbanai2025.txt
+1,2025,session,Organizers,,,,urbanai2025.txt
+1,2025,talk,Organizing committee,Judah Goldfeder (organizer); Na Li (organizer); Donna Vakalis (organizer); Bianca Howard (organizer); Philippe Wyder (organizer); Bing Dong (organizer); Yoshua Bengio (organizer),Organizers,,urbanai2025.txt

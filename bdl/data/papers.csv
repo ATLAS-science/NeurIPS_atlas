@@ -1,0 +1,84 @@
+edition,year,kind,title,people,session,track,programme
+1,2016,paper,Categorical Reparameterization with Gumbel-Softmax,Eric Jang; Shixiang Gu; Ben Poole,,,bdl2016.txt
+1,2016,session,Organizers,,,,bdl2016.txt
+1,2016,talk,Organizing committee,Yarin Gal (organizer); Christos Louizos (organizer); Zoubin Ghahramani (organizer); Kevin Murphy (organizer); Max Welling (organizer),Organizers,,bdl2016.txt
+2,2017,session,Organizers,,,,bdl2017.txt
+2,2017,talk,Organizing committee,Yarin Gal (organizer); José Miguel Hernández-Lobato (organizer); Christos Louizos (organizer); Andrew Wilson (organizer); Diederik Kingma (organizer); Zoubin Ghahramani (organizer); Kevin Murphy (organizer); Max Welling (organizer),Organizers,,bdl2017.txt
+3,2018,session,Organizers,,,,bdl2018.txt
+3,2018,talk,Organizing committee,Yarin Gal (organizer); José Miguel Hernández-Lobato (organizer); Christos Louizos (organizer); Andrew Wilson (organizer); Zoubin Ghahramani (organizer); Kevin Murphy (organizer); Max Welling (organizer),Organizers,,bdl2018.txt
+4,2019,session,Organizers,,,,bdl2019.txt
+4,2019,talk,Organizing committee,Yarin Gal (organizer); José Miguel Hernández-Lobato (organizer); Christos Louizos (organizer); Eric Nalisnick (organizer); Zoubin Ghahramani (organizer); Kevin Murphy (organizer); Max Welling (organizer),Organizers,,bdl2019.txt
+5,2021,paper,Diversity is All You Need to Improve Bayesian Model Averaging,Yashvir Singh Grewal; Thang Bui,,,bdl2021.txt
+5,2021,paper,Regularizations Are All You Need: Weather Prediction Under Distributional Shift,Sankalp Gilda; Neel Bhandari; Wendy Wing Yee Mak; Andrea Panizza,,,bdl2021.txt
+5,2021,paper,Reducing redundancy in Semantic-KITTI: Study on data augmentations within Active Learning,Alexandre Almin; Anh Duong; Léo Lemarié; Ravi Kiran,,,bdl2021.txt
+5,2021,paper,An Empirical Analysis of Uncertainty Estimation in Genomics Applications,Sepideh Saran; Mahsa Ghanbari; Uwe Ohler,,,bdl2021.txt
+5,2021,paper,Hierarchical Topic Evaluation: Statistical vs. Neural Models,Mayank Kumar Nagda; Charu Karakkaparambil James; Sophie Burkhardt; Marius Kloft,,,bdl2021.txt
+5,2021,paper,Reflected Hamiltonian Monte Carlo,Khai Xiang Au; alexandre thiery,,,bdl2021.txt
+5,2021,paper,Federated Functional Variational Inference,Michael Hutchinson; Matthias Reisser; Christos Louizos,,,bdl2021.txt
+5,2021,paper,Towards Robust Object Detection: Bayesian RetinaNet for Homoscedastic Aleatoric Uncertainty Modeling,Natalia Khanzhina; Alexey Lapenok; Andrey Filchenkov,,,bdl2021.txt
+5,2021,paper,"Stochastic Pruning: Fine-Tuning, and PAC-Bayes bound optimization",Soufiane Hayou; Bobby He; Gintare Karolina Dziugaite,,,bdl2021.txt
+5,2021,paper,Adversarial Learning of a Variational Generative Model with Succinct Bottleneck Representation,Jongha (Jon) Ryu; Yoojin Choi; Young-Han Kim; Mostafa El-Khamy; Jungwon Lee,,,bdl2021.txt
+5,2021,paper,Posterior Temperature Optimization in Variational Inference for Inverse Problems,Max Laves; Malte Tölle; Alexander Schlaefer; Sandy Engelhardt,,,bdl2021.txt
+5,2021,paper,Revisiting the Structured Variational Autoencoder,Yixiu Zhao; Scott Linderman,,,bdl2021.txt
+5,2021,paper,Robust outlier detection by de-biasing VAE likelihoods,Kushal Chauhan; Pradeep Shenoy; Manish Gupta; Devarajan Sridharan,,,bdl2021.txt
+5,2021,paper,The Dynamics of Functional Diversity throughout Neural Network Training,Lee Zamparo; Marc-Etienne Brunet; Thomas George; Sepideh Kharaghani; Gintare Karolina Dziugaite,,,bdl2021.txt
+5,2021,paper,Bayesian Inference in Augmented Bow Tie Networks,Jimmy Smith; Dieterich Lawson; Scott Linderman,,,bdl2021.txt
+5,2021,paper,Fast Finite Width Neural Tangent Kernel,Roman Novak; Jascha Sohl-Dickstein; Samuel Schoenholz,,,bdl2021.txt
+5,2021,paper,Reliable Uncertainty Quantification of Deep Learning Models for a Free Electron Laser Scientific Facility,Lipi Gupta; Aashwin Mishra; Auralee Edelen,,,bdl2021.txt
+5,2021,paper,Latent Goal Allocation for Multi-Agent Goal-Conditioned Self-Supervised Learning,Laixi Shi; Peide Huang; Rui Chen,,,bdl2021.txt
+5,2021,paper,Evaluating Deep Learning Uncertainty Quantification Methods for Neutrino Physics Applications,Dae Heun Koh; Aashwin Mishra; Kazuhiro Terao,,,bdl2021.txt
+5,2021,paper,Model-embedding flows: Combining the inductive biases of model-free deep learning and explicit probabilistic modeling,Gianluigi Silvestri; Emily Fertig; Dave Moore; Luca Ambrogioni,,,bdl2021.txt
+5,2021,paper,Likelihood-free Density Ratio Acquisition Functions are not Equivalent to Expected Improvements,Jiaming Song; Stefano Ermon,,,bdl2021.txt
+5,2021,paper,Object-Factored Models with Partially Observable State,Isaiah Brand; Michael Noseworthy; Sebastian Castro; Nick Roy,,,bdl2021.txt
+5,2021,paper,On Efficient Uncertainty Estimation for Resource-Constrained Mobile Applications,Johanna Rock; Tiago Azevedo; René de Jong; Daniel Ruiz; Partha Maji,,,bdl2021.txt
+5,2021,paper,Dropout and Ensemble Networks for Thermospheric Density Uncertainty Estimation,Stefano Bonasera; Giacomo Acciarini; Jorge Pérez-Hernández; Bernard Benson; Edward Brown; Eric Sutton; Moriba Jah; Christopher Bridges; Atilim Gunes Baydin,,,bdl2021.txt
+5,2021,paper,Benchmark for Out-of-Distribution Detection in Deep Reinforcement Learning,Aaqib Parvez Mohammed; Matias Valdenegro-Toro,,,bdl2021.txt
+5,2021,paper,Can Network Flatness Explain the Training Speed-Generalisation Connection?,Albert Qiaochu Jiang; Clare Lyle; Lisa Schut; Yarin Gal,,,bdl2021.txt
+5,2021,paper,Mixture-of-experts VAEs can disregard unimodal variation in surjective multimodal data,Jannik Wolff; Tassilo Klein; Moin Nabi; Rahul G Krishnan; Shinichi Nakajima,,,bdl2021.txt
+5,2021,paper,Depth Uncertainty Networks for Active Learning,Chelsea Murray; James Allingham; Javier Antorán; José Miguel Hernández-Lobato,,,bdl2021.txt
+5,2021,paper,The Peril of Popular Deep Learning Uncertainty Estimation Methods,Yehao Liu; Matteo Pagliardini; Tatjana Chavdarova; Sebastian Stich,,,bdl2021.txt
+5,2021,paper,Dependence between Bayesian neural network units,Mariia Vladimirova; Julyan Arbel; Stephane Girard,,,bdl2021.txt
+5,2021,paper,Relaxed-Responsibility Hierarchical Discrete VAEs,Matthew Willetts; Xenia Miscouridou; Stephen J Roberts; Chris C Holmes,,,bdl2021.txt
+5,2021,paper,Decomposing Representations for Deterministic Uncertainty Estimation,Haiwen Huang; Joost van Amersfoort; Yarin Gal,,,bdl2021.txt
+5,2021,paper,Gaussian dropout as an information bottleneck layer,Melanie Rey; Andriy Mnih,,,bdl2021.txt
+5,2021,paper,Funnels: Exact maximum likelihood with dimensionality reduction,Samuel Klein; John Raine; Tobias Golling; Slava Voloshynovskiy; Sebastion Pina-Otey,,,bdl2021.txt
+5,2021,paper,Progress in Self-Certified Neural Networks,Maria Perez-Ortiz; Omar Rivasplata; Emilio Parrado-Hernández; Benjamin Guedj; John Shawe-Taylor,,,bdl2021.txt
+5,2021,paper,Multimodal Relational VAE,Thomas Sutter; Julia Vogt,,,bdl2021.txt
+5,2021,paper,Laplace Approximation with Diagonalized Hessian for Over-parameterized Neural Networks,Ming Gui; Ziqing Zhao; Tianming Qiu; Hao Shen,,,bdl2021.txt
+5,2021,paper,Exploring the Limits of Epistemic Uncertainty Quantification in Low-Shot Settings,Matias Valdenegro-Toro,,,bdl2021.txt
+5,2021,paper,Mixtures of Laplace Approximations for Improved Post-Hoc Uncertainty in Deep Learning,Runa Eschenhagen; Erik Daxberger; Philipp Hennig; Agustinus Kristiadi,,,bdl2021.txt
+5,2021,paper,Kronecker-Factored Optimal Curvature,Dominik Schnaus; Jongseok Lee; Rudolph Triebel,,,bdl2021.txt
+5,2021,paper,Contrastive Generative Adversarial Network for Anomaly Detection,Laya Rafiee Sevyeri; Thomas Fevens,,,bdl2021.txt
+5,2021,paper,Certifiably Robust Variational Autoencoders,Ben Barrett; Alexander Camuto; Matthew Willetts; Thomas Rainforth,,,bdl2021.txt
+5,2021,paper,On Symmetries in Variational Bayesian Neural Nets,Richard Kurle; Tim Januschowski; Jan Gasthaus; Bernie Wang,,,bdl2021.txt
+5,2021,paper,Greedy Bayesian Posterior Approximation with Deep Ensembles,Aleksei Tiulpin; Matthew Blaschko,,,bdl2021.txt
+5,2021,paper,On Feature Collapse and Deep Kernel Learning for Single Forward Pass Uncertainty,Joost van Amersfoort; Lewis Smith; Andrew Jesson; Oscar Key; Yarin Gal,,,bdl2021.txt
+5,2021,paper,An Empirical Study of Neural Kernel Bandits,Michal Lisicki; Arash Afkanpour; Graham Taylor,,,bdl2021.txt
+5,2021,paper,Structured Stochastic Gradient MCMC: a hybrid VI and MCMC approach,Antonios Alexos; Alex Boyd; Stephan Mandt,,,bdl2021.txt
+5,2021,paper,Contrastive Representation Learning with Trainable Augmentation Channel,Masanori Koyama; Kentaro Minami; Takeru Miyato; Yarin Gal,,,bdl2021.txt
+5,2021,paper,Power-law asymptotics of the generalization error for GP regression under power-law priors and targets,Hui Jin; Pradeep Kr. Banerjee; Guido Montufar,,,bdl2021.txt
+5,2021,paper,Deep Bayesian Learning for Car Hacking Detection,Laha Ale; Scott King; Ning Zhang,,,bdl2021.txt
+5,2021,paper,Uncertainty Baselines: Benchmarks for Uncertainty & Robustness in Deep Learning,Zachary Nado; Neil Band; Mark Collier; Josip Djolonga; Mike Dusenberry; Sebastian Farquhar; Qixuan Feng; Angelos Filos; Marton Havasi; Rodolphe Jenatton; Ghassen Jerfel; Jeremiah Liu; Zelda Mariet; Jeremy Nixon; Shreyas Padhy; Jie Ren; Tim G. J. Rudner; Yeming Wen; Florian Wenzel; Kevin Murphy; D. Sculley; Balaji Lakshminarayanan; Jasper Snoek; Yarin Gal; Dustin Tran,,,bdl2021.txt
+5,2021,paper,Generation of data on discontinuous manifolds via continuous stochastic non-invertible networks,Mariia Drozdova; Vitaliy Kinakh; Guillaume Quétant; Tobias Golling; Slava Voloshynovskiy,,,bdl2021.txt
+5,2021,paper,Uncertainty Quantification in End-to-End Implicit Neural Representations for Medical Imaging,Francisca Vasconcelos; Bobby He; Yee Teh,,,bdl2021.txt
+5,2021,paper,Evaluating Predictive Uncertainty and Robustness to Distributional Shift Using Real World Data,Kumud Lakara; Akshat Bhandari; Pratinav Seth; Ujjwal Verma,,,bdl2021.txt
+5,2021,paper,Generalization Gap in Amortized Inference,Mingtian Zhang; Peter Hayes; David Barber,,,bdl2021.txt
+5,2021,paper,Information-theoretic stochastic contrastive conditional GAN: InfoSCC-GAN,Vitaliy Kinakh; Mariia Drozdova; Guillaume Quétant; Tobias Golling; Slava Voloshynovskiy,,,bdl2021.txt
+5,2021,paper,Deep Classifiers with Label Noise Modeling and Distance Awareness,Vincent Fortuin; Mark Collier; Florian Wenzel; James Allingham; Jeremiah Liu; Dustin Tran; Balaji Lakshminarayanan; Jesse Berent; Rodolphe Jenatton; Effrosyni Kokiopoulou,,,bdl2021.txt
+5,2021,paper,Benchmarking Bayesian Deep Learning on Diabetic Retinopathy Detection Tasks,Neil Band; Tim G. J. Rudner; Qixuan Feng; Angelos Filos; Zachary Nado; Mike Dusenberry; Ghassen Jerfel; Dustin Tran; Yarin Gal,,,bdl2021.txt
+5,2021,paper,Stochastic Local Winner-Takes-All Networks Enable Profound Adversarial Robustness,Konstantinos Panousis; Sotirios Chatzis; Sergios Theodoridis,,,bdl2021.txt
+5,2021,paper,Being a Bit Frequentist Improves Bayesian Neural Networks,Agustinus Kristiadi; Matthias Hein; Philipp Hennig,,,bdl2021.txt
+5,2021,paper,"Reproducible, incremental representation learning with Rosetta VAE",Miles Martinez; John Pearson,,,bdl2021.txt
+5,2021,paper,An Empirical Comparison of GANs and Normalizing Flows for Density Estimation,TIanci Liu; Jeffrey Regier,,,bdl2021.txt
+5,2021,paper,Resilience of Bayesian Layer-Wise Explanations under Adversarial Attacks,Ginevra Carbone; Luca Bortolussi; Guido Sanguinetti,,,bdl2021.txt
+5,2021,paper,Non-stationary Gaussian process discriminant analysis with variable selection for high-dimensional functional data,Weichang Yu; Sara Wade; Howard Bondell; Lamiae Azizi,,,bdl2021.txt
+5,2021,paper,Pathologies in Priors and Inference for Bayesian Transformers,Tristan Cinquin; Alexander Immer; Max Horn; Vincent Fortuin,,,bdl2021.txt
+5,2021,paper,Analytically Tractable Inference in Neural Networks - An Alternative to Backpropagation,Luong-Ha Nguyen; James-A. Goulet,,,bdl2021.txt
+5,2021,paper,Infinite-channel deep convolutional Stable neural networks,Daniele Bracale; Stefano Favaro; Sandra Fortini; Stefano Peluchetti,,,bdl2021.txt
+5,2021,paper,Unveiling Mode-connectivity of the ELBO Landscape,Edith Zhang; David Blei,,,bdl2021.txt
+5,2021,session,Talks and panels,,,,bdl2021.txt
+5,2021,talk,Biases in variational Bayesian neural networks,Thang Bui,Talks and panels,,bdl2021.txt
+5,2021,talk,Constraining cosmological parameters from N-body simulations with Bayesian Neural Networks,Hector Javier Hortua,Talks and panels,,bdl2021.txt
+5,2021,talk,Precision Agriculture Based on Bayesian Neural Network,lei zhao,Talks and panels,,bdl2021.txt
+5,2021,session,Organizers,,,,bdl2021.txt
+5,2021,talk,Organizing committee,Yarin Gal (organizer); Yingzhen Li (organizer); Sebastian Farquhar (organizer); Christos Louizos (organizer); Eric Nalisnick (organizer); Andrew Wilson (organizer); Zoubin Ghahramani (organizer); Kevin Murphy (organizer); Max Welling (organizer),Organizers,,bdl2021.txt

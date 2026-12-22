@@ -1,0 +1,123 @@
+{
+ "year": 2002,
+ "source": "https://mailman.srv.cs.cmu.edu/pipermail/connectionists/2002-October/020878.html",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Invited Talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Information Flow in Sensor Networks",
+     "authors": [
+      "Hugh Durrant-Whyte {Hugh F. Durrant-Whyte Dblpbdxgifc}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Decisions, Uncertainty and the Brain: Neuroeconomics",
+     "authors": [
+      "Paul Glimcher {Paul Glimcher Dblpccxhecb}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Ants at Work",
+     "authors": [
+      "Deborah Gordon"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Neural Correlates of Perception and Attention",
+     "authors": [
+      "David Heeger {David Heeger Dblpabxbhib}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Statistical Data Mining",
+     "authors": [
+      "Andrew W. Moore {Andrew W. Moore Dblpjfxcchjyb}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Learning Visual Categories",
+     "authors": [
+      "Pietro Perona {Pietro Perona Dblppxpietroperona}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: Computational Game Theory",
+     "authors": [
+      "Michael Kearns {Michael J. Kearns Dblphixgifi}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Neural Integrators",
+     "authors": [
+      "H. Sebastian Seung {H. Sebastian Seung Dblpadxeiid}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Eigenvector Methods for Clustering and Image Segmentation",
+     "authors": [
+      "Yair Weiss {Yair Weiss Dblpeexbajc}",
+      "Jianbo Shi {Jianbo Shi Dblphbxdihj}",
+      "Serge Belongie {Serge J. Belongie Dblpbxsjbelongie}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Mathematical, Statistical and Algorithmic Challenges from Genomics and Molecular Biology",
+     "authors": [
+      "Richard M. Karp {Richard M. Karp Dblpkxrichardmkarp}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Computational Auditory Scene Analysis in Listeners and Machines",
+     "authors": [
+      "Martin Cooke {Martin Cooke Dblpddxfbfb}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Information Extraction from the World Wide Web",
+     "authors": [
+      "Andrew McCallum {Andrew McCallum Dblpmxandrewmccallum}",
+      "William W. Cohen {William W. Cohen Dblpcxwwcohen}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpabxbhib": "01/1781",
+  "Dblpadxeiid": "03/4883",
+  "Dblpbdxgifc": "13/6852",
+  "Dblpbxsjbelongie": "b/SJBelongie",
+  "Dblpccxhecb": "22/7421",
+  "Dblpcxwwcohen": "c/WWCohen",
+  "Dblpddxfbfb": "33/5151",
+  "Dblpeexbajc": "44/1092",
+  "Dblphbxdihj": "71/3879",
+  "Dblphixgifi": "78/6858",
+  "Dblpjfxcchjyb": "95/2279-1",
+  "Dblpkxrichardmkarp": "k/RichardMKarp",
+  "Dblpmxandrewmccallum": "m/AndrewMcCallum",
+  "Dblppxpietroperona": "p/PietroPerona"
+ }
+}

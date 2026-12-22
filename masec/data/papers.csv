@@ -1,0 +1,29 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,Multi-Agent Risks from Advanced AI,Lewis Hammond; Alan Chan; Jesse Clifton; Jason Hoelscher-Obermaier; Akbir Khan; Euan McLean; Chandler Smith; Wolfram Barfuss; Jakob N. Foerster; Tomas Gavenciak; The Anh Han; Edward Hughes; Vojtech Kovarík; Jan Kulveit; Joel Z. Leibo; Caspar Oesterheld; Christian Schroeder de Witt; Nisarg Shah; Michael P. Wellman; Paolo Bova; Theodor Cimpeanu; Carson Ezell; Quentin Feuillade-Montixi; Matija Franklin; Esben Kran; Igor Krawczuk; Max Lamparth; Niklas Lauffer; Alexander Meinke; Sumeet Ramesh Motwani; Ann-Katrin Reuel; Vincent Conitzer; Michael Dennis; Iason Gabriel; Adam Gleave; Gillian K. Hadfield; Nika Haghtalab; Atoosa Kasirzadeh; Sébastien Krier; Kate Larson; Joel Lehman; David Parkes; Georgios Piliouras; Iyad Rahwan,,,masec2023.txt
+1,2023,paper,Language Agents as Hackers: Evaluating Cybersecurity Skills with Capture the Flag,John Yang; Akshara Prabhakar; Shunyu Yao; Kexin Pei; Karthik Narasimhan,,,masec2023.txt
+1,2023,paper,Leading the Pack: N-player Opponent Shaping,Alexandra Souly; Timon Willi; Akbir Khan; Robert Kirk; Chris Lu; Edward Grefenstette; Tim Rocktäschel,,,masec2023.txt
+1,2023,paper,Cooperative AI via Decentralized Commitment Devices,Xyn Sun; Davide Crapis; Matt Stephenson; Jonathan Passerat-Palmbach,,,masec2023.txt
+1,2023,paper,I See You! Robust Measurement of Adversarial Behavior,Lars Ankile; Matheus Xavier Ferreira; David Parkes,,,masec2023.txt
+1,2023,paper,Oracles & Followers: Stackelberg Equilibria in Deep Multi-Agent Reinforcement Learning,Matthias Gerstgrasser; David Parkes,,,masec2023.txt
+1,2023,paper,Defining and Mitigating Collusion in Multi-Agent Systems,Jack Foxabbott; Sam Deverett; Kaspar Senft; Samuel Dower; Lewis Hammond,,,masec2023.txt
+1,2023,paper,Second-order Jailbreaks: Generative Agents Successfully Manipulate Through an Intermediary,Mikhail Terekhov; Romain Graux; Eduardo Neville; Denis Rosset; Gabin Kolly,,,masec2023.txt
+1,2023,paper,Harnessing the Power of Federated Learning in Federated Contextual Bandits,Chengshuai Shi; Kun Yang; Ruida Zhou; Cong Shen,,,masec2023.txt
+1,2023,paper,Beyond Worst-case Attacks: Robust RL with Adaptive Defense via Non-dominated Policies,Xiangyu Liu; Chenghao Deng; Yanchao Sun; Yongyuan Liang; Furong Huang,,,masec2023.txt
+1,2023,paper,Dynamics Model Based Adversarial Training For Competitive Reinforcement Learning,Xuan Chen; Guanhong Tao; Xiangyu Zhang,,,masec2023.txt
+1,2023,paper,RAVE: Enabling safety verification for realistic deep reinforcement learning systems,Wenbo Guo; Taesung Lee; Kevin Eykholt; Jiyong Jang,,,masec2023.txt
+1,2023,paper,Multiagent Simulators for Social Networks,Aditya Surve; Archit Rathod; Mokshit Surana; Gautam Malpani; Aneesh Shamraj; SAINATH SANKEPALLY; Raghav Jain; Swapneel Mehta,,,masec2023.txt
+1,2023,paper,Robustness to Multi-Modal Environment Uncertainty in MARL using Curriculum Learning,Aakriti Agrawal; Rohith Aralikatti; Yanchao Sun; Furong Huang,,,masec2023.txt
+1,2023,paper,Generation of Games for Opponent Model Differentiation,David Milec; Viliam Lisy; Christopher Kiekintveld,,,masec2023.txt
+1,2023,paper,Robust Q-Learning against State Perturbations: a Belief-Enriched Pessimistic Approach,Xiaolin Sun; Zizhan Zheng,,,masec2023.txt
+1,2023,paper,Stackelberg Games with Side Information,Keegan Harris; Steven Wu; Maria-Florina Balcan,,,masec2023.txt
+1,2023,paper,Assessing Risks of Using Autonomous Language Models in Military and Diplomatic Planning,Gabe Mukobi; Ann-Katrin Reuel; Juan-Pablo Rivera; Chandler Smith,,,masec2023.txt
+1,2023,paper,Decentralized agent-based modeling,Ayush Chopra; Arnau Quera-Bofarull; Nurullah Giray Kuru; Ramesh Raskar,,,masec2023.txt
+1,2023,session,Talks and panels,,,,masec2023.txt
+1,2023,talk,Key Challenges in Foundation Models (... and some solutions!),Volkan Cevher,Talks and panels,,masec2023.txt
+1,2023,talk,Multi-Agent Vulnerabilities in Superhuman AI,Adam Gleave,Talks and panels,,masec2023.txt
+1,2023,talk,Towards AI-based auditing of privacy risks in privacy-enhancing technologies,Ana-Maria Cretu,Talks and panels,,masec2023.txt
+1,2023,talk,Recent Advances on Online Learning in Games,Stratis Skoulakis,Talks and panels,,masec2023.txt
+1,2023,talk,Safe Equilibrium,Samuel Ganzfried,Talks and panels,,masec2023.txt
+1,2023,talk,Safe Equilibrium,Samuel Ganzfried,Talks and panels,,masec2023.txt
+1,2023,session,Organizers,,,,masec2023.txt
+1,2023,talk,Organizing committee,Christian Schroeder de Witt (organizer); Hawra Milani (organizer); Klaudia Krawiecka (organizer); Swapneel Mehta (organizer); Carla Cremer (organizer); Martin Strohmeier (organizer),Organizers,,masec2023.txt

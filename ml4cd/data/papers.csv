@@ -1,0 +1,149 @@
+edition,year,kind,title,people,session,track,programme
+1,2017,paper,GANosaic - Mosaic Creation with Generative Texture Manifolds,Nikolay Jetchev; Urs Bergmann; Calvin Seward,,,ml4cd2017.txt
+1,2017,paper,Improvised Comedy as a Turing Test,Kory W. Mathewson; Piotr Mirowski,,,ml4cd2017.txt
+1,2017,paper,ObamaNet: Photo-realistic lip-sync from text,Rithesh Kumar; Jose Sotelo; Kundan Kumar; Alexandre de Brébisson; Yoshua Bengio,,,ml4cd2017.txt
+1,2017,paper,Deep Learning for Identifying Potential Conceptual Shifts for Co-creative Drawing,Pegah Karimi; Nicholas Davis; Kazjon Grace; Mary Lou Maher,,,ml4cd2017.txt
+1,2017,paper,SocialML: machine learning for social media video creators,Tomasz Trzcinski; Adam Bielski; Pawel Cyrta; Matthew Zak,,,ml4cd2017.txt
+1,2017,paper,"Generating Black Metal and Math Rock: Beyond Bach, Beethoven, and Beatles",Zack Zukowski; CJ Carr,,,ml4cd2017.txt
+1,2017,paper,Neural Style Transfer for Audio Spectograms,Prateek Verma; Julius O. Smith III,,,ml4cd2017.txt
+1,2017,session,Organizers,,,,ml4cd2017.txt
+1,2017,talk,Organizing committee,Douglas Eck (organizer); David Ha (organizer); S. M. Ali Eslami (organizer); Sander Dieleman (organizer); Rebecca Fiebrink (organizer); Luba Elliott (organizer),Organizers,,ml4cd2017.txt
+2,2018,paper,TimbreTron: A WaveNet(CycleGAN(CQT(Audio))) Pipeline for Musical Timbre Transfer,Sicong Huang; Qiyang Li; Cem Anil; Xuchan Bao; Sageev Oore; Roger B. Grosse,,,ml4cd2018.txt
+2,2018,session,Organizers,,,,ml4cd2018.txt
+2,2018,talk,Organizing committee,Luba Elliott (organizer); Sander Dieleman (organizer); Rebecca Fiebrink (organizer); Jesse Engel (organizer); Adam Roberts (organizer); Tom White (organizer),Organizers,,ml4cd2018.txt
+3,2019,paper,Neural Painters: A learned differentiable constraint for generating brushstroke paintings,Reiichiro Nakano,,,ml4cd2019.txt
+3,2019,paper,Transform the Set: Memory Attentive Generation of Guided and Unguided Image Collages,Nikolay Jetchev; Urs Bergmann; Gökhan Yildirim,,,ml4cd2019.txt
+3,2019,paper,Towards Sustainable Architecture: 3D Convolutional Neural Networks for Computational Fluid Dynamics Simulation and Reverse Design Workflow,Josef Musil; Jakub Knir; Athanasios Vitsas; Irene Gallou,,,ml4cd2019.txt
+3,2019,session,Organizers,,,,ml4cd2019.txt
+3,2019,talk,Organizing committee,Luba Elliott (organizer); Sander Dieleman (organizer); Adam Roberts (organizer); Jesse Engel (organizer); Tom White (organizer); Rebecca Fiebrink (organizer); Parag Mital (organizer); Christine McLeavey (organizer); Nao Tokui (organizer),Organizers,,ml4cd2019.txt
+4,2020,paper,Latent Space Oddity: Exploring Latent Spaces to Design Guitar Timbres,Jason Taylor,,,ml4cd2020.txt
+4,2020,paper,Diptychs of human and machine perceptions,Vivien Cabannes; Thomas Kerdreux; Louis Thiry,,,ml4cd2020.txt
+4,2020,paper,Generating Novel Glyph without Human Data by Learning to Communicate,Seung Won Park,,,ml4cd2020.txt
+4,2020,paper,TräumerAI: Dreaming Music with StyleGAN,Dasaem Jeong; Seungheon Doh; Taegyun Kwon,,,ml4cd2020.txt
+4,2020,paper,White-box Audio VST Effect Programming,Christopher Mitcheltree; Hideki Koike,,,ml4cd2020.txt
+4,2020,paper,A Note on Data Biases in Generative Models,Patrick Esser; Robin Rombach; Björn Ommer,,,ml4cd2020.txt
+4,2020,paper,A Framework and Dataset for Abstract Art Generation via CalligraphyGAN,Jinggang Zhuo; Ling Fan; Harry Jiannan Wang,,,ml4cd2020.txt
+4,2020,paper,Mask-Guided Discovery of Semantic Manifolds in Generative Models,Mengyu Yang; David Rokeby; Xavier Snelgrove,,,ml4cd2020.txt
+4,2020,paper,Painting from Music using Neural Visual StyleTransfer,Prateek Verma; Ingrid Odlen; pamela Davis kivelson; Constantin Basica,,,ml4cd2020.txt
+4,2020,paper,"Spatial Assembly:Generative Architecture With Reinforcement Learning, Self Play and Tree Search",Panagiotis Tigas; Tyson Hosmer,,,ml4cd2020.txt
+4,2020,paper,Behaviour Aesthetics of Reinforcement Learning in a Robotic Art Installation,Sofian Audry; Rosalie D Gagne; Hugo Scurto,,,ml4cd2020.txt
+4,2020,paper,Image Generation With Neural Cellular Automatas,Mingxiang Chen; Zhecheng Wang,,,ml4cd2020.txt
+4,2020,session,Talks and panels,,,,ml4cd2020.txt
+4,2020,talk,Farewell to Fart: Working with generated text in the age of huge neural nets,Janelle Shane,Talks and panels,,ml4cd2020.txt
+4,2020,talk,Artist+AI: Figures&Form,Scott Eaton,Talks and panels,,ml4cd2020.txt
+4,2020,talk,Artificial biodiversity,Sofia Crespo,Talks and panels,,ml4cd2020.txt
+4,2020,talk,magenta: Empowering Creative Agency with Machine Learning,Jesse Engel,Talks and panels,,ml4cd2020.txt
+4,2020,talk,Computation and the Human Visual Perception of Art,Aaron Hertzmann,Talks and panels,,ml4cd2020.txt
+4,2020,talk,LIGHT: Language in Games with Humans and Text,Angela Fan,Talks and panels,,ml4cd2020.txt
+4,2020,talk,Not the Only One,Stephanie Dinkins,Talks and panels,,ml4cd2020.txt
+4,2020,talk,Audio-reactive Latent Interpolations with StyleGAN,Hans Brouwer,Talks and panels,,ml4cd2020.txt
+4,2020,talk,Towards realistic MIDI instrument synthesizers,Rodrigo Castellon,Talks and panels,,ml4cd2020.txt
+4,2020,talk,Creative Sketch Generation,Songwei Ge,Talks and panels,,ml4cd2020.txt
+4,2020,talk,Agence: an interactive film exploring multi-agent systems and human agency,Dante Camarena,Talks and panels,,ml4cd2020.txt
+4,2020,talk,Colorization Transformer,Manoj Kumar,Talks and panels,,ml4cd2020.txt
+4,2020,talk,GANterpretations,Pablo Samuel Castro,Talks and panels,,ml4cd2020.txt
+4,2020,talk,Text to Dialog: Using Semantic Similarity to Extend Narrative Immersion in Virtual Worlds,Sherol Chen,Talks and panels,,ml4cd2020.txt
+4,2020,talk,Weird AI Yankovic: Generating Parody Lyrics,Mark Riedl,Talks and panels,,ml4cd2020.txt
+4,2020,talk,Horses With Blue Jeans - Creating New Worlds by Rewriting a GAN,David Bau,Talks and panels,,ml4cd2020.txt
+4,2020,talk,Latent Compass,Sarah Schwettmann,Talks and panels,,ml4cd2020.txt
+4,2020,talk,Transformer-GAN: Symbolic music generation using a learned loss,Aashiq Muhamed,Talks and panels,,ml4cd2020.txt
+4,2020,talk,Choreo-Graph: Learning Latent Graph Representations of the Dancing Body,Mariel Pettee,Talks and panels,,ml4cd2020.txt
+4,2020,talk,LiveGAN,Cameron Smith,Talks and panels,,ml4cd2020.txt
+4,2020,talk,Randomized Overdrive Neural Networks,Christian Steinmetz,Talks and panels,,ml4cd2020.txt
+4,2020,talk,Resolution Dependent GAN Interpolation for Controllable Image Synthesis Between Domains,Justin Pinkney,Talks and panels,,ml4cd2020.txt
+4,2020,talk,Network Bending Neural Vocoders,Louis McCallum,Talks and panels,,ml4cd2020.txt
+4,2020,talk,Copyspace: Where to Write on Images,Jessica Lundin,Talks and panels,,ml4cd2020.txt
+4,2020,talk,Musical Diary - AI Application for Music Making and Journaling,Suyash Joshi,Talks and panels,,ml4cd2020.txt
+4,2020,talk,A Speech-Based Music Composition Tool with Transformer,Jason d'Eon,Talks and panels,,ml4cd2020.txt
+4,2020,talk,Neural Style Transfer for Casual Creation,Simon Colton,Talks and panels,,ml4cd2020.txt
+4,2020,panel,Panel Discussion 1,Luba Elliott; Janelle Shane; Sofia Crespo; Scott Eaton; Adam Roberts; Angela Fan,Talks and panels,,ml4cd2020.txt
+4,2020,panel,Panel Discussion 2,Tom White; Jesse Engel; Aaron Hertzmann; Stephanie Dinkins; Holly Grimm,Talks and panels,,ml4cd2020.txt
+4,2020,session,Organizers,,,,ml4cd2020.txt
+4,2020,talk,Organizing committee,Luba Elliott (organizer); Sander Dieleman (organizer); Adam Roberts (organizer); Tom White (organizer); Daphne Ippolito (organizer); Holly Grimm (organizer); Mattie Tesfaldet (organizer); Samaneh Azadi (organizer),Organizers,,ml4cd2020.txt
+5,2021,paper,StyleCLIPDraw: Coupling Content and Style in Text-to-Drawing Synthesis,Peter Schaldenbrand; Jean Oh; Zhixuan Liu,,,ml4cd2021.txt
+5,2021,paper,Soundify: Matching Sound Effects to Video,David Chuan-En Lin; Anastasis Germanidis; Cristóbal Valenzuela; Yining Shi; Nikolas Martelaro,,,ml4cd2021.txt
+5,2021,paper,Controllable and Interpretable Singing Voice Decomposition via Assem-VC,Kangwook Kim; Junhyeok Lee,,,ml4cd2021.txt
+5,2021,paper,Extending the Vocabulary of Fictional Languages using Neural Networks,Thomas Zacharias; Raja Giryes,,,ml4cd2021.txt
+5,2021,paper,Imaginatory Processes with VQGANxCLIP,Sebastián Rojas; María Constanza Lobos,,,ml4cd2021.txt
+5,2021,session,Talks and panels,,,,ml4cd2021.txt
+5,2021,talk,"Computers, Creativity, and Lovelace",Mark Riedl,Talks and panels,,ml4cd2021.txt
+5,2021,talk,AI for Augmenting Human Creativity,Devi Parikh,Talks and panels,,ml4cd2021.txt
+5,2021,talk,Interspecies Intelligence in Pharmako-AI,Kenric McDowell,Talks and panels,,ml4cd2021.txt
+5,2021,talk,Jabberwocky,Vadim Epstein,Talks and panels,,ml4cd2021.txt
+5,2021,talk,Iterative Iterative,Erin Smith,Talks and panels,,ml4cd2021.txt
+5,2021,talk,Artificial Intelligence for High Heel Shoe Design,Sophia Neill,Talks and panels,,ml4cd2021.txt
+5,2021,talk,text2pixelart,Aleksei Tikhonov,Talks and panels,,ml4cd2021.txt
+5,2021,talk,From Technologies to Tools,Joel Simon,Talks and panels,,ml4cd2021.txt
+5,2021,talk,Okachihuali: Strategies for New Future Building with AI Art,Moisés Horta Valenzuela,Talks and panels,,ml4cd2021.txt
+5,2021,session,Organizers,,,,ml4cd2021.txt
+5,2021,talk,Organizing committee,Tom White (organizer); Mattie Tesfaldet (organizer); Samaneh Azadi (organizer); Daphne Ippolito (organizer); Lia Coleman (organizer); David Ha (organizer),Organizers,,ml4cd2021.txt
+6,2022,paper,Personalizing Text-to-Image Generation via Aesthetic Gradients,Víctor Gallego,,,ml4cd2022.txt
+6,2022,paper,Surreal VR Pong: LLM approach to Game Design,Jasmine Roberts; Andrzej Banburski; Jaron Lanier,,,ml4cd2022.txt
+6,2022,paper,How do Musicians Experience Jamming with a Co-Creative “AI”?,Notto J. W. Thelle; Rebecca Fiebrink,,,ml4cd2022.txt
+6,2022,paper,Visualizing Semantic Walks,Shumeet Baluja; David Marwood,,,ml4cd2022.txt
+6,2022,paper,PORTAGING (live AI Performance),Kory Mathewson; Piotr Mirowski; Hannah Johnston; Tom White; Jason Baldridge,,,ml4cd2022.txt
+6,2022,paper,Instrument Separation of Symbolic Music by Explicitly Guided Diffusion Model,Sangjun Han; Hyeongrae Ihm; DaeHan Ahn; Woohyung Lim,,,ml4cd2022.txt
+6,2022,paper,Videogenic: Video Highlights via Photogenic Moments,David Chuan-En Lin; Fabian Caba; Joon-Young Lee; Oliver Wang; Nikolas Martelaro,,,ml4cd2022.txt
+6,2022,paper,Co-writing screenplays and theatre scripts alongside language models using Dramatron,Piotr Mirowski; Kory Mathewson; Jaylen Pittman; Richard EVANS,,,ml4cd2022.txt
+6,2022,paper,High-Resolution Image Editing via Multi-Stage Blended Diffusion,Johannes Ackermann; Minjun Li,,,ml4cd2022.txt
+6,2022,paper,Language Does More Than Describe: On The Lack Of Figurative Speech in Text-To-Image Models,Ricardo Kleinlein; Cristina Luna-Jiménez; Fernando Fernández-Martínez,,,ml4cd2022.txt
+6,2022,paper,Intentional Dance Choreography with Semi-Supervised Recurrent VAEs,Mathilde Papillon; Mariel Pettee; Nina Miolane,,,ml4cd2022.txt
+6,2022,paper,3DGEN: A GAN-based approach for generating novel 3D models from image data,Antoine Schnepf; Ugo Tanielian; Flavian Vasile,,,ml4cd2022.txt
+6,2022,paper,VideoMap: Video Editing in Latent Space,David Chuan-En Lin; Fabian Caba; Joon-Young Lee; Oliver Wang; Nikolas Martelaro,,,ml4cd2022.txt
+6,2022,paper,Botto: A Decentralized Autonomous Artist,Mario Klingeman; Simon Hudson; Ziv Epstein,,,ml4cd2022.txt
+6,2022,paper,Datasets That Are Not: Evolving Novelty Through Sparsity and Iterated Learning,Yusong Wu; Kyle Kastner; Tim Cooijmans; Cheng-Zhi Anna Huang; Aaron Courville,,,ml4cd2022.txt
+6,2022,paper,"Towards Real-Time Text2Video via CLIP-Guided, Pixel-Level Optimization",Peter Schaldenbrand; Zhixuan Liu; Jean Oh,,,ml4cd2022.txt
+6,2022,paper,Sequence Modeling Motion-Captured Dance,Emily Napier; Gavia Gray; Sageev Oore,,,ml4cd2022.txt
+6,2022,paper,A programmable interface for creative exploration,Gerard Serra; Oriol Domingo; Pol Baladas,,,ml4cd2022.txt
+6,2022,session,Talks and panels,,,,ml4cd2022.txt
+6,2022,talk,When Technology Changes Art,Aaron Hertzmann,Talks and panels,,ml4cd2022.txt
+6,2022,talk,Emotional Glossary of Creative AI,Alexa Steinbrück,Talks and panels,,ml4cd2022.txt
+6,2022,talk,Imagenary Patterns with Diffusion Models,Mohammad Norouzi,Talks and panels,,ml4cd2022.txt
+6,2022,talk,Stable Diffusion and Friends,Robin Rombach,Talks and panels,,ml4cd2022.txt
+6,2022,talk,Artwork Spotlight: Flowers for Frankenstein’s Monster,Derrick Schultz,Talks and panels,,ml4cd2022.txt
+6,2022,talk,Artwork Spotlight: Machine Reflections: A Self-Portrait Series,Orsolya Szantho,Talks and panels,,ml4cd2022.txt
+6,2022,talk,Artwork Spotlight: Ducking Jorn,Filippo Fedeli,Talks and panels,,ml4cd2022.txt
+6,2022,talk,Talk,Anastasiia Raina,Talks and panels,,ml4cd2022.txt
+6,2022,talk,Ambiguous and Alluring / Imagined by AI,Eunsu Kang,Talks and panels,,ml4cd2022.txt
+6,2022,talk,AI for Anime in the Diffusion Era,Yanghua Jin,Talks and panels,,ml4cd2022.txt
+6,2022,talk,On Production-Grade Generative Modelling for Singing Voice Synthesis,Kanru Hua,Talks and panels,,ml4cd2022.txt
+6,2022,talk,CICADA: Interface for Concept Sketches Using CLIP,Tomas Lawton,Talks and panels,,ml4cd2022.txt
+6,2022,talk,Not All Artists Speak English: Generating images with DALL-E 2 from Portuguese,Gretchen Eggers,Talks and panels,,ml4cd2022.txt
+6,2022,session,Organizers,,,,ml4cd2022.txt
+6,2022,talk,Organizing committee,Tom White (organizer); Yingtao Tian (organizer); Lia Coleman (organizer); Samaneh Azadi (organizer),Organizers,,ml4cd2022.txt
+7,2023,paper,Minecraft-ify: Minecraft Style Image Generation with Text-guided Image Editing for In-Game Application,Bumsoo Kim; Sanghyun Byun; Yonghoon Jung; Wonseop Shin; Sareer Ul Amin; Sanghyun Seo,,,ml4cd2023.txt
+7,2023,paper,SyncDiffusion: Coherent Montage via Synchronized Joint Diffusions,Yuseung Lee; Kunho Kim; Hyunjin Kim; Minhyuk Sung,,,ml4cd2023.txt
+7,2023,paper,Real-time Animation Generation and Control on Rigged Models via Large Language Models,Han Huang; Fernanda De La Torre; Cathy Mengying Fang; Andrzej Banburski; Judith Amores; Jaron Lanier,,,ml4cd2023.txt
+7,2023,paper,Envisioning Distant Worlds: Training a Latent Diffusion Model with NASA's Exoplanet Data,Marissa Beaty; Terence Broad,,,ml4cd2023.txt
+7,2023,paper,LEDITS++: Limitless Image Editing using Text-to-Image Models,Manuel Brack; Linoy Tsban; Katharina Kornmeier; Apolinário Passos; Felix Friedrich; Patrick Schramowski; Kristian Kersting,,,ml4cd2023.txt
+7,2023,paper,Personalized Comic Story Generation,WENXUAN PENG; Peter Schaldenbrand; Jean Oh,,,ml4cd2023.txt
+7,2023,paper,WordArt Designer API: User-Driven Artistic Typography with Large Language Models on ModelScope,JUN-YAN HE; Zhi-Qi Cheng; Chenyang Li; Jingdong Sun; Wangmeng Xiang; Xianhui Lin; Xiaoyang Kang; Zengke Jin; Yusen Hu; Bin Luo; Yifeng Geng; Xuansong Xie; Jingren Zhou,,,ml4cd2023.txt
+7,2023,paper,Artworks spotlight (for multiple artworks),Yingtao Tian; Lia Coleman,,,ml4cd2023.txt
+7,2023,paper,BioSpark: An End-to-end Generative System for Biological-Analogical Inspirations and Ideation,Hyeonsu Kang; David Chuan-En Lin; Nikolas Martelaro; Aniket Kittur; Yin-Ying Chen; Matthew Hong,,,ml4cd2023.txt
+7,2023,paper,Interactive Machine Learning for Generative Models,Junichi Shimizu; Ireti Olowe; Terence Broad; Gabriel Vigliensoni; Prashanth Thattai Ravikumar; Rebecca Fiebrink,,,ml4cd2023.txt
+7,2023,paper,The Interface for Symbolic Music Loop Generation Conditioned on Musical Metadata,Sangjun Han; Hyeongrae Ihm; Woohyung Lim,,,ml4cd2023.txt
+7,2023,paper,Weaving ML with Human Aesthetic Assessments to Augment Design Space Exploration,Youngseung Jeon; Matthew Hong; Yin-Ying Chen; Kalani Murakami; Jonathan Li; Xiang 'Anthony' Chen; Matt Klenk,,,ml4cd2023.txt
+7,2023,paper,Zero2Story: Novel Generation Framework for Anyone,Chansung Park; Youngbin Lee; Sangjoon Han; Jungue Lee,,,ml4cd2023.txt
+7,2023,paper,On the Distillation of Stories for Transferring Narrative Arcs in Collections of Independent Media,Dylan Ashley; Vincent Herrmann; Zachary Friggstad; Jürgen Schmidhuber,,,ml4cd2023.txt
+7,2023,paper,Breaking Barriers to Creative Expression: Co-Designing and Implementing an Accessible Text-to-Image Interface,Atieh Taheri; Mohammad Izadi; Gururaj Shriram; Negar Rostamzadeh; Shaun Kane,,,ml4cd2023.txt
+7,2023,paper,Multi-Subject Personalization,Arushi Jain; Shubham Paliwal; Monika Sharma; Vikram Jamwal; Lovekesh Vig,,,ml4cd2023.txt
+7,2023,paper,CalliPaint: Chinese Calligraphy Inpainting with Diffusion Model,Qisheng Liao; Zhinuo Wang; Muhammad Abdul-Mageed; Gus Xia,,,ml4cd2023.txt
+7,2023,paper,CAD-LLM: Large Language Model for CAD Generation,Sifan Wu; Amir Khasahmadi; Mor Katz; Pradeep Kumar Jayaraman; Yewen Pu; Karl Willis; Bang Liu,,,ml4cd2023.txt
+7,2023,paper,Unrolling Virtual Worlds for Immersive Experiences,Aleksei Tikhonov; Anton Repushko,,,ml4cd2023.txt
+7,2023,paper,Setting Switcher: Changing genre-settings in text-based game environments populated by generative agents,Oliver Wood; Rebecca Fiebrink,,,ml4cd2023.txt
+7,2023,paper,V2Meow: Meowing to the Visual Beat via Music Generation,Yue Li; Kun Su; Qingqing Huang; Dima Kuzmin; Joonseok Lee; Chris Donahue; Fei Sha; Aren Jansen; Yu Wang; Mauro Verzetti; Timo I. Denk,,,ml4cd2023.txt
+7,2023,paper,DiffuseBot: Breeding Soft Robots With Physics-Augmented Generative Diffusion Models,Tsun-Hsuan Johnson Wang; Juntian Zheng; Pingchuan Ma; Yilun Du; Byungchul Kim; Andrew Spielberg; Josh Tenenbaum; Chuang Gan; Daniela Rus,,,ml4cd2023.txt
+7,2023,paper,An Ontology of Co-Creative AI Systems,Zhiyu Lin; Mark Riedl,,,ml4cd2023.txt
+7,2023,paper,ObjectComposer: Consistent Generation of Multiple Objects Without Fine-tuning,Alec Helbling; Evan Montoya; Duen Horng Chau,,,ml4cd2023.txt
+7,2023,paper,"HARP: Bringing Deep Learning to the DAW with Hosted, Asynchronous, Remote Processing",Hugo Flores Garcia; Christodoulos Benetatos; Patrick O'Reilly; Aldo Aguilar; Zhiyao Duan; Bryan Pardo,,,ml4cd2023.txt
+7,2023,paper,Contextual Alchemy: A Framework for Enhanced Readability through Cross-Domain Entity Alignment,Simra Shahid; Nikitha Srikanth; Surgan Jandial; Balaji Krishnamurthy,,,ml4cd2023.txt
+7,2023,paper,JamSketch Deep α: Towards Musical Improvisation based on Human-machine Collaboration,Tetsuro Kitahara; Akio Yonamine,,,ml4cd2023.txt
+7,2023,paper,Hacking Generative Models with Differentiable Network Bending,Giacomo Aldegheri; Alina Rogalska; Ahmed Youssef; Eugenia Iofinova,,,ml4cd2023.txt
+7,2023,paper,Lasagna: Layered Score Distillation for Disentangled Image Editing,Dina Bashkirova; Arijit Ray; Rupayan Mallick; Sarah Bargal; Jianming Zhang; Ranjay Krishna; Kate Saenko,,,ml4cd2023.txt
+7,2023,paper,CommonCanvas: An Open Diffusion Model Trained with Creative-Commons Images,Aaron Gokaslan; A. Feder Cooper; Jasmine Collins; Landan Seguin; Austin Jacobson; Mihir Patel; Jonathan Frankle; Cory Stephenson; Volodymyr Kuleshov,,,ml4cd2023.txt
+7,2023,paper,"Combating the ""Sameness"" in AI Art: Reflections on the Interactive AI Installation Fencing Hallucination",Weihao Qiu; george legrady,,,ml4cd2023.txt
+7,2023,paper,SynthScribe: Deep Multimodal Tools for Synthesizer Sound Retrieval and Exploration,Stephen Brade; Bryan Wang; Mauricio Sousa; Tovi Grossman; Gregory Lee Newsome,,,ml4cd2023.txt
+7,2023,session,Talks and panels,,,,ml4cd2023.txt
+7,2023,talk,Latent Painter,Shih-Chieh Su,Talks and panels,,ml4cd2023.txt
+7,2023,session,Organizers,,,,ml4cd2023.txt
+7,2023,talk,Organizing committee,Yingtao Tian (organizer); Tom White (organizer); Lia Coleman (organizer); Hannah Johnston (organizer),Organizers,,ml4cd2023.txt

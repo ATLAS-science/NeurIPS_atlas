@@ -1,0 +1,42 @@
+edition,year,kind,title,people,session,track,programme
+1,2020,paper,Tailoring: encoding inductive biases by optimizing unsupervised objectives at prediction time,Ferran Alet; Maria Bauzá; Kenji Kawaguchi; Nurullah Giray Kuru; Tomás Lozano-Pérez; Leslie Pack Kaelbling,,,physind2020.txt
+1,2020,session,Talks and panels,,,,physind2020.txt
+1,2020,talk,Learning Compositional Neural Programs for Continuous Control,Thomas PIERROT,Talks and panels,,physind2020.txt
+1,2020,talk,Structured Computation and Representation in Deep Reinforcement Learning,Jessica Hamrick,Talks and panels,,physind2020.txt
+1,2020,talk,"Deep learning of normal form autoencoders for universal, parameter-dependent dynamics",Manu Kalia,Talks and panels,,physind2020.txt
+1,2020,talk,Physics-Guided AI for Learning Spatiotemporal Dynamics,Rose Yu,Talks and panels,,physind2020.txt
+1,2020,talk,Frank Noé - PauliNet: Deep Neural Network Solution of the Electronic Schrödinger Equation,Frank Noe,Talks and panels,,physind2020.txt
+1,2020,talk,Graph Networks with Spectral Message Passing,Kimberly Stachenfeld,Talks and panels,,physind2020.txt
+1,2020,talk,Inductive Biases for Models and Learning-to-Learn,Franziska Meier,Talks and panels,,physind2020.txt
+1,2020,talk,Shapley Explanation Networks,Rui Wang,Talks and panels,,physind2020.txt
+1,2020,talk,Jeanette Bohg - One the Role of Hierarchies for Learning Manipulation Skills,Jeannette Bohg,Talks and panels,,physind2020.txt
+1,2020,talk,1 - Real-time Classification from Short Event-Camera Streams using Input-filtering Neural ODEs,Giorgio Giannone,Talks and panels,,physind2020.txt
+1,2020,talk,2 - Relevance of Rotationally Equivariant Convolutions for Predicting Molecular Properties,Benjamin K Miller,Talks and panels,,physind2020.txt
+1,2020,talk,3 - Improving the trustworthiness of image classification models by utilizing bounding-box annotations,Dharma R KC,Talks and panels,,physind2020.txt
+1,2020,talk,4 - Physics-informed Generative Adversarial Networks for Sequence Generation with Limited Data,Chacha Chen,Talks and panels,,physind2020.txt
+1,2020,talk,5 - On the Structure of Cyclic Linear Disentangled Representations,Matthew Painter,Talks and panels,,physind2020.txt
+1,2020,talk,6 - Interpretable Models for Granger Causality Using Self-explaining Neural Networks,Ričards Marcinkevičs,Talks and panels,,physind2020.txt
+1,2020,talk,7 - A Symmetric and Object-Centric World Model for Stochastic Environments,Patrick Emami,Talks and panels,,physind2020.txt
+1,2020,talk,8 - Individuality in the hive - Learning to embed lifetime social behavior of honey bees,Benjamin Wild,Talks and panels,,physind2020.txt
+1,2020,talk,9 - Thermodynamic Consistent Neural Networks for Learning Material Interfacial Mechanics,Jiaxin Zhang,Talks and panels,,physind2020.txt
+1,2020,talk,10 - A Trainable Optimal Transport Embedding for Feature Aggregation,Grégoire Mialon,Talks and panels,,physind2020.txt
+1,2020,talk,11 - A novel approach for semiconductor etching process with inductive biases,Sanghoon Myung,Talks and panels,,physind2020.txt
+1,2020,talk,"12 - Physics-aware, data-driven discovery of slow and stable coarse-grained dynamics for high-dimensional multiscale systems",Sebastian Kaltenbach,Talks and panels,,physind2020.txt
+1,2020,talk,12 - IV-Posterior: Inverse Value Estimation forInterpretable Policy Certificates,Tatiana López-Guevara,Talks and panels,,physind2020.txt
+1,2020,talk,13 - Gradient-based Optimization for Multi-resource Spatial Coverage,Nitin Kamra,Talks and panels,,physind2020.txt
+1,2020,talk,14 - Learning Dynamical Systems Requires Rethinking Generalization,Rui Wang,Talks and panels,,physind2020.txt
+1,2020,talk,15 - Lie Algebra Convolutional Networks with Automatic Symmetry Extraction,Nima Dehmamy,Talks and panels,,physind2020.txt
+1,2020,talk,16 - An Image is Worth 16 × 16 Tokens: Visual Priors for Efficient Image Synthesis with Transformers,Robin Rombach,Talks and panels,,physind2020.txt
+1,2020,talk,17 - Uncovering How Neural Network Representations Vary with Width and Depth,Thao Nguyen,Talks and panels,,physind2020.txt
+1,2020,talk,19 - Choice of Representation Matters for Adversarial Robustness,Amartya Sanyal,Talks and panels,,physind2020.txt
+1,2020,talk,20 -SOrT-ing VQA Models : Contrastive Gradient Learning for Improved Consistency,Sameer Dharur,Talks and panels,,physind2020.txt
+1,2020,talk,21 - Solving Physics Puzzles by Reasoning about Paths,Augustin Harter,Talks and panels,,physind2020.txt
+1,2020,talk,"22 - Modelling Advertising Awareness, an Interpretable and Differentiable Approach",Luz Blaz,Talks and panels,,physind2020.txt
+1,2020,talk,23 - Constraining neural networks output by an interpolating loss function with region priors,Hannes Bergkvist,Talks and panels,,physind2020.txt
+1,2020,talk,24 - Deep Context-Aware Novelty Detection,Ellen Rushe,Talks and panels,,physind2020.txt
+1,2020,talk,25 - Complex Skill Acquisition through Simple Skill Imitation Learning,Pranay Pasula,Talks and panels,,physind2020.txt
+1,2020,talk,26 - Is the Surrogate Model Interpretable?,Sangwon Kim,Talks and panels,,physind2020.txt
+1,2020,talk,Liwei Chen - Deep Learning Surrogates for Computational Fluid Dynamics,Nils Thuerey,Talks and panels,,physind2020.txt
+1,2020,talk,Hidden Physics Models,Maziar Raissi,Talks and panels,,physind2020.txt
+1,2020,session,Organizers,,,,physind2020.txt
+1,2020,talk,Organizing committee,Michael Lutter (organizer); Alexander Terenin (organizer); Shirley Ho (organizer); Lei Wang (organizer),Organizers,,physind2020.txt

@@ -1,0 +1,24 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,Branch-Train-Merge: Embarrassingly Parallel Training of Expert Language Models,Margaret Li; Suchin Gururangan; Tim Dettmers; Mike Lewis; Tim Althoff; Noah A. Smith; Luke Zettlemoyer,,,interpolate2022.txt
+1,2022,paper,Differentially Private CutMix for Split Learning with Vision Transformer,Seungeun Oh; Jihong Park; Sihun Baek; Hyelin Nam; Praneeth Vepakomma; Ramesh Raskar; Mehdi Bennis; Seong-Lyun Kim,,,interpolate2022.txt
+1,2022,paper,Improving Domain Generalization with Interpolation Robustness,Ragja Palakkadavath; Thanh Nguyen-Tang; Sunil Gupta; Svetha Venkatesh,,,interpolate2022.txt
+1,2022,paper,"Pre-train, fine-tune, interpolate: a three-stage strategy for domain generalization",Alexandre Rame; Jianyu Zhang; Leon Bottou; David Lopez-Paz,,,interpolate2022.txt
+1,2022,paper,Sample Relationships through the Lens of Learning Dynamics with Label Information,Shangmin Guo; Yi Ren; Stefano Albrecht; Kenny Smith,,,interpolate2022.txt
+1,2022,paper,AlignMixup: Improving Representations By Interpolating Aligned Features,Shashanka Venkataramanan; Ewa Kijak; laurent amsaleg; Yannis Avrithis,,,interpolate2022.txt
+1,2022,paper,LSGANs with Gradient Regularizers are Smooth High-dimensional Interpolators,Siddarth Asokan; Chandra Seelamantula,,,interpolate2022.txt
+1,2022,paper,Over-Training with Mixup May Hurt Generalization,Zixuan Liu; Ziqiao Wang; Hongyu Guo; Yongyi Mao,,,interpolate2022.txt
+1,2022,paper,Covariate Shift Detection via Domain Interpolation Sensitivity,Tejas Gokhale; Joshua Feinglass; 'YZ' Yezhou Yang,,,interpolate2022.txt
+1,2022,paper,Interpolating Compressed Parameter Subspaces,Siddhartha Datta; Nigel Shadbolt,,,interpolate2022.txt
+1,2022,paper,Mixup for Robust Image Classification - Application in Continuously Transitioning Industrial Sprays,Huanyi Shui; Hongjiang Li; devesh upadhyay; Praveen Narayanan; Alemayehu Solomon Admasu,,,interpolate2022.txt
+1,2022,paper,Momentum-based Weight Interpolation of Strong Zero-Shot Models for Continual Learning,Zafir Stojanovski; Karsten Roth; Zeynep Akata,,,interpolate2022.txt
+1,2022,paper,Mixed Samples Data Augmentation with Replacing Latent Vector Components in Normalizing Flow,Genki Osada; Budrul Ahsan; Takashi Nishide,,,interpolate2022.txt
+1,2022,paper,Overparameterization Implicitly Regularizes Input-Space Smoothness,Matteo Gamba; Hossein Azizpour; Mårten Björkman,,,interpolate2022.txt
+1,2022,paper,Effect of mixup Training on Representation Learning,Arslan Chaudhry; Aditya Menon; Andreas Veit; Sadeep Jayasumana; Srikumar Ramalingam; Sanjiv Kumar,,,interpolate2022.txt
+1,2022,paper,FedLN: Federated Learning with Label Noise,Vasileios Tsouvalas; Aaqib Saeed; Tanir Özçelebi; Nirvana Meratnia,,,interpolate2022.txt
+1,2022,paper,Benefits of Overparameterized Convolutional Residual Networks: Function Approximation under Smoothness Constraint,Hao Liu; Minshuo Chen; Siawpeng Er; Wenjing Liao; Tong Zhang; Tuo Zhao,,,interpolate2022.txt
+1,2022,paper,GroupMixNorm Layer for Learning Fair Models,Anubha Pandey; Aditi Rai; Maneet Singh; Deepak Bhatt; Tanmoy Bhowmik,,,interpolate2022.txt
+1,2022,paper,SMILE: Sample-to-feature MIxup for Efficient Transfer LEarning,Xingjian Li; Haoyi Xiong; Cheng-Zhong Xu; Dejing Dou,,,interpolate2022.txt
+1,2022,session,Talks and panels,,,,interpolate2022.txt
+1,2022,talk,On Data Augmentation and Consistency-based Semi-supervised Relation Extraction,Komal Teru,Talks and panels,,interpolate2022.txt
+1,2022,session,Organizers,,,,interpolate2022.txt
+1,2022,talk,Organizing committee,Yann Dauphin (organizer); David Lopez-Paz (organizer); Vikas Verma (organizer); Boyi Li (organizer),Organizers,,interpolate2022.txt

@@ -1,0 +1,58 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,Distribution Dynamics in Stochastic Optimization: A Decision-Dependent Formulation,Zhiyu He; Saverio Bolognani; Florian Dorfler; Michael Muehlebach,,,dynafront2025.txt
+1,2025,paper,When Scores Learn Geometry: Rate Separations under the Manifold Hypothesis,Xiang Li; Zebang Shen; Ya-Ping Hsieh; Niao He,,,dynafront2025.txt
+1,2025,paper,A State Space Dynamics Perspective on Differentially Private Decentralized Learning,Antti Koskela; Tejas Kulkarni,,,dynafront2025.txt
+1,2025,paper,Game Dynamics in Multi-agent Performative Prediction: A Case Study in Mortgage Competition,Guanghui Wang; Krishna Acharya; Lokranjan Lakshmikanthan; Vidya Muthukumar; Juba Ziani,,,dynafront2025.txt
+1,2025,paper,Deep Reinforcement Learning For Nash Equilibria in Non-Renewable Resource Differential Games,El Mehdi Nezahi; Loubna Benabbou; Hassan Benchekroun,,,dynafront2025.txt
+1,2025,paper,Schrödinger Bridge as Robustified Optimal Transport Flows,Jinxin Wang; Ya-Ping Hsieh; Bahar Taskesen,,,dynafront2025.txt
+1,2025,paper,PiKE: Adaptive Data Mixing for Large-Scale Multi-Task Learning Under Low Gradient Conflicts,Zeman Li; Yuan Deng; Peilin Zhong; Meisam Razaviyayn; Vahab Mirrokni,,,dynafront2025.txt
+1,2025,paper,From Randomized Hamiltonian Flow to Fast Stochastic Optimization,Austin Feng; Qiang Fu; Xiuyuan Wang; Andre Wibisono,,,dynafront2025.txt
+1,2025,paper,Larger Datasets Can Be Repeated More: A Theoretical Analysis of Multi-Epoch Scaling in Linear Regression,Tingkai Yan; Haodong Wen; Binghui Li; Kairong Luo; Wenguang Chen; Kaifeng Lyu,,,dynafront2025.txt
+1,2025,paper,"On Separation Between Best-Iterate, Random-Iterate, and Last-Iterate Convergence of Learning in Games",Yang Cai; Gabriele Farina; Julien Grand-Clément; Christian Kroer; Chung-Wei Lee; Haipeng Luo; Weiqiang Zheng,,,dynafront2025.txt
+1,2025,paper,Global Convergence of Gradient EM for Over-Parameterized Gaussian Mixtures,Mo Zhou; Weihang Xu; Maryam Fazel; Simon Du,,,dynafront2025.txt
+1,2025,paper,Adaptive Federated Learning via Dynamical System Model,Aayushya Agarwal; Lawrence T. Pileggi; Gauri Joshi,,,dynafront2025.txt
+1,2025,paper,Last-Iterate Guarantees in Noisy Games via BNN Dynamics,Tuo Zhang; Leonardo Stella,,,dynafront2025.txt
+1,2025,paper,Data Generation without Function Estimation,Hadi Daneshmand; Ashkan Soleymani,,,dynafront2025.txt
+1,2025,paper,"Unifying Distributed Optimization, Algorithmic Stability, and Privacy-Preserving Learning through Converse Lyapunov Theory",Dilsad Er; Michael Muehlebach,,,dynafront2025.txt
+1,2025,paper,High-dimensional Mean-Field Games by Particle-based Flow Matching,Jiajia Yu; Junghwan Lee; Yao Xie; Xiuyuan Cheng,,,dynafront2025.txt
+1,2025,paper,Decoding Silence through Neural Estimation in Stochastic Dynamical Systems,Shubham Aggarwal; Dipankar Maity; Tamer Basar,,,dynafront2025.txt
+1,2025,paper,Metriplectic Conditional Flow Matching for Dissipative Dynamics,Ali Baheri; Lars Lindemann,,,dynafront2025.txt
+1,2025,paper,An ODE method approach for proving convergence and stability of Q-learning in Hierarchical Reinforcement Learning,Massimiliano Manenti; Andrea Iannelli,,,dynafront2025.txt
+1,2025,paper,Adaptive kernel selection for Stein Variational Gradient Descent,Moritz Melcher; Simon Weissmann; Ashia Wilson; Jakob Zech,,,dynafront2025.txt
+1,2025,paper,Task-Level Insights from Eigenvalues across Sequence Models,Jelena Trisovic; Rahel Rickenbach; Alexandre Didier; Melanie Zeilinger; Jerome Sieber,,,dynafront2025.txt
+1,2025,paper,Rethinking Langevin Thompson Sampling from A Stochastic Approximation Perspective,Weixin Wang; Haoyang Zheng; Guang Lin; Wei Deng; Pan Xu,,,dynafront2025.txt
+1,2025,paper,Clustering in Self-Attention Dynamics with Wasserstein-Fisher-Rao Gradient Flows,Ziang Chen; Yury Polyanskiy; Philippe Rigollet,,,dynafront2025.txt
+1,2025,paper,"Best Paper Award and Talk: On Separation Between Best-Iterate, Random-Iterate, and Last-Iterate Convergence of Learning in Games",Yang Cai; Weiqiang Zheng; Haipeng Luo; Christian Kroer; Gabriele Farina; Julien Grand-Clément; Chung-Wei Lee,,,dynafront2025.txt
+1,2025,paper,Is RL fine-tuning harder than regression? A PDE learning approach for diffusion models,Wenlong Mou,,,dynafront2025.txt
+1,2025,paper,On the Mixing Time of Unadjusted Hamiltonian Monte Carlo in KL Divergence,Nawaf Bou-Rabee; Siddharth Mitra; Andre Wibisono,,,dynafront2025.txt
+1,2025,paper,A Stochastic Differential Equation Framework for Multi-Objective LLM Interactions: Dynamical Systems Analysis with Code Generation Applications,Shivani Shukla; Himanshu Joshi,,,dynafront2025.txt
+1,2025,paper,Wasserstein Fisher Rao Gradient Flows: Operating Splitting & Convergence Speed,Sahani Pathiraja; Francesca Romana Crucinio,,,dynafront2025.txt
+1,2025,paper,Preference Graphs and the Attractors of Regularized Learning in Games,Omar Abbadi; Rida Laraki; Panayotis Mertikopoulos,,,dynafront2025.txt
+1,2025,paper,IFlowNets: Extending Generative Samplers to Learn Strategies in Incomplete Information Games,Conor Artman; Nicholas Di,,,dynafront2025.txt
+1,2025,paper,Implicit Bias and Loss of Plasticity in Matrix Completion: Depth Promotes Low-Rank Solutions,Baekrok Shin; Chulhee Yun,,,dynafront2025.txt
+1,2025,paper,Landing with the Score: Riemannian Optimization through Denoising,Andrey Kharitenko; Zebang Shen; Riccardo De Santi; Niao He; Florian Dorfler,,,dynafront2025.txt
+1,2025,paper,Design and Analysis of Accelerated Algorithms for Temporal Difference Methods using Dynamical Systems,Anushree Rankawat; Pierre-Luc Bacon,,,dynafront2025.txt
+1,2025,paper,An empirical study of Fictitious Play for estimating Nash equilibria in first-price auctions with correlated values,Benjamin Heymann; Panayotis Mertikopoulos,,,dynafront2025.txt
+1,2025,paper,Lyapunov–function-based framework for smooth strongly convex strongly concave min–max optimization algorithms,Mansi Rankawat; Damien Scieur; Simon Lacoste-Julien,,,dynafront2025.txt
+1,2025,paper,A New Approach to Controlling Linear Dynamical Systems,Anand Brahmbhatt; Gon Buzaglo; Sofiia Druchyna; Elad Hazan,,,dynafront2025.txt
+1,2025,paper,PAC-Bayes Generalization bounds for Score Based Diffusion Models,Avrajit Ghosh; Rongrong Wang,,,dynafront2025.txt
+1,2025,paper,Almost sure convergence analysis of regularized SGD,Sebastian Kassing; Simon Weissmann; Leif Döring,,,dynafront2025.txt
+1,2025,paper,Optimal Algorithms for Bandit Learning in Matching Markets,Tejas Pagare; Agniv Bandyopadhyay; Sandeep Juneja,,,dynafront2025.txt
+1,2025,paper,Automated algorithm design via Nevanlinna-Pick interpolation,Ibrahim Kurban Ozaslan; Tryphon Georgiou; Mihailo Jovanovic,,,dynafront2025.txt
+1,2025,paper,Distributed Low-Communication Training with Decoupled Momentum Optimization,Sasho Nedelkoski; Alexander Acker; Odej Kao; Soeren Becker; Dominik Scheinert,,,dynafront2025.txt
+1,2025,paper,ALPs: Adaptive Lookahead Policy Gradients for Multi-Agent Reinforcement Learning,Aniket Sanyal; Baraah Adil Mohammed Sidahmed; Rebekka Burkholz; Tatjana Chavdarova,,,dynafront2025.txt
+1,2025,paper,Stochastic Lie Bracket Approximations for Zeroth-Order Optimization on Manifolds,Mahmoud Abdelgalil; Jorge Poveda,,,dynafront2025.txt
+1,2025,paper,Cautious Optimism: A Meta-Algorithm for Near-Constant Regret in General Games,Ashkan Soleymani; Georgios Piliouras; Gabriele Farina,,,dynafront2025.txt
+1,2025,paper,Fictitious Play in Product Markov Games With Kullback-Leibler Control Cost,Khaled Nakhleh; Sarper Aydin; Ceyhun Eksin; Sabit Ekin,,,dynafront2025.txt
+1,2025,session,Talks and panels,,,,dynafront2025.txt
+1,2025,invited,Talk,Andrea Montanari,Talks and panels,,dynafront2025.txt
+1,2025,invited,Talk,Philippe Rigollet,Talks and panels,,dynafront2025.txt
+1,2025,invited,Talk,Rachel Ward,Talks and panels,,dynafront2025.txt
+1,2025,invited,Talk,Yuejie Chi,Talks and panels,,dynafront2025.txt
+1,2025,invited,Talk,Georgios Piliouras,Talks and panels,,dynafront2025.txt
+1,2025,talk,Learning Velocity Prior-Guided Hamiltonian-Jacobi Flows with Unbalanced Optimal Transport,Amy Xiang Wang,Talks and panels,,dynafront2025.txt
+1,2025,panel,"Panel ""Dynamical Systems at the Frontier of Optimization, Sampling, and Games: Insights, Tools, and Future Directions",Jacob Abernethy; Yi-An Ma; Krishnakumar Balasubramanian; Tatjana Chavdarova,Talks and panels,,dynafront2025.txt
+1,2025,session,Organizers,,,,dynafront2025.txt
+1,2025,talk,Organizing committee,Tatjana Chavdarova (organizer); Dilsad Er (organizer); Niao He (organizer); Michael Jordan (organizer); Eric Moulines (organizer); Michael Muehlebach (organizer); Molei Tao (organizer); Andre Wibisono (organizer),Organizers,,dynafront2025.txt
+2,2026,session,Organizers,,,,dynafront2026.txt
+2,2026,talk,Organizing committee,Zhiyu He (organizer); Michael Jordan (organizer); Jiaming Liang (organizer); Wenlong Mou (organizer); Michael Muehlebach (organizer); Purnamrita Sarkar (organizer); Molei Tao (organizer); Andre Wibisono (organizer),Organizers,,dynafront2026.txt

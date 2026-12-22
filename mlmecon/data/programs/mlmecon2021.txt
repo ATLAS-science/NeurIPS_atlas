@@ -1,0 +1,32 @@
+# MLECON 2021, held with NeurIPS 2021
+# source: https://neurips.cc/virtual/2021/workshop/21847 (read 2026-12-22)
+Adaptive maximization of social welfare | Nicolò Cesa-Bianchi {Nicolò Cesa-Bianchi Dblpcxnicolocesabianchi}; Roberto Colomboni {Roberto Colomboni Dblpchaxadia}; Maximilian Kasy {Maximilian Kasy Dblpcgaxafce}
+Causal Gradient Boosting: Boosted Instrumental Variable Regression | Edvard Bakhitov {Edvard Bakhitov Dblpdcexdegb}; Amandeep Singh {Amandeep Singh Dblpbcxcech}
+Causal Inference with Corrupted Data: Measurement Error, Missing Values, Discretization, and Differential Privacy | Anish Agarwal {Anish Agarwal Dblpbgbxjjhd}; Rahul Singh {Rahul Singh Dblphexffja}
+Efficient Online Estimation of Causal Effects by Deciding What to Observe | Shantanu Gupta {Shantanu Gupta Dblpjhxbife}; Zachary C. Lipton {Zachary C. Lipton Dblpbecxcidj}; David Childers {David Childers Dblpcgbxjjgh}
+An Outcome Test of Discrimination for Ranked Lists | Jonathan Roth {Jonathan Roth Dblpiexheia}; Guillaume Saint-Jacques {Guillaume Saint-Jacques Dblpbhcxgijd}; YinYin Yu {YinYin Yu Dblpdagxbedb}
+@session Talks and panels |
+@talk Off-Policy Evaluation with General Logging Policies | Kyohei Okumura {Kyohei Okumura Dblpcggxfeif}
+@talk Estimation and Inference of Semiparametric Single-Index Models with High-Dimensional Covariates | RUIXUAN LIU {RUIXUAN LIU Dblpcedxabjf}
+@talk On Parameter Estimation in Unobserved Components Models subject to Linear Inequality Constraints | Abhishek Kumar Umrawal {Abhishek Kumar Umrawal Dblpchaxjiff}
+@talk Learning Causal Relationships from Conditional Moment Restrictions by Importance Weighting | Shota Yasui {Shota Yasui Dblpcchxchde}
+@talk Deep Vector Autoregression for Macroeconomic Data | Patrick Altmeyer {Patrick Altmeyer Dblpdfexiaec}
+@talk Safe Online Bid Optimization with Uncertain Return-On-Investment and Budget Constraints | Giulia Romano {Giulia Romano Dblpigxhcdj}
+@talk A Bayesian take on option pricing with Gaussian processes | Martin Tegnér {Martin Tegnér Dblpccdxffha}
+@talk Quasi-Bayesian Dual Instrumental Variable Regression | Ziyu Wang
+@talk How informative is the Order Book Beyond the Best Levels? Machine Learning Perspective | Dat T Tran
+@talk Inference of Heterogeneous Treatment Effects Using Observational Data with High-Dimensional Covariates | Jing Tao {Jing Tao Dblphbxgdai}
+@talk Many Proxy Controls | Ben Deaner {Ben Deaner Dblpeabxjeeg}
+@talk Unsupervised Feature Extraction Clustering for Crisis Prediction | Ran Wang {Ran Wang Dblpbcxgchhyf}
+@talk Double machine learning for sample selection models | Martin Huber
+@talk Evolution of topics in central bank speech communication | Magnus Hansson {Magnus Hansson Dblpeehxiccg}
+@talk Causal Matrix Completion | Anish Agarwal {Anish Agarwal Dblpbgbxjjhd}
+@talk Policy learning under ambiguity | Riccardo D Adamo
+@talk Modeling Worker Career Trajectories with Neural Sequence Models | Keyon Vafa {Keyon Vafa Dblpcebxhbea}
+@talk Deep Causal Inequalities: Demand Estimation in Differentiated Products Markets | Amandeep Singh {Amandeep Singh Dblpbcxcech}
+@talk Boosting engagement in ed tech with personalized recommendations | Ayush Kanodia {Ayush Kanodia Dblpbfbxggfb}
+@talk Robust Algorithms for GMM Estimation: A Finite Sample Viewpoint | Dhruv Rohatgi {Dhruv Rohatgi Dblpccdxeegf}
+@talk Optimal design of interventions in complex socio-economic systems | Michel Besserve {Michel Besserve Dblphbxfbb}
+@panel Panel Discussion: “Machine Learning in Social Systems: Challenges and Opportunities from Program Evaluation | Jennifer Hill {Jennifer Hill Dblpajxbafcd}; guido imbens {guido imbens Dblpcbaxccjg}; Vasilis Syrgkanis {Vasilis Syrgkanis Dblpdcxiica}
+@session Organizers |
+@talk Organizing committee | David Bruns-Smith {David Bruns-Smith Dblpbjbxafdd} [organizer]; Arthur Gretton {Arthur Gretton Dblpfgxcfhe} [organizer]; Limor Gultchin {Limor Gultchin Dblpcdgxegah} [organizer]; Niki Kilbertus {Niki Kilbertus Dblpcacxbjgg} [organizer]; Krikamol Muandet {Krikamol Muandet Dblpdexbcea} [organizer]; Evan Munro {Evan Munro Dblpchixjadh} [organizer]; Angela Zhou {Angela Zhou Dblpbjexcfed} [organizer]

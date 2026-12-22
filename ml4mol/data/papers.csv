@@ -1,0 +1,33 @@
+edition,year,kind,title,people,session,track,programme
+1,2017,session,Organizers,,,,ml4mol2017.txt
+1,2017,talk,Organizing committee,Kristof Schütt (organizer); Klaus-Robert Müller (organizer); Anatole von Lilienfeld (organizer); José Miguel Hernández-Lobato (organizer); Alan Aspuru-Guzik (organizer); Bharath Ramsundar (organizer); Matt Kusner (organizer); Brooks Paige (organizer); Stefan Chmiela (organizer); Alexandre Tkatchenko (organizer); Koji Tsuda (organizer),Organizers,,ml4mol2017.txt
+2,2018,session,Organizers,,,,ml4mol2018.txt
+2,2018,talk,Organizing committee,José Miguel Hernández-Lobato (organizer); Klaus-Robert Müller (organizer); Brooks Paige (organizer); Matt Kusner (organizer); Stefan Chmiela (organizer); Kristof Schütt (organizer),Organizers,,ml4mol2018.txt
+3,2020,session,Talks and panels,,,,ml4mol2020.txt
+3,2020,invited,Real-world application of ML in drug discovery,Nadine Schneider,Talks and panels,,ml4mol2020.txt
+3,2020,invited,The sampling problem in statistical mechanics and Boltzmann-Generating Flows,Frank Noe,Talks and panels,,ml4mol2020.txt
+3,2020,invited,Klaus Robert-Müller & Kristof Schütt: Machine Learning meets Quantum Chemistry,Klaus-Robert Müller; Kristof Schütt,Talks and panels,,ml4mol2020.txt
+3,2020,invited,Rocio Mercado - Applying Graph Neural Networks to Molecular Design,Rocío Mercado,Talks and panels,,ml4mol2020.txt
+3,2020,invited,Challenges and Opportunities for Machine Learning in Drug Discovery,Patrick Walters,Talks and panels,,ml4mol2020.txt
+3,2020,invited,In Silico Prediction and Identification of Metabolites with BioTransformer,Yannick Djoumbou Feunang,Talks and panels,,ml4mol2020.txt
+3,2020,invited,Evaluating Attribution of Molecules with Graph Neural Networks,Benjamin Sanchez-Lengeling,Talks and panels,,ml4mol2020.txt
+3,2020,invited,Talk,Jennifer Listgarten,Talks and panels,,ml4mol2020.txt
+3,2020,talk,"Evidential Deep Learning for Guided Molecular Property Prediction and Discovery - Ava Soleimany, Alexander Amini, Samuel Goldman, Daniela Rus, Sangeeta Bhatia and Connor Coley",Ava P Soleimany,Talks and panels,,ml4mol2020.txt
+3,2020,talk,Gaussian Process Molecular Property Prediction with FlowMO - Henry Moss and Ryan-Rhys Griffiths,Henry Moss,Talks and panels,,ml4mol2020.txt
+3,2020,talk,Explaining Deep Graph Networks with Molecular Counterfactuals - Davide Bacciu and,Danilo Numeroso,Talks and panels,,ml4mol2020.txt
+3,2020,talk,"Comparison of Atom Representations in Graph Neural Networks for Molecular Property Prediction - Agnieszka Pocha, Tomasz Danel and Lukasz Maziarka",Tomasz Danel,Talks and panels,,ml4mol2020.txt
+3,2020,talk,"Completion of partial reaction equations - Alain C. Vaucher, Philippe Schwaller and Teodoro Laino",Alain Vaucher,Talks and panels,,ml4mol2020.txt
+3,2020,talk,"Molecular representation learning with language models and domain-relevant auxiliary tasks - Benedek Fabian, Thomas Edlich, Héléna Gaspar, Marwin Segler, Joshua Meyers, Marco Fiscato and Mohamed Ahmed",Benedek Fabian,Talks and panels,,ml4mol2020.txt
+3,2020,talk,"Accelerate the screening of complex materials by learning to reduce random and systematic errors - Tian Xie, Yang Shao-Horn and Jeffrey Grossman",Tian Xie,Talks and panels,,ml4mol2020.txt
+3,2020,talk,Bayesian GNNs for Molecular Property Prediction - George Lamb and Brooks Paige,George Lamb,Talks and panels,,ml4mol2020.txt
+3,2020,talk,"Design of Experiments for Verifying Biomolecular Networks - Ruby Sedgwick, John Goertz, Ruth Misener, Molly Stevens and Mark van der Wilk",Ruby Sedgwick,Talks and panels,,ml4mol2020.txt
+3,2020,talk,"Multi-task learning for electronic structure to predict and explore molecular potential energy surfaces - Z. Qiao, F. Ding, M. Welborn, P.J. Bygrave, D.G.A. Smith, A. Anandkumar, F. R. Manby and TF. Miller III",Zhuoran Qiao,Talks and panels,,ml4mol2020.txt
+3,2020,talk,"Data augmentation strategies to improve reaction yield predictions and estimate uncertainty - Philippe Schwaller, Alain Vaucher, Teodoro Laino and Jean-Louis Reymond",Philippe Schwaller,Talks and panels,,ml4mol2020.txt
+3,2020,talk,"Message Passing Networks for Molecules with Tetrahedral Chirality - Lagnajit Pattanaik, Octavian Ganea, Ian Coley, Klavs Jensen, William Green and Connor Coley",Lagnajit Pattanaik,Talks and panels,,ml4mol2020.txt
+3,2020,talk,"Protein model quality assessment using rotation-equivariant, hierarchical neural networks - Stephan Eismann, Patricia Suriana, Bowen Jing, Raphael Townshend and Ron Dror",Stephan Eismann,Talks and panels,,ml4mol2020.txt
+3,2020,talk,"Crystal Structure Search with Random Relaxations Using Graph Networks - Gowoon Cheon, Lusann Yang, Kevin McCloskey, Evan Reed and Ekin Cubuk",Gowoon Cheon,Talks and panels,,ml4mol2020.txt
+3,2020,panel,Panel discussion,Alan Aspuru-Guzik; Jennifer Listgarten; Klaus-Robert Müller; Nadine Schneider,Talks and panels,,ml4mol2020.txt
+3,2020,session,Organizers,,,,ml4mol2020.txt
+3,2020,talk,Organizing committee,José Miguel Hernández-Lobato (organizer); Matt Kusner (organizer); Brooks Paige (organizer); Marwin Segler (organizer); Jennifer Wei (organizer),Organizers,,ml4mol2020.txt
+4,2026,session,Organizers,,,,ml4mol2026.txt
+4,2026,talk,Organizing committee,Nadine Schneider (organizer); Günter Klambauer (organizer); Ola Engkvist (organizer); Marwin Segler (organizer); Sohvi Luukkonen (organizer),Organizers,,ml4mol2026.txt

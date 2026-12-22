@@ -1,0 +1,69 @@
+edition,year,kind,title,people,session,track,programme
+1,2020,paper,Electric Vehicle Range Improvement by Utilizing Deep Learning to Optimize Occupant Thermal Comfort,Alok Warey; Shailendra Kaushik; Bahram Khalighi; Michael Cruse; Ganesh Venkatesan,,,ml4eng2020.txt
+1,2020,paper,Differentiable Implicit Layers,Andreas Look; Simona Doneva; Melih Kandemir; Rainer Gemulla; Jan Peters,,,ml4eng2020.txt
+1,2020,paper,On Training Effective Reinforcement Learning Agents for Real-time Power Grid Operation and Control,Ruisheng Diao; Di Shi; Bei Zhang; Siqi Wang; Haifeng Li; Chunlei Xu; Tu Lan; Desong Bian; Jiajun Duan; Zheng Wu,,,ml4eng2020.txt
+1,2020,paper,Learning Partially Known Stochastic Dynamics with Empirical PAC Bayes,Manuel Haußmann; Sebastian Gerwinn; Andreas Look; Barbara Rakitsch; Melih Kandemir,,,ml4eng2020.txt
+1,2020,paper,A General Framework Combining Generative Adversarial Networks and Mixture Density Networks for Inverse Modeling in Microstructural Materials Design,Zijiang Yang; Dipendra Jha; Arindam Paul; Wei-keng Liao; Alok Choudhary; Ankit Agrawal,,,ml4eng2020.txt
+1,2020,paper,Jacobian of Conditional Generative Models for Sensitivity Analysis of Photovoltaic Device Processes,Maryam Molamohammadi; Sahand Rezaei-Shoshtari; Nathaniel Quitoriano,,,ml4eng2020.txt
+1,2020,paper,Exact Preimages of Neural Network Aircraft Collision Avoidance Systems,Kyle Matoba; François Fleuret,,,ml4eng2020.txt
+1,2020,paper,Simultaneous Process Design and Control Optimization using Reinforcement Learning,Steven Sachio; Antonio del Rio Chanona; Panagiotis Petsagkourakis,,,ml4eng2020.txt
+1,2020,paper,A Sequential Modelling Approach for Indoor Temperature Prediction and Heating Control in Smart Buildings,Yongchao Huang; Hugh Miles; Pengfei Zhang,,,ml4eng2020.txt
+1,2020,paper,Scalable Combinatorial Bayesian Optimization with Tractable Statistical models,Aryan Deshwal; Syrine Belakaria; Janardhan Rao Doppa,,,ml4eng2020.txt
+1,2020,paper,Probabilistic Adjoint Sensitivity Analysis for Fast Calibration of Partial Differential Equation Models,Jonathan Cockayne; Andrew Duncan,,,ml4eng2020.txt
+1,2020,paper,TPINN: An improved architecture for distributed physics informed neural networks,Sreehari Manikkan; Balaji Srinivasan,,,ml4eng2020.txt
+1,2020,paper,Combinatorial 3D Shape Generation via Sequential Assembly,Jungtaek Kim; Hyunsoo Chung; Jinhwi Lee; Minsu Cho; Jaesik Park,,,ml4eng2020.txt
+1,2020,paper,Multi-Loss Sub-Ensembles for Accurate Classification with Uncertainty Estimation,Omer Achrack; Raizy Kellerman; Ouriel Barzilay,,,ml4eng2020.txt
+1,2020,paper,Continuous calibration of a digital twin; a particle filter approach,Rebecca Ward; Ruchi Choudhary; Alastair Gregory,,,ml4eng2020.txt
+1,2020,paper,Learning Mesh-Based Simulation with Graph Networks,Tobias Pfaff; Meire Fortunato; Alvaro Sanchez Gonzalez; Peter Battaglia,,,ml4eng2020.txt
+1,2020,paper,An Industrial Application of Deep Reinforcement Learning for Chemical Production Scheduling,Christian Hubbs; Adam Kelloway; John Wassick; Nikolaos Sahinidis; Ignacio Grossmann,,,ml4eng2020.txt
+1,2020,paper,Surrogates for Stiff Nonlinear Systems using Continuous Time Echo State Networks,Ranjan Anantharaman; Christopher Rackauckas; Viral Shah,,,ml4eng2020.txt
+1,2020,paper,Analog Circuit Design with Dyna-Style Reinforcement Learning,Wook Lee; Frans Oliehoek,,,ml4eng2020.txt
+1,2020,paper,Multilevel Delayed Acceptance MCMC with an Adaptive Error Model in PyMC3,Mikkel Lykkegaard; Greg Mingas; Robert Scheichl; Colin Fox; Tim Dodwell,,,ml4eng2020.txt
+1,2020,paper,Parameterized Reinforcement Learning for Optical System Optimization,Heribert Wankerl; Maike Stern; Ali Mahdavi; Christoph Eichler; Elmar Lang,,,ml4eng2020.txt
+1,2020,paper,Signal Enhancement for Magnetic Navigation Challenge Problem,Albert Gnadt; Joseph Belarge; Aaron Canciani; Lauren Conger; Joseph Curro; Alan Edelman; Peter Morales; Michael O'Keeffe; Jonathan Taylor; Christopher Rackauckas,,,ml4eng2020.txt
+1,2020,paper,Bayesian polynomial chaos,Pranay Seshadri; Andrew Duncan; Ashley Scillitoe,,,ml4eng2020.txt
+1,2020,paper,Battery Model Calibration with Deep Reinforcement Learning,Ajaykumar Unagar; Yuan Tian; Olga Fink; Manuel Arias Chao,,,ml4eng2020.txt
+1,2020,paper,Uncertainty-aware Remaining Useful Life predictors,Luca Biggio; Manuel Arias Chao; Olga Fink,,,ml4eng2020.txt
+1,2020,paper,Modular mobile robot design selection with deep reinforcement learning,Julian Whitman; Matthew Travers; Howie Choset,,,ml4eng2020.txt
+1,2020,paper,Rethink AI-based Power Grid Control: Diving Into Algorithm Design,Xiren Zhou; Siqi Wang; Ruisheng Diao; Desong Bian; Jiajun Duan; Di Shi,,,ml4eng2020.txt
+1,2020,paper,Placement in Integrated Circuits using Cyclic Reinforcement Learning and Simulated Annealing,Dhruv Vashisht; Harshik Rampal; Haiguang Liao; Yang Lu; Devika Shanbhag; Elias Fallon; Levent Burak Kara,,,ml4eng2020.txt
+1,2020,paper,Data-driven inverse design optimization of magnetically programmed soft structures,Alp Karacakol; Yunus Alapan; Metin Sitti,,,ml4eng2020.txt
+1,2020,paper,End-to-End Differentiability and Tensor Processing Unit Computing to Accelerate Materials’ Inverse Design,HAN LIU; Yuhan Liu; Zhangji Zhao; Samuel Schoenholz; Ekin Dogus Cubuk; Mathieu Bauchy,,,ml4eng2020.txt
+1,2020,paper,Flaw Detection in Metal Additive Manufacturing Using Deep Learned Acoustic Features,Wentai Zhang; Levent Burak Kara,,,ml4eng2020.txt
+1,2020,paper,Collaborative Multidisciplinary Design Optimization with Neural Networks,Jean de Becdelievre; Ilan Kroo,,,ml4eng2020.txt
+1,2020,paper,Predicting Nanorobot Shapes via Generative Models,Emma Benjaminson; Rebecca Taylor; Matthew Travers,,,ml4eng2020.txt
+1,2020,paper,Efficient nonlinear manifold reduced order model,Youngkyu Kim; Youngsoo Choi; David Widemann; Tarek Zohdi,,,ml4eng2020.txt
+1,2020,paper,Constraint active search for experimental design,Gustavo Malkomes; Harvey Cheng; Michael McCourt,,,ml4eng2020.txt
+1,2020,paper,Heat risk assessment using surrogate model for meso-scale surface temperature,Byeongseong Choi; Matteo Pozzi; Mario Berges,,,ml4eng2020.txt
+1,2020,paper,Machine Learning-based Anomaly Detection with Magnetic Data,Peetak Mitra; Denis Akhiyarov; Mauricio Araya-Polo; Daniel Byrd,,,ml4eng2020.txt
+1,2020,paper,ManufacturingNet: A machine learning tool for engineers,Rishikesh Magar; Lalit Ghule; Ruchit Doshi; Sharan Seshadri; Aman Khalid; Amir Barati Farimani,,,ml4eng2020.txt
+1,2020,paper,An adversarially robust approach to security-constrained optimal power flow,Neeraj Vijay Bedmutha; Priya Donti; J. Zico Kolter,,,ml4eng2020.txt
+1,2020,paper,Real-time Prediction of Soft Tissue Deformations Using Data-driven Nonlinear Presurgical Simulations,Haolin Liu; Ye Han; Daniel Emerson; Houriyeh Majditehran; Yoed Rabin; Levent Burak Kara,,,ml4eng2020.txt
+1,2020,paper,Accelerating Inverse Design of Nanostructures Using Manifold Learning,Mohammadreza Zandehshahvar; Yashar Kiarashinejad; Muliang Zhu; Hossein Maleki; Omid Hemmatyar; Sajjad Abdollahramezani; Reza Pourabolghasem; Ali Adibi,,,ml4eng2020.txt
+1,2020,paper,Frequency-compensated PINNs for Fluid-dynamic Design Problems,Tongtao Zhang; Biswadip Dey; Pratik Kakkar; Arindam Dasgupta; Amit Chakraborty,,,ml4eng2020.txt
+1,2020,paper,Efficient Nanopore Optimization by CNN-accelerated Deep Reinforcement Learning,Yuyang Wang; Zhonglin Cao; Amir Barati Farimani,,,ml4eng2020.txt
+1,2020,paper,Building LEGO using Deep Generative Models of Graphs,Rylee Thompson; Graham Taylor; Terrance DeVries; Elahe Ghalebi,,,ml4eng2020.txt
+1,2020,paper,Information-Theoretic Multi-Objective Bayesian Optimization with Continuous Approximations,Syrine Belakaria; Aryan Deshwal; Janardhan Rao Doppa,,,ml4eng2020.txt
+1,2020,paper,Multi-stage Transmission Line Flow Control Using Centralized and Decentralized Reinforcement Learning Agents,Xiumin Shang; Jingping Yang; Bingquan Zhu; Lin Ye; Jing Zhang; Jianping Xu; Qin Lyu; Ruisheng Diao,,,ml4eng2020.txt
+1,2020,paper,Decoding the genome of cement by Gaussian Process Regression,Yu Song; Yongzhe Wang; Kaixin Wang; Mathieu Bauchy,,,ml4eng2020.txt
+1,2020,paper,Context-Aware Urban Energy Efficiency Optimization Using Hybrid Physical Models,Benjamin Choi; Alex Nutkiewicz; Rishee Jain,,,ml4eng2020.txt
+1,2020,paper,A Nonlocal-Gradient Descent Method for Inverse Design in Nanophotonics,Sirui Bi; Jiaxin Zhang; Guannan Zhang,,,ml4eng2020.txt
+1,2020,paper,Autonomous Control of a Particle Accelerator using Deep Reinforcement Learning,Xiaoying Pang; Sunil Thulasidasan; Larry Rybarcyk,,,ml4eng2020.txt
+1,2020,paper,Scalable Multitask Latent Force Models with Applications to Predicting Lithium-ion Concentration,Daniel Tait; Ferran Brosa Planella; Widanalage Dhammika Widanage; Theodoros Damoulas,,,ml4eng2020.txt
+1,2020,paper,On the Effectiveness of Bayesian AutoML methods for Physics Emulators,Peetak Mitra; Niccolo Dal Santo; Majid Haghshenas; Shounak Mitra; Conor Daly; David Schmidt,,,ml4eng2020.txt
+1,2020,paper,Robotic gripper design with Evolutionary Strategies and Graph Element Networks,Ferran Alet; Maria Bauza; Adarsh K Jeewajee; Max Thomsen; Alberto Rodriguez; Leslie Kaelbling; Tomás Lozano-Pérez,,,ml4eng2020.txt
+1,2020,paper,Learning to Identify Drilling Defects in TurbineBlades with Single Stage Detectors,Andrea Panizza; Szymon Tomasz Stefanek; Stefano Melacci; Giacomo Veneri; Marco Gori,,,ml4eng2020.txt
+1,2020,paper,Scalable Deep-Learning-Accelerated Topology Optimization for Additively Manufactured Materials,Sirui Bi; Jiaxin Zhang; Guannan Zhang,,,ml4eng2020.txt
+1,2020,session,Talks and panels,,,,ml4eng2020.txt
+1,2020,talk,Lead the Way! Deep Learning via Differentiable Simulations,Nils Thuerey,Talks and panels,,ml4eng2020.txt
+1,2020,talk,Self-supervised generation of 3D shapes and scenes,Angela Dai,Talks and panels,,ml4eng2020.txt
+1,2020,talk,"Robots, Liquids & Inference",Tatiana Lopez-Guevara,Talks and panels,,ml4eng2020.txt
+1,2020,talk,"Structured models of physics, objects, and scenes",Peter Battaglia,Talks and panels,,ml4eng2020.txt
+1,2020,talk,Karen E Willcox - Operator Inference: Bridging model reduction and scientific machine learning,Karen Willcox,Talks and panels,,ml4eng2020.txt
+1,2020,talk,Grace X Gu - Artificial intelligence for materials design and additive manufacturing,Grace Gu,Talks and panels,,ml4eng2020.txt
+1,2020,talk,A Learning-boosted Quasi-Newton Method for AC Optimal Power Flow,Kyri Baker,Talks and panels,,ml4eng2020.txt
+1,2020,talk,Prediction of high frequency resistance in polymer electrolyte membrane fuel cells using Long Short Term Memory based model,Tong Lin,Talks and panels,,ml4eng2020.txt
+1,2020,talk,A data centric approach to generative modelling of rough surfaces: An application to 3D-printed Stainless Steel,Liam Fleming,Talks and panels,,ml4eng2020.txt
+1,2020,talk,Model Order Reduction using a Deep Orthogonal Decomposition,Daniel Tait,Talks and panels,,ml4eng2020.txt
+1,2020,session,Organizers,,,,ml4eng2020.txt
+1,2020,talk,Organizing committee,Alex Beatson (organizer); Priya Donti (organizer); Amira Abdel-Rahman (organizer); Stephan Hoyer (organizer); Rose Yu (organizer); J. Zico Kolter (organizer); Ryan Adams (organizer),Organizers,,ml4eng2020.txt

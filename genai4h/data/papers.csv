@@ -1,0 +1,167 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,Demographic Bias of Expert-Level Vision-Language Foundation Models in Medical Imaging,Yuzhe Yang; Yujia Liu; Xin Liu; Avanti Gulhane; Domenico Mastrodicasa; Wei Wu; Edward Wang; Dushyant Sahani; Shwetak Patel,,,genai4h2024.txt
+1,2024,paper,PATIENT-Ψ: Using Large Language Models to Simulate Patients for Training Mental Health Professionals,Ruiyi Wang; Stephanie Milani; Jamie Chiu; Jiayin Zhi; Shaun Eack; Travis Labrum; Samuel Murphy; Nev Jones; Kate Hardy; Hong Shen; Fei Fang; Zhiyu Chen,,,genai4h2024.txt
+1,2024,paper,Hippocrates: An Open-Source Framework for Advancing Large Language Models in Healthcare,Emre Can Acikgoz; Osman Batur İnce; Rayene Bech; Arda Boz; Ilker Kesen; Aykut Erdem; Erkut Erdem,,,genai4h2024.txt
+1,2024,paper,Position: Participatory Assessment of Large Language Model Applications in an Academic Medical Center,Giorgia Carra; Bogdan Kulynych; François Bastardot; Daniel Kaufmann; Noémie Boillat-Blanco; Jean Raisaro,,,genai4h2024.txt
+1,2024,paper,Contextual evaluation of Large Language Models for Classifying Tropical and Infectious Diseases,Mercy Asiedu; Nenad Tomasev; Chintan Ghate; Tiya Tiyasirichokchai; Awa Dieng; Oluwatosin Akande; Geoffrey Siwo; Steve Adudans; Sylvanus Aitkins; Odianosen Ehiakhamen; Eric Ndombi; Katherine Heller,,,genai4h2024.txt
+1,2024,paper,A Scalable Artificial Intelligence Framework for Rapid EGFR Mutation Screening in Lung Cancer,Neeraj Kumar; Swaraj Nanda; Siddharth Shriram Singi; Gabriele Campanella; Thomas Fuchs; Chad Vanderbilt,,,genai4h2024.txt
+1,2024,paper,Position: Open and Closed Large Language Models in Healthcare,Jiawei Xu; Ying Ding; Yi Bu,,,genai4h2024.txt
+1,2024,paper,Position Paper On Diagnostic Uncertainty Estimation from Large Language Models: Next-Word Probability Is Not Pre-test Probability,Yanjun Gao; Skatje Myers; Shan Chen; Dmitriy Dligach; Timothy Miller; Danielle Bitterman; Guanhua Chen; Anoop Mayampurath; Matthew Churpek; Majid Afshar,,,genai4h2024.txt
+1,2024,paper,ProtDiff: Function-Conditioned Masked Diffusion Models for Robust Directed Protein Generation,Vishrut Thoutam; Dina Ellsworth,,,genai4h2024.txt
+1,2024,paper,Private Text Generation by Seeding Large Language Model Prompts,Supriya Nagesh; Justin Chen; Nina Mishra; Tal Wagner,,,genai4h2024.txt
+1,2024,paper,Enhancing Medical VQA with Multimodal Determination Rationales,Xiaotang Gai; Chenyi Zhou; Jiaxiang Liu; YANG FENG; Jian Wu; Zuozhu Liu,,,genai4h2024.txt
+1,2024,paper,Interactive Visualization of Semantic Relationships in a Biomedical Project's Talent Knowledge Graph,Jiawei Xu; Zhandos Sembay; Swathi Thaker; Pamela Payne-Foster; Jake Chen; Ying Ding,,,genai4h2024.txt
+1,2024,paper,SynEHRgy: Synthesizing Mixed-Type Structured Electronic Health Records using Decoder-Only Transformers,Hojjat Karami; David Atienza; Anisoara Paraschiv-Ionescu,,,genai4h2024.txt
+1,2024,paper,Conditioning 3D Diffusion Models with 2D Images: Towards Standardized OCT Volumes through En Face-Informed Super-Resolution,Coen de Vente; Mohammad Islam; Philippe Valmaggia; Carel Hoyng; Adnan Tufail; Clarisa Sanchez,,,genai4h2024.txt
+1,2024,paper,TRIAGE: Ethical Benchmarking of AI Models Through Mass Casualty Simulations,Nathalie Kirch; Konstantin Hebenstreit; Matthias Samwald,,,genai4h2024.txt
+1,2024,paper,Medical question-generation for pre-consultation with LLM in-context learning,Caleb Winston; Cleah Winston; Claris Winston; Chloe Winston,,,genai4h2024.txt
+1,2024,paper,Demo Track: Directing Generalist Vision-Language Models to Interpret Medical Images Across Populations,Luke Sagers; Aashna Shah; Sonnet Xu; Roxana Daneshjou; Arjun Manrai,,,genai4h2024.txt
+1,2024,paper,Position: Transparent Reporting for Healthcare GenAI,Arinbjörn Kolbeinsson; Benedikt Kolbeinsson,,,genai4h2024.txt
+1,2024,paper,Memorize and Rank: Elevating Large Language Models for Clinical Diagnosis Prediction,Mingyu Derek Ma; Mandy Wang; Yijia Xiao; Anthony Cuturrufo; Vijay Nori; Eran Halperin; Wei Wang,,,genai4h2024.txt
+1,2024,paper,Explainable AI for computational pathology identifies model limitations and tissue biomarkers,Jakub Roman Kaczmarzyk; Joel Saltz; Peter Koo,,,genai4h2024.txt
+1,2024,paper,Worse than Random? An Embarrassingly Simple Probing Evaluation of Large Multimodal Models in Medical VQA,Qianqi Yan; Xuehai He; Xiang Yue; Xin Eric Wang,,,genai4h2024.txt
+1,2024,paper,ClinicalBench: Can LLMs Beat Traditional ML Models in Clinical Prediction?,Canyu Chen; Jian Yu; Shan Chen; Che Liu; Zhongwei Wan; Danielle Bitterman; Fei Wang; Kai Shu,,,genai4h2024.txt
+1,2024,paper,TrialSynth: Generation of Synthetic Sequential Clinical Trial Data,Chufan Gao; Mandis Beigi; Afrah Shafquat; Jacob Aptekar; Jimeng Sun,,,genai4h2024.txt
+1,2024,paper,Fact-Aware Multimodal Retrieval Augmentation for Accurate Medical Radiology Report Generation,Liwen Sun; James Zhao; Wenjing Han; Chenyan Xiong,,,genai4h2024.txt
+1,2024,paper,Evaluating Explanations Through LLMs: Beyond Traditional User Studies,Francesco Bombassei De Bona; Gabriele Dominici; Tim Miller; Marc Langheinrich; Martin Gjoreski,,,genai4h2024.txt
+1,2024,paper,Prioritization Strategies for LLM-Designed Restless Bandit Rewards in Public Health,Shresth Verma; Niclas Boehmer; Lingkai Kong; Milind Tambe,,,genai4h2024.txt
+1,2024,paper,Position: Addressing Ethical Challenges and Safety Risks in GenAI-Powered Brain-Computer Interfaces,Konstantinos Barmpas; Georgios Zoumpourlis; Yannis Panagakis; Dimitrios Adamos; N Laskaris; Stefanos Zafeiriou,,,genai4h2024.txt
+1,2024,paper,Time-Aware GAN for Uptake Time Correction and Standard Uptake Value Harmonization in Dynamic PET Imaging,Xueqi Guo; Vijay Shah; David Pigg; Guenther J. G. Platsch; Xiongchao Chen; Huidong Xie; Weijie Gan; Nicha Dvornek; Chi Liu; Gerardo Hermosillo; Lauren Partin; Bruce Spottiswoode,,,genai4h2024.txt
+1,2024,paper,Leveraging Large Language Models for Zero-Shot Detection and Mitigation of Data Poisoning in Wearable AI Systems,Malithi Mithsara Wanniarachchi Kankanamge; Abdur Shahid; Ning Yang,,,genai4h2024.txt
+1,2024,paper,An Exploration of LLM-Guided Conversation in Reminiscence Therapy,Jinhao Duan; Xinyu Zhao; Zhuoxuan Zhang; Eunhye Ko; Lily Boddy; Chenan Wang; Tianhao Li; Alexander Rasgon; Junyuan Hong; Min Kyung Lee; Chenxi Yuan; Qi Long; Ying Ding; Tianlong Chen; Kaidi Xu,,,genai4h2024.txt
+1,2024,paper,Harnessing Generative AI for Comprehensive Evaluation of Medical Imaging AI,Yisak Kim; Seunghyun Jang; Soyeon Kim; Kyungmin Jeon; Chang Min Park,,,genai4h2024.txt
+1,2024,paper,MED-OMIT: Extrinsically-Focused Evaluation Metric for Omissions in Medical Summarization,Elliot Schumacher; Daniel Rosenthal; Dhruv Naik; Varun Nair; Luladay Price; Geoffrey Tso; Anitha Kannan,,,genai4h2024.txt
+1,2024,paper,Can Generic LLMs Help Analyze Child-Adult Interactions Involving Children with Autism in Clinical Observation?,Tiantian Feng; Anfeng Xu; Rimita Lahiri; Sudarsana Kadiri; Helen Tager-Flusberg; So Kim; Somer Bishop; Catherine Lord; Shrikanth Narayanan,,,genai4h2024.txt
+1,2024,paper,Matchmaker: Self-Improving Large Language Model Programs for Schema Matching,Nabeel Seedat; Mihaela van der Schaar,,,genai4h2024.txt
+1,2024,session,Talks and panels,,,,genai4h2024.txt
+1,2024,invited,Talk,Daguang Xu,Talks and panels,,genai4h2024.txt
+1,2024,invited,Talk,Tanveer Syeda-Mahmood,Talks and panels,,genai4h2024.txt
+1,2024,invited,Talk,James Zou,Talks and panels,,genai4h2024.txt
+1,2024,invited,Talk,David Sontag,Talks and panels,,genai4h2024.txt
+1,2024,invited,Talk,Zachary Lipton; Ying Ding,Talks and panels,,genai4h2024.txt
+1,2024,invited,Talk,Sarita Joshi; Ayo Adedeji,Talks and panels,,genai4h2024.txt
+1,2024,invited,Morse & ARCLab (Winner from NeurIPS 2024 LLM Privacy Challenge),Wenlong Meng,Talks and panels,,genai4h2024.txt
+1,2024,invited,Talk,Bo Li,Talks and panels,,genai4h2024.txt
+1,2024,invited,Talk,Yuyin Zhou,Talks and panels,,genai4h2024.txt
+1,2024,invited,Talk,Sanmi Koyejo,Talks and panels,,genai4h2024.txt
+1,2024,invited,Talk,Connor T. Jerzak,Talks and panels,,genai4h2024.txt
+1,2024,invited,Snehalkumar 'Neil' Gaikwad,Snehalkumar Gaikwad,Talks and panels,,genai4h2024.txt
+1,2024,invited,Talk,Su-In Lee,Talks and panels,,genai4h2024.txt
+1,2024,talk,Position: Generative AI policy and governance considerations for health security in Southeast Asia,Thomas F Burns,Talks and panels,,genai4h2024.txt
+1,2024,talk,Position: Classifying GenAI under the European Union’s Medical Device Regulation,Arinbjörn Kolbeinsson,Talks and panels,,genai4h2024.txt
+1,2024,panel,Panel discussion,Jason Fries; Daguang Xu; Tanveer Syeda-Mahmood; James Zou; David Sontag; Zachary Lipton; Sarita Joshi; Ayo Adedeji,Talks and panels,,genai4h2024.txt
+1,2024,panel,Panel discussion,Ying Ding; Bo Li; Yuyin Zhou; Sanmi Koyejo; Connor T. Jerzak; Snehalkumar Gaikwad,Talks and panels,,genai4h2024.txt
+1,2024,session,Organizers,,,,genai4h2024.txt
+1,2024,talk,Organizing committee,Junyuan Hong (organizer); Pranav Rajpurkar (organizer); Jason Fries (organizer); Marina Sirota (organizer); Ying Ding (organizer),Organizers,,genai4h2024.txt
+2,2025,paper,Uncovering Intervention Opportunities for Suicide Prevention with Language Model Assistants,Jaspreet Ranjit; Hyundong Cho; Claire Smerdon; Yoonsoo Nam; Myles Phung; Jonathan May; John Blosnich; Swabha Swayamdipta,,,genai4h2025.txt
+2,2025,paper,Generative AI helps Radiotherapy Planning with User Preference,Riqiang Gao; Simon Arberet; Martin Kraus; Han Liu; Wilko Verbakel; Dorin Comaniciu; Florin Ghesu; Ali Kamen,,,genai4h2025.txt
+2,2025,paper,FairGRPO: Towards Fair Reasoning Foundation Models for Clinical Diagnosis,Shiqi Dai; David Dai; Jiaee Cheong; Paul Liang,,,genai4h2025.txt
+2,2025,paper,MedVAL: Toward Expert-Level Medical Text Validation with Language Models,Asad Aali; Vasiliki Bikia; Maya Varma; Nicole Chiou; Sophie Ostmeier; Arnav Singhvi; Magdalini Paschali; Ashwin Kumar; Andrew Johnston; Karimar Amador-Martinez; Eduardo Guerrero; Paola Rivera; Sergios Gatidis; Christian Bluethgen; Eduardo Reis; Eddy van Rilland; Poonam Hosamani; Kevin Keet; Minjoung Go; Evelyn Ling; David Larson; Curtis Langlotz; Roxana Daneshjou; Jason Hom; Sanmi Koyejo; Emily Alsentzer; Akshay Chaudhari,,,genai4h2025.txt
+2,2025,paper,H-DDx: A Hierarchical Evaluation Framework for Differential Diagnosis,Seungseop Lim; GiBaeg Kim; Hyunkyung Lee; Wooseok Han; Jean Seo; Jaehyo Yoo; Eunho Yang,,,genai4h2025.txt
+2,2025,paper,High-Fidelity Synthetic ECG Generation via Mel-Spectrogram Informed Diffusion Training,Zhuoyi Huang; Nutan Sahoo; anamika kumari; Girish Kumar; Kexuan Cai; Shixing Cao; Yue Kang; Tian Xia; Somya Sharma; Nicholas Hausman; Aidan Jay; Eric Rosenthal; Soundararajan Srinivasan; Sadid A. Hasan; Alex Fedorov; Sulaiman Vesal,,,genai4h2025.txt
+2,2025,paper,Unanchoring the Mind: AI-Guided Counterfactual Reasoning for Rare Disease Diagnosis,Yuting Yan; Yinghao Fu; Wendi Ren; Shuang Li,,,genai4h2025.txt
+2,2025,paper,Pandemic-Potential Viruses are a Blind Spot for Frontier Open-Source LLMs,Laura Luebbert; Yasha Ektefaie; Arya Rao; Colby Wilkason; Dolo Nosamiefan; Ben Fry; Christian Happi; Al Ozonoff; Pardis Sabeti,,,genai4h2025.txt
+2,2025,paper,Position: Restricted Release of Advanced Biological Models Safeguards Biosecurity,Jonathan Feldman; Tal Feldman,,,genai4h2025.txt
+2,2025,paper,PharmaData-Agent: A Specialized Agent for Pharmaceutical Data Analysis,Zihan Guan; Hanyin Wang; Zhongliang Zhou; Qiaohui Zhou; Peining Tao; Junshui Ma,,,genai4h2025.txt
+2,2025,paper,Modeling PTSD Trajectories with Conditional SVAEs and Syntetic Data Generation: Data-Efficient Prediction and Outcome-Specific Explainability,Mateus de Freitas; Ying Ding; Alexander Rasgon; Shuangyu Li; Zhan Chen; Yunyu Xiao,,,genai4h2025.txt
+2,2025,paper,An Interactive Framework for Generating Clinical Data with Human Feedback,Yu Yang; Jiafeng Song; Zhishuai Liu; Henry Foote; Rishikesan Kamaleswaran; Pan Xu,,,genai4h2025.txt
+2,2025,paper,Position: Adjacent Technologies Are the Key Enablers of Scalable and Safe Clinical MLLM Deployment,Azmine Toushik Wasi; Iqramul Hoque,,,genai4h2025.txt
+2,2025,paper,Zero-Shot Large Language Model Agents for Fully Automated Radiotherapy Treatment Planning,Dongrong Yang; Xin Wu; Yibo Xie; Xinyi Li; Qiuwen Wu; jackie wu; Yang Sheng,,,genai4h2025.txt
+2,2025,paper,Towards Synthesizing Normative Data for Cognitive Assessments Using Generative Multimodal Large Language Models,Victoria Yan; Honor Chotkowski; fengran wang; Xinhui Li; Carl Yang; Jiaying Lu; Runze Yan; Xiao Hu; Alex Fedorov,,,genai4h2025.txt
+2,2025,paper,Examining the Vulnerability of Multi-Agent Medical Systems to Human Interventions for Clinical Reasoning,Benjamin Liu; Dillon Mehta; Rishi Malhotra; Adam Zobian; Yong Tan; Samir Chopra; Daniella Rand; Natalie Pang; Abhiram Gudimella; Raghav Thallapragada; Derek Jiu; Prisha Shah; Kevin Zhu,,,genai4h2025.txt
+2,2025,paper,Guide-RAG: Evidence-Driven Corpus Curation for Retrieval-Augmented Generation in Long COVID,Philip DiGiacomo; Haoyang Wang; Jinrui Fang; Yan Leng; William Brode; Ying Ding,,,genai4h2025.txt
+2,2025,paper,ConditionGen: Controllable EEG Synthesis via Artifact-Conditioned Diffusion,Hritik Arasu; Faisal Jahangiri,,,genai4h2025.txt
+2,2025,paper,H2AI: A Framework for Experiential Learning and De-Risking Generative AI in Healthcare,Rohan Rani; Jacqueline Sandling; Francis Arellano; Nika Shroff; Yumin Gao,,,genai4h2025.txt
+2,2025,paper,Improvisational Reasoning with Vision-Language Models for Grounded Procedural Planning,Masudur Rahman; Yupeng Zhuo; Juan Wachs,,,genai4h2025.txt
+2,2025,paper,Beyond Distillation: Pushing the Limits of Medical LLM Reasoning with Minimalist Rule-Based RL,Che Liu; Haozhe Wang; Jiazhen Pan; Zhongwei Wan; Yong Dai; Fangzhen Lin; Wenjia Bai; Daniel Rueckert; Rossella Arcucci,,,genai4h2025.txt
+2,2025,paper,MedBrowseComp: Benchmarking Medical Deep Research and Computer Use,Shan Chen; Pedro Moreira; Yuxin Xiao; Samuel Schmidgall; Jeremy Warner; Hugo Aerts; Tom Hartvigsen; Jack Gallifant; Danielle Bitterman,,,genai4h2025.txt
+2,2025,paper,ChatThero: An LLM-Supported Chatbot for Behavior Change and Therapeutic Support in Addiction Recovery,Junda Wang; Zonghai Yao; Lingxi Li; Junhui Qian; Zhichao Yang; Hong Yu,,,genai4h2025.txt
+2,2025,paper,Towards Application Aligned Synthetic Surgical Image Synthesis,Danush Kumar Venkatesh; Stefanie Speidel,,,genai4h2025.txt
+2,2025,paper,MedAgentGym: Training LLM Agents for Code-Based Medical Reasoning at Scale,Ran Xu; Yuchen Zhuang; Yishan Zhong; Yue Yu; Robert Tang; Hang Wu; May Dongmei Wang; Peifeng Ruan; Donghan Yang; Tao Wang; Guanghua Xiao; Carl Yang; Yang Xie; Wenqi Shi,,,genai4h2025.txt
+2,2025,paper,Orchestrating Large Language Model Agents and Resources for Medical Deep Research,Yuan Li; Claire Liu; Matthew Pan; Hengjin Zhu; Xijing Wang; Yingtao Luo,,,genai4h2025.txt
+2,2025,paper,SecureRAG: End-to-End Secure Retrieval-Augmented Generation,Amina Bassit; Vishnu Boddeti,,,genai4h2025.txt
+2,2025,paper,Sanitizing Medical Documents with Differential Privacy using Large Language Models,RUSHIL THAREJA; Gautam Gupta; Preslav Nakov; Praneeth Vepakomma; Nils Lukas,,,genai4h2025.txt
+2,2025,paper,Streamlining Health Insurance Claims Verifications with AI-Blockchain Integration through AI+ROAX (Rod of Asclepius eXchange),Anthony Li; Kenneth Goh; Ansel Lim,,,genai4h2025.txt
+2,2025,paper,Leaps Beyond the Seen: Reinforced Reasoning Augmented Generation for Clinical Notes,Lo Pang-Yun Ting; Chengshuai Zhao; Yu-Hua Zeng; Yuan Lim; Kun-Ta Chuang; huan liu,,,genai4h2025.txt
+2,2025,paper,The Biased Oracle: Assessing LLMs’ Understandability and Empathy in Medical Diagnoses,Jianzhou Yao; Shunchang Liu; Guillaume Drui; Rikard Pettersson; Alessandro Blasimme; Sara Kijewski,,,genai4h2025.txt
+2,2025,paper,"Can You Spot the Virtual Patient (VP)? Expert Evaluation, Turing Test, Linguistic Analysis, and Semantic Similarity Analysis",Reyhaneh Hosseinpourkhoshkbari; Wei-chen Huang; Suvel Muttreja; Richard M Golden,,,genai4h2025.txt
+2,2025,paper,Physician Perceptions of Large Language Models in Clinical Practice: A Mixed-Methods Survey Study,Francis Arellano; Rohan Rani; Yumin Gao; Jacqueline Sandling; Emily Chen; Athena Nguyen; Deeya Garg; Zahra Ahmad; Nika Shroff; Katherine Barnes; Joshua Biro; Kristen Miller,,,genai4h2025.txt
+2,2025,paper,Mending synthetic data with MAPS: Model Agnostic Post-hoc Synthetic Data Refinement Framework,Yan Li; Jennifer Bartell; Anders Krogh,,,genai4h2025.txt
+2,2025,paper,QRad: Enhancing Radiology Report Generation by Captioning-to-VQA Reframing,Ying Jin; Noel Codella; Yanbo Xu; Yu Gu; Mu Wei; Haoquan Fang; Thomas Lin; Paul Vozila; Jenq-Neng Hwang,,,genai4h2025.txt
+2,2025,paper,Ordinal Label-Distribution Learning with Constrained Asymmetric Priors for Imbalanced Retinal Grading,Nagur Shareef Shaik; Teja Cherukuri; Adnan Masood; Ehsan Adeli; Dong Ye,,,genai4h2025.txt
+2,2025,paper,FedMentor: Domain-Aware Differential Privacy for Heterogeneous Federated LLMs in Mental Health,Nobin Sarwar; Shubhashis Roy Dipta,,,genai4h2025.txt
+2,2025,paper,Count-Based Approaches Remain Strong: A Benchmark Against Transformer and LLM Pipelines on Structured EHR,Jifan Gao; Brian Wolpin; Simona Cristea,,,genai4h2025.txt
+2,2025,paper,EuroRadQA: A Benchmark for Multimodal Differential Diagnosis in Radiology,Zonghai Yao; Benlu Wang; Junda Wang; Iris Xia; Yifan Zhang; Zhipeng Tang; Shuo Han; Feiyun; Zhichao Yang; Hong Yu,,,genai4h2025.txt
+2,2025,paper,Explaining Temporal Effects in Sepsis Prediction,Chaehyeon Kim; Eric Wong,,,genai4h2025.txt
+2,2025,paper,Mind the Gap: Aligning Knowledge Bases with User Needs to Enhance Mental Health Retrieval,Amanda Chan; James Liu; Kai He; Onno Kampman,,,genai4h2025.txt
+2,2025,paper,K-Stain: Keypoint-Driven Correspondence for H\&E-to-IHC Virtual Staining,Sicheng Yang; Zhaohu Xing; Haipeng Zhou; Lei Zhu,,,genai4h2025.txt
+2,2025,paper,PRISM: Physician Rules Integrated with Small large language Models for probable diagnoses associated with Abdominal Pain,Gautam Ahuja; Rintu Kutum,,,genai4h2025.txt
+2,2025,paper,PeerCoPilot: A Language Model-Powered Assistant for Behavioral Health Organizations,Gao Mo; Naveen Raman; Megan Chai; Cindy Peng; Shannon Pagdon; Nev Jones; Hong Shen; Fei Fang,,,genai4h2025.txt
+2,2025,paper,Stabilizing Reasoning in Medical LLMs with Continued Pretraining and Reasoning Preference Optimization,Wataru Kawakami; Keita Suzuki; Junichiro Iwasawa,,,genai4h2025.txt
+2,2025,paper,Bridging Graph and State-Space Modeling for Intensive Care Unit Length of Stay Prediction,Shuqi Zi; Haitz Sáez de Ocáriz Borde; Emma Rocheteau; Pietro Lió,,,genai4h2025.txt
+2,2025,paper,Customizing Open-Source LLMs for Quantitative Medication Attribute Extraction across Heterogeneous EHR Systems,Zhe Fei; Mehmet Yigit Turali; Shreyas Rajesh; Xinyang Dai; Huyen Pham; Pavan Holur; Yuhui Zhu; Larissa Mooney; Yih-Ing Hser; vwani Roychowdhury,,,genai4h2025.txt
+2,2025,paper,"Multi-Turn LLM Systems for Diagnostic Decision-Making: Considerations, Biases, and Challenges",Benjamin Liu; Sejong Kim; Drona Thoka; Varun Puttagunta; Kaylin Sheng; Mark Li; Kiran Nijjer; Adnan Ahmed; Thi Le; Sai Gudiboina; Ali Ugur; Kevin Zhu,,,genai4h2025.txt
+2,2025,paper,Position: Thematic Analysis of Unstructured Clinical Transcripts with Large Language Models,Seungjun Yi; Joakim Nguyen; Terence Lim; Andrew Well; Joseph Skrovan; Mehak Beri; YongGeon Lee; Kavita Radhakrishnan; Liu Leqi; Mia Markey; Ying Ding,,,genai4h2025.txt
+2,2025,paper,"Position: AI Will Transform Neuropsychology Through Mental Health Digital Twins for Dynamic Mental Health Care, Especially for ADHD",Neil Natarajan; Sruthi Viswanathan; Xavier Roberts-Gaal; Michelle Martel,,,genai4h2025.txt
+2,2025,paper,Editing with AI: How Doctors Refine LLM-Generated Answers to Patient Queries,Rahul Sharma; Pragnya Ramjee; Kaushik Murali; Mohit Jain,,,genai4h2025.txt
+2,2025,paper,Clinically Grounded Agent-based Report Evaluation: An Interpretable Metric for Radiology Report Generation,Radhika Dua; Young Joon Kwon; Siddhant Dogra; Daniel Freedman; Diana Ruan; Motaz Nashawaty; Danielle Rigau; Daniel Alber; Kang Zhang; Kyunghyun Cho; Eric Oermann,,,genai4h2025.txt
+2,2025,paper,Mixture-of-Experts Guided Multi-Omic Integration for Gastrointestinal Cancer Subtype Prediction,Sajib Acharjee Dip; Uddip Shuvo; Dipanwita Mallick; Abrar Rahman Abir; Liqing Zhang,,,genai4h2025.txt
+2,2025,paper,PAME-AI: Patient Messaging Creation and Optimization using Agentic AI,Junjie Luo; Yihong Guo; Anqi Liu; Ritu Agarwal; Guodong Gao,,,genai4h2025.txt
+2,2025,paper,MedGUIDE: Benchmarking Clinical Decision-Making in Large Language Models,Xiaomin Li; Mingye Gao; Yuexing Hao; Taoran Li; Guangya Wan; Zihan Wang; Yijun Wang; Xupeng Chen,,,genai4h2025.txt
+2,2025,paper,Traj-CoA: Patient Trajectory Modeling via Chain-of-Agents for Lung Cancer Risk Prediction,Sihang Zeng; Yujuan Fu; Sitong Zhou; Zixuan Yu; Lucas Liu; Jun Wen; Matthew Thompson; Ruth Etzioni; Meliha Yetisgen,,,genai4h2025.txt
+2,2025,paper,Automatic Correction of AI Reports using Fact-Checking Model-guided LLMs,Raziuddin Mahmood; Pingkun Yan; Tanveer Syeda-Mahmood,,,genai4h2025.txt
+2,2025,paper,Position: The Pitfalls of Over-Alignment: Overly Caution Health-Related Responses From LLMs are Unethical and Dangerous,Wenqi Guo; Yiyang Du; Heidi Tworek; Shan Du,,,genai4h2025.txt
+2,2025,paper,Position: Ophthalmology as a Lens for Trustworthy GenAI in Europe: Uncertainty-Aware AI under the EU AI Act,Mariya Erokhina; Achref Doula; Lukas Gassendorf; Alejandro Sanchez Guinea,,,genai4h2025.txt
+2,2025,paper,CancerGUIDE: Cancer Guideline Understanding via Internal Disagreement Estimation,Alyssa Unell; Noel Codella; J. Preston; Peniel Argaw; Wen-wai Yim; Zelalem Gero; Cliff Wong; Eric Horvitz; Amanda Hall; Rachel Zhong; Jiachen Li; Shrey Jain; Mu Wei; Matthew Lungren; Hoifung Poon,,,genai4h2025.txt
+2,2025,paper,GRASP: Graph Reasoning Agents for Systems Pharmacology with Human-in-the-Loop,Omid Bazgir; Mohammad Jafarnejad; Vineeth Manthapuri; Ilia Rattsev,,,genai4h2025.txt
+2,2025,paper,The Energy to Say No: Pre-Generation Abstention for Safety-Critical Medical RAG,Ravi Shankar; Sheng Wong; Lin Li; Magdalena Bachmann; Alex Silverthorne; Beth Albert; Gabriel Jones,,,genai4h2025.txt
+2,2025,paper,Large Language Models as Medical Codes Selectors: a benchmark using the International Classification of Primary Care,Vinicius Anjos de Almeida; Vinicius de Camargo; Raquel Bravo; Kees van Boven; Egbert van der Haring; Marcelo Finger; Luis Lopez,,,genai4h2025.txt
+2,2025,paper,3D Brain MRI Generation with a Clinically-Conditioned VAE-GAN and Diffusion-Driven Feature Sampling,Najmeh Mashhadi; Emmanouil Nikolakakis; Razvan Marinescu,,,genai4h2025.txt
+2,2025,paper,HealthSLM-Bench: Benchmarking Small Language Models for Mobile and Wearable Healthcare Monitoring,Xin Wang; Ting Dang; Xinyu Zhang; Vassilis Kostakos; Michael Witbrock; Hong Jia,,,genai4h2025.txt
+2,2025,paper,SynLLM: A Comparative Analysis of Large Language Models for Medical Tabular Synthetic Data Generation via Prompt Engineering,Arshia Ilaty; Hossein Shirazi; Hajar Homayouni,,,genai4h2025.txt
+2,2025,paper,RPRO: Ranked Preference Reinforcement Optimization for Enhancing Medical QA and Diagnostic Reasoning,Chia-Hsuan Hsu; Jun-En Ding; Hsin-Ling Hsu; Chun-Chieh Liao; Feng Liu; Fang-Ming Hung,,,genai4h2025.txt
+2,2025,paper,Natural Language Grounded Reinforcement Learning for Clinical Decision-Making in Virtual Patient Simulations,Niyel Hassan; Benjamin Liu; Chieh-Cheng Tsai; Jeffrey Jopling; Dana Lin; Edward Melcer; Cara Liebert,,,genai4h2025.txt
+2,2025,paper,Position: Communities of Practice can be used to Address Challenges to Regulation and Governance of Generative AI in South East Asian Countries,Anthony Li; Premikha M; Ying Siow; Taufeeq Wahab; Muhamad Alfarizal; Ivan Koh; VIVEK JAYARAJ; Clive Tan,,,genai4h2025.txt
+2,2025,paper,Beyond Overall Accuracy: A Psychometric Deep Dive into the Topic-Specific Medical Capabilities of 80 Large Language Models,Zhimeng Luo; Lixin Wu; Adam Frisch; Daqing He,,,genai4h2025.txt
+2,2025,paper,Position: Meta-Governance and Specialty Society Leadership Are Essential to Responsibly Implement Generative AI in Cardiovascular Care,Yumin Gao; Jacqueline Sandling; Francis Arellano; Zahra Ahmad; Rohan Rani; Deeya Garg; Emily Chen; Aamir Javaid; Francoise Marvel; Seth Martin; Raj Ratwani; Charles German,,,genai4h2025.txt
+2,2025,paper,Vision-Language Reasoning for Burn Depth Assessment with Structured Diagnostic Hypotheses,Masudur Rahman; Mohamed Masry; Kristo Nuutila; Gayle Gordillo; Juan Wachs,,,genai4h2025.txt
+2,2025,paper,Can Visual Stimulation Enhance Reminiscence-Therapy Chatbot?,Sofiia Kononovych; Ostap Kilbasovych; Kateryna Bilyk; Yuliia Vistak; Zhiwen Fan; Junyuan Hong,,,genai4h2025.txt
+2,2025,paper,Towards Generating Long-Sequence Sleep Heart Rate Signals with Conditional Diffusion,Manasa Mammen; PRIYANKA MARY MAMMEN; Emil Joswin,,,genai4h2025.txt
+2,2025,paper,MedVLThinker: Simple Baselines for Multimodal Medical Reasoning,Xiaoke Huang; Juncheng Wu; Hui Liu; Xianfeng Tang; Yuyin Zhou,,,genai4h2025.txt
+2,2025,paper,Hearing Health in Home Healthcare: Leveraging LLMs for Illness Scoring and ALMs for Vocal Biomarker Extraction,Yu-Wen Chen; William Ho; Sasha Vergez; Grace Flaherty; Pallavi Gupta; Zhihong Zhang; Maryam Zolnoori; Margaret McDonald; Maxim Topaz; Zoran Kostic; Julia Hirschberg,,,genai4h2025.txt
+2,2025,paper,m1: Unleash the Potential of Test-Time Scaling for Medical Reasoning in Large Language Models,Xiaoke Huang; Juncheng Wu; Hui Liu; Xianfeng Tang; Yuyin Zhou,,,genai4h2025.txt
+2,2025,paper,Statistically Significant Results on Biases and Errors of LLMs Do Not Guarantee Generalizable Results,Jonathan Liu; Damianos Karakos; Mark Dredze; Jonathan Lasko; Haoling Qiu; Mahsa Yarmohammadi,,,genai4h2025.txt
+2,2025,paper,Robust or Suggestible? Exploring Non-Clinical Induction in LLM Drug-Safety Decisions,Siying Liu; Shisheng Zhang; Indu Bala,,,genai4h2025.txt
+2,2025,paper,Position: AI-Driven Risk Stratification is Essential for Affordable Early Detection of Cancer,Mohammad Asif Khan; Daniel Ritter; Duncan Forster; Moshir Harsh; Chunlei Zheng; Abdullah Kuziez; Rose Orenbuch; Artem Gazizov; Debora Marks; Nathanael Fillmore; Chris Sander,,,genai4h2025.txt
+2,2025,paper,"Using LLM-as-a-Judge/Jury to Advance Scalable, Clinically-Validated Safety Evaluations of Model Responses to Users Demonstrating Psychosis",May Reese; Markela Zeneli; Mindy Ng; Jacob Haimes; Andreea Damien; Elizabeth Stade,,,genai4h2025.txt
+2,2025,paper,Towards Memory-Efficient Foundation Models in Medical Imaging: A Federated Learning and Knowledge Distillation Approach,Afsaneh Mahanipour; Abdullah Imran; Hana Khamfroush,,,genai4h2025.txt
+2,2025,paper,Scalable Whole-Slide Vision-Language Modeling with Learned Token Pruning,Ali Kerem Bozkurt; Barış Bakay; Ibrahim Kulac; Cigdem Gunduz-Demir; Erkut Erdem; Aykut Erdem,,,genai4h2025.txt
+2,2025,paper,When the Domain Expert Has No Time and the LLM Developer Has No Clinical Expertise: Real-World Lessons from LLM Co-Design in a Safety-Net Hospital,Avni Kothari; Patrick Vossler; Jean Digitale; Seyed Forouzannia; Melanie Molina; Elise Rosenberg; Michele Lee; Jenee Bryant; James Marks; Lucas Zier; Jean Feng,,,genai4h2025.txt
+2,2025,paper,"Medbot, A Practical Tool Built by Clinicians for Clinicians to Leverage AI Agents to Enhance Clinical Practice",Anthony Li; Antonio Bandeira; Niroj Bhandari; Rahul Gorijavolu; Aaron Kang; Jasmine Zhang; Alvin Hein; March Chen,,,genai4h2025.txt
+2,2025,paper,Test-Time-Scaling for Zero-Shot Diagnosis with Visual-Language Reasoning,Ji Young Byun; Young-Jin Park; Navid Azizan; Rama Chellappa,,,genai4h2025.txt
+2,2025,paper,Balancing Safety and Helpfulness in Healthcare AI Assistants through Iterative Preference Alignment,Huy Nghiem; Swetasudha Panda; Devashish Khatwani; Huy Nguyen; Krishnaram Kenthapadi; Hal Daumé III,,,genai4h2025.txt
+2,2025,paper,Building Maternal Health LLMs for Low-Resource Settings,Lyvia Lusiji; Stanslaus Mwongela; Francesco Piccinno; Jay Patel; Stephen Obonyo; Ellen Sebastian; Annalisa Pawlosky; Mfoniso Ukwak; Kelvin Ndambuki; Sylvia Mbugua; Sathy Rajasekharan; Dennis Troper,,,genai4h2025.txt
+2,2025,paper,Reliable or Risky? Assessing Diffusion Models for Biomedical Data Generation,Abdalrahman Alblwi; Qile Wang; Norbert Zolek; Matthew Mauriello; Kenneth Barner,,,genai4h2025.txt
+2,2025,paper,Position: CARE-RAG: Clinical Assessment and Reasoning in RAG,Deepthi Potluri Potluri; Aby Mathew; Alexander Rasgon; Jef DeWitt; Yide Hao; Joseph McGrath; Junyuan Hong; D Newport; Charles Nemeroff; Greg Muller; Ying Ding,,,genai4h2025.txt
+2,2025,paper,Application of Whisper in Clinical Practice: the Post-Stroke Speech Assessment during a Naming Task,Milena Davudova; Ziyuan Cai; Valentina Giunchiglia; Dragos-Cristian Gruia; Giulia Sanguedolce; Adam Hampshire; Fatemeh Geranmayeh,,,genai4h2025.txt
+2,2025,paper,Brittleness and Promise: Knowledge Graph–Based Reward Modeling for Diagnostic Reasoning,Saksham Khatwani; He Cheng; Majid Afshar; Dmitriy Dligach; Yanjun Gao,,,genai4h2025.txt
+2,2025,paper,"Shallow Robustness, Deep Vulnerabilities: Multi-Turn Evaluation of Medical LLMs",Blazej Manczak; Eric Lin; Francisco Eiras; James O' Neill; Vaikkunth Mugunthan,,,genai4h2025.txt
+2,2025,paper,Clinically Diverse Chest X-ray Synthesis via Cross-Modal Conditioning,Hassan Hamidi; Salamata Konate; Sara Hassani; Andrew Sellergren; Ali Sadeghi-Naini; Laleh Seyyed-Kalantari,,,genai4h2025.txt
+2,2025,session,Talks and panels,,,,genai4h2025.txt
+2,2025,talk,Talk,Eric Topol,Talks and panels,,genai4h2025.txt
+2,2025,talk,Talk,Tianlong Chen,Talks and panels,,genai4h2025.txt
+2,2025,talk,Talk,James Zou,Talks and panels,,genai4h2025.txt
+2,2025,talk,Serena Yeung (Stanford),Serena Yeung-Levy,Talks and panels,,genai4h2025.txt
+2,2025,talk,Talk,Fei Wang,Talks and panels,,genai4h2025.txt
+2,2025,talk,Talk,Ji Woong Kim,Talks and panels,,genai4h2025.txt
+2,2025,talk,Sharon Yixuan Li (UW-Madison),Sharon Li,Talks and panels,,genai4h2025.txt
+2,2025,talk,Talk,Jimeng Sun,Talks and panels,,genai4h2025.txt
+2,2025,talk,Talk,Diyi Yang,Talks and panels,,genai4h2025.txt
+2,2025,talk,Surgical Information Assistant: an agentic information retrieval system for surgical information and a benchmark dataset,Kiran Bhattacharyya,Talks and panels,,genai4h2025.txt
+2,2025,talk,Faithful or Just Plausible? Evaluating Faithfulness for Medical Reasoning in Closed-Source LLMs,Halimat Afolabi,Talks and panels,,genai4h2025.txt
+2,2025,talk,An Agentic Multi-Persona Generative AI System for Mental Health Companionship,Yuekai Wang,Talks and panels,,genai4h2025.txt
+2,2025,talk,Explainable Insulin Pump Control with LLMs for Type 1 Diabetes,Maya Sarkar,Talks and panels,,genai4h2025.txt
+2,2025,session,Organizers,,,,genai4h2025.txt
+2,2025,talk,Organizing committee,Jiawei Xu (organizer); Tiange Xiang (organizer); Pranav Rajpurkar (organizer); Junyuan Hong (organizer); Changan Chen (organizer); Ehsan Adeli (organizer); Xiaoxiao Li (organizer); Georgios Pavlakos (organizer); Scott Delp (organizer); Fei-Fei Li (organizer); Ying Ding (organizer),Organizers,,genai4h2025.txt
+3,2026,session,Organizers,,,,genai4h2026.txt
+3,2026,talk,Organizing committee,Jiayuan Ding (organizer); Pranav Rajpurkar (organizer); Junyuan Hong (organizer); Joseph Lim (organizer); Ehsan Adeli (organizer); Subhabrata Mukherjee (organizer); Ying Ding (organizer); Tanveer Syeda-Mahmood (organizer); Jiawei Xu (organizer); Jinrui Fang (organizer); Tiange Xiang (organizer); Yixin Wang (organizer); Ziheng Zhang (organizer); Haider Warraich (organizer),Organizers,,genai4h2026.txt

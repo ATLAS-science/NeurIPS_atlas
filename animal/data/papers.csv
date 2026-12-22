@@ -1,0 +1,48 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,Perch 2.0 transfers 'whale' to underwater tasks,Andrea Burns; Lauren Harrell; Bart van Merriënboer; Vincent Dumoulin; Jenny Hamer; tom denton,,,animal2025.txt
+1,2025,paper,An Expert-in-the-Loop Toolbox for Explainable AI in Animal Communication,Álvaro Vega-Hidalgo; Artem Abzaliev; Nicole Guisneuf; Thore Bergman; Rada Mihalcea,,,animal2025.txt
+1,2025,paper,QuadForecaster: Diffusion-Based Quadruped Pose Prediction for Animal Communication Analysis,Ian Noronha; Aneeq Chowdhury; Saru Bharti; Upinder Kaur,,,animal2025.txt
+1,2025,paper,Dolph2Vec: Self-Supervised Representations of Dolphin Vocalizations,Chiara Semenzin; Faadil Mustun; Roberto Dessi; pierre orhan; Gonzalo de Polavieja; Yair Lakretz; Germán Sumbre,,,animal2025.txt
+1,2025,paper,WhaleLM: Finding Structure and Information in Sperm Whale Vocalizations and Behavior with Machine Learning,Pratyusha Sharma; Shane Gero; Daniela Rus; Antonio Torralba; Jacob Andreas,,,animal2025.txt
+1,2025,paper,Toward Multimodal Models of Animal Communication: Insights from New York City Rats,Ralph E. Peterson; Dmitry Batenkov; Ahmed Hady; Emily Mackevicius,,,animal2025.txt
+1,2025,paper,Toward Visualization of EEG Signatures for Anomaly Detection in Dogs Using CEBRA,Natsuna Ishida; Takatomi Kubo; Hitomi Koike; Yuki Maruno; Maaya Saito; Kazunori Ohno; Toshitaka Yamakawa; Takefumi Kikusui; Miho Nagasawa; Yuichi Sakumura,,,animal2025.txt
+1,2025,paper,A Practical Audio Preprocessing Approach for Multi-Species Sound Classification,Juan Jose Diaz; Santiago Jose Vargas Higuera; Isabella Bermón; Maria J. Guerrero,,,animal2025.txt
+1,2025,paper,CHAT Jr: Wearable Bioacoustics System For Two-Way Communication Research Between Humans and Cetaceans,Charles Ramey; Thad Starner; Mark Hamilton; Denise Herzing,,,animal2025.txt
+1,2025,paper,Self-Supervised vs Supervised Representation Learning for Fin Whale Vocalization Detection,Adam Chareyre; Haodong Zhang; Shuwen Ge; Randall Balestriero; Hervé GLOTIN; PARIS SEBASTIEN,,,animal2025.txt
+1,2025,paper,Latent state dynamics in female Drosophila during social interactions,Umesh Singla; Albert Lin; Jonathan Pillow; Mala Murthy,,,animal2025.txt
+1,2025,paper,Understanding Electro-communication and Electro-sensing in Weakly Electric Fish using Multi-Agent Deep Reinforcement Learning,Satpreet Harcharan Singh; Sonja Johnson-Yu; Zhouyang Lu; Aaron Walsman; Federico Pedraja; Denis Turcu; Pratyusha Sharma; Naomi Saphra; Nathaniel Sawtell; Kanaka Rajan,,,animal2025.txt
+1,2025,paper,Robust detection of overlapping bioacoustic sound events,Louis Mahon; Benjamin Hoffman; Logan James; Maddie Cusimano; Masato Hagiwara; Sarah Woolley; Felix Effenberger; Sara Keen; Jen-Yu Liu; Olivier Pietquin,,,animal2025.txt
+1,2025,paper,Towards Leveraging Sequential Structure in Animal Vocalizations,Eklavya Sarkar; Mathew Magimai Doss,,,animal2025.txt
+1,2025,paper,Scaling Frog Monitoring with FrogID: A Robust Classification Pipeline for Citizen Science Using Bioacoustic Foundation Models,Julia Tan; Jodi Rowley,,,animal2025.txt
+1,2025,paper,BirdAVES in the wild: individual recognition as a step toward zebra finch communication networks,Aneesh Chauhan; Hugo Loning; Evelien Avest; Bhavya Botta,,,animal2025.txt
+1,2025,paper,Soundscape Connectomes: Unsupervised Graph-Based Approach for Soundscape Mapping,Maria J. Guerrero; Aref Einizade; Jhony H. Giraldo; Victor Martinez-Arias; Claudia Isaza; Cesar Uribe,,,animal2025.txt
+1,2025,paper,A Functionalist Framework for Machine Learning in Animal Communication,Jack Terwilliger; Stephan Kaufhold; Federico Rossano,,,animal2025.txt
+1,2025,paper,Fighting Poaching Through Targeted Deep Learning and Sensor Integration,Naveen Dhar; Irina Tolkova,,,animal2025.txt
+1,2025,paper,HAC-Net: Learning Natural Units from Acoustic Change,Quentin Bacquelé; Frederic E Theunissen; Nicolas Mathevon,,,animal2025.txt
+1,2025,paper,Associative Syntax and Maximal Repetitions reveal context-dependent complexity in fruit bat communication,Luigi Assom,,,animal2025.txt
+1,2025,paper,Keypoint Annotation for Electrocommunication Source Separation with PIKAChU and RAIChU,Kaden Zheng; Sonja Johnson-Yu; Satpreet Harcharan Singh; Denis Turcu; Federico Pedraja; Pratyusha Sharma; Naomi Saphra; Nathaniel Sawtell; Kanaka Rajan,,,animal2025.txt
+1,2025,paper,Beyond Species-Based Assessments: Automatic Acoustic Recognition of Pollinator Function,Alef Iury Siqueira Ferreira; José Mesquita-Neto; NÁDIA DA SILVA; Thierson Rosa,,,animal2025.txt
+1,2025,paper,AI for Animal Pain Assessment: a New Challenge for Bioacoustics,George Martvel; Annika Bremhorst; Mayara de Lima; Stelio Luna; Anna Zamansky,,,animal2025.txt
+1,2025,paper,Marine Mammals Recognition: a Multi-Modal Framework for Bioacoustic Monitoring,Amine Razig; Soulaymani Youssef; Loubna Benabbou; Pierre Cauchy,,,animal2025.txt
+1,2025,paper,AI Decodes Chimpanzee Vocabulary Items,Antoine Valet; Quentin Bacquelé; Cedric Girard-Buttoz; Roman Wittig; Catherine Crockford,,,animal2025.txt
+1,2025,paper,Fear-Driven Collective Topology: Comparing Smart-Boid Vietoris–Rips Graphs to Animal Communication Networks via Persistent Features,Guilherme Giardini; Carlo da Cunha,,,animal2025.txt
+1,2025,paper,"A Whisker of Truth: A Multimodal Interdisciplinary Machine Learning Approach to Vocal, Visual, and Tactile Signals in the Domestic Cat",Astrid van Toor; Elin Hirsch; Susanne Schötz,,,animal2025.txt
+1,2025,paper,Hierarchical Representation Learning of Dog Behavior via Single-View 3D Pose Estimation,Nanako Miyai; Takatomi Kubo; Maaya Saito; Kazunori Ohno; Takefumi Kikusui; Miho Nagasawa; Kazushi Ikeda,,,animal2025.txt
+1,2025,paper,AudioSAM: Automated Annotation of Bioacoustic Soundscapes in the Wild,Zachary Baker; Reece Shuttleworth; Daniela Rus; Antonio Torralba; Jacob Andreas; Pratyusha Sharma,,,animal2025.txt
+1,2025,paper,SongMAE: Fine-Grained Syllable Discovery in Birdsong Using Asymmetric Patches,George Vengrovski; Timothy Gardner,,,animal2025.txt
+1,2025,paper,Model Merging Improves Zero-Shot Generalization in Bioacoustic Foundation Models,Davide Marincione; Donato Crisostomi; Roberto Dessi; Emanuele Rodolà; Emanuele Rossi,,,animal2025.txt
+1,2025,paper,Pawgaze: A Benchmark for Fine-Grained Multimodal Analysis of Canine Behavior,Khush Attarde; Divye Bhutani,,,animal2025.txt
+1,2025,paper,Decoding gray wolf (Canis lupus) communication at scale in Yellowstone National Park,Amir Dehbi; Daniel Stahler; Matthew Metz; Kira Cassidy; Jeffrey Reed; Jeremy SunderRaj; Taylor Rabe; Brett Melbourne; Joanna Lambert,,,animal2025.txt
+1,2025,paper,Proposal: Deciphering Electrocommunication with MARL and Unsupervised Machine Translation,Satpreet Harcharan Singh; Sonja Johnson-Yu; Zhouyang Lu; Aaron Walsman; Federico Pedraja; Denis Turcu; Pratyusha Sharma; Naomi Saphra; Nathaniel Sawtell; Kanaka Rajan,,,animal2025.txt
+1,2025,session,Talks and panels,,,,animal2025.txt
+1,2025,invited,Oisin MacAodha,Oisin Mac Aodha,Talks and panels,,animal2025.txt
+1,2025,invited,Julie Elie,Julie E Elie,Talks and panels,,animal2025.txt
+1,2025,talk,The Double Contingency Problem: AI Recursion and the Limits of Interspecies Understanding,Graham Bishop,Talks and panels,,animal2025.txt
+1,2025,talk,PrimateFace: A Machine Learning Resource for Automated Face Analysis in Human and Non-human Primates,Felipe Parodi,Talks and panels,,animal2025.txt
+1,2025,talk,PrimateFace: A Machine Learning Resource for Automated Face Analysis in Human and Non-human Primates,Felipe Parodi,Talks and panels,,animal2025.txt
+1,2025,talk,From Pretrain to Primate: Decoding Chimp Nocturnes for Wellbeing,Lara Narbona Sabaté,Talks and panels,,animal2025.txt
+1,2025,talk,The responsible media representation of artificial intelligence for non-human animal communication,Caatje Kluskens,Talks and panels,,animal2025.txt
+1,2025,talk,Redefining Intelligence: From Anthropocentric to Relational AI-Species Communication,Kerri Lake,Talks and panels,,animal2025.txt
+1,2025,talk,Retrieval-Augmented Bioacoustics: Evidence-Guided Generation for Animal Communication,Bodhisatta Maiti,Talks and panels,,animal2025.txt
+1,2025,session,Organizers,,,,animal2025.txt
+1,2025,talk,Organizing committee,Ellen Gilsenan-McMahon (organizer); Brittany Solano (organizer); Olivier Pietquin (organizer); Burooj Ghani (organizer); Lauren Harrell (organizer); Sara Keen (organizer); Vincent Dumoulin (organizer); Nicolas Mathevon (organizer); Benjamin Hoffman (organizer); Milad Alizadeh (organizer),Organizers,,animal2025.txt

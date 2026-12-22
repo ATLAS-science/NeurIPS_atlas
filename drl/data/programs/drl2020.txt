@@ -1,0 +1,26 @@
+# Deep RL 2020, held with NeurIPS 2020
+# source: https://neurips.cc/virtual/2020/workshop/16114 (read 2026-12-22)
+Learning Functionally Decomposed Hierarchies for Continuous Control Tasks with Path Planning | Sammy Christen {Sammy Christen Dblpcedxgjid}; Lukas Jendele {Lukas Jendele Dblpccfxdefc}; Emre Aksan {Emre Aksan Dblpbfcxjjgc}; Otmar Hilliges {Otmar Hilliges Dblpicxccij}
+Maximum Reward Formulation In Reinforcement Learning | Vijaya Sai Krishna Gottipati; Yashaswi Pathak {Yashaswi Pathak Dblpcfixadfc}; Rohan Nuttall {Rohan Nuttall Dblpcdbxeeic}; Sahir; Raviteja Chunduru {Raviteja Chunduru Dblpchgxbceh}; Ahmed Touati {Ahmed Touati Dblpbehxfihb}; Sriram Ganapathi {Sriram Ganapathi Dblpedixhfca}; Matthew Taylor {Matthew Taylor Dblpbdxhafg}; Sarath Chandar {Sarath Chandar Dblpefxifec}
+Accelerating Reinforcement Learning with Learned Skill Priors | Karl Pertsch {Karl Pertsch Dblpcbbxhbdh}; Youngwoon Lee {Youngwoon Lee Dblpbbhxehgh}; Joseph Lim {Joseph Lim Dblpaixdaig}
+Asymmetric self-play for automatic goal discovery in robotic manipulation | OpenAI Robotics {OpenAI Robotics Dblpdbjxaaee}; Matthias Plappert {Matthias Plappert Dblpbiaxfijh}; Raul Sampedro {Raul Sampedro Dblpcidxfhfj}; Tao Xu {Tao Xu Dblpjgxghhb}; Ilge Akkaya {Ilge Akkaya Dblpbdjxegfg}; Vineet Kosaraju {Vineet Kosaraju Dblpcccxcabc}; Peter Welinder {Peter Welinder Dblphgxibah}; Ruben D'Sa {Ruben D'Sa Dblpjexidgj}; Arthur Petron {Arthur Petron Dblpcdfxgccb}; Henrique Ponde; Alex Paino {Alex Paino Dblpbehxfhde}; Hyeonwoo Noh Noh {Hyeonwoo Noh Noh Dblpbcdxcjec}; Lilian Weng {Lilian Weng Dblphaxbajei}; Qiming Yuan {Qiming Yuan Dblpcegxhcea}; Casey Chu {Casey Chu Dblpcbbxhbgh}; Wojciech Zaremba {Wojciech Zaremba Dblpbfxhifi}
+Mirror Descent Policy Optimization | Manan Tomar {Manan Tomar Dblpcebxgcch}; Lior Shani {Lior Shani Dblpcdcxcbeb}; Yonathan Efroni {Yonathan Efroni Dblpcbfxdehf}; Mohammad Ghavamzadeh {Mohammad Ghavamzadeh Dblpiixgdij}
+Planning from Pixels using Inverse Dynamics Models | Keiran Paster {Keiran Paster Dblpciaxcjdj}; Sheila McIlraith {Sheila McIlraith Dblpggxdccb}; Jimmy Ba {Jimmy Ba Dblphixjbbh}
+MaxEnt RL and Robust Control | Benjamin Eysenbach {Benjamin Eysenbach Dblpbjcxbigd}; Sergey Levine {Sergey Levine Dblpiaxhfje}
+Reset-Free Lifelong Learning with Skill-Space Planning | Kevin Lu {Kevin Lu Dblpbhxiibd}; Aditya Grover {Aditya Grover Dblpbgcxfafc}; Pieter Abbeel {Pieter Abbeel Dblpaxpieterabbeel}; Igor Mordatch {Igor Mordatch Dblpcbxbh}
+NeurIPS RL Competitions: MineRL | William Guss {William Guss Dblpbjcxbecb}; Stephanie Milani {Stephanie Milani Dblpcdjxgadh}
+@session Talks and panels |
+@invited PierreYves Oudeyer "Machines that invent their own problems: Towards open-ended learning of skills | Pierre-Yves Oudeyer {Pierre-Yves Oudeyer Dblpddxffbd}
+@invited Autonomous navigation of stratospheric balloons using reinforcement learning | Marc Bellemare {Marc Bellemare Dblpdixefcf}
+@invited Grounded Simulation Learning for Sim2Real with Connections to Off-Policy Reinforcement Learning | Peter Stone {Peter Stone Dblpsxpeterstone}
+@invited Alchemy: A Benchmark Task Distribution for Meta-Reinforcement Learning Research | Matt Botvinick {Matt Botvinick Dblpjixfhbc}
+@invited We used RL but…. Did it work?! | Susan Murphy {Susan Murphy Dblpecaxdfei}
+@invited Model-based Deep Reinforcement Learning for Robotic Systems | Anusha Nagabandi {Anusha Nagabandi Dblpbdexdgag}
+@invited Learning Offline from Observation | Ashley Edwards {Ashley Edwards Dblpjjxhdbc}
+@invited Deep Reinforcement Learning for Physical Human-Robot Interaction | Karen Liu
+@talk NeurIPS RL Competitions: Flatland challenge | Sharada Mohanty {Sharada Mohanty Dblpbhjxccad}
+@talk NeurIPS RL Competitions: Learning to run a power network | Antoine Marot {Antoine Marot Dblpedxbcai}
+@talk NeurIPS RL Competitions: Procgen challenge | Sharada Mohanty {Sharada Mohanty Dblpbhjxccad}
+@panel Panel discussion | Pierre-Yves Oudeyer {Pierre-Yves Oudeyer Dblpddxffbd}; Marc Bellemare {Marc Bellemare Dblpdixefcf}; Peter Stone {Peter Stone Dblpsxpeterstone}; Matt Botvinick {Matt Botvinick Dblpjixfhbc}; Susan Murphy {Susan Murphy Dblpecaxdfei}; Anusha Nagabandi {Anusha Nagabandi Dblpbdexdgag}; Ashley Edwards {Ashley Edwards Dblpjjxhdbc}; Karen Liu; Pieter Abbeel {Pieter Abbeel Dblpaxpieterabbeel}
+@session Organizers |
+@talk Organizing committee | Pieter Abbeel {Pieter Abbeel Dblpaxpieterabbeel} [organizer]; Chelsea Finn {Chelsea Finn Dblpbdbxbhid} [organizer]; Joelle Pineau {Joelle Pineau Dblppxjoellepineau} [organizer]; David Silver {David Silver Dblpdexdgab} [organizer]; Satinder Singh {Satinder Singh Dblpajxdafi} [organizer]; Coline Devin {Coline Devin Dblpbfdxbjhg} [organizer]; Misha Laskin [organizer]; Kimin Lee {Kimin Lee Dblpbidxgiej} [organizer]; Janarthanan Rajendran {Janarthanan Rajendran Dblpbgjxjjec} [organizer]; Vivek Veeriah {Vivek Veeriah Dblpbgcxacaf} [organizer]

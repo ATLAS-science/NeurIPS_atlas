@@ -1,0 +1,129 @@
+edition,year,kind,title,people,session,track,programme
+1,2016,paper,Practical Secure Aggregation for Federated Learning on User-Held Data,Kallista A. Bonawitz; Vladimir Ivanov; Ben Kreuter; Antonio Marcedone; H. Brendan McMahan; Sarvar Patel; Daniel Ramage; Aaron Segal; Karn Seth,,,priml2016.txt
+1,2016,session,Organizers,,,,priml2016.txt
+1,2016,talk,Organizing committee,Borja Balle (organizer); Aurélien Bellet (organizer); David Evans (organizer); Adria Gascon (organizer),Organizers,,priml2016.txt
+2,2018,session,Organizers,,,,priml2018.txt
+2,2018,talk,Organizing committee,Adria Gascon (organizer); Aurélien Bellet (organizer); Niki Kilbertus (organizer); Olga Ohrimenko (organizer); Mariana Raykova (organizer); Adrian Weller (organizer),Organizers,,priml2018.txt
+3,2019,paper,Private Stochastic Convex Optimization: Optimal Rates in Linear Time,Vitaly Feldman; Tomer Koren; Kunal Talwar,,,priml2019.txt
+3,2019,session,Organizers,,,,priml2019.txt
+3,2019,talk,Organizing committee,Borja Balle (organizer); Kamalika Chaudhuri (organizer); Antti Honkela (organizer); Antti Koskela (organizer); Casey Meehan (organizer); Mi Jung Park (organizer); Mary Anne Smart (organizer); Adrian Weller (organizer),Organizers,,priml2019.txt
+4,2020,paper,Training Production Language Models without Memorizing User Data,Swaroop Ramaswamy; Om Thakkar,,,priml2020.txt
+4,2020,paper,Towards General-purpose Infrastructure for Protecting Scientific Data Under Study,Andrew Trask; Kritika Prakash,,,priml2020.txt
+4,2020,paper,Robust and Private Learning of Halfspaces,Badih Ghazi; Ravi Kumar; Pasin Manurangsi; Thao Nguyen,,,priml2020.txt
+4,2020,paper,Generative Adversarial User Privacy in Lossy Single-Server Information Retrieval,Chung-Wei Weng; Yauhen Yakimenka; Hsuan-Yin Lin; Eirik Rosnes; Jörg Kliewer,,,priml2020.txt
+4,2020,paper,Privacy Preserving Chatbot Conversations,Debmalya Biswas,,,priml2020.txt
+4,2020,paper,Distributed Differentially Private Averaging with Improved Utility and Robustness to Malicious Parties,César Sabater; Aurélien Bellet; Jan Ramon,,,priml2020.txt
+4,2020,paper,Secure Medical Image Analysis with CrypTFlow,Javier Alvarez-Valle; Pratik Bhatu; Nishanth Chandran; Divya Gupta; Aditya V. Nori; Aseem Rastogi; Mayank Rathee; Rahul Sharma; Shubham Ugare,,,priml2020.txt
+4,2020,paper,Individual Privacy Accounting via a Rényi Filter,Vitaly Feldman; Tijana Zrnic,,,priml2020.txt
+4,2020,paper,Hiding Among the Clones: A Simple and Nearly Optimal Analysis of Privacy Amplification by Shuffling,Vitaly Feldman; Audra McMillan; Kunal Talwar,,,priml2020.txt
+4,2020,paper,Local Differentially Private Regret Minimization in Reinforcement Learning,Evrard Garcelon; Vianney Perchet; Ciara Pike-Burke; Matteo Pirotta,,,priml2020.txt
+4,2020,paper,SWIFT: Super-fast and Robust Privacy-Preserving Machine Learning,Nishat Koti; Mahak Pancholi; Arpita Patra; Ajith Suresh,,,priml2020.txt
+4,2020,paper,Differentially Private Stochastic Coordinate Descent,Georgios Damaskinos; Celestine Mendler-Dünner; Rachid Guerraoui; Nikolaos Papandreou; Thomas P. Parnell,,,priml2020.txt
+4,2020,paper,MP2ML: A Mixed-Protocol Machine LearningFramework for Private Inference,Fabian Boemer; Rosario Cammarota; Daniel Demmler; Thomas Schneider; Hossein Yalame,,,priml2020.txt
+4,2020,paper,Dataset Inference: Ownership Resolution in Machine Learning,Pratyush Maini; Mohammad Yaghini; Nicolas Papernot,,,priml2020.txt
+4,2020,paper,Asymmetric Private Set Intersection with Applications to Contact Tracing and Private Vertical Federated Machine Learning,Nick Angelou; Ayoub Benaissa; Bogdan Cebere; William Clark; Adam James Hall; Michael A. Hoeh; Daniel Liu; Pavlos Papadopoulos; Robin Roehm; Robert Sandmann; Phillipp Schoppmann; Tom Titcombe,,,priml2020.txt
+4,2020,paper,Characterizing Private Clipped Gradient Descent on Convex Generalized Linear Problems,Shuang Song; Om Thakkar; Abhradeep Thakurta,,,priml2020.txt
+4,2020,paper,Optimal Client Sampling for Federated Learning,Wenlin Chen; Samuel Horváth; Peter Richtárik,,,priml2020.txt
+4,2020,paper,Data Appraisal Without Data Sharing,Mimee Xu; Laurens van der Maaten; Awni Y. Hannun,,,priml2020.txt
+4,2020,paper,Mitigating Leakage in Federated Learning with Trusted Hardware,Javad Ghareh Chamani; Dimitrios Papadopoulos,,,priml2020.txt
+4,2020,paper,A Principled Approach to Learning Stochastic Representations for Privacy in Deep Neural Inference,Fatemehsadat Mireshghallah; Mohammadkazem Taram; Ali Jalali; Ahmed Taha Elthakeb; Dean M. Tullsen; Hadi Esmaeilzadeh,,,priml2020.txt
+4,2020,paper,Secure Single-Server Aggregation with (Poly)Logarithmic Overhead,James Bell; Kallista A. Bonawitz; Adria Gascon; Tancrède Lepoint; Mariana Raykova,,,priml2020.txt
+4,2020,paper,Effectiveness of MPC-friendly Softmax Replacement,Marcel Keller; Ke Sun,,,priml2020.txt
+4,2020,paper,Revisiting Membership Inference Under Realistic Assumptions,Bargav Jayaraman; Lingxiao Wang; Katherine Knipmeyer; Quanquan Gu; David Evans,,,priml2020.txt
+4,2020,paper,DYSAN: Dynamically sanitizing motion sensor data against sensitive inferences through adversarial networks,Antoine Boutet; Carole Frindel; Sébastien Gambs; Théo Jourdan; Rosin Claude Ngueveu,,,priml2020.txt
+4,2020,paper,Fairness in the Eyes of the Data: Certifying Machine-Learning Models,Shahar Segal; Yossi Adi; Benny Pinkas; Carsten Baum; Chaya Ganesh; Joseph Keshet,,,priml2020.txt
+4,2020,paper,"Accuracy, Interpretability and Differential Privacy via Explainable Boosting",Harsha Nori; Rich Caruana; Zhiqi Bu; Judy Hanwen Shen; Janardhan Kulkarni,,,priml2020.txt
+4,2020,paper,Privacy Amplification by Decentralization,Edwige Cyffers; Aurélien Bellet,,,priml2020.txt
+4,2020,paper,Quantifying Privacy Leakage in Graph Embedding,Vasisht Duddu; Antoine Boutet; Virat Shejwalkar,,,priml2020.txt
+4,2020,paper,Understanding Unintended Memorization in Federated Learning,Om Thakkar; Swaroop Ramaswamy; Rajiv Mathews; Françoise Beaufays,,,priml2020.txt
+4,2020,paper,Network Generation with Differential Privacy,Xu Zheng; Nicholas McCarthy; Jer Hayes,,,priml2020.txt
+4,2020,paper,Privacy Regularization: Joint Privacy-Utility Optimization in Language Models,Fatemehsadat Mireshghallah; Huseyin A Inan; Marcello Hasegawa; Victor Rühle; Taylor Berg-Kirkpatrick; Robert Sim,,,priml2020.txt
+4,2020,paper,Tight Approximate Differential Privacy for Discrete-Valued Mechanisms Using FFT,Antti Koskela; Joonas Jälkö; Lukas Prediger; Antti Honkela,,,priml2020.txt
+4,2020,paper,CrypTen: Secure Multi-Party Computation Meets Machine Learning,Brian Knott; Shobha Venkataraman; Awni Y. Hannun; Shubho Sengupta; Mark Ibrahim; Laurens van der Maaten,,,priml2020.txt
+4,2020,paper,SOTERIA: In Search of Efficient Neural Networks for Private Inference,Anshul Aggarwal; Trevor E. Carlson; Reza Shokri; Shruti Tople,,,priml2020.txt
+4,2020,paper,On the Sample Complexity of Privately Learning Unbounded High-Dimensional Gaussians,Ishaq Aden-Ali; Hassan Ashtiani; Gautam Kamath,,,priml2020.txt
+4,2020,session,Talks and panels,,,,priml2020.txt
+4,2020,invited,Talk,Reza Shokri,Talks and panels,,priml2020.txt
+4,2020,invited,Talk,Katrina Ligett,Talks and panels,,priml2020.txt
+4,2020,invited,Talk,Carmela Troncoso,Talks and panels,,priml2020.txt
+4,2020,invited,Talk,Dan Boneh,Talks and panels,,priml2020.txt
+4,2020,talk,POSEIDON: Privacy-Preserving Federated Neural Network Learning,Sinem Sav,Talks and panels,,priml2020.txt
+4,2020,talk,On the (Im)Possibility of Private Machine Learning through Instance Encoding,Nicholas Carlini,Talks and panels,,priml2020.txt
+4,2020,talk,Poirot: Private Contact Summary Aggregation,Chenghong Wang,Talks and panels,,priml2020.txt
+4,2020,talk,Greenwoods: A Practical Random Forest Framework for Privacy Preserving Training and Prediction,Harsh Chaudhari,Talks and panels,,priml2020.txt
+4,2020,talk,"Shuffled Model of Federated Learning: Privacy, Accuracy, and Communication Trade-offs",Deepesh Data,Talks and panels,,priml2020.txt
+4,2020,talk,Sample-efficient proper PAC learning with approximate differential privacy,Badih Ghazi,Talks and panels,,priml2020.txt
+4,2020,talk,Randomness Beyond Noise: Differentially Private Optimization Improvement through Mixup,Hanshen Xiao,Talks and panels,,priml2020.txt
+4,2020,talk,Twinify: A software package for differentially private data release,Joonas Jälkö,Talks and panels,,priml2020.txt
+4,2020,talk,DAMS: Meta-estimation of private sketch data structures for differentially private contact tracing,Praneeth Vepakomma,Talks and panels,,priml2020.txt
+4,2020,talk,Multi-Headed Global Model for handling Non-IID data,Himanshu Arora,Talks and panels,,priml2020.txt
+4,2020,talk,Does Domain Generalization Provide Inherent Membership Privacy,Divyat Mahajan,Talks and panels,,priml2020.txt
+4,2020,talk,SparkFHE: Distributed Dataflow Framework with Fully Homomorphic Encryption,Peizhao Hu,Talks and panels,,priml2020.txt
+4,2020,talk,Enabling Fast Differentially Private SGD via Static Graph Compilation and Batch-Level Parallelism,Pranav Subramani,Talks and panels,,priml2020.txt
+4,2020,talk,Privacy-preserving XGBoost Inference,Xianrui Meng,Talks and panels,,priml2020.txt
+4,2020,talk,New Challenges for Fully Homomorphic Encryption,Marc Joye,Talks and panels,,priml2020.txt
+4,2020,talk,Differentially Private Bayesian Inference For GLMs,Joonas Jälkö,Talks and panels,,priml2020.txt
+4,2020,talk,Robustness Threats of Differential Privacy,Ivan Oseledets,Talks and panels,,priml2020.txt
+4,2020,talk,Adversarial Attacks and Countermeasures on Private Training in MPC,Matthew Jagielski,Talks and panels,,priml2020.txt
+4,2020,talk,Dynamic Channel Pruning for Privacy,Abhishek Singh,Talks and panels,,priml2020.txt
+4,2020,talk,Unifying Privacy Loss for Data Analytics,Ryan Rogers,Talks and panels,,priml2020.txt
+4,2020,talk,Differentially Private Generative Models Through Optimal Transport,Karsten Kreis,Talks and panels,,priml2020.txt
+4,2020,talk,Challenges of Differentially Private Prediction in Healthcare Settings,Nicolas Papernot,Talks and panels,,priml2020.txt
+4,2020,talk,Machine Learning with Membership Privacy via Knowledge Transfer,Virat Shejwalkar,Talks and panels,,priml2020.txt
+4,2020,talk,PrivAttack: A Membership Inference AttackFramework Against Deep Reinforcement LearningAgents,Maziar Gomrokchi,Talks and panels,,priml2020.txt
+4,2020,talk,Privacy in Multi-armed Bandits: Fundamental Definitions and Lower Bounds on Regret,Debabrota Basu,Talks and panels,,priml2020.txt
+4,2020,talk,Privacy Risks in Embedded Deep Learning,Virat Shejwalkar,Talks and panels,,priml2020.txt
+4,2020,talk,Differentially private cross-silo federated learning,Mikko Heikkilä,Talks and panels,,priml2020.txt
+4,2020,talk,On Polynomial Approximations for Privacy-Preserving and Verifiable ReLU Networks,Salman Avestimehr,Talks and panels,,priml2020.txt
+4,2020,talk,Data-oblivious training for XGBoost models,Chester Leung,Talks and panels,,priml2020.txt
+4,2020,talk,Privacy Attacks on Machine Unlearning,Ji Gao,Talks and panels,,priml2020.txt
+4,2020,session,Organizers,,,,priml2020.txt
+4,2020,talk,Organizing committee,Borja Balle (organizer); James Bell (organizer); Aurélien Bellet (organizer); Kamalika Chaudhuri (organizer); Adria Gascon (organizer); Antti Honkela (organizer); Antti Koskela (organizer); Casey Meehan (organizer); Olga Ohrimenko (organizer); Mi Jung Park (organizer); Mariana Raykova (organizer); Mary Anne Smart (organizer); Yu-Xiang Wang (organizer); Adrian Weller (organizer),Organizers,,priml2020.txt
+5,2021,paper,Differential Privacy via Group Shuffling,Amir Mohammad Abouei; Clement Canonne,,,priml2021.txt
+5,2021,paper,SoK: Privacy-preserving Clustering (Extended Abstract),Helen Möllering; Hossein Yalame; Thomas Schneider; Aditya Hegde,,,priml2021.txt
+5,2021,paper,Privacy-Aware Rejection Sampling,Jordan Awan; Vinayak Rao,,,priml2021.txt
+5,2021,paper,Population Level Privacy Leakage in Binary Classification wtih Label Noise,Róbert Busa-Fekete; Andres Munoz Medina; Umar Syed; Sergei Vassilvitskii,,,priml2021.txt
+5,2021,paper,Simple Baselines Are Strong Performers for Differentially Private Natural Language Processing,Xuechen (Chen) Li; Florian Tramer; Percy Liang; Tatsunori Hashimoto,,,priml2021.txt
+5,2021,paper,Canonical Noise Distributions and Private Hypothesis Tests,Jordan Awan; Salil Vadhan,,,priml2021.txt
+5,2021,paper,An automatic differentiation system for the age of differential privacy,Dmitrii Usynin; Alexander Ziller; Moritz Knolle; Daniel Rueckert; Georgios Kaissis,,,priml2021.txt
+5,2021,paper,Communication Efficient Federated Learning with Secure Aggregation and Differential Privacy,Wei-Ning Chen; Christopher Choquette-Choo; Peter Kairouz,,,priml2021.txt
+5,2021,paper,Realistic Face Reconstruction from Deep Embeddings,Edward Vendrow; Joshua Vendrow,,,priml2021.txt
+5,2021,paper,Certified Predictions using MPC-Friendly Publicly Verifiable Covertly Secure Commitments,Nitin Agrawal; James Bell; Matt Kusner,,,priml2021.txt
+5,2021,paper,Mean Estimation with User-level Privacy under Data Heterogeneity,Rachel Cummings; Vitaly Feldman; Audra McMillan; Kunal Talwar,,,priml2021.txt
+5,2021,paper,DP-SEP: Differentially private stochastic expectation propagation,Margarita Vinaroz; Mijung Park,,,priml2021.txt
+5,2021,paper,Label Private Deep Learning Training based on Secure Multiparty Computation and Differential Privacy,Sen Yuan; Milan Shen; Ilya Mironov; Anderson Nascimento,,,priml2021.txt
+5,2021,paper,Private Confidence Sets,Karan Chadha; John Duchi; Rohith Kuditipudi,,,priml2021.txt
+5,2021,paper,A Joint Exponential Mechanism for Differentially Private Top-k Set,Andres Munoz Medina; Matthew Joseph; Jennifer Gillenwater; Monica Ribero Diaz,,,priml2021.txt
+5,2021,paper,Adversarial Detection Avoidance Attacks: Evaluating the robustness of perceptual hashing-based client-side scanning,Shubham Jain; Ana-Maria Cretu; Yves-Alexandre Montjoye,,,priml2021.txt
+5,2021,paper,Characterizing and Improving MPC-based Private Inference for Transformer-based Models,Yongqin Wang; Brian Knott; Murali Annavaram; Hsien-Hsin Lee,,,priml2021.txt
+5,2021,paper,Membership Inference Attacks Against NLP Classification Models,Virat Shejwalkar; Huseyin A Inan; Amir Houmansadr; Robert Sim,,,priml2021.txt
+5,2021,paper,A Generic Hybrid 2PC Framework with Application to Private Inference of Unmodified Neural Networks (Extended Abstract),Lennart Braun; Thomas Schneider; Rosario Cammarota,,,priml2021.txt
+5,2021,paper,ABY2.0: New Efficient Primitives for STPC with Applications to Privacy in Machine Learning (Extended Abstract),Arpita Patra; Hossein Yalame; Thomas Schneider; Ajith Suresh,,,priml2021.txt
+5,2021,paper,Combining Public and Private Data,Cecilia Ferrando; Jennifer Gillenwater; Alex Kulesza,,,priml2021.txt
+5,2021,paper,Iterative Methods for Private Synthetic Data: Unifying Framework and New Methods,Terrance Liu; Giuseppe Vietri; Steven Wu,,,priml2021.txt
+5,2021,paper,A Novel Self-Distillation Architecture to Defeat Membership Inference Attacks,Xinyu Tang; Saeed Mahloujifar; Liwei Song; Virat Shejwalkar; Amir Houmansadr; Prateek Mittal,,,priml2021.txt
+5,2021,paper,Enforcing fairness in private federated learning via the modified method of differential multipliers,Borja Rodríguez Gálvez; Filip Granqvist; Rogier van Dalen; Matthew Seigel,,,priml2021.txt
+5,2021,paper,Efficient passive membership inference attack in federated learning,CHUAN XU; Giovanni Neglia; Oualid ZARI,,,priml2021.txt
+5,2021,paper,Interaction data are identifiable even across long periods of time,Ana-Maria Cretu; Federico Monti; Stefano Marrone; Xiaowen Dong; Michael Bronstein; Yves-Alexandre Montjoye,,,priml2021.txt
+5,2021,paper,Feature-level privacy loss modelling in differentially private machine learning,Dmitrii Usynin; Alexander Ziller; Moritz Knolle; Daniel Rueckert; Georgios Kaissis,,,priml2021.txt
+5,2021,paper,Opacus: User-Friendly Differential Privacy Library in PyTorch,Ashkan Yousefpour; Igor Shilov; Alexandre Sablayrolles; Karthik Prasad; Mani Malek Esmaeili; John Nguyen; Sayan Ghosh; Akash Bharadwaj; Jessica Zhao; Graham Cormode; Ilya Mironov,,,priml2021.txt
+5,2021,paper,Architecture Matters: Investigating the Influence of Differential Privacy on Neural Network Design,Felix Morsbach; Tobias Dehling; Ali Sunyaev,,,priml2021.txt
+5,2021,paper,Reconstructing Training Data with Informed Adversaries,Borja Balle; Giovanni Cherubin; Jamie Hayes,,,priml2021.txt
+5,2021,paper,SSSE: Efficiently Erasing Samples from Trained Machine Learning Models,Alexandra Peste; Dan Alistarh; Christoph Lampert,,,priml2021.txt
+5,2021,paper,Differentially Private Hamiltonian Monte Carlo,Ossi Räisä; Antti Koskela; Antti Honkela,,,priml2021.txt
+5,2021,paper,Zero Knowledge Arguments for Verifiable Sampling,César Sabater; Jan Ramon,,,priml2021.txt
+5,2021,paper,Basil: A Fast and Byzantine-Resilient Approach for Decentralized Training,Ahmed Elkordy; Saurav Prakash; Salman Avestimehr,,,priml2021.txt
+5,2021,paper,Reconstructing Test Labels from Noisy Loss Scores (Extended Abstract),Abhinav Aggarwal; Shiva Kasiviswanathan; Zekun Xu; Oluwaseyi Feyisetan; Nathanael Teissier,,,priml2021.txt
+5,2021,paper,Understanding Training-Data Leakage from Gradients in Neural Networks for ImageClassifications,Cangxiong Chen; Neill Campbell,,,priml2021.txt
+5,2021,paper,Sample-and-threshold differential privacy: Histograms and applications,Graham Cormode; Akash Bharadwaj,,,priml2021.txt
+5,2021,paper,Tight Accounting in the Shuffle Model of Differential Privacy,Antti Koskela; Mikko Heikkilä; Antti Honkela,,,priml2021.txt
+5,2021,session,Talks and panels,,,,priml2021.txt
+5,2021,invited,Privacy in Machine Learning -- It's Complicated,Emiliano De Cristofaro,Talks and panels,,priml2021.txt
+5,2021,invited,"Practical Privacy, Fairness, Ethics, Policy",Helen Nissenbaum,Talks and panels,,priml2021.txt
+5,2021,invited,Machine Unlearning,Aaron Roth,Talks and panels,,priml2021.txt
+5,2021,invited,Kristin Lauter (Facebook AI Research): ML on Encrypted Data,Kristin E. Lauter,Talks and panels,,priml2021.txt
+5,2021,talk,Unsupervised Membership Inference Attacks Against Machine Learning Models,YUEFENG PENG,Talks and panels,,priml2021.txt
+5,2021,panel,Panel discussion,Catuscia Palamidessi; Carmela Troncoso; Yang Zhang,Talks and panels,,priml2021.txt
+5,2021,panel,Panel discussion,Oluwaseyi Feyisetan; Helen Nissenbaum; Aaron Roth; Christine Task,Talks and panels,,priml2021.txt
+5,2021,session,Organizers,,,,priml2021.txt
+5,2021,talk,Organizing committee,Yu-Xiang Wang (organizer); Borja Balle (organizer); Giovanni Cherubin (organizer); Kamalika Chaudhuri (organizer); Antti Honkela (organizer); Jonathan Lebensold (organizer); Casey Meehan (organizer); Mi Jung Park (organizer); Adrian Weller (organizer); Yuqing Zhu (organizer),Organizers,,priml2021.txt

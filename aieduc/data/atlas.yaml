@@ -1,0 +1,24 @@
+# Settings of the MATHAI4ED atlas. It has no repository of its own: it lives in
+# the folder aieduc/ of the NeurIPS atlas, and its page is docs/aieduc/
+# (build: ATLAS_SUB=aieduc). Made by tools/import_workshops.py.
+id: aieduc
+short: "MATHAI4ED"
+name: "Math AI for Education: Bridging the Gap Between Research and Smart Education"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/NeurIPS_atlas
+site: https://atlas-science.github.io/NeurIPS_atlas/aieduc/
+intro: >-
+  Every circle is a person who took part in MATHAI4ED (Math AI for Education: Bridging the Gap Between Research and Smart Education).
+  It is about artificial intelligence that helps to teach mathematics.
+  It was held together with NeurIPS, the Conference on Neural Information Processing Systems (2021), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers, talks and organizers come from the pages of the workshop on the site of the conference and from
+  dblp, the computer science bibliography, which gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the workshops before 2020 (their pages name the organizers, but not the people of the talks).
+talks_note: >-
+  Talks, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

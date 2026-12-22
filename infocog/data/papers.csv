@@ -1,0 +1,91 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,Neural networks learn an environment's geometry in latent space by performing predictive coding on visual scenes,James Gornet; Matt Thomson,,,infocog2022.txt
+1,2022,paper,Compression supports low-dimensional representations of behavior across neural circuits,Dale Zhou; Jason Kim; Adam Pines; Valerie Sydnor; David Roalf; John Detre; Ruben Gur; Raquel Gur; Theodore Satterthwaite; Danielle S Bassett,,,infocog2022.txt
+1,2022,paper,Information-theoretic Neural Decoding Reproduces Several Laws of Human Behavior,S. Thomas Christie; Paul R Schrater,,,infocog2022.txt
+1,2022,paper,Generalization and Translatability in Emergent Communication via Informational Constraints,Mycal Tucker; Roger Levy; Julie A Shah; Noga Zaslavsky,,,infocog2022.txt
+1,2022,paper,On the informativeness of supervision signals,Ilia Sucholutsky; Raja Marjieh; Tom Griffiths,,,infocog2022.txt
+1,2022,paper,A Theory of Unsupervised Translation for Understanding Animal Communication,Shafi Goldwasser; David Gruber; Adam Kalai; Orr Paradise,,,infocog2022.txt
+1,2022,paper,Chunking Space and Time with Information Geometry,Tim Verbelen; Daria de Tinguy; Pietro Mazzaglia; Ozan Catal; Adam Safron,,,infocog2022.txt
+1,2022,paper,"The more human-like the language model, the more surprisal is the best predictor of N400 amplitude",James Michaelov; Benjamin Bergen,,,infocog2022.txt
+1,2022,paper,A (dis-)information theory of revealed and unrevealed preferences,Nitay Alon; Lion Schulz; Peter Dayan; Jeffrey S Rosenschein,,,infocog2022.txt
+1,2022,paper,Successive Refinement and Coarsening of the Information Bottleneck,Hippolyte Charvin; Daniel Polani; Nicola Catenacci Volpi,,,infocog2022.txt
+1,2022,paper,Shannon Information of Synaptic Weights Post Induction of Long-Term Potentiation (Learning) is Nearly Maximized,Mohammad Samavat; Tom Bartol; Cailey Bromer; Jared Bowden; Dusten Hubbard; Dakota Hanka; Masaaki Kuwajima; John Mendenhall; Patrick Parker; Wickliffe Abraham; Kristen Harris; Terrence Sejnowski,,,infocog2022.txt
+1,2022,paper,Relaxing the Kolmogorov Structure Function for Realistic Computational Constraints,Yoonho Lee; Chelsea Finn; Stefano Ermon,,,infocog2022.txt
+1,2022,paper,Using Shannon Information to Probe the Precision of Synaptic Strengths,Mohammad Samavat; Tom Bartol; Kristen Harris; Terrence Sejnowski,,,infocog2022.txt
+1,2022,paper,Learning the Feedback Connections from V1 to LGN via Information Maximization,Reza Eghbali; Fritz Sommer; Murray Sherman,,,infocog2022.txt
+1,2022,paper,Challenges and Approaches to an Information-Theoretic Framework for the Analysis of Embodied Cognitive Systems,Madhavun Candadai; Eduardo Izquierdo,,,infocog2022.txt
+1,2022,paper,Directed Information for Point Process Systems,Shailaja Akella; Andre Bastos; Jose C Principe,,,infocog2022.txt
+1,2022,paper,When to choose: The role of information seeking in the speed-accuracy tradeoff,Javier Alejandro Masís Obando; David Melnikoff; Lisa Feldman Barrett; Jonathan D Cohen,,,infocog2022.txt
+1,2022,paper,Behavioral Engagement and Manifold Representation in the Hippocampus: Evidence from the Mutual Information of Population Encoding and Location,Shagesh Sridharan; Anirvan Sengupta,,,infocog2022.txt
+1,2022,paper,On Narrative Information and the Distillation of Stories,Dylan Ashley; Vincent Herrmann; Zachary Friggstad; Jürgen Schmidhuber,,,infocog2022.txt
+1,2022,paper,Compressed information is all you need: unifying intrinsic motivations and representation learning,Arthur Aubret; Mathieu Lefort; Céline Teulière; Laetitia Matignon; Salima Hassas; Jochen Triesch,,,infocog2022.txt
+1,2022,paper,Machine Learning Explainability from an Information-theoretic Perspective,Debargha Ganguly; Debayan Gupta,,,infocog2022.txt
+1,2022,paper,How Predictive Minds Explain and Control Dynamical Systems,Roman Tikhonov; Sarah Marzen; Simon DeDeo,,,infocog2022.txt
+1,2022,paper,A unified information-theoretic model of EEG signatures of human language processing,Jiaxuan Li; Richard Futrell,,,infocog2022.txt
+1,2022,paper,Efficient coding explains neural response homeostasis and stimulus-specific adaptation,Edward Young; Yashar Ahmadian,,,infocog2022.txt
+1,2022,paper,An information-theoretic perspective on intrinsic motivation in reinforcement learning,Arthur Aubret; Laetitia Matignon; Salima Hassas,,,infocog2022.txt
+1,2022,paper,The Information Bottleneck Principle in Corporate Hierarchies,Cameron Gordon,,,infocog2022.txt
+1,2022,paper,Information-theoretic analysis of disfluencies in speech,Shiva Upadhye; Richard Futrell,,,infocog2022.txt
+1,2022,paper,Higher-order mutual information reveals synergistic sub-networks for multi-neuron importance,Kenzo Clauw; Daniele Marinazzo; Sebastiano Stramaglia,,,infocog2022.txt
+1,2022,paper,Information Bottleneck for Multi-Task LSTMs,Bradley Baker; Noah Lewis; Debbrata Kumar Saha; Md Abdur Rahaman; Sergey Plis; Vince Calhoun,,,infocog2022.txt
+1,2022,paper,Bayesian Oracle for bounding information gain in neural encoding models,Konstantin-Klemens Lurz; Mohammad Bashiri; Fabian Sinz,,,infocog2022.txt
+1,2022,paper,On Rate-Distortion Theory in Capacity-Limited Cognition & Reinforcement Learning,Dilip Arumugam; Mark Ho; Noah Goodman; Benjamin Van Roy,,,infocog2022.txt
+1,2022,paper,Similarity-preserving Neural Networks from GPLVM and Information Theory,Yanis Bahroun; Atithi Acharya; Dmitri Chklovskii; Anirvan Sengupta,,,infocog2022.txt
+1,2022,paper,Learning in Factored Domains with Information-Constrained Visual Representations,Tyler Malloy; Chris Sims; Tim Klinger; Matthew Riemer; Miao Liu; Gerald Tesauro,,,infocog2022.txt
+1,2022,paper,There Are Fewer Facts Than Words: Communication With A Growing Complexity,Lukasz Debowski,,,infocog2022.txt
+1,2022,session,Talks and panels,,,,infocog2022.txt
+1,2022,talk,How behavioral and evolutionary constraints sculpt early visual processing,Stephanie Palmer,Talks and panels,,infocog2022.txt
+1,2022,talk,Information-based exploration under active inference,Noor Sajid,Talks and panels,,infocog2022.txt
+1,2022,talk,"Information theory, learning, & hyperbolic geometry in neural representations in the hippocampus",Tatyana Sharpee,Talks and panels,,infocog2022.txt
+1,2022,talk,Information is not enough,Chris Sims,Talks and panels,,infocog2022.txt
+1,2022,talk,Generalizing with overly complex representations,Marina Dubova,Talks and panels,,infocog2022.txt
+1,2022,talk,Information-Theoretic Methods in the Study of the Lexicon,Ryan Cotterell,Talks and panels,,infocog2022.txt
+1,2022,talk,Information-Constrained Coordination of Economic Behavior,Michael Woodford,Talks and panels,,infocog2022.txt
+1,2022,talk,Hourglass Emergence,Jessica Flack,Talks and panels,,infocog2022.txt
+1,2022,talk,Explicitly Nonlinear Connectivity-Matrix Independent Component Analysis in Resting fMRI Data,Sara Motlaghian,Talks and panels,,infocog2022.txt
+1,2022,talk,Generalizing with overly complex representations,Marina Dubova,Talks and panels,,infocog2022.txt
+1,2022,panel,Panel Discussion: The Bandwagon Revisited,Michael Woodford; Noor Sajid; Chris Sims; Jessica Flack; Ryan Cotterell,Talks and panels,,infocog2022.txt
+1,2022,session,Organizers,,,,infocog2022.txt
+1,2022,talk,Organizing committee,Noga Zaslavsky (organizer); Mycal Tucker (organizer); Sarah Marzen (organizer); Irina Higgins (organizer); Stephanie Palmer (organizer); Samuel J Gershman (organizer),Organizers,,infocog2022.txt
+2,2023,paper,States as goal-directed concepts: an epistemic approach to state-representation learning,Nadav Amir; Yael Niv; Angela Langdon,,,infocog2023.txt
+2,2023,paper,"Discrete, compositional, and symbolic representations through attractor dynamics",Andrew Nam; Eric Elmoznino; Nikolay Malkin; Chen Sun; Yoshua Bengio; Guillaume Lajoie,,,infocog2023.txt
+2,2023,paper,Lossy Compression and the Granularity of Causal Representation,David Kinney; Tania Lombrozo,,,infocog2023.txt
+2,2023,paper,What can AI Learn from Human Exploration? Intrinsically-Motivated Humans and Agents in Open-World Exploration,Alison Gopnik; Pieter Abbeel; Maria Rufova; Alyssa L Dayan; Eliza Kosoy; Yuqing Du,,,infocog2023.txt
+2,2023,paper,Active Vision with Predictive Coding and Uncertainty Minimization,Abdelrahman Sharafeldin; Nabil Imam; Hannah Choi,,,infocog2023.txt
+2,2023,paper,The Perception-Uncertainty Tradeoff in Generative Restoration Models,Regev Cohen; Ehud Rivlin; Daniel Freedman,,,infocog2023.txt
+2,2023,paper,An Information-Theoretic Understanding of Maximum Manifold Capacity Representations,Rylan Schaeffer; Berivan Isik; Victor Lecomte; Mikail Khona; Yann LeCun; Andrey Gromov; Ravid Shwartz-Ziv; Sanmi Koyejo,,,infocog2023.txt
+2,2023,paper,Cognitive Information Filters: Algorithmic Choice Architecture for Boundedly Rational Choosers,Stefan Bucher; Peter Dayan,,,infocog2023.txt
+2,2023,paper,Information theoretic study of the neural geometry induced by category learning,Laurent BONNASSE-GAHOT; Jean-Pierre Nadal,,,infocog2023.txt
+2,2023,paper,Balancing utility and cognitive cost in social representation,Max Taylor-Davies; Christopher G Lucas,,,infocog2023.txt
+2,2023,paper,A Work in Progress: Tighter Bounds on the Information Bottleneck for Deep Learning,Nir Weingarten; Moshe Butman; Ran Gilad-Bachrach,,,infocog2023.txt
+2,2023,paper,Finding Relevant Information in Saliency Related Neural Networks,Ron M. Hecht; Gershon Celniker; Ronit Bustin; Dan Levi; Ariel Telpaz; Omer Tsimhoni; Ke Liu,,,infocog2023.txt
+2,2023,paper,"One if by land, two if by sea, three if by four seas, and more to come: values of perception, prediction, communication, and common sense in decision making",Aolin Xu,,,infocog2023.txt
+2,2023,paper,Information Flows Reveal Computational Mechanisms of RNNs in Contextual Decision-making,Miles Mahon; Praveen Venkatesh,,,infocog2023.txt
+2,2023,paper,The Distortion-Perception Tradeoff in Finite Channels with Arbitrary Distortion Measures,Dror Freirich; Nir Weinberger; Ron Meir,,,infocog2023.txt
+2,2023,paper,Decision confidence reflects maximum entropy reinforcement learning,Amelia Johnson; Michael Buice; Koosha Khalvati,,,infocog2023.txt
+2,2023,paper,Aberrant High-Order Dependencies in Schizophrenia Resting-State Functional MRI Networks,Qiang Li; Vince Calhoun; Adithya Ram Ballem; Shujian Yu; Jesús Malo; Armin Iraji,,,infocog2023.txt
+2,2023,paper,Influence of the geometry of the feature space on curiosity based exploration,Grégoire Sergeant-Perthuis; Nils Ruet; David Rudrauf; Dimitri Ognibene; Yvain Tisserand,,,infocog2023.txt
+2,2023,paper,Large Language Models Behave (Almost) As Rational Speech Actors: Insights From Metaphor Understanding,Gaia Carenini; Louis Bodot; Luca Bischetti; Walter Schaeken; Valentina Bambini,,,infocog2023.txt
+2,2023,paper,"Empowerment, Free Energy Principle and Maximum Occupancy Principle Compared",Ruben Moreno Bote; Jorge Ramirez Ruiz,,,infocog2023.txt
+2,2023,paper,Practical estimation of ensemble accuracy,Simi Haber; Yonatan Wexler,,,infocog2023.txt
+2,2023,paper,Attention Schema in Neural Agents,Dianbo Liu; Samuele Bolotta; Mike He Zhu; Zahra Sheikhbahaee; Yoshua Bengio; Guillaume Dumas,,,infocog2023.txt
+2,2023,paper,Noisy Population Dynamics Lead to Efficiently Compressed Semantic Systems,Nathaniel Imel; Noga Zaslavsky; Michael Franke; Richard Futrell,,,infocog2023.txt
+2,2023,paper,On Complex Network Dynamics of an In-Vitro Neuronal System during Rest and Gameplay,Moein Khajehnejad; Forough Habibollahi; Alon Loeffler; Brett J. Kagan; Adeel Razi,,,infocog2023.txt
+2,2023,paper,Introducing an Improved Information-Theoretic Measure of Predictive Uncertainty,Kajetan Schweighofer; Lukas Aichberger; Mykyta Ielanskyi; Sepp Hochreiter,,,infocog2023.txt
+2,2023,paper,Variable Selection in GPDMs Using the Information Bottleneck Method,Jesse St. Amand; Martin Giese,,,infocog2023.txt
+2,2023,paper,Information-Theoretic Generalization Error Bound of Deep Neural Networks,Haiyun He; Christina Yu; Ziv Goldfeld,,,infocog2023.txt
+2,2023,paper,Learning Causally Emergent Representations,Christos Kaplanis; Pedro A.M Mediano; Fernando Rosas,,,infocog2023.txt
+2,2023,paper,"Information theory, cognition, and deep learning: Challenges and opportunities",Sarah Marzen; Stephan Mandt; Noah Goodman; Danielle S Bassett; Noga Zaslavsky; Rava Azeredo da Silveira; Ron M. Hecht; Ronit Bustin,,,infocog2023.txt
+2,2023,session,Talks and panels,,,,infocog2023.txt
+2,2023,talk,The Physics of Science,Karl Friston,Talks and panels,,infocog2023.txt
+2,2023,talk,Human Information Processing in Complex Networks,Danielle S Bassett,Talks and panels,,infocog2023.txt
+2,2023,talk,Resource-rational prediction in real and artificial neural networks,Sarah Marzen,Talks and panels,,infocog2023.txt
+2,2023,talk,Information Theory for Representation Learning,Alemi,Talks and panels,,infocog2023.txt
+2,2023,talk,Natural Language Systematicity from a Constraint on Excess Entropy,Richard Futrell,Talks and panels,,infocog2023.txt
+2,2023,talk,"An information perspective on language, cumulative culture, and human uniqueness",Noah Goodman,Talks and panels,,infocog2023.txt
+2,2023,talk,Clustering and phase transitions in self-attention dynamics,Yury Polyanskiy,Talks and panels,,infocog2023.txt
+2,2023,talk,CDR: An Information-Theoretic Framework for Cognitive Dimension Reduction,Maya Leshkowitz,Talks and panels,,infocog2023.txt
+2,2023,talk,Optimum Self-Random Generation Rate and Its Application to the Rate-Distortion-Perception-Problem,Ryo Nomura,Talks and panels,,infocog2023.txt
+2,2023,talk,Natural Language Systematicity from a Constraint on Excess Entropy,Richard Futrell,Talks and panels,,infocog2023.txt
+2,2023,session,Organizers,,,,infocog2023.txt
+2,2023,talk,Organizing committee,Noga Zaslavsky (organizer); Rava Azeredo da Silveira (organizer); Ronit Bustin (organizer); Ron M. Hecht (organizer),Organizers,,infocog2023.txt

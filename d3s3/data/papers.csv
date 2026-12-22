@@ -1,0 +1,51 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,Learning SDE Solutions with Neural Stochastic Flows,Naoki Kiyohara; Edward Johns; Yingzhen Li,,,d3s32024.txt
+1,2024,paper,Optimizing the IFMIF-DONES Particle Accelerator with Differentiable Deep Learning Surrogate Models,Galo Gallardo; Guillermo Rodriguez Llorente; Lucas Magariños; Rodrigo Morant Navascués; Nikita Kkhvatkin Petrovsky; Roberto Gómez-Espinosa Martín,,,d3s32024.txt
+1,2024,paper,VehicleSDF: A 3D generative model for constrained engineering design via surrogate modeling,Hayata Morita; Kohei Shintani; Chenyang Yuan; Frank Permenter,,,d3s32024.txt
+1,2024,paper,Spatial Shortcuts in Graph Neural Controlled Differential Equations,Michael Detzel; Gabriel Nobis; Jackie Ma; Wojciech Samek,,,d3s32024.txt
+1,2024,paper,ParaFIND: Parameter Field Inference on Non-uniform Domains using Neural Network,Masmoudi; Xuyang Li; Nizar Lajnef; Vishnu Boddeti,,,d3s32024.txt
+1,2024,paper,Projected Neural Differential Equations for Power Grid Modeling with Constraints,Alistair White; Anna Büttner; Maximilian Gelbrecht; Niki Kilbertus; Frank Hellmann; Niklas Boers,,,d3s32024.txt
+1,2024,paper,Projected Low-Rank Gradient in Diffusion-based Models for Inverse Problems,Rayhan Zirvi; Bahareh Tolooshams; Animashree Anandkumar,,,d3s32024.txt
+1,2024,paper,Neural Operators as Fast Surrogate Models for the Transmission Loss of Parameterized Sonic Crystals,Jakob Wagner; Samuel Burbulla; Miguel de Benito Delgado; Johannes Schmid,,,d3s32024.txt
+1,2024,paper,ADAGE-Diff: Two-level adaptive agent based modelling for differentiable policy design,Benjamin Patrick Evans; Sihan Zeng; Sumitra Ganesh; Leo Ardon,,,d3s32024.txt
+1,2024,paper,Wave Interpolation Neural Operator: Interpolated Prediction of Electric Fields Across Untrained Wavelengths,Joonyuk Seo; Chanik Kang; Dongjin Seo; Haejun Chung,,,d3s32024.txt
+1,2024,paper,Surrogate-based Physical Error Correction for Spectroscopy Quantification,ruiyuan kang; Panagiotis Liatsis; Meixia Geng; Qingjie Yang,,,d3s32024.txt
+1,2024,paper,Fine-Tuned MLP-Mixer Foundation Models as data-driven Numerical Surrogates?,Imran Nasim; João Almeida,,,d3s32024.txt
+1,2024,paper,Model Exploration through Marginal Likelihood Entropy Maximisation,Daniel Jarne Ornia; Joel Dyer; Nicholas Bishop; Anisoara Calinescu; Michael Wooldridge,,,d3s32024.txt
+1,2024,paper,Efficient Probabilistic Modeling of Crystallization at Mesoscopic Scale,Pol Timmer; Koen Minartz; Vlado Menkovski,,,d3s32024.txt
+1,2024,paper,Stabilizing Reinforcement Learning in Differentiable Simulation of Deformables,Eliot Xing; Vernon Luk; Jean Oh,,,d3s32024.txt
+1,2024,paper,From Function to Distribution Modeling: A PAC-Generative Approach to Offline Optimization,Qiang Zhang; Ruida Zhou; Yang Shen; Tie Liu,,,d3s32024.txt
+1,2024,paper,Gradient of Clifford Neural Networks,Takashi Maruyama; Francesco Alesiani,,,d3s32024.txt
+1,2024,paper,A neural surrogate solver for radiation transfer,Aleksei Sorokin; Xiaoyi Lu; Yi Wang,,,d3s32024.txt
+1,2024,paper,Convergence Guarantees for Neural Network-Based Hamilton–Jacobi Reachability,William Hofgard,,,d3s32024.txt
+1,2024,paper,GLEAM-AI: Neural Surrogate for Accelerated Epidemic Analytics and Forecasting,Mohammadmehdi Zahedi; Dongxia Wu; Jessica Davis; Yian Ma; Alessandro Vespignani; Rose Yu; Matteo Chinazzi,,,d3s32024.txt
+1,2024,paper,Generative Modeling and Data Augmentation for Power System Production Simulation,Linna Xu; Yongli Zhu,,,d3s32024.txt
+1,2024,paper,Improving Generalization of Differentiable Simulator Policies with Sharpness-Aware Optimization,Severin Bochem; Eduardo Sanchez; Yves Bicker; Gabriele Fadini,,,d3s32024.txt
+1,2024,paper,Active Learning for Neural PDE Solvers,Daniel Musekamp; Marimuthu Kalimuthu; David Holzmüller; Makoto Takamoto; Mathias Niepert,,,d3s32024.txt
+1,2024,paper,Guaranteeing Conservation Laws with Projection in Physics-Informed Neural Networks,Anthony Baez; Wang Zhang; Ziwen Ma; Subhro Das; Lam Nguyen; Luca Daniel,,,d3s32024.txt
+1,2024,paper,Convolutional Hierarchical Deep Learning Neural Networks-Tensor Decomposition (C-HiDeNN-TD): a scalable surrogate modeling approach for large-scale physical systems,Jiachen Guo; Chanwook Park; Xiaoyu Xie; Zhongsheng Sang; Gregory J. Wagner; Kam Liu,,,d3s32024.txt
+1,2024,paper,Using Parametric PINNs for Predicting Internal and External Turbulent Flows,Shinjan Ghosh; Amit Chakraborty; Georgia Olympia Brikis; Biswadip Dey,,,d3s32024.txt
+1,2024,paper,BoostMD: Accelerated Molecular Sampling Leveraging ML Force Field Features,Lars L Schaaf; Ilyes Batatia; Jules Tilly; Tom Barrett,,,d3s32024.txt
+1,2024,paper,Beyond Closure Models: Learning Chaotic-Systems via Physics-Informed Neural Operators,Chuwei Wang; Julius Berner; Zongyi Li; Di Zhou; Jiayun (Peter) Wang; H. Jane Bae; Animashree Anandkumar,,,d3s32024.txt
+1,2024,paper,The Well: a Large-Scale Collection of Diverse Physics Simulations for Machine Learning,Ruben Ohana; Michael McCabe; Lucas Meyer; Rudy Morel; Fruzsina Agocs; Miguel Beneitez; Marsha Berger; Blakesly Burkhart; Stuart Dalziel; Drummond Fielding; Daniel Fortunato; Jared Goldberg; Keiya Hirashima; Yan-Fei Jiang; Rich Kerswell; Suryanarayana Maddu; Jonah Miller; Payel Mukhopadhyay; Stefan Nixon; Jeff Shen; Romain Watteaux; Bruno Régaldo-Saint Blancard; Liam Parker; Miles Cranmer; Shirley Ho,,,d3s32024.txt
+1,2024,paper,SepONet: Efficient Large-Scale Physics-Informed Operator Learning,Xinling Yu; Sean Hooten; Ziyue Liu; Yequan Zhao; Marco Fiorentino; Thomas Van Vaerenbergh; Zheng Zhang,,,d3s32024.txt
+1,2024,paper,SWOT-based Simulation of River Discharge with Temporal Graph Neural Networks,Kevin Osanlou; Thomas Holmes; Augusto Getirana; tristan cazenave,,,d3s32024.txt
+1,2024,paper,Learning cure kinetics of frontal polymerization PDEs using differentiable simulations,Pengfei Cai; Qibang Liu; Philippe Geubelle; Rafael Gomez-Bombarelli,,,d3s32024.txt
+1,2024,paper,Modelling variation in the forward EMG model,Dimitrios Chalatsis; Alexander Clarke; Dario Farina,,,d3s32024.txt
+1,2024,paper,Learning Generative Interactive Environments By Trained Agent Exploration,Naser Kazemi; Nedko Savov; Danda Pani Paudel; Luc V Gool,,,d3s32024.txt
+1,2024,paper,Learnable Subset Perturbations for Understanding Transcriptional Regulatory Redundancy,Junhao Liu; Siwei Xu; Dylan Riffle; Ziheng Duan; Jing Zhang,,,d3s32024.txt
+1,2024,paper,Cost Estimation in Unit Commitment Problems Using Simulation-Based Inference,Matthias Pirlet; Adrien Bolland; Gilles Louppe; Damien Ernst,,,d3s32024.txt
+1,2024,session,Talks and panels,,,,d3s32024.txt
+1,2024,talk,Talk,Johannes Brandstetter,Talks and panels,,d3s32024.txt
+1,2024,talk,Talk,Nicholas Nelsen,Talks and panels,,d3s32024.txt
+1,2024,talk,Talk,Animashree Anandkumar,Talks and panels,,d3s32024.txt
+1,2024,talk,Talk,Sherry Yang,Talks and panels,,d3s32024.txt
+1,2024,talk,Talk,Nicholas Krämer,Talks and panels,,d3s32024.txt
+1,2024,talk,Talk,Manmohan Chandraker,Talks and panels,,d3s32024.txt
+1,2024,talk,Talk,Daniel Worrall,Talks and panels,,d3s32024.txt
+1,2024,talk,Ilze Amanad Auzina (U v Amsterdam),Ilze Amanda Auzina,Talks and panels,,d3s32024.txt
+1,2024,talk,Generative Neural Reparameterization for Differentiable PDE-Constrained Optimization,Archis Joglekar,Talks and panels,,d3s32024.txt
+1,2024,talk,When Differentiable Programming Meets Spectral PDE Solver,Qijia Jiang,Talks and panels,,d3s32024.txt
+1,2024,panel,Panel Discussion,Ilze Amanda Auzina; Johannes Brandstetter; Sherry Yang; Daniel Worrall; Nicholas Nelsen; Manmohan Chandraker,Talks and panels,,d3s32024.txt
+1,2024,session,Organizers,,,,d3s32024.txt
+1,2024,talk,Organizing committee,Tribhuvanesh Orekondy (organizer); Arash Behboodi (organizer); Emilia Magnani (organizer); Philipp Hennig (organizer); Paris Perdikaris (organizer); Kamyar Azizzadenesheli (organizer),Organizers,,d3s32024.txt

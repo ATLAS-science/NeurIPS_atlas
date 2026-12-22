@@ -1,0 +1,33 @@
+# CDS 2022, held with NeurIPS 2022
+# source: https://neurips.cc/virtual/2022/workshop/49992 (read 2026-12-22)
+Causal Inference out of Control: Identifying the Steerability of Consumption | Gary Cheng {Gary Cheng Dblpciaxbcch}; Moritz Hardt {Moritz Hardt Dblpcgxegid}; Celestine Mendler-Dünner {Celestine Mendler-Dünner Dblpbhgxffbb}
+A Balanced Design of Time Series Experiments | Tu Ni; Iavor Bojinov {Iavor Bojinov Dblpdehxiicg}; Jinglong Zhao {Jinglong Zhao Dblpbccxfgjc}
+GRACE-C: Generalized Rate Agnostic Causal Estimation via Constraints | Mohammadsajad Abavisani {Mohammadsajad Abavisani Dblpcegxfcac}; David Danks {David Danks Dblpjjxeajh}; Vince Calhoun {Vince Calhoun Dblpeixdicb}; Sergey Plis {Sergey Plis Dblpahxcch}
+Learning Heterogeneous Interaction Strengths by Trajectory Prediction with Graph Neural Network | Seungwoong Ha {Seungwoong Ha Dblpcfgxbfif}; Hawoong Jeong {Hawoong Jeong Dblpahxdgib}
+Latent GP-ODEs with Informative Priors | Ilze Amanda Auzina {Ilze Amanda Auzina Dblpchhxbdhh}; Çağatay Yıldız {Çağatay Yıldız Dblpcacxhaif}; Efstratios Gavves {Efstratios Gavves Dblpadxigjd}
+Estimating the mechanisms underlying transient dynamics based on peri-event data | Kaidi Shao {Kaidi Shao Dblpdbjxefch}; Nikos K Logothetis {Nikos K Logothetis Dblpfixhh}; Michel Besserve {Michel Besserve Dblphbxfbb}
+Reducing Causal Illusions through Deliberate Undersampling | Kseniya Solovyeva {Kseniya Solovyeva Dblpdfexjgfd}; David Danks {David Danks Dblpjjxeajh}; Mohammadsajad Abavisani {Mohammadsajad Abavisani Dblpcegxfcac}; Sergey Plis {Sergey Plis Dblpahxcch}
+Bayesian Dynamic Causal Discovery | Alexander Tong {Alexander Tong Dblpbfdxjcjg}; Lazar Atanackovic {Lazar Atanackovic Dblpcdfxgcah}; Jason Hartford {Jason Hartford Dblpbjbxghbg}; Yoshua Bengio {Yoshua Bengio Dblpfgxjfd}
+Spatiotemporal Information Flows | Felix Zhou; Roshan Ravishankar
+Causal Bandits: Online Decision-Making in Endogenous Settings | Jingwen Zhang {Jingwen Zhang Dblpbbxcjid}; Yifang Chen {Yifang Chen Dblpcaxieadyb}; Amandeep Singh {Amandeep Singh Dblpbcxcech}
+Learning Mixture Structure on Multi-Source Time Series for Probabilistic Forecasting | Tian Guo {Tian Guo Dblpffxdfcd}
+Towards Reverse Causal Inference on Panel Data: Precise Formulation and Challenges | Jiayao Zhang {Jiayao Zhang Dblpcbexeedhyb}; Youngsuk Park {Youngsuk Park Dblpiixbbajf}; Danielle Maddix {Danielle Maddix Dblpcbgxiiae}; Dan Roth {Dan Roth Dblprxdanroth}; Yuyang (Bernie) Wang {Yuyang (Bernie) Wang Dblpedxidffyb}
+Approximate Uncertainty Propagation for Continuous Gaussian Process Dynamical Systems | Steffen Ridderbusch {Steffen Ridderbusch Dblpchixdbgf}; Sina Ober-Blöbaum {Sina Ober-Blöbaum Dblpibxdfbi}; Paul Goulart {Paul Goulart Dblpgfxcbbg}
+Time Series Causal Link Estimation under Hidden Confounding using Knockoff Interventions | Violeta-Teodora Trifunov {Violeta-Teodora Trifunov Dblpcfbxgbcj}; Maha Shadaydeh {Maha Shadaydeh Dblpbjxdfje}; Joachim Denzler {Joachim Denzler Dblpdxjoachimdenzler}
+On the Complexity of Counterfactual Reasoning | Yunqiu Han {Yunqiu Han Dblpddexeeba}; Yizuo Chen {Yizuo Chen Dblpcjexhgjh}; Adnan Darwiche {Adnan Darwiche Dblppxadarwiche}
+Petri Nets Enable Causal Reasoning in Dynamical Systems | Ritwik Anand; Jeremy Zucker {Jeremy Zucker Dblpjaxeaad}; Vartika Tewari {Vartika Tewari Dblpcafxcfie}; Karen Sachs {Karen Sachs Dblpcaxgehd}; Olga Vitek {Olga Vitek Dblpajxejea}
+Learning Dynamics and Structure of Complex Systems Using Graph Neural Networks | Zhe Li {Zhe Li Dblpbbxhfbyc}; Andreas Tolias {Andreas Tolias Dblpdcxdafh}; Xaq Pitkow {Xaq Pitkow Dblpbbgxcief}
+Quantifying Causal Contribution in Rare Event Data | Caner Turkmen {Caner Turkmen Dblpbggxbefg}; Dominik Janzing {Dominik Janzing Dblpbhxgcia}; Oleksandr Shchur {Oleksandr Shchur Dblpcbaxcfee}; Lenon Minorics {Lenon Minorics Dblpcfbxigce}; Laurent Callot {Laurent Callot Dblpcfaxcffb}
+Evaluating vaccine allocation strategies using simulation-assisted causal modelling | Armin Kekić {Armin Kekić Dblpddaxebgf}; Jonas Dehning {Jonas Dehning Dblpdbbxgeii}; Luigi Gresele {Luigi Gresele Dblpcbbxgbbe}; Julius von Kügelgen {Julius von Kügelgen Dblpccdxfggg}; Viola Priesemann {Viola Priesemann Dblpbffxccah}; Bernhard Schölkopf {Bernhard Schölkopf Dblpjhxbbj}
+Provably Efficient Causal Model-Based Reinforcement Learning for Environment-Agnostic Generalization | Mirco Mutti {Mirco Mutti Dblpcccxcibf}; Riccardo De Santi {Riccardo De Santi Dblpdbdxbgdf}; Emanuele Rossi; Juan Calderon {Juan Calderon Dblpbgcxeacf}; Michael Bronstein; Marcello Restelli {Marcello Restelli Dblpgexbabb}
+@session Talks and panels |
+@talk Towards Markov Properties for Continuous-Time Dynamical Systems | Joris Mooij {Joris Mooij Dblpaixfgji}
+@talk Causal and graphical models for continuous-time event data | Vanessa Didelez {Vanessa Didelez Dblpigxche}
+@talk Dynamic Causal Modelling | Karl Friston {Karl Friston Dblpjcxiei}
+@talk Causal feature selection in time series data | Atalanti Mastakouri {Atalanti Mastakouri Dblpcaaxiaec}
+@talk Signature kernel methods | Cristopher Salvi {Cristopher Salvi Dblpcebxgigf}
+@talk Causal Discovery from Nonstationary Time Series | Biwei Huang {Biwei Huang Dblpbgfxdcii}
+@talk Causal Discovery in Time Series Data Using Causally Invariant Locally Linear Models | Alexander Mey {Alexander Mey Dblpbjixjehb}
+@talk Online Learning of Optimal Control Signals in Stochastic Linear Dynamical Systems | Mohamad Kazem Shirani Faradonbeh {Mohamad Kazem Shirani Faradonbeh Dblpbgaxicad}
+@session Organizers |
+@talk Organizing committee | Sören Becker {Sören Becker Dblpbjaxccej} [organizer]; Alexis Bellot {Alexis Bellot Dblpcbhxeddj} [organizer]; Cecilia Casolo {Cecilia Casolo Dblpdcexhjfj} [organizer]; Niki Kilbertus {Niki Kilbertus Dblpcacxbjgg} [organizer]; Sara Magliacane {Sara Magliacane Dblpbcaxfcfg} [organizer]; Yuyang (Bernie) Wang {Yuyang (Bernie) Wang Dblpedxidffyb} [organizer]

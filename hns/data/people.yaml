@@ -1,0 +1,70 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alan-b-tickle-dblpjexec, dblp: "94/42"}
+  - {id: name:alessandro-sperduti-dblpsxasperduti, dblp: "s/ASperduti"}
+  - {id: name:anthony-j-b-fogg-dblpjaxejbj, dblp: "90/4919"}
+  - {id: name:barry-l-kalman-dblpidxbeia, dblp: "83/1480"}
+  - {id: name:c-lee-giles-dblpgxcleegiles, dblp: "g/CLeeGiles"}
+  - {id: name:christian-schittenkopf-dblpdgxdaah, dblp: "36/3007"}
+  - {id: name:christian-w-omlin-dblpcfxcdjc, dblp: "25/2392"}
+  - {id: name:christo-panchev-dblpchxecgf, dblp: "27/4265"}
+  - {id: name:christophe-g-giraud-carrier-dblpcjxcadc, dblp: "29/2032"}
+  - {id: name:christos-orovas-dblpfixgbj, dblp: "58/619"}
+  - {id: name:david-bailey-dblpbexghdf, dblp: "14/6735"}
+  - {id: name:frederic-maire-dblpmxfredericmaire, dblp: "m/FredericMaire"}
+  - {id: name:garen-arevian-dblpiexggcc, dblp: "84/6622"}
+  - {id: name:garrison-w-cottrell-dblpcxgwcottrell, dblp: "c/GWCottrell"}
+  - {id: name:georg-dorffner-dblpibxgccj, dblp: "81/6229"}
+  - {id: name:gerhard-k-kraetzschmar-dblpchxgcfd, dblp: "27/6253"}
+  - {id: name:gerson-zaverucha-dblpfdxdbgf, dblp: "53/3165"}
+  - {id: name:guido-bologna-dblpidxdaie, dblp: "83/3084"}
+  - {id: name:gunther-palm-dblppxguntherpalm, dblp: "p/GuntherPalm"}
+  - {id: name:hava-t-siegelmann-dblpsxhavatsiegelmann, dblp: "s/HavaTSiegelmann"}
+  - {id: name:hod-lipson-dblplxhodlipson, dblp: "l/HodLipson"}
+  - {id: name:james-alistair-hammerton-dblpjexeigb, dblp: "94/4861"}
+  - {id: name:jeffrey-l-elman-dblpgjxgcde, dblp: "69/6234"}
+  - {id: name:jerome-a-feldman-dblpfxjeromeafeldman, dblp: "f/JeromeAFeldman"}
+  - {id: name:jim-austin-dblpaxjimaustin, dblp: "a/JimAustin"}
+  - {id: name:joachim-diederich-dblpcbxfibh, dblp: "21/5817"}
+  - {id: name:john-f-kolen-dblpddxgec, dblp: "33/642"}
+  - {id: name:jorg-wunderlich-dblpbgxdjab, dblp: "16/3901"}
+  - {id: name:karvel-k-thornber-dblpfjxeaih, dblp: "59/4087"}
+  - {id: name:lokendra-shastri-dblpgfxbjbh, dblp: "65/1917"}
+  - {id: name:marco-gori-dblpgxmarcogori, dblp: "g/MarcoGori"}
+  - {id: name:marshall-r-mayberry-dblpfgxegah, dblp: "56/4607"}
+  - {id: name:marylin-l-vaughn-dblpadxbdbg, dblp: "03/1316"}
+  - {id: name:michael-a-foy-dblpdcxdfei, dblp: "32/3548"}
+  - {id: name:nam-seog-park-dblpjgxfabh, dblp: "96/5017"}
+  - {id: name:nelson-a-hallack-dblphfxcfhi, dblp: "75/2578"}
+  - {id: name:noel-e-sharkey-dblphbxbche, dblp: "71/1274"}
+  - {id: name:paolo-frasconi-dblphdxdc, dblp: "73/32"}
+  - {id: name:pentti-kanerva-dblpjexdcd, dblp: "94/323"}
+  - {id: name:peter-tino-dblptxpetertino, dblp: "t/PeterTino"}
+  - {id: name:rafal-bogacz-dblpegxef, dblp: "46/45"}
+  - {id: name:risto-miikkulainen-dblpmxristomiikkulainen, dblp: "m/RistoMiikkulainen"}
+  - {id: name:robert-andrews-dblpebxghfgyb, dblp: "41/6756-1"}
+  - {id: name:ron-sun-dblpsxrsun, dblp: "s/RSun"}
+  - {id: name:ronan-reilly-dblprxronangreilly, dblp: "r/RonanGReilly"}
+  - {id: name:stefan-c-kremer-dblpaixccbg, dblp: "08/2216"}
+  - {id: name:stefan-enderle-dblpcixdecj, dblp: "28/3429"}
+  - {id: name:stefan-sablatnog-dblpggxhcb, dblp: "66/721"}
+  - {id: name:stefan-wermter-dblpadxdjbe, dblp: "03/3914"}
+  - {id: name:steffen-holldobler-dblpeixebf, dblp: "48/415"}
+  - {id: name:stephen-i-gallant-dblpgdxbjac, dblp: "63/1902"}
+  - {id: name:steven-j-cavill-dblpdgxcfda, dblp: "36/2530"}
+  - {id: name:stewart-j-taylor-dblpicxeeii, dblp: "82/4488"}
+  - {id: name:timo-honkela-dblpdcxedej, dblp: "32/4349"}
+  - {id: name:tom-ziemke-dblpbbxeebd, dblp: "11/4413"}
+  - {id: name:valmir-carneiro-barbosa-dblpbxvalmircbarbosa, dblp: "b/ValmirCBarbosa"}
+  - {id: name:william-c-morris-dblpegxfci, dblp: "46/528"}
+  - {id: name:yvonne-kalinke-dblpbhxdaai, dblp: "17/3008"}

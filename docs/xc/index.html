@@ -1,0 +1,1937 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Extreme Classification Authors Atlas</title>
+<meta name="description" content="Who wrote with whom at the Extreme Classification: Multi-class and Multi-label Learning in Extremely Large Label Spaces (Extreme Classification).">
+<meta name="claude:viewport-fit-sides" content="cover">
+<script>/* View mode: Galaxy (dark) unless the visitor chose Star Chart (light) earlier; set before drawing to avoid a flash. */
+(function () { var m = "dark"; try { var s = localStorage.getItem("atlas-mode"); if (s === "dark" || s === "light") m = s; } catch (e) {}
+  document.documentElement.dataset.theme = m; })();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=IBM+Plex+Sans+Condensed:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: the web of co-authors on the left, a reading card on the right; stacked on phones. */
+:root {
+  --bg: #f6f7f9; --surface: #ffffff; --fg: #17202b; --muted: #5b6676; --line: #d9dee6;
+  --accent: #2f5bd3; --edge: #a3adbb;
+  --g1: #2f5bd3; --g2: #c2410c; --g3: #0f8a6c; --g4: #8b3fb8; --g5: #b7791f; --g6: #0e7490; --gx: #8a94a3;
+  --g7: #be185d; --g8: #4d7c0f;
+  --t1: #2f5bd3; --t2: #8b3fb8; --t3: #0f8a6c; --t4: #c2410c; --t5: #b7791f; --t6: #0e7490; --t7: #be185d; --t8: #4d7c0f;
+  --t9: #a21caf; --t10: #92400e; --t11: #b91c1c;
+  --hi: #0f8a6c; --mid: #b7791f; --lo: #c2410c;
+  --font-display: "Instrument Sans", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Instrument Sans", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0f141b; --surface: #161d27; --fg: #e6ebf2; --muted: #9aa6b6; --line: #2a3441;
+    --accent: #7ea2ff; --edge: #3a4554;
+    --g1: #7ea2ff; --g2: #ff9a62; --g3: #4fd1a8; --g4: #c98cf0; --g5: #f2c14e; --g6: #5cc8e0; --gx: #7d8796;
+    --g7: #f472b6; --g8: #a3e635;
+    --t1: #7ea2ff; --t2: #c98cf0; --t3: #4fd1a8; --t4: #ff9a62; --t5: #f2c14e; --t6: #5cc8e0; --t7: #f472b6; --t8: #a3e635;
+    --t9: #e879f9; --t10: #d6a77a; --t11: #f87171;
+    --hi: #4fd1a8; --mid: #f2c14e; --lo: #ff9a62; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0f141b; --surface: #161d27; --fg: #e6ebf2; --muted: #9aa6b6; --line: #2a3441;
+  --accent: #7ea2ff; --edge: #3a4554;
+  --g1: #7ea2ff; --g2: #ff9a62; --g3: #4fd1a8; --g4: #c98cf0; --g5: #f2c14e; --g6: #5cc8e0; --gx: #7d8796;
+    --g7: #f472b6; --g8: #a3e635;
+    --t1: #7ea2ff; --t2: #c98cf0; --t3: #4fd1a8; --t4: #ff9a62; --t5: #f2c14e; --t6: #5cc8e0; --t7: #f472b6; --t8: #a3e635;
+    --t9: #e879f9; --t10: #d6a77a; --t11: #f87171;
+  --hi: #4fd1a8; --mid: #f2c14e; --lo: #ff9a62; color-scheme: dark;
+}
+[hidden] { display: none !important; }
+html, body { height: 100%; }
+body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--font-body); font-size: 15px; line-height: 1.55; }
+.app {
+  height: 100%; display: grid; grid-template-rows: auto auto 1fr; gap: 10px; padding-block: 14px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  box-sizing: border-box;
+}
+header { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; }
+h1 { font-family: var(--font-display); font-size: 1.25rem; font-weight: 700; margin: 0; letter-spacing: -0.01em; }
+.sub { color: var(--muted); font-size: 0.85rem; }
+.tools, .filters { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; }
+.tools { margin-left: auto; }
+.filters { font-size: 0.85rem; color: var(--muted); }
+.filters label { display: inline-flex; gap: 6px; align-items: center; }
+input[type="search"], input[type="number"], select {
+  font: inherit; font-size: 0.9rem; padding: 5px 9px; border-radius: 6px;
+  border: 1px solid var(--line); background: var(--surface); color: var(--fg);
+}
+input[type="search"] { width: 220px; max-width: 100%; }
+input[type="number"] { width: 5.2em; font-variant-numeric: tabular-nums; }
+.plain { font: inherit; font-size: 0.9rem; padding: 4px 10px; border-radius: 6px; border: 1px solid var(--line); background: var(--surface); color: var(--fg); cursor: pointer; }
+.mode { display: inline-flex; }
+.mode .plain { border-radius: 0; white-space: nowrap; }
+.mode .plain:first-child { border-radius: 6px 0 0 6px; }
+.mode .plain:last-child { border-radius: 0 6px 6px 0; border-left: 0; }
+.mode .plain[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--surface); }
+.plain:disabled { opacity: 0.4; cursor: default; }
+button:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.main { display: grid; grid-template-columns: minmax(0, 1fr) minmax(320px, 470px); gap: 12px; min-height: 0; }
+.netwrap { position: relative; min-height: 0; min-width: 0; }
+#net { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; height: 100%; box-sizing: border-box; }
+.legend { position: absolute; left: 10px; bottom: 8px; display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 0.75rem; color: var(--muted); pointer-events: none; }
+.legend span.note { font-style: italic; }
+.legend span.note::before { display: none; }
+.legend span::before { content: ""; display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 5px; background: var(--c); }
+aside { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px; overflow-y: auto; min-height: 0; min-width: 0; }
+.eyebrow { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.pill { font-family: var(--font-mono); font-size: 0.7rem; text-transform: none; letter-spacing: 0; padding: 1px 7px; border-radius: 99px; border: 1px solid currentColor; }
+.pill.high { color: var(--hi); } .pill.medium { color: var(--mid); } .pill.low { color: var(--lo); }
+.pill.talk { color: var(--accent); margin-right: 6px; }
+.pill.poster { color: var(--g3); margin-right: 6px; }
+.pill.industry { color: var(--g4); margin-right: 6px; } .pill.demo { color: var(--g2); margin-right: 6px; } .pill.journal { color: var(--g5); margin-right: 6px; }
+.plist .track { color: var(--muted); font-size: 0.8rem; margin-right: 6px; }
+.pill.lead { color: var(--muted); margin-left: 6px; }
+.variants { color: var(--muted); font-weight: 500; font-size: 0.8em; }
+.cat { border-top: 1px solid var(--line); }
+.cat > summary { cursor: pointer; padding: 6px 0; font-size: 0.9rem; }
+.cat > summary b { font-family: var(--font-display); }
+.cat > summary .muted { font-size: 0.82rem; }
+.cat[open] > summary { color: var(--accent); }
+.cat table { margin: 0 0 8px; }
+aside h2 { font-family: var(--font-display); font-size: 1.3rem; line-height: 1.25; margin: 6px 0 4px; text-wrap: balance; }
+aside h3 { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.07em; color: var(--muted); margin: 16px 0 6px; }
+aside p { margin: 0 0 8px; }
+aside a { color: var(--accent); text-underline-offset: 2px; overflow-wrap: anywhere; }
+.muted { color: var(--muted); }
+.rev .pop .ctl { position: static; }
+.rev .pop .ctl input { min-width: 0; }
+.rev .chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0 10px; }
+.rev .chips span { display: inline-flex; align-items: center; gap: 4px; padding: 2px 4px 2px 10px; border-radius: 99px; border: 1px solid var(--accent); color: var(--fg); font-size: 0.85rem; }
+.rev .chips button { font: inherit; border: 0; background: transparent; color: var(--muted); cursor: pointer; padding: 0 4px; }
+.rev .pop .go { width: 100%; background: var(--accent); border-color: var(--accent); color: var(--surface); font-weight: 600; }
+.revlist { list-style: none; padding: 0; margin: 8px 0 0; }
+.revlist li { padding: 9px 0; border-top: 1px solid var(--line); }
+.revlist li:first-child { border-top: 0; }
+.revlist .who { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.revlist .who a { font-weight: 600; color: var(--fg); }
+.revlist .score { margin-left: auto; color: var(--muted); font-size: 0.8rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.revlist .note { font-size: 0.88rem; margin: 2px 0 0; }
+.revlist .note.ok::before { content: "✓ "; color: var(--hi); font-weight: 700; }
+.revlist .note.warn::before { content: "! "; color: var(--mid); font-weight: 700; }
+.revlist .meta { color: var(--muted); font-size: 0.8rem; margin: 2px 0 0; }
+.revbtn { font: inherit; font-size: 0.85rem; padding: 4px 10px; border-radius: 6px; border: 1px solid var(--accent); background: transparent; color: var(--accent); cursor: pointer; margin: 4px 0 8px; }
+.sup .pop p.mail { color: var(--fg); font-weight: 600; word-break: break-all; }
+.plist { list-style: none; padding: 0; margin: 0; }
+.plist li { padding: 5px 0; border-top: 1px solid var(--line); }
+.plist li:first-child { border-top: 0; }
+.plist li.offcf { opacity: .5; }
+.offcf { opacity: .5; }
+.plist .yr { font-family: var(--font-mono); font-size: 0.78rem; color: var(--muted); margin-right: 6px; }
+.plist .au { color: var(--muted); font-size: 0.85rem; }
+.links { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+.links button { font: inherit; font-size: 0.8rem; padding: 3px 9px; border-radius: 99px; cursor: pointer; border: 1px solid var(--line); background: transparent; color: var(--fg); }
+.links button small { color: var(--muted); font-family: var(--font-mono); font-size: 0.68rem; margin-right: 4px; }
+.links button:hover { border-color: var(--accent); }
+.kpis { display: grid; grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); gap: 8px; margin: 6px 0 4px; }
+.kpi { border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; }
+.kpi b { display: block; font-size: 1.25rem; font-variant-numeric: tabular-nums; font-family: var(--font-display); }
+.kpi span { font-size: 0.75rem; color: var(--muted); }
+table { border-collapse: collapse; width: 100%; font-size: 0.85rem; }
+td, th { text-align: left; padding: 3px 6px 3px 0; border-top: 1px solid var(--line); vertical-align: top; }
+th { color: var(--muted); font-weight: 600; font-size: 0.75rem; }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+.bar { display: inline-block; height: 8px; border-radius: 4px; background: var(--accent); opacity: 0.7; vertical-align: 1px; }
+/* "Conferences" button: a pop-up list of the conferences joined in a combined atlas */
+.confs { position: relative; }
+.confs > summary { list-style: none; }
+.confs > summary::-webkit-details-marker { display: none; }
+.confs > summary::after { content: " ▾"; color: var(--muted); }
+.confs[open] > summary::after { content: " ▴"; }
+.confs .pop {
+  position: absolute; right: 0; top: calc(100% + 6px); z-index: 20; width: min(660px, calc(100vw - 32px));
+  max-height: min(70vh, 620px); overflow-y: auto; box-sizing: border-box; padding: 12px 14px;
+  background: var(--surface); border: 1px solid var(--line); border-radius: 10px;
+  box-shadow: 0 10px 30px rgb(0 0 0 / 0.18); font-size: 0.88rem;
+}
+.sup .pop { width: min(340px, calc(100vw - 32px)); }
+.sup .pop p { margin: 0 0 10px; color: var(--muted); line-height: 1.45; }
+.sup .pop a { display: block; padding: 8px 10px; margin: 6px 0 0; border: 1px solid var(--line); border-radius: 8px; color: var(--fg); text-decoration: none; }
+.sup .pop a:hover { border-color: var(--accent); color: var(--accent); }
+.confs .pop h3 { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.07em; color: var(--muted); margin: 0 0 6px; }
+.confs .ctl { display: flex; gap: 8px; margin: 0 0 6px; position: sticky; top: -12px; background: var(--surface); padding: 4px 0; }
+.confs .ctl input { flex: 1; width: auto; }
+.confs .row { padding: 6px 0; border-top: 1px solid var(--line); }
+.confs .row:first-child { border-top: 0; }
+.confs .row > label { display: flex; gap: 7px; align-items: baseline; cursor: pointer; }
+.confs .row .name { color: var(--muted); }
+.confs .row b { font-family: var(--font-display); }
+.confs .dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: var(--c); margin-right: 7px; vertical-align: 0; }
+.confs .nums { color: var(--muted); font-size: 0.78rem; font-variant-numeric: tabular-nums; margin: 1px 0 0 22px; display: flex; flex-wrap: wrap; gap: 2px 10px; align-items: center; }
+.confs .nums button { font: inherit; font-size: 0.76rem; padding: 0 8px; border-radius: 99px; cursor: pointer; border: 1px solid var(--line); background: transparent; color: var(--fg); }
+.confs .nums button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); }
+.confs .acts { display: flex; flex-wrap: wrap; gap: 6px 12px; align-items: center; }
+.confs .acts a { color: var(--accent); text-underline-offset: 2px; font-size: 0.82rem; }
+.confs .acts button { font: inherit; font-size: 0.8rem; padding: 2px 9px; border-radius: 99px; cursor: pointer; border: 1px solid var(--line); background: transparent; color: var(--fg); }
+.confs .acts button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); }
+/* "Show": the kinds of papers, talks and roles, in the row of filters */
+.kinds .pop { left: 0; right: auto; width: min(340px, calc(100vw - 32px)); }
+.kinds .pop h3:not(:first-of-type) { margin-top: 10px; }
+.kinds .pop label { display: flex; gap: 8px; align-items: baseline; padding: 4px 0; cursor: pointer; color: var(--fg); }
+.kinds .pop label .n { margin-left: auto; color: var(--muted); font-size: 0.8rem; font-variant-numeric: tabular-nums; }
+.confs .foot { color: var(--muted); font-size: 0.8rem; margin: 8px 0 0; }
+code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
+@media (max-width: 760px) {
+  html, body { height: auto; }
+  .app { height: auto; }
+  .main { grid-template-columns: minmax(0, 1fr); }
+  .netwrap, #net { height: 62vh; }
+  .tools { margin-left: 0; }
+  .confs .pop { right: auto; left: 0; }
+}
+</style>
+<!-- Visit counter: GoatCounter, no cookies, no personal data. -->
+<script data-goatcounter="https://atlas-science.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</head>
+<body>
+<div class="app">
+  <header>
+    <div>
+      <h1 id="h1">Extreme Classification Authors Atlas</h1>
+      <div class="sub" id="stats"></div>
+    </div>
+    <div class="tools">
+      <div class="mode" role="group" aria-label="View mode">
+        <button type="button" class="plain" data-mode="light" title="Light view, like a printed star atlas">☉ Star Chart</button>
+        <button type="button" class="plain" data-mode="dark" title="Dark view, like the night sky">✦ Galaxy</button>
+      </div>
+      <details class="confs sup rev" id="w-rev">
+        <summary class="plain" id="rev-btn">🔍 Find reviewers</summary>
+        <div class="pop">
+          <h3>Find reviewers</h3>
+          <p>Type the authors of a paper, one by one: a name, then Enter or “Add”. One author is enough. The atlas lists people who write on similar topics but have no joint papers with any of them.</p>
+          <div class="ctl">
+            <input type="search" id="rev-q" list="rev-names" placeholder="Author name…" aria-label="Author name" autocomplete="off">
+            <button type="button" class="plain" id="rev-add">Add</button>
+          </div>
+          <div class="chips" id="rev-chips"></div>
+          <button type="button" class="plain go" id="rev-go">🔍 Find reviewers</button>
+          <datalist id="rev-names"></datalist>
+          <p class="foot" id="rev-msg"></p>
+        </div>
+      </details>
+      <details class="confs sup" id="w-msg" hidden>
+        <summary class="plain" id="msg-btn">✉ Suggestions &amp; corrections</summary>
+        <div class="pop" id="msg-pop"></div>
+      </details>
+      <details class="confs sup" id="w-sup" hidden>
+        <summary class="plain" id="sup-btn">♥ Support</summary>
+        <div class="pop" id="sup-pop"></div>
+      </details>
+      <details class="confs" id="w-confs" hidden>
+        <summary class="plain" id="confs-btn">Conferences</summary>
+        <div class="pop" id="confs-pop">
+          <h3 id="confs-h"></h3>
+          <div class="ctl">
+            <input type="search" id="confs-q" placeholder="Find a conference…" aria-label="Find a conference">
+            <button type="button" class="plain" data-cf="all">all</button>
+          </div>
+          <div id="confs-rows"></div>
+          <p class="foot" id="confs-foot"></p>
+        </div>
+      </details>
+      <input type="search" id="q" placeholder="Find an author or a paper…" aria-label="Find an author or a paper">
+    </div>
+  </header>
+  <div class="filters">
+    <label><span id="l-years">Years</span> <input type="number" id="y0" min="1987" max="2030"> – <input type="number" id="y1" min="1987" max="2030"></label>
+    <label><span id="l-color">Colour</span>
+      <select id="color">
+        <option value="group">group</option>
+        <option value="first">first year</option>
+        <option value="conf">confidence</option>
+        <option value="cfr" hidden>conference</option>
+      </select></label>
+    <label>Bright
+      <select id="hl">
+        <option value="all">everyone</option>
+        <option value="authors">paper authors</option>
+        <option value="speakers">speakers of talks</option>
+        <option value="chairs">session chairs</option>
+        <option value="panels">panel members</option>
+        <option value="posters" hidden>poster authors</option>
+      </select></label>
+    <label><input type="checkbox" id="big"> <span id="l-big">only the largest group</span></label>
+    <label><input type="checkbox" id="solo"> <span id="l-solo">hide authors without co-authors</span></label>
+    <details class="confs kinds" id="w-kinds">
+      <summary class="plain" id="kinds-btn">Show: everything</summary>
+      <div class="pop">
+        <div class="ctl"><button type="button" class="plain" id="kinds-all">all</button></div>
+        <div id="kinds-rows"></div>
+        <p class="foot">The map, the lists and the numbers follow the ticked kinds. Each work is counted once, in one kind.</p>
+      </div>
+    </details>
+    <label title="Count only the papers, posters and other joint works where the person is the first author (usually the one who did most of the work; some papers list their authors in the order of the alphabet)"><input type="checkbox" id="lead"> <span>first authors only</span></label>
+    <label id="w-bridges" hidden title="Bands between the galaxies of the ticked conferences: the number of people who took part in both"><input type="checkbox" id="bridges"> <span>bridges between conferences</span></label>
+    <button class="plain" id="back" aria-label="Back to the previous view" title="Back to the previous view" disabled>←</button>
+    <button class="plain" id="home" aria-label="Start again: show everything" title="Start again: show everything">⌂</button>
+  </div>
+  <div class="main">
+    <div class="netwrap">
+      <div id="net" aria-label="Co-authorship graph"></div>
+      <div class="legend" id="legend"></div>
+    </div>
+    <aside id="card" aria-live="polite"></aside>
+  </div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/vis-network@9.1.9/standalone/umd/vis-network.min.js"></script>
+<script src="atlas.js"></script>
+<script>
+// The page. It is a function, so that a universe kept in parts (see the loader at the end) can set it up
+// again, with more conferences, whenever more parts have come. API is null for an atlas in one file.
+function atlasBoot(A, API) {
+  const SP = API ? A.split : null, SUM = SP ? SP.summary : null;
+  // every listener added while the page is set up is taken away again when it is set up anew
+  const ac = new AbortController(), addL = EventTarget.prototype.addEventListener;
+  EventTarget.prototype.addEventListener = function (t, f, o) {
+    return addL.call(this, t, f, o === undefined || typeof o === "boolean" ? { capture: !!o, signal: ac.signal } : Object.assign({ signal: ac.signal }, o));
+  };
+  try {
+  const P = A.people, PP = A.papers;
+  // meta: the settings of this atlas (data/atlas.yaml). A combined atlas of several conferences
+  // also has A.conferences, and every workshop and paper has "c", the number of its conference.
+  const M = A.meta || { short: "", name: "", edition_word: "workshop", repo: "", intro: "", gaps: "", talks_note: "" };
+  const CONFS = A.conferences || [{ short: M.short, name: M.name, site: M.site || "", repo: M.repo }];
+  const MULTI = CONFS.length > 1;
+  const cOf = x => CONFS[x.c || 0];
+  const Ed = M.edition_word || "workshop", Eds = Ed.charAt(0).toUpperCase() + Ed.slice(1) + "s";
+  const AT = MULTI ? "these conferences" : M.short;     // "at IWLS", or "at these conferences"
+  const T = {
+    en: { title: MULTI ? M.name : `${M.short} Authors Atlas`, find: "Find an author or a paper…", years: "Years", color: "Colour",
+          big: "only the largest group", solo: "hide authors without co-authors",
+          group: "group", first: MULTI ? "first year" : `first ${M.short}`, conf: "confidence", cfr: "conference",
+          stats: (a, s, ns) => `${a} people · ${ns.filter(x => x[0]).map(([n, w]) => `${n} ${w}`).join(" + ") || "0 papers"} · ${s} ${Ed}s · click a circle`,
+          talksH: "Talks and panels", kTalks: "keynotes, invited talks, other talks, panels", nt: "Talks",
+          chairH: "Chaired sessions", kSess: "sessions with a named chair",
+          dblpLink: d => `dblp page ${d}`,
+          kind: { keynote: "keynote", invited: "invited talk", talk: "talk", panel: "panel", session: "session", poster: "poster",
+                  industry: "industry paper", demo: "demonstration", journal: "journal paper" },
+          // the list "Show": what a tick box says, the heading of the list in a person's card, the word in the numbers
+          kinds: { paper: ["research papers", MULTI ? "Papers" : `${M.short} papers`, "papers"], industry: ["industry papers", "Industry papers", "industry papers"],
+                   demo: ["demonstrations", "Demonstrations", "demonstrations"], poster: ["posters", "Posters", "posters"],
+                   journal: ["journal papers presented here", "Journal papers presented at the conference", "journal papers"],
+                   talk: ["keynotes, invited and other talks"], panel: ["panels"], session: ["session chairs"] }, leadPill: "first author",
+          leadOf: (n, w, more) => `First author of <b>${n}</b> of ${w} ${more ? "papers, posters and other joint works" : (w === 1 ? "paper" : "papers")}`,
+          leadNote: "First author = the first name in the list of authors: usually the person who did most of the work (some papers list their authors in the order of the alphabet).",
+          role: { moderator: "panel moderator", organizer: "organizer", chair: "session chair" },
+          papersShort: "papers", talksShort: "talks",
+          partNote: "numbers: ticked conferences (all conferences)",
+          talksNote: M.talks_note,
+          person: "author", participant: "participant", papers: MULTI ? "Papers" : `${M.short} papers`, back: "Only this author and the co-authors are bright. Click an empty spot, press Esc or ⌂ to see everyone again.", coauthors: "Co-authors", also: "Also written as",
+          sure: { high: "sure", medium: "check", low: "unsure" }, why: "How sure",
+          whyText: {},
+          intro: M.intro,
+          gaps: M.gaps,
+          kAuthors: "authors", kLeads: "first authors", topLead: "Most papers as first author", kPapers: "papers", kLinks: "co-author links", nums: "Numbers", kGroups: "separate groups", kBig: "in the largest group", kSym: `${Ed}s with data`,
+          top: MULTI ? "Most papers" : `Most ${M.short} papers`, topCo: "Most co-authors", sym: Eds, n: "No.", year: "Year", place: "Place", np: "Papers", cn: "Conf.", inConf: "Took part in",
+          missing: "programme not found yet", upcoming: "upcoming", upcomingH: "Upcoming", dates: "Dates", nk: { industry: "Industry", demo: "Demos", poster: "Posters", journal: "Journal" }, matches: "Matches",
+          legendConf: ["sure", "check (short spelling or speaker only)", "unsure"], legendGroup: ["largest group", "2nd", "3rd", "4th", "5th", "6th", "other"],
+          group_of: (r, n) => r < 0 ? `spoke or chaired a session at ${AT}, no paper` : r === 0 ? `In the largest group: ${n} people linked by chains of co-authors (a co-author of a co-author, and so on)` : (n === 1 ? `No co-authors at ${AT}` : `In group no. ${r + 1}: ${n} people linked by chains of co-authors`) },
+  };
+  const lang = "en";
+  const t = () => T[lang];
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const css = name => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+  const fold = s => s.normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase();
+  const words = s => fold(s).split(/[\s.,'’-]+/).filter(Boolean);
+  const years = PP.map(p => p.y);
+  const Y0 = SP ? SP.years[0] : years.length ? Math.min(...years) : 1987, Y1 = SP ? SP.years[1] : years.length ? Math.max(...years) : 2026;
+  // A universe in parts: a person's numbers over the whole atlas come with the person (t), since some of
+  // the person's conferences may not be loaded yet: [papers, posters, talks, first author, works, items, first year, co-authors]
+  const TOT = P.map(p => p.t || null);
+  const firstYear = P.map((p, i) => TOT[i] ? TOT[i][6] : Math.min(...p.p.map(k => PP[k].y)));
+  // The kinds, each counted apart. Joint work (it joins its authors with lines): research paper, industry paper,
+  // demonstration, poster, journal paper presented at the conference. The rest are talks (keynote, invited talk,
+  // talk), panels and session chairs. Older data have no kind at a paper.
+  const WORK = ["paper", "industry", "demo", "poster", "journal"], KINDS = WORK.concat("talk", "panel", "session");
+  const kindOf = k => { const x = PP[k].k || "paper"; return x === "keynote" || x === "invited" ? "talk" : x; };
+  const isTalk = k => !!PP[k].k && !WORK.includes(PP[k].k);
+  const isKind = x => k => kindOf(k) === x;
+  const isPoster = isKind("poster"), isPaper = isKind("paper");
+  const nWork = P.map((p, i) => TOT[i] ? TOT[i][4] : p.p.filter(k => !isTalk(k)).length);      // all joint works
+  const NWORKS = PP.filter((p, k) => !isTalk(k)).length;
+  // the place of each kind in the person's whole-atlas numbers (TOT); a person without industry papers,
+  // demonstrations and journal papers has no places 8-10
+  const TI = { paper: 0, poster: 1, industry: 8, demo: 9, journal: 10 };
+  const nPost = P.map((p, i) => TOT[i] ? TOT[i][1] : p.p.filter(isPoster).length);
+  // the first author of a joint work: usually the person who did most of the work
+  const nLead = P.map((p, i) => TOT[i] ? TOT[i][3] : p.p.filter(k => !isTalk(k) && PP[k].a[0] === i).length);
+  const isChair = k => PP[k].k === "session";        // a chaired session: a role, not a talk
+  const nTalk = P.map((p, i) => TOT[i] ? TOT[i][2] : p.p.filter(k => isTalk(k) && !isChair(k)).length);
+  const nItems = P.map((p, i) => TOT[i] ? TOT[i][5] : p.p.length);
+  // A universe in parts: which conferences are here now. Until the parts of the ticked conferences have
+  // come, the start card and the numbers come from the summary the build made (SUM).
+  const LOADED = SP ? new Set(SP.loaded) : null, partIn = c => !SP || LOADED.has(c);
+  const everyPart = () => !SP || LOADED.size === A.conferences.length;
+  // how many there are of each kind in the whole atlas; a kind that this atlas does not have is not offered
+  const NKIND = Object.fromEntries(KINDS.map(x => [x, 0]));
+  if (SUM && !everyPart()) {
+    NKIND.paper = SUM.papers; NKIND.poster = SUM.posters; NKIND.panel = SUM.panels || 0; NKIND.session = SUM.sessions;
+    NKIND.talk = SUM.talks - NKIND.panel; ["industry", "demo", "journal"].forEach(x => { NKIND[x] = SUM[x] || 0; });
+  } else PP.forEach((p, k) => { NKIND[kindOf(k)]++; });
+  const HAS = KINDS.filter(x => NKIND[x]), HAS_TALKS = NKIND.talk + NKIND.panel + NKIND.session > 0;
+  const KON = new Set(HAS);                         // the kinds ticked in the list "Show"
+  const on = k => KON.has(kindOf(k));
+  const allKinds = () => KON.size === HAS.length;
+  const talksOn = () => KON.has("talk") || KON.has("panel") || KON.has("session");
+  const leadOn = () => document.getElementById("lead").checked;
+  const bridgesOn = () => document.getElementById("bridges").checked;
+  const byNew = ks => ks.slice().sort((a, b) => PP[b].y - PP[a].y || b - a);   // the newest first
+  // Other spellings that are another form of the name, not only a shorter writing of it, are shown
+  // in brackets after the name: "Alexandre Petrenko (Alex Petrenko)". "A. Petrenko" or a name with
+  // or without a middle name stay only in "Also written as".
+  const nameW = s => fold(s).replace(/[^a-z\s-]/g, " ").split(/[\s-]+/).filter(Boolean);
+  const fits = (x, y) => x === y || (x.length === 1 && y[0] === x) || (y.length === 1 && x[0] === y);
+  function variants(i) {
+    const m = nameW(P[i].name), out = [];
+    P[i].al.forEach(a => {
+      const w = nameW(a);
+      if (!w.length || !m.length) return;
+      const same = w[w.length - 1] === m[m.length - 1] &&
+        (w.slice(0, -1).every(x => m.slice(0, -1).some(y => fits(x, y))) || m.slice(0, -1).every(y => w.slice(0, -1).some(x => fits(x, y))));
+      if (!same && !out.some(o => fold(o) === fold(a))) out.push(a);
+    });
+    return out.slice(0, 3);
+  }
+  const nameWith = i => { const v = variants(i); return v.length ? `${P[i].name} (${v.join(", ")})` : P[i].name; };
+  // Items that join their authors with lines: joint works and talks (not panels) of the ticked kinds.
+  const joins = k => on(k) && PP[k].k !== "panel" && !isChair(k);
+  const coCount = P.map(() => 0);
+  A.edges.forEach(([a, b]) => { coCount[a]++; coCount[b]++; });
+  TOT.forEach((x, i) => { if (x) coCount[i] = x[7]; });
+  const GROUP_TOKENS = ["--g1", "--g2", "--g3", "--g4", "--g5", "--g6"];
+  // Colour "conference" (a combined atlas). Up to 8 ticked conferences: each has its own colour (--g1 ... --g8,
+  // given in the alphabetical order of the ticked ones), and the legend lists exactly them.
+  // More than 8: colours of TOPICS (data/topics.yaml): a galaxy is the mix of the colours of its topics, in the
+  // shares of its papers (FPL: mostly the FPGA colour with some of "architecture"); a person has the colour of
+  // his or her main topic in the ticked conferences; no topic found = grey.
+  const TOPICS = A.topics || [], CONF_TOKENS = GROUP_TOKENS.concat(["--g7", "--g8"]), MAXC = CONF_TOKENS.length;
+  const TOPIC_TOKENS = TOPICS.map((t, k) => "--t" + (k + 1));
+  const byTopic = () => TOPICS.length > 0 && CF.size > MAXC;
+  let SLOT = new Map(), cfMemo = new Map();      // conference -> its colour place; person -> colour (for these ticks)
+  // colours mixed in the OKLab colour space (mixing there keeps the brightness people see); the mix keeps the
+  // average colourfulness of its parts, so a mix of many topics does not fade to grey
+  const hex2lab = h => { const v = [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16) / 255).map(c => c <= 0.04045 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4);
+    const l = Math.cbrt(0.4122214708 * v[0] + 0.5363325363 * v[1] + 0.0514459929 * v[2]), m = Math.cbrt(0.2119034982 * v[0] + 0.6806995451 * v[1] + 0.1073969566 * v[2]),
+          s = Math.cbrt(0.0883024619 * v[0] + 0.2817188376 * v[1] + 0.6299787005 * v[2]);
+    return [0.2104542553 * l + 0.7936177850 * m - 0.0040720468 * s, 1.9779984951 * l - 2.4285922050 * m + 0.4505937099 * s, 0.0259040371 * l + 0.7827717662 * m - 0.8086757660 * s]; };
+  const lab2hex = ([L, a, b]) => { const l = (L + 0.3963377774 * a + 0.2158037573 * b) ** 3, m = (L - 0.1055613458 * a - 0.0638541728 * b) ** 3, s = (L - 0.0894841775 * a - 1.2914855480 * b) ** 3;
+    return "#" + [4.0767416621 * l - 3.3077115913 * m + 0.2309699292 * s, -1.2684380046 * l + 2.6097574011 * m - 0.3413193965 * s, -0.0041960863 * l - 0.7034186147 * m + 1.7076147010 * s]
+      .map(c => Math.round(255 * Math.min(1, Math.max(0, c <= 0.0031308 ? 12.92 * c : 1.055 * c ** (1 / 2.4) - 0.055)))).map(c => c.toString(16).padStart(2, "0")).join(""); };
+  function mixColours(parts) {     // [[hex, weight], ...] -> hex
+    const w = parts.reduce((s, [, n]) => s + n, 0); if (!w) return css("--gx");
+    const labs = parts.map(([h, n]) => [hex2lab(h), n / w]);
+    const L = labs.reduce((s, [c, f]) => s + f * c[0], 0), a = labs.reduce((s, [c, f]) => s + f * c[1], 0), b = labs.reduce((s, [c, f]) => s + f * c[2], 0);
+    const chroma = labs.reduce((s, [c, f]) => s + f * Math.hypot(c[1], c[2]), 0), k = Math.hypot(a, b) > 1e-6 ? chroma / Math.hypot(a, b) : 0;
+    return lab2hex([L, a * k, b * k]);
+  }
+  let mixMemo = new Map();
+  function confColor(x) {          // the colour of a conference (its galaxy, its dot in the lists): a hex colour
+    if (!byTopic()) return css(SLOT.has(x) ? CONF_TOKENS[SLOT.get(x)] : MULTI && CF.size > MAXC ? CONF_TOKENS[x % MAXC] : "--gx");
+    const key = css("--bg") + "/" + x;
+    if (!mixMemo.has(key)) mixMemo.set(key, mixColours((CONFS[x].tp || []).filter(([k]) => k < TOPIC_TOKENS.length).map(([k, n]) => [css(TOPIC_TOKENS[k]), n])));
+    return mixMemo.get(key);
+  }
+  // a person's topics in the ticked conferences: [[topic, papers], ...], most first
+  // (a universe in parts: tq has the topics of all the person's papers, also in conferences not loaded yet)
+  const topicsOf = i => { const n = new Map(), tq = P[i].tq;
+    if (tq) tq.forEach(([c, tp, m]) => { if (CF.has(c)) n.set(tp, (n.get(tp) || 0) + m); });
+    else P[i].p.forEach(k => { const q = PP[k]; if (q.tp !== undefined && CF.has(q.c || 0)) n.set(q.tp, (n.get(q.tp) || 0) + 1); });
+    return [...n.entries()].sort((a, b) => b[1] - a[1] || a[0] - b[0]); };
+  function slots() { SLOT = new Map(CF.size <= MAXC ? ABC.filter(x => CF.has(x)).map((x, k) => [x, k]) : []); cfMemo = new Map(); }
+  // The conferences shown (a combined atlas): any set of them, all at the start.
+  const CF = new Set(CONFS.map((c, x) => x));
+  // lists of conferences are shown in alphabetical order of their short names
+  const ABC = CONFS.map((c, x) => x).sort((a, b) => CONFS[a].short.localeCompare(CONFS[b].short));
+  slots();
+  const cfOn = x => CF.has(x.c || 0);
+  const tickedIn = () => !SP || [...CF].every(partIn);           // are the parts of all ticked conferences here?
+  // the first view: every conference, all years, no filter (the build counted its numbers: SUM)
+  const firstView = () => allOn() && !leadOn() && allKinds() && !document.getElementById("big").checked &&
+    !document.getElementById("solo").checked && document.getElementById("hl").value === "all" && (+document.getElementById("y0").value || Y0) === Y0 && (+document.getElementById("y1").value || Y1) === Y1;
+  // When only some conferences are ticked, a person's numbers are shown for the ticked conferences,
+  // with all of the person's numbers in brackets: "3 (12) papers".
+  const partCf = () => MULTI && CF.size < CONFS.length;
+  // ti: the place of this number in the person's whole-atlas numbers (TOT)
+  const cnt = (i, f, ti) => { const a = P[i].p.filter(f), all = TOT[i] && ti !== undefined ? TOT[i][ti] || 0 : a.length;
+    return [partCf() ? a.filter(k => cfOn(PP[k])).length : all, all]; };
+  const both = ([s, a]) => partCf() ? `${s} (${a})` : `${a}`;
+  const isLead = i => k => !isTalk(k) && PP[k].a[0] === i;
+  const allOn = () => CF.size === CONFS.length;
+  const GAL = A.galaxies || null;              // the "universe" view: one galaxy per conference
+  // Branches: a workshop held with several conferences in different years has its galaxy in one of them and a
+  // branch, a small circle at the edge, in each of the others, with the people of the meetings held there.
+  // Example: ROSS lies in SC, with branches in HPDC (2015-19) and ICS (2011-14). A branch: c = the workshop,
+  // in = the conference, e = the numbers of the meetings. SPOTS: all galaxies, then all branches; the id of a
+  // galaxy is the number of its conference, the id of a branch comes after the last conference.
+  const NC = CONFS.length, BR = (GAL && A.branches || []).map((b, k) => Object.assign({ id: NC + k, br: true, eds: new Set(b.e) }, b));
+  const SPOTS = (GAL || []).map(g => Object.assign({ id: g.c }, g)).concat(BR);
+  const spotOn = g => CF.has(g.c) && (!g.br || CF.has(g.in));      // a branch is shown when both its workshop and its conference are ticked
+  // ... and a branch with nobody left in it (years, "first authors only") is not drawn: ROSS at ICS in 2020-2026
+  const spotDrawn = g => spotOn(g) && (!g.br || !partIn(g.c) || GN.get(g.id) > 0);
+  const BR_OF = new Map(); BR.forEach(b => (BR_OF.get(b.c) || BR_OF.set(b.c, []).get(b.c)).push(b));
+  // the spots of a paper: the galaxy of its conference and, for a meeting held with another conference, the branch there
+  const spotsOf = k => { const c = PP[k].c || 0, bs = BR_OF.get(c); return bs ? [c].concat(bs.filter(b => b.eds.has(PP[k].n) && spotOn(b)).map(b => b.id)) : [c]; };
+  const inSpot = (k, id) => id < NC ? (PP[k].c || 0) === id : spotsOf(k).includes(id);
+  // "SASO", "ROSS at ICS"
+  const plain = c => CONFS[c].short.replace(/ \(.*\)$/, "");
+  const spotName = id => id < NC ? CONFS[id].short : `${plain(BR[id - NC].c)} at ${plain(BR[id - NC].in)}`;
+  // A workshop galaxy lies (partly) inside its host conference: it has a host ("in"), or its centre is in a bigger galaxy.
+  // (A workshop held with the host only some years sticks out of it, its centre may be outside: WORKS out of HPDC.)
+  // Its name is written in another, lighter font (IBM Plex Sans Condensed), smaller, and only once it is big enough to read on the screen
+  // (it grows when one zooms in). Example: FlexScience inside HPDC.
+  const INSIDE = new Set((GAL || []).filter(g => g.in !== undefined || GAL.some(h => h.r > g.r && Math.hypot(g.x - h.x, g.y - h.y) <= h.r + 1)).map(g => g.c));
+  // A long name is written in two lines: "FlexScience (ScienceCloud)" -> "FlexScience" / "(ScienceCloud)"
+  const twoLines = s => {
+    if (s.length <= 12) return [s];
+    const k = s.indexOf(" (");
+    if (k > 0) return [s.slice(0, k), s.slice(k + 1)];
+    const sp = [...s.matchAll(/ /g)].map(m => m.index);
+    if (s.length <= 18 || !sp.length) return [s];
+    const m = sp.reduce((a, b) => Math.abs(b - s.length / 2) < Math.abs(a - s.length / 2) ? b : a);
+    return [s.slice(0, m), s.slice(m + 1)];
+  };
+  // Where and how the name of galaxy g is written at zoom sc: lines, font size (in map units), the
+  // y of the first line, its font (font(size) gives the same font at another size), and whether it is
+  // shown at all. Every name stands at the top of its galaxy, also the name of a conference with many
+  // workshops inside it (owner 2026-12-21: "SC at the top, like the other conferences").
+  const galLabel = (g, sc) => {
+    const ws = g.br || INSIDE.has(g.c), lines = twoLines(CONFS[g.c].short);
+    const px = ws ? Math.min(14, g.r * sc * 0.3) : Math.max(9, Math.min(22, g.r * sc * 0.45));
+    const fs = px / sc, font = ws ? f => `500 ${f * 1.05}px IBM Plex Sans Condensed, Arial Narrow, sans-serif`
+      : f => `700 ${f}px Instrument Sans, system-ui, sans-serif`;
+    return { lines, px, fs, ws, show: px >= 7, y: g.y - g.r * 0.92 + fs, font };
+  };
+  // In the universe view a person who took part in several conferences is a circle in EVERY galaxy
+  // where he or she has papers or talks: the circle at home (P[i]) and a copy in each other galaxy
+  // (P[i].cp: [conference, x, y]; P[i].bp: [branch, x, y] for the branches). Circles are numbered: 0..NP-1 the
+  // people at home, then the copies.
+  const NP = P.length, CP = [], cpAt = new Map();
+  const cpOf = p => (p.cp || []).concat(BR.length ? (p.bp || []).map(([k, x, y]) => [NC + k, x, y]) : []);
+  if (GAL) P.forEach((p, i) => cpOf(p).forEach(([c, x, y]) => { cpAt.set(i + "/" + c, NP + CP.length); CP.push([i, c, x, y]); }));
+  const own = v => v < NP ? v : CP[v - NP][0];                      // the person of a circle
+  const gOf = v => v < NP ? P[v].h : CP[v - NP][1];                 // its galaxy (or branch: see SPOTS)
+  const nX = v => v < NP ? P[v].x : CP[v - NP][2], nY = v => v < NP ? P[v].y : CP[v - NP][3];
+  const nodeIn = (i, c) => (P[i].h === c || !cpAt.has(i + "/" + c)) ? i : cpAt.get(i + "/" + c);
+  const nodesOf = i => [i].concat(cpOf(P[i]).map(([c]) => cpAt.get(i + "/" + c)));
+  const NORD = [...Array(NP + CP.length).keys()].sort((u, v) => own(u) - own(v) || u - v);   // the most active first
+  // A line between two circles a < b has the number key a * NV + b (numbers are much faster than "a-b" texts).
+  const NV = NP + CP.length, pkey = (a, b) => a < b ? a * NV + b : b * NV + a, kA = k => Math.floor(k / NV), kB = k => k % NV;
+  // people in each galaxy (at home or as a copy) who are shown now: counted again at every paint, so the
+  // number under a galaxy's name follows the years, "first authors only" and the other options
+  const GN = new Map();
+  const countGN = () => {
+    GN.clear();
+    if (GAL && VIS) P.forEach((p, i) => {
+      if (!VIS.showN[i]) return;
+      const cs = new Set(); p.p.forEach(k => { if (VIS.mine(k, i)) spotsOf(k).forEach(c => cs.add(c)); });
+      cs.forEach(c => GN.set(c, (GN.get(c) || 0) + 1));
+    });
+  };
+
+  function colorOf(i, mode) {
+    const p = P[i];
+    if (mode === "cfr") {
+      if (cfMemo.has(i)) return cfMemo.get(i);
+      let c;
+      if (byTopic()) { const tp = topicsOf(i); c = css(tp.length && tp[0][0] < TOPIC_TOKENS.length ? TOPIC_TOKENS[tp[0][0]] : "--gx"); }
+      else { const cs = new Set((p.cs || p.p.map(k => PP[k].c || 0)).filter(x => CF.has(x)));
+        c = cs.size > 1 ? css("--fg") : cs.size ? confColor([...cs][0]) : css("--gx"); }
+      cfMemo.set(i, c);
+      return c;
+    }
+    if (mode === "conf") return css(p.c === "high" ? "--hi" : p.c === "medium" ? "--mid" : "--lo");
+    if (mode === "first") {
+      // sequential: early years = light, recent = dark accent
+      const f = (firstYear[i] - Y0) / Math.max(1, Y1 - Y0);
+      return `color-mix(in oklab, var(--accent) ${Math.round(25 + 75 * f)}%, var(--surface))`;
+    }
+    return css(p.g >= 0 && p.g < 6 ? GROUP_TOKENS[p.g] : "--gx");
+  }
+  function resolve(c) {   // vis-network draws on canvas: turn color-mix() into a plain colour
+    if (!c.startsWith("color-mix")) return c;
+    const el = document.createElement("span"); el.style.color = c; document.body.appendChild(el);
+    const v = getComputedStyle(el).color; el.remove(); return v;
+  }
+
+  const nodes = new vis.DataSet(), edges = new vis.DataSet();
+  function visible() {
+    const y0 = +document.getElementById("y0").value || Y0, y1 = +document.getElementById("y1").value || Y1;
+    const big = document.getElementById("big").checked, solo = document.getElementById("solo").checked;
+    const lead = leadOn();
+    const inRange = PP.map((p, k) => p.y >= y0 && p.y <= y1 && on(k) && cfOn(p));
+    // "first authors only": a person counts by the joint works he or she wrote as the first author
+    const mine = (k, i) => inRange[k] && (!lead || (!isTalk(k) && PP[k].a[0] === i));
+    const showN = P.map((p, i) => p.p.some(k => mine(k, i)) && (!big || p.g === 0));
+    // the universe view: a circle in every galaxy where the person has something shown; with an author
+    // (or the possible reviewers) chosen, everyone is one circle again, the chosen one with the copies
+    const col = !GAL || focusSet !== null;
+    const cin = col ? null : P.map((p, i) => showN[i] ? new Set(p.p.filter(k => mine(k, i)).flatMap(spotsOf)) : null);
+    const at = (i, c) => col ? i : nodeIn(i, c);
+    const showV = v => { const i = own(v); return showN[i] && (col ? v < NP : cin[i].has(gOf(v))); };
+    const pair = new Map(), byPaper = new Set(), same = new Set();   // byPaper: pairs who wrote a paper together
+    PP.forEach((p, k) => {
+      if (!inRange[k] || !joins(k)) return;
+      (col ? [p.c || 0] : spotsOf(k)).forEach(c => {
+        const vs = p.a.map(i => at(i, c));
+        for (let x = 0; x < vs.length; x++) for (let z = x + 1; z < vs.length; z++) {
+          const a = Math.min(vs[x], vs[z]), b = Math.max(vs[x], vs[z]);
+          if (a === b || !showV(a) || !showV(b)) continue;
+          const key = a * NV + b; pair.set(key, (pair.get(key) || 0) + 1);
+          if (!isTalk(k)) byPaper.add(key);
+        }
+      });
+    });
+    if (solo) {
+      const has = new Set(); pair.forEach((w, k) => { has.add(own(kA(k))); has.add(own(kB(k))); });
+      P.forEach((p, i) => { if (!has.has(i)) showN[i] = false; });
+    }
+    // the chosen person's circles in other galaxies: a dashed line from the main circle to each
+    if (GAL && col && focus !== null && showN[focus])
+      nodesOf(focus).slice(1).forEach(v => { if (P[focus].p.some(k => mine(k, focus) && inSpot(k, gOf(v)))) {
+        const key = pkey(focus, v); pair.set(key, 1); same.add(key); } });
+    return { showN, showV, col, mine, pair, byPaper, same, y0, y1, inRange };
+  }
+  // Names of all people would cover the picture when it is zoomed out.
+  // So far away we write only the names of the most active authors; close up, everyone's.
+  const ranks = P.map((p, i) => i).sort((a, b) => nItems[b] - nItems[a] || coCount[b] - coCount[a]);
+  const keyPeople = new Set(ranks.slice(0, 40));
+  let closeUp = false;
+  // Focus: when one author is chosen, only this author and the co-authors stay bright;
+  // everything else fades, so the names of other people do not cover the picture.
+  let focus = null, focusSet = null, revMode = false, revIds = null;   // revMode: the possible reviewers are shown around the author
+  function setFocus(i) {
+    focus = i; revMode = false; revIds = null;
+    focusSet = null;
+    if (i === null || i === undefined) { focus = null; return; }
+    focusSet = new Set([i]);
+    P[i].p.forEach(k => { if (joins(k)) PP[k].a.forEach(j => focusSet.add(j)); });
+  }
+  // "Bright": show only one kind of taking part brightly, fade everybody else.
+  const SPEAK = new Set(["keynote", "invited", "talk"]);
+  const ROLE = {
+    authors: i => nWork[i] > 0,
+    speakers: i => P[i].p.some(k => SPEAK.has(PP[k].k)),
+    chairs: i => P[i].p.some(k => PP[k].k === "session"),
+    panels: i => P[i].p.some(k => PP[k].k === "panel"),
+    posters: i => nPost[i] > 0,
+  };
+  let hlSet = null;
+  function setHighlight(v) {
+    hlSet = ROLE[v] ? new Set(P.map((p, i) => i).filter(ROLE[v])) : null;
+  }
+  // With "Bright" on and no author chosen, the bright people keep a readable size on screen
+  // however far the picture is zoomed out: sizes are divided by the zoom.
+  const hlBig = i => hlSet && !focusSet && hlSet.size <= 150 && hlSet.has(i);
+  function hlLook(i) {
+    const sc = (typeof net !== "undefined" && net.getScale()) || 1;
+    return { size: Math.min(9, 3 + Math.sqrt(nItems[i])) / Math.min(1, sc),
+             font: { size: 13 / Math.min(1, sc), color: css("--fg"), face: "Instrument Sans, system-ui, sans-serif",
+                     strokeWidth: 3 / Math.min(1, sc), strokeColor: css("--surface") } };
+  }
+  const bright = i => (!focusSet || focusSet.has(i)) && (!hlSet || hlSet.has(i));
+  const labelFor = i => focusSet ? (focusSet.has(i) ? P[i].name : undefined)
+    : hlSet ? (hlSet.has(i) && (hlSet.size <= 150 || closeUp || keyPeople.has(i)) ? P[i].name : undefined)
+    : ((closeUp || keyPeople.has(i)) ? P[i].name : undefined);
+  // "Like a map": in the universe view (a combined atlas) the page does not give all people to the
+  // drawing library at once - with tens of thousands of circles and lines a phone needs half a minute
+  // to start and seconds for every move. From far away each galaxy is a ready-made picture ("dust"),
+  // drawn once into a small image. Real circles you can click are added only for the people in view
+  // when you come close, the most active first, at most NMAX at a time; the rest come when you zoom in.
+  const LOD = !!GAL;
+  const NEAR = 0.2;                                         // zoom from which real circles are drawn
+  const NMAX = Math.min(innerWidth, innerHeight) < 700 ? 900 : 2500;
+  const BRIDGE_T0 = 0.05, BRIDGE_T1 = 0.14;                // zoom where bridges give way to the real lines
+  let CROSS = new Float32Array(0), CROSS_MID = CROSS;       // lines between people of two galaxies: x0 y0 x1 y1 ...
+  const CROSS_TOP = 150;
+  let SHARED = [];                                          // bridges: [conference, conference, people in both]
+  let VIS = null, look = null, lastView = "", fitted = false, adj = null, drawn = new Set(), drawnE = new Set(), capHit = false, dust = [];
+  // after every move or zoom: which people are in view now (a short pause first, so a quick pinch is not slowed)
+  let lodT = null;
+  const lodLater = () => { if (!LOD || !VIS) return; clearTimeout(lodT); lodT = setTimeout(() => { syncDrawn(); zoomLoad(); }, 150); };
+  // A universe in parts: what must be here now. The parts of the galaxies you came close to; with any
+  // option changed (years, first authors only...) the parts of all ticked conferences, so that every
+  // number is right; with a person chosen, every conference of this person.
+  const zoomWant = new Set();
+  function needed() {
+    if (!SP) return [];
+    const want = new Set(zoomWant);
+    if (!firstView()) CF.forEach(c => want.add(c));
+    return [...want].filter(c => !partIn(c) && SP.parts[c]);
+  }
+  // while the page is set up again, nothing is loaded: the boxes still show the old choices until restore()
+  let quiet = !!API;
+  const fetchMore = () => { if (quiet) return false; const m = needed(); return m.length ? API.need(m) : false; };
+  function zoomLoad() {
+    // with a person chosen everybody else is faint dust anyway: the galaxy is loaded only once you let go
+    if (!SP || !fitted || focus !== null || scaleNow() < NEAR * 0.6) return;
+    const box = document.getElementById("net");
+    const a = net.DOMtoCanvas({ x: 0, y: 0 }), b = net.DOMtoCanvas({ x: box.clientWidth, y: box.clientHeight });
+    SPOTS.forEach(g => { if (spotOn(g) && !partIn(g.c) && g.x + g.r > a.x && g.x - g.r < b.x && g.y + g.r > a.y && g.y - g.r < b.y) zoomWant.add(g.c); });
+    fetchMore();
+  }
+  const scaleNow = () => { try { return net.getScale(); } catch (e) { return 0; } };   // 0 before the map exists
+  function wanted() {
+    const { showN, showV, col, same } = VIS;
+    if (!LOD) return new Set(NORD.filter(showV));
+    const keep = new Set();
+    if (focusSet) focusSet.forEach(i => { if (showN[i]) keep.add(i); });
+    same.forEach(k => { keep.add(kA(k)); keep.add(kB(k)); });
+    if (hlSet && hlSet.size <= 150) hlSet.forEach(i => { if (showN[i]) (col ? [i] : nodesOf(i)).forEach(v => { if (showV(v)) keep.add(v); }); });
+    capHit = false;
+    // With an author (or the possible reviewers) chosen, only these people are real circles: everyone else
+    // is the faded far picture. So nothing comes and goes while the map flies to them or you move it.
+    if (focusSet) return keep;
+    const sc = fitted ? scaleNow() : 0;            // before the first "show all" the zoom means nothing yet
+    if (sc >= NEAR) {
+      const box = document.getElementById("net");
+      const a = net.DOMtoCanvas({ x: 0, y: 0 }), b = net.DOMtoCanvas({ x: box.clientWidth, y: box.clientHeight });
+      const m = 0.15 * (b.x - a.x);
+      let n = 0;
+      // the circles of the most active people come first
+      for (const v of NORD) {
+        const x = nX(v), y = nY(v);
+        if (!showV(v) || x < a.x - m || x > b.x + m || y < a.y - m || y > b.y + m) continue;
+        if (n >= NMAX) { capHit = true; break; }
+        keep.add(v); n++;
+      }
+    }
+    return keep;
+  }
+  // "Topics: Computer arithmetic 60% · FPGA and reconfigurable computing 40%" (papers in the ticked conferences)
+  function topicLine(i) {
+    if (!TOPICS.length) return "";
+    const tp = topicsOf(i), n = tp.reduce((s, [, m]) => s + m, 0);
+    return n ? "\nTopics: " + tp.slice(0, 4).map(([k, m]) => `${TOPICS[k].name} ${Math.round(100 * m / n)}%`).join(" · ") : "";
+  }
+  // "12 papers + 2 posters": the ticked kinds the person has ("0 papers" for a speaker)
+  function workCounts(i) {
+    const out = WORK.filter(x => KON.has(x) && (TOT[i] ? TOT[i][TI[x]] : P[i].p.some(isKind(x))))
+      .map(x => `${both(cnt(i, isKind(x), TI[x]))} ${t().kinds[x][2]}`);
+    return out.length ? out.join(" + ") : `0 ${t().papersShort}`;
+  }
+  function rowOf(v) {
+    const i = own(v), p = P[i], { mine, col } = VIS, { mode, fg, surface, faded, ring } = look;
+    const off = !bright(i);
+    const c = off ? faded : look.col(i);
+    const rim = i === focus ? fg : c;
+    const [x, y] = ring.get(v) || [nX(v), nY(v)];
+    const on = focusSet && !off;
+    const row = { id: v, label: labelFor(i), x, y,
+      title: `${nameWith(i)} · ${workCounts(i)}` +
+        (nTalk[i] && (KON.has("talk") || KON.has("panel")) ? ` + ${both(cnt(i, k => isTalk(k) && !isChair(k), 2))} ${t().talksShort}` : "") + (nWork[i] ? ` · ${both(cnt(i, isLead(i), 3))} as first author` : "") +
+        (GAL && cpOf(p).length ? ` · ${spotName(gOf(v))} circle` : "") + (partCf() ? ` · ${t().partNote}` : "") + topicLine(i),
+      borderWidth: i === focus ? 3 : 1,
+      color: { background: c, border: rim, highlight: { background: c, border: fg }, hover: { background: c, border: fg } },
+      font: { color: fg, face: "Instrument Sans, system-ui, sans-serif", strokeWidth: 3, strokeColor: surface,
+              bold: i === focus ? { color: fg } : undefined } };
+    // Bright circles get a fixed label size; their size follows the number of papers by hand.
+    // the size: what the person has in this galaxy (all of it when everyone is one circle)
+    const n = p.p.filter(k => mine(k, i) && ((col && v < NP) || inSpot(k, gOf(v)))).length;
+    if (on) { row.size = Math.min(20, 6 + 2.2 * Math.sqrt(n)); row.font.size = i === focus ? 17 : 14; }
+    else if (hlBig(i)) Object.assign(row, hlLook(i));
+    else row.value = n;
+    return row;
+  }
+  function edgeOf(k, w) {
+    const a = kA(k), b = kB(k);
+    const { accent, edge, crossEdge, fadedEdge } = look;
+    // the same person in another galaxy
+    if (VIS.same.has(k)) return { id: k, from: a, to: b, width: 1.2, dashes: [2, 6], color: { color: accent, opacity: 0.7, highlight: accent, hover: accent } };
+    const mine = focus !== null && !revMode && (own(a) === focus || own(b) === focus);
+    const inner = bright(own(a)) && bright(own(b));
+    const cross = GAL && gOf(a) !== gOf(b);
+    const col = mine ? accent : inner ? (cross ? crossEdge : edge) : fadedEdge;
+    // a dashed line: these two only gave a talk together, no joint paper
+    return { id: k, from: a, to: b, value: w, dashes: !VIS.byPaper.has(k), color: { color: col, highlight: accent, hover: accent } };
+  }
+  // Bring the circles on the map in line with what should be seen now: add the new ones, remove the gone ones.
+  function syncDrawn() {
+    const want = wanted();
+    const gone = [...drawn].filter(i => !want.has(i)), come = [...want].filter(i => !drawn.has(i));
+    if (gone.length) {
+      const ge = [];
+      gone.forEach(i => { drawn.delete(i); (adj.get(i) || []).forEach(k => { if (drawnE.delete(k)) ge.push(k); }); });
+      edges.remove(ge); nodes.remove(gone);
+    }
+    if (come.length) {
+      come.forEach(i => drawn.add(i));
+      nodes.add(come.map(rowOf));
+      const er = [];
+      come.forEach(i => (adj.get(i) || []).forEach(k => {
+        if (drawnE.has(k)) return;
+        const a = kA(k), b = kB(k);
+        if (drawn.has(a) && drawn.has(b)) { drawnE.add(k); er.push(edgeOf(k, VIS.pair.get(k))); }
+      }));
+      edges.add(er);
+    }
+  }
+  // The far picture of every galaxy: its people as dots and their lines, drawn once into an image.
+  // It is made a moment after the page is ready, one galaxy at a time (small ones first), so that the
+  // page answers at once; a newer paint() cancels an older, unfinished one.
+  let dustRun = 0;
+  function makeDust() {
+    dust = [];
+    if (!LOD) return;
+    const run = ++dustRun, { showV, pair } = VIS, edgeCol = look.edge;
+    const byG = new Map(SPOTS.map(g => [g.id, []]));
+    pair.forEach((w, key) => { const a = kA(key), b = kB(key);
+      if (gOf(a) === gOf(b) && byG.has(gOf(a))) byG.get(gOf(a)).push(a, b); });
+    const todo = SPOTS.filter(g => !g.br || spotOn(g)).sort((a, b) => a.n - b.n);
+    const one = () => {
+      if (run !== dustRun || !todo.length) return;
+      const g = todo.shift();
+      if (!partIn(g.c)) {               // not loaded yet: the far picture the build made, in the colour of the galaxy
+        const far = g.br ? g.far : SP.parts[g.c] && SP.parts[g.c].far, col = confColor(g.c);
+        if (far) API.image(far.src).then(img => {
+          if (run !== dustRun) return;
+          const R = g.r * 1.05, cv = document.createElement("canvas"); cv.width = img.width; cv.height = img.height;
+          const x = cv.getContext("2d"); x.drawImage(img, 0, 0);
+          x.globalCompositeOperation = "source-in"; x.fillStyle = col; x.fillRect(0, 0, cv.width, cv.height);
+          dust.push({ g, R, cv });
+          try { net.redraw(); } catch (err) { /* the map is not made yet */ }
+        }).catch(() => {});
+        setTimeout(one, 0);
+        return;
+      }
+      // a phone gets smaller pictures: 4 times less memory and much faster to draw, and its screen is small anyway
+      const R = g.r * 1.05, S = Math.round(Math.max(256, Math.min(NMAX < 2500 ? 1024 : 2048, R / 3))), k = S / (2 * R);
+      const cv = document.createElement("canvas"); cv.width = cv.height = S;
+      const x = cv.getContext("2d");
+      const X = v => (v - g.x + R) * k, Y = v => (v - g.y + R) * k;
+      x.globalAlpha = 0.22; x.strokeStyle = edgeCol; x.lineWidth = Math.max(0.5, 2 * k);
+      const e = byG.get(g.id);
+      for (let s = 0; s < e.length; s += 6000) {          // many short paths draw faster than one huge path
+        x.beginPath();
+        for (let j = s; j < Math.min(e.length, s + 6000); j += 2) {
+          const a = e[j], b = e[j + 1]; x.moveTo(X(nX(a)), Y(nY(a))); x.lineTo(X(nX(b)), Y(nY(b)));
+        }
+        x.stroke();
+      }
+      x.globalAlpha = 1;
+      const dot = Math.max(1, 9 * k);
+      let any = 0;
+      for (let j = NORD.length - 1; j >= 0; j--) {      // the most active last, so they lie on top
+        const v = NORD[j], i = own(v);
+        if (gOf(v) !== g.id || !showV(v)) continue;
+        x.fillStyle = bright(i) ? look.col(i) : look.faded;
+        const r = dot * (nItems[i] > 20 ? 1.8 : nItems[i] > 5 ? 1.3 : 1);
+        x.beginPath(); x.arc(X(nX(v)), Y(nY(v)), r, 0, 2 * Math.PI); x.fill(); any++;
+      }
+      if (any) dust.push({ g, R, cv });
+      try { net.redraw(); } catch (err) { /* the map is not made yet */ }
+      setTimeout(one, 0);
+    };
+    setTimeout(one, 0);
+  }
+  // The middle-view lines between galaxies, drawn once into an image of the whole universe (a picture
+  // is redrawn on every move in no time; thousands of long lines are not).
+  let crossImg = null;
+  function makeCrossImg() {
+    crossImg = null;
+    const gs = GAL.filter(g => CF.has(g.c));
+    if (!CROSS_MID.length || !gs.length) return;
+    const x0 = Math.min(...GAL.map(g => g.x - g.r)), x1 = Math.max(...GAL.map(g => g.x + g.r));
+    const y0 = Math.min(...GAL.map(g => g.y - g.r)), y1 = Math.max(...GAL.map(g => g.y + g.r));
+    const k = 2048 / Math.max(x1 - x0, y1 - y0), cv = document.createElement("canvas");
+    cv.width = Math.ceil((x1 - x0) * k); cv.height = Math.ceil((y1 - y0) * k);
+    const c = cv.getContext("2d");
+    c.strokeStyle = look.crossEdge; c.globalAlpha = 0.9; c.lineWidth = 1;
+    for (let s = 0; s < CROSS_MID.length; s += 800) {
+      c.beginPath();
+      for (let j = s; j < Math.min(CROSS_MID.length, s + 800); j += 4) {
+        c.moveTo((CROSS_MID[j] - x0) * k, (CROSS_MID[j + 1] - y0) * k); c.lineTo((CROSS_MID[j + 2] - x0) * k, (CROSS_MID[j + 3] - y0) * k);
+      }
+      c.stroke();
+    }
+    crossImg = { cv, x0, y0, w: x1 - x0, h: y1 - y0 };
+  }
+  function paint() {
+    const mode = document.getElementById("color").value;
+    VIS = visible();
+    countGN();
+    const { showN, pair } = VIS;
+    // colours are read once for the whole picture (reading a colour from the page is slow)
+    const memo = new Map(), cssM = name => memo.has(name) ? memo.get(name) : (memo.set(name, css(name)), memo.get(name));
+    const colMemo = new Map();
+    look = { mode, fg: cssM("--fg"), surface: cssM("--surface"), edge: cssM("--edge"), accent: cssM("--accent"),
+      faded: resolve("color-mix(in oklab, var(--edge) 22%, var(--surface))"),
+      fadedEdge: resolve("color-mix(in oklab, var(--edge) 14%, var(--surface))"),
+      // in the universe view, lines between two galaxies are lighter, so each galaxy stays readable
+      crossEdge: resolve("color-mix(in oklab, var(--edge) 35%, var(--surface))"),
+      col: i => { const c = colorOf(i, mode); if (!colMemo.has(c)) colMemo.set(c, resolve(c)); return colMemo.get(c); },
+      ring: new Map() };
+    // In focus, the co-authors are put on a ring around the chosen author, so their names
+    // do not lie on top of each other. The order on the ring follows their real directions.
+    if (focusSet) {
+      const c = P[focus], others = [...focusSet].filter(j => j !== focus && showN[j]);
+      others.sort((a, b) => Math.atan2(P[a].y - c.y, P[a].x - c.x) - Math.atan2(P[b].y - c.y, P[b].x - c.x));
+      const R = Math.max(110, others.length * 34 / (2 * Math.PI) * 2.2);
+      const a0 = others.length ? Math.atan2(P[others[0]].y - c.y, P[others[0]].x - c.x) : 0;
+      others.forEach((j, k) => {
+        const a = a0 + 2 * Math.PI * k / others.length;
+        look.ring.set(j, [c.x + R * Math.cos(a), c.y + R * Math.sin(a)]);
+      });
+    }
+    adj = new Map();
+    pair.forEach((w, k) => { const a = kA(k), b = kB(k);
+      (adj.get(a) || adj.set(a, []).get(a)).push(k); (adj.get(b) || adj.set(b, []).get(b)).push(k); });
+    if (LOD) {
+      // all lines between two galaxies (for the close view), and for the middle view only the strongest
+      // CROSS_TOP of each pair of galaxies (more joint papers, then more active people first): tens of
+      // thousands of long lines would make every move slow, and from there they merge into one band anyway
+      // With everyone in every galaxy of theirs, a line between two galaxies joins the circles of one
+      // person (home and copy). With one author chosen (one circle each), joint papers across galaxies.
+      const cr = [], byPair = new Map();
+      const line = (a, b, w) => {
+        cr.push(nX(a), nY(a), nX(b), nY(b));
+        const pk = Math.min(gOf(a), gOf(b)) * 100000 + Math.max(gOf(a), gOf(b));
+        (byPair.get(pk) || byPair.set(pk, []).get(pk)).push([w * 1000 + nItems[own(a)] + nItems[own(b)], a, b]); };
+      if (VIS.col) pair.forEach((w, k) => { const a = kA(k), b = kB(k); if (gOf(a) !== gOf(b) && !VIS.same.has(k)) line(a, b, w); });
+      else CP.forEach(([i, c], k) => { if (c < NC && VIS.showV(NP + k) && VIS.showV(i)) line(i, NP + k, 1); });
+      CROSS = Float32Array.from(cr);
+      const top = [];
+      byPair.forEach(l => l.sort((u, v) => v[0] - u[0]).slice(0, CROSS_TOP).forEach(([, a, b]) => top.push(nX(a), nY(a), nX(b), nY(b))));
+      CROSS_MID = Float32Array.from(top);
+      makeCrossImg();
+      // the bridges: for each pair of conferences, the people who took part in both (in the years shown)
+      const sh = new Map();
+      P.forEach((p, i) => {
+        if (!showN[i]) return;
+        const cs = [...new Set(p.p.filter(k => VIS.inRange[k]).map(k => PP[k].c || 0))].sort((u, v) => u - v);
+        for (let x = 0; x < cs.length; x++) for (let z = x + 1; z < cs.length; z++) {
+          const key = cs[x] + "-" + cs[z]; sh.set(key, (sh.get(key) || 0) + 1);
+        }
+      });
+      SHARED = [...sh.entries()].map(([k, n]) => k.split("-").map(Number).concat([n]));
+      if (!everyPart()) SHARED = (A.galaxy_links || []).map(x => x.slice());
+    }
+    nodes.clear(); edges.clear(); drawn = new Set(); drawnE = new Set();
+    syncDrawn();
+    makeDust();
+    stats(showN.reduce((s, v) => s + (v ? 1 : 0), 0));
+    if (SP) fetchMore();
+    legend(mode);
+  }
+  const net = new vis.Network(document.getElementById("net"), { nodes, edges }, {
+    physics: false,
+    nodes: { shape: "dot", borderWidth: 1, scaling: { min: 5, max: 20, label: { enabled: true, min: 12, max: 24, drawThreshold: 7, maxVisible: 40 } } },
+    edges: { smooth: false, scaling: { min: 2, max: 10 }, selectionWidth: 2 },
+    interaction: { dragNodes: false, hover: true, tooltipDelay: 120, hideEdgesOnDrag: true, hideEdgesOnZoom: true },
+  });
+  // The "universe" view of a combined atlas: every conference is a galaxy with a soft glow
+  // behind its people and its name; the name is big when the whole map is seen from far away
+  // and fades when you come close to read the names of the people.
+  // Show the whole map. In the universe view: exactly the galaxies of the ticked conferences, glow and name
+  // included (people of a ticked conference who live in another galaxy may then be outside the view).
+  function fitAll(opt) {
+    fitted = true;
+    const gs = GAL ? GAL.filter(g => CF.has(g.c)) : [];
+    if (!gs.length) return net.fit(opt);
+    const R = g => g.r * 1.15;
+    const x0 = Math.min(...gs.map(g => g.x - R(g))), x1 = Math.max(...gs.map(g => g.x + R(g)));
+    const y0 = Math.min(...gs.map(g => g.y - R(g))), y1 = Math.max(...gs.map(g => g.y + R(g)));
+    const box = document.getElementById("net");
+    const scale = 0.96 * Math.min(box.clientWidth / (x1 - x0), box.clientHeight / (y1 - y0));
+    lastFit = { position: { x: (x0 + x1) / 2, y: (y0 + y1) / 2 }, scale, at: opt && opt.animation ? Date.now() : 0 };
+    net.moveTo({ position: lastFit.position, scale, animation: (opt && opt.animation) || false });
+  }
+  let lastFit = null;
+  if (GAL) {
+    const galColor = c => confColor(c);
+    net.on("beforeDrawing", ctx => {
+      // Bridges between galaxies: one soft band for each pair of conferences that share people (someone who
+      // took part in both). The more such people, the thicker the band (log scale, so a small tie still shows).
+      // Bright from far away, pale when you come close to read the names. The numbers are already in the
+      // atlas file, so this costs no extra loading.
+      {
+        // From far away: bridges. Coming closer, each bridge fades out and the real lines between the
+        // people of the two galaxies (who wrote a paper together) fade in. t: 0 = far, 1 = close.
+        const scB = net.getScale(), t = Math.max(0, Math.min(1, (scB - BRIDGE_T0) / (BRIDGE_T1 - BRIDGE_T0)));
+        const fade = 1 - t, byC = new Map(GAL.map(g => [g.c, g]));
+        const br = bridgesOn();
+        if (br && t > 0 && scB < NEAR && crossImg) {
+          ctx.save(); ctx.globalAlpha = t * (focusSet ? 0.45 : 1);
+          ctx.drawImage(crossImg.cv, crossImg.x0, crossImg.y0, crossImg.w, crossImg.h);
+          ctx.restore();
+        }
+        if (br && t > 0 && scB >= NEAR && CROSS.length) {
+          const near = true, L = CROSS;
+          const box = document.getElementById("net");
+          const lo = net.DOMtoCanvas({ x: 0, y: 0 }), hi = net.DOMtoCanvas({ x: box.clientWidth, y: box.clientHeight });
+          ctx.save(); ctx.globalAlpha = t * (focusSet ? 0.3 : 0.8); ctx.strokeStyle = look.crossEdge;
+          ctx.lineWidth = 1.2 / scB;
+          let n = 0; ctx.beginPath();
+          const inV = (x, y) => x >= lo.x && x <= hi.x && y >= lo.y && y <= hi.y;
+          for (let k = 0; k < L.length; k += 4) {
+            const x0 = L[k], y0 = L[k + 1], x1 = L[k + 2], y1 = L[k + 3];
+            // only the lines that pass through the view; close up, only those that start or end in it
+            if (Math.max(x0, x1) < lo.x || Math.min(x0, x1) > hi.x || Math.max(y0, y1) < lo.y || Math.min(y0, y1) > hi.y) continue;
+            if (near && !inV(x0, y0) && !inV(x1, y1)) continue;
+            ctx.moveTo(x0, y0); ctx.lineTo(x1, y1);
+            // many short paths: one huge path of crossing lines is very slow to draw
+            if (++n % 200 === 0) { ctx.stroke(); ctx.beginPath(); }
+          }
+          ctx.stroke(); ctx.restore();
+        }
+        ctx.save(); ctx.lineCap = "round";
+        if (br && fade > 0) SHARED.forEach(([ca, cb, w]) => {
+          const a = byC.get(ca), b = byC.get(cb);
+          if (!a || !b || !CF.has(ca) || !CF.has(cb) || w < 1) return;
+          const dx = b.x - a.x, dy = b.y - a.y, d = Math.hypot(dx, dy) || 1, ux = dx / d, uy = dy / d;
+          // from centre to centre, under the glow of the galaxies: the band shows best in the space between them
+          const x0 = a.x, y0 = a.y, x1 = b.x, y1 = b.y;
+          const g = ctx.createLinearGradient(x0 + ux * a.r, y0 + uy * a.r, x1 - ux * b.r, y1 - uy * b.r);
+          g.addColorStop(0, galColor(ca) + "66"); g.addColorStop(1, galColor(cb) + "66");
+          ctx.globalAlpha = fade; ctx.strokeStyle = g;
+          ctx.lineWidth = (0.8 + 1.5 * Math.log10(1 + w)) / scB;
+          ctx.beginPath(); ctx.moveTo(x0, y0); ctx.lineTo(x1, y1); ctx.stroke();
+        });
+        // the number of links next to each bridge, in the gap between the two galaxies; the strongest
+        // bridges first, and a number that would cover another one is left out
+        if (br && fade > 0) {
+          const fs = (Math.min(innerWidth, innerHeight) < 700 ? 9 : 12) / scB;
+          // the names of the galaxies (and their "... people" line) are taken first, so numbers do not cover them
+          const placed = SPOTS.filter(g => spotDrawn(g) && galLabel(g, scB).show).map(g => {
+            const L = galLabel(g, scB), w = Math.max(...L.lines.map(l => l.length));
+            return [g.x, L.y - L.fs * 0.1 + (L.lines.length - 1) * L.fs * 0.5, w * L.fs * 0.4 + 30 / scB, L.fs * (0.8 + 0.5 * L.lines.length)];
+          });
+          ctx.globalAlpha = fade; ctx.textAlign = "center"; ctx.textBaseline = "middle";
+          ctx.font = `600 ${fs}px Instrument Sans, system-ui, sans-serif`;
+          ctx.lineWidth = 4 / scB; ctx.strokeStyle = css("--surface"); ctx.fillStyle = css("--muted");
+          SHARED.slice().sort((u, v) => v[2] - u[2]).forEach(([ca, cb, w]) => {
+            const a = byC.get(ca), b = byC.get(cb);
+            if (!a || !b || !CF.has(ca) || !CF.has(cb) || w < 1) return;
+            const dx = b.x - a.x, dy = b.y - a.y, d = Math.hypot(dx, dy) || 1;
+            const pairName = [CONFS[ca].short, CONFS[cb].short].sort((u, v) => u.localeCompare(v)).join("–");
+            const txt = `${w.toLocaleString("en")} ${w > 1 ? "people" : "person"} (${pairName})`, hw = ctx.measureText(txt).width / 2 + 3 / scB, hh = fs * 0.7;
+            // in the gap between the two galaxies (its middle if possible), not inside a third galaxy
+            // (there it would seem to belong to that one) and not on top of another number
+            const ux = dx / d, uy = dy / d, ax = a.x + ux * a.r, ay = a.y + uy * a.r, len = Math.max(0, d - a.r - b.r);
+            let at = null;
+            const clear = (x, y) => !GAL.some(g => g !== a && g !== b && CF.has(g.c) && Math.hypot(x - g.x, y - g.y) < g.r * 0.85)
+              && !placed.some(q => Math.abs(q[0] - x) < q[2] + hw && Math.abs(q[1] - y) < (q[3] || hh) + hh);
+            // first in the gap between the two galaxies (its middle first), then anywhere on the band
+            const cands = [];
+            [0.5, 0.4, 0.6, 0.3, 0.7, 0.2, 0.8].forEach(f => cands.push(len ? [ax + ux * len * f, ay + uy * len * f] : [(a.x + b.x) / 2, (a.y + b.y) / 2]));
+            for (let f = 0.5, st = 0.04; f > 0.1; f -= st) { cands.push([a.x + dx * f, a.y + dy * f], [a.x + dx * (1 - f), a.y + dy * (1 - f)]); }
+            for (const [x, y] of cands) if (clear(x, y)) { at = [x, y]; break; }
+            if (!at) return;
+            const [x, y] = at;
+            placed.push([x, y, hw]);
+            ctx.strokeText(txt, x, y); ctx.fillText(txt, x, y);
+          });
+        }
+        ctx.restore();
+      }
+      // a branch and the galaxy of its workshop: a thin dashed line joins them, from edge to edge (it is one and
+      // the same workshop); shown once the name of one of them can be read
+      BR.forEach(b => {
+        const g = GAL.find(x => x.c === b.c), sc = net.getScale();
+        if (!g || !spotDrawn(b) || focusSet || !(galLabel(g, sc).show || galLabel(b, sc).show)) return;
+        const d = Math.hypot(b.x - g.x, b.y - g.y) || 1, ux = (b.x - g.x) / d, uy = (b.y - g.y) / d;
+        ctx.save(); ctx.globalAlpha = 0.45; ctx.strokeStyle = galColor(b.c); ctx.lineWidth = 1.3 / sc; ctx.setLineDash([7 / sc, 6 / sc]);
+        ctx.beginPath(); ctx.moveTo(g.x + ux * g.r, g.y + uy * g.r); ctx.lineTo(b.x - ux * b.r, b.y - uy * b.r); ctx.stroke(); ctx.restore();
+      });
+      SPOTS.forEach(g => {
+        if (!spotDrawn(g)) return;
+        const r = g.r * 1.15, grd = ctx.createRadialGradient(g.x, g.y, 0, g.x, g.y, r);
+        const col = galColor(g.c);
+        grd.addColorStop(0, col + "2e"); grd.addColorStop(0.6, col + "14"); grd.addColorStop(1, col + "00");
+        ctx.fillStyle = grd; ctx.beginPath(); ctx.arc(g.x, g.y, r, 0, 2 * Math.PI); ctx.fill();
+      });
+      // the far picture of the people: clear from far away, fading out when the real circles are there
+      const sc = net.getScale(), al = sc < NEAR || focusSet ? 1 : capHit ? 0.5 : 0;
+      // the view was moved by the page itself (no zoom event then): check which people are in view
+      const vp = net.getViewPosition(), vk = sc.toFixed(4) + " " + Math.round(vp.x) + " " + Math.round(vp.y);
+      if (vk !== lastView) { lastView = vk; lodLater(); }
+      if (al) {
+        ctx.save(); ctx.globalAlpha = al;
+        dust.forEach(d => ctx.drawImage(d.cv, d.g.x - d.R, d.g.y - d.R, 2 * d.R, 2 * d.R));
+        ctx.restore();
+      }
+    });
+    // How much of the colour the letters of a galaxy name keep (1 = solid, 0.6 = 40% see-through),
+    // and how big an old name in brackets is next to the name itself.
+    const NAME_FILL = 0.6, OLD_NAME = 0.78;
+    // A galaxy name: the outline (in the colour of the page) goes only AROUND the letters, the letters
+    // themselves are filled half see-through. It is drawn on a small canvas of its own, where the inside of
+    // the letters is cut out of the outline, and then put on the map.
+    const nameCv = document.createElement("canvas"), nameCtx = nameCv.getContext("2d");
+    function drawName(ctx, rows, cx, L, sc, col, alpha) {
+      const lw = (L.ws ? 4 : 5) / sc;
+      const t = ctx.getTransform(), k = Math.hypot(t.a, t.b);           // map units -> canvas pixels
+      const n = nameCtx;
+      const widths = rows.map(r => r.segs.map(([txt, f]) => { n.font = L.font(f); return n.measureText(txt).width; }));
+      const w = Math.max(...widths.map(ws => ws.reduce((u, v) => u + v, 0))) + 2 * lw;
+      const top = rows[0].y - L.fs * 1.15 - lw, h = rows[rows.length - 1].y - top + lw + L.fs * 0.3;
+      const W = Math.ceil(w * k) + 2, H = Math.ceil(h * k) + 2;
+      if (W > 4096 || H > 4096 || W < 2 || H < 2) return;
+      if (nameCv.width < W || nameCv.height < H) { nameCv.width = Math.max(W, nameCv.width); nameCv.height = Math.max(H, nameCv.height); }
+      n.setTransform(1, 0, 0, 1, 0, 0); n.clearRect(0, 0, W, H);
+      n.setTransform(k, 0, 0, k, -(cx - w / 2) * k + 1, -top * k + 1);
+      n.textAlign = "left"; n.textBaseline = "bottom"; n.lineJoin = "round";
+      const each = fn => rows.forEach((r, i) => {
+        let x = cx - widths[i].reduce((u, v) => u + v, 0) / 2;
+        r.segs.forEach(([txt, f], j) => { n.font = L.font(f); fn(txt, x, r.y); x += widths[i][j]; });
+      });
+      n.globalCompositeOperation = "source-over"; n.lineWidth = lw; n.strokeStyle = css("--surface");
+      each((txt, x, y) => n.strokeText(txt, x, y));
+      n.globalCompositeOperation = "destination-out"; n.fillStyle = "#000";
+      each((txt, x, y) => n.fillText(txt, x, y));
+      n.globalCompositeOperation = "source-over"; n.globalAlpha = NAME_FILL; n.fillStyle = col;
+      each((txt, x, y) => n.fillText(txt, x, y));
+      n.globalAlpha = 1;
+      ctx.save(); ctx.globalAlpha = alpha;
+      ctx.drawImage(nameCv, 0, 0, W, H, cx - w / 2 - 1 / k, top - 1 / k, W / k, H / k);
+      ctx.restore();
+    }
+    net.on("afterDrawing", ctx => {
+      const sc = net.getScale(), a = Math.max(0, Math.min(1, (0.9 - sc) / 0.5));
+      if (!a) return;
+      SPOTS.forEach(g => {
+        if (!spotDrawn(g)) return;
+        // a small galaxy on a small screen gets a smaller name (and no number), so names do not overlap;
+        // a workshop gets another font, smaller, shown once it can be read (see galLabel)
+        const L = galLabel(g, sc);
+        if (!L.show) return;
+        const fs = L.fs;
+        let ty = L.y;
+        // the letters of the name are see-through (NAME_FILL), so the stars behind show; the outline around
+        // them stays as it was. An old name in brackets, "VLSI-SoC (IFIP VLSI)", is a bit smaller: it is the past.
+        const parts = line => { const k = line.indexOf("("); return k < 0 ? [[line, fs]] : k === 0 ? [[line, fs * OLD_NAME]]
+          : [[line.slice(0, k), fs], [line.slice(k), fs * OLD_NAME]]; };
+        const rows = L.lines.map((line, i) => {
+          if (i) ty += fs * (L.ws ? 1.05 : 1.0);
+          return { y: ty, segs: parts(line) };
+        });
+        drawName(ctx, rows, g.x, L, sc, galColor(g.c), a);
+        ctx.save(); ctx.globalAlpha = a; ctx.textAlign = "center"; ctx.textBaseline = "bottom";
+        ctx.lineWidth = (L.ws ? 4 : 5) / sc; ctx.strokeStyle = css("--surface");
+        ctx.font = `${fs * 0.55}px Instrument Sans, system-ui, sans-serif`; ctx.fillStyle = css("--muted");
+        const sub = `${(GN.has(g.id) ? GN.get(g.id) : partIn(g.c) ? 0 : g.n).toLocaleString("en")} people` + (g.br ? ` at ${plain(g.in)}` : "");
+        if (L.px >= (L.ws ? 11 : 14)) { ctx.strokeText(sub, g.x, ty + fs * 0.7); ctx.fillText(sub, g.x, ty + fs * 0.7); }
+        ctx.restore();
+      });
+    });
+  }
+
+  function paperLine(k, skip) {
+    const p = PP[k];
+    // role of a person in a talk ("moderator"), if the programme names one
+    const roleOf = i => { const r = (p.r || []).find(x => x[0] === i); return r ? (t().role[r[1]] || r[1]) : ""; };
+    const au = p.a.filter(i => i !== skip).map(i => `<a href="#" data-go="${i}">${esc(P[i].name)}</a>` +
+      (roleOf(i) ? ` (${esc(roleOf(i))})` : "")).join(", ");
+    // Workshop papers often have no DOI: the year links to the programme page of that workshop
+    const ttl = esc(p.t);
+    const lab = `${cOf(p).short} ${p.y}`;
+    const yr = p.u ? `<a href="${esc(p.u)}" target="_blank" rel="noopener">${esc(lab)}</a>` : esc(lab);
+    // a joint work that is not a research paper: next to its kind stands what the conference itself calls
+    // that part ("Industry Track, ACL 2026"): the track, or else the session
+    const special = !isTalk(k) && !isPaper(k), track = p.tr || (special ? p.s : "");
+    const sess = p.s && p.k !== "session" && p.s !== track ? `<div class="au">${esc(p.s)}</div>` : "";
+    const mine = skip !== undefined && roleOf(skip);
+    const kind = isTalk(k) ? `<span class="pill talk">${esc(mine || t().kind[p.k] || p.k)}</span>`
+      : special ? `<span class="pill ${esc(p.k)}">${esc(t().kind[p.k])}</span>` : "";
+    const trk = track ? `<span class="track">${esc(track)}, ${esc(lab)}</span>` : "";
+    const first = skip !== undefined && !isTalk(k) && p.a[0] === skip && p.a.length > 1 ? `<span class="pill lead">${esc(t().leadPill)}</span>` : "";
+    return `<li${partCf() && !cfOn(p) ? ' class="offcf"' : ""}><span class="yr">${yr}</span>${kind}${trk}${ttl}${first}${au ? `<div class="au">${skip === undefined ? "" : "with "}${au}</div>` : ""}${sess}</li>`;
+  }
+  function show(i) {
+    const p = P[i], L = t();
+    const co = new Map();
+    p.p.forEach(k => { if (joins(k)) PP[k].a.forEach(j => { if (j !== i) co.set(j, (co.get(j) || 0) + 1); }); });
+    // every list: the newest first
+    const works = WORK.filter(x => KON.has(x)).map(x => [x, byNew(p.p.filter(isKind(x)))]).filter(z => z[1].length);
+    const spoke = byNew(p.p.filter(k => on(k) && isTalk(k) && !isChair(k)));
+    const chaired = byNew(p.p.filter(k => on(k) && isChair(k)));
+    const hidden = p.p.filter(k => !on(k)).length;
+    const vars = variants(i);
+    const coSel = partCf() ? [...co.keys()].filter(j => p.p.some(k => joins(k) && cfOn(PP[k]) && PP[k].a.includes(j))).length : co.size;
+    const hd = list => partCf() ? `${list.filter(k => cfOn(PP[k])).length} (${list.length})` : `(${list.length})`;
+    const coRows = [...co.entries()].sort((a, b) => b[1] - a[1] || P[a[0]].name.localeCompare(P[b[0]].name))
+      .map(([j, w]) => `<button data-go="${j}"><small>${w}</small>${esc(P[j].name)}</button>`).join("");
+    const ids = [];
+    p.dblp.forEach(d => ids.push(`<a href="https://dblp.org/pid/${esc(d)}.html" target="_blank" rel="noopener">${esc(L.dblpLink(d))}</a>`));
+    if (p.orcid) ids.push(`<a href="https://orcid.org/${esc(p.orcid)}" target="_blank" rel="noopener">ORCID ${esc(p.orcid)}</a>`);
+    const size = A.groups[p.g] || 1;
+    document.getElementById("card").innerHTML =
+      `<div class="eyebrow">${nWork[i] ? L.person : L.participant} <span class="pill ${esc(p.c)}">${esc(L.sure[p.c])}</span></div>` +
+      `<h2>${esc(p.name)}${vars.length ? ` <span class="variants">(${vars.map(esc).join(", ")})</span>` : ""}</h2>` +
+      (p.al.length ? `<p class="muted">${L.also}: ${p.al.map(esc).join("; ")}</p>` : "") +
+      (p.aff && p.aff.length ? `<p>${p.aff.map(esc).join("; ")}</p>` : "") +
+      (ids.length ? `<p>${ids.join(" · ")}</p>` : "") +
+      (MULTI ? `<p>${L.inConf}: ${ABC.map(x => [x, CONFS[x].short, p.p.filter(k => (PP[k].c || 0) === x).length]).filter(z => z[2]).map(z => `<span class="${CF.has(z[0]) ? "" : "offcf"}"><b>${esc(z[1])}</b> ${z[2]}</span>`).join(" · ")}</p>` : "") +
+      (partCf() ? `<p class="muted">${esc(L.partNote)}</p>` : "") +
+      (nWork[i] ? `<p>${L.leadOf(both(cnt(i, isLead(i), 3)), both(cnt(i, k => !isTalk(k), 4)), nWork[i] > (TOT[i] ? TOT[i][0] : p.p.filter(isPaper).length))}.${leadOn() ? ` <span class="muted">${esc(L.leadNote)}</span>` : ""}</p>` : "") +
+      (nWork[i] ? `<button type="button" class="revbtn" data-rev="${i}">🔍 Find reviewers for this author</button>` : "") +
+      `<p class="muted">${esc(L.group_of(p.g, size))}.</p>` +
+      `<p class="muted">${L.why}: ${esc(L.whyText[p.why] || p.why)}</p>` +
+      (focus === i ? `<p class="muted">${esc(L.back)}</p>` : "") +
+      works.map(([x, ks]) => `<h3>${L.kinds[x][1]} ${hd(ks)}</h3><ul class="plist">${ks.map(k => paperLine(k, i)).join("")}</ul>`).join("") +
+      (spoke.length ? `<h3>${L.talksH} ${hd(spoke)}</h3><ul class="plist">${spoke.map(k => paperLine(k, i)).join("")}</ul>` : "") +
+      (chaired.length ? `<h3>${L.chairH} ${hd(chaired)}</h3><ul class="plist">${chaired.map(k => paperLine(k, i)).join("")}</ul>` : "") +
+      (coRows ? `<h3>${L.coauthors} ${partCf() ? `${coSel} (${co.size})` : `(${co.size})`}</h3><div class="links">${coRows}</div>` : "") +
+      (hidden ? `<p class="muted">${hidden} more ${hidden === 1 ? "item is" : "items are"} hidden: not ticked in the list “Show”.</p>` : "");
+  }
+  // "Find reviewers": people who write on similar topics but are far from the author in the co-author web.
+  // Topic = the words of the paper titles (common words like "a", "for", "design" are left out; a word used
+  // by few papers counts more than a word used by many). Co-authors of the author are left out; people with
+  // shared co-authors are moved down the list. First version: titles only, this atlas only.
+  const STOP = new Set(("a an the of for and or in on with to by from using based via into its their at as is are be " +
+    "new novel approach approaches method methods technique techniques design designs efficient fast high low toward towards " +
+    "analysis study use under over between some how what why can than this that these two three one non").split(" "));
+  const stem = w => w.length > 4 && w.endsWith("ies") ? w.slice(0, -3) + "y" : w.length > 3 && w.endsWith("s") && !/(ss|us|is)$/.test(w) ? w.slice(0, -1) : w;
+  let REV = null;                                 // built on first use: word weights and a vector per person
+  function revData() {
+    if (REV) return REV;
+    const pw = PP.map((p, k) => isTalk(k) ? [] : [...new Set(fold(p.t).split(/[^a-z0-9]+/)
+      .filter(w => w.length > 2 && !STOP.has(w) && !/^[0-9]+$/.test(w)).map(stem))]);
+    const df = new Map(); pw.forEach(ws => ws.forEach(w => df.set(w, (df.get(w) || 0) + 1)));
+    const idf = w => Math.log(NWORKS / df.get(w));
+    // the topic of a person: the words of the titles of the given papers
+    const vecOf = ks => {
+      const v = new Map(); ks.forEach(k => pw[k].forEach(w => { if (df.get(w) > 1) v.set(w, (v.get(w) || 0) + idf(w)); }));
+      let n = 0; v.forEach(x => { n += x * x; }); n = Math.sqrt(n) || 1; v.forEach((x, w) => v.set(w, x / n));
+      return v;
+    };
+    const vec = P.map(p => vecOf(p.p));
+    const adj = P.map(() => new Set()); A.edges.forEach(([a, b]) => { adj[a].add(b); adj[b].add(a); });
+    return (REV = { vec, vecOf, adj });
+  }
+  // T: one author, or all authors of a paper (a list). A possible reviewer has no joint paper with ANY of them.
+  function findReviewers(T) {
+    T = [...new Set([].concat(T))];
+    if (SP && !tickedIn()) { API.need([...CF], { rev: T.map(a => P[a].id) }); return; }
+    const { vec, vecOf, adj } = revData(), inT = new Set(T), names = T.map(a => esc(P[a].name));
+    const nameList = names.length > 2 ? names.slice(0, -1).join(", ") + " and " + names[names.length - 1] : names.join(" and ");
+    // the topic of the paper: the words of all its authors' titles together
+    const me = new Map(); T.forEach(a => vec[a].forEach((x, w) => me.set(w, (me.get(w) || 0) + x)));
+    let n = 0; me.forEach(x => { n += x * x; }); n = Math.sqrt(n) || 1; me.forEach((x, w) => me.set(w, x / n));
+    // steps from the nearest of the authors in the co-author web (1 = co-author, 2 = co-author of a co-author, ...)
+    const dist = new Map(T.map(a => [a, 0])); let ring = [...T];
+    while (ring.length) { const nx = []; ring.forEach(a => adj[a].forEach(b => { if (!dist.has(b)) { dist.set(b, dist.get(a) + 1); nx.push(b); } })); ring = nx; }
+    const coOf = new Set(); T.forEach(a => adj[a].forEach(c => { if (!inT.has(c)) coOf.add(c); }));
+    const rows = [];
+    P.forEach((p, j) => {
+      if (inT.has(j) || !nWork[j] || dist.get(j) === 1) return;
+      // with only some conferences ticked, a possible reviewer is judged ONLY by the papers at these conferences
+      const ks = p.p.filter(k => !isTalk(k) && cfOn(PP[k]));
+      if (!ks.length) return;
+      const vj = partCf() ? vecOf(ks) : vec[j];
+      let sim = 0; const share = [];
+      vj.forEach((x, w) => { const y = me.get(w); if (y) { sim += x * y; share.push([w, x * y]); } });
+      if (sim <= 0) return;
+      // shared co-authors, author by author
+      const common = T.map(a => [a, [...adj[a]].filter(c => adj[j].has(c) && !inT.has(c))]).filter(z => z[1].length);
+      const nCommon = new Set(common.flatMap(z => z[1])).size;
+      // more papers = more experience; a long pause since the last paper = probably no longer active
+      const last = Math.max(...ks.map(k => PP[k].y));
+      const exp = ks.length / (ks.length + 2), rec = 1 / (1 + Math.max(0, Y1 - last - 5) / 10);
+      rows.push({ j, sim, score: sim * exp * rec / (1 + nCommon), common, nCommon, d: dist.get(j),
+                  words: share.sort((a, b) => b[1] - a[1]).slice(0, 4).map(x => x[0]) });
+    });
+    rows.sort((a, b) => b.score - a.score || P[a.j].name.localeCompare(P[b.j].name));
+    const top = rows.slice(0, 20), best = top.length ? top[0].sim : 1, nCo = coOf.size, many = T.length > 1;
+    const confsOf = j => ABC.filter(x => CF.has(x)).map(x => [CONFS[x].short, P[j].p.filter(k => !isTalk(k) && (PP[k].c || 0) === x).length]).filter(z => z[1]);
+    const nIn = j => P[j].p.filter(k => !isTalk(k) && cfOn(PP[k])).length;
+    const lastYear = j => Math.max(...P[j].p.filter(k => !isTalk(k) && cfOn(PP[k])).map(k => PP[k].y));
+    const go = c => `<a href="#" data-go="${c}">${esc(P[c].name)}</a>`;
+    const note = r => r.common.length
+      ? `<p class="note warn">No joint papers${many ? " with any of them" : ""}, but ${r.nCommon} shared co-author${r.nCommon > 1 ? "s" : ""}: ` +
+        r.common.map(([a, cs]) => (many ? `with ${esc(P[a].name)}: ` : "") + cs.map(go).join(", ")).join("; ") + `</p>`
+      : `<p class="note ok">No joint papers and no shared co-authors${many ? " with any of them" : ""}` +
+        (r.d ? ` (${r.d} steps apart in the co-author web)` : ` (not linked at all in the co-author web)`) + `</p>`;
+    const noPap = T.filter(a => !nWork[a]);
+    document.getElementById("card").innerHTML =
+      `<div class="eyebrow">Find reviewers</div><h2>Possible reviewers for ${nameList}</h2>` +
+      `<p class="muted">People who write on similar topics (judged by the words of paper titles${many ? " of all these authors together" : ""}) and have no joint papers with ` +
+      `${many ? "any of these authors" : names[0]}. ${nCo ? `${nCo} co-author${nCo > 1 ? "s were" : " was"} left out. ` : ""}People with many papers and recent papers come first; people with shared co-authors are lower in the list. ` +
+      `${allOn() ? "" : "Only the ticked conferences are searched: a possible reviewer must have papers there and is judged by these papers only (numbers: ticked conferences (all conferences)). "}This is a first version: please check every name before you invite anyone.</p>` +
+      (noPap.length ? `<p class="muted">No papers in this atlas: ${noPap.map(a => esc(P[a].name)).join(", ")}.</p>` : "") +
+      (top.length ? `<ul class="revlist">${top.map(r => `<li><div class="who"><a href="#" data-go="${r.j}">${esc(P[r.j].name)}</a>` +
+        `<span class="score"><span class="bar" style="width:${Math.max(4, Math.round(48 * r.sim / best))}px"></span> topic match ${Math.round(100 * r.sim)}%</span></div>` +
+        note(r) +
+        `<p class="meta">Similar topic: ${r.words.map(esc).join(", ")} · ${both([nIn(r.j), nWork[r.j]])} paper${nWork[r.j] > 1 ? "s" : ""}` +
+        `${MULTI ? " (" + confsOf(r.j).map(z => `${esc(z[0])} ${z[1]}`).join(" · ") + ")" : ""} · latest ${lastYear(r.j)}</p></li>`).join("")}</ul>`
+        : `<p>No one with a similar topic was found.</p>`) +
+      T.map(a => `<button type="button" class="revbtn" data-go="${a}">← ${esc(P[a].name)}</button>`).join(" ");
+    document.getElementById("card").scrollTop = 0;
+    // on the map: the (first) author in the middle, the other authors and the possible reviewers on a ring around
+    focus = T[0]; focusSet = new Set([...T, ...top.map(r => r.j)]); revMode = true; revIds = T.map(a => P[a].id);
+    paint(); net.unselectAll();
+    if (nodes.get(T[0])) fitFocus();
+  }
+  // With "Bright" on: the list of the bright people, most active first.
+  const HL_COUNT = {
+    authors: i => nWork[i], speakers: i => P[i].p.filter(k => SPEAK.has(PP[k].k)).length,
+    chairs: i => P[i].p.filter(k => PP[k].k === "session").length,
+    panels: i => P[i].p.filter(k => PP[k].k === "panel").length,
+    posters: i => nPost[i],
+  };
+  const HL_TITLE = { authors: "Paper authors", speakers: "Speakers of keynotes and other talks",
+                     chairs: "Session chairs", panels: "Panel members", posters: "Poster authors" };
+  function hlList() {
+    const v = document.getElementById("hl").value;
+    if (!hlSet || !HL_COUNT[v]) return "";
+    const ids = [...hlSet].sort((a, b) => HL_COUNT[v](b) - HL_COUNT[v](a) || P[a].name.localeCompare(P[b].name)).slice(0, 60);
+    return `<h3>${HL_TITLE[v]} (${hlSet.size})</h3><div class="links">` +
+      ids.map(i => `<button data-go="${i}"><small>${HL_COUNT[v](i)}</small>${esc(P[i].name)}</button>`).join("") + `</div>`;
+  }
+  function overview() {
+    const L = t(), S = A.workshops.filter(cfOn);
+    const kpi = (v, l) => `<div class="kpi"><b>${v}</b><span>${l}</span></div>`;
+    // All numbers below follow the conferences ticked in the Conferences list (all by default):
+    // papers per person, co-authors, links, groups of people joined by chains of co-authors.
+    // With "first authors only", a paper counts only for its first author.
+    const lead = leadOn();
+    const withData = S.filter(s => s.has).length;
+    const which = allOn() ? "" : ` <span class="muted">(${ABC.filter(x => CF.has(x)).map(x => esc(CONFS[x].short)).join(", ")})</span>`;
+    let kpis, tops;
+    if (SP && !tickedIn()) {
+      // a universe in parts, the parts are not all here yet: the numbers the build counted for the first view
+      const btn = ([g, n, name]) => `<button data-gid="${g}"><small>${n}</small>${esc(name)}</button>`;
+      if (firstView()) {
+        const N = SUM;
+        tops = `<h3>${L.top}</h3><div class="links">${N.top_papers.map(btn).join("")}</div>` +
+          `<h3>${L.topCo}</h3><div class="links">${N.top_coauthors.map(btn).join("")}</div>`;
+        kpis = `<h3>${L.nums}</h3><div class="kpis">${kpi(N.authors, L.kAuthors)}${kpi(N.papers, L.kPapers)}` +
+          WORK.slice(1).map(x => NKIND[x] ? kpi(NKIND[x], L.kinds[x][2]) : "").join("") + `${kpi(N.links, L.kLinks)}${kpi(N.groups, L.kGroups)}${kpi(N.largest, L.kBig)}` +
+          `${kpi(withData + " / " + S.length, L.kSym)}` + (N.talks ? kpi(N.talks, L.kTalks) : "") + (N.sessions ? kpi(N.sessions, L.kSess) : "") + `</div>`;
+      } else {
+        kpis = `<h3>${L.nums}${which}</h3><p class="muted">Loading the data of the ticked conferences…</p>`; tops = "";
+      }
+    } else {
+      const tP = new Int32Array(NP), tW = new Int32Array(NP), co = new Array(NP).fill(null), links = new Set();
+      const nK = Object.fromEntries(KINDS.map(x => [x, 0]));
+      PP.forEach((p, k) => {
+        if (!cfOn(p)) return;
+        if (!on(k)) return;
+        nK[kindOf(k)]++;
+        if (isTalk(k)) return;
+        (lead ? p.a.slice(0, 1) : p.a).forEach(a => { tW[a]++; if (!KON.has("paper") || isPaper(k)) tP[a]++;
+          p.a.forEach(b => { if (b !== a) { (co[a] || (co[a] = new Set())).add(b); links.add(a < b ? a * NP + b : b * NP + a); } }); });
+      });
+      const tC = Array.from(co, x => x ? x.size : 0);
+      const nLinks = links.size;
+      const up = P.map((p, i) => i);                     // groups: union-find over the co-author links
+      const root = i => { while (up[i] !== i) { up[i] = up[up[i]]; i = up[i]; } return i; };
+      co.forEach((x, a) => { if (x) x.forEach(b => { up[root(a)] = root(b); }); });
+      const gsize = new Map();
+      P.forEach((p, i) => { if (tW[i]) { const r = root(i); gsize.set(r, (gsize.get(r) || 0) + 1); } });
+      const big = Math.max(0, ...gsize.values());
+      // the 12 people with the most: first find the 12th largest number, then sort only the people with at least that much
+      const most = v => { const s = Float64Array.from(v).sort().reverse(), cut = Math.max(1, s[Math.min(11, s.length - 1)] || 0);
+        return P.map((p, i) => i).filter(i => v[i] >= cut).sort((a, b) => v[b] - v[a] || P[a].name.localeCompare(P[b].name)).slice(0, 12); };
+      const topP = most(tP), topC = most(tC);
+      tops = `<h3>${lead ? L.topLead : KON.has("paper") ? L.top : "Most works of the ticked kinds"}${which}</h3><div class="links">${topP.map(i => `<button data-go="${i}"><small>${tP[i]}</small>${esc(P[i].name)}</button>`).join("")}</div>` +
+        `<h3>${L.topCo}${which}</h3><div class="links">${topC.map(i => `<button data-go="${i}"><small>${tC[i]}</small>${esc(P[i].name)}</button>`).join("")}</div>`;
+      kpis = `<h3>${L.nums}${which}</h3>` +
+        `<div class="kpis">${kpi(tW.filter(n => n).length, lead ? L.kLeads : L.kAuthors)}${KON.has("paper") ? kpi(nK.paper, L.kPapers) : ""}` +
+        WORK.slice(1).map(x => nK[x] ? kpi(nK[x], L.kinds[x][2]) : "").join("") + `${kpi(nLinks, L.kLinks)}` +
+        `${kpi(gsize.size, L.kGroups)}${kpi(big, L.kBig)}${kpi(withData + " / " + S.length, L.kSym)}` +
+        (nK.talk + nK.panel ? kpi(nK.talk + nK.panel, !KON.has("panel") ? L.kTalks.replace(/, panels$/, "") : KON.has("talk") ? L.kTalks : "panels") : "") + (nK.session ? kpi(nK.session, L.kSess) : "") + `</div>`;
+    }
+    // The meetings: one folded list per conference, and one for the meetings still to come.
+    // Nothing is listed until a list is opened (a click on its line).
+    const cats = (MULTI ? ABC.filter(x => CF.has(x)) : [0]).map(x => {
+      const ws = S.filter(s => (s.c || 0) === x && !isUpcoming(s)), ys = ws.map(s => s.year);
+      const np = ws.reduce((n, s) => n + (s.papers || 0), 0), c = CONFS[x], ew = c.edition_word || Ed;
+      return `<details class="cat" data-cat="${x}"><summary><b>${esc(c.short)}</b> <span class="muted">${MULTI ? esc(c.name) + " · " : ""}` +
+        `${ws.length} ${ew}${ws.length === 1 ? "" : "s"}${ys.length ? ` · ${Math.min(...ys)}–${Math.max(...ys)}` : ""} · ${np.toLocaleString("en")} papers</span></summary><div></div></details>`;
+    }).join("");
+    const upc = S.filter(isUpcoming);
+    document.getElementById("card").innerHTML =
+      `<h2>${L.title}</h2>` + hlList() + `<p>${L.intro}</p><p class="muted">${L.gaps}</p>` + (HAS_TALKS ? `<p class="muted">${L.talksNote}</p>` : "") +
+      kpis + tops +
+      `<h3>${L.sym}${which}</h3>` + cats +
+      (upc.length ? `<details class="cat" data-cat="up"><summary><b>${L.upcomingH}</b> <span class="muted">(${upc.length})</span></summary><div></div></details>` : "");
+  }
+  // a meeting that has not taken place yet: no programme, this year or later
+  const isUpcoming = s => !s.has && s.year >= new Date().getFullYear();
+  // the rows of one folded list of meetings, made when the list is opened
+  function catRows(cat) {
+    const L = t(), S = A.workshops.filter(cfOn);
+    if (cat === "up") {
+      const up = S.filter(isUpcoming).sort((a, b) => a.year - b.year || ABC.indexOf(a.c || 0) - ABC.indexOf(b.c || 0));
+      return `<table><tr>${MULTI ? `<th>${L.cn}</th>` : ""}<th>${L.year}</th><th>${L.place}</th><th>${L.dates}</th></tr>` +
+        up.map(s => `<tr>${MULTI ? `<td>${esc(cOf(s).short)}</td>` : ""}<td>${s.web ? `<a href="${esc(s.web)}" target="_blank" rel="noopener">${s.year}</a>` : s.year}</td>` +
+          `<td>${esc(s.place || "")}</td><td>${esc(s.dates || "")}</td></tr>`).join("") + "</table>";
+    }
+    const ws = S.filter(s => (s.c || 0) === +cat && !isUpcoming(s)).sort((a, b) => b.year - a.year);
+    const maxN = Math.max(1, ...ws.map(s => s.papers)), more = WORK.slice(1).map(x => [x, x === "poster" ? "posters" : x]).filter(([, f]) => ws.some(s => s[f]));
+    return `<table><tr><th>${L.n}</th><th>${L.year}</th><th>${L.place}</th><th class="num">${L.np}</th>${more.map(([x]) => `<th class="num">${L.nk[x]}</th>`).join("")}<th class="num">${L.nt}</th><th></th></tr>` +
+      ws.map(s => `<tr><td>${s.n}</td><td>${s.web ? `<a href="${esc(s.web)}" target="_blank" rel="noopener">${s.year}</a>` : s.year}</td><td>${esc(s.place || "")}</td><td class="num">${s.papers || "—"}</td>` +
+        more.map(([, f]) => `<td class="num">${s[f] || ""}</td>`).join("") +
+        `<td class="num">${s.talks ? "+" + s.talks : ""}</td>` +
+        `<td><span class="bar" style="width:${Math.round(60 * s.papers / maxN)}px"></span>` +
+        `${s.has ? "" : ` <span class="muted">${L.missing}</span>`}</td></tr>`).join("") + "</table>";
+  }
+  document.getElementById("card").addEventListener("toggle", ev => {
+    const d = ev.target;
+    if (!d.matches || !d.matches("details.cat") || !d.open || d.lastElementChild.childElementCount) return;
+    d.lastElementChild.innerHTML = catRows(d.getAttribute("data-cat"));
+  }, true);
+  function stats(shown) {
+    const line = n => WORK.filter(x => KON.has(x)).map(x => [n[x], t().kinds[x][2]]).concat([[(KON.has("talk") ? n.talk : 0) + (KON.has("panel") ? n.panel : 0), "talks"]]);
+    if (SP && !tickedIn()) {          // a universe in parts, not all here yet: the numbers the build counted
+      document.getElementById("stats").textContent = firstView()
+        ? t().stats(SUM.people, A.workshops.filter(s => s.has).length, line(NKIND)) : "Loading…";
+      return;
+    }
+    // with one conference chosen, count only its papers, talks and workshops
+    const n = Object.fromEntries(KINDS.map(x => [x, 0]));
+    PP.forEach((p, k) => { if (cfOn(p)) n[kindOf(k)]++; });
+    document.getElementById("stats").textContent = t().stats(shown, A.workshops.filter(s => s.has && cfOn(s)).length, line(n));
+  }
+  function legend(mode) {
+    const L = t();
+    let items;
+    if (mode === "conf") items = [["--hi", L.legendConf[0]], ["--mid", L.legendConf[1]], ["--lo", L.legendConf[2]]];
+    else if (mode === "first") items = [["--accent", `${L.first}: ${Y0} → ${Y1}`]];
+    else if (mode === "cfr" && byTopic()) {
+      // the topics of the ticked conferences, the biggest first, and grey for papers with no topic found
+      const n = new Map(); CONFS.forEach((cf, x) => { if (CF.has(x)) (cf.tp || []).forEach(([k, m]) => n.set(k, (n.get(k) || 0) + m)); });
+      items = [...n.entries()].filter(([k]) => k < TOPIC_TOKENS.length).sort((a, b) => b[1] - a[1]).map(([k]) => [TOPIC_TOKENS[k], TOPICS[k].name])
+        .concat([["--gx", "other topics"]]);
+    }
+    else if (mode === "cfr") items = ABC.filter(x => SLOT.has(x)).map(x => [CONF_TOKENS[SLOT.get(x)], CONFS[x].short]).concat([["--fg", "several conferences"]]);
+    else items = GROUP_TOKENS.map((g, k) => [g, L.legendGroup[k]]).concat([["--gx", L.legendGroup[6]]]);
+    document.getElementById("legend").innerHTML = items.map(([c, l]) => `<span style="--c: var(${c})">${esc(l)}</span>`).join("") +
+      (mode === "cfr" && byTopic() ? `<span class="note">galaxy colour = mix of its topics</span>` : "");
+    document.querySelectorAll("[data-dot]").forEach(d => d.style.setProperty("--c", confColor(+d.getAttribute("data-dot"))));
+  }
+  document.getElementById("card").addEventListener("click", ev => {
+    const rv = ev.target.closest("[data-rev]");
+    if (rv) { findReviewers(+rv.getAttribute("data-rev")); return; }
+    const gb = ev.target.closest("[data-gid]");
+    if (gb) { ev.preventDefault(); goGid(+gb.getAttribute("data-gid")); return; }
+    const b = ev.target.closest("[data-go]"); if (!b) return;
+    ev.preventDefault();
+    const i = +b.getAttribute("data-go");
+    choose(i);
+  });
+  // Choose one author: fade everything else and zoom to the author and the co-authors.
+  // a person by the number in the whole atlas (a universe in parts: maybe not loaded yet)
+  function goGid(g) {
+    const i = SP.local.get(g);
+    if (i !== undefined) return choose(i);
+    API.person(g);
+  }
+  // is everything of this person here? (a universe in parts: maybe only the papers shared with someone else)
+  // (sl: a co-author who came with somebody else's people pack, without the details of the card)
+  const complete = i => !SP || (!P[i].sl && P[i].p.length === nItems[i]);
+  function choose(i) {
+    // a universe in parts: first load every conference of this person, then choose (the page is set up again)
+    if (!complete(i)) { API.person(SP.gid[i]); return; }
+    setFocus(i);
+    paint();
+    if (nodes.get(i)) {
+      net.selectNodes([i]);
+      fitFocus();
+    }
+    show(i);
+    remember();
+  }
+  // Show the chosen author and the ring of co-authors, with room left for the names at the edge.
+  // The chosen circle must stay big enough to see and to click: with very many co-authors the map
+  // shows the author up close (MINF) and the ring of co-authors goes on beyond the edge.
+  const MINF = 0.45;
+  function fitFocus() {
+    const ids = [...focusSet].filter(j => nodes.get(j));
+    if (ids.length > 1) net.fit({ nodes: ids, animation: false, maxZoomLevel: 1.6 });
+    const s = ids.length > 1 ? net.getScale() * 0.85 : 1.2;
+    if (s < MINF && nodes.get(focus)) net.moveTo({ position: net.getPosition(focus), scale: MINF, animation: { duration: 700 } });
+    else if (ids.length > 1) net.moveTo({ scale: s, animation: { duration: 700 } });
+    else if (nodes.get(focus)) net.moveTo({ position: net.getPosition(focus), scale: s, animation: { duration: 700 } });
+  }
+  function clearFocus() {
+    if (focus === null) return;
+    setFocus(null); net.unselectAll(); paint(); overview(); remember();
+  }
+  net.on("click", p => {
+    if (p.nodes.length) return choose(own(p.nodes[0]));
+    // far away, a click on a galaxy flies into it
+    if (LOD && focus === null && net.getScale() < NEAR) {
+      const q = p.pointer.canvas, g = SPOTS.find(g => spotDrawn(g) && Math.hypot(q.x - g.x, q.y - g.y) < g.r);
+      if (g) { flyTo(g); return; }
+    }
+    clearFocus();
+  });
+  function flyTo(g) {
+    if (SP && !partIn(g.c)) { zoomWant.add(g.c); fetchMore(); }
+    const box = document.getElementById("net");
+    const scale = Math.max(0.9 * Math.min(box.clientWidth, box.clientHeight) / (2 * g.r), Math.min(NEAR * 1.05, 0.5));
+    // where it flies to, in case the part of this galaxy comes (and the page is set up again) before it is there
+    lastFit = { position: { x: g.x, y: g.y }, scale, at: Date.now() };
+    net.moveTo({ position: { x: g.x, y: g.y }, scale, animation: { duration: 700 } });
+  }
+  net.on("zoom", lodLater); net.on("dragEnd", lodLater); net.on("animationFinished", lodLater);
+  const relabel = () => {
+    if (focusSet) return;
+    if (hlSet && hlSet.size <= 150) { nodes.update(nodes.getIds().filter(v => hlSet.has(own(v))).map(v => ({ id: v, ...hlLook(own(v)) }))); return; }
+    const near = net.getScale() > 1.3;
+    if (near === closeUp) return;
+    closeUp = near;
+    nodes.update(nodes.getIds().map(v => ({ id: v, label: labelFor(own(v)) || "" })));
+  };
+  net.on("zoom", relabel);
+  document.addEventListener("keydown", ev => { if (ev.key === "Escape") clearFocus(); });
+  net.on("animationFinished", relabel);
+
+  function setTexts() {
+    const L = t();
+    document.getElementById("h1").textContent = L.title;
+    document.getElementById("q").placeholder = L.find;
+    document.getElementById("l-years").textContent = L.years;
+    document.getElementById("l-color").textContent = L.color;
+    document.getElementById("l-big").textContent = L.big;
+    document.getElementById("l-solo").textContent = L.solo;
+    kindList();
+    const sel = document.getElementById("color");
+    ["group", "first", "conf", "cfr"].forEach((v, k) => { sel.options[k].text = L[v]; });
+    document.title = L.title;
+    paint();
+    focus === null ? overview() : (net.selectNodes([focus]), show(focus));
+  }
+  if (MULTI) document.querySelector('#color option[value="cfr"]').hidden = false;
+  if (A.galaxies) document.getElementById("color").value = "cfr";   // the universe: colour by galaxy
+  // Show these conferences (a list of numbers), then draw again.
+  function setCF(list) { CF.clear(); list.forEach(x => CF.add(x)); syncCF(); }
+  function syncCF() {
+    slots();
+    document.querySelectorAll("[data-cfx]").forEach(b => { b.checked = CF.has(+b.getAttribute("data-cfx")); });
+    if (MULTI) confList();
+  }
+  function cfChanged() { syncCF(); paint(); fitAll(); if (focus === null) overview(); remember(); }
+  // The pop-up list of all conferences in this atlas: a tick box for each (show it or not), the full name,
+  // years, numbers and links. It is made for many conferences: a search box, short rows, a scroll bar.
+  const CSTAT = CONFS.map((c, x) => {
+    const ys = A.workshops.filter(w => (w.c || 0) === x && w.has).map(w => w.year);
+    return { eds: ys.length, range: ys.length ? `${Math.min(...ys)}–${Math.max(...ys)}` : "",
+             papers: SP ? SP.parts[x].works : PP.filter((p, k) => (p.c || 0) === x && !isTalk(k)).length,
+             people: SP ? SP.parts[x].people : P.filter(p => p.p.some(k => (PP[k].c || 0) === x)).length };
+  });
+  function confRows() {
+    document.getElementById("confs-rows").innerHTML = ABC.map(x => { const c = CONFS[x], n = CSTAT[x];
+      return `<div class="row" data-k="${esc(fold(c.short + " " + c.name + " " + (c.id || "")))}">` +
+        `<label><input type="checkbox" data-cfx="${x}"${CF.has(x) ? " checked" : ""}>` +
+        `<span><span class="dot" data-dot="${x}"></span><b>${esc(c.short)}</b> <span class="name">${esc(c.name)}</span></span></label>` +
+        `<div class="nums"><span>${n.range} · ${n.eds} ${c.edition_word || Ed}${n.eds === 1 ? "" : "s"} · ${n.papers} papers · ${n.people} people</span>` +
+        `<button type="button" data-cf="${x}" aria-pressed="false">only this</button>` +
+        `</div></div>`;
+    }).join("");
+    filterRows();
+  }
+  function filterRows() {
+    const q = fold(document.getElementById("confs-q").value.trim());
+    document.querySelectorAll("#confs-rows .row").forEach(r => { r.hidden = !!q && !r.getAttribute("data-k").includes(q); });
+  }
+  function confList() {
+    document.querySelectorAll("#confs-rows [data-cf]").forEach(b => {
+      const on = CF.size === 1 && CF.has(+b.getAttribute("data-cf"));
+      b.setAttribute("aria-pressed", on); b.textContent = on ? "shown alone" : "only this";
+    });
+    document.querySelector('#confs-pop .ctl [data-cf="all"]').setAttribute("aria-pressed", allOn());
+    document.getElementById("confs-h").textContent = allOn() ? `Conferences in this atlas: ${CONFS.length}, all shown`
+      : `Conferences in this atlas: ${CONFS.length}, shown: ${CF.size}`;
+    document.getElementById("confs-btn").textContent = allOn() ? `Conferences (${CONFS.length})` : `Conferences (${CF.size} of ${CONFS.length})`;
+    document.getElementById("w-confs").hidden = false;
+    const several = SP && !tickedIn() ? SUM.several : P.filter(p => new Set(p.p.map(k => PP[k].c || 0).filter(c => CF.has(c))).size > 1).length;
+    document.getElementById("confs-foot").textContent = `Tick the conferences you want to see together. ${several} people took part in more than one ` +
+      (allOn() ? "" : "of the ticked ") + "conference" + (allOn() ? "" : "s") + "; choose “Colour: conference” to see them.";
+  }
+  // "Support": ways to support the atlas, when the settings list them (meta.support).
+  if (M.support && M.support.length) {
+    document.getElementById("sup-pop").innerHTML = `<h3>Support the atlas</h3>` + (M.support_note ? `<p>${esc(M.support_note)}</p>` : "") +
+      M.support.map(w => `<a href="${esc(w.url)}" target="_blank" rel="noopener">${esc(w.name)} ↗</a>`).join("");
+    const sup = document.getElementById("w-sup");
+    sup.hidden = false;
+    document.addEventListener("click", ev => { if (sup.open && !sup.contains(ev.target)) sup.open = false; });
+    document.addEventListener("keydown", ev => { if (ev.key === "Escape") sup.open = false; });
+  }
+  // "Find reviewers" pop-up: type a name (the list suggests names), press the button.
+  {
+    const rev = document.getElementById("w-rev"), q = document.getElementById("rev-q"), msg = document.getElementById("rev-msg");
+    rev.addEventListener("toggle", () => {
+      if (!rev.open) return;
+      if (SP && !tickedIn()) { msg.textContent = "Loading the data of the ticked conferences…"; API.need([...CF], { revOpen: true }); return; }
+      const dl = document.getElementById("rev-names");
+      if (!dl.childElementCount) dl.innerHTML = P.map((p, i) => [i, p.name]).filter(([i]) => nWork[i])
+        .sort((a, b) => a[1].localeCompare(b[1])).map(([, n]) => `<option value="${esc(n)}">`).join("");
+      q.focus();
+    });
+    // the chosen authors (a paper can have several); a name is matched like in the search box
+    const chosen = [];
+    const find = text => { const f = fold(text.trim()); if (!f) return -1; const qw = words(f);
+      const score = i => { const ns = [P[i].name].concat(P[i].al).map(fold);
+        if (ns.includes(f)) return 3; if (ns.some(n => n.startsWith(f))) return 2;
+        return ns.some(n => qw.every(w => words(n).some(x => x.startsWith(w)))) ? 1 : 0; };
+      const hits = P.map((p, i) => [i, nWork[i] ? score(i) : 0]).filter(x => x[1]).sort((a, b) => b[1] - a[1] || nWork[b[0]] - nWork[a[0]]);
+      return hits.length ? hits[0][0] : -1; };
+    const chips = () => { document.getElementById("rev-chips").innerHTML = chosen.map((i, k) =>
+      `<span>${esc(P[i].name)}<button type="button" data-unchip="${k}" aria-label="Remove ${esc(P[i].name)}">×</button></span>`).join(""); };
+    // add what is typed; several names can be pasted at once, separated by ";" "," or new lines
+    const add = () => {
+      const parts = q.value.split(/[;,\n]+/).map(x => x.trim()).filter(Boolean), miss = [];
+      parts.forEach(x => { const i = find(x); if (i < 0) miss.push(x); else if (!chosen.includes(i)) chosen.push(i); });
+      q.value = ""; chips();
+      msg.textContent = miss.length ? `Not found in the atlas: ${miss.join("; ")}` : "";
+      return !miss.length;
+    };
+    const go = () => {
+      if (q.value.trim() && !add()) return;
+      if (!chosen.length) { msg.textContent = "Type at least one author."; return; }
+      findReviewers(chosen.slice());
+      rev.open = false;
+    };
+    document.getElementById("rev-add").addEventListener("click", () => { add(); q.focus(); });
+    document.getElementById("rev-go").addEventListener("click", go);
+    document.getElementById("rev-chips").addEventListener("click", ev => {
+      const b = ev.target.closest("[data-unchip]"); if (!b) return;
+      ev.stopPropagation(); chosen.splice(+b.getAttribute("data-unchip"), 1); chips();
+    });
+    q.addEventListener("keydown", ev => { if (ev.key === "Enter") { ev.preventDefault(); q.value.trim() ? add() : go(); } });
+    document.addEventListener("click", ev => { if (rev.open && !rev.contains(ev.target)) rev.open = false; });
+    document.addEventListener("keydown", ev => { if (ev.key === "Escape") rev.open = false; });
+  }
+  // "Suggestions & corrections": the e-mail address is kept coded (meta.contact_code) and is put together
+  // only when the button is pressed, so that robots that collect addresses from pages do not find it.
+  if (M.contact_code) {
+    const msg = document.getElementById("w-msg");
+    msg.hidden = false;
+    msg.addEventListener("toggle", () => {
+      if (!msg.open || document.getElementById("msg-pop").childElementCount) return;
+      let addr = "";
+      try { addr = atob(M.contact_code); } catch (e) { return; }
+      document.getElementById("msg-pop").innerHTML = `<h3>Suggestions and corrections</h3>` +
+        `<p>Found a mistake, a missing paper or a missing programme? Have an idea for the atlas? Please write:</p>` +
+        `<p class="mail">${esc(addr)}</p><a href="mailto:${esc(addr)}?subject=${encodeURIComponent(MULTI ? M.name : `${M.short} atlas`)}">Write an e-mail ↗</a>`;
+    });
+    document.addEventListener("click", ev => { if (msg.open && !msg.contains(ev.target)) msg.open = false; });
+    document.addEventListener("keydown", ev => { if (ev.key === "Escape") msg.open = false; });
+  }
+  if (MULTI) {
+    confRows(); confList();
+    document.getElementById("confs-q").addEventListener("input", filterRows);
+    const box = document.getElementById("w-confs");
+    document.getElementById("confs-pop").addEventListener("click", ev => {
+      const b = ev.target.closest("button[data-cf]"); if (!b) return;
+      const v = b.getAttribute("data-cf");
+      setCF(v === "all" ? CONFS.map((c, x) => x) : [+v]);
+      cfChanged();
+      box.open = false;
+    });
+    // a tick box (in the filter row or in the list) adds or removes one conference; at least one stays
+    document.addEventListener("change", ev => {
+      const b = ev.target.closest && ev.target.closest("[data-cfx]"); if (!b) return;
+      const x = +b.getAttribute("data-cfx");
+      if (b.checked) CF.add(x); else if (CF.size > 1) CF.delete(x);
+      cfChanged();
+    });
+    document.addEventListener("click", ev => { if (box.open && !box.contains(ev.target)) box.open = false; });
+    document.addEventListener("keydown", ev => { if (ev.key === "Escape") box.open = false; });
+  }
+  ["y0", "y1", "big", "solo"].forEach(id => document.getElementById(id).addEventListener("change", () => { paint(); fitAll(); remember(); }));
+  // The list "Show": a tick box for every kind this atlas has. At least one stays ticked.
+  function kindList() {
+    const L = t(), row = x => `<label><input type="checkbox" data-kind="${x}"${KON.has(x) ? " checked" : ""}> <span>${esc(L.kinds[x][0])}</span><span class="n">${NKIND[x].toLocaleString("en")}</span></label>`;
+    const w = HAS.filter(x => WORK.includes(x)), r = HAS.filter(x => !WORK.includes(x));
+    document.getElementById("kinds-rows").innerHTML = (w.length ? `<h3>Papers and other joint works</h3>${w.map(row).join("")}` : "") +
+      (r.length ? `<h3>Talks and roles</h3>${r.map(row).join("")}` : "");
+    document.getElementById("kinds-btn").textContent = allKinds() ? "Show: everything"
+      : KON.size === 1 ? `Show: ${L.kinds[[...KON][0]][0]}` : `Show: ${KON.size} of ${HAS.length} kinds`;
+    document.getElementById("w-kinds").hidden = HAS.length < 2;
+  }
+  function setKinds(list) { KON.clear(); list.forEach(x => { if (HAS.includes(x)) KON.add(x); }); if (!KON.size) HAS.forEach(x => KON.add(x)); kindList(); }
+  // other kinds, "first authors only": the same view, other numbers
+  function sameView() {
+    if (focus !== null) setFocus(focus);
+    if (focus !== null && VIS && !visible().showN[focus]) { setFocus(null); net.unselectAll(); }
+    paint(); focus === null ? overview() : show(focus); remember();
+  }
+  document.getElementById("lead").addEventListener("change", sameView);
+  document.getElementById("kinds-rows").addEventListener("change", ev => {
+    const x = ev.target.getAttribute("data-kind"); if (!x) return;
+    if (ev.target.checked) KON.add(x); else if (KON.size > 1) KON.delete(x);
+    kindList(); sameView();
+    const b = document.querySelector(`[data-kind="${x}"]`); if (b) b.focus();
+  });
+  // the list opens to the right of its button, or as far to the left as the window needs
+  document.getElementById("w-kinds").addEventListener("toggle", ev => {
+    const pop = ev.target.querySelector(".pop"); pop.style.left = "0";
+    if (ev.target.open) pop.style.left = `${Math.min(0, document.documentElement.clientWidth - 12 - pop.getBoundingClientRect().right)}px`;
+  });
+  document.getElementById("kinds-all").onclick = () => { setKinds(HAS); sameView(); };
+  document.addEventListener("click", ev => { const d = document.getElementById("w-kinds"); if (d.open && document.contains(ev.target) && !d.contains(ev.target)) d.open = false; });
+  document.addEventListener("keydown", ev => { if (ev.key === "Escape") document.getElementById("w-kinds").open = false; });
+  document.getElementById("bridges").addEventListener("change", () => { net.redraw(); remember(); });
+  if (NKIND.poster) document.querySelector('#hl option[value="posters"]').hidden = false;
+  if (GAL) document.getElementById("w-bridges").hidden = false;
+  document.getElementById("color").addEventListener("change", paint);
+  document.getElementById("hl").addEventListener("change", ev => {
+    setHighlight(ev.target.value); paint();
+    if (focus === null) overview();
+    // zoom to the bright people, so that their names can be read
+    const ids = hlSet ? [...hlSet].filter(j => VIS.showN[j]) : [];
+    if (focus === null) ids.length && ids.length < 300 ? net.fit({ nodes: ids, animation: { duration: 600 } }) : fitAll({ animation: { duration: 600 } });
+  });
+  // ⌂ starts again: every conference, all years, nobody chosen.
+  document.getElementById("home").onclick = () => {
+    document.getElementById("q").value = "";
+    document.getElementById("y0").value = Y0; document.getElementById("y1").value = Y1;
+    setKinds(HAS); document.getElementById("lead").checked = false;
+    setCF(CONFS.map((c, x) => x));
+    setFocus(null); net.unselectAll(); paint(); fitAll({ animation: { duration: 800 } }); overview(); remember();
+  };
+
+  // The address of the page remembers the view (#c=iwls,iwsbp&a=person:...): the conferences, the years
+  // and the chosen person. So the ← button and the browser's Back button go one step back,
+  // and a copied address opens the same view.
+  let applying = false;
+  const confId = x => CONFS[x].id || String(x);
+  function hashNow() {
+    const h = new URLSearchParams();
+    if (!allOn()) h.set("c", [...CF].sort((a, b) => a - b).map(confId).join(","));
+    const y0 = +document.getElementById("y0").value || Y0, y1 = +document.getElementById("y1").value || Y1;
+    if (y0 !== Y0 || y1 !== Y1) h.set("y", `${y0}-${y1}`);
+    if (leadOn()) h.set("lead", "1");
+    if (!allKinds()) h.set("k", HAS.filter(x => KON.has(x)).join(","));
+    if (bridgesOn()) h.set("bridges", "1");
+    if (focus !== null) h.set("a", P[focus].id);
+    const v = h.toString().replace(/%2C/gi, ","); return v ? "#" + v : "";
+  }
+  const depth = () => (history.state && history.state.atlasDepth) || 0;
+  const backBtn = () => { document.getElementById("back").disabled = depth() === 0; };
+  function remember() {
+    if (applying) return;
+    const h = hashNow();
+    if (h === location.hash) return;
+    history.pushState({ atlasDepth: depth() + 1 }, "", h || location.pathname + location.search);
+    backBtn();
+  }
+  function applyHash() { applyParams(new URLSearchParams(location.hash.slice(1)), null); }
+  function applyParams(h, view) {
+    applying = true;
+    const xs = (h.get("c") || "").split(",").map(c => CONFS.findIndex((k, n) => confId(n) === c)).filter(x => x >= 0);
+    setCF(xs.length ? xs : CONFS.map((c, x) => x));
+    const y = (h.get("y") || "").split("-").map(Number);
+    document.getElementById("y0").value = y[0] || Y0; document.getElementById("y1").value = y[1] || Y1;
+    document.getElementById("lead").checked = h.get("lead") === "1";
+    // "k": the kinds shown; an address saved earlier may say posters=0 instead
+    setKinds(h.get("k") ? h.get("k").split(",") : HAS.filter(x => x !== "poster" || h.get("posters") !== "0"));
+    document.getElementById("bridges").checked = h.get("bridges") === "1";
+    const a = h.get("a"), i = a ? P.findIndex(p => p.id === a) : -1;
+    // a universe in parts: a person who is not loaded yet is found in the list of all names
+    if (i < 0 && a && SP) API.names().then(rows => { const g = rows.findIndex(r => r[0] === a); if (g >= 0) API.person(g); });
+    if (i >= 0) choose(i);
+    else { setFocus(null); net.unselectAll(); paint(); view ? net.moveTo(view) : fitAll({ animation: { duration: 600 } }); overview(); }
+    applying = false;
+    backBtn();
+  }
+  window.addEventListener("popstate", applyHash);
+  document.getElementById("back").onclick = () => { if (depth() > 0) history.back(); };
+  let qT = 0;
+  document.getElementById("q").addEventListener("input", ev => {
+    const q = fold(ev.target.value.trim()); if (q.length < 2) return;
+    const L = t();
+    // A name matches when it contains the text, or when every word typed matches a word of the name:
+    // "alan mishchenko" finds "A. Mishchenko" (an initial fits the full first name), in any order.
+    const qw = words(q);
+    const hit = n => { const f = fold(n); if (f.startsWith(q)) return 4; if (f.includes(q)) return 3;
+      if (qw.length < 2) return 0;
+      // each typed word takes its own word of the name; at least one must be a whole word, not an initial
+      const nw = words(n), used = new Set(); let whole = false;
+      for (const w of qw) {
+        let j = nw.findIndex((x, k) => !used.has(k) && x.length > 1 && x.startsWith(w));
+        if (j >= 0) whole = true; else j = nw.findIndex((x, k) => !used.has(k) && x.length === 1 && w.startsWith(x));
+        if (j < 0) return 0;
+        used.add(j);
+      }
+      return whole ? 1 : 0; };
+    // a universe in parts: names are looked up in the list of all names (loaded at the first search)
+    const NAMES = SP && !everyPart() ? API.namesNow() : null;
+    if (SP && !everyPart() && !NAMES) {
+      document.getElementById("card").innerHTML = `<h3>${L.matches}: ${esc(ev.target.value)}</h3><p class="muted">Loading the list of names…</p>`;
+      API.names().then(() => ev.target.dispatchEvent(new Event("input"))); return;
+    }
+    const who = NAMES
+      ? NAMES.map((r, g) => [g, (r[3] || talksOn()) ? Math.max(...[r[1]].concat(r[2]).map(hit)) : 0]).filter(x => x[1])
+          .sort((a, b) => b[1] - a[1] || NAMES[b[0]][4] - NAMES[a[0]][4]).slice(0, 20)
+      : P.map((p, i) => [i, (nWork[i] || talksOn()) ? Math.max(...[p.name].concat(p.al).map(hit)) : 0])
+          .filter(x => x[1]).sort((a, b) => b[1] - a[1] || nItems[b[0]] - nItems[a[0]]).slice(0, 20);
+    const what = PP.map((p, k) => [k, on(k) && fold(p.t).includes(q)]).filter(x => x[1]).slice(0, 15);
+    // the map flies to the best match only when typing pauses, so it does not jump at every letter
+    clearTimeout(qT);
+    const best = !who.length ? undefined : NAMES ? SP.local.get(who[0][0]) : who[0][0];
+    if (best !== undefined && VIS.showN[best]) {
+      const i = best;
+      qT = setTimeout(() => { setFocus(i); paint(); if (nodes.get(i)) { net.selectNodes([i]); fitFocus(); } }, 350);
+    }
+    document.getElementById("card").innerHTML = `<h3>${L.matches}: ${esc(ev.target.value)}</h3>` +
+      (who.length ? `<div class="links">${who.map(([i]) => NAMES ? `<button data-gid="${i}"><small>${NAMES[i][4]}</small>${esc(NAMES[i][1])}</button>`
+        : `<button data-go="${i}"><small>${nItems[i]}</small>${esc(P[i].name)}</button>`).join("")}</div>` : "") +
+      (what.length ? `<h3>${L.papers}</h3><ul class="plist">${what.map(([k]) => paperLine(k)).join("")}</ul>` : "") +
+      (NAMES ? `<p class="muted">Paper titles are searched in the conferences loaded so far: come closer to a galaxy or tick a conference to load it.</p>` : "");
+  });
+  document.getElementById("y0").value = Y0; document.getElementById("y1").value = Y1;
+  const repaint = () => { cfMemo = new Map(); paint(); };
+  const mq = window.matchMedia("(prefers-color-scheme: dark)");
+  mq.addEventListener && mq.addEventListener("change", repaint);
+  const themeWatch = new MutationObserver(repaint);
+  themeWatch.observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
+  // Two view modes: "Galaxy" (dark, the default) and "Star Chart" (light). A visitor's choice is remembered.
+  const modeBtns = document.querySelectorAll("[data-mode]");
+  const showMode = () => {
+    const cur = document.documentElement.dataset.theme || (mq.matches ? "dark" : "light");
+    modeBtns.forEach(b => b.setAttribute("aria-pressed", String(b.dataset.mode === cur)));
+  };
+  modeBtns.forEach(b => b.addEventListener("click", () => {
+    document.documentElement.dataset.theme = b.dataset.mode;
+    try { localStorage.setItem("atlas-mode", b.dataset.mode); } catch (e) {}
+    showMode();
+  }));
+  mq.addEventListener && mq.addEventListener("change", showMode);
+  showMode();
+  setTexts();
+  fitAll();
+  if (!API || API.first) { quiet = false; if (location.hash.length > 1) applyHash(); }
+  window.addEventListener("resize", () => fitAll());
+  // A universe in parts: when more parts have come, the page is set up again. These keep what you see.
+  function teardown() {
+    ac.abort(); clearTimeout(lodT); clearTimeout(qT); dustRun++; themeWatch.disconnect();
+    try { net.destroy(); } catch (e) { /* already gone */ }
+    document.getElementById("rev-names").innerHTML = "";
+  }
+  function state() {
+    let view = null;
+    try { view = { position: net.getViewPosition(), scale: net.getScale() }; } catch (e) { /* no map yet */ }
+    // still flying to "show all": keep where it flies to
+    if (lastFit && Date.now() - lastFit.at < 1500) view = { position: lastFit.position, scale: lastFit.scale };
+    return { h: hashNow().replace(/^#/, ""), color: document.getElementById("color").value, view, rev: revIds,
+             revOpen: document.getElementById("w-rev").open };
+  }
+  function restore(st) {
+    quiet = false;
+    if (!st) return;
+    if (st.color) document.getElementById("color").value = st.color;
+    const hv = document.getElementById("hl").value;
+    if (hv) setHighlight(hv);
+    applyParams(new URLSearchParams(st.h || ""), st.view);
+    if (st.push) remember();             // a person chosen before the parts came: a step for the ← button
+    if (st.rev) { const T = st.rev.map(id => P.findIndex(p => p.id === id)).filter(i => i >= 0); if (T.length) findReviewers(T); }
+    if (st.revOpen) document.getElementById("w-rev").open = true;
+  }
+  function loading(cs) {
+    document.getElementById("stats").textContent = cs.length ? `Loading ${cs.map(c => CONFS[c].short).join(", ")}…` : "Loading…";
+  }
+  return { teardown, state, restore, loading };
+  } finally { EventTarget.prototype.addEventListener = addL; }
+}
+</script>
+<script>
+// The loader. A small atlas comes in one file (atlas.js holds everybody): the page is set up once.
+// A big universe comes in parts: atlas.js is only the index (conferences, galaxies, start numbers), and the
+// people and papers of a conference come in parts/<id>.js when they are needed: when you come close to its
+// galaxy, choose a person, change an option or tick a conference. Then the page is set up again with all
+// parts loaded so far, and keeps what you see (view, ticks, options, chosen person).
+(function () {
+  const IDX = window.ATLAS;
+  if (!IDX.split) { atlasBoot(IDX, null); return; }
+  const SP = IDX.split, parts = new Map();
+  window.ATLAS_PART = d => parts.set(d.c, d);       // d.c: a conference number, or "p<n>" for a people pack
+  let names = null, namesP = null;
+  window.ATLAS_NAMES = rows => { names = rows; };
+  const script = src => new Promise((ok, bad) => {
+    const s = document.createElement("script"); s.src = src; s.async = true;
+    s.onload = () => ok(); s.onerror = () => bad(new Error("could not load " + src));
+    document.head.appendChild(s);
+  });
+  const images = new Map();
+  const image = src => {
+    if (!images.has(src)) images.set(src, new Promise((ok, bad) => { const im = new Image(); im.onload = () => ok(im); im.onerror = bad; im.src = src; }));
+    return images.get(src);
+  };
+  // all loaded parts put together: the same atlas as from one big file, but only with these conferences;
+  // people and papers get new numbers 0, 1, 2... in the order of the whole atlas
+  function merged() {
+    const cs = [...parts.keys()].filter(c => typeof c === "number").sort((a, b) => a - b);
+    const packs = [...parts.keys()].filter(c => typeof c !== "number");
+    const pm = new Map(), km = new Map(), ew = new Map(), NPG = SP.np;
+    for (const c of cs.concat(packs)) {
+      const d = parts.get(c), pack = typeof c !== "number";
+      d.papers.forEach(([k, q]) => km.set(k, q));
+      d.people.forEach(([i, q]) => {
+        const o = pm.get(i);
+        if (!o) pm.set(i, Object.assign({}, q));
+        else if (o.sl && !q.sl) pm.set(i, Object.assign({}, q, { p: o.p.concat(q.p) }));   // the full record wins
+        else o.p = o.p.concat(q.p);
+      });
+      // a link counts once per conference; a pack only adds the links of papers no loaded conference has
+      d.edges.forEach(([a, b, w]) => { const key = a * NPG + b; if (!pack) ew.set(key, (ew.get(key) || 0) + w); else if (!ew.has(key)) ew.set(key, -w); });
+    }
+    ew.forEach((w, key) => { if (w < 0) ew.set(key, -w); });
+    const gi = [...pm.keys()].sort((a, b) => a - b), gk = [...km.keys()].sort((a, b) => a - b);
+    const li = new Map(gi.map((g, j) => [g, j])), lk = new Map(gk.map((g, j) => [g, j]));
+    const people = gi.map(g => { const q = pm.get(g); return Object.assign(q, { p: [...new Set(q.p)].sort((a, b) => a - b).map(k => lk.get(k)) }); });
+    lastPm = pm;
+    const papers = gk.map(k => { const q = km.get(k), o = Object.assign({}, q, { a: q.a.map(a => li.get(a)) });
+      if (q.r) o.r = q.r.map(([a, role]) => [li.get(a), role]); return o; });
+    const edges = [...ew].sort((x, y) => x[0] - y[0]).map(([key, w]) => [li.get(Math.floor(key / NPG)), li.get(key % NPG), w]);
+    return Object.assign({}, IDX, { people, papers, edges, split: Object.assign({}, SP, { loaded: cs, local: li, gid: gi }) });
+  }
+  let app = null, queue = Promise.resolve(), lastPm = new Map();
+  const SUMPK = new Map(SP.summary.top_papers.concat(SP.summary.top_coauthors).map(r => [r[0], r[3]]));
+  const API = {
+    first: true,
+    image,
+    namesNow: () => names,
+    names() { if (!namesP) namesP = script(SP.names).then(() => names); return namesP; },
+    // load the parts of these conferences (if not here yet), then set the page up again;
+    // over: what to change after that (a = the id of a person to choose, rev = find reviewers, revOpen)
+    // show one person: load the people pack with this person, the co-authors and all their joint papers
+    person(g) {
+      const q = lastPm.get(g), b = q ? q.pk : names ? names[g][6] : SUMPK.get(g);
+      if (b === undefined) return API.names().then(() => API.person(g));
+      const key = "p" + b;
+      return API.need([key], { g, pack: key });
+    },
+    need(cs, over) {
+      const src = c => typeof c === "number" ? SP.parts[c] && SP.parts[c].js : SP.packs[+c.slice(1)];
+      const todo = [...new Set(cs)].filter(c => src(c) && !parts.has(c));
+      if (!todo.length && !over) return false;
+      queue = queue.then(async () => {
+        const miss = todo.filter(c => !parts.has(c));
+        if (!miss.length && !over) return;
+        app.loading(miss.filter(c => typeof c === "number"));
+        try { await Promise.all(miss.map(c => script(src(c)))); }
+        catch (e) { console.error(e); }
+        const st = app.state();
+        if (over && over.g !== undefined) {         // a person by number: the id is in the pack just loaded
+          const hit = parts.get(over.pack).people.find(([i]) => i === over.g);
+          if (hit) over.a = hit[1].id;
+        }
+        if (over && over.a) { const h = new URLSearchParams(st.h); h.set("a", over.a); st.h = h.toString(); st.view = null; st.push = true; }
+        if (over && over.rev) st.rev = over.rev;
+        if (over && over.revOpen) st.revOpen = true;
+        app.teardown();
+        API.first = false;
+        app = atlasBoot(merged(), API);
+        app.restore(st);
+      });
+      return true;
+    },
+  };
+  app = atlasBoot(merged(), API);
+})();
+</script>
+</body>
+</html>

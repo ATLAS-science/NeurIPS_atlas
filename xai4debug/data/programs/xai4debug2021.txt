@@ -1,0 +1,47 @@
+# XAI4Debugging 2021, held with NeurIPS 2021
+# source: https://neurips.cc/virtual/2021/workshop/21856 (read 2026-12-22)
+[O1] Visualizing the Sim2Real Gap in Robot Ego-Pose Estimation | Théo Jaunet {Théo Jaunet Dblpceixibih}; Guillaume Bono {Guillaume Bono Dblpccfxejfj}; Romain Vuillemot {Romain Vuillemot Dblpcdxbgc}; Christian Wolf {Christian Wolf Dblpdixcgagyb}
+[O2] Not too close and not too far: enforcing monotonicity requires penalizing the right points | Joao Monteiro; Hossein Hajimirsadeghi {Hossein Hajimirsadeghi Dblpgexibdb}; Greg Mori {Greg Mori Dblpmxgregmori}
+[O3] Reinforcement Explanation Learning | Siddhant Agarwal {Siddhant Agarwal Dblpbjhxfiha}; OWAIS IQBAL {OWAIS IQBAL Dblpcdjxheji}; Sree Aditya Buridi {Sree Aditya Buridi Dblpchgxaeda}; Madda Manjusha {Madda Manjusha Dblpdahxfdhj}; Abir Das {Abir Das Dblpbebxbdbb}
+[S2] XC: Exploring Quantitative Use Cases for Explanations in 3D Object Detection | Sunsheng Gu {Sunsheng Gu Dblpcfexgdhd}; Vahdat Abdelzad {Vahdat Abdelzad Dblpbfjxdgai}; Krzysztof Czarnecki {Krzysztof Czarnecki Dblphcxgiag}
+[S3] Interpretability in Gated Modular Neural Networks | Yamuna Krishnamurthy {Yamuna Krishnamurthy Dblphhxdjja}; Chris Watkins {Chris Watkins Dblpdixdjfe}
+[S4] A Robust Unsupervised Ensemble of Feature-Based Explanations using Restricted Boltzmann Machines | Vadim Borisov {Vadim Borisov Dblpbdhxjdae}; Johannes Meier {Johannes Meier Dblpadxcfia}; Johan Van den Heuvel; Hamed Jalali {Hamed Jalali Dblpbjixgfieyb}; Gjergji Kasneci {Gjergji Kasneci Dblpgjxdcbg}
+[S5] Debugging the Internals of Convolutional Networks | Bilal Alsallakh {Bilal Alsallakh Dblpjfxhifc}; Narine Kokhlikyan {Narine Kokhlikyan Dblpbdgxjcie}; Vivek Miglani {Vivek Miglani Dblpbiixcega}; Shubham Muttepawar; Edward Wang {Edward Wang Dblpfixegci}; Sara Zhang {Sara Zhang Dblpeagxaaii}; Orion Reblitz-Richardson {Orion Reblitz-Richardson Dblpchexhadi}
+[S6] Defuse: Training More Robust Models through Creation and Correction of Novel Model Errors | Dylan Slack {Dylan Slack Dblpcdgxfbei}; Krishnaram Kenthapadi {Krishnaram Kenthapadi Dblpcjxehib}
+[S7] DeDUCE: Generating Counterfactual Explanations At Scale | Benedikt Höltgen {Benedikt Höltgen Dblpdahxfdca}; Lisa Schut {Lisa Schut Dblpcgcxdgbi}; Jan Brauner {Jan Brauner Dblpchbxacgf}; Yarin Gal {Yarin Gal Dblpghxjahg}
+[O4] Are All Neurons Created Equal? Interpreting and Controlling BERT through Individual Neurons | Omer Antverg {Omer Antverg Dblpdaexdacf}; Yonatan Belinkov {Yonatan Belinkov Dblpbdgxihaf}
+[O5] Do Feature Attribution Methods Correctly Attribute Features? | Yilun Zhou {Yilun Zhou Dblpbgdxcced}; Serena Booth {Serena Booth Dblpbjfxgjcf}; Marco Tulio Ribeiro {Marco Tulio Ribeiro Dblpcbxbabaf}; Julie A Shah {Julie A Shah Dblpdaxghhi}
+[O6] Explaining Information Flow Inside Vision Transformers Using Markov Chain | Tingyi Yuan {Tingyi Yuan Dblpdacxbhdb}; Xuhong Li {Xuhong Li Dblphgxfddayc}; Haoyi Xiong {Haoyi Xiong Dblpagxchaa}; Dejing Dou {Dejing Dou Dblpcgxcife}
+[S9] Simulated User Studies for Explanation Evaluation | Valerie Chen {Valerie Chen Dblpcdexgadd}; Gregory Plumb {Gregory Plumb Dblpbjjxbgcj}; Nicholay Topin {Nicholay Topin Dblpbgfxddce}; Ameet S Talwalkar {Ameet S Talwalkar Dblpfgxffci}
+[S10] Exploring XAI for the Arts: Explaining Latent Space in Generative Music | Nick Bryan-Kinns {Nick Bryan-Kinns Dblpfexgffi}; Berker Banar {Berker Banar Dblpdbixiegf}; Corey Ford; Simon Colton {Simon Colton Dblpjcxgdie}
+[S11] Interpreting Language Models Through Knowledge Graph Extraction | Vinitra Swamy {Vinitra Swamy Dblpccbxdgci}; Angelika Romanou {Angelika Romanou Dblpchdxgjfe}; Martin Jaggi {Martin Jaggi Dblpbhxeeac}
+[S12] Efficient Decompositional Rule Extraction for Deep Neural Networks | Mateo Espinosa Zarlenga {Mateo Espinosa Zarlenga Dblpdahxdaef}; Mateja Jamnik {Mateja Jamnik Dblpebxbdjc}
+[S14] Towards Better Visual Explanations for Deep ImageClassifiers | Agnieszka Grabska-Barwinska {Agnieszka Grabska-Barwinska Dblpbdjxbcjg}; Amal Rannen-Triki {Amal Rannen-Triki Dblpbiaxfeeh}; Omar Rivasplata {Omar Rivasplata Dblpcccxddcb}; András György {András György Dblphcxcfbyb}
+XC: Exploring Quantitative Use Cases for Explanations in 3D Object Detection | Sunsheng Gu {Sunsheng Gu Dblpcfexgdhd}; Vahdat Abdelzad {Vahdat Abdelzad Dblpbfjxdgai}; Krzysztof Czarnecki {Krzysztof Czarnecki Dblphcxgiag}
+Towards Better Visual Explanations for Deep ImageClassifiers | Agnieszka Grabska-Barwinska {Agnieszka Grabska-Barwinska Dblpbdjxbcjg}; Amal Rannen-Triki {Amal Rannen-Triki Dblpbiaxfeeh}; Omar Rivasplata {Omar Rivasplata Dblpcccxddcb}; András György {András György Dblphcxcfbyb}
+Interpreting Language Models Through Knowledge Graph Extraction | Vinitra Swamy {Vinitra Swamy Dblpccbxdgci}; Angelika Romanou {Angelika Romanou Dblpchdxgjfe}; Martin Jaggi {Martin Jaggi Dblpbhxeeac}
+Exploring XAI for the Arts: Explaining Latent Space in Generative Music | Nick Bryan-Kinns {Nick Bryan-Kinns Dblpfexgffi}; Berker Banar {Berker Banar Dblpdbixiegf}; Corey Ford {Corey Ford Dblpdedxhdcb}; Simon Colton {Simon Colton Dblpjcxgdie}
+Interpretability in Gated Modular Neural Networks | Yamuna Krishnamurthy {Yamuna Krishnamurthy Dblphhxdjja}; Chris Watkins {Chris Watkins Dblpdixdjfe}
+Defuse: Training More Robust Models through Creation and Correction of Novel Model Errors | Dylan Slack {Dylan Slack Dblpcdgxfbei}; Krishnaram Kenthapadi {Krishnaram Kenthapadi Dblpcjxehib}
+A Robust Unsupervised Ensemble of Feature-Based Explanations using Restricted Boltzmann Machines | Vadim Borisov {Vadim Borisov Dblpbdhxjdae}; Johannes Meier {Johannes Meier Dblpadxcfia}; Johan Van den Heuvel {Johan Van den Heuvel Dblpcjixhdja}; Hamed Jalali {Hamed Jalali Dblpbjixgfieyb}; Gjergji Kasneci {Gjergji Kasneci Dblpgjxdcbg}
+Simulated User Studies for Explanation Evaluation | Valerie Chen {Valerie Chen Dblpcdexgadd}; Gregory Plumb {Gregory Plumb Dblpbjjxbgcj}; Nicholay Topin {Nicholay Topin Dblpbgfxddce}; Ameet S Talwalkar {Ameet S Talwalkar Dblpfgxffci}
+Efficient Decompositional Rule Extraction for Deep Neural Networks | Mateo Espinosa Zarlenga {Mateo Espinosa Zarlenga Dblpdahxdaef}; Mateja Jamnik {Mateja Jamnik Dblpebxbdjc}
+Fast TreeSHAP: Accelerating SHAP Value Computation for Trees | Jilei Yang {Jilei Yang Dblpcbixghha}
+Revisiting Sanity Checks for Saliency Maps | Gal Yona {Gal Yona Dblpcbhxbhbc}; Daniel Greenfeld {Daniel Greenfeld Dblpcahxhghi}
+DeDUCE: Generating Counterfactual Explanations At Scale | Benedikt Höltgen {Benedikt Höltgen Dblpdahxfdca}; Lisa Schut {Lisa Schut Dblpcgcxdgbi}; Jan Brauner {Jan Brauner Dblpchbxacgf}; Yarin Gal {Yarin Gal Dblpghxjahg}
+Debugging the Internals of Convolutional Networks | Bilal Alsallakh {Bilal Alsallakh Dblpjfxhifc}; Narine Kokhlikyan {Narine Kokhlikyan Dblpbdgxjcie}; Vivek Miglani {Vivek Miglani Dblpbiixcega}; Shubham Muttepawar; Edward Wang {Edward Wang Dblpfixegci}; Sara Zhang {Sara Zhang Dblpeagxaaii}; Orion Reblitz-Richardson {Orion Reblitz-Richardson Dblpchexhadi}
+@session Talks and panels |
+@talk [IT1] Visual Analytics for Explainable Machine Learning | Shixia Liu {Shixia Liu Dblpccxjae}
+@talk [IT2] Explainability and robustness: Towards trustworthy AI | Andreas Holzinger {Andreas Holzinger Dblphxandreasholzinger}
+@talk [G] Empowering Human Translators via Interpretable Interactive Neural Machine Translation | Gabriele Sarti {Gabriele Sarti Dblpchdxecfj}
+@talk Spotlight Introduction | Biagio La Rosa {Biagio La Rosa Dblpcgjxegdd}
+@talk [S1] Interpreting BERT architecture predictions for peptide presentation by MHC class I proteins | Hans-Christof Gasser {Hans-Christof Gasser Dblpdfdxffde}
+@talk [IT3] Towards Reliable and Robust Model Explanations | Himabindu Lakkaraju {Himabindu Lakkaraju Dblpgixjdhg}
+@talk [IT4] Detecting model reliance on spurious signals is challenging for post hoc explanation approaches | Julius Adebayo {Julius Adebayo Dblpbegxbchb}
+@talk [IT5] Natural language descriptions of deep features | Jacob Andreas {Jacob Andreas Dblpjhxibfe}
+@talk Spotlight Introduction | Biagio La Rosa {Biagio La Rosa Dblpcgjxegdd}
+@talk [S8] Fast TreeSHAP: Accelerating SHAP Value Computation for Trees | Jilei Yang {Jilei Yang Dblpcbixghha}
+@talk [S13] Revisiting Sanity Checks for Saliency Maps | Gal Yona {Gal Yona Dblpcbhxbhbc}
+@talk Interpreting BERT architecture predictions for peptide presentation by MHC class I proteins | Hans-Christof Gasser {Hans-Christof Gasser Dblpdfdxffde}
+@session Organizers |
+@talk Organizing committee | Roberto Capobianco {Roberto Capobianco Dblpbdcxjadc} [organizer]; Biagio La Rosa {Biagio La Rosa Dblpcgjxegdd} [organizer]; Leilani Gilpin {Leilani Gilpin Dblpcbfxiiei} [organizer]; Wen Sun [organizer]; Alice Xiang {Alice Xiang Dblpceixjcca} [organizer]; Alexander Feldman {Alexander Feldman Dblpeexefgg} [organizer]

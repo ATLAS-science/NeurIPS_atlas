@@ -1,0 +1,24 @@
+# Feature Extraction 2015, held with NeurIPS 2015
+# source: https://neurips.cc/Conferences/2015/Schedule?showEvent=4915 (read 2026-12-22)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+Modular Autoencoders for Ensemble Feature Extraction | Henry W. J. Reeve {Henry W. J. Reeve Dblpbhcxbecc}; Gavin Brown {Gavin Brown Dblpjdxcafhyb}
+A Computationally Efficient Method for Estimating Semi Parametric Regression Functions | Xia Cui {Xia Cui Dblpdjxgaif}; Ying Lu {Ying Lu Dblpcaxgghjyf}; Heng Peng {Heng Peng Dblphixgdic}
+A Survey of Modern Questions and Challenges in Feature Extraction | Dmitry Storcheus {Dmitry Storcheus Dblpbgixiede}; Afshin Rostamizadeh {Afshin Rostamizadeh Dblpjhxeehj}; Sanjiv Kumar {Sanjiv Kumar Dblpggxgiae}
+Learning Multi-channel Deep Feature Representations for Face Recognition | Xue-wen Chen {Xue-wen Chen Dblpbixdcjiyb}; Melih S. Aslan {Melih S. Aslan Dblpdfxhfja}; Kunlei Zhang {Kunlei Zhang Dblpfhxbacgf}; Thomas S. Huang {Thomas S. Huang Dblphxthomasshuang}
+Covariance Selection in the Linear Mixed Effect Mode | Jonathan P. Williams {Jonathan P. Williams Dblpbicxfiaf}; Ying Lu {Ying Lu Dblpcaxgghj}
+Convolutional Dictionary Learning through Tensor Factorization | Furong Huang {Furong Huang Dblphcxifbd}; Animashree Anandkumar {Animashree Anandkumar Dblpcfxbfcj}
+Generalization Bounds for Supervised Dimensionality Reduction | Mehryar Mohri {Mehryar Mohri Dblpadxfeei}; Afshin Rostamizadeh {Afshin Rostamizadeh Dblpjhxeehj}; Dmitry Storcheus {Dmitry Storcheus Dblpbgixiede}
+Spatiotemporal Feature Extraction with Data-Driven Koopman Operators | Dimitrios Giannakis {Dimitrios Giannakis Dblpgjxjhfg}; Joanna Slawinska {Joanna Slawinska Dblpbicxfggi}; Zhizhen Zhao {Zhizhen Zhao Dblpbccxdbffyb}
+A Dimension-Independent Generalization Bound for Kernel Supervised Principal Component Analysis | Hassan Ashtiani {Hassan Ashtiani Dblpbgexfhdd}; Ali Ghodsi {Ali Ghodsi Dblphbxeccgyb}
+Deep Clustered Convolutional Kernels | Minyoung Kim {Minyoung Kim Dblpdexfhdd}; Luca Rigazio {Luca Rigazio Dblpfhxbeac}
+Minimum description length (MDL) regularization for online learning | Gil I. Shamir {Gil I. Shamir Dblpccxehbb}
+Learning Sparse Metrics, One Feature at a Time | Yuval Atzmon {Yuval Atzmon Dblpbicxfiej}; Uri Shalit {Uri Shalit Dblpihxhaej}; Gal Chechik {Gal Chechik Dblpcxgalchechik}
+Hierarchical Feature Extraction for Efficient Design of Microfluidic Flow Patterns | Kin Gwn Lore {Kin Gwn Lore Dblpbhcxajai}; Daniel Stoecklein {Daniel Stoecklein Dblpbiaxfhhc}; Michael Davies {Michael Davies Dblpfexhibi}; Baskar Ganapathysubramanian {Baskar Ganapathysubramanian Dblpjaxibda}; Soumik Sarkar {Soumik Sarkar Dblpddxhafd}
+Convergent Learning: Do different neural networks learn the same representations? | Yixuan Li {Yixuan Li Dblpbeexgaihyb}; Jason Yosinski {Jason Yosinski Dblpdbxjiic}; Jeff Clune {Jeff Clune Dblpejxchjj}; Hod Lipson {Hod Lipson Dblplxhodlipson}; John E. Hopcroft {John E. Hopcroft Dblphxjohnehopcroft}
+Kernel Extraction via Voted Risk Minimization | Corinna Cortes {Corinna Cortes Dblphhxfhid}; Prasoon Goyal {Prasoon Goyal Dblpbdhxdcic}; Vitaly Kuznetsov {Vitaly Kuznetsov Dblpbcfxcdbg}; Mehryar Mohri {Mehryar Mohri Dblpadxfeei}
+Theory and Algorithms for the Localized Setting of Learning Kernels | Yunwen Lei {Yunwen Lei Dblpcjxbabeh}; Alexander Binder {Alexander Binder Dblpfexhfeg}; Ürün Dogan {Ürün Dogan Dblpbbixehdj}; Marius Kloft {Marius Kloft Dblphdxccbh}
+The Deep Feed-Forward Gaussian Process: An Effective Generalization to Covariance Priors | Melih Kandemir {Melih Kandemir Dblpjfxhafg}; Fred A. Hamprecht {Fred A. Hamprecht Dblpbixefcj}
+Stage-wise Training: An Improved Feature Learning Strategy for Deep Models | Elnaz Barshan {Elnaz Barshan Dblpicxhfeb}; Paul W. Fieguth {Paul W. Fieguth Dblpfxpwfieguth}
+FEAST at Play: Feature ExtrAction using Score function Tensors | Majid Janzamin {Majid Janzamin Dblpjdxiddc}; Hanie Sedghi {Hanie Sedghi Dblpggxiddc}; U. N. Niranjan {U. N. Niranjan Dblpbdixfhff}; Animashree Anandkumar {Animashree Anandkumar Dblpcfxbfcj}
+@session Organizers |
+@talk Organizing committee | Dmitry Storcheus {Dmitry Storcheus Dblpbgixiede} [organizer]; Sanjiv Kumar {Sanjiv Kumar Dblpggxgiae} [organizer]; Afshin Rostamizadeh {Afshin Rostamizadeh Dblpjhxeehj} [organizer]

@@ -1,0 +1,185 @@
+edition,year,kind,title,people,session,track,programme
+1,2020,session,Talks and panels,,,,ssltp2020.txt
+1,2020,invited,Talk,Oriol Vinyals,Talks and panels,,ssltp2020.txt
+1,2020,invited,Talk,Ruslan Salakhutdinov,Talks and panels,,ssltp2020.txt
+1,2020,invited,Talk,Yejin Choi,Talks and panels,,ssltp2020.txt
+1,2020,invited,Talk,Jitendra Malik,Talks and panels,,ssltp2020.txt
+1,2020,invited,Talk,Jia Deng,Talks and panels,,ssltp2020.txt
+1,2020,invited,Talk,Alexei Efros,Talks and panels,,ssltp2020.txt
+1,2020,invited,Talk,Yann LeCun,Talks and panels,,ssltp2020.txt
+1,2020,invited,Talk,Kristen Grauman,Talks and panels,,ssltp2020.txt
+1,2020,invited,Talk,Katerina Fragkiadaki,Talks and panels,,ssltp2020.txt
+1,2020,invited,Talk,Abhinav Gupta,Talks and panels,,ssltp2020.txt
+1,2020,invited,Leonidas J. Guibas,Leonidas Guibas,Talks and panels,,ssltp2020.txt
+1,2020,invited,Talk,Quoc V. Le,Talks and panels,,ssltp2020.txt
+1,2020,invited,Talk,Chelsea Finn,Talks and panels,,ssltp2020.txt
+1,2020,talk,Talk,Oriol Vinyals,Talks and panels,,ssltp2020.txt
+1,2020,talk,Talk,Ruslan Salakhutdinov,Talks and panels,,ssltp2020.txt
+1,2020,talk,Talk,Yejin Choi,Talks and panels,,ssltp2020.txt
+1,2020,talk,Talk,Jitendra Malik,Talks and panels,,ssltp2020.txt
+1,2020,talk,Talk,Jia Deng,Talks and panels,,ssltp2020.txt
+1,2020,talk,Talk,Alexei Efros,Talks and panels,,ssltp2020.txt
+1,2020,talk,Talk,Yann LeCun,Talks and panels,,ssltp2020.txt
+1,2020,talk,Talk,Kristen Grauman,Talks and panels,,ssltp2020.txt
+1,2020,talk,Talk,Katerina Fragkiadaki,Talks and panels,,ssltp2020.txt
+1,2020,talk,Talk,Abhinav Gupta,Talks and panels,,ssltp2020.txt
+1,2020,talk,QA: Leonidas J. Guibas,Leonidas Guibas,Talks and panels,,ssltp2020.txt
+1,2020,talk,Talk,Quoc V. Le,Talks and panels,,ssltp2020.txt
+1,2020,talk,Talk,Chelsea Finn,Talks and panels,,ssltp2020.txt
+1,2020,talk,Talk,Yuandong Tian,Talks and panels,,ssltp2020.txt
+1,2020,talk,Talk,Yuandong Tian,Talks and panels,,ssltp2020.txt
+1,2020,panel,Panel Discussion & Closing,Yejin Choi; Alexei Efros; Chelsea Finn; Kristen Grauman; Quoc V. Le; Yann LeCun; Ruslan Salakhutdinov; Eric Xing,Talks and panels,,ssltp2020.txt
+1,2020,session,Organizers,,,,ssltp2020.txt
+1,2020,talk,Organizing committee,Pengtao Xie (organizer); Shanghang Zhang (organizer); Pulkit Agrawal (organizer); Ishan Misra (organizer); Cynthia Rudin (organizer); Abdelrahman Mohamed (organizer); Wenzhen Yuan (organizer); Barret Zoph (organizer); Laurens van der Maaten (organizer); Xingyi Yang (organizer); Eric Xing (organizer),Organizers,,ssltp2020.txt
+2,2021,session,Organizers,,,,ssltp2021.txt
+2,2021,talk,Organizing committee,Pengtao Xie (organizer); Ishan Misra (organizer); Pulkit Agrawal (organizer); Abdelrahman Mohamed (organizer); Shentong Mo (organizer); Youwei Liang (organizer); Jeannette Bohg (organizer); Kristina N Toutanova (organizer),Organizers,,ssltp2021.txt
+3,2022,session,Organizers,,,,ssltp2022.txt
+3,2022,talk,Organizing committee,Ishan Misra (organizer); Pengtao Xie (organizer); Gul Varol (organizer); Yale Song (organizer); Yuki M Asano (organizer); Xiaolong Wang (organizer); Pauline Luc (organizer),Organizers,,ssltp2022.txt
+4,2023,paper,Improving Domain Generalization in Contrastive Learning Using Adaptive Temperature Control,Katie Matton; Robert Lewis; Rosalind Picard; John Guttag,,,ssltp2023.txt
+4,2023,paper,Visualizing the loss landscape of Self-supervised Vision Transformer,Youngwan Lee; Jeffrey Willette; Jonghee Kim; Sung Ju Hwang,,,ssltp2023.txt
+4,2023,paper,Adversarial perturbation based latent reconstruction for domain-agnostic self-supervised learning,Kuilin Chen; Sijie Tian; Chi-Guhn Lee,,,ssltp2023.txt
+4,2023,paper,Evolving Graph Generalization Estimation via Self-Supervised Learning,Bin Lu; Tingyan Ma; Xiaoying Gan; Luoyi Fu; Xinbing Wang; Chenghu Zhou; Shiyu Liang,,,ssltp2023.txt
+4,2023,paper,Uncertainty Quantification using Deep Ensembles for Safety-Critical Predictive Models,Oishi Deb; Emmanouil Benetos; Philip Torr,,,ssltp2023.txt
+4,2023,paper,WERank: Rank Degradation Prevention for Self-Supervised Learning via Weight Regularization,Ali Saheb Pasand; Reza Moravej; Mahdi Biparva; Ali Ghodsi,,,ssltp2023.txt
+4,2023,paper,Language-Conditioned Semantic Search-Based Policy for Robotic Manipulation Tasks,Jannik Sheikh; Andrew Melnik; Gora Chand Nandi; Robert Haschke,,,ssltp2023.txt
+4,2023,paper,"MeSa: Masked, Geometric, and Supervised Pre-training for Monocular Depth Estimation",Muhammad Osama Khan; Junbang Liang; Chun-Kai Wang; Shan Yang; Yu Lou,,,ssltp2023.txt
+4,2023,paper,DAPO: Self-Supervised Domain Adaptation for 6DoF Pose Estimation,Juseong Jin; Eunju Jeong; Joonmyun Cho; JUN HEE PARK; Young-Gon Kim,,,ssltp2023.txt
+4,2023,paper,Leveraging Uniformity of Normalized Embeddings for Sequential Recommendation,Hyunsoo Chung; Jungtaek Kim,,,ssltp2023.txt
+4,2023,paper,Self-Supervised Learning Meets Liver Ultrasound Imaging,Abder-Rahman Ali; Anthony E Samir,,,ssltp2023.txt
+4,2023,paper,Posterior Sampling on Simsiam: Rethinking Optimization in Siamese Self-Supervised Learning,Daniel De Mello; Ruqi Zhang; Bruno Ribeiro,,,ssltp2023.txt
+4,2023,paper,No Free Lunch in Self Supervised Representation Learning,Ihab Bendidi; Adrien Bardes; ethan cohen; Alexis Lamiable; Guillaume Bollot; Auguste Genovesio,,,ssltp2023.txt
+4,2023,paper,MOFO: MOtion FOcused Self-Supervision for Video Understanding,Mona Ahmadian; Frank Guerin; Andrew Gilbert,,,ssltp2023.txt
+4,2023,paper,Learning to Embed Time Series Patches Independently,Seunghan Lee; Taeyoung Park; Kibok Lee,,,ssltp2023.txt
+4,2023,paper,Unsupervised Segmentation of Colonoscopy Images,Heming Yao; Jérôme Lüscher; Benjamin Gutierrez Becker; Josep Arús-Pous; Tommaso Biancalani; Amelie Bigorgne; David Richmond,,,ssltp2023.txt
+4,2023,paper,A Simple Framework for Self-Supervised Learning of Sample-Efficient World Models,Jan Robine; Marc Höftmann; Stefan Harmeling,,,ssltp2023.txt
+4,2023,paper,Learning Beyond Similarities: Incorporating Dissimilarities between Positive Pairs in Self-Supervised Time Series Learning,Adrian Atienza; Jakob Bardram; Sadasivan Puthusserypady,,,ssltp2023.txt
+4,2023,paper,Learning Orthonormal Features in Self-Supervised Learning using Functional Maximal Correlation,Bo Hu; Yuheng Bu; Jose C Principe,,,ssltp2023.txt
+4,2023,paper,Enhancing CLIP with a Third Modality,Efthymios Tsaprazlis; Georgios Smyrnis; Alex Dimakis; Petros Maragos,,,ssltp2023.txt
+4,2023,paper,Generalization properties of contrastive world models,Kandan Ramakrishnan; R. James Cotton; Xaq Pitkow; Andreas Tolias,,,ssltp2023.txt
+4,2023,paper,Adaptive Resolution Loss: An Efficient and Effective Loss for Time Series Hierarchical Contrastive Self-Supervised Learning Framework,Kevin Garcia; Juan Manuel Perez Jr; Yifeng Gao,,,ssltp2023.txt
+4,2023,paper,How does semi-supervised learning with pseudo-labelers work? A case study,Yiwen Kou; Zixiang Chen; Yuan Cao; Quanquan Gu,,,ssltp2023.txt
+4,2023,paper,Recycle-and-Distill: Universal Compression Strategy for Transformer-based Speech SSL Models with Attention Map Reusing and Masking Distillation,Kangwook Jang; Sungnyun Kim; Se-Young Yun; HOI RIN KIM,,,ssltp2023.txt
+4,2023,paper,Ring Attention with Blockwise Transformers for Near-Infinite Context,Hao Liu; Matei A Zaharia; Pieter Abbeel,,,ssltp2023.txt
+4,2023,paper,Soft Contrastive Learning for Time Series,Seunghan Lee; Taeyoung Park; Kibok Lee,,,ssltp2023.txt
+4,2023,paper,SAMCLR: Contrastive pre-training on complex scenes using SAM for view sampling,Benjamin Missaoui; Chongbin Yuan,,,ssltp2023.txt
+4,2023,paper,Language Model Training Paradigms for Clinical Feature Embeddings,Yurong Hu; Manuel Burger; Gunnar Rätsch; Rita Kuznetsova,,,ssltp2023.txt
+4,2023,paper,Structuring Representation Geometry with Rotationally Equivariant Contrastive Learning,Sharut Gupta; Joshua Robinson; Derek Lim; Soledad Villar; Stefanie Jegelka,,,ssltp2023.txt
+4,2023,paper,Multimodal Distillation of CLIP Models,Georgios Smyrnis; Sriram Ravula; Sujay Sanghavi; Alex Dimakis,,,ssltp2023.txt
+4,2023,paper,Augmentation matters: Representation learning for Strong Gravitational lensing,Kuan-Wei Huang; Po-Wen Chang; Joshua Fagin; James Chan; Joshua Yao-Yu Lin,,,ssltp2023.txt
+4,2023,paper,Online Feature Updates Improve Online (Generalized) Label Shift Adaptation,Ruihan Wu; Siddhartha Datta; Yi Su; Dheeraj Baby; Yu-Xiang Wang; Kilian Weinberger,,,ssltp2023.txt
+4,2023,paper,FroSSL: Frobenius Norm Minimization for Self-Supervised Learning,Oscar Skean; Aayush Dhakal; Nathan Jacobs; Luis Sanchez Giraldo,,,ssltp2023.txt
+4,2023,paper,Spectral Temporal Contrastive Learning,Sacha Morin; Somjit Nath; Samira Ebrahimi Kahou; Guy Wolf,,,ssltp2023.txt
+4,2023,paper,Self-Supervised Pretraining for Improved Downstream Decoding of Audio-Evoked fMRI Sequences,Sean Paulsen; Mike Casey,,,ssltp2023.txt
+4,2023,paper,Exploring Target Representations for Masked Autoencoders,xingbin liu; Jinghao Zhou; Tao Kong,,,ssltp2023.txt
+4,2023,paper,Non-Vacuous Generalization Bounds for Large Language Models,Sanae Lotfi; Marc Finzi; Yilun Kuang; Tim G. J. Rudner; Micah Goldblum; Andrew Wilson,,,ssltp2023.txt
+4,2023,paper,Bootstrap Your Own Variance,Polina Turishcheva; Jason Ramapuram; Sinead Williamson; Dan Busbridge; Eeshan Gunesh Dhekane; Russell Webb,,,ssltp2023.txt
+4,2023,paper,Self-supervised Representation Learning from Random Data Projectors,Yi Sui; Tongzi Wu; Jesse Cresswell; Ga Wu; George Stein; Xiao Shi Huang; Xiaochen Zhang; Maksims Volkovs,,,ssltp2023.txt
+4,2023,paper,An Information-Theoretic Understanding of Maximum Manifold Capacity Representations,Berivan Isik; Rylan Schaeffer; Victor Lecomte; Mikail Khona; Yann LeCun; Sanmi Koyejo; Andrey Gromov; Ravid Shwartz-Ziv,,,ssltp2023.txt
+4,2023,paper,Self-Distilled Representation Learning for Time Series,Felix Pieper; Konstantin Ditschuneit; Martin Genzel; Alexandra Lindt; Johannes Otterbach,,,ssltp2023.txt
+4,2023,paper,Making Self-supervised Learning Robust to Spurious Correlation via Learning-speed Aware Sampling,Weicheng Zhu; Sheng Liu; Carlos Fernandez-Granda; Narges Razavian,,,ssltp2023.txt
+4,2023,paper,Generalized Category Discovery with Hierarchical Label Smoothing,Sarah Rastegar; Yuki M Asano; Hazel Doughty; Cees Snoek,,,ssltp2023.txt
+4,2023,paper,Benchmarking self-supervised video representation learning,Akash Kumar; Ashlesha Kumar; Vibhav Vineet; Yogesh Rawat,,,ssltp2023.txt
+4,2023,paper,Neurosymbolic Grounding for Compositional Generalization,Atharva Sehgal; Arya Grayeli; Jennifer J Sun; Swarat Chaudhuri,,,ssltp2023.txt
+4,2023,paper,No Representation Rules Them All in Category Discovery,Sagar Vaze; Andrea Vedaldi; Andrew Zisserman,,,ssltp2023.txt
+4,2023,paper,Application of Self Supervised Vision Transformers for Multiplexed Microscopy Images and Its Challenges,Gantugs Atarsaikhan; Isabel Mogollon; Katja Välimäki; Teijo Pellinen; Tuomas Mirtti; Lassi Paavolainen,,,ssltp2023.txt
+4,2023,paper,HyperMAE: Modulating Implicit Neural Representations for MAE Training,Varun Belagali; Lei Zhou; Xiang Li; Dimitris Samaras,,,ssltp2023.txt
+4,2023,paper,The Triad of Failure Modes and a Possible Way Out,Emanuele Sansone,,,ssltp2023.txt
+4,2023,paper,Identifiable attribution maps using regularized contrastive learning,Steffen Schneider; Rodrigo González Laiz; Markus Frey; Mackenzie Mathis,,,ssltp2023.txt
+4,2023,paper,On Improving the Sample Efficiency of Non-Contrastive SSL,Kumar Krishna Agrawal; Arna Ghosh; Adam Oberman; Blake Richards,,,ssltp2023.txt
+4,2023,paper,Perceptual Group Tokenizer: Building Perception with Iterative Grouping,Zhiwei Deng; Ting Chen; Yang Li,,,ssltp2023.txt
+4,2023,paper,On the Varied Faces of Overparameterization in Supervised and Self-Supervised Learning,Matteo Gamba; Arna Ghosh; Kumar Krishna Agrawal; Blake Richards; Hossein Azizpour; Mårten Björkman,,,ssltp2023.txt
+4,2023,paper,Learning Useful Representations of Recurrent Neural Network Weight Matrices,Vincent Herrmann; Francesco Faccio; Jürgen Schmidhuber,,,ssltp2023.txt
+4,2023,paper,MolSiam: Simple Siamese Self-supervised Representation Learning for Small Molecules,Joshua Yao-Yu Lin; Michael Maser; Nathan Frey; Gabriele Scalia; Omar Mahmood; Pedro O. Pinheiro; Ji Won Park; Stephen Ra; Andrew Watkins; Kyunghyun Cho,,,ssltp2023.txt
+4,2023,paper,Self-Supervised Disentanglement by Leveraging Structure in Data Augmentations,Cian Eastwood; Julius von Kügelgen; Linus Ericsson; Diane Bouchacourt; Pascal Vincent; Bernhard Schölkopf; Mark Ibrahim,,,ssltp2023.txt
+4,2023,paper,Does Unconstrained Unlabeled Data Help Semi-Supervised Learning?,Shuvendu Roy; Ali Etemad,,,ssltp2023.txt
+4,2023,paper,Self-supervised Learning for User Sequence Modeling,Yuhan Liu; Lin Ning; Neo Wu; Karan Singhal; Philip Mansfield; Devora Berlowitz; Bradley Green,,,ssltp2023.txt
+4,2023,paper,LiDAR: Sensing Linear Probing Performance in Joint Embedding SSL Architectures,Vimal Thilak; Chen Huang; Omid Saremi; Laurent Dinh; Hanlin Goh; Preetum Nakkiran; Joshua Susskind; Etai Littwin,,,ssltp2023.txt
+4,2023,paper,Multi-Task Learning with Self-Supervised Objectives can Improve Worst-Group Outcomes,Atharva Kulkarni; Lucio M Dery; Amrith Setlur; Aditi Raghunathan; Ameet Talwalkar; Graham Neubig,,,ssltp2023.txt
+4,2023,paper,Can semi-supervised learning use all the data effectively? A lower bound perspective,Alexandru Tifrea; Gizem Yüce; Amartya Sanyal; Fanny Yang,,,ssltp2023.txt
+4,2023,paper,Exploring Data Augmentations on Self-/Semi-/Fully- Supervised Pre-trained Models,Shentong Mo; Zhun Sun; Chao Li,,,ssltp2023.txt
+4,2023,paper,Simple Contrastive Representation Learning for Time Series Forecasting,Xiaochen Zheng; Xingyu Chen; Manuel Schürch; Maolaaisha Aminanmu; Ahmed Allam; Michael Krauthammer,,,ssltp2023.txt
+4,2023,paper,Iterated Piecewise Affine (IPA) Approximation for Language Modeling,Davood Shamsi; Wen-yu Hua; Brian Williams,,,ssltp2023.txt
+4,2023,paper,CCA with Shared Weights for Self-Supervised Learning,James Chapman; Lennie Wells,,,ssltp2023.txt
+4,2023,paper,Understanding Self-Supervised Features for Learning Unsupervised Instance Segmentation,Paul Engstler; Luke Melas-Kyriazi; Christian Rupprecht; Iro Laina,,,ssltp2023.txt
+4,2023,paper,Learn to Categorize or Categorize to Learn? Self-Coding for Generalized Category Discovery,Sarah Rastegar; Hazel Doughty; Cees Snoek,,,ssltp2023.txt
+4,2023,paper,Zero-shot Clustering of Embeddings with Self-Supervised Learnt Encoders,Scott C. Lowe; Joakim Bruslund Haurum; Sageev Oore; Thomas Moeslund; Graham Taylor,,,ssltp2023.txt
+4,2023,paper,SurgMAE: Masked Autoencoders for Long Surgical Video Analysis,Muhammad Abdullah Jamal; Omid Mohareri,,,ssltp2023.txt
+4,2023,paper,Bridging State and History Representations: Understanding Self-Predictive RL,Tianwei Ni; Benjamin Eysenbach; Erfan Seyedsalehi; Michel Ma; Clement Gehring; Aditya Mahajan; Pierre-Luc Bacon,,,ssltp2023.txt
+4,2023,paper,Augmentation-aware Self-Supervised Learning with Conditioned Projector,Marcin Przewięźlikowski; Mateusz Pyla; Bartosz Zieliński; Bartłomiej Twardowski; Jacek Tabor; Marek Śmieja,,,ssltp2023.txt
+4,2023,paper,BarcodeBERT: Transformers for Biodiversity Analysis,Pablo Millan Arias; Niousha Sadjadi; Monireh Safari; ZeMing Gong; Austin T. Wang; Scott C. Lowe; Joakim Bruslund Haurum; Iuliia Eyriay; Dirk Steinke; Lila Kari; Angel Chang; Graham Taylor,,,ssltp2023.txt
+4,2023,session,Talks and panels,,,,ssltp2023.txt
+4,2023,talk,Self-Supervised Image Captioning with CLIP,Chuanyang Jin,Talks and panels,,ssltp2023.txt
+4,2023,talk,Scaling may be all you need for achieving human-level object recognition with human-like visual experience,Emin Orhan,Talks and panels,,ssltp2023.txt
+4,2023,session,Organizers,,,,ssltp2023.txt
+4,2023,talk,Organizing committee,Tengda Han (organizer); Ishan Misra (organizer); Pengtao Xie (organizer); Mathilde Caron (organizer); Hilde Kuehne (organizer); Xingjian Bai (organizer); Vadim Tschernezki (organizer),Organizers,,ssltp2023.txt
+5,2024,paper,In-Context Symmetries: Self-Supervised Learning through Contextual World Models,Sharut Gupta; Chenyu Wang; Yifei Wang; Tommi Jaakkola; Stefanie Jegelka,,,ssltp2024.txt
+5,2024,paper,A Unifying Framework for Action-Conditional Self-Predictive Reinforcement Learning,Khimya Khetarpal; Daniel (Zhaohan) Guo; Bernardo Avila Pires; Yunhao Tang; Clare Lyle; Mark Rowland; Nicolas Heess; Diana Borsa; Arthur Guez; Will Dabney,,,ssltp2024.txt
+5,2024,paper,Occam's Razor for Self Supervised Learning: What is Sufficient to Learn Good Representations?,Mark Ibrahim; David Klindt; Randall Balestriero,,,ssltp2024.txt
+5,2024,paper,Neural Embedding Ranks: Aligning 3D latent dynamics with movement for long-term decoding,Chenggang Chen; Zhiyu Yang,,,ssltp2024.txt
+5,2024,paper,Self-Supervised Pretext Tasks for Event Sequence Data from Detecting Misalignment,Yimu Wang; He Zhao; Ruizhi Deng; Fred Tung; Greg Mori,,,ssltp2024.txt
+5,2024,paper,Masked Self-Supervised Pretraining for Semantic Segmentation of Dental Radiographs,Tejeswar Pokuri; Laalenthika Konthalapalli; Sarvesh Kumar; Karthik S,,,ssltp2024.txt
+5,2024,paper,For Perception Tasks: The Cost of LLM Pretraining by Next-Token Prediction Outweigh its Benefits,Randall Balestriero; Hai Huang,,,ssltp2024.txt
+5,2024,paper,Variational Graph Contrastive Learning,shifeng xie; Jhony H. Giraldo,,,ssltp2024.txt
+5,2024,paper,PabLO: Improving Semi-Supervised Learning with Pseudolabeling Optimization,Harit Vishwakarma; Yi Chen; Satya Sai Srinath Namburi; Sui Jiet Tay; Ramya Korlakai Vinayak; Frederic Sala,,,ssltp2024.txt
+5,2024,paper,Two Is Better Than One: Aligned Clusters Improve Anomaly Detection,Alain Ryser; Thomas Sutter; Alexander Marx; Julia Vogt,,,ssltp2024.txt
+5,2024,paper,Squeezing Water from a Stone: Improving Pre-Trained Self-Supervised Embeddings Through Effective Entropy Maximization,Deep Chakraborty; Tim G. J. Rudner; Erik Learned-Miller,,,ssltp2024.txt
+5,2024,paper,Boosting Unsupervised Segmentation Learning,Alp Eren SARI; Francesco Locatello; Paolo Favaro,,,ssltp2024.txt
+5,2024,paper,Benchmarking Self-Supervised Learning for Single-Cell Data,Philip Toma; Olga Ovcharenko; Imant Daunhawer; Julia Vogt; Florian Barkmann; Valentina Boeva,,,ssltp2024.txt
+5,2024,paper,Equivariant Representation Learning for Augmentation-based Self-Supervised Learning via Image Reconstruction,Qin Wang; Kai Krajsek; Hanno Scharr,,,ssltp2024.txt
+5,2024,paper,Squeezing performance from pathology foundation models with chained hyperparameter searches,Joseph Cappadona; Ken Zeng; Carlos Fernandez-Granda; Jan Witowski; Yann LeCun; Krzysztof Geras,,,ssltp2024.txt
+5,2024,paper,Leveraging Audio and Visual Recurrence for Unsupervised Video Highlight Detection,Md Zahidul Islam; Sujoy Paul; Mrigank Rochan,,,ssltp2024.txt
+5,2024,paper,Test-Time Adaptation for Video Highlight Detection,Md Zahidul Islam; Sujoy Paul; Mrigank Rochan,,,ssltp2024.txt
+5,2024,paper,Decoupling Vertical Federated Learning using Local Self-Supervision,Avi Amalanshu; Yash Sirvi; David Inouye,,,ssltp2024.txt
+5,2024,paper,Self-supervised Video Instance Segmentation Can Boost Geographic Entity Alignment in Historical Maps,Xue Xia; Randall Balestriero; Tao Zhang; Lorenz Hurni,,,ssltp2024.txt
+5,2024,paper,Neural Embeddings Rank: Aligning 3D latent dynamics with movements,Chenggang Chen; Zhiyu Yang,,,ssltp2024.txt
+5,2024,paper,An Empirical Analysis of Speech Self-Supervised Learning at Multiple Resolutions,Theo Clark; Benedetta Cevoli; Eloy de Jong; Timofey Abramski; Jamie Dougherty,,,ssltp2024.txt
+5,2024,paper,Self-Supervised Bisimulation Action Chunk Representation for Efficient RL,Lei Shi; Jianye Hao; Hongyao Tang; Zibin Dong; YAN ZHENG,,,ssltp2024.txt
+5,2024,paper,On Discriminative Probabilistic Modeling for Self-Supervised Representation Learning,Bokun Wang; Yunwen Lei; Yiming Ying; Tianbao Yang,,,ssltp2024.txt
+5,2024,paper,Anomaly Detection In The Wild: Can SSL Handle Strong Distribution Imbalances?,Daniel Otero; Rafael Mateus; Randall Balestriero,,,ssltp2024.txt
+5,2024,paper,EmbedSimScore: Advancing Protein Similarity Analysis with Structural and Contextual Embeddings,Gourab Saha; Toki Tahmid; Md. Shamsuzzoha Bayzid,,,ssltp2024.txt
+5,2024,paper,Improving OOD Generalization of Pre-trained Encoders via Aligned Embedding-Space Ensembles,Shuman Peng; Arash Khoeini; Sharan Vaswani; Martin Ester,,,ssltp2024.txt
+5,2024,paper,MIM-Refiner: A Contrastive Learning Boost from Intermediate Pre-Trained Representations,Benedikt Alkin; Lukas Miklautz; Sepp Hochreiter; Johannes Brandstetter,,,ssltp2024.txt
+5,2024,paper,Adaptive Neighborhoods in Contrastive Regression Learning for Brain Age Prediction,Jakob Träuble; Lucy Hiscox; Curtis Johnson; Carola-Bibiane Schönlieb; Gabriele Schierle; Angelica Aviles-Rivero,,,ssltp2024.txt
+5,2024,paper,LLM2CLIP: Extending the Capability Boundaries of CLIP through Large Language Models,Aoqi Wu; weiquan Huang; Yifan Yang; Xufang Luo; Yuqing Yang; Chunyu Wang; Liang Hu; Xiyang Dai; Dongdong Chen; Chong Luo; Lili Qiu,,,ssltp2024.txt
+5,2024,paper,Uncovering RL Integration in SSL Loss: Objective-Specific Implications for Data-Efficient RL,Ömer Çağatan; Baris Akgun,,,ssltp2024.txt
+5,2024,paper,Explainable Audio-Visual Representation Learning via Prototypical Contrastive Masked Autoencoder,Yi Li; Plamen P Angelov,,,ssltp2024.txt
+5,2024,paper,DIETing: Self-Supervised Learning with Instance Discrimination Learns Identifiable Features,Attila Juhos; Alice Bizeul; Patrik Reizinger; Randall Balestriero; David Klindt; Mark Ibrahim; Julia Vogt; Wieland Brendel,,,ssltp2024.txt
+5,2024,paper,Intra-video Positive Pairs in Self-Supervised Learning for Ultrasound,Blake VanBerlo; Alexander Wong; Jesse Hoey; Robert Arntfield,,,ssltp2024.txt
+5,2024,paper,Robust Self-Supervised Learning for Adversarial Attack Detection,Yi Li; Plamen P Angelov; Neeraj Suri,,,ssltp2024.txt
+5,2024,paper,Data Augmentation Transformations for Self-Supervised Learning with Ultrasound,Blake VanBerlo; Alexander Wong; Jesse Hoey; Robert Arntfield,,,ssltp2024.txt
+5,2024,paper,Unfolding Videos Dynamics via Taylor Expansion,Siyi Chen; Minkyu Choi; Zesen Zhao; Kuan Han; Qing Qu; Zhongming Liu,,,ssltp2024.txt
+5,2024,paper,A Graph Matching Approach to Balanced Data Sub-Sampling for Self-Supervised Learning,Hugues Van Assel; Randall Balestriero,,,ssltp2024.txt
+5,2024,paper,Time-dependent Sampling for Contrastive Self-supervised Learning of Longitudinal Biosignals Representations,Sam Perochon; Salar Abbaspourazad; Joseph Futoma; Andy Miller; Guillermo Sapiro,,,ssltp2024.txt
+5,2024,paper,Maven: A Multimodal Foundation Model for Supernova Science,Gemma Zhang; Thomas Helfer; Alex Gagliano; Siddharth Mishra-Sharma; V Villar,,,ssltp2024.txt
+5,2024,paper,Hoop-MSSL: Multi-Task Self-supervised Representation Learning on Basketball Spatio-Temporal Data,xing wang; Jianchong Shao; Chunyang Huang; Zitian Tang; Miguel-Ángel GÓMEZ; Zhang shaoliang; Konstantinos Pelechrinis,,,ssltp2024.txt
+5,2024,paper,The Birth of Self Supervised Learning: A Supervised Theory,Randall Balestriero; Yann LeCun,,,ssltp2024.txt
+5,2024,paper,Unsupervised Event Outlier Detection in Continuous Time,Somjit Nath; Kry Yik Chau Lui; Siqi Liu,,,ssltp2024.txt
+5,2024,paper,Context-Aware Predictive Coding: A Representation Learning Framework for WiFi Sensing,Borna Barahimi; Hina Tabassum; Mohammad Omer; Omer Waqar,,,ssltp2024.txt
+5,2024,paper,Seq-JEPA: Autoregressive Predictive Learning of Invariant-Equivariant World Models,Hafez Ghaemi; Eilif B. Muller; Shahab Bakhtiari,,,ssltp2024.txt
+5,2024,paper,Representing Positional Information in Generative World Models for Object Manipulation,Stefano Ferraro; Pietro Mazzaglia; Tim Verbelen; Bart Dhoedt; Sai Rajeswar Mudumba,,,ssltp2024.txt
+5,2024,paper,Influence Estimation in Self-Supervised Learning,Nidhin Harilal; Reza Akbarian Bafghi; Amit Rege; Maziar Raissi; Claire Monteleoni,,,ssltp2024.txt
+5,2024,paper,Enhancing JEPAs with Spatial Conditioning: Robust and Efficient Representation Learning,Etai Littwin; Vimal Thilak; Anand Gopalakrishnan,,,ssltp2024.txt
+5,2024,paper,TSA on AutoPilot: Self-tuning Self-supervised Time Series Anomaly Detection,Boje Deforce; Meng-Chieh Lee; Bart Baesens; Estefanía Asensio; Jaemin Yoo; Leman Akoglu,,,ssltp2024.txt
+5,2024,paper,On the Collapse Errors Induced by the Deterministic Sampler for Diffusion Models,Zhang; Difan Zou,,,ssltp2024.txt
+5,2024,paper,Self-Supervised Learning of Disentangled Representations for Multivariate Time-Series,Ching Chang; Chan Chiao-Tung; Wei-Yao Wang; Wen-Chih Peng; Tien-Fu Chen,,,ssltp2024.txt
+5,2024,paper,Pearls from Pebbles: Improved Confidence Functions for Auto-labeling,Harit Vishwakarma; Yi Chen; Sui Jiet Tay; Satya Sai Srinath Namburi; Frederic Sala; Ramya Korlakai Vinayak,,,ssltp2024.txt
+5,2024,paper,Informed Augmentation Selection Improves Tabular Contrastive Learning,Arash Khoeini; Shuman Peng; Martin Ester,,,ssltp2024.txt
+5,2024,paper,Self Supervised Learning Using Controlled Diffusion Image Augmentation,Judah Goldfeder; Patrick Puma; Gabriel Guo; Gabriel Trigo; Hod Lipson,,,ssltp2024.txt
+5,2024,paper,Uncovering the Risk of Model Collapsing in Self-Supervised Continual Test-time Adaptation,Trung Hieu Hoang; MinhDuc Vo; Minh Do,,,ssltp2024.txt
+5,2024,paper,PiLaMIM: Toward Richer Visual Representations by Integrating Pixel and Latent Masked Image Modeling,Junmyeong Lee; Euijun Hwang; Sukmin Cho; Jong Park,,,ssltp2024.txt
+5,2024,paper,DRESS: Disentangled Representation-based Self-Supervised Meta-Learning for Diverse Tasks,Wei Cui; Yi Sui; Jesse Cresswell; Keyvan Golestan,,,ssltp2024.txt
+5,2024,paper,When Do We Not Need Larger Vision Models?,Baifeng Shi; Ziyang Wu; Maolin Mao; Xin Wang; Trevor Darrell,,,ssltp2024.txt
+5,2024,paper,NARAIM: Native Aspect Ratio Autoregressive Image Models,Daniel Gallo Fernández; Robert van der Klis; Răzvan-Andrei Matișan; Janusz Partyka; Samuele Papa; Efstratios Gavves; Phillip Lippe,,,ssltp2024.txt
+5,2024,paper,$\mathbb{X}$-Sample Contrastive Loss: Improving Contrastive Learning with Sample Similarity Graphs,Uladzislau Sobal; Mark Ibrahim; Randall Balestriero; Vivien Cabannes; Diane Bouchacourt; Pietro Astolfi; Kyunghyun Cho; Yann LeCun,,,ssltp2024.txt
+5,2024,session,Talks and panels,,,,ssltp2024.txt
+5,2024,talk,Self-Supervised World Modeling from Internet Data,Sherry Yang,Talks and panels,,ssltp2024.txt
+5,2024,talk,Self-supervision for General Video Understanding Beyond Semantics,Pauline Luc,Talks and panels,,ssltp2024.txt
+5,2024,talk,OLMo & Molmo: Open Textual and Visual Language Models,Hanna Hajishirzi,Talks and panels,,ssltp2024.txt
+5,2024,talk,Advances in Self-supervised Multimodal Learning,Hilde Kuehne,Talks and panels,,ssltp2024.txt
+5,2024,talk,From Unsupervised Segmentation to Visual Prompting,Trevor Darrell,Talks and panels,,ssltp2024.txt
+5,2024,talk,Supervision of 3D-aware Models by Synthetic Data,Alan Yuille,Talks and panels,,ssltp2024.txt
+5,2024,talk,Representation Learning from Human Feedback,Phillip Isola,Talks and panels,,ssltp2024.txt
+5,2024,talk,From High-fidelity 3D Generative Models to Dynamic Embodied Learning,Ziwei Liu,Talks and panels,,ssltp2024.txt
+5,2024,talk,SigCLR: Sigmoid Contrastive Learning of Visual Representations,Ömer Çağatan,Talks and panels,,ssltp2024.txt
+5,2024,session,Organizers,,,,ssltp2024.txt
+5,2024,talk,Organizing committee,XuDong Wang (organizer); Ishan Misra (organizer); Mathilde Caron (organizer); Tengda Han (organizer); Pengtao Xie (organizer),Organizers,,ssltp2024.txt

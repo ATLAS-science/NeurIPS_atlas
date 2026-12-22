@@ -1,0 +1,29 @@
+edition,year,kind,title,people,session,track,programme
+1,2020,paper,Open Problems in Cooperative AI: Thore Graepel (DeepMind) and Allan Dafoe (University of Oxford),Thore Graepel; Allan Dafoe,,,coopai2020.txt
+1,2020,session,Talks and panels,,,,coopai2020.txt
+1,2020,invited,on Ad Hoc Autonomous Agent Teams: Collaboration without Pre-Coordination,Peter Stone,Talks and panels,,coopai2020.txt
+1,2020,invited,on The Normative Infrastructure of Cooperation,Gillian Hadfield,Talks and panels,,coopai2020.txt
+1,2020,invited,on Two Kinds of Cooperative AI Challenges: Game Play and Game Design,James Fearon,Talks and panels,,coopai2020.txt
+1,2020,invited,on Agent-Human Collaboration and Learning for Improving Human Satisfaction,Sarit Kraus,Talks and panels,,coopai2020.txt
+1,2020,invited,on Can Cooperation make AI (and Society) Fairer?,William Isaac,Talks and panels,,coopai2020.txt
+1,2020,talk,Too many cooks: Bayesian inference for coordinating multi-agent collaboration,Rose Wang,Talks and panels,,coopai2020.txt
+1,2020,talk,Learning Social Learning,Kamal Ndousse,Talks and panels,,coopai2020.txt
+1,2020,talk,Benefits of Assistance over Reward Learning,Rohin Shah,Talks and panels,,coopai2020.txt
+1,2020,talk,Watch-And-Help: A Challenge for Social Perception and Human-AI Collaboration,Xavier Puig,Talks and panels,,coopai2020.txt
+1,2020,panel,"Kate Larson (DeepMind) [moderator], Natasha Jaques (Google), Jeffrey Rosenschein (The Hebrew University of Jerusalem), Michael Wooldridge (University of Oxford)",Kate Larson; Natasha Jaques; Jeffrey S Rosenschein; Michael Wooldridge,Talks and panels,,coopai2020.txt
+1,2020,session,Organizers,,,,coopai2020.txt
+1,2020,talk,Organizing committee,Thore Graepel (organizer); Dario Amodei (organizer); Vincent Conitzer (organizer); Allan Dafoe (organizer); Gillian Hadfield (organizer); Eric Horvitz (organizer); Sarit Kraus (organizer); Kate Larson (organizer); Yoram Bachrach (organizer),Organizers,,coopai2020.txt
+2,2021,paper,Interactive Inverse Reinforcement Learning for Cooperative Games,Thomas Kleine Büning; Anne-Marie George; Christos Dimitrakakis,,,coopai2021.txt
+2,2021,paper,Learning to solve complex tasks by growing knowledge culturally across generations,Noah Goodman; Josh Tenenbaum; Michael Tessler; Jason Madeano,,,coopai2021.txt
+2,2021,paper,On the Approximation of Cooperative Heterogeneous Multi-Agent Reinforcement Learning (MARL) using Mean Field Control (MFC),Mridul Agarwal; Vaneet Aggarwal; Washim Mondal; Satish Ukkusuri,,,coopai2021.txt
+2,2021,paper,Public Information Representation for Adversarial Team Games,Luca Carminati; Federico Cacciamani; Marco Ciccone; Nicola Gatti,,,coopai2021.txt
+2,2021,session,Talks and panels,,,,coopai2021.txt
+2,2021,invited,on Learning to Coordinate in Complex Environments,Bo An,Talks and panels,,coopai2021.txt
+2,2021,invited,on Cultural Evolution and Human Cooperation,Michael Muthukrishna,Talks and panels,,coopai2021.txt
+2,2021,invited,Pablo Castro (Google Brain) on Estimating Policy Functions in Payment Systems using Reinforcement Learning,Pablo Samuel Castro,Talks and panels,,coopai2021.txt
+2,2021,invited,on Democracy and the Pursuit of Randomness,Ariel Procaccia,Talks and panels,,coopai2021.txt
+2,2021,invited,on The Role of Conventions in Adaptive Human-AI Interaction,Dorsa Sadigh,Talks and panels,,coopai2021.txt
+2,2021,invited,on Collaborative Machine Learning: Training and Incentives,Nika Haghtalab,Talks and panels,,coopai2021.txt
+2,2021,panel,Panel Discussion: Cooperative AI,Kalesha Bullard; Allan Dafoe; Fei Fang; Chris Amato; Elizabeth M. Adams,Talks and panels,,coopai2021.txt
+2,2021,session,Organizers,,,,coopai2021.txt
+2,2021,talk,Organizing committee,Natasha Jaques (organizer); Edward Hughes (organizer); Jakob Foerster (organizer); Noam Brown (organizer); Kalesha Bullard (organizer); Charlotte Smith (organizer),Organizers,,coopai2021.txt

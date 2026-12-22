@@ -1,0 +1,65 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,Explainability Pitfalls: Beyond Dark Patterns in Explainable AI,Mark Riedl; Upol Ehsan,,,hcai2021.txt
+1,2021,paper,Methods:: Stakeholder Participation in AI: Beyond “Add Diverse Stakeholders and Stir,Qian Yang; Fernando Delgado; Stephen Yang; Michael Madaio,,,hcai2021.txt
+1,2021,paper,Ethics: Can Machine Learning be Moral?,Irina Shklovski; Miguel Sicart,,,hcai2021.txt
+1,2021,paper,Ethics:: Improving Ethical Outcomes with Machine-in-the-Loop: Broadening Human Understanding of Data Annotations,Ashis Kumer Biswas; Geeta Verma,,,hcai2021.txt
+1,2021,paper,Ethics:: The Equity Framework,Keziah Naggita; Julius Aguma,,,hcai2021.txt
+1,2021,paper,"Fairness:: Assessing Fairness in Practice: AI Teams’ Processes, Challenges, and Needs for Support",Michael Madaio; Hariharan Subramonyam; Jennifer Wortman Vaughan,,,hcai2021.txt
+1,2021,paper,Fairness:: P4AI: Approaching AI Ethics through Principlism,Mahdi Hosseini; Konstantinos N Plataniotis,,,hcai2021.txt
+1,2021,paper,Methods:: An Interactive Visualization Tool for Understanding Active Learning,Martin Ester; Jialin Lu,,,hcai2021.txt
+1,2021,paper,Methods:: Qualitative Analysis for Human Centered AI,Orestis Papakyriakopoulos; Elizabeth Watkins; Amy Winecoff; Klaudia Jazwinska,,,hcai2021.txt
+1,2021,paper,Methods:: Understanding Human-like Behavior in Video Game Navigation,Evelyn Zuniga; Stephanie Milani; Katja Hofmann,,,hcai2021.txt
+1,2021,session,Talks and panels,,,,hcai2021.txt
+1,2021,talk,From Human Centered to Interactionist Artificial Intelligence,Andrea Campagner,Talks and panels,,hcai2021.txt
+1,2021,talk,"Expose Uncertainty, Instill Distrust, Avoid Explanations: Towards Ethical Guidelines for AI",Claudio Pinhanez,Talks and panels,,hcai2021.txt
+1,2021,talk,Methods:: Human-AI Collaboration for Experimental Design,Nishtha N. Vaidya,Talks and panels,,hcai2021.txt
+1,2021,talk,Methods:: How Can Human-Centered Design Shape Data-Centric AI?,Hariharan Subramonyam,Talks and panels,,hcai2021.txt
+1,2021,talk,Methods:: Human-centered Evaluation of Dynamic Content,Johannes Schleith,Talks and panels,,hcai2021.txt
+1,2021,talk,H+AI:: Modeling Complementarity in Human-AI Collaboration,Hernisa Kacorri,Talks and panels,,hcai2021.txt
+1,2021,talk,H+AI:: Knowledge Imbalance in AI-Assisted Decision-Making: Collaborating with Non-experts,Catalina Gomez Caballero,Talks and panels,,hcai2021.txt
+1,2021,talk,H+AI:: Exploring the Dark Side of Human-AI Interaction,Andrea Rezzani,Talks and panels,,hcai2021.txt
+1,2021,talk,Fairness:: Individuality in Human-Centered AI,Angel Hsing-Chi Hwang,Talks and panels,,hcai2021.txt
+1,2021,talk,Ethics:: Addressing Privacy Threats from Machine Learning,Mary Anne Smart,Talks and panels,,hcai2021.txt
+1,2021,talk,H+AI:: Interpreting Voice Assistant Interaction Quality From Unprompted User Feedback,Pragati Verma,Talks and panels,,hcai2021.txt
+1,2021,talk,H+AI:: Improving mathematical questioning in teacher training,Debajyoti Datta,Talks and panels,,hcai2021.txt
+1,2021,talk,H+AI:: Personalized musically induced emotions of not-so-popular Colombian music,Juan Sebastián S. Gómez-Cañón,Talks and panels,,hcai2021.txt
+1,2021,talk,Methods:: Taglab: An human-centric AI system for interactive semantic segmentation,Massimiliano Corsini,Talks and panels,,hcai2021.txt
+1,2021,talk,Methods:: Considerations for Collaborative Human-AI Decision-Making in Engineering Design,Ananya Nandy,Talks and panels,,hcai2021.txt
+1,2021,talk,On the transferability of insights from the psychology explanation to explainable AI,Marko Tesic,Talks and panels,,hcai2021.txt
+1,2021,talk,How Does Netflix “Understand” Me?: Exploring End-user Needs to Design Human-centered Explanations,Yoonseo Choi,Talks and panels,,hcai2021.txt
+1,2021,session,Organizers,,,,hcai2021.txt
+1,2021,talk,Organizing committee,Michael Muller (organizer); Plamen P Angelov (organizer); Shion Guha (organizer); Marina Kogan (organizer); Gina Neff (organizer); Nuria Oliver (organizer); Manuel Rodriguez (organizer); Adrian Weller (organizer),Organizers,,hcai2021.txt
+2,2022,paper,Towards a Human-Centered Approach for Automating Data Science,Ana Crisan; Lars Kotthoff; Marc Streit; Kai Xu,,,hcai2022.txt
+2,2022,paper,Is It Really Useful?: An Observation Study of How Designers Use CLIP-based Image Generation For Moodboards,Seungho Baek; Hyerin Im; Uran Oh; Youn-kyung Lim; Tak Yeon Lee,,,hcai2022.txt
+2,2022,paper,Explainable Representations of Human Interaction: Engagement Recognition model with Video Augmentation,Yubin Kim; Hae Park; Sharifa Alghowinem,,,hcai2022.txt
+2,2022,paper,Trust Explanations to Do What They Say,Neil Natarajan; Reuben Binns; Jun Zhao; Nigel Shadbolt,,,hcai2022.txt
+2,2022,paper,Towards Companion Recommendation Systems,Konstantina Christakopoulou; Yuyan Wang; Ed Chi; MINMIN CHEN,,,hcai2022.txt
+2,2022,paper,Generation Probabilities are Not Enough: Improving Error Highlighting for AI Code Suggestions,Helena Vasconcelos; Gagan Bansal; Adam Fourney; Q.Vera Liao; Jennifer Wortman Vaughan,,,hcai2022.txt
+2,2022,paper,Exploring Human-AI Collaboration for Fair Algorithmic Hiring,Hyun Joo Shin; Anqi Liu,,,hcai2022.txt
+2,2022,paper,Revisiting Value Alignment Through the Lens of Human-Aware AI,Sarath Sreedharan; Subbarao Kambhampati,,,hcai2022.txt
+2,2022,paper,Human-AI Co-Creation of Personas and Characters with Text-Generative Models,Toshali Goel; Orit Shaer,,,hcai2022.txt
+2,2022,paper,Human-Centered Algorithmic Decision-Making in Higher Education,Kelly McConvey; Anastasia Kuzminykh; Shion Guha,,,hcai2022.txt
+2,2022,paper,Science Communications for Explainable AI (XAI),Simon Hudson; Matija Franklin,,,hcai2022.txt
+2,2022,paper,Beyond Decision Recommendations: Stop Putting Machine Learning First and Design Human-Centered AI for Decision Support,Zana Bucinca; Alexandra Chouldechova; Jennifer Wortman Vaughan; Krzysztof Z Gajos,,,hcai2022.txt
+2,2022,paper,"Indexing AI Risks with Incidents, Issues, and Variants",Sean McGregor; Kevin Paeth; Khoa Lam,,,hcai2022.txt
+2,2022,paper,Towards Better User Requirements: How to Involve Human Participants in XAI Research,Thu Nguyen; Jichen Zhu,,,hcai2022.txt
+2,2022,paper,Feature-Level Synthesis of Human and ML Insights,Isaac Lage; Sonali Parbhoo; Finale Doshi-Velez,,,hcai2022.txt
+2,2022,paper,High-stakes team based public sector decision making and AI oversight,Deborah Morgan; Vincent Straub; Youmna Hashem; Jonathan Bright,,,hcai2022.txt
+2,2022,paper,The Role of Labor Force Characteristics and Organizational Factors in Human-AI Interaction,Lingwei Cheng; Alexandra Chouldechova,,,hcai2022.txt
+2,2022,paper,The Challenges and Opportunities in Overcoming Algorithm Aversion in Human-AI Collaboration,Lingwei Cheng; Alexandra Chouldechova,,,hcai2022.txt
+2,2022,paper,Pragmatic AI Explanations,Shi Feng; Chenhao Tan,,,hcai2022.txt
+2,2022,paper,Accuracy Is Not All You Need,David Piorkowski; Rachel Ostrand; Yara Rizk; Vatche Ishagian; Vinod Muthusamy; Justin D Weisz,,,hcai2022.txt
+2,2022,paper,Data Issues Challenging AI Performance in Diagnostic Medicine and Patient Management,Mohammad Hossein Jarrahi; Mohammad Haeri; Chris Lenhardt,,,hcai2022.txt
+2,2022,paper,Understanding the Criticality of Human Adaptation when Designing Human-Centered AI Teammates,Christopher Flathmann; Nathan McNeese,,,hcai2022.txt
+2,2022,paper,The Design Space of Pre-Trained Models,Meredith Morris; Carrie Cai; Jess Holbrook; Chinmay Kulkarni; Michael Terry,,,hcai2022.txt
+2,2022,paper,Human-in-the-loop Bias Mitigation in Data Science,Romila Pradhan; Tianyi Li,,,hcai2022.txt
+2,2022,paper,A View From Somewhere: Human-Centric Face Representations,Jerone Andrews; Przemyslaw Joniak; Alice Xiang,,,hcai2022.txt
+2,2022,paper,Metric Elicitation; Moving from Theory to Practice,Safinah Ali; Sohini Upadhyay; Gaurush Hiranandani; Elena Glassman; Sanmi Koyejo,,,hcai2022.txt
+2,2022,paper,Combating Toxicity in Online Games with HCAI,Regan Mandryk; Julian Frommel,,,hcai2022.txt
+2,2022,paper,The Aleph & Other Metaphors for Image Generation,Gonzalo Ramos; Rick Barraza; VICTOR DIBIA; Sharon Lo,,,hcai2022.txt
+2,2022,paper,Tensions Between the Proxies of Human Values in AI,Daniel Nissani; Teresa Datta; John Dickerson; Max Cembalest; Akash Khanna; Haley Massa,,,hcai2022.txt
+2,2022,session,Talks and panels,,,,hcai2022.txt
+2,2022,talk,Values Shape Optimizers Shape Values,Joe Kwon,Talks and panels,,hcai2022.txt
+2,2022,talk,Honesty as the Primary Design Guidelineof Machine Learning User Interfaces,Claudio Pinhanez,Talks and panels,,hcai2022.txt
+2,2022,session,Organizers,,,,hcai2022.txt
+2,2022,talk,Organizing committee,Michael Muller (organizer); Plamen P Angelov (organizer); Hal Daumé III (organizer); Shion Guha (organizer); Q.Vera Liao (organizer); Nuria Oliver (organizer); David Piorkowski (organizer),Organizers,,hcai2022.txt

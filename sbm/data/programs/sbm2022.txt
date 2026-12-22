@@ -1,0 +1,67 @@
+# Score-Based Methods 2022, held with NeurIPS 2022
+# source: https://neurips.cc/virtual/2022/workshop/49976 (read 2026-12-22)
+Modeling Temporal Data as Continuous Functions with Process Diffusion | Marin Biloš {Marin Biloš Dblpcejxfeca}; Kashif Rasul {Kashif Rasul Dblpiaxfhgj}; Anderson Schneider {Anderson Schneider Dblpddbxbggc}; Yuriy Nevmyvaka {Yuriy Nevmyvaka Dblpjcxbifj}; Stephan Günnemann {Stephan Günnemann Dblpedxdabb}
+Self-Guided Diffusion Model | TAO HU; David Zhang {David Zhang Dblpbbjxajga}; Yuki Asano {Yuki Asano Dblpcdjxiicd}; Gertjan Burghouts {Gertjan Burghouts Dblpiexcagb}; Cees Snoek {Cees Snoek Dblpsxceessnoek}
+Locking and Quacking: Stacking Bayesian models predictions by log-pooling and superposition | Yuling Yao {Yuling Yao Dblpihxgfjh}; Luiz Carvalho {Luiz Carvalho Dblpbefxfcbh}; Diego Mesquita {Diego Mesquita Dblpbgdxecjd}
+Action Matching: A Variational Method for Learning Stochastic Dynamics from Samples | Kirill Neklyudov {Kirill Neklyudov Dblpbjfxbajd}; Daniel Severo {Daniel Severo Dblpcejxjdja}; Alireza Makhzani {Alireza Makhzani Dblpbccxfbcg}
+Likelihood Score under Generalized Self-Concordance | Lang Liu {Lang Liu Dblpbfaxcgeb}; Zaid Harchaoui {Zaid Harchaoui Dblpdjxchjd}
+Noise-conditional Maximum Likelihood Estimation with Score-based Sampling | Henry Li {Henry Li Dblpdbxgeji}; Yuval Kluger {Yuval Kluger Dblphjxfhdj}
+Journey to the BAOAB-limit: finding effective MCMC samplers for score-based models | Ajay Jain {Ajay Jain Dblphcxegeg}; Ben Poole {Ben Poole Dblpbgxbadjh}
+First hitting diffusion models | Mao Ye {Mao Ye Dblpdgxcdabyg}; Lemeng Wu {Lemeng Wu Dblpcdcxdacb}; Qiang Liu {Qiang Liu Dblpgbxdcdeyb}
+Score-based generative model learnmanifold-like structures with constrained mixing | Li Kevin Wenliang {Li Kevin Wenliang Dblpcffxhaaj}; Ben Moran {Ben Moran Dblpdbhxfeda}
+Exploring the Design Space of Generative Diffusion Processes for Sparse Graphs | Pierre-André Noël {Pierre-André Noël Dblpehxjccg}; Pau Rodriguez {Pau Rodriguez Dblpbjaxhhdf}
+Posterior Coreset Construction with Kernelized Stein Discrepancy for Model-Based Reinforcement Learning | Souradip Chakraborty {Souradip Chakraborty Dblpcgexfhfi}; Amrit Bedi {Amrit Bedi Dblpbhgxchah}; Alec Koppel {Alec Koppel Dblpbejxaahg}; Furong Huang {Furong Huang Dblphcxifbd}; Pratap Tokekar {Pratap Tokekar Dblpbexidgh}; Dinesh Manocha {Dinesh Manocha Dblpmxdineshmanocha}
+Unsupervised Controllable Generation with Score-based Diffusion Models: Disentangled Latent Code Guidance | Yeongmin Kim {Yeongmin Kim Dblpbcbxiige}; Dongjun Kim {Dongjun Kim Dblpadxedje}; Hyeonmin Lee {Hyeonmin Lee Dblpcghxbfga}; Il-chul Moon {Il-chul Moon Dblpjhxebaj}
+Molecular Docking with Diffusion Generative Models | Gabriele Corso {Gabriele Corso Dblpcgcxgejj}; Hannes Stärk {Hannes Stärk Dblpdaaxegch}; Bowen Jing {Bowen Jing Dblpceixjdahyc}; Regina Barzilay {Regina Barzilay Dblpbxreginabarzilay}; Tommi Jaakkola {Tommi Jaakkola Dblpjxtommijaakkola}
+Score-based Denoising Diffusion with Non-Isotropic Gaussian Noise Models | Vikram Voleti {Vikram Voleti Dblpcedxggaj}; Chris Pal {Chris Pal Dblpefxbcbh}; Adam Oberman {Adam Oberman Dblpdbxibig}
+Statistical Efficiency of Score Matching: The View from Isoperimetry | Frederic Koehler {Frederic Koehler Dblpbdcxbjae}; Alexander Heckett {Alexander Heckett Dblpddaxeici}; Andrej Risteski {Andrej Risteski Dblpgdxbbbed}
+Score-Based Generative Models with Lévy Processes | Eunbi Yoon {Eunbi Yoon Dblpdcexbehh}; Keehun Park {Keehun Park Dblpdgjxhbeb}; Jinhyeok Kim {Jinhyeok Kim Dblphexiagd}; Sungbin Lim {Sungbin Lim Dblpcagxgjah}
+Fast Sampling of Diffusion Models via Operator Learning | Hongkai Zheng {Hongkai Zheng Dblpcfaxjbje}; Weili Nie {Weili Nie Dblpbehxehig}; Arash Vahdat {Arash Vahdat Dblpjcxibai}; Kamyar Azizzadenesheli {Kamyar Azizzadenesheli Dblpbhgxffie}; Anima Anandkumar {Anima Anandkumar Dblpcfxbfcj}
+Score Modeling for Simulation-based Inference | Tomas Geffner {Tomas Geffner Dblpcabxfeag}; George Papamakarios {George Papamakarios Dblpbgjxjhhb}; Andriy Mnih {Andriy Mnih Dblpcdxbcjf}
+Improving Conditional Score-Based Generation with Calibrated Classification and Joint Training | Paul K. Huang; Si-An Chen {Si-An Chen Dblpcahxhefg}; Hsuan-Tien Lin {Hsuan-Tien Lin Dblpbaxdhbi}
+Dimension reduction via score ratio matching | Michael Brennan {Michael Brennan Dblpbaxhfge}; Ricardo Baptista {Ricardo Baptista Dblpbdgxgjab}; Youssef Marzouk {Youssef Marzouk Dblphixjhfh}
+Spectral Diffusion Processes | Angus Phillips {Angus Phillips Dblpbgjxhdia}; Thomas Seror {Thomas Seror Dblpddaxdagb}; Michael Hutchinson {Michael Hutchinson Dblpdfcxgdbd}; Valentin De Bortoli {Valentin De Bortoli Dblpccexjddi}; Arnaud Doucet {Arnaud Doucet Dblpgixbgci}; Emile Mathieu {Emile Mathieu Dblpccdxgaie}
+Convergence of score-based generative modeling for general data distributions | Holden Lee {Holden Lee Dblpbfaxdeah}; Jianfeng Lu {Jianfeng Lu Dblpicxgbihyb}; Yixin Tan {Yixin Tan Dblpchhxfefh}
+A generic diffusion-based approach for 3D human pose prediction in the wild | Saeed Saadatnejad {Saeed Saadatnejad Dblpcdcxeaib}; Ali Rasekh {Ali Rasekh Dblpddbxaggb}; Mohammadreza Mofayezi {Mohammadreza Mofayezi Dblpddbxbbch}; Yasamin Medghalchi {Yasamin Medghalchi Dblpddbxaefj}; Sara Rajabzadeh {Sara Rajabzadeh Dblpcggxjehb}; Taylor Mordan {Taylor Mordan Dblpcadxieae}; Alexandre Alahi {Alexandre Alahi Dblpeixdeff}
+Diffusion Models for Video Prediction and Infilling | Tobias Höppe {Tobias Höppe Dblpdccxfgeb}; Arash Mehrjou {Arash Mehrjou Dblpbhexbcjf}; Stefan Bauer {Stefan Bauer Dblpefxjbba}; Didrik Nielsen {Didrik Nielsen Dblpcbaxcdha}; Andrea Dittadi {Andrea Dittadi Dblpbidxbhgi}
+Discovering the Hidden Vocabulary of DALLE-2 | Giannis Daras {Giannis Daras Dblpcfexchad}; Alex Dimakis {Alex Dimakis Dblpbjxfaaa}
+Multiresolution Textual Inversion | Giannis Daras {Giannis Daras Dblpcfexchad}; Alex Dimakis {Alex Dimakis Dblpbjxfaaa}
+Neural Volumetric Mesh Generator | Yan Zheng {Yan Zheng Dblpbaxcdib}; Lemeng Wu {Lemeng Wu Dblpcdcxdacb}; Xingchao Liu {Xingchao Liu Dblpccixhdaj}; Zhen Chen {Zhen Chen Dblpbbxbcgg}; Qiang Liu {Qiang Liu Dblpgbxdcdeyb}; Qixing Huang {Qixing Huang Dblpicxceb}
+Targeted Separation and Convergence with Kernel Discrepancies | Alessandro Barp {Alessandro Barp Dblpcaaxiefb}; Carl-Johann Simon-Gabriel {Carl-Johann Simon-Gabriel Dblpbgdxcadj}; Mark Girolami {Mark Girolami Dblpgxmarkagirolami}; Lester Mackey {Lester Mackey Dblpafxcjgb}
+Using Perturbation to Improve Goodness-of-Fit Tests based on Kernelized Stein Discrepancy | Xing Liu {Xing Liu Dblpihxdbee}; Andrew Duncan {Andrew Duncan Dblpbijxaahg}; Axel Gandy {Axel Gandy Dblpifxijch}
+Regularizing Score-based Models with Score Fokker-Planck Equations | Chieh-Hsin Lai {Chieh-Hsin Lai Dblpcdjxeacb}; Yuhta Takida {Yuhta Takida Dblpccfxjjci}; Naoki Murata {Naoki Murata Dblpbggxggcg}; Toshimitsu Uesaka {Toshimitsu Uesaka Dblpcaexddjb}; Yuki Mitsufuji {Yuki Mitsufuji Dblpbdgxfaed}; Stefano Ermon {Stefano Ermon Dblpehxibdf}
+Sampling is as easy as learning the score: theory for diffusion models with minimal data assumptions | Sitan Chen {Sitan Chen Dblpbebxhgha}; Sinho Chewi {Sinho Chewi Dblpcaaxijge}; Jerry Li {Jerry Li Dblpbgcxiidi}; Yuanzhi Li {Yuanzhi Li Dblphdxdgci}; Adil Salim {Adil Salim Dblpbjcxdchd}; Anru Zhang {Anru Zhang Dblpbcgxejeh}
+Fast Sampling of Diffusion Models with Exponential Integrator | Qinsheng Zhang {Qinsheng Zhang Dblpbgaxbicc}; Yongxin Chen {Yongxin Chen Dblpbedxfihf}
+On Distillation of Guided Diffusion Models | Chenlin Meng {Chenlin Meng Dblpcchxcfbh}; Ruiqi Gao {Ruiqi Gao Dblpcagxhaie}; Diederik Kingma {Diederik Kingma Dblpcgxbaefc}; Stefano Ermon {Stefano Ermon Dblpehxibdf}; Jonathan Ho {Jonathan Ho Dblpiaxighh}; Tim Salimans {Tim Salimans Dblpbbgxchjb}
+An optimal control perspective on diffusion-based generative modeling | Julius Berner {Julius Berner Dblpcchxccbh}; Lorenz Richter {Lorenz Richter Dblpcbbxgcii}; Karen Ullrich {Karen Ullrich Dblpbffxiacf}
+Conditioned Score-Based Models for Learning Collision-Free Trajectory Generation | Joao Carvalho; Mark Baierl {Mark Baierl Dblpdbfxegcg}; Julen Urain {Julen Urain Dblpccixjhca}; Jan Peters {Jan Peters Dblppxjanpetersb}
+Convergence in KL and Rényi Divergence of the Unadjusted Langevin Algorithm Using Estimated Score | Kaylee Y. Yang {Kaylee Y. Yang Dblpdhgxfdgj}; Andre Wibisono {Andre Wibisono Dblpgexbajgc}
+On RKHS Choices for Assessing Graph Generators via Kernel Stein Statistics | Wenkai Xu {Wenkai Xu Dblpfixbafic}; Gesine D Reinert {Gesine D Reinert Dblpigxbhdg}; Moritz Weckbecker {Moritz Weckbecker Dblpddbxdhab}
+Proposal of a Score Based Approach to Sampling Using Monte Carlo Estimation of Score and Oracle Access to Target Density | Curtis McDonald {Curtis McDonald Dblpccexibjh}; Andrew Barron {Andrew Barron Dblpeexfjif}
+Diffusion Prior for Online Decision Making: A Case Study of Thompson Sampling | Yu-Guan Hsieh {Yu-Guan Hsieh Dblpccixghhc}; Shiva Kasiviswanathan {Shiva Kasiviswanathan Dblpghxbdaa}; Branislav Kveton {Branislav Kveton Dblpjcxffcg}; Patrick Blöbaum {Patrick Blöbaum Dblpbhexaijf}
+Scalable Causal Discovery with Score Matching | Francesco Montagna {Francesco Montagna Dblpdabxghha}; Nicoletta Noceti {Nicoletta Noceti Dblpbdxdfif}; Lorenzo Rosasco {Lorenzo Rosasco Dblpabxghii}; Kun Zhang {Kun Zhang Dblpjgxdbbfyb}; Francesco Locatello {Francesco Locatello Dblpbjfxgahe}
+All are Worth Words: a ViT Backbone for Score-based Diffusion Models | Fan Bao {Fan Bao Dblphbxdihh}; Chongxuan LI {Chongxuan LI Dblpbgbxjjgf}; Yue Cao {Yue Cao Dblphexffhayb}; Jun Zhu {Jun Zhu Dblpfaxcgeeyb}
+Fine-tuning Diffusion Models with Limited Data | Taehong Moon {Taehong Moon Dblpdjbxfjce}; Moonseok Choi {Moonseok Choi Dblpddbxcaid}; Gayoung Lee {Gayoung Lee Dblpbhjxcegi}; Jung-Woo Ha; Juho Lee
+JPEG Artifact Correction using Denoising Diffusion Restoration Models | Bahjat Kawar {Bahjat Kawar Dblpciexbbfh}; Jiaming Song {Jiaming Song Dblpbhdxfbae}; Stefano Ermon {Stefano Ermon Dblpehxibdf}; Michael Elad {Michael Elad Dblpexmichaelelad}
+Conditional Diffusion Based on Discrete Graph Structures for Molecular Graph Generation | Han Huang {Han Huang Dblpbfxgbfj}; Leilei Sun {Leilei Sun Dblpbfcxbiba}; Bowen Du {Bowen Du Dblpjexecbdyb}; Weifeng Lv {Weifeng Lv Dblpbfxchdg}
+Denoising Diffusion for Sampling SAT Solutions | Karlis Freivalds {Karlis Freivalds Dblpfcxbccj}; Sergejs Kozlovičs {Sergejs Kozlovičs Dblpcexjfbc}
+When are equilibrium networks scoring algorithms? | Russell Tsuchida {Russell Tsuchida Dblpcbaxcfgj}; Cheng Soon Ong {Cheng Soon Ong Dblpfixccid}
+Flow Straight and Fast: Learning to Generate and Transfer Data with Rectified Flow | Xingchao Liu {Xingchao Liu Dblpccixhdaj}; Chengyue Gong {Chengyue Gong Dblpcajxeigc}; Qiang Liu {Qiang Liu Dblpgbxdcdeyb}
+Let us Build Bridges: Understanding and Extending Diffusion Generative Models | Xingchao Liu {Xingchao Liu Dblpccixhdaj}; Lemeng Wu {Lemeng Wu Dblpcdcxdacb}; Mao Ye {Mao Ye Dblpdgxcdabyg}; Qiang Liu {Qiang Liu Dblpgbxdcdeyb}
+Improved Marginal Unbiased Score Expansion (MUSE) via Implicit Differentiation | Marius Millea {Marius Millea Dblpcdixficf}
+Few-Shot Diffusion Models | Giorgio Giannone {Giorgio Giannone Dblpcdcxbibj}; Didrik Nielsen {Didrik Nielsen Dblpcbaxcdha}; Ole Winther {Ole Winther Dblpdgxbfgi}
+Batch Denoising via Blahut-Arimoto | Qing Li {Qing Li Dblpbibxcgij}; Cyril Guyot {Cyril Guyot Dblpcaxbaifb}
+Why Are Conditional Generative Models Better Than Unconditional Ones? | Fan Bao {Fan Bao Dblphbxdihh}; Chongxuan LI {Chongxuan LI Dblpbgbxjjgf}; Jiacheng Sun {Jiacheng Sun Dblpbgfxfdfa}; Jun Zhu {Jun Zhu Dblpfaxcgeeyb}
+Particle-based Variational Inference with Preconditioned Functional Gradient Flow | Hanze Dong {Hanze Dong Dblpccixhhji}; Xi Wang {Xi Wang Dblpaixfhga}; Yong Lin {Yong Lin Dblpgexbjdi}; Tong Zhang {Tong Zhang Dblpahxecchyb}
+Making Text-to-Image Diffusion Models Zero-Shot Image-to-Image Editors by Inferring "Random Seeds | Chen Henry Wu {Chen Henry Wu Dblpcjexfbjd}; Fernando D De la Torre {Fernando D De la Torre Dblpdxfernandodelatorre}
+Progressive Deblurring of Diffusion Models for Coarse-to-Fine Image Synthesis | Sangyun Lee {Sangyun Lee Dblpihxicai}; Hyungjin Chung {Hyungjin Chung Dblpcgcxadic}; Jaehyeon Kim {Jaehyeon Kim Dblpcecxdieh}; Jong Chul Ye {Jong Chul Ye Dblpbfxfgbd}
+Towards Healing the Blindness of Score Matching | Mingtian Zhang {Mingtian Zhang Dblpcdaxidea}; Oscar Key {Oscar Key Dblpchgxbcad}; Peter Hayes {Peter Hayes Dblpciaxbgba}; David Barber {David Barber Dblpehxehga}; Brooks Paige {Brooks Paige Dblpbedxhdee}; Francois-Xavier Briol {Francois-Xavier Briol Dblpbhdxejic}
+@session Talks and panels |
+@invited Talk | Karsten Kreis {Karsten Kreis Dblpcdixgide}
+@invited Talk | Tommi Jaakkola {Tommi Jaakkola Dblpjxtommijaakkola}
+@invited Talk | Guan-Horng Liu {Guan-Horng Liu Dblpbedxgjah}
+@invited Talk | Tamara Fernandez {Tamara Fernandez Dblpbjbxggid}
+@invited Talk | Chenlin Meng {Chenlin Meng Dblpcchxcfbh}
+@invited Talk | Mohammad Norouzi {Mohammad Norouzi Dblpbcxhgfjyc}
+@session Organizers |
+@talk Organizing committee | Yingzhen Li {Yingzhen Li Dblpbbhxjcda} [organizer]; Yang Song {Yang Song Dblpcexeehaybb} [organizer]; Valentin De Bortoli {Valentin De Bortoli Dblpccexjddi} [organizer]; Francois-Xavier Briol {Francois-Xavier Briol Dblpbhdxejic} [organizer]; Wenbo Gong {Wenbo Gong Dblpcccxdcgfyb} [organizer]; Alexia Jolicoeur-Martineau {Alexia Jolicoeur-Martineau Dblpccdxehfd} [organizer]; Arash Vahdat {Arash Vahdat Dblpjcxibai} [organizer]

@@ -1,0 +1,104 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,Mitigating Model Drift in Developing Economies Using Synthetic Data and Outliers,Ilyas Varshavskiy; Bonu Boboeva; Shuhratjon Khalilbekov; Azizjon Azimi; Sergey Shulgin; Akhlitdin Nizamitdinov; Haitz Sáez de Ocáriz Borde,,,genaifin2025.txt
+1,2025,paper,A Fast and Effective Solution to the Problem of Look-ahead Bias in LLMs,Humzah Merchant; Bradford Levy,,,genaifin2025.txt
+1,2025,paper,White Box Finance: Interpreting AI Decisions in Finance through Rules and Language Models,Oluwafemi Azeez; Samson Tontoye,,,genaifin2025.txt
+1,2025,paper,MASFIN: A Multi-Agent System for Decomposed Financial Reasoning and Forecasting,Marc Montalvo; Hamed Yaghoobian,,,genaifin2025.txt
+1,2025,paper,Instruction Following for Finance: Verifying language models’ ability to follow complex financial instructions,Glenn Matlin; Siddharth Siddharth; Anirudh JM; Aditya Shukla; Yahya Hassan; Sudheer Chava,,,genaifin2025.txt
+1,2025,paper,Multi-Trajectory Physics-Informed Neural Networks for HJB Equations with Hard-Zero Terminal Inventory: Optimal Execution on Synthetic & SPY Data,Anthime Valin,,,genaifin2025.txt
+1,2025,paper,Are Foundation Models Useful for Bankruptcy Prediction?,Marcin Kostrzewa; Oleksii Furman; Roman Furman; Sebastian Tomczak; Maciej Zieba,,,genaifin2025.txt
+1,2025,paper,Risk-Sensitive Q-Learning in Continuous Time with Application to Dynamic Portfolio Selection,Chuhan Xie,,,genaifin2025.txt
+1,2025,paper,"FACTS: Fast, Accurate, and Privacy-Compliant Table Summarization via Offline Template Generation",Ye Yuan; Amin Shabani; Siqi Liu,,,genaifin2025.txt
+1,2025,paper,GRAB: A Risk Taxonomy--Grounded Benchmark for Unsupervised Topic Discovery in Financial Disclosures,Ying Li; Tiejun Ma,,,genaifin2025.txt
+1,2025,paper,Auditing Algorithmic Bias in Transformer-Based Trading,Armin Gerami; Ramani Duraiswami,,,genaifin2025.txt
+1,2025,paper,Democratizing Alpha: LLM-Driven Portfolio Construction for Retail Investors Using Public Financial Media,DAESAN OH; Taehwan Kim; Junkyu Jang; Sung-Hyuk Park,,,genaifin2025.txt
+1,2025,paper,Factor-Based Conditional Diffusion Model for Portfolio Optimization,Mengying He; Xuedong He; Xuefeng GAO,,,genaifin2025.txt
+1,2025,paper,FinReflectKG - MultiHop: Financial QA Benchmark for Reasoning with Knowledge Graph Evidence,Abhinav Arun; Reetu Raj Harsh; Bhaskarjit Sarmah; Stefano Pasquali,,,genaifin2025.txt
+1,2025,paper,eFinBERT: Efficient Financial Sentiment Classification,Aisha Hassan; Tushar Shinde,,,genaifin2025.txt
+1,2025,paper,MASCA: LLM-based Multi-Agent System for Credit Assessment,Gautam Jajoo; Atharva Pandey; Pranjal Chitale,,,genaifin2025.txt
+1,2025,paper,A Transformer Architecture for Learning Trading Strategies,Chris Mascioli; Michael Wellman,,,genaifin2025.txt
+1,2025,paper,DELPHYNE: A Pre-Trained Model for General and Financial Time Series,Xueying Ding; Aakriti Mittal; Achintya Gopal,,,genaifin2025.txt
+1,2025,paper,Prospects of Imitating Trading Agents in the Stock Market,Mateusz Wilinski; Juho Kanniainen,,,genaifin2025.txt
+1,2025,paper,"Privacy-Preserving Financial Fraud Detection: Challenges and Solutions with Generative Models, Lifetime-Aware Detection, and Federated Boosting",Dae-Young Park; In-Young Ko,,,genaifin2025.txt
+1,2025,paper,CRMAgent: A Multi-Agent LLM System for E-Commerce CRM Message Template Generation,Yinzhu Quan; Xinrui Li; Ying Chen,,,genaifin2025.txt
+1,2025,paper,Compliant Generative Diffusion for Finance,Michael Cardei; Jose Munoz; Oscar Barrera; Shreyas Chandrahas; Partha Saha,,,genaifin2025.txt
+1,2025,paper,Market-Dependent Communication in Multi-Agent Alpha Generation,Jerick Shi; Burton Hollifield,,,genaifin2025.txt
+1,2025,paper,Sparse Reasoning Chains: Generating Faithful and Coherent Explanations for LLMs in Financial Risk Assessment,Kunhan Wu; Zhaoqi Cheng; Dokyun Lee,,,genaifin2025.txt
+1,2025,paper,Kronos: A Foundation Model for the Language of Financial Markets,Yu Shi; Zongliang Fu; Shuo Chen; Bohan Zhao; Wei Xu; Changshui Zhang; Jian Li,,,genaifin2025.txt
+1,2025,paper,A Practical Taxonomy for Finance-Specific LLM Risk Detection and Monitoring,Owen O'Neill; Rajitha Ramanayake; Abhishek Mandal; Urja Pawar; Will Flanagan; Houssem Chatbri; Christopher Martin,,,genaifin2025.txt
+1,2025,paper,A Methodology for Assessing the Risk of Metric Failure in LLMs Within the Financial Domain,Will Flanagan; Mukunda Das; Rajitha Ramanayake; Swanuja Maslekar; Meghana Mangipudi; Jeel Shah; Joong Choi; Shruti Nair; Shambhavi Bhushan; Sanjana Dulam; Mouni Pendharkar; Nidhi Singh; Vashishth Doshi; Sachi Shah,,,genaifin2025.txt
+1,2025,paper,Generative Diffusion Models for High-Dimensional Time Series,Riya Danait; Rama CONT,,,genaifin2025.txt
+1,2025,paper,FRED Guard: Efficient Financial Compliance Detection with ModernBERT,Joy Shi; Kuan-Wei Huang; Kevin Wu; Likun Tan,,,genaifin2025.txt
+1,2025,paper,FinFlowRL: An Imitation-Reinforcement Learning Framework for Adaptive Stochastic Control in Finance,Yang Li; Zhi Chen; Steve Yang; Ruixun Zhang,,,genaifin2025.txt
+1,2025,paper,NoLBERT: A No Lookahead(back) Foundational Language Model,Peiyao Li; Ali Kakhbod,,,genaifin2025.txt
+1,2025,paper,Enhancing Foundation Models in Transaction Understanding with LLM-based Sentence Embeddings,Xiran Fan; Zhimeng Jiang; Chin-Chia Michael Yeh; Yuzhong Chen; Yingtong Dou; Menghai Pan; Yan Zheng,,,genaifin2025.txt
+1,2025,paper,LLM Economist: Large Population Models and Mechanism Design in Multi-Agent Generative Simulacra,Seth Karten; Wenzhe Li; Zihan Ding; Samuel Kleiner; Yu Bai; Chi Jin,,,genaifin2025.txt
+1,2025,paper,Adaptive Constrained Optimization for Tabular Synthetic Data Generation,Saheed Obitayo; Niccolo Dalmasso; Vamsi Potluru; Manuela Veloso,,,genaifin2025.txt
+1,2025,paper,Orchestration Framework for Financial Agents: From Algorithmic Trading to Agentic Trading,Jifeng Li; Arnav Grover; Abraham Alpuerto; Yupeng Cao; Xiaoyang Liu,,,genaifin2025.txt
+1,2025,paper,FinReflectKG - EvalBench: Benchmarking Financial KG with Multi-Dimensional Evaluation,Fabrizio Dimino; Abhinav Arun; Bhaskarjit Sarmah; Stefano Pasquali,,,genaifin2025.txt
+1,2025,paper,Conditional Sampling from Frozen Generative Models: From Explicit Rules to Example-Based Guidance,Niccolo Dalmasso; Vamsi Potluru; Manuela Veloso,,,genaifin2025.txt
+1,2025,paper,CMS-VAE: A Strategy-aware Variational AutoEncoder for High-Fidelity Crypto Market Simulation,Yihao Ang; Yifan Bao; Qiang Huang; Qiang Wang; Xinyu Xi; Shuyu Lu; Anthony Tung; Zhiyong Huang,,,genaifin2025.txt
+1,2025,paper,FISCAL: Financial Synthetic Claim–document Augmented Learning for Efficient Fact-Checking,Rishab Sharma; Iman Saberi; Elham Alipour; Jie Wu; Fatemeh Fard,,,genaifin2025.txt
+1,2025,paper,From Similarity to Consequences: Decision-Oriented Evaluation of Market Digest Generation,Yu-Shiang Huang; Chuan-Ju Wang; Chung-Chi Chen,,,genaifin2025.txt
+1,2025,paper,Startup Success Forecasting Framework (SSFF): A Multi-Agent Framework for Startup Success Prediction,Xisen Wang; Yigit Ihlamur; Fuat Alican,,,genaifin2025.txt
+1,2025,paper,NLP-Driven Proxy Retrieval for Illiquid Bond Pricing,Arturo Oncevay; Joy Sain; Chen Ling; Simerjot Kaur; Charese Smiley; Xiaomo Liu; Manuela Veloso,,,genaifin2025.txt
+1,2025,paper,AuditCopilot: Leveraging LLMs for Fraud Detection in Double-Entry Bookkeeping,Md Abdul Kadir; Sai Vasu; Sidharth Nair; Daniel Sonntag,,,genaifin2025.txt
+1,2025,paper,FinZero: Launching Multimodal Financial Time-Series Reasoning,Yanlong Wang; Jian Xu,,,genaifin2025.txt
+1,2025,paper,Toward the next generation of stock movement prediction: GenAI-based multimodal stock movement prediction model,DAESAN OH; Junkyu Jang; Chang Hwan Sung; Dongwon Lee; Sung-Hyuk Park,,,genaifin2025.txt
+1,2025,paper,pySigLib - Fast Signature Kernels on CPU and GPU,Daniil Shmelev; Cristopher Salvi,,,genaifin2025.txt
+1,2025,paper,Financial TimeSeries Reasoning Benchmarks at Scale,Malgorzata Gwiazda; Yifu Cai; Mononito Goswami; Artur Dubrawski,,,genaifin2025.txt
+1,2025,paper,Data-driven Feynman–Kac Discovery with Applications to Prediction and Data Generation,Qi Feng; Guang Lin; Purav Matlia; Denny Serdarevic,,,genaifin2025.txt
+1,2025,paper,Generating Time Series by Matching Random Convolutional Features,Nikita Zozoulenko; Konrad Mueller; Thomas Cass; Lukas Gonon,,,genaifin2025.txt
+1,2025,paper,Diffusion-Augmented Reinforcement Learning for Robust Portfolio Optimization under Stress Scenarios,Himanshu Choudhary; Arishi Orra; Manoj Thakur,,,genaifin2025.txt
+1,2025,paper,Operationalising LLMs for Compliance-Critical Letter Writing in Financial Services,Devesh Batra; Alexandros Anatolakis; John Hartley; Jude King; Greig Cowan; Raad Khraishi,,,genaifin2025.txt
+1,2025,paper,FINCH: Financial Intelligence using Natural language for Contextualized SQL Handling,Avinash Singh; Bhaskarjit Sarmah; Stefano Pasquali,,,genaifin2025.txt
+1,2025,paper,Deep Heckman for Loan Evaluation,Will Cong; Yanhong Guo; Xin Zhao; Wenjun Wenjun,,,genaifin2025.txt
+1,2025,paper,Illusion of Control: Exploring the Limits of Human-in-the-Loop Oversight in Generative Finance,Azmine Toushik Wasi; Enjamamul Eram,,,genaifin2025.txt
+1,2025,paper,"Structuring News, Shaping Alpha: RL-Enhanced LLMs in a Hybrid Framework for Event Driven Financial Forcasting",Haohan Zhang; Saizhuo Wang; Hao Kong; Baozhu Shang,,,genaifin2025.txt
+1,2025,paper,FedSight AI: Multi-Agent System for Federal Funds Target Rate Prediction,Adler Viton; Tianji Rao; Yuhan Hou; Jeremy Tan; Xiyue Zhang; David Ye; Abhishek Kodi; Sanjana Dulam; Aditya Paul; Yikai Feng,,,genaifin2025.txt
+1,2025,paper,CTBench: Cryptocurrency Time Series Generation Benchmark,Yihao Ang; Qiang Wang; Qiang Huang; Yifan Bao; Xinyu Xi; Anthony Tung; Chen Jin; Zhiyong Huang,,,genaifin2025.txt
+1,2025,paper,FinCARE: Financial Causal Analysis with Reasoning & Evidence,Alejandro Zuniga; Abhinav Arun; Bhaskarjit Sarmah; Stefano Pasquali,,,genaifin2025.txt
+1,2025,paper,Gradient-Based Bilevel Optimization for Principal–Agent Contract Design,Aarya Bookseller; Korok Ray; Tomer Galanti,,,genaifin2025.txt
+1,2025,paper,Solving dynamic portfolio selection problems via score-based diffusion models,Ahmad Aghapour; Erhan Bayraktar; Fengyi Yuan,,,genaifin2025.txt
+1,2025,paper,Towards Scalable Meta-Learning of near-optimal Interpretable Models via Synthetic Model Generations,Kyaw Hpone Myint; Zhe Wu; Alexandre Day; Giridharan Iyengar,,,genaifin2025.txt
+1,2025,paper,Controllable Financial Market Generation with Diffusion Guided Meta Agent,Yu-Hao Huang; Chang Xu; Yang Liu; Weiqing Liu; Wu-Jun Li; Jiang Bian,,,genaifin2025.txt
+1,2025,paper,HashMark: Watermarking Tabular/Synthetic Data For Machine Learning Via Cryptographic Hash Functions,Harish Karthikeyan; Leo de Castro; Antigoni Polychroniadou; Manuela Veloso; Tucker Balch,,,genaifin2025.txt
+1,2025,paper,QuantMind: A Context-Engineering Based Knowledge Framework for Quantitative Finance,Haoxue Wang; Keli Wen; Yuante Li; Qiancheng Qu; Xiangxu Mu; Xinjie Shen; Jiaqi Gao; Chenyang Chang; Chuhan Xie; San Cheung; Zhuoyuan Hu; Xinyu Wang; Sirui Bi; Bi'an Du,,,genaifin2025.txt
+1,2025,paper,The Losing Winner: An LLM Agent That Predicts the Market but Loses Money,Youwon Jang; Joochan Kim; Byoung-Tak Zhang,,,genaifin2025.txt
+1,2025,paper,Behavioral Economics of AI: LLM Biases and Corrections,Pietro Bini; Will Cong,,,genaifin2025.txt
+1,2025,paper,Chatting With Your Data: LLM-Enabled Data Transformation for Enterprise Text to SQL,Vikas Kapoor; sara kapoor; Soumya Banerjee,,,genaifin2025.txt
+1,2025,paper,A Generative Probabilistic Approach for Goal-Based Portfolio Optimization,Tessa Bauman; Sven Goluža; Lovre Mrčela; Stjepan Begušić; Zvonko Kostanjcar,,,genaifin2025.txt
+1,2025,paper,Robust Decisions via Generative Wasserstein Distributionally Robust Optimization,Han Xu; Christopher Yeh,,,genaifin2025.txt
+1,2025,paper,FinAudio: A Benchmark for Audio Large Language Models in Financial Applications,Yupeng Cao; Haohang Li; Yangyang Yu; Shashidhar Javaji; Yueru He; Jimin Huang; Qianqian Xie; Xiaoyang Liu; Koduvayur (Suba) Subbalakshmi; Meikang Qiu; Sophia Ananiadou; Jian-Yun Nie,,,genaifin2025.txt
+1,2025,paper,VCAF: A Multi-Agent Framework for Venture Capital Decision-Making Using Synthetic Startup Data,Cheng Meixin; Zeqi Zhou; Yijia Xiao; Weihao Xuan; Robert Tang; Xu Huang; Tinson xu; Zerui Xu; Jure Leskovec; Yejin Choi; Fang Wu,,,genaifin2025.txt
+1,2025,paper,FinAgentBench: A Benchmark Dataset for Agentic Retrieval in Financial Question Answering,JACOB CHANYEOL CHOI; Jihoon Kwon; Alejandro Lopez-Lira; Chaewoon Kim; Minjae Kim; Juneha Hwang; Jaeseon Ha; Hojun Choi; Suyeol Yun; Yongjin Kim; Yongjae Lee,,,genaifin2025.txt
+1,2025,paper,Structured Agentic Workflows for Financial Time-Series Modeling with LLMs and Reflective Feedback,Yihao Ang; Yifan Bao; Lei; Jiajie Tao; Anthony Tung; Lukasz Szpruch; Hao Ni,,,genaifin2025.txt
+1,2025,paper,Standard Market Environments for Financial Reinforcement Learning,Chunlin Feng; Lijian Huang; Keyi Wang; Yupeng Cao; Ming Zhu; Jiechao Gao; Xiaoyang Liu,,,genaifin2025.txt
+1,2025,paper,EvoAlpha: Evolutionary Alpha Factor Discovery with Large Language Models,Haochen Luo; Ho Ko; David Sun; Yuan Zhang; Chen Liu,,,genaifin2025.txt
+1,2025,paper,Confidence-Gated LLM Synthesis for Enhanced Multi-Class Sentiment Analysis in Financial Texts,YongKyung Oh; Jaesun Yeom,,,genaifin2025.txt
+1,2025,paper,Evasive Answers in Financial Q\&A: Earnings Calls vs. FOMC Press Conferences,Khaled AlNuaimi; Gautier Marti; Alexis Marchal; Mohamad Alansari; Andreas Henschel,,,genaifin2025.txt
+1,2025,paper,The Automated but Risky Game: Modeling Agent-to-Agent Negotiations and Transactions in Consumer Markets,Shenzhe Zhu; Jiao Sun; Yi Nian; Tobin South; Alex Pentland; Jiaxin Pei,,,genaifin2025.txt
+1,2025,paper,InterpDetect: Interpretable Signals for Detecting Hallucinations in Financial Question Answering,Likun Tan; Kuan-Wei Huang; Joy Shi; Kevin Wu,,,genaifin2025.txt
+1,2025,paper,Is All the Information in the Price? LLM Embeddings versus the EMH in Stock Clustering,Bingyang Wang; Grant Johnson; Tucker Balch; Maria Hybinette,,,genaifin2025.txt
+1,2025,paper,EconWebArena: Benchmarking Autonomous Agents on Economic Tasks in Realistic Web Environments,Zefang Liu; Yinzhu Quan,,,genaifin2025.txt
+1,2025,paper,Risko1: Reasoning for Risk Management Governed by Structural Constraints,Marco Molinari; Deasy Tunas; Saharsha Navani; Tianyu Gao,,,genaifin2025.txt
+1,2025,paper,LOBERT: Generative AI Foundation Model for Limit Order Book Messages,Eljas Linna; Kestutis Baltakys; Alexandros Iosifidis; Juho Kanniainen,,,genaifin2025.txt
+1,2025,paper,Uncovering Representation Bias for Investment Decisions in Open-Source Large Language Models,Fabrizio Dimino; Krati Saxena; Bhaskarjit Sarmah; Stefano Pasquali,,,genaifin2025.txt
+1,2025,paper,zkFinGPT: Zero-Knowledge Proofs for Financial Generative Pre-trained Transformers,Ningjie Li; Keyi Wang; Xiaoli Zhi; Weiqin Tong; Xiaoyang Liu,,,genaifin2025.txt
+1,2025,paper,Data-Efficient Realized Volatility Forecasting with Vision Transformers,Emi Soroka; Artem Arzyn,,,genaifin2025.txt
+1,2025,paper,Reasoning-Guided Evolutionary Prompt Optimization for Improved Financial Problem Solving,Leandro Loss; Pratikkumar Dhuvad,,,genaifin2025.txt
+1,2025,session,Talks and panels,,,,genaifin2025.txt
+1,2025,talk,Using Generative AI to Retrieve and Analyze CEO Compensation Consultant Information from Public Corpora,Sean Lee,Talks and panels,,genaifin2025.txt
+1,2025,talk,RAMuST: A Regime-Aware Multiscale and Mixed-Frequency Transformer for Industry-Level Corporate Income Tax Forecasting,Taewan You,Talks and panels,,genaifin2025.txt
+1,2025,talk,"Algorithmic Trading vs Human-Led Strategies: Performance, Risks, and a Hybrid Path Forward",Pratik Kumar,Talks and panels,,genaifin2025.txt
+1,2025,talk,Scenario Generation and Stress Testing for Cryptocurrency Markets using GAN and Diffusion-Based Generative Models,Hassan OUKHOUYA,Talks and panels,,genaifin2025.txt
+1,2025,talk,Identifying Financial Risk Information with Contrastive Reasoning,Ali Elahi,Talks and panels,,genaifin2025.txt
+1,2025,talk,Aegis: Uncertainty-Aware Governance for AI-Generated Signals,Yi-Ting Chiu,Talks and panels,,genaifin2025.txt
+1,2025,talk,Neural Generative Modeling of Order Statistics,Jean Pachebat,Talks and panels,,genaifin2025.txt
+1,2025,talk,Context-Masked Meta-Prompting for Privacy-Preserving LLM Adaptation in Finance,Sayash Raaj Hiraou,Talks and panels,,genaifin2025.txt
+1,2025,talk,Systemic Risk and Bank Networks: The Use of a Knowledge Graph with Generative Artificial Intelligence,Xiaohu Zhang,Talks and panels,,genaifin2025.txt
+1,2025,talk,Human Preference Alignment in Financial Advice: A Generative AI Approach,Tatiana Botskina,Talks and panels,,genaifin2025.txt
+1,2025,talk,Regulatory Risk as a Financial Factor: An LLM-Derived Index of Cross-Border Data Restrictions,Siqi Chen,Talks and panels,,genaifin2025.txt
+1,2025,talk,Stress-Aware Scenario Generation for Reliable Portfolio Inference under Regime Shifts,Gabriel Nixon,Talks and panels,,genaifin2025.txt
+1,2025,talk,Shift-Aware Gaussian-Supremum Validation for Wasserstein-DRO CVaR Portfolios,Derek Long,Talks and panels,,genaifin2025.txt
+1,2025,session,Organizers,,,,genaifin2025.txt
+1,2025,talk,Organizing committee,"Renyuan Xu (organizer); Randall Balestriero (organizer); Jiawei He (organizer); Yongjae Lee (organizer); Zhangyang ""Atlas"" Wang (organizer); Yu Yu (organizer); Yinbin Han (organizer)",Organizers,,genaifin2025.txt

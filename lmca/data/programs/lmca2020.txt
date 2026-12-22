@@ -1,0 +1,51 @@
+# LMCA 2020, held with NeurIPS 2020
+# source: https://neurips.cc/virtual/2020/workshop/16128 (read 2026-12-22)
+# GAP: the page of the workshop names no papers.
+@session Talks and panels |
+@talk A Framework For Differentiable Discovery Of Graph Algorithms | Hanjun Dai {Hanjun Dai Dblpbeexhdbb}
+@talk Learning To Select Nodes In Bounded Suboptimal Conflict-Based Search For Multi-Agent Path Finding | Taoan Huang {Taoan Huang Dblpcebxhgja}
+@talk Neural Algorithms For Graph Navigation | Aaron Zweig {Aaron Zweig Dblpbiaxiehd}
+@talk Fit The Right Np-Hard Problem: End-To-End Learning Of Integer Programming Constraints | Anselm Paulus {Anselm Paulus Dblpcffxfcef}
+@talk Language Generation Via Combinatorial Constraint Satisfaction: A Tree Search Enhanced Monte-Carlo Approach | Nan Jiang
+@talk Neural Large Neighborhood Search | Ravichandra Addanki {Ravichandra Addanki Dblpcedxcifh}
+@talk Xlvin: Executed Latent Value Iteration Nets | Andreea-Ioana Deac {Andreea-Ioana Deac Dblpcccxdccb}
+@talk Differentiable Top-k With Optimal Transport | Yujia Xie {Yujia Xie Dblpcabxihcj}
+@talk K-Plex Cover Pooling For Graph Neural Networks | Francesco Landolfi {Francesco Landolfi Dblpdaaxjgdg}
+@talk Ecole: A Gym-Like Library For Machine Learning In Combinatorial Optimization Solvers | Antoine Prouvost {Antoine Prouvost Dblpcdaxedfg}
+@talk Investment Vs. Reward In A Competitive Knapsack Problem | Claudius Gros {Claudius Gros Dblpggxgbdc}
+@talk Virtual Savant: Learning For Optimization | Renzo Massobrio {Renzo Massobrio Dblpbfgxeggg}
+@talk CoCo: Learning Strategies For Online Mixed-Integer Control | Abhishek Cauligi {Abhishek Cauligi Dblpcdixbfhh}
+@talk Dreaming With ARC | Simon Alford {Simon Alford Dblpgdxfhcg}
+@talk Learning Elimination Ordering For Tree Decomposition Problem | Taras Khakhulin {Taras Khakhulin Dblpcccxjefa}
+@talk Neural Large Neighborhood Search | Ravichandra Addanki {Ravichandra Addanki Dblpcedxcifh}
+@talk A Framework For Differentiable Discovery Of Graph Algorithms | Hanjun Dai {Hanjun Dai Dblpbeexhdbb}
+@talk Fragment Relation Networks For Geometric Shape Assembly | Jinhwi Lee {Jinhwi Lee Dblpcdgxfcbg}
+@talk Fragment Relation Networks For Geometric Shape Assembly | Jungtaek Kim {Jungtaek Kim Dblpdbxdbjdyb}
+@talk Structure And Randomness In Planning And Reinforcement Learning | Piotr Januszewski {Piotr Januszewski Dblphexbbahi}
+@talk Trust, But Verify: Model-Based Exploration In Sparse Reward Environments | Konrad Czechowski {Konrad Czechowski Dblpcdhxjgbc}
+@talk Towards Transferring Algorithm Configurations Across Problems | Alberto Franzin {Alberto Franzin Dblpbhbxjhje}
+@talk K-Plex Cover Pooling For Graph Neural Networks | Francesco Landolfi {Francesco Landolfi Dblpdaaxjgdg}
+@talk A Step Towards Neural Genome Assembly | Lovro Vrček {Lovro Vrček Dblpchixdahg}
+@talk Investment Vs. Reward In A Competitive Knapsack Problem | Oren Neumann {Oren Neumann Dblpciexajhe}
+@talk Matching Through Embedding In Dense Graphs | Nitish Kumar Panigrahy
+@talk Investment Vs. Reward In A Competitive Knapsack Problem | Claudius Gros {Claudius Gros Dblpggxgbdc}
+@talk Neural-Driven Multi-Criteria Tree Search For Paraphrase Generation | Betty Fabre {Betty Fabre Dblpciaxahfc}
+@talk Galaxytsp: A New Billion-Node Benchmark For Tsp | Brandon Kates {Brandon Kates Dblpcghxbgbd}
+@talk Learning Lower Bounds For Graph Exploration With Reinforcement Learning | Lukas Faber {Lukas Faber Dblpcaixhcceyb}
+@talk Wasserstein Learning Of Determinantal Point Processes | Lucas Anquetil {Lucas Anquetil Dblpchjxdcga}
+@talk Towards Transferring Algorithm Configurations Across Problems | Alberto Franzin {Alberto Franzin Dblpbhbxjhje}
+@talk A Seq2Seq Approach To Symbolic Regression | Tommaso Bendinelli {Tommaso Bendinelli Dblpcjexifej}
+@talk Galaxytsp: A New Billion-Node Benchmark For TSP | Iddo Drori {Iddo Drori Dblpigxcffh}
+@talk Continuous Latent Search For Combinatorial Optimization | Sergey Bartunov {Sergey Bartunov Dblpchxbabfe}
+@talk Learning To Select Nodes In Bounded Suboptimal Conflict-Based Search For Multi-Agent Path Finding | Taoan Huang {Taoan Huang Dblpcebxhgja}
+@talk Learning For Integer-Constrained Optimization Through Neural Networks With Limited Training | Zhou Zhou
+@talk Discrete Planning With Neuro-Algorithmic Policies | Marin Vlastelica {Marin Vlastelica Dblpccgxjhch}
+@talk Fit The Right Np-Hard Problem: End-To-End Learning Of Integer Programming Constraints | Anselm Paulus {Anselm Paulus Dblpcffxfcef}
+@talk Neural Algorithms For Graph Navigation | Aaron Zweig {Aaron Zweig Dblpbiaxiehd}
+@talk Differentiable Programming For Piecewise Polynomial Functions | Minsu Cho {Minsu Cho Dblpjdxehec}
+@talk Reinforcement Learning With Efficient Active Feature Acquisition | Haiyan Yin {Haiyan Yin Dblpbdaxcegi}
+@talk Evaluating Curriculum Learning Strategies In Neural Combinatorial Optimization | Michal Lisicki {Michal Lisicki Dblpcadxjabh}
+@talk Language Generation Via Combinatorial Constraint Satisfaction: A Tree Search Enhanced Monte-Carlo Approach | Nan Jiang
+@talk Improving Learning To Branch Via Reinforcement Learning | Haoran Sun {Haoran Sun Dblpbdixcaff}
+@session Organizers |
+@talk Organizing committee | Marin Vlastelica {Marin Vlastelica Dblpccgxjhch} [organizer]; Jialin Song {Jialin Song Dblpfbxehgj} [organizer]; Aaron Ferber {Aaron Ferber Dblpbgdxhhii} [organizer]; Brandon Amos {Brandon Amos Dblpbddxeiab} [organizer]; Georg Martius {Georg Martius Dblpehxchag} [organizer]; Bistra Dilkina {Bistra Dilkina Dblpdaxfhbi} [organizer]; Yisong Yue {Yisong Yue Dblpcixbcee} [organizer]

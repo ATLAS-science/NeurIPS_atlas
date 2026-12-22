@@ -1,0 +1,135 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,Thinking vs. Doing: Agents that Reason by Scaling Test-Time Interaction,Junhong Shen; Hao Bai; Lunjun Zhang; Yifei Zhou; Amrith Setlur; Peter Tong; Diego Caples; Nan Jiang; Tong Zhang; Ameet Talwalkar; Aviral Kumar,,,mtillm2025.txt
+1,2025,paper,Quantifying Information Gain and Redundancy in Multi-Turn LLM Conversations,Abhiram Gorle; Amit Kumar Singh Yadav; Tsachy Weissman,,,mtillm2025.txt
+1,2025,paper,What Limits Virtual Agent Application? OmniBench: A Scalable Multi-Dimensional Benchmark for Essential Virtual Agent Capabilities,Wendong Bu; Yang Wu; Qifan Yu; Minghe Gao; Bingchen Miao; Zhenkui Zhang; Kaihang Pan; Yunfei Li; Mengze Li; Wei Ji; Juncheng Li; Siliang Tang; Yueting Zhuang,,,mtillm2025.txt
+1,2025,paper,AgentSynth: Scalable Task Generation for Generalist Computer-Use Agents,Jingxu Xie; Dylan Xu; Xuandong Zhao; Dawn Song,,,mtillm2025.txt
+1,2025,paper,WOLF: Werewolf-based Observations for LLM Deception and Falsehoods,Mrinal Agarwal; Saad Rana; Theo Sundoro; Hermela Berhe; Spencer Kim; Vasu Sharma; Sean O'Brien; Kevin Zhu,,,mtillm2025.txt
+1,2025,paper,Task Completion Agents are Not Ideal Collaborators,Zejiang Shen; Valerie Chen; Ken Gu; Alexis Ross; Zixian Ma; Jillian Ross; Alex Gu; Chenglei Si; Wayne Chi; Andi Peng; Jocelyn Shen; Ameet Talwalkar; Sherry Wu; David Sontag,,,mtillm2025.txt
+1,2025,paper,Beyond Ten Turns: Unlocking Long-Horizon Agentic Search with Large-Scale Asynchronous RL,Jiaxuan Gao; Wei Fu; Minyang Xie; Shusheng Xu; Chuyi He; Zhiyu Mei; Banghua Zhu; YI WU,,,mtillm2025.txt
+1,2025,paper,Train SQL Data Agent with Multi-Turn RL,Shu Liu; Alan Zhu; Sumanth Hegde; Shiyi Cao; Shuo Yuan; Samion Suwito; Tyler Griggs; Matei A Zaharia; Joseph Gonzalez; Ion Stoica,,,mtillm2025.txt
+1,2025,paper,LLM Rationalis? Measuring bargaining capabilities of AI negotiators,Cheril Shah; Akshit Agarwal; Kanak Garg; Mourad Heddaya,,,mtillm2025.txt
+1,2025,paper,Exploring exploration with foundation agents in interactive environments,Daniel Sawyer; Nan Rosemary Ke; Hubert Soyer; Martin Engelcke; John Reid; David Reichert; Drew Hudson; Alexander Lerchner; Danilo Jimenez Rezende; Timothy Lillicrap; Michael Mozer; Jane Wang,,,mtillm2025.txt
+1,2025,paper,PrefDisco: Evaluating Proactive Personalization through Interactive Preference Discovery,Stella Li; Avinandan Bose; Faeze Brahman; Simon Du; Pang Wei Koh; Maryam Fazel; Yulia Tsvetkov,,,mtillm2025.txt
+1,2025,paper,REFRAG: Rethinking RAG based Decoding,Xiaoqiang Lin; Aritra Ghosh; Bryan Kian Hsiang Low; Anshumali Shrivastava; Vijai Mohan,,,mtillm2025.txt
+1,2025,paper,AsymPuzl: An Asymmetric Puzzle for multi-agent cooperation,Xavier Cadet; Edward Koh; Peter Chin,,,mtillm2025.txt
+1,2025,paper,StarDojo: Benchmarking Open-Ended Behaviors of Agentic Multimodal LLMs in Production–Living Simulations with Stardew Valley,Weihao Tan; Changjiu Jiang; Yu Duan; Mingcong Lei; Li JiaGeng; Yitian Hong; Xinrun Wang; Bo An,,,mtillm2025.txt
+1,2025,paper,Improving Language Agents through BREW: Bootstrapping expeRientially-learned Environmental knoWledge,Shashank Kirtania; Param Biyani; PRIYANSHU GUPTA; Yasharth Bajpai; Roshni Iyer; Sumit Gulwani; Gustavo Soares,,,mtillm2025.txt
+1,2025,paper,SMAGDi: Socratic Multi Agent Interaction Graph Distillation for Efficient High Accuracy Reasoning,Aayush Aluru; Myra Malik; Samarth Patankar; Spencer Kim; Kevin Zhu; Vasu Sharma; Sean O'Brien,,,mtillm2025.txt
+1,2025,paper,Do Large Language Models Defend Their Beliefs Consistently?,Arka Pal; Arthur Liang; Teo Kitanovski; Akilesh Potti; Micah Goldblum,,,mtillm2025.txt
+1,2025,paper,Let’s Try Again: Eliciting Multi-Turn Reasoning in Language Models via Simplistic Feedback,Licheng Liu; Zihan Wang; Linjie Li; Chenwei Xu; Yiping Lu; Han Liu; Avirup Sil; Manling Li,,,mtillm2025.txt
+1,2025,paper,Semantic Context for Tool Orchestration,Robert Müller,,,mtillm2025.txt
+1,2025,paper,Language Models Rate Their Own Actions As Safer,Dipika Khullar; Jack Hopkins; Rowan Wang; Fabien Roger,,,mtillm2025.txt
+1,2025,paper,User-Assistant Bias in LLMs,Xu Pan; Jingxuan Fan; Zidi Xiong; Ely Hahami; Jorin Overwiening; Ziqian Xie,,,mtillm2025.txt
+1,2025,paper,Are LLMs Generalist Hanabi Agents?,Mahesh Ramesh; Aswinkumar Ramkumar; Pavan Thodima; Kaousheik Jayakumar; Aniket Rege,,,mtillm2025.txt
+1,2025,paper,Reinforced Reasoning for Interactive Multi-step Embodied Planning,Di Wu; Jiaxin Fan; Junzhe Zang; Guanbo Wang; Wei Yin; Wenhao Li; Bo Jin,,,mtillm2025.txt
+1,2025,paper,AI Debaters are More Persuasive when Arguing in Alignment with Their Own Beliefs,Maria Victoria Carro; Denise Alejandra Mester; Facundo Nieto; Oscar Stanchi; Guido Bergman; Mario Leiva; Luca Gangi; Eitan Sprejer; Francisca Selasco; Juan Corvalan; Maria Vanina Martinez; Gerardo Simari,,,mtillm2025.txt
+1,2025,paper,"Multi-Turn LLM Systems for Diagnostic Decision-Making: Considerations, Biases, and Challenges",Benjamin Liu; Sejong Kim; Drona Thoka; Varun Puttagunta; Kaylin Sheng; Mark Li; Kiran Nijjer; Adnan Ahmed; Thi Le; Sai Gudiboina; Ali Ugur; Kevin Zhu,,,mtillm2025.txt
+1,2025,paper,TOD-ProcBench: Benchmarking Complex Instruction-Following in Task-Oriented Dialogues,Sarik Ghazarian; Abhinav Gullapalli; Swair Shah; Anurag Beniwal; Nanyun Peng; Narayanan Sadagopan; Zhou Yu,,,mtillm2025.txt
+1,2025,paper,WebGraphEval: Multi-Turn Trajectory Evaluation for Web Agents using Graph Representation,Yaoyao Qian; Yuanli Wang; Jinda Zhang; Yun Zong; Meixu Chen; Hanhan Zhou; Jindan Huang; Yifan Zeng; Xinyu Hu; Chan Hee (Luke) Song; Danqing Zhang,,,mtillm2025.txt
+1,2025,paper,Fathom-Search-4B: Scaling DeepSearch Reasoning Capabilities via RL,Shreyas Singh; Kunal Singh; Pradeep Moturi,,,mtillm2025.txt
+1,2025,paper,How to Train Your LLM Web Agent: A Statistical Diagnosis,Dheeraj Vattikonda; Santhoshi Ravichandran; Emiliano Penaloza; Hadi Nekoei; Megh Thakkar; Thibault de Chezelles; Nicolas Gontier; Miguel Muñoz-Mármol; Sahar Omidi Shayegan; Stefania Raimondo; Steve (Xue) Liu; Alexandre Drouin; Laurent Charlin; Alexandre Piche; Alexandre Lacoste; Massimo Caccia,,,mtillm2025.txt
+1,2025,paper,Verlog: Context-lite Multi-turn Reinforcement Learning framework for Long-Horizon LLM Agents,Wen-Tse Chen; Jiayu Chen; Hao Zhu; Jeff Schneider,,,mtillm2025.txt
+1,2025,paper,ParetoMIL: Early Risk Detection in Dialogue under Weak Supervision,Avinash Baidya; Xinran Liang; Ruocheng Guo; Kamalika Das; Xiang Gao,,,mtillm2025.txt
+1,2025,paper,Saying the Unsaid: Revealing the Hidden Language of Multimodal Systems Through Telephone Games,Juntu Zhao; Jialing Zhang; Chongxuan LI; Dequan Wang,,,mtillm2025.txt
+1,2025,paper,Benchmarking Correctness and Security in Multi-Turn Code Generation,Ruchit Rawal; Jeffrey Yang Fan Chiang; Jeffery Tian; Aastha Mahajan; Tom Goldstein; Yizheng Chen,,,mtillm2025.txt
+1,2025,paper,Modeling and Predicting Multi-Turn Answer Instability in Large Language Models,Jiahang He; Rishi Ramachandran; Neel Ramachandran; Aryan Katakam; Kevin Zhu; Sunishchal Dev; Ashwinee Panda; Aryan Shrivastava,,,mtillm2025.txt
+1,2025,paper,One-Pass to Reason: Token Duplication and Block-Sparse Mask for Efficient Fine-Tuning on Multi-Turn Reasoning,Ritesh Goru; Shanay Mehta; Prateek Jain,,,mtillm2025.txt
+1,2025,paper,ChatCLIDS: Simulating Persuasive AI Dialogues to Promote Closed-Loop Insulin Adoption in Type 1 Diabetes Care,Zonghai Yao; Talha Chafekar; Junda Wang; Shuo Han; Feiyun Ouyang; Junhui Qian; Lingxi Li; Hong Yu,,,mtillm2025.txt
+1,2025,paper,How Can Input Reformulation Improve Tool Usage Accuracy in a Complex Dynamic Environment? A Study on τ -bench,Venkatesh Mishra; Seyyedamirhossein Saeidi; Satyam Raj; Mutsumi Nakamura; Jayanth Srinivasa; Gaowen Liu; Ali Payani; Chitta Baral,,,mtillm2025.txt
+1,2025,paper,Learning to be Proactive from Missed User-Signals in Multi-turn Dialogues,Saba Rahimi; Sivapriya Vellaichamy; Kelly Patel; Thomas Cook; Zhen Zeng; Sumitra Ganesh,,,mtillm2025.txt
+1,2025,paper,Studying Coordination and Collusion in Multi-Agent LLM Code Reviews,Jennifer Za; Aristeidis Panos; Roger Dearnaley; Samuel Albanie,,,mtillm2025.txt
+1,2025,paper,Efficient Reinforcement Learning for Optimizing Multi-turn Student Outcomes with LLM Tutors,Hyunji (Alex) Nam; Omer Gottesman; Amy Zhang; Dean Foster; Emma Brunskill; Lyle Ungar,,,mtillm2025.txt
+1,2025,paper,Leveraging In-Context Learning for Language Model Agents,Shivanshu Gupta; Sameer Singh; Ashish Sabharwal; Tushar Khot; Ben Bogin,,,mtillm2025.txt
+1,2025,paper,Disclosure Audits for LLM Agents,Saswat Das; Jameson Sandler; Ferdinando Fioretto,,,mtillm2025.txt
+1,2025,paper,Offline Policy Evaluation of Multi-Turn LLM Health Coaching with Real Users,Melik Ozolcer; Sang Won Bae,,,mtillm2025.txt
+1,2025,paper,Probe by Gaming: A Game-based Benchmark for Assessing Conceptual Knowledge in LLMs,Shuhang Xu; Weijian Deng; Yixuan Zhou; Fangwei Zhong,,,mtillm2025.txt
+1,2025,paper,The Chameleon Nature of LLMs: Quantifying Multi-Turn Stance Instability in Search-Enabled Language Models,Shivam Ratnakar; Sanjay Raghavendra,,,mtillm2025.txt
+1,2025,paper,Multi-Turn Human–LLM Interaction Through the Lens of a Two-Way Intelligibility Protocol,Harshvardhan Mestha; Karan Bania; Shreyas V; Sidong Liu; Ashwin Srinivasan,,,mtillm2025.txt
+1,2025,paper,AURA: A Diagnostic Framework for Tracking User Satisfaction of Interactive Planning Agents,Takyoung Kim; Janvijay Singh; Shuhaib Mehri; Emre Can Acikgoz; Sagnik Mukherjee; Nimet Beyza Bozdag; Sumuk Shashidhar; Gokhan Tur; Dilek Hakkani-Tur,,,mtillm2025.txt
+1,2025,paper,It's LIT! Reliability-Optimized LLMs with Inspectable Tools,Ruixin Zhang; Jon Donnelly; Zhicheng Guo; Ghazal Khalighinejad; Haiyang Huang; Alina Barnett; Cynthia Rudin,,,mtillm2025.txt
+1,2025,paper,Persuade Me if You Can: A Framework for Evaluating Persuasion Effectiveness and Susceptibility Among Large Language Models,Nimet Beyza Bozdag; Shuhaib Mehri; Gokhan Tur; Dilek Hakkani-Tur,,,mtillm2025.txt
+1,2025,paper,Alignment via Competition: Emergent Alignment from Differently Misaligned Agents,Natalie Collina; Surbhi Goel; Aaron Roth; Emily Ryu; Mirah Shi,,,mtillm2025.txt
+1,2025,paper,Multi-Agent-as-Judge: Aligning LLM-Agent-Based Automated Evaluation with Multi-Dimensional Human Evaluation,Jiaju Chen; Yuxuan Lu; Xiaojie Wang; Huimin Zeng; Jing Huang; Jiri Gesi; Ying Xu; Dakuo Wang,,,mtillm2025.txt
+1,2025,paper,Test-Time Policy Adaptation for Enhanced Multi-Turn Interactions with LLMs,Chenxing Wei; Hong Wang; Ying He; Fei Yu; Yao SHU,,,mtillm2025.txt
+1,2025,paper,SENTINEL: Sentiment Evolution and Narrative Tracking in Extended LLM Interactions,Pranav Anuraag; Ethan Xu; Alexander Arutchev; Asher Nerenberg,,,mtillm2025.txt
+1,2025,paper,"Conformity, Inertia, and Value Alignment in Multi-Turn LLM Deliberation",Pratik S. Sachdeva; Tom van Nuenen,,,mtillm2025.txt
+1,2025,paper,ExploraTutor: A Dataset for Children’s Exploratory Dialogue by Integrating Multiple Educational theories,Siqi Xie; Yaxin Xu,,,mtillm2025.txt
+1,2025,paper,Orchestrator: Active Inference for Multi-Agent Systems in Long-Horizon Tasks,Lukas Beckenbauer; Johannes-Lucas Löwe; Ge Zheng; Alexandra Brintrup,,,mtillm2025.txt
+1,2025,paper,Customer-R1: personalized simulation of Human Behaviors via RL-based LLM Agent in Online Shopping,Ziyi Wang; Yuxuan Lu; Yimeng Zhang; Jing Huang; Dakuo Wang,,,mtillm2025.txt
+1,2025,paper,ConDABench: Interactive Evaluation of Language Models for Data Analysis,Avik Dutta; PRIYANSHU GUPTA; Hosein Hasanbeig; Rahul Pratap Singh; Harshit Nigam; Sumit Gulwani; Arjun Radhakrishna; Gustavo Soares; Ashish Tiwari,,,mtillm2025.txt
+1,2025,paper,RAFFLES: Reasoning-based Attribution of Faults for LLM Systems,Chenyang Zhu; Spencer Hong; Jingyu Wu; Kushal Chawla; Yuhui Tang; Youbing Yin; Nathan Wolfe; Erin Babinsky; Daben Liu,,,mtillm2025.txt
+1,2025,paper,MEM1: Learning to Synergize Memory and Reasoning for Efficient Long-Horizon Agents,Zijian Zhou; Ao Qu; Zhaoxuan Wu; Seonghwan Kim; Alok Prakash; Daniela Rus; Jinhua Zhao; Bryan Kian Hsiang Low; Paul Liang,,,mtillm2025.txt
+1,2025,paper,RefineBench: Evaluating Refinement Capability in Language Models,Young-Jun Lee; Seungone Kim; Byung-Kwan Lee; Minkyeong Moon; Yechan Hwang; Jong Myoung Kim; Graham Neubig; Sean Welleck; Ho-Jin Choi,,,mtillm2025.txt
+1,2025,paper,BrowseComp-Plus: A More Fair and Transparent Evaluation Benchmark of Deep-Research Agent,Zijian Chen; Xueguang Ma; Shengyao Zhuang; Ping Nie; Kai Zou; Sahel Sharifymoghaddam; Andrew Liu; Joshua Green; Kshama Patel; Ruoxi Meng; Mingyi Su; Yanxi Li; Haoran Hong; Xinyu Shi; Xuye Liu; Nandan Thakur; Xinyu Zhang; Luyu Gao; Wenhu Chen; Jimmy Lin,,,mtillm2025.txt
+1,2025,paper,SimpleTIR: End-to-End Reinforcement Learning for Multi-Turn Tool-Integrated Reasoning,Zhenghai Xue; Longtao Zheng; Qian Liu; Yingru Li; Xiaosen Zheng; Zejun MA; Bo An,,,mtillm2025.txt
+1,2025,paper,ToolComp: A Multi-Tool Reasoning & Process Supervision Benchmark,Vaskar Nath; Pranav Raja; Jane Yu; Claire Yoon; Sean Hendryx,,,mtillm2025.txt
+1,2025,paper,GEM: A Gym for Agentic LLMs,Zichen Liu; Anya Sims; Keyu Duan; Changyu CHEN; Haotian Xu; Simon Yu; Chenmien Tan; Shaopan Xiong; Weixun Wang; Bo Liu; Hao Zhu; Weiyan Shi; Diyi Yang; Wee Sun Lee; Min Lin,,,mtillm2025.txt
+1,2025,paper,A Personalized Conversational Benchmark: Towards Simulating Personalized Conversations,Li Li; Peilin Cai; Ryan Rossi; Franck Dernoncourt; Branislav Kveton; Junda Wu; Tong Yu; Linxin Song; Tiankai Yang; Yuehan Qin; Nesreen K. Ahmed; Samyadeep Basu; Subhojyoti Mukherjee; Ruiyi Zhang; Zhengmian Hu; Bo Ni; Yuxiao Zhou; Zichao Wang; Yue Huang; Yu Wang; Xiangliang Zhang; Philip S Yu; Xiyang Hu; Yue Zhao,,,mtillm2025.txt
+1,2025,paper,Interleaved Reasoning for Large Language Models via Reinforcement Learning,Roy Xie; David Qiu; Deepak Gopinath; Dong Lin; Yanchao Sun; Chong Wang; Saloni Potdar; Bhuwan Dhingra,,,mtillm2025.txt
+1,2025,paper,CaRT: Teaching LLM Agents to Know When They Know Enough,Grace Liu; Yuxiao Qu; Jeff Schneider; Aarti Singh; Aviral Kumar,,,mtillm2025.txt
+1,2025,paper,BrowserArena: Evaluating LLM Agents on Real-World Web Navigation Tasks,Sagnik Anupam; Davis Brown; Shuo Li; Eric Wong; Hamed Hassani; Osbert Bastani,,,mtillm2025.txt
+1,2025,paper,A Practitioner's Guide to Multi-turn Agentic Reinforcement Learning,Ruiyi Wang; Prithviraj Ammanabrolu,,,mtillm2025.txt
+1,2025,paper,Democratizing Diplomacy: A Harness for Evaluating Any Large Language Model on Full-Press Diplomacy,Alexander Duffy; Samuel Paech; Ishana Shastri; Elizabeth Karpinski; Baptiste Alloui-Cros; Matthew Olson; Tyler Marques,,,mtillm2025.txt
+1,2025,paper,ERGO: Entropy-guided Resetting for Generation Optimization in Multi-turn Language Models,Haziq Khalid; Athikash Jeyaganthan; Timothy Do; Yicheng Fu; Vasu Sharma; Sean O'Brien; Kevin Zhu,,,mtillm2025.txt
+1,2025,paper,AgentSearchBench: Evaluating Agentic Search with Agent-as-a-Judge,Boyu Gou; Zanming Huang; Yuting Ning; Yu Gu; Michael Lin; Weijian Qi; Andrei Kopanev; Botao Yu; Bernal Jimenez Gutierrez; Yiheng Shu; Chan Hee (Luke) Song; Jiaman Wu; Shijie Chen; Hanane Moussa; TIANSHU ZHANG; Jian Xie; Yifei Li; Tianci Xue; Zeyi Liao; Kai Zhang; Boyuan Zheng; Zhaowei Cai; Viktor Rozgic; Morteza Ziyadi; Huan Sun; Yu Su,,,mtillm2025.txt
+1,2025,paper,CRMWeaver: Building Powerful Business Agent via Agentic RL and Shared Memories,Yilong Lai; Yipin Yang; Jialong Wu; Zhenglin Wang; Ting Liang; Jianguo Lin; Keping Yang,,,mtillm2025.txt
+1,2025,paper,OrchDAG: Complex Tool Orchestration in Multi-Turn Interactions with Plan DAGs,Yifu Lu; Shengjie LIU; Li Dong,,,mtillm2025.txt
+1,2025,paper,MAREval: A Multi-Agent Framework for Evaluating Natural Language Recommendation Explanations,Reza Yousefi Maragheh; Jayesh Kudase; Aysenur Inan; Ramin Giahi; Kai Zhao; Jianpeng Xu; Jason Cho; Evren Korpeoglu; Sushant Kumar,,,mtillm2025.txt
+1,2025,paper,Optimizing for Persuasion Improves LLM Generalization: Evidence from Quality-Diversity Evolution of Debate Strategies,Aksel Reedi; Corentin Léger; Julien Pourcel; Loris Gaven; Perrine Charriau; Guillaume Pourcel,,,mtillm2025.txt
+1,2025,paper,MultiScale Contextual Bandits for Long Term Objectives,Richa Rastogi; Yuta Saito; Thorsten Joachims,,,mtillm2025.txt
+1,2025,paper,Pluralistic Behavior Suite: Stress-Testing Multi-Turn Adherence to Custom Behavioral Policies,Prasoon Varshney; Makesh Sreedhar; Liwei Jiang; Traian Rebedea; Christopher Parisien,,,mtillm2025.txt
+1,2025,paper,$\mathbf{T^3}$: Reducing Belief Deviation in Reinforcement Learning for Active Reasoning,Deyu Zou; Yongqiang Chen; Jianxiang Wang; Garry YANG; Mufei Li; Qing Da; Pan Li; Yu Gong; James Cheng,,,mtillm2025.txt
+1,2025,paper,FlowKV: Enhancing Multi-Turn Conversational Coherence in LLMs via Isolated Key-Value Cache Management,Xiang Liu; Hong Chen; Xuming Hu; Xiaowen Chu,,,mtillm2025.txt
+1,2025,paper,The Illusion of Diminishing Returns: Measuring Long Horizon Execution in LLMs,Akshit Sinha; Arvindh Arun; Shashwat Goel; Steffen Staab; Jonas Geiping,,,mtillm2025.txt
+1,2025,paper,Traxgen: Ground-Truth Trajectory Generation for AI Agent Evaluation,Maria Emilia Mazzolenis; Ruirui Zhang,,,mtillm2025.txt
+1,2025,paper,MAC: A Multi-Agent Framework for Interactive User Clarification in Multi-turn Conversations,Emre Can Acikgoz; Jinoh Oh; Joo Hyuk Jeon; Jie Hao; Heng Ji; Dilek Hakkani-Tur; Gokhan Tur; Xiang Li; Chengyuan Ma; Xing Fan,,,mtillm2025.txt
+1,2025,paper,A-LAMP: Agentic LLM-Based Framework for Automated MDP Modeling and Policy Generation,Hong Je-Gal; Chanbin YI; Hyun-Suk Lee,,,mtillm2025.txt
+1,2025,paper,"Another Turn, Better Output? A Turn-Wise Analysis of Iterative LLM Prompting",Shashidhar Javaji; Bhavul Gauri; Zining Zhu,,,mtillm2025.txt
+1,2025,paper,RealWebAssist: A Benchmark for Long-Horizon Web Assistance with Real-World Users,Suyu Ye; Haojun Shi; Darren Shih; Hyokun Yun; Tanya Roosta; Tianmin Shu,,,mtillm2025.txt
+1,2025,paper,State-Induced Risk Amplification of AI Agents,Rebecka Nordenlöw; Takayuki Osogami; Lauren Quigley; Sara Berger; Rachel Bellamy,,,mtillm2025.txt
+1,2025,paper,Firm or Fickle? Evaluating Large Language Models Consistency in Sequential Interactions,Yubo Li; Yidi Miao; Xueying Ding; Ramayya Krishnan; Rema Padman,,,mtillm2025.txt
+1,2025,paper,"Delay-of-Gratification as a Multi-Agent Survival Micro-benchmark for Long-Horizon LLMs: Social Exposure, Personas, and Tool Use Budgets",Olga Manakina; Igor Bogdanov; Chung-Horng Lung,,,mtillm2025.txt
+1,2025,paper,PyVision: Agentic Vision with Dynamic Tooling,Shitian Zhao; Haoquan Zhang; Shaoheng Lin; Ming Li; Qilong Wu; Kaipeng Zhang; Chen Wei,,,mtillm2025.txt
+1,2025,paper,"OPeRA: A Dataset of Observation, Persona, Rationale, and Action for Evaluating LLMs on Human Online Shopping Behavior Simulation",Ziyi Wang; Yuxuan Lu; Wenbo Li; Amirali Amini; Bo Sun; Yakov Bart; Weimin Lyu; Jiri Gesi; Tian Wang; Jing Huang; Yu Su; Upol Ehsan; Malihe Alikhani; Toby Li; Lydia Chilton; Dakuo Wang,,,mtillm2025.txt
+1,2025,paper,Estimating the Empowerment of Language Model Agents,Jinyeop Song; Jeff Gore; Max Kleiman-Weiner,,,mtillm2025.txt
+1,2025,paper,The Influence of Scaffolds on Coordination Scaling Laws in LLM Agents,Mariana Meireles; Rupali Bhati; Niklas Lauffer; Cameron Allen,,,mtillm2025.txt
+1,2025,paper,Open-Universe Assistance Games,Rachel Ma; Jingyi Qu; Andreea Bobu; Dylan Hadfield-Menell,,,mtillm2025.txt
+1,2025,paper,Scalability of LLM-Based Multi-Agent Systems for Scientific Code Generation: A Preliminary Study,Yuru wang; Kaiyan Zhang; Kai Tian; Sihang Zeng; Xingtai Lv; Ning Ding; Biqing Qi; Bowen Zhou,,,mtillm2025.txt
+1,2025,paper,VideoMind: A Chain-of-LoRA Agent for Temporal-Grounded Video Reasoning,Ye Liu; Kevin Qinghong Lin; Chang Chen; Mike Zheng Shou,,,mtillm2025.txt
+1,2025,paper,Sotopia-RL: Reward Design for Social Intelligence,Haofei Yu; Zhengyang Qi; Yining Zhao; Kolby Nottingham; Keyang Xuan; Bodhisattwa Prasad Majumder; Hao Zhu; Paul Liang; Jiaxuan You,,,mtillm2025.txt
+1,2025,paper,Reinforcement Learning for Long-Horizon Multi-Turn Search Agents,Vivek Kalyan; Martin Andrews,,,mtillm2025.txt
+1,2025,paper,PersonaAgent: When Large Language Model Agents Meet Personalization at Test Time,Weizhi Zhang; Xinyang Zhang; Chenwei Zhang; Liangwei Yang; Jingbo Shang; Zhepei Wei; Henry Zou; Zijie Huang; Zhengyang Wang; Yifan Gao; Xiaoman Pan; Lian Xiong; Jingguo Liu; Philip S Yu; Xian Li,,,mtillm2025.txt
+1,2025,paper,Stop-RAG: Value-Based Retrieval Control for Iterative RAG,Jaewan Park; Solbee Cho; Jay Yoon Lee,,,mtillm2025.txt
+1,2025,paper,CEDA: Cross-modal Evaluation through Debate Agents for Robust Hallucination Detection,Susmit Neogi; Yun Wang,,,mtillm2025.txt
+1,2025,paper,Let's Think in Two Steps: Mitigating Agreement Bias in MLLMs with Self-Grounded Verification,Moises Andrade; Joonhyuk Cha; Brandon Ho; Vriksha Srihari; Karmesh Yadav; Zsolt Kira,,,mtillm2025.txt
+1,2025,paper,Automating Deception: Scalable Multi-Turn LLM Jailbreaks,Adarsh Kumarappan; Ananya Mujoo,,,mtillm2025.txt
+1,2025,paper,Show or Tell? Interactive Task Learning with Large Language Models,Jacob Sansom; Muhammad Khalifa; Honglak Lee; Joyce Chai,,,mtillm2025.txt
+1,2025,paper,Collaborative Prediction: Tractable Information Aggregation via Agreement,Natalie Collina; Ira Globus-Harris; Surbhi Goel; Varun Gupta; Aaron Roth; Mirah Shi,,,mtillm2025.txt
+1,2025,paper,CORE: Measuring Multi-Agent LLM Interaction Quality under Game-Theoretic Pressures,Punya Pandey; Yongjin Yang; Jiarui Liu; Zhijing Jin,,,mtillm2025.txt
+1,2025,paper,Stability of Preference Alignment for Multi-Turn Control with LLM Policies,Andrew Silva; Pradyumna Tambwekar; Deepak Gopinath; Jonathan DeCastro; Guy Rosman; Avinash Balachandran,,,mtillm2025.txt
+1,2025,paper,ObjexMT: Objective Extraction and Metacognitive Calibration for LLM‑as‑a‑Judge under Multi‑Turn Jailbreaks,Hyunjun Kim; Junwoo Ha; Haon Park; Sangyoon Yu,,,mtillm2025.txt
+1,2025,paper,Toward Community-Driven Agents for Machine Learning Engineering,Sijie Li; Weiwei Sun; Shanda Li; Ameet Talwalkar; Yiming Yang,,,mtillm2025.txt
+1,2025,paper,Characterization and Detection of Incompleteness and Ambiguity in Multi-Turn Interactions with LLMs,Riya Naik; Ashwin Srinivasan; Swati Agarwal; Estrid He,,,mtillm2025.txt
+1,2025,paper,MELISSA: Multi-level Evaluation with LLM-based Integrated Self-Scrutiny and Auditing,Amirhossein Afsharrad; Sri Jaladi; Nima Yazdani; Ali Ansari; Shahab Mousavi; Sanjay Lall,,,mtillm2025.txt
+1,2025,paper,AgentChangeBench: A Multi-Dimensional Evaluation Framework for Goal-Shift Robustness in Conversational AI,Manik Rana; Calissa Man; Anotida Expected Msiiwa; Jeffrey Paine; Ahan M R,,,mtillm2025.txt
+1,2025,paper,Tracing Coordination Dynamics in Multi-Turn LLM Discussions,Angelina Parfenova; Jürgen Pfeffer; Alexander Denzler,,,mtillm2025.txt
+1,2025,paper,WEBSERV: A Browser-Server Environment for Efficient Training of Reinforcement Learning-based Web Agents at Scale,Yuxuan Lu; Jing Huang; Hui Liu; Jiri Gesi; Yan Han; Shihan Fu; Tianqi Zheng; Dakuo Wang,,,mtillm2025.txt
+1,2025,paper,Goal Alignment in LLM-Based User Simulators for Conversational AI,Shuhaib Mehri; Xiaocheng Yang; Takyoung Kim; Gokhan Tur; Shikib Mehri; Dilek Hakkani-Tur,,,mtillm2025.txt
+1,2025,paper,Graph of Attacks: Improved Black-Box and Interpretable Jailbreaks for LLMs,Mohammad Akbar-Tajari; Mohammad Taher Pilehvar; Mohammad Mahmoody,,,mtillm2025.txt
+1,2025,paper,The Automated but Risky Game: Modeling Agent-to-Agent Negotiations and Transactions in Consumer Markets,Shenzhe Zhu; Jiao Sun; Yi Nian; Tobin South; Alex Pentland; Jiaxin Pei,,,mtillm2025.txt
+1,2025,paper,Large Language Models Develop Novel Social Biases Through Adaptive Exploration,Addison J. Wu; Ryan Liu; Xuechunzi Bai; Tom Griffiths,,,mtillm2025.txt
+1,2025,paper,Improved Multi-Agent Collaboration with Multi-Turn Reinforcement Learning,Shuo Liu; Tianle Chen; Christopher Amato,,,mtillm2025.txt
+1,2025,paper,Reinforcing Multi-Turn Reasoning in LLM Agents via Turn-Level Reward Design and Credit Assignment,Quan Wei; Siliang Zeng; Chenliang Li; William Brown; oana frunza; Wei Deng; Yuriy Nevmyvaka; Yang Zhao; Alfredo Garcia; Mingyi Hong,,,mtillm2025.txt
+1,2025,session,Talks and panels,,,,mtillm2025.txt
+1,2025,invited,Talk,Natasha Jaques,Talks and panels,,mtillm2025.txt
+1,2025,invited,Talk,Diyi Yang,Talks and panels,,mtillm2025.txt
+1,2025,invited,Talk,Dawn Song,Talks and panels,,mtillm2025.txt
+1,2025,invited,Talk,Peter Henderson,Talks and panels,,mtillm2025.txt
+1,2025,invited,Talk,Jason Weston,Talks and panels,,mtillm2025.txt
+1,2025,invited,Talk,Will Brown,Talks and panels,,mtillm2025.txt
+1,2025,invited,Talk,Yu Su,Talks and panels,,mtillm2025.txt
+1,2025,talk,Towards Trajectory-Level Alignment: Detecting Intent Drift in Long-Horizon LLM Dialogues,Benjamin Rockefeller,Talks and panels,,mtillm2025.txt
+1,2025,talk,$\textit{The Traitors}$: Deception and Trust in Multi-Agent Language Model Simulations,Pedro Curvo,Talks and panels,,mtillm2025.txt
+1,2025,panel,Panel Discussion,Jason Weston; Natasha Jaques; Diyi Yang; William Brown; Yu Su; Xin Wang,Talks and panels,,mtillm2025.txt
+1,2025,session,Organizers,,,,mtillm2025.txt
+1,2025,talk,Organizing committee,Simon Yu (organizer); Bo Liu (organizer); Yifei Zhou (organizer); Mickel Liu (organizer); Kai Zhang (organizer); Hanxu Hu (organizer); Leon Guertler (organizer); Leshem Choshen (organizer); Weiyan Shi (organizer),Organizers,,mtillm2025.txt

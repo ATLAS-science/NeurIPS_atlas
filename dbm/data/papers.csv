@@ -1,0 +1,62 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,AC$\oplus$DC search: the winning solution to the FlyWire ventral nerve cord matching challenge,Daniel Lee; Arie Matsliah; Lawrence Saul,,,dbm2025.txt
+1,2025,paper,Human-like individual differences emerge from random weight initializations in neural networks,Herrick Fung; N Apurva Ratan Murty; Dobromir Rahnev,,,dbm2025.txt
+1,2025,paper,A Sensing Whole Brain Zebrafish Foundation Model for Neuron Dynamics and Behavior,Sam Fatehmanesh Vegas; Matt Thomson; James Gornet; David Prober,,,dbm2025.txt
+1,2025,paper,Task-Aware Functional Hypergraph Learning for Brain State Classification via Information Bottleneck,MINGYANG XIA; Yonggang Shi,,,dbm2025.txt
+1,2025,paper,Prototyping Co-Control Brain–Computer Interfaces Through Brain-to-Text,Jingya Huang; Sowmya Manojna Narasimha; Aashish Patel; Gal Mishne; Vikash Gilja,,,dbm2025.txt
+1,2025,paper,Sliced‑Wasserstein Importance Weighting for Robust Brain-Computer Interface Speech Decoding,Noah Cowan; Scott Linderman,,,dbm2025.txt
+1,2025,paper,Fast reconstruction of degenerate populations of conductance-based neuron models from spike times using deep learning,Julien Brandoit; Damien Ernst; Guillaume Drion; Arthur Fyon,,,dbm2025.txt
+1,2025,paper,Characterizing young children’s everyday activities using video question-answering models,Tarun Sepuri; Khai Loong Aw; Alvin Tan; Robert Sparks; Virginia Marchman; Michael C Frank; Bria Long,,,dbm2025.txt
+1,2025,paper,Topological Neural Data Analysis with Behavioral Constraint,Ren Wang; Dylan Le; Xue-Xin Wei,,,dbm2025.txt
+1,2025,paper,Forecasting Whole-Brain Neuronal Activity from Volumetric Video,Alexander Immer; Jan-Matthis Lueckmann; Alex Chen; Peter Li; Mariela Petkova; Nirmala Iyer; Aparna Dev; Gudrun Ihrke; Woohyun Park; Alyson Petruncio; Aubrey Weigel; Wyatt Korff; Florian Engert; Jeff Lichtman; Misha B Ahrens; Viren Jain; Michal Januszewski,,,dbm2025.txt
+1,2025,paper,Inferring cognitive strategies from groups of animals in natural environments,Ines Aitsahalia; Thomas Botch; Shijie Gu; Thomas O'Connell; Rebecca Siegel; Ralph E. Peterson; Dmitry Batenkov; Emily Mackevicius,,,dbm2025.txt
+1,2025,paper,Estimating Brain Activity with High Spatial and Temporal Resolution using a Naturalistic MEG-fMRI Encoding Model,Beige Jerry Jin; Leila Wehbe,,,dbm2025.txt
+1,2025,paper,"BrainAlign: Leveraging EEG Foundation Models for Symmetric, Interpretable Alignment with Visual Representations",Vijay Jayawant Harkare; Lakshminarayanan Subramanian,,,dbm2025.txt
+1,2025,paper,Massively Parallel Imitation Learning of Mouse Forelimb Musculoskeletal Reaching Dynamics,Eric J. Leonardis; Akira Nagamori; Ayesha Thanawalla; Yuanjia Yang; Joshua Park; Hutton Saunders; Eiman Azim; Talmo Pereira,,,dbm2025.txt
+1,2025,paper,Do Masked Autoencoders Learn a Human-Like Geometry of Neural Representation? Divergence and Convergence Across Brains and Machines During Naturalistic Vision,Hamed Karimi; Stefano Anzellotti,,,dbm2025.txt
+1,2025,paper,BEHAVE: Behavioral Ethology for Human Assessment via Variational Encoding,Zhanqi Zhang; Chi Chou; Holden Rosberg; William Perry; Jared Young; Arpi Minassian; Gal Mishne; Mikio Aoi,,,dbm2025.txt
+1,2025,paper,MIRAGE: Robust multi-modal architectures translate fMRI-to-image models from vision to mental imagery,Reese Kneeland; Cesar Torrico; Tong Chen; Jordyn Antonio Ojeda; Shubh Khanna; Jonathan Xu; Paul Scotti; Thomas Naselaris,,,dbm2025.txt
+1,2025,paper,LearnAD: Learning Interpretable Rules for Brain Networks in Alzheimer’s Disease Classification,Thomas Andrews; Alessandra Russo; Sara Ahmadi-Abhari; Mark Law,,,dbm2025.txt
+1,2025,paper,Shallow Recurrent Decoders for Neural and Behavioral Dynamics,Amy Rude; Nathan Kutz,,,dbm2025.txt
+1,2025,paper,A pipeline for interpretable neural latent discovery,Jai Bhagat; Anaya Pouget; Sara Molas-Medina,,,dbm2025.txt
+1,2025,paper,LITcoder: A General-Purpose Library for Building and Comparing Encoding Models,Taha Binhuraib; Ruimin Gao; Anna Ivanova,,,dbm2025.txt
+1,2025,paper,Extracting task-relevant preserved dynamics from contrastive aligned neural recordings,Yiqi Jiang; Kaiwen Sheng; Yujia Gao; Estefany Kelly Buchanan; Fatih Dinc; Yu Shikano; Tony Hyun Kim; Seung Je Woo; Yixiu Zhao; Scott Linderman; Mark Schnitzer,,,dbm2025.txt
+1,2025,paper,ENIGMA: A Unified Lightweight EEG-to-Image Model for Multi-Subject Visual Decoding,Reese Kneeland; Wangshu Jiang; Ugo Bruzadin Nunes; Si Kai Lee; Paul Scotti; Arnaud Delorme; Jonathan Xu,,,dbm2025.txt
+1,2025,paper,Zero-shot neural predictivity in human prefrontal cortex with a massively multi-task multimodal transformer,Lucas Gomez; Aziz Ktari; Mark Bai; Pouya Bashivan,,,dbm2025.txt
+1,2025,paper,Inferring response times of perceptual decisions with Poisson variational autoencoders,Hayden Johnson; Anastasia Nastya Krouglova; Hadi Vafaii; Jacob Yates; Pedro Goncalves,,,dbm2025.txt
+1,2025,paper,Manifolds And Modules: How Function Develops In a Neural Foundation Model,Johannes Bertram; Luciano Dyballa; Andy Keller; Savik Kinger; Steven W Zucker,,,dbm2025.txt
+1,2025,paper,NiceWebRL: a Python library for human subject experiments with reinforcement learning environments,Wilka Carvalho; Vikram Goddla; Ishaan Sinha; Hoon Shin; Kunal Jha,,,dbm2025.txt
+1,2025,paper,Learning using switching synaptic plasticity rules,Denis Turcu; Jonathan Cornford; Sven Dorkenwald; Stefan Mihalas,,,dbm2025.txt
+1,2025,paper,Whole-Brain Connectomic Graph Neural Networks Enable Whole-Body Locomotion Control in Drosophila,Zehao Jin; Yanan Sui,,,dbm2025.txt
+1,2025,paper,PacMouse: Mice solve hidden abstract graph traversal problems in freely-moving virtual reality,Matthew Rosenberg; Zac Levy; David Tank,,,dbm2025.txt
+1,2025,paper,Benchmarking Probabilistic Time Series Forecasting Models on Neural Activity,Ziyu Lu; Anna Li; Ladd; Pascha Matveev; Aditya Deole; Eric Todd SheaBrown; Nathan Kutz; Nicholas A Steinmetz,,,dbm2025.txt
+1,2025,paper,Predicting Neural Activity from Connectome Embedding Spaces,Zihan Zhang; Huanqiu Zhang; Stefan Mihalas,,,dbm2025.txt
+1,2025,paper,Mamba-GINR: A Scalable Framework for Spatiotemporal Representation of fMRI,Thilina Balasooriya; Jubin Choi; Kevin Valencia; Xihaier Luo; Shinjae Yoo; David Park,,,dbm2025.txt
+1,2025,paper,Model manifold analysis suggests the human visual brain is less like an optimal classifier and more like a feature bank,Colin Conwell; Mick Bonner,,,dbm2025.txt
+1,2025,paper,A Differentiable Simulator for Human Vocal Learning,Eric Chen; Vincent Sitzmann,,,dbm2025.txt
+1,2025,paper,SpellerSSL: Self-Supervised Learning with P300 Aggregation for Speller BCIs,Jiazhen Hong; Geoffrey Mackellar; Soheila Ghane,,,dbm2025.txt
+1,2025,paper,Comparing Human & Machine Communication Patterns through a Tangram Game,Haoran Zhao; Colin Conwell,,,dbm2025.txt
+1,2025,paper,Cross-Temporal Attention Fusion (CTAF) for Multimodal Physiological Signals in Self-Supervised Learning,Arian Khorasani; Theophile Demazure,,,dbm2025.txt
+1,2025,paper,An Information-Theoretical Approach To Optimizing Task Design For Differentiating Probabilistic Neural Codes,Po-Chen Kuo; Edgar Walker,,,dbm2025.txt
+1,2025,paper,DeepCor: Denoising fMRI data using Contrastive Variational Autoencoders,Aidas Aglinskas; Yu Zhu; Stefano Anzellotti,,,dbm2025.txt
+1,2025,paper,Reading Observed At Mindless Moments (ROAMM): A Simultaneous EEG and Eye-Tracking Dataset of Natural Reading with Attention Annotations,Haorui Sun; Ardyn Olszko; Yida Chen; Hazen Kellner; Niharika Singh; Lincoln Lewisequerre; David Jangraw,,,dbm2025.txt
+1,2025,paper,An Overview of the Neuropixels Visual Behavior Dataset From the Allen Institute,Corbett Bennett; Su-Yee Lee; Joshua H Siegle; Marina Garrett; Saskia de Vries; Shawn Olsen,,,dbm2025.txt
+1,2025,paper,Neural Keyword Spotting on LibriBrain,Gereon Elvers; Gilad Landau; Oiwi Parker Jones,,,dbm2025.txt
+1,2025,paper,NLDisco: A Pipeline for Interpretable Neural Latent Discovery,Anaya Pouget; Jai Bhagat; Sara Molas-Medina,,,dbm2025.txt
+1,2025,paper,CONFORM: A Project to Create Crowd-Sourced Open Neuroscience fMRI Foundation Models,Michael Tarr; Jacob Prince; Benjamin Lahner; Mayukh Deb; Aude Oliva; N Apurva Ratan Murty; John A. Pyles; Maggie Henderson; Leila Wehbe; Andrew Luo,,,dbm2025.txt
+1,2025,session,Talks and panels,,,,dbm2025.txt
+1,2025,talk,Dan Yamins @ DBM 2025: Better Visual World Models for Efficient Data Consumption,Daniel Yamins,Talks and panels,,dbm2025.txt
+1,2025,talk,​@ DBM 2025: Is the brain mechanistically interpretable?,Cengiz Pehlevan,Talks and panels,,dbm2025.txt
+1,2025,talk,​@ DBM 2025: Computational architecture of speech comprehension,Laura Gwilliams,Talks and panels,,dbm2025.txt
+1,2025,talk,DBM 2025: An Information-Theoretical Approach To Optimizing Task Design For Differentiating Probabilistic Neural Codes,Po-Chen Kuo,Talks and panels,,dbm2025.txt
+1,2025,talk,DBM 2025: Inferring cognitive strategies from groups of animals in natural environments,Emily Mackevicius,Talks and panels,,dbm2025.txt
+1,2025,talk,DBM 2025: An Overview of the Neuropixels Visual Behavior Dataset From the Allen Institute,Su-Yee Lee,Talks and panels,,dbm2025.txt
+1,2025,talk,​@ DBM 2025: Inferring decision circuit mechanisms from brainwide activity and inferring memory dynamics from connectomes,Ila Fiete,Talks and panels,,dbm2025.txt
+1,2025,talk,Rajesh Rao @ DBM 2025: Predictive Coding and the Primacy of Actions in Natural and Artificial Intelligence,Rajesh PN Rao,Talks and panels,,dbm2025.txt
+1,2025,talk,DBM 2025: Data-driven Modeling of Multi-Region Communication Dynamics using Gated Neural ODEs,Ladd,Talks and panels,,dbm2025.txt
+1,2025,talk,"DBM 2025: Elementary, My Dear Watson: Non-Invasive Neural Keyword Spotting in the LibriBrain Dataset",Gereon Elvers,Talks and panels,,dbm2025.txt
+1,2025,talk,​@ DBM 2025: The BabyView Dataset: Learning from and about young children's everyday experiences,Bria Long,Talks and panels,,dbm2025.txt
+1,2025,talk,Data-driven Modeling of Multi-Region Communication Dynamics using Gated Neural ODEs,Ladd,Talks and panels,,dbm2025.txt
+1,2025,talk,"Accelerated Methods in {Multi-Modal, Multi-Metric, Many-Model} CogNeuroAI",Colin Conwell,Talks and panels,,dbm2025.txt
+1,2025,session,Organizers,,,,dbm2025.txt
+1,2025,talk,Organizing committee,Catherine Ji (organizer); Vivek Myers (organizer); Archer Wang (organizer); Benjamin Eysenbach (organizer); Jenelle Feather (organizer); Erin Grant (organizer),Organizers,,dbm2025.txt

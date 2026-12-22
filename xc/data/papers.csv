@@ -1,0 +1,16 @@
+edition,year,kind,title,people,session,track,programme
+1,2013,session,Organizers,,,,xc2013.txt
+1,2013,talk,Organizing committee,Manik Varma (organizer); John Langford (organizer),Organizers,,xc2013.txt
+2,2015,session,Organizers,,,,xc2015.txt
+2,2015,talk,Organizing committee,Manik Varma (organizer); Moustapha M Cisse (organizer),Organizers,,xc2015.txt
+3,2016,paper,Distributed Optimization of Multi-Class SVMs,Maximilian Alber; Julian Zimmert; Ürün Dogan; Marius Kloft,,,xc2016.txt
+3,2016,paper,DiSMEC - Distributed Sparse Machines for Extreme Multi-label Classification,Rohit Babbar; Bernhard Schölkopf,,,xc2016.txt
+3,2016,paper,Log-time and Log-space Extreme Classification,Kalina Jasinska; Nikos Karampatziakis,,,xc2016.txt
+3,2016,paper,Regret Bounds for Non-decomposable Metrics with Missing Labels,Prateek Jain; Nagarajan Natarajan,,,xc2016.txt
+3,2016,paper,Efficient softmax approximation for GPUs,Edouard Grave; Armand Joulin; Moustapha Cisse; David Grangier; Hervé Jégou,,,xc2016.txt
+3,2016,paper,Pointer Sentinel Mixture Models,Stephen Merity; Caiming Xiong; James Bradbury; Richard Socher,,,xc2016.txt
+3,2016,paper,A Simple but Tough-to-Beat Baseline for Sentence Embeddings,Sanjeev Arora; Yingyu Liang; Tengyu Ma,,,xc2016.txt
+3,2016,session,Organizers,,,,xc2016.txt
+3,2016,talk,Organizing committee,Moustapha Cisse (organizer); Manik Varma (organizer); Samy Bengio (organizer),Organizers,,xc2016.txt
+4,2017,session,Organizers,,,,xc2017.txt
+4,2017,talk,Organizing committee,Manik Varma (organizer); Marius Kloft (organizer); Krzysztof Dembczynski (organizer),Organizers,,xc2017.txt

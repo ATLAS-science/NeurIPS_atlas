@@ -1,0 +1,47 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,Personalized Neural Architecture Search for Federated Learning,Minh Hoang; Carl Kingsford,,,nffl2021.txt
+1,2021,paper,A Unified Framework to Understand Decentralized and Federated Optimization Algorithms: A Multi-Rate Feedback Control Perspective,xinwei zhang; Mingyi Hong; Nicola Elia,,,nffl2021.txt
+1,2021,paper,Architecture Personalization in Resource-constrained Federated Learning,Mi Luo; Fei Chen; Zhenguo Li; Jiashi Feng,,,nffl2021.txt
+1,2021,paper,Sharp Bounds for FedAvg (Local SGD),Margalit Glasgow; Honglin Yuan; Tengyu Ma,,,nffl2021.txt
+1,2021,paper,Efficient and Private Federated Learning with Partially Trainable Networks,Hakim Sidahmed; Zheng Xu; Yuan Cao,,,nffl2021.txt
+1,2021,paper,FLoRA: Single-shot Hyper-parameter Optimization for Federated Learning,Yi Zhou; Parikshit Ram; Theodoros Salonidis; Nathalie Baracaldo; Horst Samulowitz; Heiko Ludwig,,,nffl2021.txt
+1,2021,paper,Advanced Free-rider Attacks in Federated Learning,Zhenqian Zhu; Jiangang Shu; Xiaohua Jia,,,nffl2021.txt
+1,2021,paper,CosSGD: Communication-Efficient Federated Learning with a Simple Cosine-Based Quantization,Yang He; Hui-Po Wang; Maximilian Zenk; Mario Fritz,,,nffl2021.txt
+1,2021,paper,"Iterated Vector Fields and Conservatism, with Applications to Federated Learning",Zachary Charles; John Rush,,,nffl2021.txt
+1,2021,paper,Scalable Average Consensus with Compressed Communications,M. Taha Toghani; Cesar Uribe,,,nffl2021.txt
+1,2021,paper,FedJAX: Federated learning simulation with JAX,Jae Hun Ro; Ananda Theertha Suresh; Ke Wu,,,nffl2021.txt
+1,2021,paper,Decentralized Personalized Federated Min-Max Problems,Ekaterina Borodich; Aleksandr Beznosikov; Abdurakhmon Sadiev; Vadim Sushko; Alexander Gasnikov,,,nffl2021.txt
+1,2021,paper,Minimal Model Structure Analysis for Input Reconstruction in Federated Learning,Jia Qian; Hiba Nassar; Lars Kai Hansen,,,nffl2021.txt
+1,2021,paper,Certified Federated Adversarial Training,Giulio Zizzo; Ambrish Rawat,,,nffl2021.txt
+1,2021,paper,Private Federated Learning Without a Trusted Server: Optimal Algorithms for Convex Losses,Andrew Lowy; Meisam Razaviyayn,,,nffl2021.txt
+1,2021,paper,Certified Robustness for Free in Differentially Private Federated Learning,Chulin Xie; Yunhui Long; Pin-Yu Chen; Krishnaram Kenthapadi; Bo Li,,,nffl2021.txt
+1,2021,paper,FedBABU: Towards Enhanced Representation for Federated Image Classification,Jaehoon Oh; SangMook Kim; Se-Young Yun,,,nffl2021.txt
+1,2021,paper,FedMix: A Simple and Communication-Efficient Alternative to Local Methods in Federated Learning,Elnur Gasanov; Ahmed Khaled Ragab Bayoumi; Samuel Horváth; Peter Richtarik,,,nffl2021.txt
+1,2021,paper,Bayesian SignSGD Optimizer for Federated Learning,Paulo Ferreira; Pablo Silva; Vinicius Gottin,,,nffl2021.txt
+1,2021,paper,Learning Federated Representations and Recommendations with Limited Negatives,Lin Ning; Sushant Prakash,,,nffl2021.txt
+1,2021,paper,Secure Aggregation for Buffered Asynchronous Federated Learning,Jinhyun So; Ramy Ali; Basak Guler; Salman Avestimehr,,,nffl2021.txt
+1,2021,paper,What Do We Mean by Generalization in Federated Learning?,Honglin Yuan; Warren Morningstar; Lin Ning,,,nffl2021.txt
+1,2021,paper,Robust and Personalized Federated Learning with Spurious Features: an Adversarial Approach,Xiaoyang Wang; Han Zhao; Klara Nahrstedt; Sanmi Koyejo,,,nffl2021.txt
+1,2021,paper,Detecting Poisoning Nodes in Federated Learning by Ranking Gradients,Wanchuang Zhu; Benjamin Zhao; Simon Luo; Ke Deng,,,nffl2021.txt
+1,2021,paper,Federating for Learning Group Fair Models,Afroditi Papadaki; Natalia Martinez; Martin Bertran; Guillermo Sapiro; Miguel Rodrigues,,,nffl2021.txt
+1,2021,paper,Cronus: Robust and Heterogeneous Collaborative Learning with Black-Box Knowledge Transfer,CHANG hongyan; Virat Shejwalkar; Reza Shokri; Amir Houmansadr,,,nffl2021.txt
+1,2021,paper,FeO2: Federated Learning with Opt-Out Differential Privacy,Nasser Aldaghri; Hessam Mahdavifar; Ahmad Beirami,,,nffl2021.txt
+1,2021,paper,RVFR: Robust Vertical Federated Learning via Feature Subspace Recovery,Jing Liu; Chulin Xie; Krishnaram Kenthapadi; Sanmi Koyejo; Bo Li,,,nffl2021.txt
+1,2021,paper,FairFed: Enabling Group Fairness in Federated Learning,Yahya Ezzeldin; Shen Yan; Chaoyang He; Emilio Ferrara; Salman Avestimehr,,,nffl2021.txt
+1,2021,paper,Secure Byzantine-Robust Distributed Learning via Clustering,Raj Kiriti Velicheti; Sanmi Koyejo,,,nffl2021.txt
+1,2021,paper,WAFFLE: Weighted Averaging for Personalized Federated Learning,Martin Beaussart; Mary-Anne Hartley; Martin Jaggi,,,nffl2021.txt
+1,2021,paper,Contribution Evaluation in Federated Learning: Examining Current Approaches,Jonathan Passerat-Palmbach; Vasilis Siomos,,,nffl2021.txt
+1,2021,paper,Bayesian Framework for Gradient Leakage,Mislav Balunovic; Dimitar Dimitrov; Martin Vechev,,,nffl2021.txt
+1,2021,paper,FedRAD: Federated Robust Adaptive Distillation,Stefán Sturluson; Luis Muñoz-González; Matei George Nicolae Grama; Jonathan Passerat-Palmbach; Daniel Rueckert; Amir Alansary,,,nffl2021.txt
+1,2021,paper,FedGMA: Federated Learning with Gradient Masked Averaging,Irene Tenison; Sai Aravind Sreeramadas; Vaikkunth Mugunthan; Irina Rish,,,nffl2021.txt
+1,2021,paper,"Federated Reconnaissance: Efficient, Distributed, Class-Incremental Learning",Sean Hendryx; Dharma R KC; Bradley Walls; Clayton Morrison,,,nffl2021.txt
+1,2021,session,Talks and panels,,,,nffl2021.txt
+1,2021,invited,Building a New Economy: Federated Learning and Beyond (Alex Pentland),Alex `Sandy' Pentland,Talks and panels,,nffl2021.txt
+1,2021,invited,Permutation Compressors for Provably Faster Distributed Nonconvex Optimization,Peter Richtarik,Talks and panels,,nffl2021.txt
+1,2021,invited,Bringing Differential Private SGD to Practice: On the Independence of Gaussian Noise and the Number of Training Rounds,Marten van Dijk,Talks and panels,,nffl2021.txt
+1,2021,invited,Fair or Robust: Addressing Competing Constraints in Federated Learning,Virginia Smith,Talks and panels,,nffl2021.txt
+1,2021,invited,Towards Building a Responsible Data Economy,Dawn Song,Talks and panels,,nffl2021.txt
+1,2021,invited,Personalization in Federated Learning: Adaptation and Clustering (Asu Ozdaglar),Asuman Ozdaglar,Talks and panels,,nffl2021.txt
+1,2021,talk,FedHist: A Federated-First Dataset for Learning in Healthcare,Usmann Khan,Talks and panels,,nffl2021.txt
+1,2021,session,Organizers,,,,nffl2021.txt
+1,2021,talk,Organizing committee,Nghia Hoang (organizer); Lam Nguyen (organizer); Pin-Yu Chen (organizer); Tsui-Wei Weng (organizer); Sara Magliacane (organizer); Bryan Kian Hsiang Low (organizer); Anoop Deoras (organizer),Organizers,,nffl2021.txt

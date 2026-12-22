@@ -1,0 +1,22 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,Eureka: Intelligent Feature Engineering for Enterprise AI Cloud Resource Demand Prediction,Hangxuan Li; Renjun Jia; Xuezhang Wu; zeqi zheng; Yunjie Qian; Lily (Xianling) Zhang,,,vlmreal2025.txt
+1,2025,paper,AMVICC: A Novel Benchmark for Cross-Modal Failure Mode Profiling for VLMs and IGMs,Aahana Basappa; Pranay Goel; Anusri Karra; Anish Karra; Asa Gilmore; Kevin Zhu,,,vlmreal2025.txt
+1,2025,paper,Do Vision–Language Models Understand Visual Persuasiveness?,Gyuwon Park,,,vlmreal2025.txt
+1,2025,paper,Advancing Autonomous VLM Agents via Variational Subgoal-Conditioned Reinforcement Learning,Qingyuan Wu; Jianheng Liu; Jianye Hao; Jun Wang; Kun Shao,,,vlmreal2025.txt
+1,2025,paper,"Don’t Lag, RAG: Training-Free Adversarial Detection Using RAG",Roie Kazoom; Raz Lapid; Moshe Sipper; Ofer Hadar,,,vlmreal2025.txt
+1,2025,paper,MetaTPT: Meta Test-time Prompt Tuning for Vision-Language Models,Yuqing Lei; Yingjun Du; Yawen Huang; Xiantong Zhen; Ling Shao,,,vlmreal2025.txt
+1,2025,paper,Efficient Vision-Language Reasoning via Adaptive Token Pruning,Xue li; Xiaonan Song,,,vlmreal2025.txt
+1,2025,paper,Scene Understanding via Scene Representation Generation with Vision-Language Models,Yuan Chen; Peng Shi,,,vlmreal2025.txt
+1,2025,paper,Efficient Inference Scaling for Safety Assurance,Ruizhong Qiu; Gaotang Li; Ting-Wei Li; Tianxin Wei; Jingrui He; Hanghang Tong,,,vlmreal2025.txt
+1,2025,paper,Seg-R1: Segmentation Can Be Surprisingly Simple with Reinforcement Learning,Zuyao You; Zuxuan Wu,,,vlmreal2025.txt
+1,2025,paper,A Comprehensive Survey of Multimodal LLMs for Scientific Discovery,Liang Yan; Xu Jiang; Jian Ma; Yuhang Liu; Tian Bian; Qichao Wang; Abhishek Basu; Yu Rong; Tingyang Xu; Pengcheng Wu; Le Song; Imran Razzak; Junchi Yan; zengfeng Huang; Yutong Xie,,,vlmreal2025.txt
+1,2025,paper,UpstreamQA: A Modular Framework for Explicit Reasoning on Video Question Answering Tasks,Jason Nguyen; Alexander Chang; Ameet Rao; Ishaan Kumar; Erin Tan,,,vlmreal2025.txt
+1,2025,paper,MedVCTP: Improving Accuracy and Explainability in Medical Visual Reasoning,Aman Syed; Siwon Ryu; Nayan Saxena; Kevin Zhu,,,vlmreal2025.txt
+1,2025,paper,From Scenes to Semantics: PersianCLEVR for Bilingual 3D Visual Reasoning,Kianoosh Vadaei; Melika Shirian; Arshia Hemmat; Mohammad Heydari; Ali Mamanpoosh; Afsaneh Fatemi,,,vlmreal2025.txt
+1,2025,paper,VisAidMath: Benchmarking Visual-Aided Mathematical Reasoning,Jingkun Ma; Runzhe Zhan; Yang Li; Di Sun; Hou Pong (Ken) Chan; Lidia Chao; Derek Wong,,,vlmreal2025.txt
+1,2025,paper,Closed-Task Validation: A More Robust and Efficient Proxy for Guiding VLM Training,Enci Zhang; Zongqiang ZHANG; Jiahao Xie; Ruiqi Lu; Boyan Zhou; Cheng Yang,,,vlmreal2025.txt
+1,2025,session,Talks and panels,,,,vlmreal2025.txt
+1,2025,talk,From Vision to Action: Enabling Real-World Agentic VLMs,Atchuta Ram Aravilli,Talks and panels,,vlmreal2025.txt
+1,2025,panel,Panel Discussion: Causal and Temporal Reasoning for Video Understanding,Krzysztof Czarnecki,Talks and panels,,vlmreal2025.txt
+1,2025,session,Organizers,,,,vlmreal2025.txt
+1,2025,talk,Organizing committee,Mozhgan Nasr Azadani (organizer); Yimu Wang (organizer); Krzysztof Czarnecki (organizer); Negar Arabzadeh (organizer); Richard H Bai (organizer); Lukas Schmid (organizer),Organizers,,vlmreal2025.txt

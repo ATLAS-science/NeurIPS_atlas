@@ -1,0 +1,743 @@
+{
+ "year": 2021,
+ "source": "https://neurips.cc/virtual/2021/calendar",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Invited Talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "How Duolingo Uses AI to Assess, Engage and Teach Better",
+     "authors": [
+      "Luis von Ahn {Luis von Ahn Dblphixdjb}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "The Banality of Scale: A Theory on the Limits of Modeling Bias and Fairness Frameworks for Social Justice (and other lessons from the Pandemic)",
+     "authors": [
+      "Mary L. Gray {Mary L Gray Dblphixiidd}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Do We Know How to Estimate the Mean?",
+     "authors": [
+      "Gabor Lugosi {Gábor Lugosi Dblphaxdhbf}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Benign Overfitting",
+     "authors": [
+      "Peter Bartlett {Peter Bartlett Dblpeehxjeah}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Optimal Transport: Past, Present, and Future",
+     "authors": [
+      "Alessio Figalli {Alessio Figalli Dblpfjxjdhf}"
+     ]
+    },
+    {
+     "kind": "panel",
+     "title": "A Conversation on Human and Machine Intelligence",
+     "authors": [
+      "Daniel Kahneman {Daniel Kahneman Dblpdfjxfifa}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Gender, Allyship & Public Interest Technology",
+     "authors": [
+      "Meredith Broussard"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "The Collective Intelligence of Army Ants, and the Robots They Inspire",
+     "authors": [
+      "Radhika Nagpal {Radhika Nagpal Dblpiexfgdh}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Online Learning for Latent Dirichlet Allocation",
+     "authors": [
+      "Matthew Hoffman {Matthew Hoffman Dblpjcxhje}",
+      "Francis Bach {Francis R. Bach Dblpbxfrancisrbach}",
+      "David Blei {David M. Blei Dblpigxbjba}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Panels",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "The Consequences of Massive Scaling in Machine Learning",
+     "authors": [
+      "Noah Goodman {Noah Goodman Dblpebaxfjbi}",
+      "Melanie Mitchell {Melanie Mitchell Dblpgjxbafd}",
+      "Joelle Pineau {Joelle Pineau Dblppxjoellepineau}",
+      "Oriol Vinyals {Oriol Vinyals Dblpafxhcg}",
+      "Jared Kaplan {Jared Kaplan Dblpefxeeii}"
+     ]
+    },
+    {
+     "kind": "panel",
+     "title": "The Role of Benchmarks in the Scientific Progress of Machine Learning",
+     "authors": [
+      "Lora Aroyo {Lora Aroyo Dblpecxgbaa}",
+      "Samuel Bowman {Samuel R. Bowman Dblpbbgxafac}",
+      "Isabelle Guyon {Isabelle Guyon Dblpdbxgbhg}",
+      "Joaquin Vanschoren {Joaquin Vanschoren Dblpifxfaef}"
+     ]
+    },
+    {
+     "kind": "panel",
+     "title": "How Copyright Shapes Your Datasets and What To Do About It",
+     "authors": [
+      "Amanda Levendowski"
+     ]
+    },
+    {
+     "kind": "panel",
+     "title": "How Should a Machine Learning Researcher Think About AI Ethics?",
+     "authors": [
+      "Amanda Askell {Amanda Askell Dblpceexjiii}",
+      "Abeba Birhane {Abeba Birhane Dblpbjbxeaaj}",
+      "Jesse Dodge {Jesse Dodge Dblpejxbbecf}",
+      "Casey Fiesler {Casey Fiesler Dblpdhxjhjj}",
+      "Pascale N Fung {Pascale Fung Dblpcjxebih}",
+      "Hanna Wallach {Hanna M. Wallach Dblpiexdjje}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Oral Session 1: Deep Learning",
+   "chairs": [
+    "Antoine Bordes {Antoine Bordes Dblpejxefhc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "MAUVE: Measuring the Gap Between Neural Text and Human Text using Divergence Frontiers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning to Draw: Emergent Communication through Sketching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Latent Equilibrium: A unified learning theory for arbitrarily fast computation with arbitrarily slow neurons",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral Session 1: Theory",
+   "chairs": [
+    "Nicolò Cesa-Bianchi {Nicolò Cesa-Bianchi Dblpcxnicolocesabianchi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Separation Results between Fixed-Kernel and Feature-Learning Probability Metrics",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Near-Optimal No-Regret Learning in General Games",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Lower Bounds on Metropolized Sampling Methods for Well-Conditioned Distributions",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral Session 1: Generative Modeling",
+   "chairs": [
+    "Tim Salimans {Tim Salimans Dblpbbgxchjb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "E(n) Equivariant Normalizing Flows",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Online Variational Filtering and Parameter Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Alias-Free Generative Adversarial Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral Session 1: Deep Learning Theory and Causality",
+   "chairs": [
+    "Nadav Cohen"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Framing RNN as a kernel method: A neural ODE approach",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Universal Law of Robustness via Isoperimetry",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Causal Identification with Matrix Equations",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral Session 2: Reinforcement Learning",
+   "chairs": [
+    "Michal Valko {Michal Valko Dblpadxfeff}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An Exponential Lower Bound for Linearly Realizable MDP with Constant Suboptimality Gap",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the Expressivity of Markov Reward",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The best of both worlds: stochastic and adversarial episodic MDPs with unknown transition",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral Session 2: Deep Learning",
+   "chairs": [
+    "Jun Zhu"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Attention over Learned Object Embeddings Enables Complex Visual Reasoning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Frequency Domain Approximation for Binary Neural Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Debiased Representation via Disentangled Feature Augmentation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral Session 2: Theory",
+   "chairs": [
+    "Amit Daniely {Amit Daniely Dblpbjxhiaf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Data driven semi-supervised learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Stability and Deviation Optimal Risk Bounds with Convergence Rate $O(1/n)$",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Complexity of Bayesian Network Learning: Revisiting the Superstructure",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral Session 2: Optimization",
+   "chairs": [
+    "Masashi Sugiyama {Masashi Sugiyama Dblpdfxbcci}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "EF21: A New, Simpler, Theoretically Better, and Practically Faster Error Feedback",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Differentiable Quality Diversity",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hessian Eigenspectra of More Realistic Nonlinear Models",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral Session 3: Optimization",
+   "chairs": [
+    "Ioannis Mitliagkas {Ioannis Mitliagkas Dblpidxihfh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Continuized Accelerations of Deterministic and Stochastic Gradient Descents, and of Gossip Algorithms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Oracle Complexity in Nonsmooth Nonconvex Optimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Faster Matchings via Learned Duals",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral Session 3: Vision Applications",
+   "chairs": [
+    "Phillip Isola {Phillip Isola Dblpdgxjjii}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Partial success in closing the gap between human and machine vision",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Keeping Your Eye on the Ball: Trajectory Attention in Video Transformers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Volume Rendering of Neural Implicit Surfaces",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral Session 3: Deep Learning",
+   "chairs": [
+    "Karthik Narasimhan {Karthik Narasimhan Dblpbehxadcc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Unsupervised Speech Recognition",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deep Reinforcement Learning at the Edge of the Statistical Precipice",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Provable Guarantees for Self-Supervised Deep Learning with Spectral Contrastive Loss",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral Session 3: Theory",
+   "chairs": [
+    "Satyen Kale {Satyen Kale Dblpfcxehgi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Efficient First-Order Contextual Bandits: Prediction, Allocation, and Triangular Discrimination",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bellman-consistent Pessimism for Offline Reinforcement Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Compositional Atlas of Tractable Circuit Operations for Probabilistic Inference",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral Session 4: Theory",
+   "chairs": [
+    "Robert Williamson {Robert C. Williamson Dblpcjxfbjj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Risk Monotonicity in Statistical Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Uniform Convergence of Interpolators: Gaussian Width, Norm Bounds and Benign Overfitting",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The decomposition of the higher-order homology embedding constructed from the $k$-Laplacian",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral Session 4: Vision Applications and Optimization",
+   "chairs": [
+    "Julien Mairal {Julien Mairal Dblpejxgfff}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Passive attention in artificial neural networks predicts human visual selectivity",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Shape As Points: A Differentiable Poisson Solver",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimal Rates for Random Order Online Optimization",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral Session 5: Generative Modeling",
+   "chairs": [
+    "Jascha Sohl-Dickstein {Jascha Sohl-Dickstein Dblpfbxhbbh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Moser Flow: Divergence-based Generative Modeling on Manifolds",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Drop, Swap, and Generate: A Self-Supervised Approach for Generating Neural Activity",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Treatment Effects in Panels with General Intervention Patterns",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral Session 5: Fairness and Privacy",
+   "chairs": [
+    "Brendan McMahan {H. Brendan McMahan Dblpgexiji}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Evaluating Gradient Inversion Attacks and Defenses in Federated Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Retiring Adult: New Datasets for Fair Machine Learning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral Session 5: Optimization and Vision Applications",
+   "chairs": [
+    "Alekh Agarwal {Alekh Agarwal Dblpcexedid}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "MERLOT: Multimodal Neural Script Knowledge Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "High-probability Bounds for Non-Convex Stochastic Optimization with Heavy Tails",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adaptive Conformal Inference Under Distribution Shift",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral Session 5: Reinforcement Learning and Planning",
+   "chairs": [
+    "Chelsea Finn {Chelsea Finn Dblpbdbxbhid}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Interesting Object, Curious Agent: Learning Task-Agnostic Exploration",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Replacing Rewards with Examples: Example-Based Policy Search via Recursive Classification",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sequential Causal Imitation Learning with Unobserved Confounders",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral Session 5: Vision Applications",
+   "chairs": [
+    "Laurens van der Maaten {Laurens van der Maaten Dblpfdxcgfa}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "DROID-SLAM: Deep Visual SLAM for Monocular, Stereo, and RGB-D Cameras",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning with Noisy Correspondence for Cross-modal Matching",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: Pay Attention to What You Need: Do Structural Priors Still Matter in the Age of Billion Parameter Models?",
+     "authors": [
+      "Irina Higgins {Irina Higgins Dblpbffxhegb}",
+      "Antonia Creswell {Antonia Creswell Dblpbidxgghf}",
+      "Sébastien Racanière {Sébastien Racanière Dblpacxjjjg}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Real-Time Optimization for Fast and Complex Control Systems",
+     "authors": [
+      "Toshiyuki Ohtsuka {Toshiyuki Ohtsuka Dblpebxbbfa}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: A Journey Through the Opportunity of Low Resourced Natural Language Processing — An African Lens",
+     "authors": [
+      "Vukosi Marivate {Vukosi Marivate Dblphdxbdad}",
+      "David Adelani {David Ifeoluwa Adelani Dblpcdaxgjhd}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Machine Learning With Quantum Computers",
+     "authors": [
+      "Maria Schuld {Maria Schuld Dblpbfdxiabj}",
+      "Juan Carrasquilla {Juan Carrasquilla Dblpchcxfdce}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: ML for Physics and Physics for ML",
+     "authors": [
+      "Shirley Ho {Shirley Ho Dblpbgcxccbi}",
+      "Miles Cranmer {Miles Cranmer Dblpedjxiahd}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: The Art of Gaussian Processes: Classical and Contemporary",
+     "authors": [
+      "César Lincoln Mattos {César Lincoln C. Mattos Dblpbfaxciai}",
+      "Felipe Tobar {Felipe A. Tobar Dblpbdgxfdch}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Machine Learning and Statistics for Climate Science",
+     "authors": [
+      "Karen A McKinnon",
+      "Andrew N Poppick"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Beyond Fairness in Machine Learning",
+     "authors": [
+      "Timnit Gebru {Timnit Gebru Dblpbffxdbbj}",
+      "Emily Denton {Emily L. Denton Dblpbbhxecce}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Message Passing In Machine Learning",
+     "authors": [
+      "Wee Sun Lee {Wee Sun Lee Dblpigxbeji}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Self-Supervised Learning: Self-Prediction and Contrastive Learning",
+     "authors": [
+      "Lilian Weng {Lilian Weng Dblphaxbajei}",
+      "Jong Wook Kim {Jong Wook Kim Dblpejxdhcg}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Competitions",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Competition: Competition Track Day 1: Overviews + Breakout Sessions",
+     "authors": [
+      "Douwe Kiela {Douwe Kiela Dblpbdgxjbea} [organizer]",
+      "Marco Ciccone {Marco Ciccone Dblpbjbxjdhf} [organizer]",
+      "Barbara Caputo {Barbara Caputo Dblpaexhadi} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Competition: Competition Track Day 2: Overviews + Breakout Sessions",
+     "authors": [
+      "Douwe Kiela {Douwe Kiela Dblpbdgxjbea} [organizer]",
+      "Marco Ciccone {Marco Ciccone Dblpbjbxjdhf} [organizer]",
+      "Barbara Caputo {Barbara Caputo Dblpaexhadi} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Competition: Competition Track Day 3: Overviews + Breakout Sessions",
+     "authors": [
+      "Douwe Kiela {Douwe Kiela Dblpbdgxjbea} [organizer]",
+      "Marco Ciccone {Marco Ciccone Dblpbjbxjdhf} [organizer]",
+      "Barbara Caputo {Barbara Caputo Dblpaexhadi} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Competition: Competition Track Day 4: Overviews + Breakout Sessions",
+     "authors": [
+      "Douwe Kiela {Douwe Kiela Dblpbdgxjbea} [organizer]",
+      "Marco Ciccone {Marco Ciccone Dblpbjbxjdhf} [organizer]",
+      "Barbara Caputo {Barbara Caputo Dblpaexhadi} [organizer]"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpacxjjjg": "02/9996",
+  "Dblpadxfeff": "03/5455",
+  "Dblpaexhadi": "04/7038",
+  "Dblpafxhcg": "05/726",
+  "Dblpbbgxafac": "116/0502",
+  "Dblpbbgxchjb": "116/2791",
+  "Dblpbbhxecce": "117/4224",
+  "Dblpbdbxbhid": "131/1783",
+  "Dblpbdgxfdch": "136/5327",
+  "Dblpbdgxjbea": "136/9140",
+  "Dblpbehxadcc": "147/0322",
+  "Dblpbfaxciai": "150/2808",
+  "Dblpbfdxiabj": "153/8019",
+  "Dblpbffxdbbj": "155/3119",
+  "Dblpbffxhegb": "155/7461",
+  "Dblpbgcxccbi": "162/2218",
+  "Dblpbidxgghf": "183/6675",
+  "Dblpbjbxeaaj": "191/4009",
+  "Dblpbjbxjdhf": "191/9375",
+  "Dblpbjxhiaf": "19/7805",
+  "Dblpbxfrancisrbach": "b/FrancisRBach",
+  "Dblpcdaxgjhd": "230/6973",
+  "Dblpceexjiii": "244/9888",
+  "Dblpcexedid": "24/4383",
+  "Dblpchcxfdce": "272/5324",
+  "Dblpcjxebih": "29/4187",
+  "Dblpcjxfbjj": "29/5199",
+  "Dblpcxnicolocesabianchi": "c/NicoloCesaBianchi",
+  "Dblpdbxgbhg": "31/6176",
+  "Dblpdfjxfifa": "359/5850",
+  "Dblpdfxbcci": "35/1228",
+  "Dblpdgxjjii": "36/9988",
+  "Dblpdhxjhjj": "37/9799",
+  "Dblpebaxfjbi": "410/5918",
+  "Dblpebxbbfa": "41/1150",
+  "Dblpecxgbaa": "42/6100",
+  "Dblpedjxiahd": "439/8073",
+  "Dblpeehxjeah": "447/9407",
+  "Dblpefxeeii": "45/4488",
+  "Dblpejxbbecf": "49/11425",
+  "Dblpejxdhcg": "49/3726",
+  "Dblpejxefhc": "49/4572",
+  "Dblpejxgfff": "49/6555",
+  "Dblpfbxhbbh": "51/7117",
+  "Dblpfcxehgi": "52/4768",
+  "Dblpfdxcgfa": "53/2650",
+  "Dblpfjxjdhf": "59/9375",
+  "Dblpgexiji": "64/898",
+  "Dblpgjxbafd": "69/1053",
+  "Dblphaxbajei": "70/10948",
+  "Dblphaxdhbf": "70/3715",
+  "Dblphdxbdad": "73/1303",
+  "Dblphixdjb": "78/391",
+  "Dblphixiidd": "78/8833",
+  "Dblpidxihfh": "83/8757",
+  "Dblpiexdjje": "84/3994",
+  "Dblpiexfgdh": "84/5637",
+  "Dblpifxfaef": "85/5045",
+  "Dblpigxbeji": "86/1498",
+  "Dblpigxbjba": "86/1910",
+  "Dblpjcxhje": "92/794",
+  "Dblppxjoellepineau": "p/JoellePineau"
+ }
+}

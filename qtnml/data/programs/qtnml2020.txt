@@ -1,0 +1,33 @@
+# QTNML 2020, held with NeurIPS 2020
+# source: https://neurips.cc/virtual/2020/workshop/16127 (read 2026-12-22)
+# GAP: the page of the workshop names no papers.
+@session Talks and panels |
+@invited Tensor Networks as a Data Structure in Probabilistic Modeling and for Learning Dynamical Laws from Data | Jens Eisert {Jens Eisert Dblpdjxhcff}
+@invited Expressiveness in Deep Learning via Tensor Networks and Quantum Entanglement | Nadav Cohen
+@invited Tensor Networks and Counting Problems on the Lattice | Frank Verstraete {Frank Verstraete Dblpbixddfc}
+@invited Quantum in ML and ML in Quantum | Ivan Oseledets {Ivan Oseledets Dblpfgxhbhf}
+@invited Presentation of TensorLy | Animashree Anandkumar {Anima Anandkumar Dblpcfxbfcj}; Jean Kossaifi {Jean Kossaifi Dblpbffxghgg}
+@invited A Century of the Tensor Network Formulation from the Ising Model | Tomotoshi Nishino
+@invited cuTensor: High-Performance CUDA Tensor Primitives | Paul Springer {Paul Springer Dblpbfjxcada}
+@invited TensorNetwork: A Python Package for Tensor Network Computations | Martin Ganahl {Martin Ganahl Dblpcebxhbbf}
+@invited Tensor Network Models for Structured Data | Guillaume Rabusseau {Guillaume Rabusseau Dblpbedxhdch}
+@invited Getting Started with Tensor Networks | Glen Evenbly {Glen Evenbly Dblpcebxhcdc}
+@invited Tensor Methods for Efficient and Interpretable Spatiotemporal Learning | Rose Yu {Rose Yu Dblpbgexhdbe}
+@invited Learning Quantum Channels with Tensor Networks | Giacomo Torlai {Giacomo Torlai Dblpbicxbjjd}
+@talk Multi-Graph Tensor Networks | Yao Lei Xu {Yao Lei Xu Dblpchexgjdb}
+@talk High Performance Single-Site Finite DMRG on GPUs by Hao Hong | Hong Hao {Hong Hao Dblphcxbgda}
+@talk Variational Quantum Circuit Model for Knowledge Graph Embeddings | Yunpu Ma {Yunpu Ma Dblpbjjxibed}
+@talk Hybrid quantum-classical classifier based on tensor network and variational quantum circuit by Samuel | Yen-Chi Chen {Yen-Chi Chen Dblpbcxici}
+@talk A Neural Matching Model based on Quantum Interference and Quantum Many-body System | Hui Gao
+@talk Tensor network approaches for data-driven identification of non-linear dynamical laws | Alex Goeßmann
+@talk Anomaly Detections with Tensor Networks | Jinhui Wang {Jinhui Wang Dblpbjxdgdg}
+@talk High-order Learning Model via Fractional Tensor Network Decomposition | Chao Li
+@talk Limitations of gradient-based Born Machine over tensornetworks on learning quantum nonlocality | Khadijeh Najafi {Khadijeh Najafi Dblpdbhxfhag}
+@talk Deep convolutional tensor network | Philip Blagoveschensky {Philip Blagoveschensky Dblpcgaxcgff}
+@talk Quantum Tensor Networks for Variational Reinforcement Learning | Yiming Fang {Yiming Fang Dblpbcxeabf}
+@talk Quantum Tensor Networks, Stochastic Processes, and Weighted Automata | Sandesh Adhikary {Sandesh Adhikary Dblpcdhxjjeb}
+@talk Modeling Natural Language via Quantum Many-body Wave Function and Tensor Network, | YITONG YAO {YITONG YAO Dblpdaaxgfhc}
+@panel Panel Discussion 1: Theoretical, Algorithmic and Physical | Jacob Biamonte; Ivan Oseledets {Ivan Oseledets Dblpfgxhbhf}; Jens Eisert {Jens Eisert Dblpdjxhcff}; Nadav Cohen; Guillaume Rabusseau {Guillaume Rabusseau Dblpbedxhdch}; Xiao-Yang Liu {Xiao-Yang Liu Dblpbcfxjiej}
+@panel Panel Discussion 2: Software and High Performance Implementation | Glen Evenbly {Glen Evenbly Dblpcebxhcdc}; Martin Ganahl {Martin Ganahl Dblpcebxhbbf}; Paul Springer {Paul Springer Dblpbfjxcada}; Xiao-Yang Liu {Xiao-Yang Liu Dblpbcfxjiej}
+@session Organizers |
+@talk Organizing committee | Xiao-Yang Liu {Xiao-Yang Liu Dblpbcfxjiej} [organizer]; Qibin Zhao {Qibin Zhao Dblpbdxbbjd} [organizer]; Jacob Biamonte [organizer]; Cesar F Caiafa {Cesar F Caiafa Dblpjhxcdeh} [organizer]; Paul Pu Liang {Paul Pu Liang Dblpcahxjhej} [organizer]; Nadav Cohen [organizer]; Stefan Leichenauer {Stefan Leichenauer Dblpcebxhbhb} [organizer]

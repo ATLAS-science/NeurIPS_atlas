@@ -1,0 +1,32 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,Dependent Types for Machine Learning in Dex - David Duvenaud - University of Toronto,David Duvenaud; AIPLANS,,,aiplans2021.txt
+1,2021,paper,Meta-Learning an Inference Algorithm for Probabilistic Programs,AIPLANS; Gwonsoo Che,,,aiplans2021.txt
+1,2021,paper,LazyPPL: laziness and types in non-parametric probabilistic programs,AIPLANS; Hugo Paquet,,,aiplans2021.txt
+1,2021,paper,Learning Rules with Stratified Negation in Differentiable ILP,AIPLANS; Giri Krishnan,,,aiplans2021.txt
+1,2021,paper,Learning Adaptive Control Flow in Transformers for Improved Systematic Generalization,Róbert Csordás; Kazuki Irie; Jürgen Schmidhuber,,,aiplans2021.txt
+1,2021,paper,Type Inference as Optimization - Eirene V. Pandi,AIPLANS; Eirini V. Pandi,,,aiplans2021.txt
+1,2021,paper,Type Inference as Optimization,Eirini V. Pandi; Earl Barr; Andrew Gordon; Charles Sutton,,,aiplans2021.txt
+1,2021,paper,Are Transformers All That Karel Needs?,Abhay Garg; Anand Sriraman; Shirish Karande,,,aiplans2021.txt
+1,2021,paper,Towards Neural Functional Program Evaluation,Torsten Scholak; Jonathan Pilault,,,aiplans2021.txt
+1,2021,paper,Safe Neurosymbolic Learning with Differentiable Symbolic Execution,Chenxi Yang; Swarat Chaudhuri,,,aiplans2021.txt
+1,2021,paper,AutoCoder: Leveraging Transformers for Automatic Code Synthesis,Mrinal Anand; Mayank Singh,,,aiplans2021.txt
+1,2021,paper,AutumnSynth: Synthesis of Reactive Programs with Structured Latent State,Ria Das; Zenna Tavares; Josh Tenenbaum; Armando Solar-Lezama,,,aiplans2021.txt
+1,2021,paper,Learning compositional programs with arguments and sampling,Giovanni De Toni; Andrea Passerini,,,aiplans2021.txt
+1,2021,paper,Adversarial Robustness of Program Synthesis Models,Mrinal Anand; Mayank Singh,,,aiplans2021.txt
+1,2021,paper,Learning C to x86 Translation: An Experiment in Neural Compilation,Jordi Armengol-Estapé; Michael O'Boyle,,,aiplans2021.txt
+1,2021,paper,Synthesizing Video Trajectory Queries,Stephen Mell; Favyen Bastani; Stephan Zdancewic; Osbert Bastani,,,aiplans2021.txt
+1,2021,paper,Augmenting Classic Algorithms with Neural Components for Strong Generalisation on Ambiguous and High-Dimensional Data,Imanol Schlag; Jürgen Schmidhuber,,,aiplans2021.txt
+1,2021,paper,Scallop: From Probabilistic Deductive Databases to Scalable Differentiable Reasoning,Jiani Huang; Ziyang Li; Binghong Chen; Karan Samel; Mayur Naik; Le Song; Xujie Si,,,aiplans2021.txt
+1,2021,paper,Proof Extraction for Logical Neural Networks,Thabang Lebese; Ndivhuwo Makondo; Cristina Cornelio; Naweed A Khan,,,aiplans2021.txt
+1,2021,paper,A Genetic Programming Approach To Zero-Shot Neural Architecture Ranking,Yash Akhauri; Juan Munoz; Ravishankar Iyer; Nilesh Jain,,,aiplans2021.txt
+1,2021,session,Talks and panels,,,,aiplans2021.txt
+1,2021,talk,Thinking like Transformers - Gail Weiss - Technion - Israel Institute of Technology,Gail Weiss,Talks and panels,,aiplans2021.txt
+1,2021,talk,When Gödel discovered Automatic Differentiation - Marie Kerjean - Centre national de la recherche scientifique,AIPLANS,Talks and panels,,aiplans2021.txt
+1,2021,talk,"Building machines that learn and think like people by learning to write programs: progress, open problems, and next steps - Josh Tenenbaum - Massachusetts Institute of Technology",Josh Tenenbaum,Talks and panels,,aiplans2021.txt
+1,2021,talk,Microsoft Research,Daniel Selsam,Talks and panels,,aiplans2021.txt
+1,2021,talk,Randomized Automatic Differentiation - Ryan Adams - Princeton University,Ryan Adams,Talks and panels,,aiplans2021.txt
+1,2021,talk,Differential Inference: A Criminally Underused Tool. - Alexander Rush - Cornell University,Alexander Rush,Talks and panels,,aiplans2021.txt
+1,2021,talk,Staged compilation of tensor expressions,Marco Zocca,Talks and panels,,aiplans2021.txt
+1,2021,talk,PAC Synthesis of Machine Learning Programs,Osbert Bastani,Talks and panels,,aiplans2021.txt
+1,2021,session,Organizers,,,,aiplans2021.txt
+1,2021,talk,Organizing committee,Breandan Considine (organizer); Disha Shrivastava (organizer); David Yu-Tung Hui (organizer); Chin-Wei Huang (organizer); Shawn Tan (organizer); Xujie Si (organizer); Prakash Panangaden (organizer); Guy Van den Broeck (organizer); Daniel Tarlow (organizer),Organizers,,aiplans2021.txt

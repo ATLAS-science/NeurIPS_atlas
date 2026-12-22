@@ -1,0 +1,30 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,Fine-Tuning without Distortion: Improving Robustness to Distribution Shifts,Percy Liang; Ananya Kumar,,,tl4nlp2022.txt
+1,2022,paper,Exploring Dimensions of Generalizability and Few-shot Transfer for Text-to-SQL Semantic Parsing,Rajaswa Patil; Manasi Patwardhan; Shirish Karande; Lovekesh Vig; Gautam Shroff,,,tl4nlp2022.txt
+1,2022,paper,SciRepEval: A Multi-Format Benchmark for Scientific Document Representations,Amanpreet Singh; Mike D'Arcy; Arman Cohan; Doug Downey; Sergey Feldman,,,tl4nlp2022.txt
+1,2022,paper,PINTO: Faithful Language Reasoning Using Prompt-Generated Rationales,Peifeng Wang; Aaron Chan; Filip Ilievski; Muhao Chen; Xiang Ren,,,tl4nlp2022.txt
+1,2022,paper,Languages You Know Influence Those You Learn: Impact of Language Characteristics on Multi-Lingual Text-to-Text Transfer,Benjamin Muller; Deepanshu Gupta; Jean-Philippe Fauconnier; Siddharth Patwardhan; David Vandyke; Sachin Agarwal,,,tl4nlp2022.txt
+1,2022,paper,Downstream Datasets Make Surprisingly Good Pretraining Corpora,Kundan Krishna; Saurabh Garg; Jeffrey Bigham; Zachary Lipton,,,tl4nlp2022.txt
+1,2022,paper,MetaXCR: Reinforcement-Based Meta-Transfer Learning for Cross-Lingual Commonsense Reasoning,Jie He; Yu Fu,,,tl4nlp2022.txt
+1,2022,paper,Language Modelling with Pixels,Phillip Rust; Jonas Lotz; Emanuele Bugliarello; Elizabeth Salesky; Miryam de Lhoneux; Desmond Elliott,,,tl4nlp2022.txt
+1,2022,paper,Learning Cross-Database Transfer of Text-queries for Adapting Text-to-SQL Parsers,Abhijeet Awasthi; Ashutosh Sathe; Sunita Sarawagi,,,tl4nlp2022.txt
+1,2022,paper,Poly-S: Analyzing and Improving Polytropon for Data-Efficient Multi-Task Learning,Lucas Page-Caccia; Edoardo Maria Ponti; Liyuan Liu; Matheus Pereira; Nicolas Le Roux; Alessandro Sordoni,,,tl4nlp2022.txt
+1,2022,paper,Evaluating the Robustness of Biomedical Concept Normalization,Sinchani Chakraborty; Harsh Raj; Srishti Gureja; Tanmay Jain; Atif Hassan; Sayantan Basu,,,tl4nlp2022.txt
+1,2022,paper,Hidden State Variability of Pretrained Language Models Can Guide Computation Reduction for Transfer Learning,Shuo Xie; Jiahao Qiu; Ankita Pasad; Li Du; Qing Qu; Hongyuan Mei,,,tl4nlp2022.txt
+1,2022,paper,DistillEmb: Distilling Word Embeddings via Contrastive Learning,Amanuel Mersha; Stephen Wu,,,tl4nlp2022.txt
+1,2022,paper,Can Large Language Models Truly Understand Prompts? A Case Study with Negated Prompts,Joel Jang; Seonghyeon Ye; Minjoon Seo,,,tl4nlp2022.txt
+1,2022,paper,Extractive Question Answering with Dynamic Query Representation for Free,Urchade Zaratiana; Niama El Khbir; Pierre Holat; Nadi Tomeh; Thierry Charnois,,,tl4nlp2022.txt
+1,2022,paper,Multi-Task Learning Framework for Extracting Emotion Cause Span and Entailment in Conversations,Ashwani Bhat; Ashutosh Modi,,,tl4nlp2022.txt
+1,2022,paper,Do Current Multi-Task Optimization Methods in Deep Learning Even Help?,Derrick Xin; Behrooz Ghorbani; Dami Choi; Ankush Garg; Orhan Firat; Justin Gilmer,,,tl4nlp2022.txt
+1,2022,paper,LST: Ladder Side-Tuning for Parameter and Memory Efficient Transfer Learning,Yi-Lin Sung; Jaemin Cho; Mohit Bansal,,,tl4nlp2022.txt
+1,2022,paper,Can you label less by using out-of-domain data? Active & Transfer Learning with Few-shot Instructions,Rafal Kocielnik; Sara Kangaslahti; Shrimai Prabhumoye; Meena Hari; Michael Alvarez; Anima Anandkumar,,,tl4nlp2022.txt
+1,2022,paper,Zero-shot Video Moment Retrieval With Off-the-Shelf Models,Anuj Diwan; Puyuan Peng; Raymond Mooney,,,tl4nlp2022.txt
+1,2022,paper,This joke is [MASK]: Recognizing Humor and Offense with Prompting,Junze Li; Mengjie Zhao; Yubo Xie; Antonis Maronikolakis; Pearl Pu; Hinrich Schuetze,,,tl4nlp2022.txt
+1,2022,paper,Classifiers are Better Experts for Controllable Text Generation,Askhat Sitdikov; Nikita Balagansky; Daniil Gavrilov; Alexander Markov,,,tl4nlp2022.txt
+1,2022,session,Talks and panels,,,,tl4nlp2022.txt
+1,2022,talk,Modular and Composable Transfer Learning,Jonas Pfeiffer,Talks and panels,,tl4nlp2022.txt
+1,2022,talk,Automating Auxiliary Learning,Graham Neubig,Talks and panels,,tl4nlp2022.txt
+1,2022,talk,Cross-lingual Transfer for Named Entity Recognition: A study on African Languages,David I Adelani,Talks and panels,,tl4nlp2022.txt
+1,2022,talk,Training Language Models to Negotiate in the Game of Diplomacy,Mike Lewis,Talks and panels,,tl4nlp2022.txt
+1,2022,session,Organizers,,,,tl4nlp2022.txt
+1,2022,talk,Organizing committee,Alon Albalak (organizer); Colin Raffel (organizer); Chunting Zhou (organizer); Deepak Ramachandran (organizer); Xuezhe Ma (organizer); Sebastian Ruder (organizer),Organizers,,tl4nlp2022.txt

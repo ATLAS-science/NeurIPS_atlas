@@ -1,0 +1,41 @@
+# MLSB 2020, held with NeurIPS 2020
+# source: https://neurips.cc/virtual/2020/workshop/16137 (read 2026-12-22)
+Cryo-ZSSR: multiple-image super-resolution based on deep internal learning | Qinwen Huang {Qinwen Huang Dblpbjhxajgc}; Reed Chen {Reed Chen Dblpcgdxbdja}; Cynthia Rudin {Cynthia Rudin Dblpgcxgjdg}
+Wasserstein K-Means for Clustering Tomographic Projections | Rohan Rao {Rohan Rao Dblpchgxbfab}; Amit Moscovich {Amit Moscovich Dblpbjaxhgbb}
+ProGen: Language Modeling for Protein Generation | Ali Madani {Ali Madani Dblpbiaxhfah}; Bryan McCann {Bryan McCann Dblpcafxccjg}; Nikhil Naik {Nikhil Naik Dblpedxhhjhyc}; Possu Huang {Possu Huang Dblpdhxefdi}; Richard Socher {Richard Socher Dblphjxbci}
+Biological structure and function emerge from scaling unsupervised learning to 250 million protein sequences | Alexander Rives {Alexander Rives Dblpcgdxjide}; Siddharth Goyal {Siddharth Goyal Dblpdjxdcda}; Joshua Meier {Joshua Meier Dblpccaxfhdc}; Zeming Lin {Zeming Lin Dblpbhixifjf}; Demi Guo {Demi Guo Dblpcbfxdjgj}; Myle Ott {Myle Ott Dblpjcxjhgh}; Larry Zitnick {Larry Zitnick Dblpbaxgiii}; Rob Fergus {Rob Fergus Dblphhxdhgd}
+SidechainNet: An All-Atom Protein Structure Dataset for Machine Learning | Jonathan King {Jonathan King Dblpejxedcf}; David Koes {David Koes Dblpkxdavidryankoes}
+Generating 3D Molecular Structures Conditional on a Receptor Binding Site with Deep Generative Models | Tomohide Masuda {Tomohide Masuda Dblpchgxhffe}; Matthew Ragoza {Matthew Ragoza Dblpbihxjhej}; David Koes {David Koes Dblpkxdavidryankoes}
+Learning from Protein Structure with Geometric Vector Perceptrons | Bowen Jing {Bowen Jing Dblpceixjdahyc}; Stephan Eismann {Stephan Eismann Dblpbhexihcj}; Patricia Suriana {Patricia Suriana Dblpbjexeced}; Raphael Townshend {Raphael Townshend Dblpbebxbcgf}; Ron Dror {Ron Dror Dblpcdxcfg}
+GEFA: Early Fusion Approach in Drug-Target Affinity Prediction | Tri Nguyen Minh {Tri Nguyen Minh Dblpedjxihbd}; Thin Nguyen {Thin Nguyen Dblphhxibhc}; Thao M Le {Thao M Le Dblpceexjeeh}; Truyen Tran {Truyen Tran Dblpffxccgj}
+Designing a Prospective COVID-19 Therapeutic with Reinforcement Learning | Nicolas Lopez Carranza {Nicolas Lopez Carranza Dblpciaxaedf}; Thomas PIERROT {Thomas PIERROT Dblpccixhhdj}; Joe Phillips {Joe Phillips Dblpchjxjjid}; Alexandre Laterre {Alexandre Laterre Dblpccdxecaa}; Amine Kerkeni {Amine Kerkeni Dblpccdxegci}; Karim Beguir {Karim Beguir Dblpccdxeaec}
+MXMNet: A Molecular Mechanics-Driven Neural Network Based on Multiplex Graph for Molecules | Shuo Zhang; Yang Liu
+Protein model quality assessment using rotation-equivariant, hierarchical neural networks | Stephan Eismann {Stephan Eismann Dblpbhexihcj}; Patricia Suriana {Patricia Suriana Dblpbjexeced}; Bowen Jing {Bowen Jing Dblpceixjdahyc}; Raphael Townshend {Raphael Townshend Dblpccdxgbab}; Ron Dror {Ron Dror Dblpcdxcfg}
+Is Transfer Learning Necessary for Protein Landscape Prediction? | David Belanger {David Belanger Dblpbhxgdjb}; David Dohan {David Dohan Dblpbhcxcbfb}
+Fast and adaptive protein structure representations for machine learning | Janani Durairaj {Janani Durairaj Dblpdbbxhaae}; Aalt van Dijk
+Cross-Modality Protein Embedding for Compound-Protein Affinity and Contact Prediction | Yuning You {Yuning You Dblpceaxiffg}; Yang Shen {Yang Shen Dblpjfxfdaiyb}
+Learning a Continuous Representation of 3D Molecular Structures with Deep Generative Models | Matthew Ragoza {Matthew Ragoza Dblpbihxjhej}; Tomohide Masuda {Tomohide Masuda Dblpchgxhffe}; David Koes {David Koes Dblpkxdavidryankoes}
+Profile Prediction: An Alignment-Based Pre-Training Task for Protein Sequence Models | Jesse Vig {Jesse Vig Dblpcexciia}; Ali Madani {Ali Madani Dblpbiaxhfah}
+Exploring generative atomic models in cryo-EM reconstruction | Ellen Zhong {Ellen Zhong Dblpecaxagge}; Adam Lerer {Adam Lerer Dblpdixhfid}; Bonnie Berger {Bonnie Berger Dblpbxbonnieberger}
+Pre-training Protein Language Models with Label-Agnostic Binding Pairs Enhances Performance in Downstream Tasks | Modestas Filipavicius {Modestas Filipavicius Dblpcggxbgdg}; Matteo Manica {Matteo Manica Dblpbjexdbaa}; Joris Cadow {Joris Cadow Dblpcgdxcegj}; María Rodríguez Martínez {María Rodríguez Martínez Dblpbhixigif}
+Sequence and stucture based deep learning models for the identification of peptide binding sites | Osama Abdin {Osama Abdin Dblpdhcxgbjb}; Han Wen {Han Wen Dblpcgxgedj}
+ESM-1b: Optimizing Evolutionary Scale Modeling | Joshua Meier {Joshua Meier Dblpccaxfhdc}; Jason Liu {Jason Liu Dblpahxgibj}; Zeming Lin {Zeming Lin Dblpbhixifjf}; Naman Goyal {Naman Goyal Dblpbidxbebiyb}; Myle Ott {Myle Ott Dblpjcxjhgh}; Alexander Rives {Alexander Rives Dblpcgdxjide}
+Design-Bench: Benchmarks for Data-Driven Offline Model-Based Optimization | Brandon Trabucco {Brandon Trabucco Dblpcefxehgb}; Aviral Kumar {Aviral Kumar Dblpcacxhjgb}; XINYANG GENG {XINYANG GENG Dblpbigxiccb}; Sergey Levine {Sergey Levine Dblpiaxhfje}
+Conservative Objective Models: A Simple Approach to Effective Model-Based Optimization | Brandon Trabucco {Brandon Trabucco Dblpcefxehgb}; Aviral Kumar {Aviral Kumar Dblpcacxhjgb}; XINYANG GENG {XINYANG GENG Dblpbigxiccb}; Sergey Levine {Sergey Levine Dblpiaxhfje}
+Learning Super-Resolution Electron Density Map of Proteins using 3D U-Net | BAISHALI MULLICK {BAISHALI MULLICK Dblpdahxiidf}; Yuyang Wang; Amir Barati Farimani {Amir Barati Farimani Dblpcagxhebe}
+The structure-fitness landscape of pairwise relations in generative sequence models | dylan marshall {dylan marshall Dblpbhexhcjc}; Peter Koo {Peter Koo Dblpadxecaj}; Sergey Ovchinnikov
+Combining variational autoencoder representations with structural descriptors improves prediction of docking scores | Miguel Garcia-Ortegon {Miguel Garcia-Ortegon Dblpcfbxdaje}; Carl Edward Rasmussen {Carl Edward Rasmussen Dblpidxfeea}; Hiroshi Kajino {Hiroshi Kajino Dblpbbhxeigi}
+@session Talks and panels |
+@invited Talk | Michael Levitt
+@invited Predicting the conformational ensembles of proteins | Charlotte Deane
+@invited Deep Markov State Models versus Covid-19 | Frank Noe {Frank Noe Dblpegxgaah}
+@invited Finding Secondary Structure in Cryo-EM maps: HARUSPEX | Andrea Thorn {Andrea Thorn Dblpchhxfgib}
+@invited Rosetta design of COVID antivirals and diagnostics | David Baker {David Baker Dblpihxddfc}
+@invited Talk | Possu Huang {Possu Huang Dblpdhxefdi}
+@invited (Nearly) end-to-end differentiable learning of protein structure | Mohammed AlQuraishi {Mohammed AlQuraishi Dblpbhcxabfb}
+@invited Ab initio protein structure prediction by global optimization of neural network energy: Can AI learn physics? | Chaok Seok {Chaok Seok Dblphexgfbi}
+@talk Predicting Chemical Shifts with Graph Neural Networks | Ziyue Yang
+@talk Contributed talks intro | Roshan Rao {Roshan Rao Dblpccexaajh}
+@talk DHS-Crystallize: Deep-Hybrid-Sequence based method for predicting protein Crystallization | Azadeh Alavi {Azadeh Alavi Dblpbcxific}
+@session Organizers |
+@talk Organizing committee | Raphael Townshend [organizer]; Stephan Eismann {Stephan Eismann Dblpbhexihcj} [organizer]; Ron Dror {Ron Dror Dblpcdxcfg} [organizer]; Ellen Zhong {Ellen Zhong Dblpecaxagge} [organizer]; Namrata Anand {Namrata Anand Dblpcdbxhggh} [organizer]; John Ingraham {John Ingraham Dblpfaxbigf} [organizer]; Wouter Boomsma {Wouter Boomsma Dblpagxfjef} [organizer]; Sergey Ovchinnikov [organizer]; Roshan Rao {Roshan Rao Dblpccexaajh} [organizer]; Per Greisen {Per Greisen Dblpbjgxdfaa} [organizer]; Rachel Kolodny {Rachel Kolodny Dblpbbxjib} [organizer]; Bonnie Berger {Bonnie Berger Dblpbxbonnieberger} [organizer]

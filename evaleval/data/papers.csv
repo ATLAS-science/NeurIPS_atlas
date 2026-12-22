@@ -1,0 +1,33 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,Evaluating Generative AI Systems is a Social Science Measurement Challenge,Hanna Wallach; Meera Desai; Nicholas Pangakis; A. Feder Cooper; Angelina Wang; Solon Barocas; Alexandra Chouldechova; Chad Atalla; Su Lin Blodgett; Emily Corvi; Alex Dow; Jean Garcia-Gathright; Alexandra Olteanu; Stefanie Reed; Emily Sheng; Dan Vann; Jennifer Wortman Vaughan; Matthew Vogel; Hannah Washington; Abigail Jacobs,,,evaleval2024.txt
+1,2024,paper,"Cascaded to End-to-End: New Safety, Security, and Evaluation Questions for Audio Language Models",Luxi He; Xiangyu Qi; Inyoung Cheong; Prateek Mittal; Danqi Chen; Peter Henderson,,,evaleval2024.txt
+1,2024,paper,Can Vision-Language Models Replace Human Annotators: A Case Study with CelebA Dataset,Haoming Lu; Feifei Zhong,,,evaleval2024.txt
+1,2024,paper,Evaluating Refusal,Shira Abramovich; Anna J. Ma,,,evaleval2024.txt
+1,2024,paper,Fairness Dynamics During Training,Krishna Patel; Nivedha Sivakumar; Barry-John Theobald; Luca Zappella; Nicholas Apostoloff,,,evaleval2024.txt
+1,2024,paper,Provocation on Expertise in Social Impact Evaluations for Generative AI (and Beyond),Zoe Kahn; Nitin Kohli,,,evaleval2024.txt
+1,2024,paper,Is ETHICS about ethics? Evaluating the ETHICS benchmark,Leif Hancox-Li; Borhane Blili-Hamelin,,,evaleval2024.txt
+1,2024,paper,GenAI Evaluation Maturity Framework (GEMF) to assess and improve GenAI Evaluations,Yilin Zhang; Frank J. Kanayet,,,evaleval2024.txt
+1,2024,paper,Democratic Perspectives and Corporate Captures of Crowdsourced Evaluations,parth sarin; Michelle Bao,,,evaleval2024.txt
+1,2024,paper,Motivations for Reframing Large Language Model Benchmarking for Legal Applications,Riya Ranjan; Megan Ma,,,evaleval2024.txt
+1,2024,paper,Evaluations Using Wikipedia without Data Leakage: From Trusting Articles to Trusting Edit Processes,Lucie-Aimée Kaffee; Isaac Johnson,,,evaleval2024.txt
+1,2024,paper,Towards Leveraging News Media to Support Impact Assessment of AI Technologies,Mowafak Allaham; Kimon Kieslich; Nicholas Diakopoulos,,,evaleval2024.txt
+1,2024,paper,Rethinking Artistic Copyright Infringements in the Era of Text-to-Image Generative Models,Mazda Moayeri; Samyadeep Basu; Sriram Balasubramanian; Priyatham Kattakinda; Atoosa Chegini; Robert Brauneis; Soheil Feizi,,,evaleval2024.txt
+1,2024,paper,(Mis)use of nude images in machine learning research,Arshia Arya; Princessa Cintaqia; Deepak Kumar; Allison McDonald; Lucy Qin; Elissa Redmiles,,,evaleval2024.txt
+1,2024,paper,Critical human-AI use scenarios and interaction modes for societal impact evaluations,Lujain Ibrahim; Saffron Huang; Lama Ahmad; Markus Anderljung,,,evaleval2024.txt
+1,2024,paper,Gaps Between Research and Practice When Measuring Representational Harms Caused by LLM-Based Systems,Emma Harvey; Emily Sheng; Su Lin Blodgett; Alexandra Chouldechova; Jean Garcia-Gathright; Alexandra Olteanu; Hanna Wallach,,,evaleval2024.txt
+1,2024,paper,Dimensions of Generative AI Evaluation Design,Alex Dow; Jennifer Wortman Vaughan; Solon Barocas; Chad Atalla; Alexandra Chouldechova; Hanna Wallach,,,evaleval2024.txt
+1,2024,paper,LLMs and Personalities: Inconsistencies Across Scales,Tommaso Tosato; David Lemay; Mahmood Hegazy; Irina Rish; Guillaume Dumas,,,evaleval2024.txt
+1,2024,paper,JMMMU: A Japanese Massive Multi-discipline Multimodal Understanding Benchmark,Shota Onohara; Atsuyuki Miyai; Yuki Imajuku; Kazuki Egashira; Jeonghun Baek; Xiang Yue; Graham Neubig; Kiyoharu Aizawa,,,evaleval2024.txt
+1,2024,paper,Contamination Report for Multilingual Benchmarks,Sanchit Ahuja; Varun Gumma; Sunayana Sitaram,,,evaleval2024.txt
+1,2024,paper,Provocation: Who benefits from “inclusion” in Generative AI?,Samantha Dalal; Siobhan Mackenzie Hall; Nari Johnson,,,evaleval2024.txt
+1,2024,paper,Troubling taxonomies in GenAI evaluation,Glen Berman; Ned Cooper; Wesley Deng; Ben Hutchinson,,,evaleval2024.txt
+1,2024,paper,Rethinking CyberSecEval: An LLM-Aided Approach to Evaluation Critique,Suhas Hariharan; Zainab Ali Majid; Jaime Raldua Veuthey; Jacob Haimes,,,evaleval2024.txt
+1,2024,paper,Statistical Bias in Bias Benchmark Design,Hannah Powers; Ioana Baldini; Dennis Wei; Kristin P Bennett,,,evaleval2024.txt
+1,2024,paper,Assessing Bias in Metric Models for LLM Open-Ended Generation Bias Benchmarks,Nathaniel Demchak; Xin Guan; Zekun Wu; Ziyi Xu; Adriano Koshiyama; Emre Kazim,,,evaleval2024.txt
+1,2024,paper,Using Scenario-Writing for Identifying and Mitigating Impacts of Generative AI,Kimon Kieslich; Nicholas Diakopoulos; Natali Helberger,,,evaleval2024.txt
+1,2024,paper,A Framework for Evaluating LLMs Under Task Indeterminacy,Luke Guerdan; Hanna Wallach; Solon Barocas; Alexandra Chouldechova,,,evaleval2024.txt
+1,2024,session,Talks and panels,,,,evaleval2024.txt
+1,2024,talk,Surveying Surveys: Surveys’ Role in Evaluating AI’s Labor Market Impact,Cassandra Solis,Talks and panels,,evaleval2024.txt
+1,2024,talk,AIR-Bench 2024: Safety Evaluation Based on Risk Categories from Regulations and Policies,Kevin Klyman,Talks and panels,,evaleval2024.txt
+1,2024,session,Organizers,,,,evaleval2024.txt
+1,2024,talk,Organizing committee,Avijit Ghosh (organizer); Usman Gohar (organizer); Yacine Jernite (organizer); Lucie-Aimée Kaffee (organizer); Alberto Lusoli (organizer); Jennifer Mickel (organizer); Irene Solaiman (organizer); Arjun Subramonian (organizer); Zeerak Talat (organizer); Felix Friedrich (organizer); Cedric Whitney (organizer); Michelle Lin (organizer),Organizers,,evaleval2024.txt

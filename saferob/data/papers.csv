@@ -1,0 +1,46 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,Learning Contraction Policies from Offline Data,Navid Rezazadeh; Negar Mehr,,,saferob2021.txt
+1,2021,paper,Safety-guaranteed trajectory planning and control based on GP estimation for unmanned surface vessels,Shuhao Zhang; Seth Siriya,,,saferob2021.txt
+1,2021,paper,Efficiently Improving the Robustness of RL Agents against Strongest Adversaries,Yongyuan Liang; Yanchao Sun; Ruijie Zheng; Furong Huang,,,saferob2021.txt
+1,2021,paper,Safe RL Debate,Sylvia Herbert; Animesh Garg; Emma Brunskill; Aleksandra Faust; Dylan Hadfield-Menell,,,saferob2021.txt
+1,2021,paper,Reinforcement Learning with Feedback from Multiple Humans with Diverse Skills,Taku Yamagata; Ryan McConville; Raul Santos-Rodriguez,,,saferob2021.txt
+1,2021,paper,What Would the Expert do()?: Causal Imitation Learning,Gokul Swamy; Sanjiban Choudhury; James Bagnell; Steven Wu,,,saferob2021.txt
+1,2021,paper,Who Is the Strongest Enemy? Towards Optimal and Efficient Evasion Attacks in Deep RL,Yanchao Sun; Ruijie Zheng; Yongyuan Liang; Furong Huang,,,saferob2021.txt
+1,2021,paper,Learning Behavioral Soft Constraints from Demonstrations,Arie Glazier; Andrea Loreggia; Nicholas Mattei; Taher Rahgooy; Francesca Rossi; Brent Venable,,,saferob2021.txt
+1,2021,paper,Conservative and Adaptive Penalty for Model-Based Safe Reinforcement Learning,Jason Yecheng Ma; Andrew Shen; Osbert Bastani; Dinesh Jayaraman,,,saferob2021.txt
+1,2021,paper,Execute Order 66: Targeted Data Poisoning for Reinforcement Learning via Minuscule Perturbations,Harrison Foley; Liam Fowl; Tom Goldstein; Gavin Taylor,,,saferob2021.txt
+1,2021,paper,State Augmented Constrained Reinforcement Learning: Overcoming the Limitations of Learning with Rewards,Miguel Calvo-Fullana; Santiago Paternain; Alejandro Ribeiro,,,saferob2021.txt
+1,2021,paper,Safe Learning of Linear Time-Invariant Systems,Farhad Farokhi; Alex Leong; Mohammad Zamani; Iman Shames,,,saferob2021.txt
+1,2021,paper,MESA: Offline Meta-RL for Safe Adaptation and Fault Tolerance,Michael Luo; Ashwin Balakrishna; Brijen Thananjeyan; Suraj Nair; Julian Ibarz; Jie Tan; Chelsea Finn; Ion Stoica; Ken Goldberg,,,saferob2021.txt
+1,2021,paper,Risk Sensitive Model-Based Reinforcement Learning using Uncertainty Guided Planning,Stefan Radic Webster; Peter A. Flach,,,saferob2021.txt
+1,2021,paper,Robust Physical Parameter Identification through Global Linearisation of System Dynamics,Yordan Hristov; Subramanian Ramamoorthy,,,saferob2021.txt
+1,2021,paper,Specification-Guided Learning of Nash Equilibria with High Social Welfare,Kishor Jothimurugan; Suguman Bansal; Osbert Bastani; Rajeev Alur,,,saferob2021.txt
+1,2021,paper,Safe Reinforcement Learning for Grid Voltage Control,Thanh Long Vu; Sayak Mukherjee; Renke Huang; Qiuhua Huang,,,saferob2021.txt
+1,2021,paper,Distributionally robust chance constrained programs using maximum mean discrepancy,Yassine Nemmour; Bernhard Schölkopf; Jia-Jie Zhu,,,saferob2021.txt
+1,2021,paper,Unbiased Efficient Feature Counts for Inverse RL,Gerard Donahue; Brendan Crowe; Marek Petrik; Daniel Brown,,,saferob2021.txt
+1,2021,paper,Parametric-Control Barrier Function-based Adaptive Safe Merging Control for Heterogeneous Vehicles,Yiwei Lyu; John Dolan,,,saferob2021.txt
+1,2021,paper,Bayesian Inverse Constrained Reinforcement Learning,Dimitris Papadimitriou; Daniel Brown; Usman Anwar,,,saferob2021.txt
+1,2021,paper,ProBF: Probabilistic Safety Certificates with Barrier Functions,Sulin Liu; Athindran Ramesh Kumar; Jaime Fisac; Ryan Adams; Peter J Ramadge,,,saferob2021.txt
+1,2021,paper,Behavior Policy Search for Risk Estimators in Reinforcement Learning,Elita Lobo; Marek Petrik; Dharmashankar Subramanian,,,saferob2021.txt
+1,2021,paper,Safe Online Exploration with Nonlinear Constraints,Eleanor Quint; Garrett Wirka; Stephen Scott,,,saferob2021.txt
+1,2021,paper,Avoiding Negative Side Effects by Considering Others,Parand Alizadeh Alamdari; Toryn Klassen; Rodrigo Toro Icarte; Sheila McIlraith,,,saferob2021.txt
+1,2021,paper,Robust Reinforcement Learning for Shifting Dynamics During Deployment,Samuel Stanton; Rasool Fakoor; Jonas Mueller; Andrew Gordon Wilson; Alexander Smola,,,saferob2021.txt
+1,2021,paper,Uncertainty-based Safety-Critical Control using Bayesian Methods,Carlos Montenegro; Santiago Jimenez Leudo; Carlos Rodríguez,,,saferob2021.txt
+1,2021,session,Talks and panels,,,,saferob2021.txt
+1,2021,talk,Talk,Ye Pu,Talks and panels,,saferob2021.txt
+1,2021,talk,Talk,Ye Pu,Talks and panels,,saferob2021.txt
+1,2021,talk,Talk,Aleksandra Faust,Talks and panels,,saferob2021.txt
+1,2021,talk,Talk,Aleksandra Faust,Talks and panels,,saferob2021.txt
+1,2021,talk,Talk,Shie Mannor,Talks and panels,,saferob2021.txt
+1,2021,talk,Talk,Shie Mannor,Talks and panels,,saferob2021.txt
+1,2021,talk,Talk,Rohin Shah,Talks and panels,,saferob2021.txt
+1,2021,talk,Talk,Rohin Shah,Talks and panels,,saferob2021.txt
+1,2021,talk,Talk,Angelique Taylor,Talks and panels,,saferob2021.txt
+1,2021,talk,Talk,Angelique Taylor,Talks and panels,,saferob2021.txt
+1,2021,talk,Talk,Ugo Rosolia,Talks and panels,,saferob2021.txt
+1,2021,talk,Talk,Ugo Rosolia,Talks and panels,,saferob2021.txt
+1,2021,talk,Learning Robustly Safe Output Feedback Controllers from Noisy Data with Performance Guarantees,Luca Furieri,Talks and panels,,saferob2021.txt
+1,2021,talk,Adversarial Training Blocks Generalization in Neural Policies,Ezgi Korkmaz,Talks and panels,,saferob2021.txt
+1,2021,panel,Safe RL Panel Discussion,Animesh Garg; Marek Petrik; Shie Mannor; Claire Tomlin; Ugo Rosolia; Dylan Hadfield-Menell,Talks and panels,,saferob2021.txt
+1,2021,session,Organizers,,,,saferob2021.txt
+1,2021,talk,Organizing committee,Ashwin Balakrishna (organizer); Brijen Thananjeyan (organizer); Daniel Brown (organizer); Marek Petrik (organizer); Melanie Zeilinger (organizer); Sylvia Herbert (organizer),Organizers,,saferob2021.txt

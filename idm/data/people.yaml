@@ -1,0 +1,38 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:adrian-f-ward-dblpdbfxjddj, dblp: "315/9339"}
+  - {id: name:alessandro-facchini-dblpcjxghbe, dblp: "29/6714"}
+  - {id: name:alessandro-villa-dblpfbxhheg, dblp: "51/7746"}
+  - {id: name:alessio-benavoli-dblpbcxcjfj, dblp: "12/2959"}
+  - {id: name:camden-elliott-williams-dblpdbfxjeac, dblp: "315/9402"}
+  - {id: name:david-h-wolpert-dblpwxdavidwolpert, dblp: "w/DavidWolpert"}
+  - {id: name:david-rios-insua-dblpdjxcabb, dblp: "39/2011"}
+  - {id: name:frantisek-hula-dblpbiexhiaj, dblp: "184/7809"}
+  - {id: name:hykel-hosni-dblpcixggif, dblp: "28/6685"}
+  - {id: name:jan-malte-lichtenberg-dblpcbixjhhi, dblp: "218/9778"}
+  - {id: name:krzysztof-drachal-dblpcbixjhid, dblp: "218/9783"}
+  - {id: name:m-amin-rahimian-dblphixifhf, dblp: "78/8575"}
+  - {id: name:marcello-d-agostino-dblpgexffa, dblp: "64/550"}
+  - {id: name:marco-zaffalon-dblpaixegdd, dblp: "08/4633"}
+  - {id: name:marcus-buckmann-dblpbhgxacgf, dblp: "176/0265"}
+  - {id: name:marko-ruman-dblpbiexhhii, dblp: "184/7788"}
+  - {id: name:michael-c-mozer-dblpmxmichaelcmozer, dblp: "m/MichaelCMozer"}
+  - {id: name:miroslav-karny-dblpifxdedc, dblp: "85/3432"}
+  - {id: name:ozgur-simsek-dblpgexfbie, dblp: "64/5184"}
+  - {id: name:sam-ganzfried-dblpaaxhee, dblp: "00/744"}
+  - {id: name:shabnam-hakimi-dblpdabxijgb, dblp: "301/8961"}
+  - {id: name:shaudi-mahdavi-dblpcbixjhda, dblp: "218/9730"}
+  - {id: name:shruthi-sukumar-dblpdbfxjbgj, dblp: "315/9169"}
+  - {id: name:tatiana-v-guy-dblpbgxdiib, dblp: "16/3881"}
+  - {id: name:tommaso-flaminio-dblphixgbba, dblp: "78/6110"}
+  - {id: name:vladimira-seckarova-dblpjdxbbcgj, dblp: "93/11269"}

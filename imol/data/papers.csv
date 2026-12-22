@@ -1,0 +1,88 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,Reinforcement Learning of Diverse Skills using Mixture of Deep Experts,Onur Celik; Aleksandar Taranovic; Gerhard Neumann,,,imol2023.txt
+1,2023,paper,XLand-MiniGrid: Scalable Meta-Reinforcement Learning Environments in JAX,Alexander Nikulin; Vladislav Kurenkov; Ilya Zisman; Viacheslav Sinii; Artem Agarkov; Sergey Kolesnikov,,,imol2023.txt
+1,2023,paper,Progressively Efficient Communication,Khanh Nguyen; Ruijie Zheng; Hal Daumé III; Furong Huang; Karthik Narasimhan,,,imol2023.txt
+1,2023,paper,Towards a General Framework for Continual Learning with Pre-training,Liyuan Wang; Jingyi Xie; Xingxing Zhang; Hang Su; Jun Zhu,,,imol2023.txt
+1,2023,paper,Intrinsically Motivated Social Play in Virtual Infants,Chris Doyle; Sarah Shader; Michelle Lau; Megumi Sano; Dan Yamins; Nick Haber,,,imol2023.txt
+1,2023,paper,Voyager: An Open-Ended Embodied Agent with Large Language Models,Guanzhi Wang; Yuqi Xie; Yunfan Jiang; Ajay Mandlekar; Chaowei Xiao; Yuke Zhu; Linxi Fan; Animashree Anandkumar,,,imol2023.txt
+1,2023,paper,High-fidelity social learning via shared episodic memories improves collaborative foraging,Ismael T. Freire; Paul Verschure,,,imol2023.txt
+1,2023,paper,Imprinting in autonomous artificial agents using deep reinforcement learning,Donsuk Lee; Samantha Wood; Justin Wood,,,imol2023.txt
+1,2023,paper,Neurobehavior of exploring AI agents,Isaac Kauvar; Chris Doyle; Nick Haber,,,imol2023.txt
+1,2023,paper,Reconciling Spatial and Temporal Abstractions for Goal Representation,Mehdi Zadem; Sergio Mover; Sao Mai Nguyen,,,imol2023.txt
+1,2023,paper,What can AI Learn from Human Exploration? Intrinsically-Motivated Humans and Agents in Open-World Exploration,Yuqing Du; Eliza Kosoy; Alyssa L Dayan; Maria Rufova; Pieter Abbeel; Alison Gopnik,,,imol2023.txt
+1,2023,paper,Neuro-Inspired Fragmentation and Recall to Overcome Catastrophic Forgetting in Curiosity,Jaedong Hwang; Zhang-Wei Hong; Eric Chen; Akhilan Boopathy; Pulkit Agrawal; Ila Fiete,,,imol2023.txt
+1,2023,paper,FOCUS: Object-Centric World Models for Robotic Manipulation,Stefano Ferraro; Pietro Mazzaglia; Tim Verbelen; Bart Dhoedt,,,imol2023.txt
+1,2023,paper,DeepThought: an architecture for autonomous self-motivated systems,Arlindo L Oliveira; Tiago Domingos; Mario Figueiredo; Pedro Lima,,,imol2023.txt
+1,2023,paper,Regularity as Intrinsic Reward for Free Play,Cansu Sancaktar; Justus Piater; Georg Martius,,,imol2023.txt
+1,2023,paper,Children prioritize purely exploratory actions in observe-vs.-bet tasks,Eunice Yiu; Kai Sandbrink; Alison Gopnik,,,imol2023.txt
+1,2023,paper,Skill-Based Reinforcement Learning with Intrinsic Reward Matching,Ademi Adeniji; Amber Xie; Pieter Abbeel,,,imol2023.txt
+1,2023,paper,From Child's Play to AI: Insights into Automated Causal Curriculum Learning,Annya Dahmani; Eunice Yiu; Tabitha Lee; Nan Rosemary Ke; Oliver Kroemer; Alison Gopnik,,,imol2023.txt
+1,2023,paper,Stabilizing Contrastive RL: Techniques for Robotic Goal Reaching from Offline Data,Chongyi Zheng; Benjamin Eysenbach; Homer Walke; Patrick Yin; Kuan Fang; Russ Salakhutdinov; Sergey Levine,,,imol2023.txt
+1,2023,paper,Enhancing Understanding in Generative Agents through Active Inquiring,Jiaxin Ge; Kaiya Zhao; Manuel Cortes; Jovana Kondic; Shuying Luo; Michelangelo Naim; Andrew Ahn; Guangyu Robert Yang,,,imol2023.txt
+1,2023,paper,Codeplay: Autotelic Learning through Collaborative Self-Play in Programming Environments,Laetitia Teodorescu; Cédric Colas; Matthew Bowers; Thomas Carta; Pierre-Yves Oudeyer,,,imol2023.txt
+1,2023,paper,Learning Diverse Skills for Local Navigation under Multi-constraint Optimality,Jin Cheng; Marin Vlastelica Pogančić; Pavel Kolev; Chenhao Li; Georg Martius,,,imol2023.txt
+1,2023,paper,Surprise-Adaptive Intrinsic Motivation for Unsupervised Reinforcement Learning,Adriana Hugessen; Roger Creus Castanyer; Glen Berseth,,,imol2023.txt
+1,2023,paper,Modeling habituation in infants and adults using rational curiosity over perceptual embeddings,Gal Raz; Anjie Cao; Rebecca Saxe; Michael C Frank,,,imol2023.txt
+1,2023,paper,Generating Human-Like Goals by Synthesizing Reward-Producing Programs,Guy Davidson; Graham Todd; Todd Gureckis; Julian Togelius; Brenden Lake,,,imol2023.txt
+1,2023,paper,Generative Intrinsic Optimization: Intrisic Control with Model Learning,Jianfei Ma,,,imol2023.txt
+1,2023,paper,Learning Interpretable Libraries by Compressing and Documenting Code,Gabriel Grand; Catherine Wong; Matthew Bowers; Theo X. Olausson; Muxin Liu; Josh Tenenbaum; Jacob Andreas,,,imol2023.txt
+1,2023,session,Talks and panels,,,,imol2023.txt
+1,2023,talk,Why Open-Ended Agency Should be Formalized on Hierarchical Empowerment-Gain Maximization,Thomas Ringstrom,Talks and panels,,imol2023.txt
+1,2023,session,Organizers,,,,imol2023.txt
+1,2023,talk,Organizing committee,Cédric Colas (organizer); Laetitia Teodorescu (organizer); Nadia Ady (organizer); Cansu Sancaktar (organizer); Junyi Chu (organizer),Organizers,,imol2023.txt
+2,2024,paper,Unlocking New Strategies: Intrinsic Exploration for Evolving Macro and Micro Actions,Sourav Panda; aviral srivastava; Jonathan Dodge,,,imol2024.txt
+2,2024,paper,Dreaming Learning,Alessandro Londei; Matteo Benati; Denise Lanzieri; Vittorio Loreto,,,imol2024.txt
+2,2024,paper,Quality-Diversity Self-Play: Open-Ended Strategy Innovation via Foundation Models,Aaron Dharna; Cong Lu; Jeff Clune,,,imol2024.txt
+2,2024,paper,CONCLAD: COntinuous Novel CLAss Detector,Amanda Rios; Ibrahima Ndiour; Parual Datta; Omesh Tickoo; Nilesh Ahuja,,,imol2024.txt
+2,2024,paper,Local Ridge Regression Resets Mitigate Plasticity Loss,Nitin Jain; Georg Martius; Marin Vlastelica Pogančić,,,imol2024.txt
+2,2024,paper,InfiniteKitchen: Cross-environment Cooperation for Zero-shot Multi-agent Coordination,Kunal Jha; Natasha Jaques; Max Kleiman-Weiner,,,imol2024.txt
+2,2024,paper,Self-Efficacy Update in Reinforcement Learning: Impact on Goal Selection for Q-learning Agents,Jing Li; Angela Radulescu,,,imol2024.txt
+2,2024,paper,Diversity Progress for Goal Selection in Discriminability-Motivated RL,Erik M. Lintunen; Nadia Ady; Christian Guckelsberger,,,imol2024.txt
+2,2024,paper,Implementing Human Information-Seeking Behaviour with Action-Agnostic Bayesian Surprise,Emmanuel Daucé; Hamza Hallaoui; Andrea Brovelli,,,imol2024.txt
+2,2024,paper,Autotelic LLM-based exploration for goal-conditioned RL,Guillaume Pourcel; Thomas Carta; Grgur Kovac; Pierre-Yves Oudeyer,,,imol2024.txt
+2,2024,paper,SAC-GLAM: Improving Online RL for LLM agents with Soft Actor-Critic and Hindsight Relabeling,Loris Gaven; Thomas Carta; Clément ROMAC; Olivier Sigaud; Sylvain Lamprier; Pierre-Yves Oudeyer,,,imol2024.txt
+2,2024,paper,Episodic Novelty Through Temporal Distance,Yuhua Jiang; Qihan Liu; Yiqin Yang; Xiaoteng Ma; Dianyu Zhong; Bo Xu; Jun Yang; Bin Liang; Chongjie Zhang; Qianchuan Zhao,,,imol2024.txt
+2,2024,paper,Enhancing Memory Retention in Continual Model-Based Reinforcement Learning,Haotian Fu; Yixiang Sun; Michael Littman; George Konidaris,,,imol2024.txt
+2,2024,paper,Can a MISL Fly? Analysis and Ingredients for Mutual Information Skill Learning,Chongyi Zheng; Jens Tuyls; Joanne Peng; Benjamin Eysenbach,,,imol2024.txt
+2,2024,paper,Empathic Coupling of Homeostatic States for Intrinsic Prosociality,Naoto Yoshida; Kingson Man,,,imol2024.txt
+2,2024,paper,Does Infantile Attachment Require Intrinsic Reward?,XI JIA Zhou; Logan Cross; Wanqiao Xu; Nick Haber,,,imol2024.txt
+2,2024,paper,Empowerment and Causal Learning,Annya Dahmani; Alyssa L Dayan; Alison Gopnik,,,imol2024.txt
+2,2024,paper,Safe Multi-Agent Navigation guided by Goal-Conditioned Safe Reinforcement Learning,Meng Feng; Viraj Parimi; Brian Williams,,,imol2024.txt
+2,2024,paper,Regulating augmentations during open-ended learning via phasic serotonergic signalling,Caroline Haimerl; Daniel McNamee,,,imol2024.txt
+2,2024,paper,Testing causal hypotheses through Hierarchical Reinforcement Learning,Anthony GX-Chen; Dongyan Lin; Mandana Samiei,,,imol2024.txt
+2,2024,paper,"First-Explore, then Exploit: Meta-Learning to Solve Hard Exploration-Exploitation Trade-Offs",Ben Norman; Jeff Clune,,,imol2024.txt
+2,2024,paper,Representing Positional Information in Generative World Models for Object Manipulation,Stefano Ferraro; Pietro Mazzaglia; Tim Verbelen; Bart Dhoedt; Sai Rajeswar Mudumba,,,imol2024.txt
+2,2024,paper,Fostering Intrinsic Motivation in Reinforcement Learning with Pre-trained Foundation Models,Alain Andres; Javier Del Ser,,,imol2024.txt
+2,2024,paper,A meta unit for co-constructing a computational scaffold model to guide human motor learning,Alexandra Moringen; Sascha Fleer; Kristina Yordanova,,,imol2024.txt
+2,2024,paper,Emergent Playful and Exploratory Behavior from the Maximum Occupancy Principle,Chiara Mastrogiuseppe; Ruben Moreno Bote,,,imol2024.txt
+2,2024,paper,Bayesian Online Non-Stationary Detection for Robust Reinforcement Learning,Alexander Shmakov; Pankaj Rajak; Yuhao Feng; Wojciech Kowalinski; Fei Wang,,,imol2024.txt
+2,2024,paper,Variational Learned Priors for Intrinsic Motivation,Jessica Nicholson; Joseph Goodier; Akshil Patel; Özgür Şimşek,,,imol2024.txt
+2,2024,paper,Emergence of Implicit World Models from Mortal Agents,Kazuya Horibe; Naoto Yoshida,,,imol2024.txt
+2,2024,paper,Hierarchical Orchestra of Policies,Tom Cannon; Özgür Şimşek,,,imol2024.txt
+2,2024,paper,Connecting Frameworks for Unsupervised Learning of Temporal Distance-Based Representations,John L Zhou; Shreyas Kaasyap; Jonathan Kao,,,imol2024.txt
+2,2024,paper,PreND: Enhancing Intrinsic Motivation in Reinforcement Learning through Pre-trained Network Distillation,Amin Davoodabadi; Negin Hashemi Dijujin; Mahdieh Soleymani,,,imol2024.txt
+2,2024,paper,Incentivizing Exploration With Causal Curiosity as Intrinsic Motivation,Elias DURAND; Mehdi Khamassi,,,imol2024.txt
+2,2024,paper,Skill Disentanglement in Reproducing Kernel Hilbert Space,Vedant Dave; Elmar Rueckert,,,imol2024.txt
+2,2024,paper,A Single Goal is All You Need,Grace Liu; Michael Tang; Benjamin Eysenbach,,,imol2024.txt
+2,2024,paper,OMNI-EPIC: Open-endedness via Models of human Notions of Interestingness with Environments Programmed in Code,Maxence Faldor; Jenny Zhang; Antoine Cully; Jeff Clune,,,imol2024.txt
+2,2024,paper,Bridging Natural Language and Emergent Representation in Hierarchical Reinforcement Learning,Zihe Ji; Sao Mai Nguyen; Mehdi Zadem,,,imol2024.txt
+2,2024,paper,Modeling Goal Selection with Program Synthesis,J. Byers; Bonan Zhao; Yael Niv,,,imol2024.txt
+2,2024,paper,Toward Universal and Interpretable World Models for Open-ended Learning Agents,Lancelot Da Costa,,,imol2024.txt
+2,2024,paper,From Laws to Motivation: Guiding Exploration through Law-Based Intrinsic Reasoning and Rewards,Ziyu Chen; Zhiqing Xiao; Xinbei Jiang; Junbo Zhao,,,imol2024.txt
+2,2024,paper,Modeling Cognitive Strategies in Teaching,Sevan Harootonian; Yael Niv; Tom Griffiths; Mark Ho,,,imol2024.txt
+2,2024,paper,Using adaptive intrinsic motivation in RL to model learning across development,Kai Sandbrink; Brian Christian; Linas Nasvytis; Christian Schroeder de Witt; Patrick Butlin,,,imol2024.txt
+2,2024,paper,SENSEI: Semantic Exploration Guided by Foundation Models to Learn Versatile World Models,Cansu Sancaktar; Christian Gumbsch; Andrii Zadaianchuk; Pavel Kolev; Georg Martius,,,imol2024.txt
+2,2024,paper,Prioritizing Compression Explains Human Perceptual Preferences,Francisco López; Bertram Shi; Jochen Triesch,,,imol2024.txt
+2,2024,session,Talks and panels,,,,imol2024.txt
+2,2024,talk,"Art of decision, science of nondoing",Anna Harutyunyan,Talks and panels,,imol2024.txt
+2,2024,talk,"Empowerment as causal learning, causal learning as empowerment: A bridge between Bayesian causal hypothesis testing and reinforcement learning",Alison Gopnik,Talks and panels,,imol2024.txt
+2,2024,talk,Agent Learning in Open-Endedness,Mikayel Samvelyan,Talks and panels,,imol2024.txt
+2,2024,talk,Knowledge as a sustainable source of internal rewards: How curiosity transforms into enduring interest,Kou Murayama,Talks and panels,,imol2024.txt
+2,2024,talk,"Hidden knobs: Mechanisms of flexible, goal-directed decision-making",Romy Froemer,Talks and panels,,imol2024.txt
+2,2024,talk,A Multi-agent Reinforcement Learning Study of Evolution of Communication and Teaching under Libertarian and Utilitarian Governing Systems,Aslan Satary Dizaji,Talks and panels,,imol2024.txt
+2,2024,talk,The Agent-Environment Boundary,Dhawal Gupta,Talks and panels,,imol2024.txt
+2,2024,talk,Model-Agnostic Meta-Learning with Open-Ended R,Aya Shabbar,Talks and panels,,imol2024.txt
+2,2024,talk,The Creative Act: Effective Exploration by Seeking Surprise,Julia Minarik,Talks and panels,,imol2024.txt
+2,2024,talk,We Urgently Need Intrinsically Kind Machines,Joshua Hewson,Talks and panels,,imol2024.txt
+2,2024,session,Organizers,,,,imol2024.txt
+2,2024,talk,Organizing committee,Cédric Colas (organizer); Nadia Ady (organizer); Junyi Chu (organizer); Cansu Sancaktar (organizer); Laetitia Teodorescu (organizer); Guy Davidson (organizer); Gaia Molinaro (organizer),Organizers,,imol2024.txt

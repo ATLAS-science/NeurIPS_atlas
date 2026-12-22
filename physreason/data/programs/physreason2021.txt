@@ -1,0 +1,22 @@
+# Physical Reasoning 2021, held with NeurIPS 2021
+# source: https://neurips.cc/virtual/2021/workshop/21842 (read 2026-12-22)
+Playful Interactions for Representation Learning | Sarah Young {Sarah Young Dblpfixbceb}; Pieter Abbeel {Pieter Abbeel Dblpaxpieterabbeel}; Lerrel Pinto {Lerrel Pinto Dblpbgixidae}
+Efficient and Interpretable Robot Manipulation with Graph Neural Networks | Yixin Lin {Yixin Lin Dblpcdgxjijb}; Austin Wang {Austin Wang Dblpcegxhhjh}; Eric Undersander {Eric Undersander Dblpcajxjjij}; Akshara Rai {Akshara Rai Dblpjcxbahcb}
+Vision-based system identification and 3D keypoint discovery using dynamics constraints | Miguel Jaques {Miguel Jaques Dblpbjixbddd}; Martin Asenov {Martin Asenov Dblpcdexigch}; Michael Burke {Michael Burke Dblphaxedfd}; Timothy Hospedales {Timothy Hospedales Dblpdcxdfef}
+3D Neural Scene Representations for Visuomotor Control | Yunzhu Li {Yunzhu Li Dblpbicxbidb}; Shuang Li {Shuang Li Dblpedxgcjeybd}; Vincent Sitzmann {Vincent Sitzmann Dblpbjcxbjfi}; Pulkit Agrawal {Pulkit Agrawal Dblpbejxcghcyb}; Antonio Torralba {Antonio Torralba Dblptxantoniobtorralba}
+Learning Graph Search Heuristics | Michal Pándy {Michal Pándy Dblpchjxgdbh}; Rex Ying {Rex Ying Dblpbhdxfcic}; Gabriele Corso {Gabriele Corso Dblpcgcxgejj}; Petar Veličković {Petar Veličković Dblpbiexehig}; Jure Leskovec {Jure Leskovec Dblplxjureleskovec}; Pietro Liò {Pietro Liò Dblplxpietrolio}
+Efficient Partial Simulation Quantitatively Explains Deviations from Optimal Physical Predictions | Ilona Bass {Ilona Bass Dblpbhfxjgie}; Kevin Smith {Kevin Smith Dblpahxecebyd}; Elizabeth Bonawitz {Elizabeth Bonawitz Dblpbdexacfi}; Tomer Ullman {Tomer Ullman Dblpgexbaedc}
+TorchDyn: Implicit Models and Neural Numerical Methods in PyTorch | Michael Poli {Michael Poli Dblpceixhfdi}; Stefano Massaroli {Stefano Massaroli Dblpcefxfibc}; Atsushi Yamashita {Atsushi Yamashita Dblpafxgigi}; Hajime Asama {Hajime Asama Dblpidxgjjc}; Jinkyoo Park {Jinkyoo Park Dblpbfgxhfdf}; Stefano Ermon {Stefano Ermon Dblpehxibdf}
+3D-OES: Viewpoint-Invariant Object-FactorizedEnvironment Simulators | Hsiao-Yu Tung {Hsiao-Yu Tung Dblpbjjxbggb}; Zhou Xian {Zhou Xian Dblpcfixfaca}; Mihir Prabhudesai {Mihir Prabhudesai Dblpcejxjcbe}; Katerina Fragkiadaki {Katerina Fragkiadaki Dblpcbxihia}
+DLO@Scale: A Large-scale Meta Dataset for Learning Non-rigid Object Pushing Dynamics | Robert Gieselmann {Robert Gieselmann Dblpcdbxfcgj}; Danica Kragic {Danica Kragic Dblpicxbcbb}; Florian T. Pokorny {Florian T. Pokorny Dblpbcgxbhhh}; Alberta Longhini {Alberta Longhini Dblpcihxjdff}
+AVoE: A Synthetic 3D Dataset on Understanding Violation of Expectation for Artificial Cognition | Arijit Dasgupta {Arijit Dasgupta Dblpdaexcceg}; Jiafei Duan {Jiafei Duan Dblpchfxjjhd}; Marcelo Ang Jr {Marcelo Ang Jr Dblpaxmhang}; Cheston Tan {Cheston Tan Dblpbdgxjdgg}
+Physics-guided Learning-based Adaptive Control on the SE(3) Manifold | Thai Duong {Thai Duong Dblpigxbaaheyb}; Nikolay Atanasov {Nikolay Atanasov Dblpbbhxcbbb}
+Neural NID Rules | Luca Viano {Luca Viano Dblpcgixibhj}; Johanni Brea {Johanni Brea Dblpgexbbbah}
+@session Talks and panels |
+@talk Talk | Nils Thuerey {Nils Thuerey Dblpecxehi}
+@talk Talk | Karen Liu
+@talk Talk | Kelsey Allen {Kelsey Allen Dblpbfdxjfci}
+@talk Talk | Kyle Cranmer {Kyle Cranmer Dblpcgxdcjc}
+@talk Talk | Shuran Song {Shuran Song Dblpbcdxeedd}
+@session Organizers |
+@talk Organizing committee | Krishna Murthy Jatavallabhula {Krishna Murthy Jatavallabhula Dblpbjcxhdje} [organizer]; Rika Antonova {Rika Antonova Dblpbhjxffad} [organizer]; Kevin Smith {Kevin Smith Dblpahxecebyd} [organizer]; Hsiao-Yu Tung {Hsiao-Yu Tung Dblpbjjxbggb} [organizer]; Florian Shkurti {Florian Shkurti Dblpcbxbaddd} [organizer]; Jeannette Bohg {Jeannette Bohg Dblpfcxhdhh} [organizer]; Josh Tenenbaum {Josh Tenenbaum Dblptxjoshuabtenenbaum} [organizer]

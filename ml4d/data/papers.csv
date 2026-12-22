@@ -1,0 +1,40 @@
+edition,year,kind,title,people,session,track,programme
+1,2017,session,Organizers,,,,ml4d2017.txt
+1,2017,talk,Organizing committee,William Herlands (organizer); Maria De-Arteaga (organizer),Organizers,,ml4d2017.txt
+2,2018,session,Organizers,,,,ml4d2018.txt
+2,2018,talk,Organizing committee,William Herlands (organizer); Maria De-Arteaga (organizer); Amanda Coston (organizer),Organizers,,ml4d2018.txt
+3,2019,paper,Risks of Using Non-verified Open Data: A case study on using Machine Learning techniques for predicting Pregnancy Outcomes in India,Anusua Trivedi; Sumit Mukherjee; Edmund Tse; Anne Ewing; Juan M. Lavista Ferres,,,ml4d2019.txt
+3,2019,paper,A Noxious Market for Personal Data,Abdul Abdulrahim; Michael Famoroti,,,ml4d2019.txt
+3,2019,paper,HumBug Zooniverse: a crowdsourced acoustic mosquito dataset,Ivan Kiskin; Adam D. Cobb; Lawrence Wang; Stephen Roberts,,,ml4d2019.txt
+3,2019,session,Organizers,,,,ml4d2019.txt
+3,2019,talk,Organizing committee,Maria De-Arteaga (organizer); Amanda Coston (organizer); Tejumade Afonja (organizer),Organizers,,ml4d2019.txt
+4,2020,session,Talks and panels,,,,ml4d2020.txt
+4,2020,invited,Resilient societies - A framework for AI systems,Anubha Sinha,Talks and panels,,ml4d2020.txt
+4,2020,invited,Artificial Intelligence in Earth Observation for the Developing World,Xiaoxiang Zhu,Talks and panels,,ml4d2020.txt
+4,2020,invited,Using Search Data to Inform Public Health in Africa,Elaine Nsoesie,Talks and panels,,ml4d2020.txt
+4,2020,invited,Colombian Mining Monitoring (CoMiMo) - detecting illegal mines using satellite data and Machine Learning,Santiago Saavedra,Talks and panels,,ml4d2020.txt
+4,2020,invited,Earth Observations and Machine Learning for Agricultural Development,Catherine Nakalembe,Talks and panels,,ml4d2020.txt
+4,2020,talk,Talk,Anubha Sinha,Talks and panels,,ml4d2020.txt
+4,2020,talk,Talk,Xiaoxiang Zhu,Talks and panels,,ml4d2020.txt
+4,2020,talk,Talk,Elaine Nsoesie,Talks and panels,,ml4d2020.txt
+4,2020,talk,Talk,Santiago Saavedra,Talks and panels,,ml4d2020.txt
+4,2020,talk,"Explainable Poverty Mapping using Social Media Data, Satellite Images, and Geospatial Information",Chiara Ledesma,Talks and panels,,ml4d2020.txt
+4,2020,talk,Unsupervised learning for economic risk evaluation in the context of Covid-19 pandemic,SANTIAGO CORTES,Talks and panels,,ml4d2020.txt
+4,2020,talk,Talk,Catherine Nakalembe,Talks and panels,,ml4d2020.txt
+4,2020,talk,Accurate and Scalable Matching of Translators to Displaced Persons for Overcoming Language Barriers,Thomas Vetterli,Talks and panels,,ml4d2020.txt
+4,2020,talk,Incorporating Healthcare Motivated Constraints in Restless Bandit Based Resource Allocation,Aviva Prins,Talks and panels,,ml4d2020.txt
+4,2020,talk,ML4D Townhall,Artur Dubrawski,Talks and panels,,ml4d2020.txt
+4,2020,talk,Best Paper / Poster Announcement,Aya Salama,Talks and panels,,ml4d2020.txt
+4,2020,panel,Discussion Panel with Amanda Coston,Amanda Coston; Elaine Nsoesie; Catherine Nakalembe; Santiago Saavedra; Xiaoxiang Zhu; Ernest Mwebaze,Talks and panels,,ml4d2020.txt
+4,2020,session,Organizers,,,,ml4d2020.txt
+4,2020,talk,Organizing committee,Tejumade Afonja (organizer); Konstantin Klemmer (organizer); Niveditha Kalavakonda (organizer); Oluwafemi Azeez (organizer); Aya Salama (organizer); Paula Rodriguez Diaz (organizer),Organizers,,ml4d2020.txt
+5,2021,paper,Leveraging machine learning for less developed languages: Progress on Urdu text detection,Hazrat Ali,,,ml4d2021.txt
+5,2021,paper,Sign-to-Speech Model for Sign Language Understanding: A Case Study of Nigerian Sign Language,Steven Kolawole; Opeyemi Osakuade; Nayan Saxena; Babatunde Kazeem Olorisade,,,ml4d2021.txt
+5,2021,paper,A Higher Purpose: Measuring Electricity Access Using High-Resolution Daytime Satellite Imagery,Zeal Shah; Simone Fobi; Gabriel Cadamuro; Jay Taneja,,,ml4d2021.txt
+5,2021,session,Talks and panels,,,,ml4d2021.txt
+5,2021,invited,AI for Social Impact: Results from Deployments for Public Health,Milind Tambe,Talks and panels,,ml4d2021.txt
+5,2021,invited,"Poverty Models in Action, Lessons from 3 Years of Working With the Public Sector",Stephanie Sy,Talks and panels,,ml4d2021.txt
+5,2021,invited,"Promise, Pitfalls and Priorities of Machine Learning and Human AI for Development and Democracy",Emmanuel F Letouzé,Talks and panels,,ml4d2021.txt
+5,2021,panel,Panel Session,Kathleen Siminyu; David Hughes; Alvaro Riascos; Bernardt Duvenhage,Talks and panels,,ml4d2021.txt
+5,2021,session,Organizers,,,,ml4d2021.txt
+5,2021,talk,Organizing committee,Paula Rodriguez Diaz (organizer); Konstantin Klemmer (organizer); Sally Simone Fobi (organizer); Oluwafemi Azeez (organizer); Niveditha Kalavakonda (organizer); Aya Salama (organizer); Tejumade Afonja (organizer),Organizers,,ml4d2021.txt

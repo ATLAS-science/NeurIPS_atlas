@@ -1,0 +1,588 @@
+edition,year,kind,title,people,session,track,programme
+1,2008,session,Organizers,,,,opt2008.txt
+1,2008,talk,Organizing committee,Suvrit Sra (organizer); Sebastian Nowozin (organizer); Vishwanathan S V N (organizer),Organizers,,opt2008.txt
+2,2009,session,Organizers,,,,opt2009.txt
+2,2009,talk,Organizing committee,Sebastian Nowozin (organizer); Suvrit Sra (organizer); S.V.N Vishwanthan (organizer); Stephen Wright (organizer),Organizers,,opt2009.txt
+3,2010,session,Organizers,,,,opt2010.txt
+3,2010,talk,Organizing committee,Suvrit Sra (organizer); Sebastian Nowozin (organizer); Stephen Wright (organizer),Organizers,,opt2010.txt
+4,2011,session,Organizers,,,,opt2011.txt
+4,2011,talk,Organizing committee,Suvrit Sra (organizer); Stephen Wright (organizer); Sebastian Nowozin (organizer),Organizers,,opt2011.txt
+5,2012,session,Organizers,,,,opt2012.txt
+5,2012,talk,Organizing committee,Suvrit Sra (organizer); Alekh Agarwal (organizer),Organizers,,opt2012.txt
+6,2013,session,Organizers,,,,opt2013.txt
+6,2013,talk,Organizing committee,Suvrit Sra (organizer); Alekh Agarwal (organizer),Organizers,,opt2013.txt
+7,2014,session,Organizers,,,,opt2014.txt
+7,2014,talk,Organizing committee,Zaid Harchaoui (organizer); Suvrit Sra (organizer); Alekh Agarwal (organizer); Martin Jaggi (organizer); Miro Dudik (organizer); Aaditya Ramdas (organizer); Jean Lasserre (organizer); Yoshua Bengio (organizer); Amir Beck (organizer),Organizers,,opt2014.txt
+8,2015,session,Organizers,,,,opt2015.txt
+8,2015,talk,Organizing committee,Suvrit Sra (organizer); Alekh Agarwal (organizer); Leon Bottou (organizer); Sashank J. Reddi (organizer),Organizers,,opt2015.txt
+9,2016,session,Organizers,,,,opt2016.txt
+9,2016,talk,Organizing committee,Suvrit Sra (organizer); Francis Bach (organizer); Sashank J. Reddi (organizer); Niao He (organizer),Organizers,,opt2016.txt
+10,2017,session,Organizers,,,,opt2017.txt
+10,2017,talk,Organizing committee,Suvrit Sra (organizer); Sashank J. Reddi (organizer); Alekh Agarwal (organizer); Benjamin Recht (organizer),Organizers,,opt2017.txt
+11,2020,paper,in Session 1 (Zoom),Sebastian Stich; Laurent Condat; Zhize Li; Ohad Shamir; Tiffany Vlaar; Mohammadi Zaki,,,opt2020.txt
+11,2020,paper,in Session 2 (Zoom),Martin Takac; Samuel Horváth; Guan-Horng Liu; Nicolas Loizou; Sharan Vaswani,,,opt2020.txt
+11,2020,paper,in Session 3 (Zoom),Mark Schmidt; Zhan Gao; Wenjie Li; Preetum Nakkiran; Denny Wu; Chengrun Yang,,,opt2020.txt
+11,2020,paper,in Session 4 (Zoom),Quanquan Gu; sanae lotfi; Charles Guille-Escuret; Tolga Ergen; Dongruo Zhou,,,opt2020.txt
+11,2020,session,Talks and panels,,,,opt2020.txt
+11,2020,invited,The Convexity of Learning Infinite-width Deep Neural Networks,Tong Zhang,Talks and panels,,opt2020.txt
+11,2020,invited,Adaptation and universality in first-order methods,Volkan Cevher,Talks and panels,,opt2020.txt
+11,2020,invited,Adaptive Sampling for Stochastic Risk-Averse Learning,Andreas Krause,Talks and panels,,opt2020.txt
+11,2020,invited,Practical Kronecker-factored BFGS and L-BFGS methods for training deep neural networks,Donald Goldfarb,Talks and panels,,opt2020.txt
+11,2020,invited,SGD without replacement: optimal rate analysis and more,Suvrit Sra,Talks and panels,,opt2020.txt
+11,2020,invited,Stochastic Geodesic Optimization,Ashia Wilson,Talks and panels,,opt2020.txt
+11,2020,invited,"Concentration for matrix products, and convergence of Oja’s algorithm for streaming PCA",Rachel Ward,Talks and panels,,opt2020.txt
+11,2020,invited,Fast convergence of stochastic subgradient method under interpolation,Michael Friedlander,Talks and panels,,opt2020.txt
+11,2020,invited,"Online nonnegative matrix factorization for Markovian and other real data, Deanna Needell and Hanbaek Lyu",Hanbake Lyu; Deanna Needell,Talks and panels,,opt2020.txt
+11,2020,talk,Constraint-Based Regularization of Neural Networks,Tiffany Vlaar,Talks and panels,,opt2020.txt
+11,2020,talk,Can We Find Near-Approximately-Stationary Points of Nonsmooth Nonconvex Functions?,Ohad Shamir,Talks and panels,,opt2020.txt
+11,2020,talk,Employing No Regret Learners for Pure Exploration in Linear Bandits,Mohammadi Zaki,Talks and panels,,opt2020.txt
+11,2020,talk,Distributed Proximal Splitting Algorithms with Rates and Acceleration,Laurent Condat,Talks and panels,,opt2020.txt
+11,2020,talk,PAGE: A Simple and Optimal Probabilistic Gradient Estimator for Nonconvex Optimization,Zhize Li,Talks and panels,,opt2020.txt
+11,2020,talk,"Adaptivity of Stochastic Gradient Methods for Nonconvex Optimization, Samuel Horvath",Samuel Horváth,Talks and panels,,opt2020.txt
+11,2020,talk,Stochastic Polyak Step-size for SGD: An Adaptive Learning Rate for Fast Convergence,Nicolas Loizou,Talks and panels,,opt2020.txt
+11,2020,talk,DDPNOpt: Differential Dynamic Programming Neural Optimizer,Guan-Horng Liu,Talks and panels,,opt2020.txt
+11,2020,talk,Adaptive Gradient Methods Converge Faster with Over-Parameterization (and you can do a line-search),Sharan Vaswani,Talks and panels,,opt2020.txt
+11,2020,talk,How to make your optimizer generalize better,Sharan Vaswani,Talks and panels,,opt2020.txt
+11,2020,talk,Variance Reduction on Adaptive Stochastic Mirror Descent,Wenjie Li,Talks and panels,,opt2020.txt
+11,2020,talk,"Learning Rate Annealing Can Provably Help Generalization, Even for Convex Problems",Preetum Nakkiran,Talks and panels,,opt2020.txt
+11,2020,talk,When Does Preconditioning Help or Hurt Generalization?,Denny Wu,Talks and panels,,opt2020.txt
+11,2020,talk,Incremental Greedy BFGS: An Incremental Quasi-Newton Method with Explicit Superlinear Rate,Zhan Gao,Talks and panels,,opt2020.txt
+11,2020,talk,TenIPS: Inverse Propensity Sampling for Tensor Completion,Chengrun Yang,Talks and panels,,opt2020.txt
+11,2020,talk,Stochastic Damped L-BFGS with controlled norm of the Hessian approximation,sanae lotfi,Talks and panels,,opt2020.txt
+11,2020,talk,A Study of Condition Numbers for First-Order Optimization,Charles Guille-Escuret,Talks and panels,,opt2020.txt
+11,2020,talk,Convex Programs for Global Optimization of Convolutional Neural Networks in Polynomial-Time,Tolga Ergen,Talks and panels,,opt2020.txt
+11,2020,talk,On the Convergence of Adaptive Gradient Methods for Nonconvex Optimization,Dongruo Zhou,Talks and panels,,opt2020.txt
+11,2020,session,Organizers,,,,opt2020.txt
+11,2020,talk,Organizing committee,Courtney Paquette (organizer); Mark Schmidt (organizer); Sebastian Stich (organizer); Quanquan Gu (organizer); Martin Takac (organizer),Organizers,,opt2020.txt
+12,2021,paper,in Session 1 (Zoom),Sebastian Stich; Futong Liu; Abdurakhmon Sadiev; Frederik Benzing; Simon Roburin,,,opt2021.txt
+12,2021,paper,in Session 2 (Zoom),Courtney Paquette; Chris Junchi Li; Jeffery Kline; Junhyung Lyle Kim; Pascal Esser,,,opt2021.txt
+12,2021,paper,in Session 3 (Zoom),Oliver Hinder; Wenhao Zhan; Akhilesh Soni; Grigory Malinovsky; Boyue Li,,,opt2021.txt
+12,2021,paper,in Session 4 (Zoom),Quanquan Gu; Agnieszka Słowik; Jacques Chen; Neha Wadia; Difan Zou,,,opt2021.txt
+12,2021,paper,Integer Programming Approaches To Subspace Clustering With Missing Data,Akhilesh Soni; Daniel Pimentel-Alarcón,,,opt2021.txt
+12,2021,paper,Farkas' Theorem of the Alternative for Prior Knowledge in Deep Networks,Jeffery Kline; Joseph Bockhorst,,,opt2021.txt
+12,2021,paper,Decentralized Personalized Federated Learning: Lower Bounds and Optimal Algorithm for All Personalization Modes,Abdurakhmon Sadiev; Ekaterina Borodich; Darina Dvinskikh; Aleksandr Beznosikov; Alexander Gasnikov,,,opt2021.txt
+12,2021,paper,Towards Modeling and Resolving Singular Parameter Spaces using Stratifolds,Pascal Esser; Frank Nielsen,,,opt2021.txt
+12,2021,paper,Spherical Perspective on Learning with Normalization Layers,Simon Roburin; Yann de Mont-Marin; Andrei Bursuc; Renaud Marlet; Patrick Pérez; Mathieu Aubry,,,opt2021.txt
+12,2021,paper,Optimization with Adaptive Step Size Selection from a Dynamical Systems Perspective,Neha Wadia; Michael Jordan; Michael Muehlebach,,,opt2021.txt
+12,2021,paper,Better Linear Rates for SGD with Data Shuffling,Grigory Malinovsky; Alibek Sailanbayev; Peter Richtarik,,,opt2021.txt
+12,2021,paper,Understanding the Generalization of Adam in Learning Neural Networks with Proper Regularization,Difan Zou; Yuan Cao; Yuanzhi Li; Quanquan Gu,,,opt2021.txt
+12,2021,paper,DESTRESS: Computation-Optimal and Communication-Efficient Decentralized Nonconvex Finite-Sum Optimization,Boyue Li; Zhize Li; Yuejie Chi,,,opt2021.txt
+12,2021,paper,Heavy-tailed noise does not explain the gap between SGD and Adam on Transformers,Jacques Chen; Frederik Kunstner; Mark Schmidt,,,opt2021.txt
+12,2021,paper,Acceleration and Stability of the Stochastic Proximal Point Algorithm,Junhyung Lyle Kim; Panos Toulis; Anastasios Kyrillidis,,,opt2021.txt
+12,2021,paper,Gaussian Graphical Models as an Ensemble Method for Distributed Gaussian Processes,Hamed Jalali; Gjergji Kasneci,,,opt2021.txt
+12,2021,paper,DAdaQuant: Doubly-adaptive quantization for communication-efficient Federated Learning,Robert Hönig; Yiren Zhao; Robert Mullins,,,opt2021.txt
+12,2021,paper,Barzilai and Borwein conjugate gradient method equipped with a non-monotone line search technique,Sajad Fathi Hafshejani; Daya Gaur; Shahadat Hossain; Robert Benkoczi,,,opt2021.txt
+12,2021,paper,Using a one dimensional parabolic model of the full-batch loss to estimate learning rates during training,Maximus Mutschler; Andreas Zell,,,opt2021.txt
+12,2021,paper,Community-based Layerwise Distributed Training of Graph Convolutional Networks,Hongyi Li; Junxiang Wang; Yongchao Wang; Yue Cheng; Liang Zhao,,,opt2021.txt
+12,2021,paper,Optimum-statistical Collaboration Towards Efficient Black-boxOptimization,Wenjie Li; Chi-Hua Wang; Guang Cheng,,,opt2021.txt
+12,2021,paper,COCO Denoiser: Using Co-Coercivity for Variance Reduction in Stochastic Convex Optimization,Manuel Madeira; Renato Negrinho; Joao Xavier; Pedro Aguiar,,,opt2021.txt
+12,2021,paper,Stochastic Learning Equation using Monotone Increasing Resolution of Quantization,Jinwuk Seok; Jeong-Si Kim,,,opt2021.txt
+12,2021,paper,Sign-RIP: A Robust Restricted Isometry Property for Low-rank Matrix Recovery,Jianhao Ma; Salar Fattahi,,,opt2021.txt
+12,2021,paper,Practice-Consistent Analysis of Adam-Style Methods,Zhishuai Guo; Yi Xu; Wotao Yin; Rong Jin; Tianbao Yang,,,opt2021.txt
+12,2021,paper,Towards Robust and Automatic Hyper-Parameter Tunning,Mathieu Tuli; Mahdi Hosseini; Konstantinos N Plataniotis,,,opt2021.txt
+12,2021,paper,Random-reshuffled SARAH does not need a full gradient computations,Aleksandr Beznosikov; Martin Takac,,,opt2021.txt
+12,2021,paper,Shifted Compression Framework: Generalizations and Improvements,Egor Shulgin; Peter Richtarik,,,opt2021.txt
+12,2021,paper,A New Scheme for Boosting with an Average Margin Distribution Oracle,Ryotaro Mitsuboshi; Kohei Hatano; Eiji Takimoto,,,opt2021.txt
+12,2021,paper,The Geometric Occam Razor Implicit in Deep Learning,Benoit Dherin; Michael Munn; David Barrett,,,opt2021.txt
+12,2021,paper,Escaping Local Minima With Stochastic Noise,Harshvardhan Harshvardhan; Sebastian Stich,,,opt2021.txt
+12,2021,paper,Faking Interpolation Until You Make It,Alasdair Paren; Rudra Poudel; Pawan K Mudigonda,,,opt2021.txt
+12,2021,paper,High Probability Step Size Lower Bound for Adaptive Stochastic Optimization,Katya Scheinberg; Miaolan Xie,,,opt2021.txt
+12,2021,paper,Adaptive Optimization with Examplewise Gradients,Julius Kunze; James Townsend; David Barber,,,opt2021.txt
+12,2021,paper,Structured Low-Rank Tensor Learning,Jayadev Naram; Tanmay Sinha; Pawan Kumar,,,opt2021.txt
+12,2021,paper,ANITA: An Optimal Loopless Accelerated Variance-Reduced Gradient Method,Zhize Li,,,opt2021.txt
+12,2021,paper,EF21 with Bells & Whistles: Practical Algorithmic Extensions of Modern Error Feedback,Peter Richtarik; Igor Sokolov; Ilyas Fatkhullin; Eduard Gorbunov; Zhize Li,,,opt2021.txt
+12,2021,paper,Stochastic Polyak Stepsize with a Moving Target,Robert Gower; Aaron Defazio; Mike Rabbat,,,opt2021.txt
+12,2021,paper,Last-Iterate Convergence of Saddle Point Optimizers via High-Resolution Differential Equations,Tatjana Chavdarova; Michael Jordan; Emmanouil Zampetakis,,,opt2021.txt
+12,2021,paper,"Towards Noise-adaptive, Problem-adaptive Stochastic Gradient Descent",Sharan Vaswani; Benjamin Dubois-Taine; Reza Babanezhad Harikandeh,,,opt2021.txt
+12,2021,paper,On Server-Side Stepsizes in Federated Optimization: Theory Explaining the Heuristics,Grigory Malinovsky; Konstantin Mishchenko; Peter Richtarik,,,opt2021.txt
+12,2021,paper,A Stochastic Momentum Method for Min-max Bilevel Optimization,Quanqi Hu; Bokun Wang; Tianbao Yang,,,opt2021.txt
+12,2021,paper,Deep Neural Networks pruning via the Structured Perspective Regularization,Matteo Cacciola; Andrea Lodi; Xinlin Li,,,opt2021.txt
+12,2021,paper,Efficient Calibration of Multi-Agent Market Simulators from Time Series with Bayesian Optimization,Yuanlu Bai; Svitlana Vyetrenko; Henry Lam; Tucker Balch,,,opt2021.txt
+12,2021,paper,Faster Perturbed Stochastic Gradient Methods for Finding Local Minima,Zixiang Chen; Dongruo Zhou; Quanquan Gu,,,opt2021.txt
+12,2021,paper,Adam vs. SGD: Closing the generalization gap on image classification,Aman Gupta; Rohan Ramanath; Jun Shi; Sathiya Keerthi,,,opt2021.txt
+12,2021,paper,Simulated Annealing for Neural Architecture Search,Shentong Mo; Jingfei Xia; Pinxu Ren,,,opt2021.txt
+12,2021,paper,Faster Quasi-Newton Methods for Linear Composition Problems,Betty Shea; Mark Schmidt,,,opt2021.txt
+12,2021,paper,On the convergence of stochastic extragradient for bilinear games using restarted iteration averaging,Chris Junchi Li; Yaodong Yu; Nicolas Loizou; Gauthier Gidel; Yi Ma; Nicolas Le Roux perso; Michael Jordan,,,opt2021.txt
+12,2021,paper,On the Relation between Distributionally Robust Optimization and Data Curation,Agnieszka Słowik; Leon Bottou,,,opt2021.txt
+12,2021,paper,Policy Mirror Descent for Regularized RL: A Generalized Framework with Linear Convergence,Wenhao Zhan; Shicong Cen; Baihe Huang; Yuxin Chen; Jason Lee; Yuejie Chi,,,opt2021.txt
+12,2021,paper,Understanding Memorization from the Perspective of Optimization via Efficient Influence Estimation,Futong Liu; Tao Lin; Martin Jaggi,,,opt2021.txt
+12,2021,session,Talks and panels,,,,opt2021.txt
+12,2021,talk,"Deep Learning: Success, Failure, and the Border between them",Shai Shalev-Shwartz,Talks and panels,,opt2021.txt
+12,2021,talk,Learning with Strange Gradients,Martin Jaggi,Talks and panels,,opt2021.txt
+12,2021,talk,The global optimization of functions with low effective dimension - better than worst-case?,Coralia Cartis,Talks and panels,,opt2021.txt
+12,2021,talk,Non-Euclidean Differentially Private Stochastic Convex Optimization,Cristóbal Guzmán,Talks and panels,,opt2021.txt
+12,2021,talk,Avoiding saddle points in nonsmooth optimization,Damek Davis,Talks and panels,,opt2021.txt
+12,2021,talk,Faster Empirical Risk Minimization,Jelena Diakonikolas,Talks and panels,,opt2021.txt
+12,2021,talk,Online Learning via Linear Programming,Yinyu Ye,Talks and panels,,opt2021.txt
+12,2021,talk,"Putting Randomized Matrix Algorithms in LAPACK, and Connections with Second-order Stochastic Optimization",Michael Mahoney,Talks and panels,,opt2021.txt
+12,2021,talk,"Fast, Exact Subsampled Natural Gradients and First-Order KFAC",Frederik Benzing,Talks and panels,,opt2021.txt
+12,2021,talk,"Fast, Exact Subsampled Natural Gradients and First-Order KFAC",Frederik Benzing,Talks and panels,,opt2021.txt
+12,2021,session,Organizers,,,,opt2021.txt
+12,2021,talk,Organizing committee,Courtney Paquette (organizer); Quanquan Gu (organizer); Oliver Hinder (organizer); Katya Scheinberg (organizer); Sebastian Stich (organizer); Martin Takac (organizer),Organizers,,opt2021.txt
+13,2022,paper,A Finite-Particle Convergence Rate for Stein Variational Gradient Descent,Jiaxin Shi; Lester Mackey,,,opt2022.txt
+13,2022,paper,Data-heterogeneity-aware Mixing for Decentralized Learning,Yatin Dandi; Anastasiia Koloskova; Martin Jaggi; Sebastian Stich,,,opt2022.txt
+13,2022,paper,Rieoptax: Riemannian Optimization in JAX,Saiteja Utpala; Andi Han; Pratik Kumar Jawanpuria; Bamdev Mishra,,,opt2022.txt
+13,2022,paper,TorchOpt: An Efficient library for Differentiable Optimization,Jie Ren; Xidong Feng; Bo Liu; Xuehai Pan; Yao Fu; Luo Mai; Yaodong Yang,,,opt2022.txt
+13,2022,paper,On the Implicit Geometry of Cross-Entropy Parameterizations for Label-Imbalanced Data,Tina Behnia; Ganesh Ramachandra Kini; Vala Vakilian; Christos Thrampoulidis,,,opt2022.txt
+13,2022,paper,Rethinking Sharpness-Aware Minimization as Variational Inference,Szilvia Ujváry; Zsigmond Telek; Anna Kerekes; Anna Mészáros; Ferenc Huszar,,,opt2022.txt
+13,2022,paper,TiAda: A Time-scale Adaptive Algorithm For Nonconvex Minimax Optimization,Xiang Li; Junchi YANG; Niao He,,,opt2022.txt
+13,2022,paper,Toward Understanding Why Adam Converges Faster Than SGD for Transformers,Yan Pan; Yuanzhi Li,,,opt2022.txt
+13,2022,paper,Bidirectional Adaptive Communication for Heterogeneous Distributed Learning,Dmitrii Avdiukhin; Vladimir Braverman; Nikita Ivkin; Sebastian Stich,,,opt2022.txt
+13,2022,paper,How Sharpness-Aware Minimization Minimizes Sharpness?,Kaiyue Wen; Tengyu Ma; Zhiyuan Li,,,opt2022.txt
+13,2022,paper,Strong Lottery Ticket Hypothesis with $\epsilon$–perturbation,Fangshuo Liao; Zheyang Xiong; Anastasios Kyrillidis,,,opt2022.txt
+13,2022,paper,Optimization for Robustness Evaluation beyond ℓp Metrics,Hengyue Liang; Buyun Liang; Ying Cui; Tim Mitchell; Ju Sun,,,opt2022.txt
+13,2022,paper,Neural Networks Efficiently Learn Low-Dimensional Representations with SGD,Alireza Mousavi-Hosseini; Sejun Park; Manuela Girotti; Ioannis Mitliagkas; Murat Erdogdu,,,opt2022.txt
+13,2022,paper,Nesterov Meets Optimism: Rate-Optimal Optimistic-Gradient-Based Method for Stochastic Bilinearly-Coupled Minimax Optimization,Chris Junchi Li; Angela Yuan; Gauthier Gidel; Michael Jordan,,,opt2022.txt
+13,2022,paper,Distributed Online and Bandit Convex Optimization,Kumar Kshitij Patel; Aadirupa Saha; Nati Srebro; Lingxiao Wang,,,opt2022.txt
+13,2022,paper,On Convexity and Linear Mode Connectivity in Neural Networks,David Yunis; Kumar Kshitij Patel; Pedro Savarese; Gal Vardi; Jonathan Frankle; Matthew Walter; Karen Livescu; Michael Maire,,,opt2022.txt
+13,2022,paper,Optimal Complexity in Non-Convex Decentralized Learning over Time-Varying Networks,Xinmeng Huang; Kun Yuan,,,opt2022.txt
+13,2022,paper,Target-based Surrogates for Stochastic Optimization,Jonathan Lavington; Sharan Vaswani; Reza Babanezhad Harikandeh; Mark Schmidt; Nicolas Le Roux,,,opt2022.txt
+13,2022,paper,Why (and When) does Local SGD Generalize Better than SGD?,Xinran Gu; Kaifeng Lyu; Longbo Huang; Sanjeev Arora,,,opt2022.txt
+13,2022,paper,Momentum Extragradient is Optimal for Games with Cross-Shaped Spectrum,Junhyung Lyle Kim; Gauthier Gidel; Anastasios Kyrillidis; Fabian Pedregosa,,,opt2022.txt
+13,2022,paper,Stochastic Adaptive Regularization Method with Cubics: A High Probability Complexity Bound,Katya Scheinberg; Miaolan Xie,,,opt2022.txt
+13,2022,paper,ProxSkip for Stochastic Variational Inequalities: A Federated Learning Algorithm for Provable Communication Acceleration,Siqi Zhang; Nicolas Loizou,,,opt2022.txt
+13,2022,paper,DIMENSION-REDUCED ADAPTIVE GRADIENT METHOD,Jingyang Li; Pan Zhou; Kuangyu Ding; Kim-Chuan Toh; Yinyu Ye,,,opt2022.txt
+13,2022,paper,Fast Convergence of Greedy 2-Coordinate Updates for Optimizing with an Equality Constraint,Amrutha Varshini Ramesh; Aaron Mishkin; Mark Schmidt,,,opt2022.txt
+13,2022,paper,Quadratic minimization: from conjugate gradients to an adaptive heavy-ball method with Polyak step-sizes,Baptiste Goujaud; Adrien Taylor; Aymeric Dieuleveut,,,opt2022.txt
+13,2022,paper,NCVX: A General-Purpose Optimization Solver for Constrained Machine and Deep Learning,Buyun Liang; Tim Mitchell; Ju Sun,,,opt2022.txt
+13,2022,paper,A Better Way to Decay: Proximal Gradient Training Algorithms for Neural Nets,Liu Yang; Jifan Zhang; Joseph Shenouda; Dimitris Papailiopoulos; Kangwook Lee; Robert Nowak,,,opt2022.txt
+13,2022,paper,Policy gradient finds global optimum of nearly linear-quadratic control systems,Yinbin Han; Meisam Razaviyayn; Renyuan Xu,,,opt2022.txt
+13,2022,paper,Relating Regularization and Generalization through the Intrinsic Dimension of Activations,Bradley Brown; Jordan Juravsky; Anthony Caterini; Gabriel Loaiza-Ganem,,,opt2022.txt
+13,2022,paper,The Importance of Temperature in Multi-Task Optimization,David Mueller; Mark Dredze; Nicholas Andrews,,,opt2022.txt
+13,2022,paper,Network Pruning at Scale: A Discrete Optimization Approach,Wenyu Chen; Riade Benbaki; Xiang Meng; Rahul Mazumder,,,opt2022.txt
+13,2022,paper,A Novel Stochastic Gradient Descent Algorithm for LearningPrincipal Subspaces,Charline Le Lan; Joshua Greaves; Jesse Farebrother; Mark Rowland; Fabian Pedregosa; Rishabh Agarwal; Marc Bellemare,,,opt2022.txt
+13,2022,paper,Nonsmooth Composite Nonconvex-Concave Minimax Optimization,Jiajin Li; Linglingzhi Zhu; Anthony Man-Cho So,,,opt2022.txt
+13,2022,paper,Decentralized Stochastic Optimization with Client Sampling,Ziwei Liu; Anastasiia Koloskova; Martin Jaggi; Tao Lin,,,opt2022.txt
+13,2022,paper,Escaping from Moderately Constrained Saddles,Dmitrii Avdiukhin; Grigory Yaroslavtsev,,,opt2022.txt
+13,2022,paper,Uniform Convergence and Generalization for Nonconvex Stochastic Minimax Problems,Siqi Zhang; Yifan Hu; Liang Zhang; Niao He,,,opt2022.txt
+13,2022,paper,Semi-Random Sparse Recovery in Nearly-Linear Time,Jonathan Kelner; Jerry Li; Allen Liu; Aaron Sidford; Kevin Tian,,,opt2022.txt
+13,2022,paper,Generalization of Decentralized Gradient Descent with Separable Data,Hossein Taheri; Christos Thrampoulidis,,,opt2022.txt
+13,2022,paper,Gradient dynamics of single-neuron autoencoders on orthogonal data,Nikhil Ghosh; Spencer Frei; Wooseok Ha; Bin Yu,,,opt2022.txt
+13,2022,paper,A Variable-Coefficient Nuclear Norm Penalty for Low Rank Inference,Nathan Wycoff; Ali Arab; Lisa Singh,,,opt2022.txt
+13,2022,paper,Exact Gradient Computation for Spiking Neural Networks,Jane Lee; Saeid Haghighatshoar; Amin Karbasi,,,opt2022.txt
+13,2022,paper,Linear Convergence Analysis of Neural Collapse with Unconstrained Features,Peng Wang; Huikang Liu; Can Yaras; Laura Balzano; Qing Qu,,,opt2022.txt
+13,2022,paper,The Solution Path of the Group Lasso,Aaron Mishkin; Mert Pilanci,,,opt2022.txt
+13,2022,paper,Conditional gradient-based method for bilevel optimization with convex lower-level problem,Ruichen Jiang; Nazanin Abolfazli; Aryan Mokhtari; Erfan Yazdandoost Hamedani,,,opt2022.txt
+13,2022,paper,Sufficient conditions for non-asymptotic convergence of Riemannian optimization methods,Vishwak Srinivasan; Ashia Wilson,,,opt2022.txt
+13,2022,paper,A Neural Tangent Kernel Perspective on Function-Space Regularization in Neural Networks,Zonghao Chen; Xupeng Shi; Tim G. J. Rudner; Qixuan Feng; Weizhong Zhang; Tong Zhang,,,opt2022.txt
+13,2022,paper,Annealed Training for Combinatorial Optimization on Graphs,Haoran Sun; Etash Guha; Hanjun Dai,,,opt2022.txt
+13,2022,paper,Clairvoyant Regret Minimization: Equivalence with Nemirovski’s Conceptual Prox Method and Extension to General Convex Games,Gabriele Farina; Christian Kroer; Chung-Wei Lee; Haipeng Luo,,,opt2022.txt
+13,2022,paper,Parameter Free Dual Averaging: Optimizing Lipschitz Functions in a Single Pass,Aaron Defazio; Konstantin Mishchenko,,,opt2022.txt
+13,2022,paper,Differentially Private Adaptive Optimization with Delayed Preconditioners,Tian Li; Manzil Zaheer; Ken Liu; Sashank J. Reddi; H. Brendan McMahan; Virginia Smith,,,opt2022.txt
+13,2022,paper,A Light-speed Linear Program Solver for Personalized Recommendation with Diversity Constraints,Miao Cheng; Haoyue Wang; Aman Gupta; Rahul Mazumder; Sathiya Selvaraj; Kinjal Basu,,,opt2022.txt
+13,2022,paper,adaStar: A Method for Adapting to Interpolation,Gary Cheng; John Duchi,,,opt2022.txt
+13,2022,paper,PyEPO: A PyTorch-based End-to-End Predict-then-Optimize Library with Linear Objective Function,Bo Tang; Elias Khalil,,,opt2022.txt
+13,2022,paper,Accelerating Perturbed Stochastic Iterates in Asynchronous Lock-Free Optimization,Kaiwen Zhou; Anthony Man-Cho So; James Cheng,,,opt2022.txt
+13,2022,paper,Neural DAG Scheduling via One-Shot Priority Sampling,Wonseok Jeon; Mukul Gagrani; Burak Bartan; Weiliang Zeng; Harris Teague; Piero Zappi; Christopher Lott,,,opt2022.txt
+13,2022,paper,Stochastic Gradient Estimator for Differentiable NAS,Libin Hou; Linyuan Wang; Qi Peng; Bin Yan,,,opt2022.txt
+13,2022,paper,Near-optimal decentralized algorithms for network dynamic optimization,Judy Gan; Yashodhan Kanoria; Xuan Zhang,,,opt2022.txt
+13,2022,paper,A Second-order Regression Model Shows Edge of Stability Behavior,Fabian Pedregosa; Atish Agarwala; Jeffrey Pennington,,,opt2022.txt
+13,2022,paper,"Online Min-max Optimization: Nonconvexity, Nonstationarity, and Dynamic Regret",Yu Huang; Yuan Cheng; Yingbin Liang; Longbo Huang,,,opt2022.txt
+13,2022,paper,Improved Deep Neural Network Generalization Using m-Sharpness-Aware Minimization,Kayhan Behdin; Qingquan Song; Aman Gupta; Sathiya Selvaraj; David Durfee; Ayan Acharya; Rahul Mazumder,,,opt2022.txt
+13,2022,paper,Reducing Communication in Nonconvex Federated Learning with a Novel Single-Loop Variance Reduction Method,Kazusato Oko; Shunta Akiyama; Tomoya Murata; Taiji Suzuki,,,opt2022.txt
+13,2022,paper,Fast Convergence of Random Reshuffling under Interpolation and the Polyak-Łojasiewicz Condition,Chen Fan; Christos Thrampoulidis; Mark Schmidt,,,opt2022.txt
+13,2022,paper,ZerO Initialization: Initializing Neural Networks with only Zeros and Ones,Jiawei Zhao; Florian Schaefer; Animashree Anandkumar,,,opt2022.txt
+13,2022,paper,Differentially Private Federated Learning with Normalized Updates,Rudrajit Das; Abolfazl Hashemi; Sujay Sanghavi; Inderjit Dhillon,,,opt2022.txt
+13,2022,paper,Adaptive Inexact Sequential Quadratic Programming via Iterative Randomized Sketching,Ilgee Hong; Sen Na; Mladen Kolar,,,opt2022.txt
+13,2022,paper,Enhanced Index Tracking via Differentiable Assets Sorting,Yuanyuan Liu; Yongxin Yang,,,opt2022.txt
+13,2022,paper,Learning deep neural networks by iterative linearisation,Adrian Goldwaser; Hong Ge,,,opt2022.txt
+13,2022,paper,Self-Stabilization: The Implicit Bias of Gradient Descent at the Edge of Stability,Alex Damian; Eshaan Nichani; Jason Lee,,,opt2022.txt
+13,2022,paper,Understanding Curriculum Learning in Policy Optimization for Online Combinatorial Optimization,Runlong Zhou; Yuandong Tian; YI WU; Simon Du,,,opt2022.txt
+13,2022,paper,Solving Constrained Variational Inequalities via a First-order Interior Point-based Method,Tong Yang; Michael Jordan; Tatjana Chavdarova,,,opt2022.txt
+13,2022,paper,"Mean-field analysis for heavy ball methods: Dropout-stability, connectivity, and global convergence",Diyuan Wu; Vyacheslav Kungurtsev; Marco Mondelli,,,opt2022.txt
+13,2022,paper,A Stochastic Prox-Linear Method for CVaR Minimization,Si Yi Meng; Vasileios Charisopoulos; Robert Gower,,,opt2022.txt
+13,2022,paper,Counterfactual Explanations Using Optimization With Constraint Learning,Donato Maragno; Tabea E. Röber; Ilker Birbil,,,opt2022.txt
+13,2022,paper,Accelerated Single-Call Methods for Constrained Min-Max Optimization,Yang Cai; Weiqiang Zheng,,,opt2022.txt
+13,2022,paper,Accelerated Algorithms for Monotone Inclusion and Constrained Nonconvex-Nonconcave Min-Max Optimization,Yang Cai; Argyris Oikonomou; Weiqiang Zheng,,,opt2022.txt
+13,2022,paper,Accelerated Riemannian Optimization: Handling Constraints to Bound Geometric Penalties,David Martinez-Rubio; Sebastian Pokutta,,,opt2022.txt
+13,2022,paper,Gradient Descent: Robustness to Adversarial Corruption,Fu-Chieh Chang; Farhang Nabiei; Pei-Yuan Wu; Alexandru Cioba; Sattar Vakili; Alberto Bernacchia,,,opt2022.txt
+13,2022,paper,Boosting as Frank-Wolfe,Ryotaro Mitsuboshi; Kohei Hatano; Eiji Takimoto,,,opt2022.txt
+13,2022,paper,RandProx: Primal-Dual Optimization Algorithms with Randomized Proximal Updates,Laurent Condat; Peter Richtarik,,,opt2022.txt
+13,2022,paper,A Unified Framework to Understand Decentralized and Federated Optimization Algorithms: A Multi-Rate Feedback Control Perspective,Xinwei Zhang; Nicola Elia; Mingyi Hong,,,opt2022.txt
+13,2022,paper,Stochastic Gradient Descent-Ascent: Unified Theory and New Efficient Methods,Aleksandr Beznosikov; Eduard Gorbunov; Hugo Berard; Nicolas Loizou,,,opt2022.txt
+13,2022,paper,Optimization using Parallel Gradient Evaluations on Multiple Parameters,Yash Chandak; Shiv Shankar; Venkata Gandikota; Philip Thomas; Arya Mazumdar,,,opt2022.txt
+13,2022,paper,An Accuracy Guaranteed Online Solver for Learning in Dynamic Feature Space,Diyang Li; Bin Gu,,,opt2022.txt
+13,2022,paper,Adaptive Methods for Nonconvex Continual Learning,Seungyub Han; Yeongmo Kim; Taehyun Cho; Jungwoo Lee,,,opt2022.txt
+13,2022,paper,Random initialisations performing above chance and how to find them,Frederik Benzing; Simon Schug; Robert Meier; Johannes von Oswald; Yassir Akram; Nicolas Zucchet; Laurence Aitchison; Angelika Steger,,,opt2022.txt
+13,2022,paper,On the Complexity of Finding Small Subgradients in Nonsmooth Optimization,Guy Kornowski; Ohad Shamir,,,opt2022.txt
+13,2022,paper,Solving a Special Type of Optimal Transport Problem by a Modified Hungarian Algorithm,Yiling Xie; Yiling Luo; Xiaoming Huo,,,opt2022.txt
+13,2022,paper,BOME! Bilevel Optimization Made Easy: A Simple First-Order Approach,Mao Ye; Bo Liu; Stephen Wright; Peter Stone; Qiang Liu,,,opt2022.txt
+13,2022,paper,On Convergence of Average-Reward Off-Policy Control Algorithms in Weakly-Communicating MDPs,Yi Wan; Richard Sutton,,,opt2022.txt
+13,2022,paper,Optimizing the Performative Risk under Weak Convexity Assumptions,Yulai Zhao,,,opt2022.txt
+13,2022,paper,Quantization based Optimization : Alternative Stochastic Approximation of Global Optimization,Jinwuk Seok; Changsik Cho,,,opt2022.txt
+13,2022,paper,Private Stochastic Optimization With Large Worst-Case Lipschitz Parameter: Optimal Rates for (Non-Smooth) Convex Losses & Extension to Non-Convex Losses,Andrew Lowy; Meisam Razaviyayn,,,opt2022.txt
+13,2022,session,Talks and panels,,,,opt2022.txt
+13,2022,talk,Stochastic Oracles and Where to Find Them,Katya Scheinberg,Talks and panels,,opt2022.txt
+13,2022,talk,Simple Fixes for Adaptive Gradient Methods for Nonconvex Min-Max Optimization,Niao He,Talks and panels,,opt2022.txt
+13,2022,talk,"Zico Kolter, Adapt like you train: How optimization at training time affects model finetuning and adaptation",J. Zico Kolter,Talks and panels,,opt2022.txt
+13,2022,talk,Efficiently Minimizing the Maximum Loss,Aaron Sidford,Talks and panels,,opt2022.txt
+13,2022,talk,Completing the Model Optimization Process by Correcting Patterns of Failure in Regression Tasks,Thomas Bonnier,Talks and panels,,opt2022.txt
+13,2022,session,Organizers,,,,opt2022.txt
+13,2022,talk,Organizing committee,Courtney Paquette (organizer); Sebastian Stich (organizer); Quanquan Gu (organizer); Cristóbal Guzmán (organizer); John Duchi (organizer),Organizers,,opt2022.txt
+14,2023,paper,*Escaping mediocrity: how two-layer networks learn hard generalized linear models* and *Last Iterate Convergence of Popov Method for Non-monotone Stochastic Variational Inequalities*,Bruno Loureiro; Daniil Vankov; Courtney Paquette,,,opt2023.txt
+14,2023,paper,*An Algorithm with Optimal Dimension-Dependence for Zero-Order Nonsmooth Nonconvex Stochastic Optimization* and *Practical Principled Policy Optimization for Finite MDPs*,Guy Kornowski; Michael Lu; Aaron Sidford,,,opt2023.txt
+14,2023,paper,*Dueling Optimization with a Monotone Adversary* and *High-Dimensional Prediction for Sequential Decision Making*,Naren Manoj; Georgy Noarov; Cristóbal Guzmán,,,opt2023.txt
+14,2023,paper,Det-CGD: Compressed Gradient Descent with Matrix Stepsizes for Non-Convex Optimization,Hanmin Li; Avetik Karagulyan; Peter Richtarik,,,opt2023.txt
+14,2023,paper,Accelerated Methods for Riemannian Min-Max Optimization Ensuring Bounded Geometric Penalties,David Martinez-Rubio; Christophe Roux; Christopher Criscitiello; Sebastian Pokutta,,,opt2023.txt
+14,2023,paper,Risk Bounds of Accelerated SGD for Overparameterized Linear Regression,Xuheng Li; Yihe Deng; Jingfeng Wu; Dongruo Zhou; Quanquan Gu,,,opt2023.txt
+14,2023,paper,Follow the flow: Proximal flow inspired multi-step methods,Yushen Huang; Yifan Sun,,,opt2023.txt
+14,2023,paper,A Predicting Clipping Asynchronous Stochastic Gradient Descent Method in Distributed Learning,Haoxiang Wang; Zhanhong Jiang; Chao Liu; Soumik Sarkar; Dongxiang Jiang; Young Lee,,,opt2023.txt
+14,2023,paper,Last Iterate Convergence of Popov Method for Non-monotone Stochastic Variational Inequalities,Daniil Vankov; Angelia Nedich; Lalitha Sankar,,,opt2023.txt
+14,2023,paper,Generalisable Agents for Neural Network Optimisation,Kale-ab Tessera; Callum R. Tilbury; Sasha Abramowitz; Ruan John de Kock; Omayma Mahjoub; Benjamin Rosman; Sara Hooker; Arnu Pretorius,,,opt2023.txt
+14,2023,paper,Accelerated gradient descent: A guaranteed bound for a heuristic restart strategy,Walaa Moursi; Stephen Vavasis; Viktor Pavlovic,,,opt2023.txt
+14,2023,paper,Adagrad Promotes Diffuse Solutions In Overparameterized Regimes,Andrew Rambidis; Jiayi Wang,,,opt2023.txt
+14,2023,paper,"Model-Free, Regret-Optimal Best Policy Identification in Online CMDPs",Zihan Zhou; Honghao Wei; Lei Ying,,,opt2023.txt
+14,2023,paper,Reducing Predict and Optimize to Convex Feasibility,Saurabh Mishra; Sharan Vaswani,,,opt2023.txt
+14,2023,paper,Diversity-adjusted adaptive step size,Parham Yazdkhasti; Xiaowen Jiang; Sebastian Stich,,,opt2023.txt
+14,2023,paper,Global CFR: Meta-Learning in Self-Play Regret Minimization,David Sychrovský; Michal Sustr; Michael Bowling; Martin Schmid,,,opt2023.txt
+14,2023,paper,Noise Injection Irons Out Local Minima and Saddle Points,Konstantin Mishchenko; Sebastian Stich,,,opt2023.txt
+14,2023,paper,How to Guess a Gradient,Utkarsh Singhal; Brian Cheung; Kartik Chandra; Jonathan Ragan-Kelley; Josh Tenenbaum; Tomaso Poggio; Stella X. Yu,,,opt2023.txt
+14,2023,paper,Stochastic FISTA Step Search Algorithm for Convex Optimization,Trang H. Tran; Lam Nguyen; Katya Scheinberg,,,opt2023.txt
+14,2023,paper,K-Spin Ising Model for Combinatorial Optimizations over Graphs: An Reinforcement Learning Approach,Xiao-Yang Liu; Ming Zhu,,,opt2023.txt
+14,2023,paper,Parameter-Agnostic Optimization under Relaxed Smoothness,Florian Hübler; Junchi YANG; Xiang Li; Niao He,,,opt2023.txt
+14,2023,paper,Escaping mediocrity: how two-layer networks learn hard generalized linear models,Luca Arnaboldi; Florent Krzakala; Bruno Loureiro; Ludovic Stephan,,,opt2023.txt
+14,2023,paper,The Expressive Power of Low-Rank Adaptation,Yuchen Zeng; Kangwook Lee,,,opt2023.txt
+14,2023,paper,FaDE: Fast DARTS Estimator on Hierarchical NAS Spaces,Simon Neumeyer; Julian J Stier; Michael Granitzer,,,opt2023.txt
+14,2023,paper,Nesterov Meets Robust Multitask Learning Twice,Yifan Kang; Kai Liu,,,opt2023.txt
+14,2023,paper,On the Interplay Between Stepsize Tuning and Progressive Sharpening,Vincent Roulet; Atish Agarwala; Fabian Pedregosa,,,opt2023.txt
+14,2023,paper,Why Adam Outperforms Gradient Descent on Language Models: A Heavy-Tailed Class Imbalance Problem,Robin Yadav; Frederik Kunstner; Mark Schmidt; Alberto Bietti,,,opt2023.txt
+14,2023,paper,"Level Set Teleportation: the Good, the Bad, and the Ugly",Aaron Mishkin; Alberto Bietti; Robert Gower,,,opt2023.txt
+14,2023,paper,An alternative approach to train neural networks using monotone variational inequality,Chen Xu; Xiuyuan Cheng; Yao Xie,,,opt2023.txt
+14,2023,paper,Safe Posterior Sampling for Constrained MDPs with Bounded Constraint Violation,Krishna C Kalagarla; Rahul Jain; Pierluigi Nuzzo,,,opt2023.txt
+14,2023,paper,Average-Constrained Policy Optimization,Akhil Agnihotri; Rahul Jain; Haipeng Luo,,,opt2023.txt
+14,2023,paper,A novel analysis of gradient descent under directional smoothness,Aaron Mishkin; Ahmed Khaled; Aaron Defazio; Robert Gower,,,opt2023.txt
+14,2023,paper,The Sharp Power Law of Local Search on Expanders,Nicholas Recker; Simina Branzei; Davin Choo,,,opt2023.txt
+14,2023,paper,Regret Bounds for Optimistic Follow The Leader: Applications in Portfolio Selection and Linear Regression,Sudeep Raja Putta; Shipra Agrawal,,,opt2023.txt
+14,2023,paper,Bandit-Driven Batch Selection for Robust Learning under Label Noise,Michal Lisicki; Mihai Nica; Graham Taylor,,,opt2023.txt
+14,2023,paper,Practical Principled Policy Optimization for Finite MDPs,Michael Lu; Matin Aghaei; Anant Raj; Sharan Vaswani,,,opt2023.txt
+14,2023,paper,Adaptive Gradient Methods at the Edge of Stability,Jeremy M Cohen; Behrooz Ghorbani; Shankar Krishnan; Naman Agarwal; Sourabh Medapati; Michal Badura; Daniel Suo; Zachary Nado; George Dahl; Justin Gilmer,,,opt2023.txt
+14,2023,paper,Large-scale Non-convex Stochastic Constrained Distributionally Robust Optimization,Qi Zhang; Shaofeng Zou; Yi Zhou; Lixin Shen; Ashley Prater-Bennette,,,opt2023.txt
+14,2023,paper,Information-Theoretic Trust Regions for Stochastic Gradient-Based Optimization,Philipp Dahlinger; Philipp Becker; Maximilian Hüttenrauch; Gerhard Neumann,,,opt2023.txt
+14,2023,paper,Decentralized Learning Dynamics in the Gossip Model,John Lazarsfeld; Dan Alistarh,,,opt2023.txt
+14,2023,paper,Almost multisecant BFGS quasi-Newton method,Mokhwa Lee; Yifan Sun,,,opt2023.txt
+14,2023,paper,From 6235149080811616882909238708 to 29: Vanilla Thompson Sampling Revisited,Bingshan Hu; Tianyue Zhang,,,opt2023.txt
+14,2023,paper,Utility-based Perturbed Gradient Descent: An Optimizer for Continual Learning,Mohamed Elsayed; Rupam Mahmood,,,opt2023.txt
+14,2023,paper,Revisiting Random Weight Perturbation for Efficiently Improving Generalization,Tao Li; Weihao weihao; Qinghua Tao; Zehao Lei; Yingwen Wu; Kun Fang; Mingzhen He; Xiaolin Huang,,,opt2023.txt
+14,2023,paper,MSL: An Adaptive Momentem-based Stochastic Line-search Framework,Chen Fan; Sharan Vaswani; Christos Thrampoulidis; Mark Schmidt,,,opt2023.txt
+14,2023,paper,Noise Stability Optimization for Flat Minima with Tight Rates,Haotian Ju; Dongyue Li; Hongyang Zhang,,,opt2023.txt
+14,2023,paper,Dueling Optimization with a Monotone Adversary,Avrim Blum; Meghal Gupta; Gene Li; Naren Manoj; Aadirupa Saha; Yuanyuan Yang,,,opt2023.txt
+14,2023,paper,Noise-adaptive (Accelerated) Stochastic Heavy-Ball Momentum,Anh Dang; Reza Babanezhad Harikandeh; Sharan Vaswani,,,opt2023.txt
+14,2023,paper,Unnormalized Density Estimation with Root Sobolev Norm Regularization,Mark Kozdoba; Binyamin Perets; Shie Mannor,,,opt2023.txt
+14,2023,paper,Accelerating Inexact HyperGradient Descent for Bilevel Optimization,Yang Haikuo; Luo Luo; Chris Junchi Li; Michael Jordan; Maryam Fazel,,,opt2023.txt
+14,2023,paper,High Dimensional Unbiased Estimation for Sequential Decision Making,Georgy Noarov; Ramya Ramalingam; Aaron Roth; Stephan Xie,,,opt2023.txt
+14,2023,paper,Efficient Learning in Polyhedral Games via Best Response Oracles,Darshan Chakrabarti; Gabriele Farina; Christian Kroer,,,opt2023.txt
+14,2023,paper,On the Convergence of Local SGD Under Third-Order Smoothness and Hessian Similarity,Ali Zindari; Ruichen Luo; Sebastian Stich,,,opt2023.txt
+14,2023,paper,Adam through a Second-Order Lens,Ross Clarke; Baiyu Su; José Miguel Hernández-Lobato,,,opt2023.txt
+14,2023,paper,How Over-Parameterization Slows Down Gradient Descent in Matrix Sensing: The Curses of Symmetry and Initialization,Nuoya Xiong; Lijun Ding; Simon Du,,,opt2023.txt
+14,2023,paper,Exploring Modern Evolution Strategies in Portfolio Optimization,Ramin Hasani; Abbas Ehsanfar; Greg Banis; Rusty Bealer; Amir Ahmadi,,,opt2023.txt
+14,2023,paper,Greedy Newton: Newton's Method with Exact Line Search,Betty Shea; Mark Schmidt,,,opt2023.txt
+14,2023,paper,A proximal augmented Lagrangian based algorithm for federated learning with constraints,Chuan He; Le Peng; Ju Sun,,,opt2023.txt
+14,2023,paper,Structured Inverse-Free Natural Gradient: Memory-Efficient & Numerically-Stable KFAC for Large Neural Nets,Wu Lin; Felix Dangel; Runa Eschenhagen; Kirill Neklyudov; Agustinus Kristiadi; Richard Turner; Alireza Makhzani,,,opt2023.txt
+14,2023,paper,Statistical Inference of Adaptive Inexact Stochastic Newton Method,Wei Kuang; Sen Na; Mihai Anitescu,,,opt2023.txt
+14,2023,paper,$f$-FERM: A Scalable Framework for Robust Fair Empirical Risk Minimization,Sina Baharlouei; Shivam Patel; Meisam Razaviyayn,,,opt2023.txt
+14,2023,paper,Oracle Efficient Algorithms for Groupwise Regret,Krishna Acharya; Eshwar Ram Arunachaleswaran; Juba Ziani; Aaron Roth; Sampath Kannan,,,opt2023.txt
+14,2023,paper,(Un)certainty selection methods for Active Learning on Label Distributions,James Spann; Christopher Homan,,,opt2023.txt
+14,2023,paper,SGD batch saturation for training wide neural networks,Chaoyue Liu; Dmitriy Drusvyatskiy; Misha Belkin; Damek Davis; Yian Ma,,,opt2023.txt
+14,2023,paper,Stochastic Variance-Reduced Newton: Accelerating Finite-Sum Minimization with Large Batches,Michal Derezinski,,,opt2023.txt
+14,2023,paper,Enhancing the Misreport Network for Optimal Auction Design,Haiying Wu; shuyuan you; Zhiqiang Zhuang; Kewen Wang; Zhe Wang,,,opt2023.txt
+14,2023,paper,Towards a Better Theoretical Understanding of Independent Subnetwork Training,Egor Shulgin; Peter Richtarik,,,opt2023.txt
+14,2023,paper,Adaptive Quasi-Newton and Anderson Acceleration Framework with Explicit Global (Accelerated) Convergence Rates,Damien Scieur,,,opt2023.txt
+14,2023,paper,Sion's Minimax Theorem in Geodesic Metric Spaces and a Riemannian Extragradient Algorithm,Peiyuan Zhang; Jingzhao Zhang; Suvrit Sra,,,opt2023.txt
+14,2023,paper,Cup Curriculum: Curriculum Learning on Model Capacity,Luca Scharr; Vanessa Toborek,,,opt2023.txt
+14,2023,paper,An Algorithm with Optimal Dimension-Dependence for Zero-Order Nonsmooth Nonconvex Stochastic Optimization,Guy Kornowski; Ohad Shamir,,,opt2023.txt
+14,2023,paper,Fair Minimum Representation Clustering,Connor Lawless; Oktay Gunluk,,,opt2023.txt
+14,2023,paper,Fair Representation in Submodular Subset Selection: A Pareto Optimization Approach,Adriano Fazzone; Yanhao Wang; Francesco Bonchi,,,opt2023.txt
+14,2023,paper,New Horizons in Parameter Regularization: A Constraint Approach,Jörg Franke; Michael Hefenbrock; Gregor Koehler; Frank Hutter,,,opt2023.txt
+14,2023,paper,Continually Adapting Optimizers Improve Meta-Generalization,Wenyi Wang; Louis Kirsch; Francesco Faccio; Mingchen Zhuge; Jürgen Schmidhuber,,,opt2023.txt
+14,2023,paper,Surrogate Minimization: An Optimization Algorithm for Training Large Neural Networks with Model Parallelism,Reza Asad; Reza Babanezhad Harikandeh; Issam Hadj Laradji; Nicolas Le Roux; Sharan Vaswani,,,opt2023.txt
+14,2023,paper,Pruning Neural Networks with Velocity-Constrained Optimization,Donghyun Oh; Jinseok Chung; Namhoon Lee,,,opt2023.txt
+14,2023,paper,Feature Selection in Generalized Linear models via the Lasso: To Scale or Not to Scale?,Anant Mathur; Sarat Moka,,,opt2023.txt
+14,2023,paper,DIRECT Optimisation with Bayesian Insights: Assessing Reliability Under Fixed Computational Budgets,Fu Wang; Zeyu Fu; Xiaowei Huang; Wenjie Ruan,,,opt2023.txt
+14,2023,paper,Understanding the Role of Optimization in Double Descent,Chris Liu; Jeffrey Flanigan,,,opt2023.txt
+14,2023,paper,Variance Reduced Model Based Methods: New rates and adaptive step sizes,Robert Gower; Frederik Kunstner; Mark Schmidt,,,opt2023.txt
+14,2023,paper,On the convergence of warped proximal iterations for solving nonmonotone inclusions and applications,Dimitri Papadimitriou; Bang Cong Vu,,,opt2023.txt
+14,2023,paper,On the Synergy Between Label Noise and Learning Rate Annealing in Neural Network Training,Stanley Wei; Tongzheng Ren; Simon Du,,,opt2023.txt
+14,2023,paper,Optimizing Group-Fair Plackett-Luce Ranking Models for Relevance and Ex-Post Fairness,Sruthi Gorantla; Eshaan Bhansali; Amit Deshpande; Anand Louis,,,opt2023.txt
+14,2023,paper,Contrastive Predict-and-Search for Mixed Integer Linear Programs,Taoan Huang; Aaron Ferber; Arman Zharmagambetov; Yuandong Tian; Bistra Dilkina,,,opt2023.txt
+14,2023,paper,Optimization dependent generalization bound for ReLU networks based on sensitivity in the tangent bundle,Dániel Rácz; Mihaly Petreczky; Balint Daroczy,,,opt2023.txt
+14,2023,paper,Riemannian Optimization for Euclidean Distance Geometry,Chandler Smith; Samuel Lichtenberg; HanQin Cai; Abiy Tasissa,,,opt2023.txt
+14,2023,paper,Testing Approximate Stationarity Concepts for Piecewise Smooth Functions,Lai Tian; Anthony Man-Cho So,,,opt2023.txt
+14,2023,paper,Multi-head CLIP: Improving CLIP with Diverse Representations and Flat Minima,Mo Zhou; Xiong Zhou; Erran Li Li; Stefano Ermon; Rong Ge,,,opt2023.txt
+14,2023,paper,DynaLay: An Introspective Approach to Dynamic Layer Selection for Deep Networks,Mrinal Mathur; Sergey Plis,,,opt2023.txt
+14,2023,paper,Optimal Transport for Kernel Gaussian Mixture Models,Jung Hun Oh; Rena Elkin; Anish Simhal; Jiening Zhu; Joseph Deasy; Allen Tannenbaum,,,opt2023.txt
+14,2023,paper,Stochastic Optimization under Hidden Convexity,Ilyas Fatkhullin; Niao He; Yifan Hu,,,opt2023.txt
+14,2023,paper,On Optimization Formulations of Finite Horizon MDPs,Rajat Vadiraj Dwaraknath; Lexing Ying,,,opt2023.txt
+14,2023,paper,Self-Taught Optimizer (STOP): Recursively Self-Improving Code Generation,Eric Zelikman; Eliana Lorch; Lester Mackey; Adam Tauman Kalai,,,opt2023.txt
+14,2023,paper,Learning Multi-Objective Optimization Problem Through Online Learning,Chaosheng Dong; Yijia Wang; Bo Zeng,,,opt2023.txt
+14,2023,session,Talks and panels,,,,opt2023.txt
+14,2023,talk,DoG is SGD’s best friend: toward tuning-free stochastic optimization,Yair Carmon,Talks and panels,,opt2023.txt
+14,2023,talk,Aiming towards the minimizers: fast convergence of SGD for overparameterized problems,Dmitriy Drusvyatskiy,Talks and panels,,opt2023.txt
+14,2023,talk,Evaluating Large-Scale Learning Systems,Virginia Smith,Talks and panels,,opt2023.txt
+14,2023,talk,Sharply predicting the behavior of complex iterative algorithms with random data,Ashwin Pananjady,Talks and panels,,opt2023.txt
+14,2023,talk,Provable Feature Learning in Gradient Descent,Jason Lee,Talks and panels,,opt2023.txt
+14,2023,talk,Non-Uniform Sampling and Adaptive Optimizers in Deep Learning,Thibault Lahire,Talks and panels,,opt2023.txt
+14,2023,talk,On the Parallel Complexity of Multilevel Monte Carlo in Stocahstic Gradient Descent,Kei Ishikawa,Talks and panels,,opt2023.txt
+14,2023,talk,GUC: Unsupervised non-parametric Global Clustering and Anomaly Detection,Chris Solomou,Talks and panels,,opt2023.txt
+14,2023,session,Organizers,,,,opt2023.txt
+14,2023,talk,Organizing committee,Cristóbal Guzmán (organizer); Courtney Paquette (organizer); Katya Scheinberg (organizer); Aaron Sidford (organizer); Sebastian Stich (organizer),Organizers,,opt2023.txt
+15,2024,paper,*On the Inherent Privacy of Two Point Zeroth Order Projected Gradient Descent* and Talk 2: *The Dimension Strikes Back with Gradients: Generalization of Gradient Methods in Stochastic Convex Optimization*,Devansh Gupta; Matan Schliserman,,,opt2024.txt
+15,2024,paper,*SOAP: Improving and Stabilizing Shampoo using Adam* and Talk 2: *μLO: Compute-Efficient Meta-Generalization of Learned Optimizers*,Depen Morwani; Benjamin Thérien,,,opt2024.txt
+15,2024,paper,*MindFlayer: Efficient Asynchronous Parallel SGD in the Presence of Heterogeneous and Random Worker Compute Times* and Talk 2: *Provable non-accelerations of the heavy-ball method*,Artavazd Maranjyan; Gauthier Gidel,,,opt2024.txt
+15,2024,paper,Remove Symmetries to Control Model Expressivity and Improve Optimization,Liu Ziyin; Yizhou Xu; Isaac Chuang,,,opt2024.txt
+15,2024,paper,Second-Order Forward-Mode Automatic Differentiation for Optimization,Adam Cobb; Atilim Gunes Baydin; Barak Pearlmutter; Susmit Jha,,,opt2024.txt
+15,2024,paper,Graph Neural Networks for Hyperparameter Inference in Ising Solvers,Edward Jiang; Timothee Leleu; Sam Reifenstein; Milin Doppalapudi,,,opt2024.txt
+15,2024,paper,Multimodal Federated Learning with Model Personalization,Ratun Rahman; Dinh C.Nguyen,,,opt2024.txt
+15,2024,paper,Local Curvature Descent: Squeezing More Curvature out of Standard and Polyak Gradient Descent,Peter Richtarik; Simone Maria Giancola; Dymitr Lubczyk; Robin Yadav,,,opt2024.txt
+15,2024,paper,"Old Optimizer, New Norm: An Anthology",Jeremy Bernstein; Laker Newhouse,,,opt2024.txt
+15,2024,paper,Improving Deep Learning Speed and Performance through Synaptic Neural Balance,Antonios Alexos; ian domingo; Pierre Baldi,,,opt2024.txt
+15,2024,paper,Uncoupled and Convergent Learning in Monotone Games under Bandit Feedback,Jing Dong; Baoxiang Wang; Yaoliang Yu,,,opt2024.txt
+15,2024,paper,Statistical Inference in Latent Convex Objectives with Stream Data,Rohan Chauhan; Emmanouil-Vasileios Vlatakis-Gkaragkounis; Michael Jordan,,,opt2024.txt
+15,2024,paper,On the Convergence of FedProx with Extrapolation and Inexact Prox,Hanmin Li; Peter Richtarik,,,opt2024.txt
+15,2024,paper,Tensor-GaLore: Memory-Efficient Training via Gradient Tensor Decomposition,Robert Joseph George; David Pitt; Jiawei Zhao; Jean Kossaifi; cheng Luo; Yuandong Tian; Animashree Anandkumar,,,opt2024.txt
+15,2024,paper,Neural Entropic Multimarginal Optimal Transport,Dor Tsur; Ziv Goldfeld; Kristjan Greenewald; haim permuter,,,opt2024.txt
+15,2024,paper,Addax: Resource-Efficient Fine-Tuning of Language Models with a Combination of Forward-Backward and Forward-Only Passes,Zeman Li; Xinwei Zhang; Peilin Zhong; Yuan Deng; Vahab Mirrokni; Meisam Razaviyayn,,,opt2024.txt
+15,2024,paper,Adaptive Partitioning Schemes for Black-Box Optimization,Raja Sunkara; Ardhendu S Tripathy,,,opt2024.txt
+15,2024,paper,Optimal Transport for Probabilistic Circuits,Adrian Ciotinga; YooJung Choi,,,opt2024.txt
+15,2024,paper,A Stochastic Algorithm for Sinkhorn Distance-Regularized Distributionally Robust Optimization,Yufeng Yang; Yi Zhou; Zhaosong Lu,,,opt2024.txt
+15,2024,paper,Accelerated Stability in Performative Prediction,Pedram Khorsandi; Rushil Gupta; Mehrnaz Mofakhami; Simon Lacoste-Julien; Gauthier Gidel,,,opt2024.txt
+15,2024,paper,Consensus Based Optimization Accelerates Gradient Descent,Anagha Satish; Ricardo Baptista; Franca Hoffmann,,,opt2024.txt
+15,2024,paper,Understanding Critical Batch Sizes: Scheduling and Batch-Size Invariance in Data-constrained Pre-training,Hanlin Zhang; Depen Morwani; Nikhil Vyas; Jingfeng Wu; Difan Zou; Udaya Ghai; Dean Foster; Sham Kakade,,,opt2024.txt
+15,2024,paper,Efficient Levenberg-Marquat for SLAM,Amir Belder; REFAEL VIVANTI,,,opt2024.txt
+15,2024,paper,Langevin Dynamics: A Unified Perspective on Optimization via Lyapunov Potentials,August Chen; Ayush Sekhari; Karthik Sridharan,,,opt2024.txt
+15,2024,paper,On the Inherent Privacy of Two Point Zeroth Order Projected Gradient Descent,Devansh Gupta; Meisam Razaviyayn; Vatsal Sharan,,,opt2024.txt
+15,2024,paper,An Elementary Predictor Obtaining 2\sqrt{T} Distance to Calibration,Eshwar Ram Arunachaleswaran; Natalie Collina; Aaron Roth; Mirah Shi,,,opt2024.txt
+15,2024,paper,Simple and Scalable Federated Learning with Uncertainty via Improved Variational Online Newton,Shivam Pal; Aishwarya Gupta; Saqib Sarwar; Piyush Rai,,,opt2024.txt
+15,2024,paper,A fast and efficient randomized quasi-Newton method,Danny Duan; Hanbaek Lyu,,,opt2024.txt
+15,2024,paper,"WASH: Train your Ensemble with Communication-Efficient Weight Shuffling, then Average",Louis Fournier; Adel Nabli; Masih Aminbeidokhti; Marco Pedersoli; Eugene Belilovsky; Edouard Oyallon,,,opt2024.txt
+15,2024,paper,Dense Backpropagation Improves Routing for Sparsely-Gated Mixture-of-Experts,Ashwinee Panda; Vatsal Baherwani; Zain Sarwar; Benjamin Thérien; Stephen Rawls; Sambit Sahu; Supriyo Chakraborty; Tom Goldstein,,,opt2024.txt
+15,2024,paper,Normalization Matters for Optimization Performance on Graph Neural Networks,Alan Milligan; Frederik Kunstner; Hamed Shirzad; Mark Schmidt; Danica J. Sutherland,,,opt2024.txt
+15,2024,paper,AdEMAMix: Better and Faster Training with Older Gradients,Matteo Pagliardini; Pierre Ablin; David Grangier,,,opt2024.txt
+15,2024,paper,Batch size invariant Adam,Xi Wang; Laurence Aitchison,,,opt2024.txt
+15,2024,paper,Cyclic Data Parallelism for Efficient Parallelism of Deep Neural Networks,Louis Fournier; Edouard Oyallon,,,opt2024.txt
+15,2024,paper,Neural Networks with Complex-Valued Weights Have No Spurious Local Minima,Xingtu Liu,,,opt2024.txt
+15,2024,paper,High Dimensional First Order Mini-Batch Algorithms on Quadratic Problems,Andrew Cheng; Kiwon Lee; Courtney Paquette,,,opt2024.txt
+15,2024,paper,Amplitude Modulated Riemannian Optimization for QAP,Timothee Leleu; Aron Vizkeleti; Sam Reifenstein,,,opt2024.txt
+15,2024,paper,A Continuous Variable Optimization method for the Quadratic Assignment Problem,Aron Vizkeleti; Timothee Leleu,,,opt2024.txt
+15,2024,paper,Aligned Multi-Objective Optimization,Yonathan Efroni; Daniel Jiang; Ben Kretzu; Jalaj Bhandari; Zheqing Zhu; Karen Ullrich,,,opt2024.txt
+15,2024,paper,SICNN: Sparsity-induced Input Convex Neural Network for Optimal Transport,Peter Chen; Yue Xie; Qingpeng Zhang,,,opt2024.txt
+15,2024,paper,Deconstructing What Makes a Good Optimizer for Language Models,Rosie Zhao; Depen Morwani; David Brandfonbrener; Nikhil Vyas; Sham Kakade,,,opt2024.txt
+15,2024,paper,Scalable Second-Order Optimization Algorithms for Minimizing Low-rank Functions,Edward Tansley; Coralia Cartis,,,opt2024.txt
+15,2024,paper,Role of Parametrization in Learning Dynamics of Recurrent Neural Networks,Adwait Datar; Chinmay Datar; Zahra Monfared; Felix Dietrich,,,opt2024.txt
+15,2024,paper,SOAP: Improving and Stabilizing Shampoo using Adam,Nikhil Vyas; Depen Morwani; Rosie Zhao; Itai Shapira; David Brandfonbrener; Lucas Janson; Sham Kakade,,,opt2024.txt
+15,2024,paper,Fast Convergence of Softmax Policy Mirror Ascent for Bandits & Tabular MDPs,Reza Asad; Reza Babanezhad Harikandeh; Issam Hadj Laradji; Nicolas Le Roux; Sharan Vaswani,,,opt2024.txt
+15,2024,paper,A Unified Convergence Theory for Large Language Model Efficient Fine-tuning,Zhanhong Jiang; Nastaran Saadati; Aditya Balu; Minh Pham; Joshua R Waite; Nasla Saleem; Chinmay Hegde; Soumik Sarkar,,,opt2024.txt
+15,2024,paper,KFOpt: Noise Reduction with Kalman Filter for Improving Differentially Private Optimization,Xinwei Zhang; Zhiqi Bu; Borja Balle; Mingyi Hong; Meisam Razaviyayn; Vahab Mirrokni,,,opt2024.txt
+15,2024,paper,"Connections between Schedule-Free SGD, Accelerated SGD Variants, and Weight Averaging",Depen Morwani; Nikhil Vyas; Hanlin Zhang; Sham Kakade,,,opt2024.txt
+15,2024,paper,On the Hypomonotone Class of Variational Inequalities,Khaled Alomar; Tatjana Chavdarova,,,opt2024.txt
+15,2024,paper,Nonlinear tomographic reconstruction via nonsmooth optimization,Vasileios Charisopoulos; Rebecca Willett,,,opt2024.txt
+15,2024,paper,"Path Integral Optimiser: Global Optimisation via Neural Schr\""odinger-F\""ollmer Diffusion",Max McGuinness; Eirik Fladmark; Francisco Vargas,,,opt2024.txt
+15,2024,paper,On the Hardness of Meaningful Local Guarantees in Nonsmooth Nonconvex Optimization,Guy Kornowski; Swati Padmanabhan; Ohad Shamir,,,opt2024.txt
+15,2024,paper,MindFlayer: Efficient Asynchronous Parallel SGD in the Presence of Heterogeneous and Random Worker Compute Times,Artavazd Maranjyan; Omar Shaikh Omar; Peter Richtarik,,,opt2024.txt
+15,2024,paper,Multi Objective Regionalized Bayesian Optimization via Entropy Search,Thomas James; Sinnu Thomas,,,opt2024.txt
+15,2024,paper,Incentivizing Truthful Collaboration in Heterogeneous Federated Learning,Dimitar Chakarov; Nikita Tsoy; Kristian Minchev; Nikola Konstantinov,,,opt2024.txt
+15,2024,paper,Solving hidden monotone variational inequalities with surrogate losses,Ryan D& x27 Orazio; Danilo Vucetic; Zichu Liu; Junhyung Lyle Kim; Ioannis Mitliagkas; Gauthier Gidel,,,opt2024.txt
+15,2024,paper,Linear Attention Sequence Parallelism,Weigao Sun; Zhen Qin; Dong Li; Xuyang Shen; Yu Qiao; Yiran Zhong,,,opt2024.txt
+15,2024,paper,Revisiting the Initial Steps in Adaptive Gradient Descent Optimization,ABULIKEMU ABUDUWEILI; Changliu Liu,,,opt2024.txt
+15,2024,paper,Modularity aided consistent attributed graph clustering via coarsening,Samarth Bhatia; Yukti Makhija; Manoj Kumar; Sandeep Kumar,,,opt2024.txt
+15,2024,paper,On the Crucial Role of Initialization for Matrix Factorization,Bingcong Li; Liang Zhang; Aryan Mokhtari; Niao He,,,opt2024.txt
+15,2024,paper,Memory-Efficient Large Language Model (LLM) Training and Fine-Tuning via Gradient Subspace Tracking,Sahar Rajabi; Sirisha Rambhatla,,,opt2024.txt
+15,2024,paper,"ACCO: Accumulate while you Communicate, Hiding Communications in Distributed LLM Training",Adel Nabli; Louis Fournier; Pierre ERBACHER; Louis Serrano; Eugene Belilovsky; Edouard Oyallon,,,opt2024.txt
+15,2024,paper,Stochastic Proximal Point Methods for Monotone Inclusions under Expected Similarity,Abdurakhmon Sadiev; Laurent Condat; Peter Richtarik,,,opt2024.txt
+15,2024,paper,Pseudo-Asynchronous Local SGD: Robust and Efficient Data-Parallel Training,Hiroki Naganuma; Xinzhi Zhang; Man-Chung Yue; Ioannis Mitliagkas; Russell J. Hewett; Philipp Witte; Yin Tat Lee,,,opt2024.txt
+15,2024,paper,Weak to Strong Learning from Aggregate Labels,Yukti Makhija; Rishi Saket,,,opt2024.txt
+15,2024,paper,Scaling Collapse Reveals Universal Dynamics in Compute-Optimally Trained Neural Networks,Shikai Qiu; Atish Agarwala; Lechao Xiao; Jeffrey Pennington,,,opt2024.txt
+15,2024,paper,Stop Being So Positive: Negative Step Sizes in Second-Order Methods,Betty Shea; Mark Schmidt,,,opt2024.txt
+15,2024,paper,Structured Regularization on the SPD Manifold,Andrew Cheng; Melanie Weber,,,opt2024.txt
+15,2024,paper,Dual Feature Reduction for the Sparse-Group Lasso and its Adaptive Variant,Fabio Feser; Marina Evangelou,,,opt2024.txt
+15,2024,paper,Communication-Efficient Loss Minimization over Heterogeneous Data with Federated Hierarchical Ensemble Aggregation via Distillation,Sayantan Chowdhury; Ben Liang; Ali Tizghadam; Ilijc Albanese,,,opt2024.txt
+15,2024,paper,Memory Efficient Adaptive Stochastic Optimization via Subset-Norm,Thien H Nguyen; Huy Nguyen,,,opt2024.txt
+15,2024,paper,Spurious Stationarity and Hardness Results for Mirror Descent,He Chen; Jiajin Li; Anthony Man-Cho So,,,opt2024.txt
+15,2024,paper,LoCoDL: Communication-Efficient Distributed Learning with Local Training and Compression,Laurent Condat; Artavazd Maranjyan; Peter Richtarik,,,opt2024.txt
+15,2024,paper,Discrete-Continuous Variational Optimization with Local Gradients,Jonathan Warrell; Francesco Alesiani; Cameron Smith; Anja Mösch; Martin Renqiang Min,,,opt2024.txt
+15,2024,paper,Differentially Private Random Block Coordinate Descent,Artavazd Maranjyan; Abdurakhmon Sadiev; Peter Richtarik,,,opt2024.txt
+15,2024,paper,$\mu$LO: Compute-Efficient Meta-Generalization of Learned Optimizers,Benjamin Thérien; Charles-Étienne Joseph; Boris Knyazev; Edouard Oyallon; Irina Rish; Eugene Belilovsky,,,opt2024.txt
+15,2024,paper,SPAM: Stochastic Proximal Point Method with Momentum Variance Reduction for Nonconvex Cross-Device Federated Learning,Avetik Karagulyan; Egor Shulgin; Abdurakhmon Sadiev; Peter Richtarik,,,opt2024.txt
+15,2024,paper,The Dimension Strikes Back with Gradients: Generalization of Gradient Methods in Stochastic Convex Optimization,Matan Schliserman; Uri Sherman; Tomer Koren,,,opt2024.txt
+15,2024,paper,On Convergence of SGD with Adaptive Clipping,Egor Shulgin; Peter Richtarik,,,opt2024.txt
+15,2024,paper,Optimizing Attention,Hanno Ackermann; Hong Cai; Markus Nagel; Leyla Mirvakhabova; Farhad G. Zanjani; Fatih Porikli,,,opt2024.txt
+15,2024,paper,The Crucial Role of Samplers in Online Direct Preference Optimization,Ruizhe Shi; Runlong Zhou; Simon Du,,,opt2024.txt
+15,2024,paper,Applications of fractional calculus in learned optimization,Teodor Szente; James Harrison; Mihai Zanfir; Cristian Sminchisescu,,,opt2024.txt
+15,2024,paper,Stochastic Quasi-Variational Inequalities: Convergence Analysis Beyond Strong Monotonicity,Zeinab Alizadeh; Afrooz Jalilzadeh,,,opt2024.txt
+15,2024,paper,From Gradient Clipping to Normalization for Heavy Tailed SGD,Florian Hübler; Ilyas Fatkhullin; Niao He,,,opt2024.txt
+15,2024,paper,Estimating Vote Choice in U.S. Elections with Approximate Poisson-Binomial Logistic Regression,Nic Fishman; Evan Rosenman,,,opt2024.txt
+15,2024,paper,u-$\mu$P: The Unit-Scaled Maximal Update Parametrization,Charles Blake; Constantin Eichenberg; Josef Dean; Lukas Balles; Luke Prince; Björn Deiseroth; Andres Felipe Cruz-Salinas; Carlo Luschi; Samuel Weinbach; Douglas Orr,,,opt2024.txt
+15,2024,paper,Personalized Federated Learning via Low-Rank Matrix Factorization,Ali Dadras; Sebastian Stich; Alp Yurtsever,,,opt2024.txt
+15,2024,paper,Online Nonconvex Bilevel Optimization with Bregman Divergences,Jason Bohne; David Rosenberg; Gary Kazantsev; Pawel Polak,,,opt2024.txt
+15,2024,paper,Learning Morphisms with Gauss-Newton Approximation for Growing Networks,Neal G. Lawton; Aram Galstyan; Greg Ver Steeg,,,opt2024.txt
+15,2024,paper,A Second-Order Algorithm for Empirical Group Distributionally Robust Regression,Naren Manoj; Kumar Kshitij Patel,,,opt2024.txt
+15,2024,paper,Partially Observed Trajectory Inference using Optimal Transport and a Dynamics Prior,Anming Gu; Edward Chien; Kristjan Greenewald,,,opt2024.txt
+15,2024,paper,BlockLLM: Memory-Efficient Adaptation of LLMs by Selecting and Optimizing the Right Coordinate Blocks,Amrutha Varshini Ramesh; Vignesh Ganapathiraman; Issam Hadj Laradji; Mark Schmidt,,,opt2024.txt
+15,2024,paper,Nonmonotone Line Searches Operate at the Edge of Stability,Curtis Fox; Leonardo Galli; Mark Schmidt; Holger Rauhut,,,opt2024.txt
+15,2024,paper,Glocal Smoothness: Line Search can really help!,Curtis Fox; Mark Schmidt,,,opt2024.txt
+15,2024,paper,Dueling in the Dark: An Efficient and Optimal Mirror Descent Approach for Online Optimization with Adversarial Preferences,Aadirupa Saha; Barry-John Theobald; Yonathan Efroni,,,opt2024.txt
+15,2024,paper,Communication-efficient Algorithms Under Generalized Smoothness Assumptions,SARIT KHIRIRAT; Abdurakhmon Sadiev; Artem Riabinin; Eduard Gorbunov; Peter Richtarik,,,opt2024.txt
+15,2024,paper,Policy Optimization for Strictly Batch Imitation Learning,Rishabh Agrawal; Nathan Dahlin; Rahul Jain; Ashutosh Nayyar,,,opt2024.txt
+15,2024,paper,Understanding Adam Requires Better Rotation Dependent Assumptions,Tianyue Zhang; Lucas Maes; Charles Guille-Escuret; Alexia Jolicoeur-Martineau; Ioannis Mitliagkas; Simon Lacoste-Julien; Damien Scieur,,,opt2024.txt
+15,2024,paper,Aggregating Data for Optimal and Private Learning,Sushant Agarwal; Yukti Makhija; Rishi Saket; Aravindan Raghuveer,,,opt2024.txt
+15,2024,paper,Intuitive Analysis of the Quantization based Optimization : From establishing a SDE to Quantum Mechanical Perspective,Jinwuk Seok; Changsik Cho,,,opt2024.txt
+15,2024,paper,In the Search for Optimal Portfolios of Counterstrategies in the Large Imperfect Information Games,Karolina Drabent; David Milec; Ondrej Kubicek; Viliam Lisy,,,opt2024.txt
+15,2024,paper,Lion's sign noise can make training more stable,Simon Elistratov; Andrey Podivilov; Timofei Iuzhakov; Dmitry Vetrov,,,opt2024.txt
+15,2024,paper,Dimensionality Reduction Techniques for Global Bayesian Optimisation,Luo Long; Coralia Cartis; Paz Fink Shustin,,,opt2024.txt
+15,2024,paper,Multi-Layer Transformers Gradient Can be Approximated in Almost Linear Time,Yingyu Liang; Zhizhou Sha; Zhenmei Shi; Zhao Song; Yufa Zhou,,,opt2024.txt
+15,2024,session,Talks and panels,,,,opt2024.txt
+15,2024,talk,"Optimizing Optimization Methods with Computer Assistance, Ben Grimmer",Benjamin Grimmer,Talks and panels,,opt2024.txt
+15,2024,talk,Catapults in SGD: spikes in the training loss and their impact on generalization through feature learning,Misha Belkin,Talks and panels,,opt2024.txt
+15,2024,talk,Acceleration by Stepsize Hedging,Jason Altschuler,Talks and panels,,opt2024.txt
+15,2024,talk,Online Learning Guided Quasi-Newton Methods: Improved Global Non-asymptotic Guarantees,Aryan Mokhtari,Talks and panels,,opt2024.txt
+15,2024,talk,"Future of OPT-ML, Discussion",Cristóbal Guzmán,Talks and panels,,opt2024.txt
+15,2024,talk,Extra-Gradient and Optimistic Gradient Descent Converge in Iterates Faster than $O(1/\sqrt{T})$ in All Monotone Lipschitz Variational Inequalities,Kimon Antonakopoulos,Talks and panels,,opt2024.txt
+15,2024,talk,"A theoretical study of the $(L_0,L_1)$-smoothness condition in deep learning",Y Cooper,Talks and panels,,opt2024.txt
+15,2024,talk,Hierarchical Simplicity Bias of Neural Networks,Zhehang Du,Talks and panels,,opt2024.txt
+15,2024,talk,Fast decentralized gradient tracking for federated learning with local updates: From mini to minimax optimization,Chris Junchi Li,Talks and panels,,opt2024.txt
+15,2024,session,Organizers,,,,opt2024.txt
+15,2024,talk,Organizing committee,Jelena Diakonikolas (organizer); Dan Garber (organizer); Cristóbal Guzmán (organizer); Courtney Paquette (organizer); Sebastian Stich (organizer),Organizers,,opt2024.txt
+16,2025,paper,Provable Benefit of Sign Descent: A Minimal Model Under Heavy-Tail Class Imbalance & Muon Optimizes Under Spectral Norm Constraints,Robin Yadav; Jonathan Li,,,opt2025.txt
+16,2025,paper,Data Generation without Function Estimation & Flat Minima and Generalization Insights from Stochastic Convex Optimization,Hadi Daneshmand; Shira Vansover-Hager,,,opt2025.txt
+16,2025,paper,Larger Datasets Can Be Repeated More: A Theoretical Analysis of Multi-Epoch Scaling in Linear Regression & Can SGD Handle Heavy-Tailed Noise?,Haodong Wen; Florian Hübler,,,opt2025.txt
+16,2025,paper,Implicit Bias of Polyak and Line-Search Step Sizes on Linear Classification with Separable Data,Chen Fan; Reza Babanezhad Harikandeh; Christos Thrampoulidis; Mark Schmidt; Sharan Vaswani,,,opt2025.txt
+16,2025,paper,On the Rollout-Training Mismatch in Modern RL Systems,Feng Yao; Liyuan Liu; Dinghuai Zhang; Chengyu Dong; Jingbo Shang; Jianfeng Gao,,,opt2025.txt
+16,2025,paper,A Non-Convex Method for Polynomial Manifold Learning,Param Mody; Elina Robeva,,,opt2025.txt
+16,2025,paper,Data-Aware Training Quality Monitoring and Certification for Deep Learning,Farhang Yeganegi; Arian Eamaz; Mojtaba Soltanalian,,,opt2025.txt
+16,2025,paper,Block-Diagonal K-FAC: A Trade-off Between Curvature Information and Resource Efficiency,Mingzhe Yu; Osamu Tatebe,,,opt2025.txt
+16,2025,paper,Aligning Theory with Practice for Muon-type Optimizers: A Layer-wise Framework,Artem Riabinin; Egor Shulgin; Kaja Gruntkowska; Peter Richtarik,,,opt2025.txt
+16,2025,paper,"Faster Than SVD, Smarter Than SGD: The OPLoRA Alternating Update",Abdulla Jasem Almansoori; Maria Ivanova; Andrey Veprikov; Aleksandr Beznosikov; Samuel Horváth; Martin Takac,,,opt2025.txt
+16,2025,paper,Quasi-Newton Methods for Federated Learning with Error Feedback,Yanlin Wu; Dmitry Kamzolov; Martin Takac,,,opt2025.txt
+16,2025,paper,A Theoretical Analysis for CUR Decomposition based Active Learning and Feature Selection,Zhong Chen; Chen Zhao; Yi He,,,opt2025.txt
+16,2025,paper,Achieving First-Order Statistical Improvements in Data-Driven Optimization,Henry Lam; Tianyu Wang,,,opt2025.txt
+16,2025,paper,New Optimization Methods for Very Large Scale SVMs,Yifan Kang; Yarui Cao; Kai Liu,,,opt2025.txt
+16,2025,paper,Can SGD Handle Heavy-Tailed Noise?,Ilyas Fatkhullin; Florian Hübler; Guanghui Lan,,,opt2025.txt
+16,2025,paper,How Does Layer Normalization Improve Deep $Q$-learning?,Braham Snyder; Hadi Daneshmand; Chen-Yu Wei,,,opt2025.txt
+16,2025,paper,The Limits of large learning rates: A Case Study in Single Index Models,Bhavesh Kumar; Libin Zhu,,,opt2025.txt
+16,2025,paper,Optimized Statistical Ranking is All You Need for Robust Coreset Selection in Efficient Transformer-Based Spam Detection,Aisha Hassan; Tushar Shinde,,,opt2025.txt
+16,2025,paper,EDIT: Early Diffusion Inference Termination for dLLMs Based on Dynamics of Training Gradients,He-Yen Hsieh; Hong Wang; H. Kung,,,opt2025.txt
+16,2025,paper,Larger Datasets Can Be Repeated More: A Theoretical Analysis of Multi-Epoch Scaling in Linear Regression,Tingkai Yan; Haodong Wen; Binghui Li; Kairong Luo; Wenguang Chen; Kaifeng Lyu,,,opt2025.txt
+16,2025,paper,A Unified Noise-Curvature View of Loss of Trainability,Gunbir Singh Baveja; Mark Schmidt,,,opt2025.txt
+16,2025,paper,Learning by solving differential equations,Benoit Dherin; Michael Munn; Hanna Mazzawi; Michael Wunder; Sourabh Medapati; Javier Gonzalvo,,,opt2025.txt
+16,2025,paper,Communication Efficient LLM Pre-training with SparseLoCo,Amir Sarfi; Benjamin Thérien; Joel Lidin; Eugene Belilovsky,,,opt2025.txt
+16,2025,paper,Distributionally Robust Nash Equilibria via Variational Inequalities,Zeinab Alizadeh; Azadeh Farsi; Afrooz Jalilzadeh,,,opt2025.txt
+16,2025,paper,Analyzing Neural Network-Based Generative Diffusion Models through Convex Optimization,Fangzhao Zhang; Mert Pilanci,,,opt2025.txt
+16,2025,paper,Regularizing the Entropy Landscape of Self-Attention: Towards a Soft Inductive Bias in LLMs,Nandan Kumar Jha; Brandon Reagen,,,opt2025.txt
+16,2025,paper,Delayed Momentum Aggregation: Communication-efficient Byzantine-robust Federated Learning with Partial Participation,Kaoru Otsuka; Yuki Takezawa; Makoto Yamada,,,opt2025.txt
+16,2025,paper,Aligning Distributionally Robust Optimization with Practical Deep Learning Needs,Dmitrii Feoktistov; Igor Ignashin; Andrey Veprikov; Nikita Borovko; Aleksandr Bogdanov; Savelii Chezhegov; Aleksandr Beznosikov,,,opt2025.txt
+16,2025,paper,On the Finite Sample Bias of Minimizing Expected Wasserstein Loss Between Empirical Distributions,Cheongjae Jang; Yung-Kyun Noh,,,opt2025.txt
+16,2025,paper,When Does Gradient Descent Lead to Generalization for Shallow ReLU Networks?,Tongtong Liang; Alex Cloninger; Rahul Parhi; Yu-Xiang Wang,,,opt2025.txt
+16,2025,paper,\textsc{LeonArDBO}: Fast and Prior-Driven Bayesian Optimization without Surrogate Modeling,Efe Mert Karagözlü; Conor Igoe; Barnabas Poczos; Jeff Schneider,,,opt2025.txt
+16,2025,paper,FineAMP: Optimization-Based Automatic Mixed Precision Quantization for Efficient Diffusion Model Inference,Burak Bartan; Ruizhong Qiu; Rafael Esteves; Yuwei Ren; Weiliang Zeng; An Chen,,,opt2025.txt
+16,2025,paper,One-Sided Matrix Completion from Ultra-Sparse Samples,Hongyang Zhang; Zhenshuo Zhang; Huy Nguyen; Guanghui Lan,,,opt2025.txt
+16,2025,paper,Balanced Locality-Sensitive Hashing for Online Data Selection,Hoang Phan; Yijun Dong; Andrew Wilson; Qi Lei,,,opt2025.txt
+16,2025,paper,Exploring Magnitude Preservation and Rotation Modulation in Diffusion Transformers,Eric Bill; Cristian Jensen,,,opt2025.txt
+16,2025,paper,BatchNorm Layers have an Outsized Effect on Adversarial Robustness,Noam Zeise; Tiffany Vlaar,,,opt2025.txt
+16,2025,paper,Who to Trust? Aggregating Client Knowledge in Logit-Based Federated Learning,Viktor Kovalchuk; Nikita Kotelevskii; Maxim Panov; Samuel Horváth; Martin Takac,,,opt2025.txt
+16,2025,paper,Chebyshev Moment Regularization (CMR): Condition-Number Control with Moment Shaping,Jinwoo Baek,,,opt2025.txt
+16,2025,paper,Feature Learning as a Virtual Covariance Learning,Taehun Cha; Donghun Lee,,,opt2025.txt
+16,2025,paper,Stochastic Neural Tangent Kernel: Revisiting the NTK For SGD,Bhavesh Kumar; Dan Mikulincer,,,opt2025.txt
+16,2025,paper,FairPO: Fair Preference Optimization for Multi-Label Learning,Soumen Mondal; Akshit Varmora; Prateek Chanda; Ganesh Ramakrishnan,,,opt2025.txt
+16,2025,paper,DSGD-AC: controlled consensus errors improve generalization in decentralized training,Zesen Wang; Mikael Johansson,,,opt2025.txt
+16,2025,paper,On the Limits of Momentum in Decentralized and Federated Optimization,Riccardo Zaccone; Sai Praneeth Karimireddy; Carlo Masone,,,opt2025.txt
+16,2025,paper,Can We Estimate The Entropy Of Arbitrary Distributions Known Up To A Normalization Constant?,Safa Messaoud; Skander Charni; Elaa Bouazza; Ali Pourghasemi Fatideh; Halima Bensmail,,,opt2025.txt
+16,2025,paper,Towards Robust Unroll Generalization in Learned Optimizers,Xiaolong Huang; Benjamin Thérien; Eugene Belilovsky,,,opt2025.txt
+16,2025,paper,Towards Characterizing the Complexity of Riemannian Online Convex Optimization,Hibiki Fukushima; Hiroshi Hirai; Shinji Ito,,,opt2025.txt
+16,2025,paper,Convex Neural Networks For Robust ASR Language Detection,Miria Feng; Mert Pilanci,,,opt2025.txt
+16,2025,paper,Stackelberg Learning from Human Feedback: Preference Optimization as a Sequential Game,Barna Pásztor; Thomas Kleine Buening; Andreas Krause,,,opt2025.txt
+16,2025,paper,Connecting Membership Inference Privacy and Generalization through Instance-Wise Measurements,Leah Woldemariam; Anna Scaglione,,,opt2025.txt
+16,2025,paper,EMA Without the Lag: Bias-Corrected Iterate Averaging Schemes,Adam Block; Cyril Zhang,,,opt2025.txt
+16,2025,paper,Algorithm design and sharper bounds for improving-bandits,Avrim Blum; Marten Garicano; Kavya Ravichandran; Dravyansh Sharma,,,opt2025.txt
+16,2025,paper,Muon Optimizes Under Spectral Norm Constraints,Lizhang Chen; Jonathan Li; Qiang Liu,,,opt2025.txt
+16,2025,paper,Data Source Adaptive Online Learning under Heteroscedastic Noise,Amith Bhat Hosadurga Anand; Aadirupa Saha; Thomas Kleine Buening; Haipeng Luo,,,opt2025.txt
+16,2025,paper,Optimal Implicit Bias in Linear Regression,Nithin Varma Kanumuri; Babak Hassibi,,,opt2025.txt
+16,2025,paper,Implicit Bias of Per-sample Adam on Separable Data: Departure from the Full-batch Regime,Beomhan Baek; Minhak Song; Chulhee Yun,,,opt2025.txt
+16,2025,paper,Provable Benefit of Sign Descent: A Minimal Model Under Heavy-Tail Class Imbalance,Robin Yadav; Shuo Xie; Tianhao Wang; Zhiyuan Li,,,opt2025.txt
+16,2025,paper,Convergence for Discrete Parameter Update Schemes,Paul Wilson; Fabio Zanasi; George Constantinides,,,opt2025.txt
+16,2025,paper,Domain-Aware Scaling Laws Uncover Data Synergy,Kimia Hamidieh; Lester Mackey; David Alvarez-Melis,,,opt2025.txt
+16,2025,paper,Toward the First Optimization Framework for Low-Rank Adaptation,Grigory Malinovsky; Umberto Michieli; Hasan Hammoud; Taha Ceritli; Hayder Elesedy; Mete Ozay; Peter Richtarik,,,opt2025.txt
+16,2025,paper,Projected Compression,Maciej Stefaniak; Michał Krutul; Mikołaj Dziok; Jan Małaśnicki; Maciej Pióro; Jakub Krajewski; Sebastian Jaszczur; Marek Cygan; Kamil Adamczewski; Jan Ludziejewski,,,opt2025.txt
+16,2025,paper,Asymptotic and Finite-Time Guarantees for Langevin-Based Temperature Annealing in InfoNCE,Faris Chaudhry,,,opt2025.txt
+16,2025,paper,On the Potential of the Four-Point Model for Studying the Role of Optimization in Robustness to Spurious Correlations,Mahdi Ghaznavi; Hesam Asadollahzadeh,,,opt2025.txt
+16,2025,paper,HiSo: Efficient Federated Zeroth-Order Optimization via Hessian-Informed Acceleration and Scalar-Only Communication,Zhe Li; Bicheng Ying; Zidong Liu; Chaosheng Dong; Haibo Yang,,,opt2025.txt
+16,2025,paper,Evolution of the Spectral Dimension of Transformer Activations,Zeyi (Andy) Liu; Elliot Paquette; John Sous,,,opt2025.txt
+16,2025,paper,HyperPALoRA: Parameter-Efficient Pareto Hypernetworks via Preference-Based Diverse Low-Rank Adaptations,Ashmita Bhattacharya; Malyaban Bal,,,opt2025.txt
+16,2025,paper,Foundations of Top-$k$ Decoding for Language Models,Georgy Noarov; Soham Mallick; Tao Wang; Sunay Joshi; Yan Sun; Yangxinyu Xie; Mengxin Yu; Edgar Dobriban,,,opt2025.txt
+16,2025,paper,Entropy Meets Importance: A Unified Head Importance–Entropy Score for Stable and Efficient Transformer Pruning,MINSIK CHOI; Hyegang Son; Joohun Hyun; Seokmin Kim; Young Geun Kim,,,opt2025.txt
+16,2025,paper,Error Feedback for Muon and Friends,Kaja Gruntkowska; Alexander Gaponov; Zhirayr Tovmasyan; Peter Richtarik,,,opt2025.txt
+16,2025,paper,PiKE: Adaptive Data Mixing for Large-Scale Multi-Task Learning Under Low Gradient Conflicts,Zeman Li; Yuan Deng; Peilin Zhong; Meisam Razaviyayn; Vahab Mirrokni,,,opt2025.txt
+16,2025,paper,Benefits of Learning Rate Annealing for Tuning-Robustness in Stochastic Optimization,Amit Attia; Tomer Koren,,,opt2025.txt
+16,2025,paper,Quantum Non-Linear Bandit Optimization,Zakaria Shams Siam; Chaowen Guan; Chong Liu,,,opt2025.txt
+16,2025,paper,Faster Gradient Methods for Highly-smooth Stochastic Bilevel Optimization,Lesi Chen; Junru Li; El Mahdi Chayti; Jingzhao Zhang,,,opt2025.txt
+16,2025,paper,Distributionally Robust Optimization via Diffusion Ambiguity Modeling,JIAQI WEN; Jianyi Yang,,,opt2025.txt
+16,2025,paper,On the Benefits of Weight Normalization for Overparameterized Matrix Sensing,Yudong Wei; Liang Zhang; Bingcong Li; Niao He,,,opt2025.txt
+16,2025,paper,Weight Decay may matter more than muP for Learning Rate Transfer in Practice,Atli Kosson; Jeremy Welborn; Yang Liu; Peter Chen,,,opt2025.txt
+16,2025,paper,Per-Group Distributionally Robust Optimization (Per-GDRO) with Learnable Ambiguity Set Sizes via Bilevel Optimization,Seobeom Jung; Woojae Lee; Jihun Hamm; Jangho Park,,,opt2025.txt
+16,2025,paper,Data Generation without Function Estimation,Hadi Daneshmand; Ashkan Soleymani,,,opt2025.txt
+16,2025,paper,Cautious Optimism: A Meta-Algorithm for Near-Constant Regret in General Games,Ashkan Soleymani; Georgios Piliouras; Gabriele Farina,,,opt2025.txt
+16,2025,paper,Partial Parameter Updates for Efficient Distributed Training,Anastasiia Filippova; Angelos Katharopoulos; David Grangier; Ronan Collobert,,,opt2025.txt
+16,2025,paper,Graph-theoretic perspectives on splitting methods for sparse optimal transport,Jacob Lindbäck; Mikael Johansson,,,opt2025.txt
+16,2025,paper,The Hidden Cost of Approximation in Online Mirror Descent,Ofir Schlisselberg; Uri Sherman; Tomer Koren; Yishay Mansour,,,opt2025.txt
+16,2025,paper,M+Adam: Stable Low-Precision Training with Combined Adam--Madam Updates,Xiaoyuan Liang; Sebastian Loeschcke; Mads Toftrup; Animashree Anandkumar,,,opt2025.txt
+16,2025,paper,Understanding and Improving Shampoo via Kullback–Leibler Minimization,Wu Lin; Scott C. Lowe; Felix Dangel; Runa Eschenhagen; Zikun Xu; Roger Grosse,,,opt2025.txt
+16,2025,paper,Curriculum-Learning PIELMs for Hemodynamic Flows,Vikas Dwivedi; Monica Sigovan; Sixou Bruno,,,opt2025.txt
+16,2025,paper,Sparse Adversarial Perturbation-Driven Scalable Coreset Optimization,Tushar Shinde; Manasa Madabhushi,,,opt2025.txt
+16,2025,paper,Incentivizing Permissionless Distributed Learning of LLMs,Joel Lidin; Amir Sarfi; Evangelos Pappas; Samuel Dare; Eugene Belilovsky; Jacob Steeves,,,opt2025.txt
+16,2025,paper,Gradient Descent’s Last Iterate is Often (slightly) Suboptimal,Guy Kornowski; Ohad Shamir,,,opt2025.txt
+16,2025,paper,A Monte Carlo Approach to Nonsmooth Convex Optimization via Proximal Splitting Algorithms,Nicholas Di; Eric Chi; Samy Wu Fung,,,opt2025.txt
+16,2025,paper,Towards Quantifying the Hessian Structure of Neural Networks,Zhaorui Dong; Yushun Zhang; Jianfeng Yao; Ruoyu Sun,,,opt2025.txt
+16,2025,paper,From Emergence to Intention: A Statistical Inductive Bias for Tractable Optimization in Multi-Agent Coordination,Brennen Hill; Mant Wei; Jishnuanandh Thangavel,,,opt2025.txt
+16,2025,paper,Central Limit Theorems for Asynchronous Averaged Q-Learning,Xingtu Liu,,,opt2025.txt
+16,2025,paper,A Near-Optimal Algorithm for Differentially Private Zeroth-Order Non-Smooth Convex ERM with Deterministic Query Complexity,Devansh Gupta; Yuxuan Tao; Meisam Razaviyayn,,,opt2025.txt
+16,2025,paper,Designing Algorithms for Entropic Optimal Transport from an Optimisation Perspective,Vishwak Srinivasan; Qijia Jiang,,,opt2025.txt
+16,2025,paper,Quantum Optimal Transport: Regularization and Algorithms,Pavlo Pelikh; Augusto Gerolin,,,opt2025.txt
+16,2025,paper,Zero-Infinity GAN: Stable Dynamics and Implicit Bias of Extragradient,Kyungjae Lee; Donghwan Kim,,,opt2025.txt
+16,2025,paper,Hessian Spectrum is Constant Across Minimizers in Regularized Deep Scalar Factorization,Anıl Kamber; Rahul Parhi,,,opt2025.txt
+16,2025,paper,On Riemannian Gradient Descent Algorithm using gradient averaging,Saugata Purkayastha; Sukannya Purkayastha,,,opt2025.txt
+16,2025,paper,Parameter-Agnostic Error Feedback Enhanced With Hessian-Corrected Momentum,Abdurakhmon Sadiev; Yury Demidovich; Grigory Malinovsky; Igor Sokolov; SARIT KHIRIRAT; Peter Richtarik,,,opt2025.txt
+16,2025,paper,Empirical-Bayes XTFC for Inverse Parameter Estimation,Vikas Dwivedi; Monica Sigovan; Sixou Bruno,,,opt2025.txt
+16,2025,paper,Spiking Brain Compression: Exploring One-Shot Post-Training Pruning and Quantization for Spiking Neural Networks,Lianfeng Shi; Ao Li; Benjamin Ward-Cherrier,,,opt2025.txt
+16,2025,paper,OptiBridge: Multi-Scale Multi-Shift Bridging for Conditioning Optimization Landscapes,Farnaz Salehi Sadaghiani; Mojtaba Soltanalian,,,opt2025.txt
+16,2025,paper,On Optimizing Large Scale Multi-Class Logistic Regression,Yifan Kang; Yarui Cao; Kai Liu,,,opt2025.txt
+16,2025,paper,Efficient Top-$k$ Recovery of General Combinatorial Bandits with a Reduction to Relative Feedback,Aniket Wagde; Aadirupa Saha,,,opt2025.txt
+16,2025,paper,Lipschitz Optimization via Weighted Sampling Based on Expected Potential Maximizers Reduction,Hideyuki Masui; Koki Nakane; Renshi Nagasawa,,,opt2025.txt
+16,2025,paper,A Simplified Analysis of SGD for Linear Regression with Weight Averaging,Alexandru Meterez; Depen Morwani; Costin-Andrei Oncescu; Jingfeng Wu; Cengiz Pehlevan; Sham Kakade,,,opt2025.txt
+16,2025,paper,First Provable Guarantees for Practical Private FL: Beyond Restrictive Assumptions,Egor Shulgin; Grigory Malinovsky; SARIT KHIRIRAT; Peter Richtarik,,,opt2025.txt
+16,2025,paper,Policy Gradient Methods Converge Globally in Imperfect-Information Extensive-Form Games,Fivos Kalogiannis; Gabriele Farina,,,opt2025.txt
+16,2025,paper,High-dimensional isotropic scaling dynamics of Muon and SGD,Guangyuan Wang; Elliot Paquette; Atish Agarwala,,,opt2025.txt
+16,2025,paper,DRO: A Python Library for Distributionally Robust Optimization in Machine Learning,Jiashuo Liu; Tianyu Wang; Henry Lam; Hongseok Namkoong; Jose Blanchet,,,opt2025.txt
+16,2025,paper,Hessian-Dependent Sample Complexity in Zeroth-Order Stochastic Optimization: Nonconvex Support Sampling Is Necessary for Optimality,Mengtian Hong; Jason Lee; Qian Yu,,,opt2025.txt
+16,2025,paper,Flat Minima and Generalization: Insights from Stochastic Convex Optimization,Matan Schliserman; Shira Vansover-Hager; Tomer Koren,,,opt2025.txt
+16,2025,paper,Multi-Timescale Gradient Sliding for Distributed Optimization,Junhui Zhang; Patrick Jaillet,,,opt2025.txt
+16,2025,paper,Switching Gradient Methods for Constrained Federated Optimization,Antesh Upadhyay; Sang Bin Moon; Abolfazl Hashemi,,,opt2025.txt
+16,2025,paper,Adaptive acceleration without strong convexity priors or restarts,Joao V. Cavalcanti; Laurent Lessard; Ashia Wilson,,,opt2025.txt
+16,2025,paper,LOTION: Smoothing the Optimization Landscape for Quantized Training,Mujin Kwun; Depen Morwani; Huangyuan Su; Stephanie Gil; Nikhil Anand; Sham Kakade,,,opt2025.txt
+16,2025,paper,Augmented Normalization: Differentiating the Generalized Geometric Median,Ser Nam Lim; Tyler King,,,opt2025.txt
+16,2025,paper,Revisiting Stochastic Proximal Point Methods: Generalized Smoothness and Similarity,Zhirayr Tovmasyan; Grigory Malinovsky; Laurent Condat; Peter Richtarik,,,opt2025.txt
+16,2025,paper,Automatic mixed precision for optimizing gained time with constrained loss mean-squared-error based on model partition to sequential sub-graphs,Shmulik Markovich-Golan; Daniel Ohayon; Itay Niv; Yair Hanani,,,opt2025.txt
+16,2025,paper,AdaGrad Meets Muon: Adaptive Stepsizes for Orthogonal Updates,Minxin Zhang; Yuxuan Liu; Hayden Schaeffer,,,opt2025.txt
+16,2025,paper,Simultaneous Fine-Tuning and Pruning of LLMs,Finn Reinecke; Jörg Franke; Frank Hutter; Michael Hefenbrock,,,opt2025.txt
+16,2025,paper,Extending $\mu$P: Spectral Conditions for Feature Learning Across Optimizers,Akshita Gupta; Marieme Ngom; Sam Foreman; Venkatram Vishwanath,,,opt2025.txt
+16,2025,paper,Primal-dual hybrid algorithms for chi-squared regularized Optimal Transport: statistical-computational trade-offs and applications to Wasserstein Barycenters,Denys Ruban; Augusto Gerolin,,,opt2025.txt
+16,2025,paper,PEARL-Prox: Proximal Algorithm for Resolving Player Drift in Multiplayer Federated Learning,TaeHo Yoon; Nicolas Loizou,,,opt2025.txt
+16,2025,session,Talks and panels,,,,opt2025.txt
+16,2025,talk,Learning In-context n-grams with Transformers: Near-stationary of sub-n-grams and saddle-to-saddle dynamics,Nicolas Flammarion,Talks and panels,,opt2025.txt
+16,2025,talk,Benefits of instability in gradient optimization methods,Peter Bartlett,Talks and panels,,opt2025.txt
+16,2025,talk,"Adam, Gauss–Newton, and What’s Left on the Table for Second-Order Preconditioning",Sham Kakade,Talks and panels,,opt2025.txt
+16,2025,talk,Exploring Generalization in Convex Optimization,Tomer Koren,Talks and panels,,opt2025.txt
+16,2025,talk,Any-dimensional learning and PDEs,Soledad Villar,Talks and panels,,opt2025.txt
+16,2025,talk,OrthoGrad Improves Neural Calibration,C. Evans Hedges,Talks and panels,,opt2025.txt
+16,2025,talk,Sharpness-Aware Minimization with Z-Score Gradient Filtering,Vincent-Daniel (Juyoung) Yun,Talks and panels,,opt2025.txt
+16,2025,talk,A stochastic Lagrangian-based method for nonconvex empirical risk minimization with nonlinear constraints,Dimitri Papadimitriou,Talks and panels,,opt2025.txt
+16,2025,talk,Atlas – Rethinking Optimizer Design for Stability and Speed,Janos Horvath,Talks and panels,,opt2025.txt
+16,2025,talk,Fast decentralized gradient tracking for federated learning with local updates,Chris Junchi Li,Talks and panels,,opt2025.txt
+16,2025,talk,Insights from Gradient Dynamics: Gradient Autoscaled Normalization,Vincent-Daniel (Juyoung) Yun,Talks and panels,,opt2025.txt
+16,2025,talk,SGD Convergence under Stepsize Shrinkage in Low-Precision Training,Vincent-Daniel (Juyoung) Yun,Talks and panels,,opt2025.txt
+16,2025,talk,A Brief Benchmark of Spectral-Whitening Optimizers,Kevin Frans,Talks and panels,,opt2025.txt
+16,2025,talk,The Hebbian Forward-Forward Algorithm,Andrii Krutsylo,Talks and panels,,opt2025.txt
+16,2025,talk,Grassmannian Optimization Drives Generationlization in Overparameterized DNN,Changfeng Wang,Talks and panels,,opt2025.txt
+16,2025,talk,Revisiting the Geometrically Decaying Step Size: Linear Convergence for Smooth or Non-Smooth Functions,Jihun Kim,Talks and panels,,opt2025.txt
+16,2025,talk,Efficient Training of CNN Ensembles via Subgrid-Boosted Feature Selection,Truong Vo,Talks and panels,,opt2025.txt
+16,2025,session,Organizers,,,,opt2025.txt
+16,2025,talk,Organizing committee,Cristóbal Guzmán (organizer); Courtney Paquette (organizer); Misha Belkin (organizer); Zakaria Mhammedi (organizer); Frederik Kunstner (organizer); Sebastian Stich (organizer),Organizers,,opt2025.txt
+17,2026,session,Organizers,,,,opt2026.txt
+17,2026,talk,Organizing committee,Frederik Kunstner (organizer); Michael Crawshaw (organizer); Courtney Paquette (organizer); Fred Roosta (organizer); Sebastian Stich (organizer); Chulhee Yun (organizer),Organizers,,opt2026.txt

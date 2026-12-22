@@ -1,0 +1,33 @@
+# AIPLANS 2021, held with NeurIPS 2021
+# source: https://neurips.cc/virtual/2021/workshop/21831 (read 2026-12-22)
+Dependent Types for Machine Learning in Dex - David Duvenaud - University of Toronto | David Duvenaud {David Duvenaud Dblpigxjdia}; AIPLANS
+Meta-Learning an Inference Algorithm for Probabilistic Programs | AIPLANS; Gwonsoo Che {Gwonsoo Che Dblpcfexbhce}
+LazyPPL: laziness and types in non-parametric probabilistic programs | AIPLANS; Hugo Paquet {Hugo Paquet Dblpbgcxfahi}
+Learning Rules with Stratified Negation in Differentiable ILP | AIPLANS; Giri Krishnan {Giri Krishnan Dblpdgjxfcah}
+Learning Adaptive Control Flow in Transformers for Improved Systematic Generalization | Róbert Csordás {Róbert Csordás Dblpbggxehhd}; Kazuki Irie {Kazuki Irie Dblpbeixjggh}; Jürgen Schmidhuber {Jürgen Schmidhuber Dblpsxjurgenschmidhuber}
+Type Inference as Optimization - Eirene V. Pandi | AIPLANS; Eirini V. Pandi
+Type Inference as Optimization | Eirini V. Pandi; Earl Barr {Earl Barr Dblpehxbaii}; Andrew Gordon {Andrew Gordon Dblpabxcfha}; Charles Sutton {Charles Sutton Dblpfjxfihj}
+Are Transformers All That Karel Needs? | Abhay Garg {Abhay Garg Dblpddbxeici}; Anand Sriraman {Anand Sriraman Dblpbigxiabe}; Shirish Karande {Shirish Karande Dblpbdgxidhh}
+Towards Neural Functional Program Evaluation | Torsten Scholak {Torsten Scholak Dblpchhxajfh}; Jonathan Pilault {Jonathan Pilault Dblpceixiafd}
+Safe Neurosymbolic Learning with Differentiable Symbolic Execution | Chenxi Yang {Chenxi Yang Dblpgbxibhf}; Swarat Chaudhuri {Swarat Chaudhuri Dblpdhxgbaa}
+AutoCoder: Leveraging Transformers for Automatic Code Synthesis | Mrinal Anand {Mrinal Anand Dblpcjdxjiib}; Mayank Singh
+AutumnSynth: Synthesis of Reactive Programs with Structured Latent State | Ria Das {Ria Das Dblpcdjxcghd}; Zenna Tavares {Zenna Tavares Dblpccjxifee}; Josh Tenenbaum {Josh Tenenbaum Dblptxjoshuabtenenbaum}; Armando Solar-Lezama {Armando Solar-Lezama Dblpjfxgjbj}
+Learning compositional programs with arguments and sampling | Giovanni De Toni {Giovanni De Toni Dblpcghxdahi}; Andrea Passerini {Andrea Passerini Dblpaaxgbig}
+Adversarial Robustness of Program Synthesis Models | Mrinal Anand {Mrinal Anand Dblpcjdxjiib}; Mayank Singh
+Learning C to x86 Translation: An Experiment in Neural Compilation | Jordi Armengol-Estapé {Jordi Armengol-Estapé Dblpcgdxchaa}; Michael O'Boyle {Michael O'Boyle Dblpahxfcb}
+Synthesizing Video Trajectory Queries | Stephen Mell {Stephen Mell Dblpcfhxejia}; Favyen Bastani {Favyen Bastani Dblpedxjjjb}; Stephan Zdancewic; Osbert Bastani {Osbert Bastani Dblpcbxbbchf}
+Augmenting Classic Algorithms with Neural Components for Strong Generalisation on Ambiguous and High-Dimensional Data | Imanol Schlag {Imanol Schlag Dblpcbdxebee}; Jürgen Schmidhuber {Jürgen Schmidhuber Dblpsxjurgenschmidhuber}
+Scallop: From Probabilistic Deductive Databases to Scalable Differentiable Reasoning | Jiani Huang {Jiani Huang Dblpcddxibcj}; Ziyang Li {Ziyang Li Dblpjaxbajdjyc}; Binghong Chen {Binghong Chen Dblpbjcxcacc}; Karan Samel {Karan Samel Dblpccdxdcai}; Mayur Naik {Mayur Naik Dblpjcxghje}; Le Song {Le Song Dblpjexdeib}; Xujie Si {Xujie Si Dblpbecxieej}
+Proof Extraction for Logical Neural Networks | Thabang Lebese {Thabang Lebese Dblpcigxiefi}; Ndivhuwo Makondo {Ndivhuwo Makondo Dblpbhdxhfde}; Cristina Cornelio {Cristina Cornelio Dblpbdhxddea}; Naweed A Khan
+A Genetic Programming Approach To Zero-Shot Neural Architecture Ranking | Yash Akhauri {Yash Akhauri Dblpcebxjebe}; Juan Munoz; Ravishankar Iyer {Ravishankar Iyer Dblpixravishankarkiyer}; Nilesh Jain {Nilesh Jain Dblpbdexgded}
+@session Talks and panels |
+@talk Thinking like Transformers - Gail Weiss - Technion - Israel Institute of Technology | Gail Weiss {Gail Weiss Dblpcbaxceah}
+@talk When Gödel discovered Automatic Differentiation - Marie Kerjean - Centre national de la recherche scientifique | AIPLANS
+@talk Building machines that learn and think like people by learning to write programs: progress, open problems, and next steps - Josh Tenenbaum - Massachusetts Institute of Technology | Josh Tenenbaum {Josh Tenenbaum Dblptxjoshuabtenenbaum}
+@talk Microsoft Research | Daniel Selsam {Daniel Selsam Dblpbeexhidb}
+@talk Randomized Automatic Differentiation - Ryan Adams - Princeton University | Ryan Adams {Ryan Adams Dblpdcxjaj}
+@talk Differential Inference: A Criminally Underused Tool. - Alexander Rush - Cornell University | Alexander Rush {Alexander Rush Dblpghxjabc}
+@talk Staged compilation of tensor expressions | Marco Zocca {Marco Zocca Dblpcefxgbbi}
+@talk PAC Synthesis of Machine Learning Programs | Osbert Bastani {Osbert Bastani Dblpcbxbbchf}
+@session Organizers |
+@talk Organizing committee | Breandan Considine {Breandan Considine Dblpcccxbhid} [organizer]; Disha Shrivastava {Disha Shrivastava Dblpcadxjbaa} [organizer]; David Yu-Tung Hui {David Yu-Tung Hui Dblpcfixaegf} [organizer]; Chin-Wei Huang {Chin-Wei Huang Dblpihxhedb} [organizer]; Shawn Tan {Shawn Tan Dblpbhfxiifa} [organizer]; Xujie Si {Xujie Si Dblpbecxieej} [organizer]; Prakash Panangaden {Prakash Panangaden Dblppxppanangaden} [organizer]; Guy Van den Broeck {Guy Van den Broeck Dblpjgxhfcb} [organizer]; Daniel Tarlow {Daniel Tarlow Dblphjxfihd} [organizer]

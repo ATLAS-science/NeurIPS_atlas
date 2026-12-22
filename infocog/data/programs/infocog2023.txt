@@ -1,0 +1,44 @@
+# InfoCog 2023, held with NeurIPS 2023
+# source: https://neurips.cc/virtual/2023/workshop/66535 (read 2026-12-22)
+States as goal-directed concepts: an epistemic approach to state-representation learning | Nadav Amir {Nadav Amir Dblpbhfxjffi}; Yael Niv {Yael Niv Dblpajxgbch}; Angela Langdon {Angela Langdon Dblpdbaxefgd}
+Discrete, compositional, and symbolic representations through attractor dynamics | Andrew Nam {Andrew Nam Dblpccjxbbdi}; Eric Elmoznino {Eric Elmoznino Dblpdeaxecdi}; Nikolay Malkin {Nikolay Malkin Dblpchixdgib}; Chen Sun {Chen Sun Dblpabxgahcyh}; Yoshua Bengio {Yoshua Bengio Dblpfgxjfd}; Guillaume Lajoie {Guillaume Lajoie Dblpdbxbadie}
+Lossy Compression and the Granularity of Causal Representation | David Kinney {David Kinney Dblpccixfdec}; Tania Lombrozo {Tania Lombrozo Dblpdhxihad}
+What can AI Learn from Human Exploration? Intrinsically-Motivated Humans and Agents in Open-World Exploration | Alison Gopnik {Alison Gopnik Dblpejxcaii}; Pieter Abbeel {Pieter Abbeel Dblpaxpieterabbeel}; Maria Rufova {Maria Rufova Dblpeacxfbdh}; Alyssa L Dayan {Alyssa L Dayan Dblpdecxjdga}; Eliza Kosoy {Eliza Kosoy Dblpcbcxedhc}; Yuqing Du {Yuqing Du Dblpcbixffhc}
+Active Vision with Predictive Coding and Uncertainty Minimization | Abdelrahman Sharafeldin {Abdelrahman Sharafeldin Dblpdfbxaejb}; Nabil Imam {Nabil Imam Dblpebxjhaj}; Hannah Choi {Hannah Choi Dblpcbixjajc}
+The Perception-Uncertainty Tradeoff in Generative Restoration Models | Regev Cohen {Regev Cohen Dblpcabxhhfj}; Ehud Rivlin {Ehud Rivlin Dblpdcxfjhi}; Daniel Freedman {Daniel Freedman Dblpfjxbigf}
+An Information-Theoretic Understanding of Maximum Manifold Capacity Representations | Rylan Schaeffer {Rylan Schaeffer Dblpciaxbdeb}; Berivan Isik {Berivan Isik Dblpcgfxgbjh}; Victor Lecomte {Victor Lecomte Dblpbhjxhebc}; Mikail Khona {Mikail Khona Dblpciaxbaic}; Yann LeCun {Yann LeCun Dblplxyannlecun}; Andrey Gromov {Andrey Gromov Dblpcdexcchi}; Ravid Shwartz-Ziv {Ravid Shwartz-Ziv Dblpbjixagjg}; Sanmi Koyejo {Sanmi Koyejo Dblpbexiiif}
+Cognitive Information Filters: Algorithmic Choice Architecture for Boundedly Rational Choosers | Stefan Bucher {Stefan Bucher Dblpdhexbijb}; Peter Dayan {Peter Dayan Dblpccxfcc}
+Information theoretic study of the neural geometry induced by category learning | Laurent BONNASSE-GAHOT {Laurent BONNASSE-GAHOT Dblpjfxejej}; Jean-Pierre Nadal {Jean-Pierre Nadal Dblpddxfbbi}
+Balancing utility and cognitive cost in social representation | Max Taylor-Davies {Max Taylor-Davies Dblpdehxdaii}; Christopher G Lucas {Christopher G Lucas Dblpgjxdajd}
+A Work in Progress: Tighter Bounds on the Information Bottleneck for Deep Learning | Nir Weingarten {Nir Weingarten Dblpddfxbdae}; Moshe Butman {Moshe Butman Dblphixbggb}; Ran Gilad-Bachrach {Ran Gilad-Bachrach Dblpgxrgiladbachrach}
+Finding Relevant Information in Saliency Related Neural Networks | Ron M. Hecht {Ron M. Hecht Dblpeaxjcdh}; Gershon Celniker {Gershon Celniker Dblpjcxfajh}; Ronit Bustin {Ronit Bustin Dblpiexiadh}; Dan Levi {Dan Levi Dblpjjxdjdb}; Ariel Telpaz {Ariel Telpaz Dblpbghxgdhb}; Omer Tsimhoni {Omer Tsimhoni Dblpicxbbc}; Ke Liu
+One if by land, two if by sea, three if by four seas, and more to come: values of perception, prediction, communication, and common sense in decision making | Aolin Xu {Aolin Xu Dblpdexhiic}
+Information Flows Reveal Computational Mechanisms of RNNs in Contextual Decision-making | Miles Mahon; Praveen Venkatesh
+The Distortion-Perception Tradeoff in Finite Channels with Arbitrary Distortion Measures | Dror Freirich {Dror Freirich Dblpbiaxfchj}; Nir Weinberger {Nir Weinberger Dblpicxbbbfb}; Ron Meir {Ron Meir Dblpmxronmeir}
+Decision confidence reflects maximum entropy reinforcement learning | Amelia Johnson {Amelia Johnson Dblpdjgxihdg}; Michael Buice {Michael Buice Dblphaxihgd}; Koosha Khalvati {Koosha Khalvati Dblpijxbbcea}
+Aberrant High-Order Dependencies in Schizophrenia Resting-State Functional MRI Networks | Qiang Li; Vince Calhoun {Vince Calhoun Dblpeixdicb}; Adithya Ram Ballem {Adithya Ram Ballem Dblpeafxjife}; Shujian Yu {Shujian Yu Dblpbfexfhgd}; Jesús Malo {Jesús Malo Dblpdbxeiah}; Armin Iraji {Armin Iraji Dblpbgixfdhf}
+Influence of the geometry of the feature space on curiosity based exploration | Grégoire Sergeant-Perthuis {Grégoire Sergeant-Perthuis Dblpcdixbbje}; Nils Ruet {Nils Ruet Dblpdjixfaji}; David Rudrauf {David Rudrauf Dblphgxehji}; Dimitri Ognibene {Dimitri Ognibene Dblpajxggjb}; Yvain Tisserand {Yvain Tisserand Dblpbdexgfgj}
+Large Language Models Behave (Almost) As Rational Speech Actors: Insights From Metaphor Understanding | Gaia Carenini {Gaia Carenini Dblpdcbxbfia}; Louis Bodot; Luca Bischetti {Luca Bischetti Dblpdhexidii}; Walter Schaeken {Walter Schaeken Dblpbgxcdjh}; Valentina Bambini {Valentina Bambini Dblpddhxejej}
+Empowerment, Free Energy Principle and Maximum Occupancy Principle Compared | Ruben Moreno Bote {Ruben Moreno Bote Dblpghxjai}; Jorge Ramirez Ruiz {Jorge Ramirez Ruiz Dblpdcaxhfed}
+Practical estimation of ensemble accuracy | Simi Haber {Simi Haber Dblpbaxbccj}; Yonatan Wexler {Yonatan Wexler Dblphfxffch}
+Attention Schema in Neural Agents | Dianbo Liu {Dianbo Liu Dblpcadxjbcg}; Samuele Bolotta {Samuele Bolotta Dblpdajxijhc}; Mike He Zhu {Mike He Zhu Dblpdcaxhigj}; Zahra Sheikhbahaee {Zahra Sheikhbahaee Dblpcffxadca}; Yoshua Bengio {Yoshua Bengio Dblpfgxjfd}; Guillaume Dumas {Guillaume Dumas Dblpbcixcgbi}
+Noisy Population Dynamics Lead to Efficiently Compressed Semantic Systems | Nathaniel Imel {Nathaniel Imel Dblpdhexbjfj}; Noga Zaslavsky {Noga Zaslavsky Dblpbgaxiida}; Michael Franke {Michael Franke Dblpcixided}; Richard Futrell {Richard Futrell Dblpbgjxdbhc}
+On Complex Network Dynamics of an In-Vitro Neuronal System during Rest and Gameplay | Moein Khajehnejad {Moein Khajehnejad Dblpbiixgcdi}; Forough Habibollahi {Forough Habibollahi Dblpcijxchgj}; Alon Loeffler {Alon Loeffler Dblpchfxhdei}; Brett J. Kagan {Brett J. Kagan Dblpdebxhjff}; Adeel Razi {Adeel Razi Dblpaaxcfac}
+Introducing an Improved Information-Theoretic Measure of Predictive Uncertainty | Kajetan Schweighofer {Kajetan Schweighofer Dblpdafxhihb}; Lukas Aichberger {Lukas Aichberger Dblpdfbxahfe}; Mykyta Ielanskyi {Mykyta Ielanskyi Dblpdfbxbcaj}; Sepp Hochreiter {Sepp Hochreiter Dblphxsepphochreiter}
+Variable Selection in GPDMs Using the Information Bottleneck Method | Jesse St. Amand {Jesse St. Amand Dblpchgxgdfe}; Martin Giese {Martin Giese Dblpgxmartingiese}
+Information-Theoretic Generalization Error Bound of Deep Neural Networks | Haiyun He {Haiyun He Dblpcfxcchb}; Christina Yu {Christina Yu Dblpcegxehge}; Ziv Goldfeld {Ziv Goldfeld Dblpbbjxdjcc}
+Learning Causally Emergent Representations | Christos Kaplanis {Christos Kaplanis Dblpcaaxibgi}; Pedro A.M Mediano {Pedro A.M Mediano Dblpbjaxhcfd}; Fernando Rosas {Fernando Rosas Dblpbbjxjebi}
+Information theory, cognition, and deep learning: Challenges and opportunities | Sarah Marzen {Sarah Marzen Dblpbedxhdjc}; Stephan Mandt {Stephan Mandt Dblpbehxfabi}; Noah Goodman; Danielle S Bassett {Danielle S Bassett Dblpgixbahef}; Noga Zaslavsky {Noga Zaslavsky Dblpbgaxiida}; Rava Azeredo da Silveira {Rava Azeredo da Silveira Dblpdcxbajjf}; Ron M. Hecht {Ron M. Hecht Dblpeaxjcdh}; Ronit Bustin {Ronit Bustin Dblpiexiadh}
+@session Talks and panels |
+@talk The Physics of Science | Karl Friston {Karl Friston Dblpjcxiei}
+@talk Human Information Processing in Complex Networks | Danielle S Bassett {Danielle S Bassett Dblpgixbahef}
+@talk Resource-rational prediction in real and artificial neural networks | Sarah Marzen {Sarah Marzen Dblpbedxhdjc}
+@talk Information Theory for Representation Learning | Alemi
+@talk Natural Language Systematicity from a Constraint on Excess Entropy | Richard Futrell {Richard Futrell Dblpbgjxdbhc}
+@talk An information perspective on language, cumulative culture, and human uniqueness | Noah Goodman
+@talk Clustering and phase transitions in self-attention dynamics | Yury Polyanskiy {Yury Polyanskiy Dblphexiiga}
+@talk CDR: An Information-Theoretic Framework for Cognitive Dimension Reduction | Maya Leshkowitz {Maya Leshkowitz Dblpbiaxbahb}
+@talk Optimum Self-Random Generation Rate and Its Application to the Rate-Distortion-Perception-Problem | Ryo Nomura {Ryo Nomura Dblpidxefhf}
+@talk Natural Language Systematicity from a Constraint on Excess Entropy | Richard Futrell {Richard Futrell Dblpbgjxdbhc}
+@session Organizers |
+@talk Organizing committee | Noga Zaslavsky {Noga Zaslavsky Dblpbgaxiida} [organizer]; Rava Azeredo da Silveira {Rava Azeredo da Silveira Dblpdcxbajjf} [organizer]; Ronit Bustin {Ronit Bustin Dblpiexiadh} [organizer]; Ron M. Hecht {Ron M. Hecht Dblpeaxjcdh} [organizer]

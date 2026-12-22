@@ -1,0 +1,993 @@
+{
+ "year": 2016,
+ "source": "https://neurips.cc/Conferences/2016/Schedule",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Invited Talks (Mon)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Predictive Learning",
+     "authors": [
+      "Yann LeCun {Yann LeCun Dblplxyannlecun}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Invited Talks (Tue)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Intelligent Biosphere",
+     "authors": [
+      "Drew Purves {Drew Purves Dblpbjgxgecb}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Engineering Principles From Stable and Developing Brains",
+     "authors": [
+      "Saket Navlakha {Saket Navlakha Dblpdbxddbf}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Award Talk: Value Iteration Networks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Value Iteration Networks",
+     "authors": [
+      "Aviv Tamar",
+      "Sergey Levine",
+      "Pieter Abbeel",
+      "YI WU",
+      "Garrett Thomas"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Clustering",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Graphons, mergeons, and so on!",
+     "authors": [
+      "Justin Eldridge",
+      "Mikhail Belkin",
+      "Yusu Wang"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Hierarchical Clustering via Spreading Metrics",
+     "authors": [
+      "Aurko Roy",
+      "Sebastian Pokutta"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Clustering with Same-Cluster Queries",
+     "authors": [
+      "Hassan Ashtiani",
+      "Shrinu Kushagra",
+      "Shai Ben-David"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Unsupervised Feature Extraction by Time-Contrastive Learning and Nonlinear ICA",
+     "authors": [
+      "Aapo Hyvarinen",
+      "Hiroshi Morioka"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Fast and Provably Good Seedings for k-Means",
+     "authors": [
+      "Olivier Bachem",
+      "Mario Lucic",
+      "Hamed Hassani",
+      "Andreas Krause"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Graphical Models",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Tractable Operations for Arithmetic Circuits of Probabilistic Models",
+     "authors": [
+      "Yujia Shen",
+      "Arthur Choi",
+      "Adnan Darwiche"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Testing for Differences in Gaussian Graphical Models: Applications to Brain Connectivity",
+     "authors": [
+      "Eugene Belilovsky",
+      "Gaël Varoquaux",
+      "Matthew Blaschko"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "SDP Relaxation with Randomized Rounding for Energy Disaggregation",
+     "authors": [
+      "Kiarash Shaloudegi",
+      "András György",
+      "Csaba Szepesvari",
+      "Wilsun Xu"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Bayesian Intermittent Demand Forecasting for Large Inventories",
+     "authors": [
+      "Matthias W Seeger",
+      "David Salinas",
+      "Valentin Flunkert"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Synthesis of MCMC and Belief Propagation",
+     "authors": [
+      "Sungsoo Ahn",
+      "Michael Chertkov",
+      "Jinwoo Shin"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Deep Learning",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Deep Learning for Predicting Human Strategic Behavior",
+     "authors": [
+      "Jason Hartford",
+      "James R Wright",
+      "Kevin Leyton-Brown"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Using Fast Weights to Attend to the Recent Past",
+     "authors": [
+      "Jimmy Ba",
+      "Geoffrey E Hinton",
+      "Volodymyr Mnih",
+      "Joel Leibo",
+      "Catalin Ionescu"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Sequential Neural Models with Stochastic Layers",
+     "authors": [
+      "Marco Fraccaro",
+      "Søren Kaae Sønderby",
+      "Ulrich Paquet",
+      "Ole Winther"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Phased LSTM: Accelerating Recurrent Network Training for Long or Event-based Sequences",
+     "authors": [
+      "Daniel Neil",
+      "Michael Pfeiffer",
+      "Shih-Chii Liu"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Theory",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Supervised learning through the lens of compression",
+     "authors": [
+      "Ofir David",
+      "Shay Moran",
+      "Amir Yehudayoff"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "MetaGrad: Multiple Learning Rates in Online Learning",
+     "authors": [
+      "Tim van Erven",
+      "Wouter Koolen"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Blazing the trails before beating the path: Sample-efficient Monte-Carlo planning",
+     "authors": [
+      "Jean-Bastien Grill",
+      "Michal Valko",
+      "Remi Munos"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Global Analysis of Expectation Maximization for Mixtures of Two Gaussians",
+     "authors": [
+      "Ji Xu",
+      "Daniel Hsu",
+      "Arian Maleki"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Invited Talks (Wed)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Machine Learning and Likelihood-Free Inference in Particle Physics",
+     "authors": [
+      "Kyle Cranmer {Kyle Cranmer Dblpcgxdcjc}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Dynamic Legged Robots",
+     "authors": [
+      "Marc Raibert"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Award Talk",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Matrix Completion has No Spurious Local Minimum",
+     "authors": [
+      "Rong Ge",
+      "Jason Lee",
+      "Tengyu Ma"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Algorithms",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Achieving the KS threshold in the general stochastic block model with linearized acyclic belief propagation",
+     "authors": [
+      "Emmanuel Abbe",
+      "Colin Sandon"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Orthogonal Random Features",
+     "authors": [
+      "Felix Xinnan Yu",
+      "Ananda Theertha Suresh",
+      "Krzysztof M Choromanski",
+      "Daniel Holtmann-Rice",
+      "Sanjiv Kumar"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Poisson-Gamma dynamical systems",
+     "authors": [
+      "Aaron Schein",
+      "Hanna Wallach",
+      "Mingyuan Zhou"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "The Multiscale Laplacian Graph Kernel",
+     "authors": [
+      "Risi Kondor",
+      "Horace Pan"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Stochastic Online AUC Maximization",
+     "authors": [
+      "Yiming Ying",
+      "Longyin Wen",
+      "Siwei Lyu"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Applications",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Large-Scale Price Optimization via Network Flow",
+     "authors": [
+      "Shinji Ito",
+      "Ryohei Fujimaki"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Visual Dynamics: Probabilistic Future Frame Synthesis via Cross Convolutional Networks",
+     "authors": [
+      "Tianfan Xue",
+      "Jiajun Wu",
+      "Katherine Bouman",
+      "Bill Freeman"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Supervised Word Mover's Distance",
+     "authors": [
+      "Gao Huang",
+      "Chuan Guo",
+      "Matt J Kusner",
+      "Yu Sun",
+      "Fei Sha",
+      "Kilian Weinberger"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Beyond Exchangeability: The Chinese Voting Process",
+     "authors": [
+      "Moontae Lee",
+      "Seok Hyun Jin",
+      "David Mimno"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Protein contact prediction from amino acid co-evolution using convolutional networks for graph-valued images",
+     "authors": [
+      "Vladimir Golkov",
+      "Marcin Skwark",
+      "Antonij Golkov",
+      "Alexey Dosovitskiy",
+      "Thomas Brox",
+      "Jens Meiler",
+      "Daniel Cremers"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Deep Learning 2",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Deep Learning without Poor Local Minima",
+     "authors": [
+      "Kenji Kawaguchi"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Universal Correspondence Network",
+     "authors": [
+      "Christopher B Choy",
+      "Manmohan Chandraker",
+      "JunYoung Gwak",
+      "Silvio Savarese"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Learning to Poke by Poking: Experiential Learning of Intuitive Physics",
+     "authors": [
+      "Pulkit Agrawal",
+      "Ashvin Nair",
+      "Pieter Abbeel",
+      "Jitendra Malik",
+      "Sergey Levine"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Learning What and Where to Draw",
+     "authors": [
+      "Scott E Reed",
+      "Zeynep Akata",
+      "Santosh Mohan",
+      "Samuel Tenka",
+      "Bernt Schiele",
+      "Honglak Lee"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Weight Normalization: A Simple Reparameterization to Accelerate Training of Deep Neural Networks",
+     "authors": [
+      "Tim Salimans",
+      "Diederik Kingma"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Optimization",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Without-Replacement Sampling for Stochastic Gradient Methods",
+     "authors": [
+      "Ohad Shamir"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Regularized Nonlinear Acceleration",
+     "authors": [
+      "Damien Scieur",
+      "Alexandre d'Aspremont",
+      "Francis Bach"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Linear-Memory and Decomposition-Invariant Linearly Convergent Conditional Gradient Algorithm for Structured Polytopes",
+     "authors": [
+      "Dan Garber",
+      "Ofer Meshi"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Generalization of ERM in Stochastic Convex Optimization: The Dimension Strikes Back",
+     "authors": [
+      "Vitaly Feldman"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Bayesian Optimization with Robust Bayesian Neural Networks",
+     "authors": [
+      "Jost Tobias Springenberg",
+      "Aaron Klein",
+      "Stefan Falkner",
+      "Frank Hutter"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Invited Talks (Thu)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Learning About the Brain: Neuroimaging and Beyond",
+     "authors": [
+      "Irina Rish {Irina Rish Dblprxirinarish}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Reproducible Research: the Case of the Human Microbiome",
+     "authors": [
+      "Susan Holmes {Susan Holmes Dblpdehxfcej}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Interpretable Models",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Interpretable Distribution Features with Maximum Testing Power",
+     "authors": [
+      "Wittawat Jitkrittum",
+      "Zoltán Szabó",
+      "Kacper P Chwialkowski",
+      "Arthur Gretton"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Examples are not enough, learn to criticize! Criticism for Interpretability",
+     "authors": [
+      "Been Kim",
+      "Sanmi Koyejo",
+      "Rajiv Khanna"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Neuroscience/Cognitive",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Showing versus doing: Teaching by demonstration",
+     "authors": [
+      "Mark Ho",
+      "Michael Littman",
+      "James MacGlashan",
+      "Fiery Cushman",
+      "Joseph L Austerweil"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Relevant sparse codes with variational information bottleneck",
+     "authors": [
+      "Matthew Chalk",
+      "Olivier Marre",
+      "Gasper Tkacik"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Dense Associative Memory for Pattern Recognition",
+     "authors": [
+      "Dmitry Krotov",
+      "John J. Hopfield"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: Deep Reinforcement Learning Through Policy Optimization",
+     "authors": [
+      "Pieter Abbeel {Pieter Abbeel Dblpaxpieterabbeel}",
+      "John Schulman {John Schulman Dblpbdfxiehc}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Variational Inference: Foundations and Modern Methods",
+     "authors": [
+      "David Blei {David M. Blei Dblpigxbjba}",
+      "Shakir Mohamed {Shakir Mohamed Dblpadxgagd}",
+      "Rajesh Ranganath {Rajesh Ranganath Dblpjhxhafh}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Crowdsourcing: Beyond Label Generation",
+     "authors": [
+      "Jennifer Wortman Vaughan {Jennifer Wortman Dblpwxjenniferwortman}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Theory and Algorithms for Forecasting Non-Stationary Time Series",
+     "authors": [
+      "Vitaly Kuznetsov {Vitaly Kuznetsov Dblpbcfxcdbg}",
+      "Mehryar Mohri {Mehryar Mohri Dblpadxfeei}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Natural Language Processing for Computational Social Science",
+     "authors": [
+      "Cristian Danescu-Niculescu-Mizil {Cristian Danescu-Niculescu-Mizil Dblpejxdjhg}",
+      "Lillian Lee {Lillian Lee Dblplxlillianlee}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Nuts and Bolts of Building Applications using Deep Learning",
+     "authors": [
+      "Andrew Ng"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Large-Scale Optimization: Beyond Stochastic Gradient Descent and Convexity",
+     "authors": [
+      "Suvrit Sra {Suvrit Sra Dblpjaxjda}",
+      "Francis Bach {Francis R. Bach Dblpbxfrancisrbach}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: ML Foundations and Methods for Precision Medicine and Healthcare",
+     "authors": [
+      "Suchi Saria {Suchi Saria Dblphcxcedd}",
+      "Peter Schulam {Peter Schulam Dblpbbhxebaf}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Generative Adversarial Networks",
+     "authors": [
+      "Ian Goodfellow {Ian Goodfellow Dblpcffxhagh}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Demonstrations",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "demo",
+     "title": "Brain-machine interface spelling device based on reinforcement learning",
+     "authors": [
+      "Inaki Iturrate {Iñaki Iturrate Dblpgixhhde}",
+      "Ricardo Chavarriaga {Ricardo Chavarriaga Dblpcfxebah}"
+     ]
+    },
+    {
+     "kind": "demo",
+     "title": "Movidius Fathom: Deep Learning in a USB stick",
+     "authors": [
+      "Cormac Brick {Cormac Brick Dblpbgbxhjbh}",
+      "Sofiane Yous {Sofiane Yous Dblpbcxdadd}",
+      "Marko Vitez {Marko Vitez Dblpdaxhgde}",
+      "Ian F Hunter",
+      "Jack Dashwood"
+     ]
+    },
+    {
+     "kind": "demo",
+     "title": "Content-based Related Video Recommendations",
+     "authors": [
+      "Joonseok Lee {Joonseok Lee Dblphhxbdbj}"
+     ]
+    },
+    {
+     "kind": "demo",
+     "title": "Real-time interactive sequence generation with Recurrent Neural Network ensembles",
+     "authors": [
+      "Memo Akten {Memo Akten Dblpbjcxbiec}"
+     ]
+    },
+    {
+     "kind": "demo",
+     "title": "Detecting Unexpected Obstacles for Self-Driving Cars: Fusing Deep Learning and Geometric Modeling",
+     "authors": [
+      "Sebastian Ramos {Sebastian Ramos Dblpbcdxgijj}",
+      "Peter Pinggera {Peter Pinggera Dblpbcixhifh}",
+      "stefan gehrig {Stefan K. Gehrig Dblpbhxgjaa}",
+      "Daimler AG",
+      "Carsten Rother {Carsten Rother Dblprxcarstenrother}"
+     ]
+    },
+    {
+     "kind": "demo",
+     "title": "Logically Complex Symbol Grounding for Interactive Robots by Seq2seq Learning with an LSTM-RNN",
+     "authors": [
+      "Tatsuro Yamada {Tatsuro Yamada Dblpbhdxfjdi}",
+      "Shingo Murata {Shingo Murata Dblpbchxaiag}",
+      "Hiroaki Arie {Hiroaki Arie Dblpiixdbgi}",
+      "Tetsuya Ogata {Tetsuya Ogata Dblpdixbgfi}"
+     ]
+    },
+    {
+     "kind": "demo",
+     "title": "Project Malmo - Minecraft for AI Research",
+     "authors": [
+      "Katja Hofmann {Katja Hofmann Dblpjhxdfaa}",
+      "Matthew A Johnson",
+      "Fernando Diaz",
+      "Alekh Agarwal {Alekh Agarwal Dblpcexedid}",
+      "Tim Hutton {Tim Hutton Dblpbidxajch}",
+      "David Bignell {David Bignell Dblpbidxajgd}",
+      "Evelyne Viegas {Evelyne Viegas Dblpaaxecdd}"
+     ]
+    },
+    {
+     "kind": "demo",
+     "title": "Deep Reinforcement Learning for Robotics in DIANNE",
+     "authors": [
+      "Steven Bohez {Steven Bohez Dblpbedxcdac}",
+      "Elias De Coninck {Elias De Coninck Dblpbgbxijjj}",
+      "Sam Leroux {Sam Leroux Dblpbgjxaide}",
+      "Tim Verbelen {Tim Verbelen Dblphbxiifd}"
+     ]
+    },
+    {
+     "kind": "demo",
+     "title": "Autonomous exploration, active learning and human guidance with open-source Poppy humanoid robot platform and Explauto library",
+     "authors": [
+      "Sébastien Forestier {Sébastien Forestier Dblpbffxfjbg}",
+      "Yoan Mollard {Yoan Mollard Dblpbhdxgajj}",
+      "Pierre-Yves Oudeyer {Pierre-Yves Oudeyer Dblpddxffbd}"
+     ]
+    },
+    {
+     "kind": "demo",
+     "title": "Live Demo: Detecting Unexpected Obstacles for Self-Driving Cars",
+     "authors": [
+      "Sebastian Ramos {Sebastian Ramos Dblpbcdxgijj}",
+      "Peter Pinggera {Peter Pinggera Dblpbcixhifh}",
+      "stefan gehrig {Stefan K. Gehrig Dblpbhxgjaa}",
+      "Daimler AG",
+      "Carsten Rother {Carsten Rother Dblprxcarstenrother}"
+     ]
+    },
+    {
+     "kind": "demo",
+     "title": "Realistic Virtual Worlds and Human Actions for Video Understanding",
+     "authors": [
+      "César R. De Souza {César Roberto de Souza Dblpbcaxhcje}",
+      "Adrien Gaidon {Adrien Gaidon Dblpagxhfei}",
+      "Antonio M López"
+     ]
+    },
+    {
+     "kind": "demo",
+     "title": "End-to-End Web Navigation",
+     "authors": [
+      "Rodrigo Frassetto Nogueira {Rodrigo Nogueira Dblpbhfxbfef}"
+     ]
+    },
+    {
+     "kind": "demo",
+     "title": "deepGTTM-I: local grouping boundary analyzer",
+     "authors": [
+      "Masatoshi Hamanaka {Masatoshi Hamanaka Dblpgfxcjec}"
+     ]
+    },
+    {
+     "kind": "demo",
+     "title": "Nullhop: Flexibly efficient FPGA CNN accelerator driven by DAVIS neuromorphic vision sensor",
+     "authors": [
+      "Alessandro Aimar {Alessandro Aimar Dblpcacxcdgc}",
+      "Enrico Calabrese {Enrico Calabrese Dblpcacxcbdg}",
+      "Hesham Mostafa {Hesham Mostafa Dblpbdhxcjje}",
+      "Antonio Rios-Navarro {Antonio Rios-Navarro Dblpbggxdcdh}",
+      "Ricardo Tapiador {Ricardo Tapiador-Morales Dblpbiaxgceb}",
+      "Iulia-Alexandra Lungu {Iulia-Alexandra Lungu Dblpbgjxegfa}",
+      "Angel F. Jimenez-Fernandez",
+      "Federico Corradi {Federico Corradi Dblpbdhxdbac}",
+      "Shih-Chii Liu {Shih-Chii Liu Dblpbaxdgii}",
+      "Alejandro Linares-Barranco {Alejandro Linares-Barranco Dblpdixbibh}",
+      "Tobi Delbruck {Tobi Delbrück Dblpdxtobidelbruck}"
+     ]
+    },
+    {
+     "kind": "demo",
+     "title": "Automated simulation and replication of fMRI experiments",
+     "authors": [
+      "Leila Wehbe {Leila Wehbe Dblpbcfxedfj}",
+      "Alexander G Huth {Alexander Huth Dblpeexiiga}",
+      "Fatma Deniz {Fatma Deniz Dblpbjixaejh}",
+      "Marie-Luise Kieseler",
+      "Jack Gallant {Jack Gallant Dblpcgdxhhia}"
+     ]
+    },
+    {
+     "kind": "demo",
+     "title": "Adventures with Deep Generator Networks",
+     "authors": [
+      "Jason Yosinski {Jason Yosinski Dblpdbxjiic}",
+      "Anh Nguyen",
+      "Jeff Clune {Jeff Clune Dblpejxchjj}",
+      "Douglas K Bemis"
+     ]
+    },
+    {
+     "kind": "demo",
+     "title": "Adapting Microsoft's CNTK and ResNet-18 to Enable Strong-Scaling on Cray Systems",
+     "authors": [
+      "Mark Staveley"
+     ]
+    },
+    {
+     "kind": "demo",
+     "title": "Neural Puppet",
+     "authors": [
+      "Tom White {Tom White Dblpaexhgac}"
+     ]
+    },
+    {
+     "kind": "demo",
+     "title": "Interactive musical improvisation with Magenta",
+     "authors": [
+      "Adam Roberts {Adam Roberts Dblpjfxgfgj}",
+      "Jesse Engel {Jesse Engel Dblpbhdxfcji}",
+      "Curtis Hawthorne {Curtis Hawthorne Dblpcahxicee}",
+      "Ian Simon {Ian Simon Dblpddxchih}",
+      "Elliot Waite",
+      "Sageev Oore {Sageev Oore Dblpghxejia}",
+      "Natasha Jaques {Natasha Jaques Dblpbefxhhdc}",
+      "Cinjon Resnick {Cinjon Resnick Dblpbjjxbjdf}",
+      "Douglas Eck {Douglas Eck Dblphjxegeg}"
+     ]
+    },
+    {
+     "kind": "demo",
+     "title": "Biometric applications of CNNs: get a job at \"Impending Technologies\"!",
+     "authors": [
+      "Sergio Escalera {Sergio Escalera Dblphhxffch}",
+      "Isabelle Guyon {Isabelle Guyon Dblpdbxgbhg}",
+      "Baiyu Chen {Baiyu Chen Dblpbjaxcbcb}",
+      "Marc Quintana",
+      "Umut Güçlü {Umut Güçlü Dblpacxihed}",
+      "Yağmur Güçlütürk {Yagmur Güçlütürk Dblpajxihea}",
+      "Xavier Baró {Xavier Baró Dblpijxghga}",
+      "Rob van Lier {Rob van Lier Dblpbicxcbid}",
+      "Carlos Andujar {Carlos Andújar Dblpgfxdede}",
+      "Marcel A. J. van Gerven {Marcel A. J. van Gerven Dblpbcxgfgf}",
+      "Bernhard E Boser {Bernhard E. Boser Dblpdixghbj}",
+      "Luke Wang {Luke Wang Dblpibxgfec}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Symposia",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Symposium: Recurrent Neural Networks and Other Machines that Learn Algorithms",
+     "authors": [
+      "Jürgen Schmidhuber {Jürgen Schmidhuber Dblpsxjurgenschmidhuber} [organizer]",
+      "Sepp Hochreiter {Sepp Hochreiter Dblphxsepphochreiter} [organizer]",
+      "Alex Graves {Alex Graves Dblpfhxfbhh} [organizer]",
+      "Rupesh K Srivastava {Rupesh Kumar Srivastava Dblpgjxihhi} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Symposium: Deep Learning Symposium",
+     "authors": [
+      "Yoshua Bengio {Yoshua Bengio Dblpfgxjfd} [organizer]",
+      "Yann LeCun {Yann LeCun Dblplxyannlecun} [organizer]",
+      "Navdeep Jaitly {Navdeep Jaitly Dblpaexgbdh} [organizer]",
+      "Roger Grosse {Roger B. Grosse Dblpcgxhafi} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Symposium: Machine Learning and the Law",
+     "authors": [
+      "Adrian Weller {Adrian Weller Dblphdxidce} [organizer]",
+      "Thomas D. Grant {Thomas D. Grant Dblpcagxhhgf} [organizer]",
+      "Conrad McDonnell [organizer]",
+      "Jatinder Singh {Jatinder Singh Dblpfdxdbib} [organizer]"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpaaxecdd": "00/4233",
+  "Dblpacxihed": "02/8743",
+  "Dblpadxfeei": "03/5448",
+  "Dblpadxgagd": "03/6063",
+  "Dblpaexgbdh": "04/6137",
+  "Dblpaexhgac": "04/7602",
+  "Dblpagxhfei": "06/7548",
+  "Dblpajxihea": "09/8740",
+  "Dblpaxpieterabbeel": "a/PieterAbbeel",
+  "Dblpbaxdgii": "10/3688",
+  "Dblpbbhxebaf": "117/4105",
+  "Dblpbcaxhcje": "120/7294",
+  "Dblpbcdxgijj": "123/6899",
+  "Dblpbcfxcdbg": "125/2316",
+  "Dblpbcfxedfj": "125/4359",
+  "Dblpbchxaiag": "127/0806",
+  "Dblpbcixhifh": "128/7857",
+  "Dblpbcxdadd": "12/3033",
+  "Dblpbcxgfgf": "12/6565",
+  "Dblpbdfxiehc": "135/8472",
+  "Dblpbdhxcjje": "137/2994",
+  "Dblpbdhxdbac": "137/3102",
+  "Dblpbedxcdac": "143/2302",
+  "Dblpbefxhhdc": "145/7732",
+  "Dblpbffxfjbg": "155/5916",
+  "Dblpbgbxhjbh": "161/7917",
+  "Dblpbgbxijjj": "161/8999",
+  "Dblpbggxdcdh": "166/3237",
+  "Dblpbgjxaide": "169/0834",
+  "Dblpbgjxegfa": "169/4650",
+  "Dblpbhdxfcji": "173/5298",
+  "Dblpbhdxfjdi": "173/5938",
+  "Dblpbhdxgajj": "173/6099",
+  "Dblpbhfxbfef": "175/1545",
+  "Dblpbhxgjaa": "17/6900",
+  "Dblpbiaxgceb": "180/6241",
+  "Dblpbicxcbid": "182/2183",
+  "Dblpbidxajch": "183/0927",
+  "Dblpbidxajgd": "183/0963",
+  "Dblpbjaxcbcb": "190/2121",
+  "Dblpbjcxbiec": "192/1842",
+  "Dblpbjgxgecb": "196/6421",
+  "Dblpbjixaejh": "198/0497",
+  "Dblpbjjxbjdf": "199/1935",
+  "Dblpbxfrancisrbach": "b/FrancisRBach",
+  "Dblpcacxcbdg": "202/2136",
+  "Dblpcacxcdgc": "202/2362",
+  "Dblpcagxhhgf": "206/7765",
+  "Dblpcahxicee": "207/8244",
+  "Dblpcexedid": "24/4383",
+  "Dblpcffxhagh": "255/7067",
+  "Dblpcfxebah": "25/4107",
+  "Dblpcgdxhhia": "263/7780",
+  "Dblpcgxdcjc": "26/3292",
+  "Dblpcgxhafi": "26/7058",
+  "Dblpdaxhgde": "30/7634",
+  "Dblpdbxddbf": "31/3315",
+  "Dblpdbxgbhg": "31/6176",
+  "Dblpdbxjiic": "31/9882",
+  "Dblpddxchih": "33/2787",
+  "Dblpddxffbd": "33/5513",
+  "Dblpdehxfcej": "347/5249",
+  "Dblpdixbgfi": "38/1658",
+  "Dblpdixbibh": "38/1817",
+  "Dblpdixghbj": "38/6719",
+  "Dblpdxtobidelbruck": "d/TobiDelbruck",
+  "Dblpeexiiga": "44/8860",
+  "Dblpejxchjj": "49/2799",
+  "Dblpejxdjhg": "49/3976",
+  "Dblpfdxdbib": "53/3181",
+  "Dblpfgxjfd": "56/953",
+  "Dblpfhxfbhh": "57/5177",
+  "Dblpgfxcjec": "65/2942",
+  "Dblpgfxdede": "65/3434",
+  "Dblpghxejia": "67/4980",
+  "Dblpgixhhde": "68/7734",
+  "Dblpgjxihhi": "69/8778",
+  "Dblphbxiifd": "71/8853",
+  "Dblphcxcedd": "72/2433",
+  "Dblphdxidce": "73/8324",
+  "Dblphhxbdbj": "77/1319",
+  "Dblphhxffch": "77/5527",
+  "Dblphjxegeg": "79/4646",
+  "Dblphxsepphochreiter": "h/SeppHochreiter",
+  "Dblpibxgfec": "81/6542",
+  "Dblpigxbjba": "86/1910",
+  "Dblpiixdbgi": "88/3168",
+  "Dblpijxghga": "89/6760",
+  "Dblpjaxjda": "90/930",
+  "Dblpjfxgfgj": "95/6569",
+  "Dblpjhxdfaa": "97/3500",
+  "Dblpjhxhafh": "97/7057",
+  "Dblplxlillianlee": "l/LillianLee",
+  "Dblplxyannlecun": "l/YannLeCun",
+  "Dblprxcarstenrother": "r/CarstenRother",
+  "Dblprxirinarish": "r/IrinaRish",
+  "Dblpsxjurgenschmidhuber": "s/JurgenSchmidhuber",
+  "Dblpwxjenniferwortman": "w/JenniferWortman"
+ }
+}

@@ -1,0 +1,29 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,Effective Backdoor Mitigation Depends on the Pre-training Objective,Sahil Verma; Gantavya Bhatt; Soumye Singhal; Arnav Das; Chirag Shah; John Dickerson; Jeff A Bilmes,,,bugs2023.txt
+1,2023,paper,Universal jailbreak backdoors from poisoned human feedback,Javier Rando; Florian Tramèr,,,bugs2023.txt
+1,2023,paper,VillanDiffusion: A Unified Backdoor Attack Framework for Diffusion Models,Sheng-Yen Chou; Pin-Yu Chen; Tsung-Yi Ho,,,bugs2023.txt
+1,2023,paper,"The Stronger the Diffusion Model, the Easier the Backdoor: Data Poisoning to Induce Copyright Breaches Without Adjusting Finetuning Pipeline",Haonan Wang; Qianli Shen; Yao Tong; Yang Zhang; Kenji Kawaguchi,,,bugs2023.txt
+1,2023,paper,On the Limitation of Backdoor Detection Methods,Georg Pichler; Marco Romanelli; Divya Prakash Manivannan; Prashanth Krishnamurthy; Farshad Khorrami; Siddharth Garg,,,bugs2023.txt
+1,2023,paper,How to remove backdoors in diffusion models?,Shengwei An; Sheng-Yen Chou; Kaiyuan Zhang; Qiuling Xu; Guanhong Tao; Guangyu Shen; Siyuan Cheng; Shiqing Ma; Pin-Yu Chen; Tsung-Yi Ho; Xiangyu Zhang,,,bugs2023.txt
+1,2023,paper,Adversarial Robustness Unhardening via Backdoor Attacks in Federated Learning,Taejin Kim; Jiarui Li; Nikhil Madaan; Shubhranshu Singh; Carlee Joe-Wong,,,bugs2023.txt
+1,2023,paper,How to Backdoor HyperNetwork in Personalized Federated Learning?,Phung Lai; Hai Phan; Issa Khalil; Abdallah Khreishah; Xintao Wu,,,bugs2023.txt
+1,2023,paper,Universal Trojan Signatures in Reinforcement Learning,Manoj Acharya; Weichao Zhou; Anirban Roy; Xiao Lin; Wenchao Li; Susmit Jha,,,bugs2023.txt
+1,2023,paper,Analyzing And Editing Inner Mechanisms of Backdoored Language Models,Max Lamparth; Ann-Katrin Reuel,,,bugs2023.txt
+1,2023,paper,Detecting Backdoors with Meta-Models,Lauro Langosco; Neel Alex; William Baker; David Quarel; Herbie Bradley; David Krueger,,,bugs2023.txt
+1,2023,paper,Benchmark Probing: Investigating Data Leakage in Large Language Models,Chunyuan Deng; Yilun Zhao; Xiangru Tang; Mark Gerstein; Arman Cohan,,,bugs2023.txt
+1,2023,paper,Leveraging Diffusion-Based Image Variations for Robust Training on Poisoned Data,Lukas Struppek; Martin Bernhard Hentschel; Clifton Poth; Dominik Hintersdorf; Kristian Kersting,,,bugs2023.txt
+1,2023,paper,$D^3$: Detoxing Deep Learning Dataset,Lu Yan; Siyuan Cheng; Guangyu Shen; Guanhong Tao; Xuan Chen; Kaiyuan Zhang; Yunshu Mao; Xiangyu Zhang,,,bugs2023.txt
+1,2023,paper,Defending Our Privacy With Backdoors,Dominik Hintersdorf; Lukas Struppek; Daniel Neider; Kristian Kersting,,,bugs2023.txt
+1,2023,paper,Clean-label Backdoor Attacks by Selectively Poisoning with Limited Information from Target Class,Nguyen Hung-Quang; Ngoc-Hieu Nguyen; The Anh Ta; Thanh Nguyen-Tang; Hoang Thanh-Tung; Khoa D Doan,,,bugs2023.txt
+1,2023,paper,BadFusion: 2D-Oriented Backdoor Attacks against 3D Object Detection,Saket Sanjeev Chaturvedi; Lan Zhang; Wenbin Zhang; Pan He; Xiaoyong Yuan,,,bugs2023.txt
+1,2023,paper,Forcing Generative Models to Degenerate Ones: The Power of Data Poisoning Attacks,Shuli Jiang; Swanand Kadhe; Yi Zhou; Ling Cai; Nathalie Baracaldo,,,bugs2023.txt
+1,2023,paper,From Trojan Horses to Castle Walls: Unveiling Bilateral Backdoor Effects in Diffusion Models,Zhuoshi Pan; Yuguang Yao; Gaowen Liu; Bingquan Shen; H. Vicky Zhao; Ramana Kompella; Sijia Liu,,,bugs2023.txt
+1,2023,paper,Backdooring Instruction-Tuned Large Language Models with Virtual Prompt Injection,Jun Yan; Vikas Yadav; Shiyang Li; Lichang Chen; Zheng Tang; Hai Wang; Vijay Srinivasan; Xiang Ren; Hongxia Jin,,,bugs2023.txt
+1,2023,paper,BadChain: Backdoor Chain-of-Thought Prompting for Large Language Models,Zhen Xiang; Fengqing Jiang; Zidi Xiong; Bhaskar Ramasubramanian; Radha Poovendran; Bo Li,,,bugs2023.txt
+1,2023,session,Talks and panels,,,,bugs2023.txt
+1,2023,talk,A Blessing in Disguise: Backdoor Attacks as Watermarks for Dataset Copyright Protection,Yiming Li,Talks and panels,,bugs2023.txt
+1,2023,talk,Recent Advances in Backdoor Defense and Benchmark,Baoyuan Wu,Talks and panels,,bugs2023.txt
+1,2023,talk,Is this model mine? On stealing and defending machine learning models,Adam Dziedzic,Talks and panels,,bugs2023.txt
+1,2023,talk,Decoding Backdoors in LLMs and Their Implications,Bo Li,Talks and panels,,bugs2023.txt
+1,2023,session,Organizers,,,,bugs2023.txt
+1,2023,talk,Organizing committee,Khoa D Doan (organizer); Aniruddha Saha (organizer); Anh Tran (organizer); Yingjie Lao (organizer); Kok-Seng Wong (organizer); Ang Li (organizer); HARIPRIYA HARIKUMAR (organizer); Eugene Bagdasaryan (organizer); Micah Goldblum (organizer); Tom Goldstein (organizer),Organizers,,bugs2023.txt

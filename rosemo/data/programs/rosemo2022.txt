@@ -1,0 +1,25 @@
+# RoSMo 2022, held with NeurIPS 2022
+# source: https://neurips.cc/virtual/2022/workshop/50012 (read 2026-12-22)
+An Invariant Learning Characterization of Controlled Text Generation | Claudia Shi {Claudia Shi Dblpcecxjcib}; Carolina Zheng {Carolina Zheng Dblpcdjxdjic}; Keyon Vafa {Keyon Vafa Dblpcebxhbea}; Amir Feder {Amir Feder Dblpcbexdgae}; David Blei {David Blei Dblpigxbjba}
+Exploiting Variable Correlation with Masked Modeling for Anomaly Detection in Time Series | Panagiotis Lymperopoulos {Panagiotis Lymperopoulos Dblpbgaxgebd}; Yukun Li {Yukun Li Dblphdxhfdg}; Liping Liu {Liping Liu Dblpehxfgbfyb}
+Online Policy Optimization for Robust MDP | Jing Dong {Jing Dong Dblpifxbgjcyi}; Jingwei Li {Jingwei Li Dblpjcxhhci}; Baoxiang Wang {Baoxiang Wang Dblpbefxjihd}; Jingzhao Zhang {Jingzhao Zhang Dblpccaxfffj}
+Comparison of Uncertainty Quantification in Time Series Regression | Levente Foldesi {Levente Foldesi Dblpdddxajhf}; Matias Valdenegro-Toro {Matias Valdenegro-Toro Dblpbifxeahc}
+Aging with GRACE: Lifelong Model Editing with Discrete Key-Value Adaptors | Thomas Hartvigsen {Thomas Hartvigsen Dblpcbbxfhfc}; Swami Sankaranarayanan {Swami Sankaranarayanan Dblpbhcxjjid}; Hamid Palangi {Hamid Palangi Dblpabxjgd}; Yoon Kim {Yoon Kim Dblpahxbfab}; Marzyeh Ghassemi {Marzyeh Ghassemi Dblpbefxgfgd}
+Out-of-Distribution Detection and Selective Generation for Conditional Language Models | Jie Ren {Jie Ren Dblprxjierenyg}; Jiaming Luo {Jiaming Luo Dblpebxeihi}; Yao Zhao {Yao Zhao Dblpefxcajb}; Kundan Krishna {Kundan Krishna Dblpcahxhhhd}; Mohammad Saleh {Mohammad Saleh Dblpghxbgej}; Balaji Lakshminarayanan {Balaji Lakshminarayanan Dblphbxidce}; Peter Liu {Peter Liu Dblpbjaxhggh}
+Perturbation Augmentation for Fairer NLP | Rebecca Qian {Rebecca Qian Dblpcfexajjh}; Candace Ross {Candace Ross Dblpccixfejg}; Jude Fernandes {Jude Fernandes Dblpdcbxaijh}; Eric Michael Smith {Eric Michael Smith Dblpcdaxdhbg}; Douwe Kiela {Douwe Kiela Dblpbdgxjbea}; Adina Williams {Adina Williams Dblpbjjxcbae}
+Feature Restricted Group Dropout for Robust Electronic Health Record Predictions | Bret Nestor {Bret Nestor Dblpcdaxifei}; Anna Goldenberg {Anna Goldenberg Dblpagxdfed}; Marzyeh Ghassemi {Marzyeh Ghassemi Dblpbefxgfgd}
+CLIFT : Analysing Natural Distribution Shift on Question Answering Models in Clinical Domain | Ankit Pal {Ankit Pal Dblpcgbxjigb}
+Probabilistic thermal stability prediction through sparsity promoting transformer representation | Yevgen Zainchkovskyy {Yevgen Zainchkovskyy Dblpdbbxdjed}; Jesper Ferkinghoff-Borg {Jesper Ferkinghoff-Borg Dblpafxfgaa}; Anja Bennett {Anja Bennett Dblpdddxcddh}; Thomas Egebjerg {Thomas Egebjerg Dblpdddxbicj}; Nikolai Lorenzen {Nikolai Lorenzen Dblpdddxcbfi}; Per Greisen {Per Greisen Dblpbjgxdfaa}; Søren Hauberg {Søren Hauberg Dblpdjxhccg}; Carsten Stahlhut {Carsten Stahlhut Dblpggxhjhj}
+On the Abilities of Sequence Extrapolation with Implicit Models | Juliette Decugis {Juliette Decugis Dblpdcjxgaih}; Alicia Tsai {Alicia Tsai Dblpdidxjhce}; Ashwin Ganesh {Ashwin Ganesh Dblpdidxhgcc}; Max Emerling {Max Emerling Dblpciexeafh}; Laurent El Ghaoui {Laurent El Ghaoui Dblpeaxbhig}
+Robustness of Neural Networks used in Electrical Motor Time-Series | Sagar Verma {Sagar Verma Dblpccexggbb}; Kavya Gupta
+Quantifying Uncertainty in Foundation Models via Ensembles | Meiqi Sun {Meiqi Sun Dblpcdjxheff}; Wilson Yan {Wilson Yan Dblpcfbxjbfh}; Pieter Abbeel {Pieter Abbeel Dblpaxpieterabbeel}; Igor Mordatch {Igor Mordatch Dblpcbxbh}
+An Adaptive Temporal Attention Mechanism to Address Distribution Shifts | sepideh koohfar {sepideh koohfar Dblpdedxahff}; Laura Dietz {Laura Dietz Dblpifxfhfe}
+Defend Against Textual Backdoor Attacks By Token Substitution | Xinglin Li; Yao Li {Yao Li Dblpjgxbdybf}; Minhao Cheng {Minhao Cheng Dblpbhexbhbh}
+Behavioral Classification of Sequential Neural Activity Using Time Varying Recurrent Neural Networks | Yongxu Zhang {Yongxu Zhang Dblpcgixajbf}; Shreya Saxena {Shreya Saxena Dblpbbfxihfa}
+Strategy-Aware Contextual Bandits | Keegan Harris {Keegan Harris Dblpcjexfaee}; Chara Podimata {Chara Podimata Dblpcajxjhfc}; Steven Wu {Steven Wu Dblpbdhxidfa}
+Are Deep Sequence Classifiers Good at Non-Trivial Generalization? | Francesco Cazzaro {Francesco Cazzaro Dblpddbxajga}; Ariadna Quattoni {Ariadna Quattoni Dblphhxdiji}; Xavier Carreras {Xavier Carreras Dblpegxebdb}
+Conditional COT-GAN for Video Prediction with Kernel Smoothing | Tianlin Xu {Tianlin Xu Dblpcefxhedj}; Beatrice Acciaio {Beatrice Acciaio Dblpbbixgbbh}
+@session Talks and panels |
+@talk Revealing the Bias in Large Language Models via Reward Structured Questions | Ezgi Korkmaz {Ezgi Korkmaz Dblpdaaxhida}
+@session Organizers |
+@talk Organizing committee | Nathan Ng {Nathan Ng Dblpbjfxffcb} [organizer]; Haoran Zhang {Haoran Zhang Dblpjfxeefcyd} [organizer]; Vinith Suriyakumar [organizer]; Chantal Shaib {Chantal Shaib Dblpchixifjc} [organizer]; Kyunghyun Cho {Kyunghyun Cho Dblpebxjhdg} [organizer]; Yixuan Li [organizer]; Alice Oh {Alice Oh Dblpfaxhfgc} [organizer]; Marzyeh Ghassemi {Marzyeh Ghassemi Dblpbefxgfgd} [organizer]

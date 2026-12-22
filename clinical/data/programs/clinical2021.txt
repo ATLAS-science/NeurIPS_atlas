@@ -1,0 +1,31 @@
+# ML to Clinical Practice 2021, held with NeurIPS 2021
+# source: https://neurips.cc/virtual/2021/workshop/21832 (read 2026-12-22)
+Survival-oriented embeddings for improving accessibility to complex data structures | Tobias Weber {Tobias Weber Dblpcexdcfg}; Bernd Bischl {Bernd Bischl Dblpeixfdcg}; David Ruegamer
+GAM Changer: Editing Generalized Additive Models with Interactive Visualization | Zijie Jay Wang; Harsha Nori {Harsha Nori Dblpcbhxceje}; Duen Horng Chau {Duen Horng Chau Dblpbaxcgha}; Jennifer Wortman Vaughan {Jennifer Wortman Vaughan Dblpwxjenniferwortman}; Rich Caruana {Rich Caruana Dblpcxrichcaruana}
+What Do You See in this Patient? Behavioral Testing of Clinical NLP Models | Betty van Aken {Betty van Aken Dblpcchxciie}; Alexander Löser {Alexander Löser Dblpdgxjhj}
+Longitudinal Fairness with Censorship | Wenbin Zhang {Wenbin Zhang Dblpdfxeahdyc}; Jeremy Weiss {Jeremy Weiss Dblpbbhxejbg}
+A Tree-based Model Averaging Approach for Personalized Treatment Effect Estimation from Heterogeneous Data Sources | Xiaoqing Tan {Xiaoqing Tan Dblpgaxbacgd}; Chung-Chou H. Chang {Chung-Chou H. Chang Dblpbjaxfceb}; Ling Zhou {Ling Zhou Dblpigxjej}; Lu Tang {Lu Tang Dblpcdxdbbbyd}
+Interpretable Data Analysis for Bench-to-Bedside Research | Zohreh Shams {Zohreh Shams Dblpbfdxfffh}; Botty Dimanov {Botty Dimanov Dblpcfjxfjja}; Nikola Simidjievski {Nikola Simidjievski Dblpbgixjbfb}; Helena Andres-Terre {Helena Andres-Terre Dblpcebxgijb}; Paul Scherer {Paul Scherer Dblpcfbxddee}; Urška Matjašec {Urška Matjašec Dblpeafxddda}; Mateja Jamnik {Mateja Jamnik Dblpebxbdjc}; Pietro Lió {Pietro Lió Dblplxpietrolio}
+Rethinking Generalization Performance of Surgical Phase Recognition with Expert-Generated Annotations | Seungbum Hong {Seungbum Hong Dblpbcfxjfjh}; Jiwon Lee {Jiwon Lee Dblphgxjgag}; Bokyung Park {Bokyung Park Dblpdacxdbhg}; Ahmed Abbas Alwusaibie {Ahmed Abbas Alwusaibie Dblpdaexhgij}; Anwar Hudaish Alfadhel {Anwar Hudaish Alfadhel Dblpdaexhjah}; SungHyun Park {SungHyun Park Dblpiexjagi}; Woo Jin Hyung {Woo Jin Hyung Dblpccgxjcee}; Min-Kook Choi {Min-Kook Choi Dblpbcjxdghf}
+Interpretable Electrocardiogram Mapping to Detect Decreased Cardiac Contraction | Hirotoshi Takeuchi {Hirotoshi Takeuchi Dblpchhxdjgf}; Mitsuhiko Nakamoto {Mitsuhiko Nakamoto Dblpdecxcgha}
+Identification of Subgroups With Similar Benefits in Off-Policy Policy Evaluation | Ramtin Keramati {Ramtin Keramati Dblpcccxbigd}; Omer Gottesman {Omer Gottesman Dblpcbhxeddi}; Leo Celi {Leo Celi Dblpjfxbaafc}; Finale Doshi-Velez {Finale Doshi-Velez Dblpgexhafg}; Emma Brunskill {Emma Brunskill Dblpchxbchh}
+Designing A Clinically Applicable Deep Recurrent Model to Identify Neuropsychiatric Symptoms in People Living with Dementia Using In-Home Monitoring Data | Francesca Palermo {Francesca Palermo Dblpcaixbggg}; Ramin Nilforooshan {Ramin Nilforooshan Dblpcbgxfeib}; David Sharp {David Sharp Dblpcixcfbc}; Payam Barnaghi
+Automated Supervised Feature Selection for Differentiated Patterns of Care | Catherine Wanjiru {Catherine Wanjiru Dblpdafxhdca}; William Ogallo {William Ogallo Dblpbgixhgbc}; Girmaw Abebe Tadesse {Girmaw Abebe Tadesse Dblpbicxigfg}; Charles Wachira {Charles Wachira Dblpccjxbega}; Isaiah Onando Mulang& x27; Aisha Walcott-Bryant {Aisha Walcott-Bryant Dblpbcdxgfch}
+Harmonizing Attention: Attention Map Consistency For Unsupervised Fine-Tuning | Ali Mirzazadeh {Ali Mirzazadeh Dblpcjjxghde}; Florian Dubost {Florian Dubost Dblpbigxhief}; Daniel Fu {Daniel Fu Dblpefxcedh}; Khaled Saab {Khaled Saab Dblpbhgxeagb}; Christopher Lee-Messer {Christopher Lee-Messer Dblpcdixbbhi}; Daniel Rubin {Daniel Rubin Dblpbaxghje}
+Post-discovery Analysis of Anomalous Subsets | Isaiah Onando Mulang& x27; William Ogallo {William Ogallo Dblpbgixhgbc}; Girmaw Abebe Tadesse {Girmaw Abebe Tadesse Dblpbicxigfg}; Aisha Walcott-Bryant {Aisha Walcott-Bryant Dblpbcdxgfch}
+Robust Interpretable Rule Learning to Identify Expertise Transfer Opportunities in Healthcare | Willa Potosnak {Willa Potosnak Dblpciaxaffa}; Sebastian Caldas Rivera; Gilles Clermont {Gilles Clermont Dblpjjxfbhe}; Kyle Miller {Kyle Miller Dblpcaaxiide}; Artur Dubrawski {Artur Dubrawski Dblphgxei}
+Predicting Sufficiency for Hemorrhage Resuscitation Using Non-invasive Physiological Data without Reference to Personal Baselines | Xinyu Li {Xinyu Li Dblpiixcdfj}; Michael Pinsky; Artur Dubrawski {Artur Dubrawski Dblphgxei}
+Neuroweaver: Towards a Platform for Designing Translatable Intelligent Closed-loop Neuromodulation Systems | Parisa Sarikhani {Parisa Sarikhani Dblpcfaxibii}; Hao-Lun Hsu {Hao-Lun Hsu Dblpdadxadcb}; Sean Kinzer {Sean Kinzer Dblpcdaxdfba}; Hadi Esmaeilzadeh {Hadi Esmaeilzadeh Dblpaaxiaj}; Babak Mahmoudi {Babak Mahmoudi Dblphbxeaga}
+A Conservative Q-Learning approach for handling distributional shift in sepsis treatment strategies | Pramod Kaushik {Pramod Kaushik Dblpcacxgajg}; Raju Bapi
+@session Talks and panels |
+@invited Talk | Sven Wellmann {Sven Wellmann Dblpcjexichc}
+@invited Talk | Michael Brudno {Michael Brudno Dblpbaxgfda}
+@invited Talk | Rich Caruana {Rich Caruana Dblpcxrichcaruana}
+@invited Clinical) - Bram Stieltjes | Bram Stieljes
+@invited Talk | Roy Perlis
+@invited Talk | Barbara Engelhardt {Barbara Engelhardt Dblpfdxdci}
+@talk Transferring Multi-Omics Survival Models to Clinical Settings Through Linear Surrogate Models | David Wissel {David Wissel Dblpdjbxedia}
+@talk Contextualized Representation Learning in Biomedical Word Sense Disambiguation | Mozhgan saeidi {Mozhgan saeidi Dblpcgbxiabe}
+@talk Type Safety and Disambiguation of Depression | Michael A Yee {Michael A Yee Dblpdhixdgfh}
+@session Organizers |
+@talk Organizing committee | Julia Vogt {Julia Vogt Dblpbdxiebc} [organizer]; Ece Ozkan {Ece Ozkan Dblpbhbxhejc} [organizer]; Sonali Parbhoo {Sonali Parbhoo Dblpbgjxjibc} [organizer]; Melanie F. Pradier {Melanie F. Pradier Dblpbjdxhaae} [organizer]; Patrick Schwab {Patrick Schwab Dblpbfcxjdhi} [organizer]; Shengpu Tang {Shengpu Tang Dblpcecxiiib} [organizer]; Mario Wieser {Mario Wieser Dblpcbixggea} [organizer]; Jiayu Yao {Jiayu Yao Dblpeaxhhae} [organizer]

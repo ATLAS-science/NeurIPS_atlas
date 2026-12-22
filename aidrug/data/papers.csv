@@ -1,0 +1,123 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,Gap Between Theory and Practice in AI for Drug Discovery + Future Potentials of Foundational Models in Drug Discovery,Ryan Peckner; Janet Paulsen; Bruno Trentini; Lindsay Edwards; Kyunghyun Cho,,,aidrug2024.txt
+1,2024,paper,Hackson,Masatoshi Uehara; Julian Englert,,,aidrug2024.txt
+1,2024,paper,Generalized Flow Matching for Transition Dynamics Modeling,Haibo Wang; Yuxuan Qiu; Yanze Wang; Rob Brekelmans; Yuanqi Du,,,aidrug2024.txt
+1,2024,paper,DeepRNA-DTI: A Deep Learning Approach for RNA-Compound Interaction Prediction with Binding Site Interpretability,Haelee Bae; Hojung Nam,,,aidrug2024.txt
+1,2024,paper,PQA: Zero-shot Protein Question Answering for Free-form Scientific Enquiry with Large Language Models,Eli Carrami; Sahand Sharifzadeh,,,aidrug2024.txt
+1,2024,paper,IgBlend: Unifying 3D Structure and Sequence for Antibody LLMs,Cédric Malherbe; Talip Ucar,,,aidrug2024.txt
+1,2024,paper,Fine-Tuning Discrete Diffusion Models via Reward Optimization with Applications to DNA and Protein Design,Chenyu Wang; Masatoshi Uehara; Yichun He; Amy Wang; Tommaso Biancalani; Avantika Lal; Tommi Jaakkola; Sergey Levine; Hanchen Wang; Aviv Regev,,,aidrug2024.txt
+1,2024,paper,Improving Antibody Design with Force-Guided Sampling in Diffusion Models,Paulina Kulyte; Francisco Vargas; Simon Mathis; Yuguang Wang; José Miguel Hernández-Lobato; Pietro Lió,,,aidrug2024.txt
+1,2024,paper,AptaBLE: A Deep Learning Platform for SELEX Optimization,Sawan Patel; Keith Fraser; Zhangzhi Peng; Adam Friedman; Owen Yao; Pranam Chatterjee; Sherwood Yao,,,aidrug2024.txt
+1,2024,paper,Molphenix: A Multimodal Foundation Model for PhenoMolecular Retrieval,Philip Fradkin; Puria Azadi Moghadam; Karush Suri; Frederik Wenkel; Maciej Sypetkowski; Dominique Beaini,,,aidrug2024.txt
+1,2024,paper,Scaling Dense Representations for Single Cell Gene Expression with Transcriptome-Scale Context,Nicholas Ho; Caleb Ellington; Jinyu Hou; Sohan Addagudi; Shentong Mo; Tianhua Tao; Yonghao Zhuang; Hongyi Wang; Xingyi Cheng; Eric Xing; Le Song,,,aidrug2024.txt
+1,2024,paper,FluxGAT: Integrating Flux Sampling with Graph Neural Networks for Unbiased Gene Essentiality Classification,Kieren Sharma; Zahraa Abdallah; Lucia Marucci,,,aidrug2024.txt
+1,2024,paper,MOFFlow: Flow Matching for Structure Prediction of Metal-Organic Frameworks,Nayoung Kim; SEONGSU KIM; Minsu Kim; Jinkyoo Park; Sungsoo Ahn,,,aidrug2024.txt
+1,2024,paper,Generative Model for Synthesizing Ionizable Lipids: A Monte Carlo Tree Search Approach,Jingyi Zhao; Yuxuan Ou; Austin Tripp; Morteza Rasoulianboroujeni; José Miguel Hernández-Lobato,,,aidrug2024.txt
+1,2024,paper,Harnessing Preference Optimisation in Protein LMs for Hit Maturation in Cell Therapy,Katarzyna Janocha; Annabel Ling; Alice Godson; Yulia Lampi; Simon Bornschein; Nils Hammerla,,,aidrug2024.txt
+1,2024,paper,EnzymeFlow: Generating Reaction-specific Enzyme Catalytic Pockets through Flow Matching and Co-Evolutionary Dynamics,Chenqing Hua; Yong Liu; Dinghuai Zhang; Odin Zhang; Sitao Luan; Kevin Yang; Guy Wolf; Doina Precup; Shuangjia Zheng,,,aidrug2024.txt
+1,2024,paper,Probing the Embedding Space of Protein Foundation Models through Intrinsic Dimension Analysis,Soojung Yang; Juno Nam; Tynan Perez; Jinyeop Song; Xiaochen Du; Rafael Gomez-Bombarelli,,,aidrug2024.txt
+1,2024,paper,Deep Interactions for Multimodal Molecular Property Prediction,Patrick Soga; Zhenyu Lei; Camille Bilodeau; Jundong Li,,,aidrug2024.txt
+1,2024,paper,Modeling CAR Response at the Single-Cell Level Using Conditional OT,Alice Driessen; Jannis Born; Rocío Rueda; Sai Reddy; Marianna Rapsomaniki,,,aidrug2024.txt
+1,2024,paper,PertEval-scFM: Benchmarking Single-Cell Foundation Models for Perturbation Effect Prediction,Aaron Wenteler; Martina Occhetta; Nikhil Branson; Magdalena Huebner; William Dee; Victor Curean; William Connell; Siu Chung; Yasha Ektefaie; Amaya Gallagher-Syed; César Córdova,,,aidrug2024.txt
+1,2024,paper,Directly Optimizing for Synthesizability in Generative Molecular Design using Retrosynthesis Models,Jeff Guo; Philippe Schwaller,,,aidrug2024.txt
+1,2024,paper,Discrete Diffusion Schrödinger Bridge Matching for Graph Transformation,Jun Hyeong Kim; SEONGHWAN KIM; Seokhyun Moon; Hyeongwoo Kim; Jeheon Woo; Woo Youn Kim,,,aidrug2024.txt
+1,2024,paper,HELM: Hierarchical Encoding for mRNA Language Modeling,Mehdi Yazdani-Jahromi; Mangal Prakash; Tommaso Mansi; Artem Moskalev; Rui Liao,,,aidrug2024.txt
+1,2024,paper,Beyond Sequence: Impact of Geometric Context for RNA Property Prediction,Junjie Xu; Artem Moskalev; Tommaso Mansi; Mangal Prakash; Rui Liao,,,aidrug2024.txt
+1,2024,paper,CancerGPT: A single-cell RNA sequencing foundation model to decipher drug resistance in cancer,Alexander Theus; Florian Barkmann; David Wissel; Valentina Boeva,,,aidrug2024.txt
+1,2024,paper,Improving Structural Plausibility in 3D Molecule Generation via Property-Conditioned Training with Distorted Molecules,Lucy Vost; Vijil Chenthamarakshan; Payel Das; Charlotte Deane,,,aidrug2024.txt
+1,2024,paper,Reinforcement Learning for Enhanced Targeted Molecule Generation Via Language Models,Salma J. Ahmed; Emad Mohammed,,,aidrug2024.txt
+1,2024,paper,Leveraging Disease-Specific Topologies and Counterfactual Relationships in Knowledge Graphs for Inductive Reasoning in Drug Repurposing,Cerag Oguztuzun; Zhenxiang Gao; Hui Li; Rong Xu,,,aidrug2024.txt
+1,2024,paper,DiffER: Categorical Diffusion Models for Chemical Retrosynthesis,Sean Current; Ziqi Chen; Xia Ning; Srinivasan Parthasarathy,,,aidrug2024.txt
+1,2024,paper,TCRGenesis: Generation of SIINFEKL-specific T-cell receptor sequences using autoregressive Transformer,Yang An; Felix Drost; Adrian Straub; Annalisa Marsico; Dirk Busch; Benjamin Schubert,,,aidrug2024.txt
+1,2024,paper,Signals in the Cells: Multimodal and Contextualized Machine Learning Foundations for Therapeutics,Alejandro Velez-Arce; Kexin Huang; Michelle Li; xiang lin; Wenhao Gao; Bradley Pentelute; Tianfan Fu; Manolis Kellis; Marinka Zitnik,,,aidrug2024.txt
+1,2024,paper,Language Models for Text-guided Protein Evolution,Zhanghan Ni; Shengchao Liu; Hongyu Guo; Animashree Anandkumar,,,aidrug2024.txt
+1,2024,paper,Latent Diffusion Models for Controllable RNA Sequence Generation,Kaixuan Huang; Yukang Yang; Kaidi Fu; Yanyi Chu; Le Cong; Mengdi Wang,,,aidrug2024.txt
+1,2024,paper,Weighted Diversified Sampling for Efficient Data-Driven Single-Cell Gene-Gene Interaction Discovery,Yifan Wu; Yuntao Yang; Zirui Liu; Zhao Li; Khushbu Pahwa; Rongbin Li; W. Jim Zheng; Xia Hu; Zhaozhuo Xu,,,aidrug2024.txt
+1,2024,paper,Training-Free Guidance with Applications to Protein Engineering,Lewis Cornwall; Joshua Meyers; James Day; Lilly Wollman; Neil Dalchau; Aaron Sim,,,aidrug2024.txt
+1,2024,paper,Pharmacophore-based design by learning on voxel grids,Omar Mahmood; Pedro O. Pinheiro; Richard Bonneau; Saeed Saremi; Vishnu Sresht,,,aidrug2024.txt
+1,2024,paper,Correlational Lagrangian Schrodinger Bridge: Learning Dynamics with Population-Level Regularization,Yuning You; Ruida Zhou; Yang Shen,,,aidrug2024.txt
+1,2024,paper,Learning to refine domain knowledge for biological network inference,Peiwen Li; Menghua Wu,,,aidrug2024.txt
+1,2024,paper,Best Practices for Multi-Fidelity Bayesian Optimization in Materials and Molecular Research,Victor Sabanza Gil; Riccardo Barbano; Daniel Gutiérrez; Jeremy Luterbacher; José Miguel Hernández-Lobato; Philippe Schwaller; Loïc Roch,,,aidrug2024.txt
+1,2024,paper,Video Representation Learning of Cardiac MRI for Genetic Discovery,Matt Sooknah; Sivaramakrishnan Sankarapandian; Ramprakash Srinivasan; Johannes Riegler; Jun Xu,,,aidrug2024.txt
+1,2024,paper,Generative Flows on Synthetic Pathway for Drug Design,Seonghwan Seo; Minsu Kim; Tony Shen; Martin Ester; Jinkyoo Park; Sungsoo Ahn; Woo Youn Kim,,,aidrug2024.txt
+1,2024,paper,"Alignment-based and protein foundation models for viral evolution, vaccines and vectors",Noor Youssef; Sarah Gurev; Debora Marks,,,aidrug2024.txt
+1,2024,paper,Understanding the Sources of Performance in Deep Drug Response Models Reveals Insights and Improvements,Nikhil Branson; Pedro Cutillas; Conrad Bessant,,,aidrug2024.txt
+1,2024,paper,Representation Learning based Target Discovery from UKBB MRI data,Sivaramakrishnan Sankarapandian; Ramprakash Srinivasan; Matt Sooknah; Elena Sorokin; Jun Xu,,,aidrug2024.txt
+1,2024,paper,Cell ontology guided transcriptome foundation model,XINYU YUAN; Zhihao Zhan; Zuobai Zhang; Manqi Zhou; Jianan Zhao; Boyu Han; Yue Li; Jian Tang,,,aidrug2024.txt
+1,2024,paper,Chain-of-thoughts for molecular understanding,Yunhui Jang; Jaehyung Kim; Sungsoo Ahn,,,aidrug2024.txt
+1,2024,paper,Benchmarking Transcriptomics Foundation Models for Perturbation Analysis : one PCA still rules them all,Ihab Bendidi; Shawn Whitfield; Kian Kenyon-Dean; Hanene Ben Yedder; Yassir El Mesbahi; Emmanuel Noutahi; Alisandra Denton,,,aidrug2024.txt
+1,2024,paper,Benchmarking Generative Models for Antibody Design,Talip Ucar; Cédric Malherbe; Ferran Gonzalez,,,aidrug2024.txt
+1,2024,paper,Saturn: Sample-efficient Generative Molecular Design using Memory Manipulation,Jeff Guo; Philippe Schwaller,,,aidrug2024.txt
+1,2024,paper,SMORE-DRL: Scalable Multi-Objective Robust and Efficient Deep Reinforcement Learning for Molecular Optimization,Aws Al Jumaily; Nicholas Aksamit; Yage Zhang; Sajjad Ghaemi; Jinqiang Hou; Hsu Kiang Ooi; Yifeng Li,,,aidrug2024.txt
+1,2024,paper,Learning Molecular Representation in a Cell,Gang Liu; Srijit Seal; John Arevalo; Zhenwen Liang; Anne Carpenter; Meng Jiang; Shantanu Singh,,,aidrug2024.txt
+1,2024,paper,ML-driven design of 3’ untranslated regions for mRNA stability,Alyssa Morrow; Elise Flynn; Emily Hoelzli; Ashley Thornal; Meimei Shan; Aniketh Janardhan Reddy; Gorkem Garipler; Rory Kirchner; Sophia Tabchouri; Ankit Gupta; Jean-Baptiste Michel; Uri Laserson,,,aidrug2024.txt
+1,2024,paper,BindingGYM: A Large-Scale Mutational Dataset Toward Deciphering Protein-Protein Interactions,Wei Lu; Jixian Zhang; Ming Gu; Shuangjia Zheng,,,aidrug2024.txt
+1,2024,paper,Learning Protocols for Non-Equilibrium Conformational Free-Energy Estimation Using Optimal Transport and Conditional Flow Matching,Lars Holdijk; Max Welling; Michael Bronstein,,,aidrug2024.txt
+1,2024,paper,A Foundational Multi-Modal Knowledge Graph for Pancreatic Cancer Drug Effects Prediction,Jingwen (Steven) Hui; Shengchao Liu; Xiaohua Huang; Animashree Anandkumar,,,aidrug2024.txt
+1,2024,paper,Evaluating synergies among generative design models for multi-objective optimization of drug-like proteins,June Shin; Nathan Rollins; Jordan Anderson; Grace Carey; Allison Colthart; Thomas Hopf; Ivan Mascanfroni; Jyothsna Visweswaraiah; Yi Xing; Kevin Otipoby; Nathan Higginson-Scott; Ryan Peckner,,,aidrug2024.txt
+1,2024,paper,"Machine learning enables engineering of potent, specific, and therapeutically developable proteases",June Shin; Nathan Rollins; Purvi Mande; Jordan Anderson; Allison Colthart; Soumya Bengeri; Emily Hoyt; Alex Pellerin; Ivan Mascanfroni; Jyothsna Visweswaraiah; Yi Xing; Kevin Otipoby; Nathan Higginson-Scott; Ryan Peckner,,,aidrug2024.txt
+1,2024,paper,Improved Off-policy Reinforcement Learning in Biological Sequence Design,Hyeonah Kim; Minsu Kim; Taeyoung Yun; Sanghyeok Choi; Emmanuel Bengio; Alex Hernandez-Garcia; Jinkyoo Park,,,aidrug2024.txt
+1,2024,paper,GeneGench: Systematic Evaluation of Genomic Foundation Models and Beyond,Zicheng Liu; Jiahui Li; Lei Xin; Siyuan Li; Chang Yu; Zelin Zang; Cheng Tan; Yufei Huang; yajing bai; Jun Xia; Stan Z. Li,,,aidrug2024.txt
+1,2024,paper,Imporving Molecular Graph Generation with Flow Matching and Optimal Transport,Xiaoyang Hou; Tian Zhu; Milong Ren; Dongbo Bu; Xin Gao; Chunming Zhang; Shiwei Sun,,,aidrug2024.txt
+1,2024,paper,GNNAS-Dock: Budget Aware Algorithm Selection with Graph Neural Networks for Molecular Docking,Yiliang Yuan; Mustafa Misir,,,aidrug2024.txt
+1,2024,paper,TaxDiff: Taxonomic-Guided Diffusion Model for Protein Sequence Generation,lin zongying; Li Hao; Liuzhenghao Lv; Yu Wang; lin bin; Junwu Zhang; Zijun Chen; Calvin Yu-Chian Chen; Li Yuan; Yonghong Tian,,,aidrug2024.txt
+1,2024,paper,Diverse Genomic Embedding Benchmark for functional evaluation across the tree of life,Jacob West-Roberts; Joshua Kravitz; Nishant Jha; Andre Cornman; Yunha Hwang,,,aidrug2024.txt
+1,2024,paper,Learning multi-cellular representations of single-cell transcriptomics data enables characterization of patient-level disease states,Tianyu Liu; Edward De Brouwer; Tony Kuo; Nathaniel Diamant; Missarova Alsu; Minsheng Hao; Hanchen Wang; Hector Corrada Bravo; Gabriele Scalia; Aviv Regev; Graham Heimberg,,,aidrug2024.txt
+1,2024,paper,Detection of RNA Editing Sites by GPT Fine-tuning,Zohar Rosenwasser; Erez Levanon; Michael Levitt; Gal Oren,,,aidrug2024.txt
+1,2024,paper,ProtPainter: Draw or Drag Protein via Topology-guided Diffusion,Zhengxi Lu; Shizhuo Cheng; Tintin Jiang; Xiaoyin Xu; Yan Zhang; Min Zhang,,,aidrug2024.txt
+1,2024,paper,MolKD: Distilling Cross-Modal Knowledge in Chemical Reactions for Molecular Property Prediction,Liang Zeng; Lanqing Li; Jian Li,,,aidrug2024.txt
+1,2024,paper,LLMs are Highly-Constrained Biophysical Sequence Optimizers,Angelica Chen; Robert Alberstein; Andrew Watkins; Kyunghyun Cho; Nathan Frey; Samuel Stanton,,,aidrug2024.txt
+1,2024,paper,Modeling variable guide efficiency in pooled CRISPR screens with ContrastiveVI+,Ethan Weinberger; Tal Ashuach; Ryan Conrad,,,aidrug2024.txt
+1,2024,paper,MeMDLM: De Novo Membrane Protein Design with Masked Discrete Diffusion Protein Language Models,Shrey Goel; Vishrut Thoutam; Edgar Marroquin; Aaron Gokaslan; Arash Firouzbakht; Sophia Vincoff; Volodymyr Kuleshov; Huong Kratochvil; Pranam Chatterjee,,,aidrug2024.txt
+1,2024,paper,Effective Protein-Protein Interaction Exploration with PPIretrieval,Chenqing Hua; Connor Coley; Guy Wolf; Doina Precup; Shuangjia Zheng,,,aidrug2024.txt
+1,2024,paper,Antibody Library Design by Seeding Linear Programming with Inverse Folding and Protein Language Models,Conor Hayes; Andre Goncalves; Steven Magana-Zook; Ahmet Solak; Daniel faissol; Mikel Landajuela,,,aidrug2024.txt
+1,2024,paper,MV-CLAM: Multi-View Molecular Interpretation with Cross-Modal Projection via Language Model,Sumin Ha; Jun Hyeong Kim; Yinhua Piao; Sun Kim,,,aidrug2024.txt
+1,2024,paper,Orthrus: Towards Evolutionary and Functional RNA Foundation Models,Philip Fradkin; Ruian (Ian) Shi; Karin Isaev; Brendan Frey; Quaid Morris; Leo J Lee; Bo Wang,,,aidrug2024.txt
+1,2024,paper,Interpretable Causal Representation Learning for Biological Data in the Pathway Space,Jesus de la Fuente Cedeño; Robert Lehmann; Carlos Ruiz-Arenas; Irene Marín Goñi; Jan Voges; Xabier Martíneznez-de-Morentin; David Gomez-Cabrero; Idoia Ochoa; Jesper Tegner; Vincenzo Lagani; Mikel Hernaez,,,aidrug2024.txt
+1,2024,paper,Distilling Structural Representations into Protein Sequence Models,Jeffrey Ouyang-Zhang; Chengyue Gong; Yue Zhao; Philipp Kraehenbuehl; Adam Klivans; Daniel Diaz,,,aidrug2024.txt
+1,2024,paper,Bridging the Gap between Database Search and \emph{De Novo} Peptide Sequencing with SearchNovo,Jun Xia; Sizhe Liu; Jingbo Zhou; Shaorong Chen; hongxin xiang; Zicheng Liu; Yue Liu; Stan Z. Li,,,aidrug2024.txt
+1,2024,paper,SmileyLlama: Modifying Large Language Models \\for Directed Chemical Space Exploration,Joe Cavanagh; Kunyang Sun; Andrew Gritsevskiy; Dorian Bagni; Teresa Head-Gordon; Thomas Bannister,,,aidrug2024.txt
+1,2024,paper,Small-cohort GWAS discovery with AI over massive functional genomics knowledge graph,Kexin Huang; Tony Zeng; Soner Koc; Alexandra Pettet; Martin Zhang; Jure Leskovec,,,aidrug2024.txt
+1,2024,paper,Natural Language Prompts Guide the Design of Novel Functional Protein Sequences,Niksa Praljak; Hugh Yeh; Miranda Moore; Michael Socolich; Rama Ranganathan; Andrew Ferguson,,,aidrug2024.txt
+1,2024,paper,Accurate and General DNA Representations Emerge from Genome Foundation Models at Scale,Caleb Ellington; Ning Sun; Nicholas Ho; Tianhua Tao; Sazan Mahbub; Yonghao Zhuang; Hongyi Wang; Eric Xing; Le Song,,,aidrug2024.txt
+1,2024,paper,Applications of Modular Co-Design for De Novo 3D Molecule Generation,Danny Reidenbach; Filipp Nikitin; Olexandr Isayev; Saee Paliwal,,,aidrug2024.txt
+1,2024,paper,Modeling Complex System Dynamics with Flow Matching Across Time and Conditions,Martin Rohbeck; Charlotte Bunne; Edward De Brouwer; Jan-Christian Huetter; Anne Biton; Kelvin Chen; Aviv Regev; Romain Lopez,,,aidrug2024.txt
+1,2024,paper,Designing DNA With Tunable Regulatory Activity Using Discrete Diffusion,Anirban Sarkar; Ziqi Tang; Chris Zhao; Peter Koo,,,aidrug2024.txt
+1,2024,paper,Epitope Generation for Peptide-based Cancer Vaccine using Goal-directed Wasserstein Generative Adversarial Network with Gradient Penalty,Yen-Che Hsiao; Abhishek Dutta,,,aidrug2024.txt
+1,2024,paper,A Foundation Model for RNA Function and Structure Prediction,Shuxian Zou; Tianhua Tao; Sazan Mahbub; Caleb Ellington; Robin Algayres; Yonghao Zhuang; Hongyi Wang; Eric Xing; Le Song,,,aidrug2024.txt
+1,2024,paper,Derivative-Free Guidance in Continuous and Discrete Diffusion Models with Soft Value-Based Decoding,Xiner Li; Yulai Zhao; Chenyu Wang; Gabriele Scalia; Gokcen Eraslan; Surag Nair; Tommaso Biancalani; Shuiwang Ji; Aviv Regev; Sergey Levine; Masatoshi Uehara,,,aidrug2024.txt
+1,2024,paper,Similarity-Aware Relative Difference Learning for Improved Molecular Activity Prediction,Karina Zadorozhny; Kangway Chuang; Bharath Sathappan; Ewan Wallace; Vishnu Sresht; Colin Grambow,,,aidrug2024.txt
+1,2024,paper,Homomorphism Counts as Structural Encodings for Molecular Property Prediction,Emily Jin; Linus Bao; Matthias Lanzinger; Ismail Ceylan; Michael Bronstein,,,aidrug2024.txt
+1,2024,paper,Understanding Protein-DNA Interactions by Paying Attention to Protein and Genomics Foundation Models,Dhruva Rajwade; Erica Wang; Aryan Satpathy; Alexander Brace; Hongyu Guo; Arvind Ramanathan; Shengchao Liu; Animashree Anandkumar,,,aidrug2024.txt
+1,2024,paper,Disentangling the Peptide Space: A Contrastive Approach with Wasserstein Autoencoders,Mihir Agarwal; Progyan Das,,,aidrug2024.txt
+1,2024,paper,GFlowNet Pretraining with Inexpensive Rewards,Mohit Pandey; Gopeshh Subbaraj; Emmanuel Bengio,,,aidrug2024.txt
+1,2024,paper,PepDoRA: A Unified Peptide Language Model via Weight-Decomposed Low-Rank Adaptation,Leyao Wang; Rishab Pulugurta; Pranay Vure; Aastha Pal; Yinuo Zhang; Pranam Chatterjee,,,aidrug2024.txt
+1,2024,paper,DeepProtein: Deep Learning Library and Benchmark for Protein Sequence Learning,Jiaqing Xie; Yue Zhao; Tianfan Fu,,,aidrug2024.txt
+1,2024,paper,DeepADAR: A deep learning approach to model regulatory elements of ADAR-based RNA editing and its application to gRNA design,Andrew Jung; Jiexin Gao; Leo J Lee; Brendan Frey,,,aidrug2024.txt
+1,2024,paper,A Deep Generative Model for the Design of Synthesizable Ionizable Lipids,Yuxuan Ou; Jingyi Zhao; Austin Tripp; Morteza Rasoulianboroujeni; José Miguel Hernández-Lobato,,,aidrug2024.txt
+1,2024,paper,Bayesian Optimization of Antibodies Informed by a Generative Model of Evolving Sequences,Alan Amin; Nate Gruver; Yucen Li; Yilun Kuang; Hunter Elliott; Calvin McCarter; Aniruddh Raghu; Peyton Greenside; Andrew Wilson,,,aidrug2024.txt
+1,2024,paper,An Efficient Tokenization for Molecular Language Models,Seojin Kim; Jaehyun Nam; Jinwoo Shin,,,aidrug2024.txt
+1,2024,paper,JAMUN: Transferable Molecular Conformational Ensemble Generation with Walk-Jump Sampling,Bodhi Vani; Ameya Daigavane; Joshua Rackers; Joseph Kleinhenz,,,aidrug2024.txt
+1,2024,paper,Geometry-text Multi-modal Foundation Model for Reactivity-oriented Molecule Editing,Haorui Li; Shengchao Liu; Hongyu Guo; Animashree Anandkumar,,,aidrug2024.txt
+1,2024,paper,LatentDE: Latent-based Directed Evolution accelerated by Gradient Ascent for Protein Sequence Design,Thanh Tran; Nhat Ngo; Viet Thanh Duy Nguyen; Truong Son Hy,,,aidrug2024.txt
+1,2024,paper,Active learning for efficient discovery of optimal gene combinations in the combinatorial perturbation space,Jason Qin; Hans-Hermann Wessels; Carlos Fernandez-Granda; Yuhan Hao,,,aidrug2024.txt
+1,2024,paper,Mixture of Experts Enable Efficient and Effective Protein Understanding and Design,Ning Sun; Shuxian Zou; Tianhua Tao; Sazan Mahbub; Xingyi Cheng; Yonghao Zhuang; Hongyi Wang; Eric Xing; Le Song,,,aidrug2024.txt
+1,2024,paper,3D Interaction Geometric Pre-training for Molecular Relational Learning,Namkyeong Lee; Yunhak Oh; Heewoong Noh; Gyoung S. Na; Tianfan Fu; Chanyoung Park,,,aidrug2024.txt
+1,2024,paper,PLMFit: Benchmarking Transfer Learning with Protein Language Models for Protein Engineering,Thomas Bikias; Evangelos Stamkopoulos; Sai Reddy,,,aidrug2024.txt
+1,2024,paper,Foundational Model-aided Automatic High-throughput Drug Screening Using Self-controlled Cohort Study,Shenbo Xu; Raluca Cobzaru; Stan Finkelstein; Roy Welsch; Kenney Ng,,,aidrug2024.txt
+1,2024,paper,TrialDura: Multimodal Hierarchical Attentive Transformer for Explainable Clinical Trial Duration Prediction,Ling YUE; Sixue Xing; Jonathan Li; MD ZABIRUL ISLAM; Bolun Xia; Jintai Chen; Tianfan Fu,,,aidrug2024.txt
+1,2024,paper,MF-LAL: Drug Compound Generation Using Multi-Fidelity Latent Space Active Learning,Peter Eckmann; Dongxia Wu; Germano Heinzelmann; Michael Gilson; Rose Yu,,,aidrug2024.txt
+1,2024,paper,Molecular Generation with State Space Sequence Models,Anri Lombard; Shane Acton; Ulrich Armel Mbou Sob; Jan Buys,,,aidrug2024.txt
+1,2024,paper,PerturBench: Benchmarking Machine Learning Models for Cellular Perturbation Analysis,Yan Wu; Esther Wershof; Sebastian Schmon; Marcel Nassar; Błażej Osiński; Ridvan Eksi; Kun Zhang; Thore Graepel,,,aidrug2024.txt
+1,2024,paper,Structure Language Models for Protein Conformation Generation,Jiarui Lu; Xiaoyin Chen; Stephen Lu; Chence Shi; Hongyu Guo; Yoshua Bengio; Jian Tang,,,aidrug2024.txt
+1,2024,paper,"AlphaFold3, a secret sauce for predicting mutational effects on protein-protein interactions",Wei Lu; Jixian Zhang; Jiahua Rao; Zhongyue Zhang; Shuangjia Zheng,,,aidrug2024.txt
+1,2024,paper,Computational Antigen Optimization through Symbolic Optimization and Affinity Maturation Simulation,Jonathan Faris; Mikel Landajuela; Kayla Sprenger; Daniel faissol; Felipe Leno da Silva,,,aidrug2024.txt
+1,2024,session,Talks and panels,,,,aidrug2024.txt
+1,2024,talk,Multi scale modeling for drug discovery,Animashree Anandkumar,Talks and panels,,aidrug2024.txt
+1,2024,talk,Machine learning-guided sequence design for mRNA and gene therapy,Georg Seelig,Talks and panels,,aidrug2024.txt
+1,2024,talk,Old Friends & New Partners: Accelerating Genome Engineering with Fine-tuned LLMs and CRISPR-GPT Agent,Le Cong,Talks and panels,,aidrug2024.txt
+1,2024,talk,"Toward AI-Driven Digital Organism: Multiscale Foundation Models for Predicting, Simulating, and Programming Biology at All Levels",Eric Xing,Talks and panels,,aidrug2024.txt
+1,2024,talk,Conditional Generative Modeling on Discrete State Spaces,Jennifer Listgarten,Talks and panels,,aidrug2024.txt
+1,2024,panel,AI for New Drug Modalities,Grace (Xinying) Zheng; Ali Madani; Edith Hessel; Le Cong; Georg Seelig,Talks and panels,,aidrug2024.txt
+1,2024,session,Organizers,,,,aidrug2024.txt
+1,2024,talk,Organizing committee,Masatoshi Uehara (organizer); Su-In Lee (organizer); Mengdi Wang (organizer); Le Song (organizer); Nicola Richmond (organizer); Xiner Li (organizer); Maria Brbic (organizer); Mohammad Lotfollahi (organizer); Ehsan Hajiramezanali (organizer),Organizers,,aidrug2024.txt

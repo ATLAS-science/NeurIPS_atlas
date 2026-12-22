@@ -1,0 +1,43 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:aakanksha-rana-dblpbfdxjafh, dblp: "153/9057"}
+  - {id: name:allen-ding-dblpidxfjca, dblp: "83/5920"}
+  - {id: name:ari-robicsek-dblpcdjxageh, dblp: "239/0647"}
+  - {id: name:bin-yu-dblpchxbbgyb, dblp: "27/116-1"}
+  - {id: name:chintan-ghate-dblpdbixbbcc, dblp: "318/1122"}
+  - {id: name:christina-chen-dblpchixcieh, dblp: "278/2847"}
+  - {id: name:daniel-gedon-dblpcfdxgcbj, dblp: "253/6219"}
+  - {id: name:daniel-yang-dblpacxbbbhi, dblp: "02/11178"}
+  - {id: name:diana-mincu-dblpchixcgff, dblp: "278/2655"}
+  - {id: name:emma-pierson-dblpbfjxafhc, dblp: "159/0572"}
+  - {id: name:eric-topol-dblpebixcjdj, dblp: "418/2939"}
+  - {id: name:fletcher-lee-hartsell-dblpdbixbbac, dblp: "318/1102"}
+  - {id: name:jennifer-chayes-dblpcxjennifertchayes, dblp: "c/JenniferTChayes"}
+  - {id: name:jessica-schrouff-dblpjgxjeej, dblp: "96/9449"}
+  - {id: name:josh-risley-dblpchexbceg, dblp: "274/1246"}
+  - {id: name:katherine-a-heller-dblpdcxeead, dblp: "32/4403"}
+  - {id: name:kevin-g-volpp-dblpcdjxaijb, dblp: "239/0891"}
+  - {id: name:lev-proleev-dblpdbixbcid, dblp: "318/1283"}
+  - {id: name:marzyeh-ghassemi-dblpbefxgfgd, dblp: "145/6563"}
+  - {id: name:matthew-lungren-dblpcajxjhdc, dblp: "209/9732"}
+  - {id: name:matthew-mcdermott-dblpcbixgjie, dblp: "218/6984"}
+  - {id: name:natalie-harris-dblpdabxcfdc, dblp: "301/2532"}
+  - {id: name:negar-rostamzadeh-dblpbcgxajic, dblp: "126/0982"}
+  - {id: name:nenad-tomasev-dblpiaxbece, dblp: "80/1424"}
+  - {id: name:regina-barzilay-dblpbxreginabarzilay, dblp: "b/ReginaBarzilay"}
+  - {id: name:roxana-daneshjou-dblpegxjhia, dblp: "46/9780"}
+  - {id: name:sabri-boughorbel-dblpifxdia, dblp: "85/380"}
+  - {id: name:sendhil-mullainathan-dblpcfxbgj, dblp: "25/169"}
+  - {id: name:sharmita-dey-dblpcegxbaeh, dblp: "246/1047"}
+  - {id: name:subhrajit-roy-dblphdxiicj, dblp: "73/8829"}
+  - {id: name:ziad-obermeyer-dblpcbbxhjcg, dblp: "211/7926"}

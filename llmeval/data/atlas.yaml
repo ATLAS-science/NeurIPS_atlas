@@ -1,0 +1,24 @@
+# Settings of the LLM Evaluation atlas. It has no repository of its own: it lives in
+# the folder llmeval/ of the NeurIPS atlas, and its page is docs/llmeval/
+# (build: ATLAS_SUB=llmeval). Made by tools/import_workshops.py.
+id: llmeval
+short: "LLM Evaluation"
+name: "Evaluating the Evolving LLM Lifecycle: Benchmarks, Emergent Abilities, and Scaling"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/NeurIPS_atlas
+site: https://atlas-science.github.io/NeurIPS_atlas/llmeval/
+intro: >-
+  Every circle is a person who took part in LLM Evaluation (Evaluating the Evolving LLM Lifecycle: Benchmarks, Emergent Abilities, and Scaling).
+  It is about how to test language models.
+  It was held together with NeurIPS, the Conference on Neural Information Processing Systems (2025), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers, talks and organizers come from the pages of the workshop on the site of the conference and from
+  dblp, the computer science bibliography, which gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the workshops before 2020 (their pages name the organizers, but not the people of the talks).
+talks_note: >-
+  Talks, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

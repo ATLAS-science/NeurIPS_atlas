@@ -1,0 +1,55 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,Clustering and Alignment: Understanding the Training Dynamics in Modular Addition,Tiberiu Musat,,,intai2024.txt
+1,2024,paper,How Do Training Methods Influence the Utilization of Vision Models?,Paul Gavrikov; Shashank Agnihotri; Margret Keuper; Janis Keuper,,,intai2024.txt
+1,2024,paper,[published paper track (COLT 2024)] A Theory of Interpretable Approximations,Marco Bressan; Nicolò Cesa-Bianchi; Emmanuel Esposito; Yishay Mansour; Shay Moran; Maximilian Thiessen,,,intai2024.txt
+1,2024,paper,Enhancing patient stratification and interpretability through class-contrastive and feature attribution techniques,Sharday Olowu; Neil Lawrence; Soumya Banerjee,,,intai2024.txt
+1,2024,paper,ProtoS-ViT: Visual foundation models for sparse self-explainable classifications,Hugues Turbe; Mina Bjelogrlic; Gianmarco Mengaldo; Christian Lovis,,,intai2024.txt
+1,2024,paper,Competence-Based Analysis of Language Models,Adam Davies; Jize Jiang; Cheng Xiang Zhai,,,intai2024.txt
+1,2024,paper,Residual Stream Analysis with Multi-Layer SAEs,Tim Lawson; Lucy Farnik; Conor Houghton; Laurence Aitchison,,,intai2024.txt
+1,2024,paper,PCNN: Probable-Class Nearest-Neighbor Explanations Improve Fine-Grained Image Classification Accuracy for AIs and Humans,Giang Nguyen; Valerie Chen; Mohammad Reza Taesiri; Anh Nguyen,,,intai2024.txt
+1,2024,paper,Latent Concept-based Explanation of NLP Models,Xuemin Yu; Fahim Dalvi; Nadir Durrani; Marzia Nouri; Hassan Sajjad,,,intai2024.txt
+1,2024,paper,"Measuring the Reliability of Causal Probing Methods: Tradeoffs, Limitations, and the Plight of Nullifying Interventions",Marc Canby; Adam Davies; Chirag Rastogi; Julia C Hockenmaier,,,intai2024.txt
+1,2024,paper,Exploiting Interpretable Capabilities with Concept-Enhanced Diffusion and Prototype Networks,Alba Carballo Castro; Sonia Laguna; Moritz Vandenhirtz; Julia Vogt,,,intai2024.txt
+1,2024,paper,Subgroup Discovery with the Cox Model,Zachary Izzo; Iain Melvin,,,intai2024.txt
+1,2024,paper,Explainable AI-based analysis of human pancreas sections detects traits of type 2 diabetes,Lukas Klein; Sebastian Ziegler; Felicia Gerst; Yanni Morgenroth; Karol Gotkowski; Eyke Schöniger; Nicole Kipke; Annika Seiler; Ellen Geibelt; Martin Heni; Silvia Wagner; Silvio Nadalin; Falko Fend; Daniela Aust; Andre Mihaljevic; Daniel Hartmann; Jurgen Weitz; Reiner Schwartzenberg; Marius Distler; Andreas Birkefeld; Susanne Ullrich; Paul Jaeger; Fabian Isensee; Michele Solimena; Robert Wagner,,,intai2024.txt
+1,2024,paper,Explainable Concept Generation through Vision-Language Preference Learning,Aditya Taparia; Som Sagar; Ransalu Senanayake,,,intai2024.txt
+1,2024,paper,Disentangling Mean Embeddings for Better Diagnostics of Image Generators,Sebastian Gruber; Pascal Tobias Ziegler; Florian Buettner,,,intai2024.txt
+1,2024,paper,You can remove GPT2's LayerNorm by fine-tuning,Stefan Heimersheim,,,intai2024.txt
+1,2024,paper,Towards scientific discovery with dictionary learning: Extracting biological concepts from microscopy foundation models,Konstantin Donhauser; Gemma Moran; Aditya Ravuri; Kian Kenyon-Dean; Kristina Ulicna; Cian Eastwood; Jason Hartford,,,intai2024.txt
+1,2024,paper,Words in Motion: Interpreting Motion Forecasting Transformers by Controlling Representations,Omer Sahin Tas; Royden Wagner,,,intai2024.txt
+1,2024,paper,Position: XAI needs formal notions of explanation correctness,Stefan Haufe; Rick Wilming; Benedict Clark; Rustam Zhumagambetov; Danny Panknin; Ahcene Boubekki,,,intai2024.txt
+1,2024,paper,Aligning Characteristic Descriptors with Images for Human-Expert-like Explainability,Bharat Chandra Yalavarthi; Nalini Ratha,,,intai2024.txt
+1,2024,paper,Error-controlled interaction discovery in deep neural networks,Winston Chen; Yifan Jiang; William Stafford Noble; Yang Lu,,,intai2024.txt
+1,2024,paper,Evaluating Machine Learning Models with NERO: Non-Equivariance Revealed on Orbits,Zhuokai Zhao; Takumi Matsuzawa; William Irvine; Michael Maire; Gordon Kindlmann,,,intai2024.txt
+1,2024,paper,This Looks Like Those: Illuminating Prototypical Concepts Using Multiple Visualizations,Chiyu Ma; Brandon Zhao; Chaofan Chen; Cynthia Rudin,,,intai2024.txt
+1,2024,paper,"Bivariate Decision Trees: Smaller, Interpretable, More Accurate",Rasul Kairgeldin; Miguel A. Carreira-Perpinan,,,intai2024.txt
+1,2024,paper,ConceptDrift: Uncovering Biases through the Lens of Foundational Models,Cristian D Paduraru; Elena Burceanu; Antonio Barbalau; Andrei Nicolicioiu; Radu Filipescu,,,intai2024.txt
+1,2024,paper,A is for Absorption: Studying Sparse Autoencoder Feature Splitting and Absorption in Spelling Tasks,James Wilken-Smith; Tomáš Dulka; David Chanin; Hardik Bhatnagar; Joseph Bloom,,,intai2024.txt
+1,2024,paper,Deep quantum graph dreaming: deciphering neural network insights into quantum experiments,Tareq Jaouni; Sören Arlt; Carlos Ruiz-Gonzalez; Ebrahim Karimi; Xuemei Gu; Mario Krenn,,,intai2024.txt
+1,2024,paper,CoS: Enhancing Personalization and Mitigating Bias with Context Steering,Sashrika Pandey; Jerry He; Mariah Schrum; Anca Dragan,,,intai2024.txt
+1,2024,paper,A Concept-Based Explainability Framework for Large Multimodal Models,Jayneel Parekh; Pegah KHAYATAN; Mustafa Shukor; Alasdair Newson; Matthieu Cord,,,intai2024.txt
+1,2024,paper,Riemann Sum Optimization for Accurate Integrated Gradients Computation,Swadesh Swain; Shree Singhi,,,intai2024.txt
+1,2024,paper,Interpretability as Compression: Reconsidering SAE Explanations of Neural Activations,Kola Ayonrinde; Michael Pearce,,,intai2024.txt
+1,2024,paper,Model Reconstruction Using Counterfactual Explanations: A Perspective From Polytope Theory,Pasan Dissanayake; Sanghamitra Dutta,,,intai2024.txt
+1,2024,paper,Interpretable AI in Human-Machine Systems: Insights from Human-in-the-Loop Product Recommendation Engines,Pooria Assadi; NIMA SAFAEI,,,intai2024.txt
+1,2024,paper,SignAttention: On the Interpretability of Transformer Models for Sign Language Translation,Pedro Alejandro Dal Bianco; Oscar Stanchi; Facundo Manuel Quiroga; Franco Ronchetti; Enzo Ferrante,,,intai2024.txt
+1,2024,paper,Interactive Semantic Interventions for VLMs: A Human-in-the-Loop Approach to Interpretability,Lukas Klein; Kenza Amara; Carsten Lüth; Antonio Foncubierta-Rodriguez; Hendrik Strobelt; Mennatallah El-Assady; Paul Jaeger,,,intai2024.txt
+1,2024,paper,Right on Time: Revising Time Series Models by Constraining their Explanations,Maurice Kraus; David Steinmann; Antonia Wüst; Andre Kokozinski; Kristian Kersting,,,intai2024.txt
+1,2024,paper,Isometry pursuit,Samson Koelle; Marina Meila,,,intai2024.txt
+1,2024,paper,From Flexibility to Manipulation: The Slippery Slope of Parameterizing Interpretability Evaluation,Kristoffer Wickstrøm; Marina Höhne; Anna Hedström,,,intai2024.txt
+1,2024,paper,Can sparse autoencoders be used to decompose and interpret steering vectors?,Harry Mayne; Yushi Yang; Adam Mahdi,,,intai2024.txt
+1,2024,paper,Policy-shaped prediction: improving world modeling through interpretability,Miles Hutson; Isaac Kauvar; Nick Haber,,,intai2024.txt
+1,2024,paper,A Mechanism for Storing Positional Information Without Positional Embeddings,Chunsheng Zuo; Pavel Guerzhoy; Michael Guerzhoy,,,intai2024.txt
+1,2024,paper,What do we even know about interpretability?,Julian Skirzynski; Berk Ustun; Elena Glassman,,,intai2024.txt
+1,2024,paper,GAMformer: Exploring In-Context Learning for Generalized Additive Models,Andreas Mueller; Julien Siems; Harsha Nori; Rich Caruana; Frank Hutter,,,intai2024.txt
+1,2024,paper,The effect of whitening on explanation performance,Benedict Clark; Stoyan Karastoyanov; Rick Wilming; Stefan Haufe,,,intai2024.txt
+1,2024,session,Talks and panels,,,,intai2024.txt
+1,2024,talk,The Marriage of Noise and Simplicity,Cynthia Rudin,Talks and panels,,intai2024.txt
+1,2024,talk,The Unexpected Success of GlassBox Learning with Tabular Data,Rich Caruana,Talks and panels,,intai2024.txt
+1,2024,talk,Building AI-Native Customer Experiences with Confidence at Intuit,Jiaxin Zhang,Talks and panels,,intai2024.txt
+1,2024,talk,Using Advanced LLMs to Enhance Smaller LLMs - An Interpretable Knowledge Distillation Approach,Tong Wang,Talks and panels,,intai2024.txt
+1,2024,talk,Sparse Autoencoders - Assessing the evidence,Neel Nanda,Talks and panels,,intai2024.txt
+1,2024,talk,Position: In Defense of Post-hoc Explainability,Nick Oh,Talks and panels,,intai2024.txt
+1,2024,talk,Your Theory Is Wrong: Using Linguistic Frameworks for LLM Probing,Victoria Firsanova,Talks and panels,,intai2024.txt
+1,2024,session,Organizers,,,,intai2024.txt
+1,2024,talk,Organizing committee,Suraj Srinivas (organizer); Michal Moshkovitz (organizer); Chhavi Yadav (organizer); Lesia Semenova (organizer); Nave Frost (organizer); Vinayak Abrol (organizer); Bitya Neuhof (organizer); Valentyn Boreiko (organizer); Dotan Di Castro (organizer); Himabindu Lakkaraju (organizer); Kamalika Chaudhuri (organizer),Organizers,,intai2024.txt

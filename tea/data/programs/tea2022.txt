@@ -1,0 +1,24 @@
+# TEA 2022, held with NeurIPS 2022
+# source: https://neurips.cc/virtual/2022/workshop/49972 (read 2026-12-22)
+Take 5: Interpretable Image Classification with a Handful of Features | Thomas Norrenbrock {Thomas Norrenbrock Dblpdeexaggi}; Marco Rudolph {Marco Rudolph Dblpcegxejjj}; Bodo Rosenhahn {Bodo Rosenhahn Dblpajxcjhd}
+Characterising the Robustness of Reinforcement Learning for Continuous Control using Disturbance Injection | Catherine Glossop {Catherine Glossop Dblpddcxahhf}; Jacopo Panerati {Jacopo Panerati Dblpbcdxeaeg}; Amrit Krishnan {Amrit Krishnan Dblpcbfxejci}; Zhaocong Yuan {Zhaocong Yuan Dblpcjjxhhhd}; Angela Schoellig {Angela Schoellig Dblpaixbbfaf}
+MAFEA: Multimodal Attribution Framework for Embodied AI | Vidhi Jain {Vidhi Jain Dblpbjjxcfhe}; Jayant Sravan Tamarapalli {Jayant Sravan Tamarapalli Dblpdfdxbhdj}; Sahiti Yerramilli {Sahiti Yerramilli Dblpdfdxcccc}; Yonatan Bisk {Yonatan Bisk Dblpdixjcic}
+Sim-to-Lab-to-Real: Safe Reinforcement Learning with Shielding and Generalization Guarantees | Kai-Chieh Hsu {Kai-Chieh Hsu Dblpbcfxdjjg}; Allen Z. Ren {Allen Z. Ren Dblpchbxhidj}; Duy Nguyen {Duy Nguyen Dblpbggxgdga}; Anirudha Majumdar {Anirudha Majumdar Dblpbbgxgedg}; Jaime Fisac {Jaime Fisac Dblpbfgxabaj}
+Addressing Mistake Severity in Neural Networks with Semantic Knowledge | Victoria Helus {Victoria Helus Dblpchaxahja}; Nathan Vaska {Nathan Vaska Dblpdbhxabfb}; Natalie Abreu {Natalie Abreu Dblpdcexbdbc}
+To Explain or Not to Explain: A Study on the Necessity of Explanations for Autonomous Vehicles | Yuan Shen {Yuan Shen Dblpjcxdggayb}; Shanduojiao Jiang {Shanduojiao Jiang Dblpcgbxcidc}; Yanlin Chen {Yanlin Chen Dblpggxbadac}; Katherine Driggs-Campbell {Katherine Driggs-Campbell Dblpbeaxhfid}
+Post-Hoc Attribute-Based Explanations for Recommender Systems | Sahil Verma; Anurag Beniwal {Anurag Beniwal Dblpdbcxdhhe}; Narayanan Sadagopan {Narayanan Sadagopan Dblpjhxejdg}; Arjun Seshadri {Arjun Seshadri Dblpcdgxedie}
+Dynamic Efficient Adversarial Training Guided by Gradient Magnitude | Fu Wang {Fu Wang Dblpaaxbbfba}; Yanghao Zhang {Yanghao Zhang Dblpcddxbcdi}; Wenjie Ruan {Wenjie Ruan Dblpbfdxfcaa}; Yanbin Zheng {Yanbin Zheng Dblpjdxdige}
+A Theory of Learning with Competing Objectives and User Feedback | Pranjal Awasthi {Pranjal Awasthi Dblpfhxghj}; Corinna Cortes {Corinna Cortes Dblphhxfhid}; Yishay Mansour {Yishay Mansour Dblpmxyishaymansour}; Mehryar Mohri {Mehryar Mohri Dblpadxfeei}
+A Framework for Generating Dangerous Scenes for Testing Robustness | Shengjie Xu; Lan Mi {Lan Mi Dblpbigxfhha}; Leilani Gilpin {Leilani Gilpin Dblpcbfxiiei}
+What Makes a Good Explanation?: A Unified View of Properties of Interpretable ML | Varshini Subhash {Varshini Subhash Dblpchexcbic}; Zixi Chen; Marton Havasi {Marton Havasi Dblpcccxdddc}; Weiwei Pan {Weiwei Pan Dblpgaxjgbb}; Finale Doshi-Velez {Finale Doshi-Velez Dblpgexhafg}
+@session Talks and panels |
+@talk Trustworthy Robots for Human-Robot Interaction | Harold Soh {Harold Soh Dblpagxefhi}
+@talk Towards Safe Model-based Reinforcement Learning | Felix Berkenkamp {Felix Berkenkamp Dblpbgixiffi}
+@talk Scenario Generation via Quality Diversity for Trustworthy AI | Stefanos Nikolaidis {Stefanos Nikolaidis Dblpgcxgfff}
+@talk Failure Identification for Semi- and Unstructured Robot Environments | Katherine Driggs-Campbell {Katherine Driggs-Campbell Dblpbeaxhfid}
+@talk Progress and Challenges in Learning Control Certificates in Large-scale Autonomy | Chuchu Fan {Chuchu Fan Dblpbchxbhfg}
+@talk Explainable Interactive Learning for Human-Robot Teaming | Matthew Gombolay {Matthew Gombolay Dblpbeexbacc}
+@talk Providing Intelligible Explanations in Autonomous Driving | Daniel Omeiza {Daniel Omeiza Dblpcdaxdehb}
+@panel Panel Discussion | Chuchu Fan {Chuchu Fan Dblpbchxbhfg}; Stefanos Nikolaidis {Stefanos Nikolaidis Dblpgcxgfff}; Katherine Driggs-Campbell {Katherine Driggs-Campbell Dblpbeaxhfid}; Matthew Gombolay {Matthew Gombolay Dblpbeexbacc}; Daniel Omeiza {Daniel Omeiza Dblpcdaxdehb}
+@session Organizers |
+@talk Organizing committee | Chen Tang [organizer]; Karen Leung {Karen Leung Dblpbidxgcfh} [organizer]; Leilani Gilpin {Leilani Gilpin Dblpcbfxiiei} [organizer]; Jiachen Li [organizer]; Changliu Liu {Changliu Liu Dblpbggxdfgd} [organizer]

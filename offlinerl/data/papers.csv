@@ -1,0 +1,141 @@
+edition,year,kind,title,people,session,track,programme
+1,2020,paper,Addressing Distribution Shift in Online Reinforcement Learning with Offline Datasets,Seunghyun Lee; Younggyo Seo; Kimin Lee,,,offlinerl2020.txt
+1,2020,paper,Distilled Thompson Sampling: Practical and Efficient Thompson Sampling via Imitation Learning,Samuel Daulton; Hongseok Namkoong,,,offlinerl2020.txt
+1,2020,session,Talks and panels,,,,offlinerl2020.txt
+1,2020,talk,Offline RL,Nando de Freitas,Talks and panels,,offlinerl2020.txt
+1,2020,talk,Offline Reinforcement Learning by Solving Derived Non-Parametric MDPs,Aayam Shrestha,Talks and panels,,offlinerl2020.txt
+1,2020,talk,Chaining Behaviors from Data with Model-Free Reinforcement Learning,Avi Singh,Talks and panels,,offlinerl2020.txt
+1,2020,talk,Addressing Extrapolation Error in Deep Offline Reinforcement Learning,Caglar Gulcehre,Talks and panels,,offlinerl2020.txt
+1,2020,talk,Causal Structure Discovery in RL,John Langford,Talks and panels,,offlinerl2020.txt
+1,2020,talk,Learning a Multi-Agent Simulator from Offline Demonstrations,Brandyn White,Talks and panels,,offlinerl2020.txt
+1,2020,talk,Towards Reliable Validation and Evaluation for Offline RL,Nan Jiang,Talks and panels,,offlinerl2020.txt
+1,2020,talk,Latent Action Space for Offline Reinforcement Learning,Wenxuan Zhou,Talks and panels,,offlinerl2020.txt
+1,2020,talk,What are the Statistical Limits for Batch RL with Linear Function Approximation?,Ruosong Wang,Talks and panels,,offlinerl2020.txt
+1,2020,talk,Batch-Constrained Distributional Reinforcement Learning for Session-based Recommendation,Diksha Garg,Talks and panels,,offlinerl2020.txt
+1,2020,talk,Counterfactuals and Offline RL,Emma Brunskill,Talks and panels,,offlinerl2020.txt
+1,2020,talk,Batch RL Models Built for Validation,Finale Doshi-Velez,Talks and panels,,offlinerl2020.txt
+1,2020,panel,Panel discussion,Emma Brunskill; Nan Jiang; Nando de Freitas; Finale Doshi-Velez; Sergey Levine; John Langford; Lihong Li; George Tucker; Rishabh Agarwal; Aviral Kumar,Talks and panels,,offlinerl2020.txt
+1,2020,session,Organizers,,,,offlinerl2020.txt
+1,2020,talk,Organizing committee,Aviral Kumar (organizer); Rishabh Agarwal (organizer); George Tucker (organizer); Lihong Li (organizer); Doina Precup (organizer),Organizers,,offlinerl2020.txt
+2,2021,paper,Offline Reinforcement Learning: Fundamental Barriers for Value Function Approximation,Dylan Foster; Akshay Krishnamurthy; David Simchi-Levi; Yunzong Xu,,,offlinerl2021.txt
+2,2021,paper,Offline Reinforcement Learning with Soft Behavior Regularization,Haoran Xu; Xianyuan Zhan; Li Jianxiong; Honglei Yin,,,offlinerl2021.txt
+2,2021,paper,Instance-dependent Offline Reinforcement Learning: From tabular RL to linear MDPs,Ming Yin; Yu-Xiang Wang,,,offlinerl2021.txt
+2,2021,paper,DCUR: Data Curriculum for Teaching via Samples with Reinforcement Learning,Daniel Seita; Abhinav Gopal; Mandi Zhao; John Canny,,,offlinerl2021.txt
+2,2021,paper,What Matters in Learning from Offline Human Demonstrations for Robot Manipulation,Ajay Mandlekar; Danfei Xu; Josiah Wong; Chen Wang; Li Fei-Fei; Silvio Savarese; Yuke Zhu; Roberto Martín-Martín,,,offlinerl2021.txt
+2,2021,paper,TiKick: Toward Playing Multi-agent Football Full Games from Single-agent Demonstrations,Shiyu Huang; Wenze Chen; Longfei Zhang; Shizhen Xu; Ziyang Li; Fengming Zhu; Deheng Ye; Ting Chen; Jun Zhu,,,offlinerl2021.txt
+2,2021,paper,d3rlpy: An Offline Deep Reinforcement Learning Library,Takuma Seno; Michita Imai,,,offlinerl2021.txt
+2,2021,paper,PulseRL: Enabling Offline Reinforcement Learning for Digital Marketing Systems via Conservative Q-Learning,Luckeciano Carvalho Melo; Luana G B Martins; Bryan Lincoln de Oliveira; Bruno Brandão; Douglas Winston Soares; Telma Lima,,,offlinerl2021.txt
+2,2021,paper,Latent Geodesics of Model Dynamics for Offline Reinforcement Learning,Guy Tennenholtz; Nir Baram; Shie Mannor,,,offlinerl2021.txt
+2,2021,paper,Domain Knowledge Guided Offline Q Learning,Xiaoxuan Zhang; Sijia Zhang; Yen-Yun Yu,,,offlinerl2021.txt
+2,2021,paper,Understanding the Effects of Dataset Characteristics on Offline Reinforcement Learning,Kajetan Schweighofer; Markus Hofmarcher; Marius-Constantin Dinu; Philipp Renz; Angela Bitto; Vihang Patil; Sepp Hochreiter,,,offlinerl2021.txt
+2,2021,paper,Unsupervised Learning of Temporal Abstractions using Slot-based Transformers,Anand Gopalakrishnan; Kazuki Irie; Jürgen Schmidhuber; Sjoerd van Steenkiste,,,offlinerl2021.txt
+2,2021,paper,Counter-Strike Deathmatch with Large-Scale Behavioural Cloning,Tim Pearce; Jun Zhu,,,offlinerl2021.txt
+2,2021,paper,Modern Hopfield Networks for Return Decomposition for Delayed Rewards,Michael Widrich; Markus Hofmarcher; Vihang Patil; Angela Bitto; Sepp Hochreiter,,,offlinerl2021.txt
+2,2021,paper,Pessimistic Model-based Offline Reinforcement Learning under Partial Coverage,Masatoshi Uehara; Wen Sun,,,offlinerl2021.txt
+2,2021,paper,Importance of Representation Learning for Off-Policy Fitted Q-Evaluation,Xian Wu; Nevena Lazic; Dong Yin; Cosmin Paduraru,,,offlinerl2021.txt
+2,2021,paper,Offline Contextual Bandits for Wireless Network Optimization,Miguel Suau; Alexandros Agapitos; David Lynch; Derek Farrell; Mingqi Zhou; Aleksandar Milenovic,,,offlinerl2021.txt
+2,2021,paper,Robust On-Policy Data Collection for Data-Efficient Policy Evaluation,Rujie Zhong; Josiah Hanna; Lukas Schäfer; Stefano Albrecht,,,offlinerl2021.txt
+2,2021,paper,Doubly Pessimistic Algorithms for Strictly Safe Off-Policy Optimization,Sanae Amani; Lin Yang,,,offlinerl2021.txt
+2,2021,paper,OFFLINE RL WITH RESOURCE CONSTRAINED ONLINE DEPLOYMENT,Jayanth Reddy Regatti; Aniket Anand Deshmukh; Young Jung; Abhishek Gupta; Urun Dogan,,,offlinerl2021.txt
+2,2021,paper,Personalization for Web-based Services using Offline Reinforcement Learning,Pavlos A Apostolopoulos; Zehui Wang; Hanson Wang; Chad Zhou; Kittipat Virochsiri; Norm Zhou; Igor Markov,,,offlinerl2021.txt
+2,2021,paper,Offline Reinforcement Learning with Implicit Q-Learning,Ilya Kostrikov; Ashvin Nair; Sergey Levine,,,offlinerl2021.txt
+2,2021,paper,Pessimistic Model Selection for Offline Deep Reinforcement Learning,Huck Yang; Yifan Cui; Pin-Yu Chen,,,offlinerl2021.txt
+2,2021,paper,BATS: Best Action Trajectory Stitching,Ian Char; Viraj Mehta; Adam Villaflor; John Dolan; Jeff Schneider,,,offlinerl2021.txt
+2,2021,paper,Single-Shot Pruning for Offline Reinforcement Learning,Samin Yeasar Arnob; Sergey Plis; Doina Precup,,,offlinerl2021.txt
+2,2021,paper,"Offline neural contextual bandits: Pessimism, Optimization and Generalization",Thanh Nguyen-Tang; Sunil Gupta; A. Tuan Nguyen; Svetha Venkatesh,,,offlinerl2021.txt
+2,2021,paper,Improving Zero-shot Generalization in Offline Reinforcement Learning using Generalized Similarity Functions,Bogdan Mazoure; Ilya Kostrikov; Ofir Nachum; Jonathan Tompson,,,offlinerl2021.txt
+2,2021,paper,Adaptive Behavior Cloning Regularization for Stable Offline-to-Online Reinforcement Learning,Yi Zhao; Rinu Boney; Alexander Ilin; Juho Kannala; Joni Pajarinen,,,offlinerl2021.txt
+2,2021,paper,What Would the Expert $do(\cdot)$?: Causal Imitation Learning,Gokul Swamy; Sanjiban Choudhury; James Bagnell; Steven Wu,,,offlinerl2021.txt
+2,2021,paper,Quantile Filtered Imitation Learning,David Brandfonbrener; Will Whitney; Rajesh Ranganath; Joan Bruna,,,offlinerl2021.txt
+2,2021,paper,Benchmarking Sample Selection Strategies for Batch Reinforcement Learning,Yuwei Fu; Di Wu; Benoit Boulet,,,offlinerl2021.txt
+2,2021,paper,Dynamic Mirror Descent based Model Predictive Control for Accelerating Robot Learning,Utkarsh A Mishra; Soumya Samineni; Aditya Varma Sagi; Shalabh Bhatnagar; Shishir N Y,,,offlinerl2021.txt
+2,2021,paper,MBAIL: Multi-Batch Best Action Imitation Learning utilizing Sample Transfer and Policy Distillation,Di Wu; David Meger; Michael Jenkin; Steve Liu; Gregory Dudek,,,offlinerl2021.txt
+2,2021,paper,Showing Your Offline Reinforcement Learning Work: Online Evaluation Budget Matters,Vladislav Kurenkov; Sergey Kolesnikov,,,offlinerl2021.txt
+2,2021,paper,Offline Reinforcement Learning with Munchausen Regularization,Hsin-Yu Liu; Bharathan Balaji; Dezhi Hong,,,offlinerl2021.txt
+2,2021,paper,Importance of Empirical Sample Complexity Analysis for Offline Reinforcement Learning,Samin Yeasar Arnob; Riashat Islam; Doina Precup,,,offlinerl2021.txt
+2,2021,paper,Discrete Uncertainty Quantification Approach for Offline RL,Javier Corrochano; Rubén Majadas; FERNANDO FERNANDEZ,,,offlinerl2021.txt
+2,2021,paper,Pretraining for Language-Conditioned Imitation with Transformers,Aaron Putterman; Kevin Lu; Igor Mordatch; Pieter Abbeel,,,offlinerl2021.txt
+2,2021,paper,Stateful Offline Contextual Policy Evaluation and Learning,Nathan Kallus; Angela Zhou,,,offlinerl2021.txt
+2,2021,paper,Learning Value Functions from Undirected State-only Experience,Matthew Chang; Arjun Gupta; Saurabh Gupta,,,offlinerl2021.txt
+2,2021,paper,Discriminator-Weighted Offline Imitation Learning from Suboptimal Demonstrations,Haoran Xu; Xianyuan Zhan; Honglei Yin,,,offlinerl2021.txt
+2,2021,paper,Model-Based Offline Planning with Trajectory Pruning,Xianyuan Zhan; Xiangyu Zhu; Haoran Xu,,,offlinerl2021.txt
+2,2021,paper,TRAIL: Near-Optimal Imitation Learning with Suboptimal Data,Mengjiao (Sherry) Yang; Sergey Levine; Ofir Nachum,,,offlinerl2021.txt
+2,2021,paper,Offline Meta-Reinforcement Learning for Industrial Insertion,Tony Zhao; Jianlan Luo; Oleg Sushkov; Rugile Pevceviciute; Nicolas Heess; Jonathan Scholz; Stefan Schaal; Sergey Levine,,,offlinerl2021.txt
+2,2021,paper,Sim-to-Real Interactive Recommendation via Off-Dynamics Reinforcement Learning,Junda Wu; Zhihui Xie; Tong Yu; Qizhi Li; Shuai Li,,,offlinerl2021.txt
+2,2021,paper,"Why so pessimistic? Estimating uncertainties for offline rl through ensembles, and why their independence matters",Kamyar Ghasemipour; Shixiang (Shane) Gu; Ofir Nachum,,,offlinerl2021.txt
+2,2021,paper,Example-Based Offline Reinforcement Learning without Rewards,Kyle Hatch; Tianhe Yu; Rafael Rafailov; Chelsea Finn,,,offlinerl2021.txt
+2,2021,paper,The Reflective Explorer: Online Meta-Exploration from Offline Data in Realistic Robotic Tasks,Rafael Rafailov; Tianhe Yu; Avi Singh; Mariano Phielipp; Chelsea Finn,,,offlinerl2021.txt
+2,2021,session,Talks and panels,,,,offlinerl2021.txt
+2,2021,talk,Learning to Explore From Data,Aviv Tamar,Talks and panels,,offlinerl2021.txt
+2,2021,talk,What Would the Expert do?: Causal Imitation Learning,Gokul Swamy,Talks and panels,,offlinerl2021.txt
+2,2021,talk,Offline RL for Robotics,Angela Schoellig,Talks and panels,,offlinerl2021.txt
+2,2021,talk,Generalization theory in Offline RL,Sham Kakade,Talks and panels,,offlinerl2021.txt
+2,2021,talk,Offline RL for recommendation systems,Minmin Chen,Talks and panels,,offlinerl2021.txt
+2,2021,talk,Offline Reinforcement Learning for Hospital Patients When Every Patient is Different,Barbara Engelhardt,Talks and panels,,offlinerl2021.txt
+2,2021,talk,Advances in (High-Confidence) Off-Policy Evaluation,Philip Thomas,Talks and panels,,offlinerl2021.txt
+2,2021,panel,Invited Speaker Panel,Sham Kakade; Minmin Chen; Philip Thomas; Angela Schoellig; Barbara Engelhardt; Doina Precup; George Tucker,Talks and panels,,offlinerl2021.txt
+2,2021,panel,Retrospective Panel,Sergey Levine; Nando de Freitas; Emma Brunskill; Finale Doshi-Velez; Nan Jiang; Rishabh Agarwal,Talks and panels,,offlinerl2021.txt
+2,2021,session,Organizers,,,,offlinerl2021.txt
+2,2021,talk,Organizing committee,Rishabh Agarwal (organizer); Aviral Kumar (organizer); George Tucker (organizer); Justin Fu (organizer); Nan Jiang (organizer); Doina Precup (organizer),Organizers,,offlinerl2021.txt
+3,2022,paper,Agent-Controller Representations: Principled Offline RL with Rich Exogenous Information,Riashat Islam; Manan Tomar; Alex Lamb; Hongyu Zang; Yonathan Efroni; Dipendra Misra; Aniket Didolkar; Xin Li; Harm Van Seijen; Remi Tachet des Combes; John Langford,,,offlinerl2022.txt
+3,2022,paper,Proto-Value Networks: Scaling Representation Learning with Auxiliary Tasks,Jesse Farebrother; Joshua Greaves; Rishabh Agarwal; Charline Le Lan; Ross Goroshin; Pablo Samuel Castro; Marc Bellemare,,,offlinerl2022.txt
+3,2022,paper,Confidence-Conditioned Value Functions for Offline Reinforcement Learning,Joey Hong; Aviral Kumar; Sergey Levine,,,offlinerl2022.txt
+3,2022,paper,Efficient Deep Reinforcement Learning Requires Regulating Statistical Overfitting,Qiyang Li; Aviral Kumar; Ilya Kostrikov; Sergey Levine,,,offlinerl2022.txt
+3,2022,paper,Domain Generalization for Robust Model-Based Offline RL,Alan Clark; Shoaib Siddiqui; Robert Kirk; Usman Anwar; Stephen Chung; David Krueger,,,offlinerl2022.txt
+3,2022,paper,Squeezing more value out of your historical data: data-augmented behavioural cloning as launchpad for reinforcement learning,Charles Hepburn; Giovanni Montana,,,offlinerl2022.txt
+3,2022,paper,Keep Calm and Carry Offline: Policy refinement in offline reinforcement learning,Alex Beeson; Giovanni Montana,,,offlinerl2022.txt
+3,2022,paper,Guiding Offline Reinforcement Learning Using a Safety Expert,Richa Verma; Kartik Bharadwaj; Harshad Khadilkar; Balaraman Ravindran,,,offlinerl2022.txt
+3,2022,paper,Pareto-Efficient Decision Agents for Offline Multi-Objective Reinforcement Learning,Baiting Zhu; Meihua Dang; Aditya Grover,,,offlinerl2022.txt
+3,2022,paper,Revisiting Bellman Errors for Offline Model Selection,Joshua Zitovsky; Rishabh Agarwal; Daniel de Marchi; Michael Kosorok,,,offlinerl2022.txt
+3,2022,paper,Boosting Offline Reinforcement Learning via Data Resampling,Yang Yue; Bingyi Kang; Xiao Ma; Zhongwen Xu; Gao Huang; Shuicheng Yan,,,offlinerl2022.txt
+3,2022,paper,General policy mapping: online continual reinforcement learning inspired on the insect brain,Angel Yanguas-Gil; Sandeep Madireddy,,,offlinerl2022.txt
+3,2022,paper,Offline Reinforcement Learning with Closed-Form Policy Improvement Operators,Jiachen Li; Edwin Zhang; Ming Yin; Qinxun Bai; Yu-Xiang Wang; William Yang Wang,,,offlinerl2022.txt
+3,2022,paper,On- and Offline Multi-agent Reinforcement Learning for Disease Mitigation using Human Mobility Data,Sofia Hurtado; Radu Marculescu,,,offlinerl2022.txt
+3,2022,paper,Contrastive Example-Based Control,Kyle Hatch; Sarthak J Shetty; Benjamin Eysenbach; Tianhe Yu; Rafael Rafailov; Russ Salakhutdinov; Sergey Levine; Chelsea Finn,,,offlinerl2022.txt
+3,2022,paper,Offline Policy Evaluation for Reinforcement Learning with Adaptively Collected Data,Sunil Madhow; Dan Qiao; Yu-Xiang Wang,,,offlinerl2022.txt
+3,2022,paper,Bridging the Gap Between Offline and Online Reinforcement Learning Evaluation Methodologies,Shivakanth Sujit; Pedro Braga; Jörg Bornschein; Samira Ebrahimi Kahou,,,offlinerl2022.txt
+3,2022,paper,Offline Policy Comparison with Confidence: Benchmarks and Baselines,Anurag Koul; Mariano Phielipp; Alan Fern,,,offlinerl2022.txt
+3,2022,paper,Residual Model-Based Reinforcement Learning for Physical Dynamics,Zakariae EL ASRI; Clément Rambour; Vincent LE GUEN; Nicolas THOME,,,offlinerl2022.txt
+3,2022,paper,Raisin: Residual Algorithms for Versatile Offline Reinforcement Learning,Braham Snyder; Yuke Zhu,,,offlinerl2022.txt
+3,2022,paper,Collaborative symmetricity exploitation for offline learning of hardware design solver,HAEYEON KIM; Minsu Kim; joungho kim; Jinkyoo Park,,,offlinerl2022.txt
+3,2022,paper,SPRINT: Scalable Semantic Policy Pre-training via Language Instruction Relabeling,Jesse Zhang; Karl Pertsch; Jiahui Zhang; Taewook Nam; Sung Ju Hwang; Xiang Ren; Joseph Lim,,,offlinerl2022.txt
+3,2022,paper,Bayesian Q-learning With Imperfect Expert Demonstrations,Fengdi Che; Xiru Zhu; Doina Precup; David Meger; Gregory Dudek,,,offlinerl2022.txt
+3,2022,paper,Can Active Sampling Reduce Causal Confusion in Offline Reinforcement Learning?,Gunshi Gupta; Tim G. J. Rudner; Rowan McAllister; Adrien Gaidon; Yarin Gal,,,offlinerl2022.txt
+3,2022,paper,Trajectory-based Explainability Framework for Offline RL,Shripad Deshmukh; Arpan Dasgupta; Chirag Agarwal; Nan Jiang; Balaji Krishnamurthy; Georgios Theocharous; Jayakumar Subramanian,,,offlinerl2022.txt
+3,2022,paper,AMORE: A Model-based Framework for Improving Arbitrary Baseline Policies with Offline Data,Tengyang Xie; Mohak Bhardwaj; Nan Jiang; Ching-An Cheng,,,offlinerl2022.txt
+3,2022,paper,Balanced Off-Policy Evaluation for Personalized Pricing,Adam N. Elmachtoub; Vishal Gupta; YUNFAN ZHAO,,,offlinerl2022.txt
+3,2022,paper,ABC: Adversarial Behavioral Cloning for Offline Mode-Seeking Imitation Learning,Eddy Hudson; Ishan Durugkar; Garrett Warnell; Peter Stone,,,offlinerl2022.txt
+3,2022,paper,Dynamics-Augmented Decision Transformer for Offline Dynamics Generalization,Changyeon Kim; Junsu Kim; Younggyo Seo; Kimin Lee; Honglak Lee; Jinwoo Shin,,,offlinerl2022.txt
+3,2022,paper,Offline Reinforcement Learning on Real Robot with Realistic Data Sources,Gaoyue Zhou; Liyiming Ke; Siddhartha Srinivasa; Abhinav Gupta; Aravind Rajeswaran; Vikash Kumar,,,offlinerl2022.txt
+3,2022,paper,Let Offline RL Flow: Training Conservative Agents in the Latent Space of Normalizing Flows,Dmitry Akimov; Alexander Nikulin; Vladislav Kurenkov; Denis Tarasov; Sergey Kolesnikov,,,offlinerl2022.txt
+3,2022,paper,Matrix Estimation for Offline Evaluation in Reinforcement Learning with Low-Rank Structure,Xumei Xi; Christina Yu; Yudong Chen,,,offlinerl2022.txt
+3,2022,paper,"Train Offline, Test Online: A Real Robot Learning Benchmark",Gaoyue Zhou; Victoria Dean; Mohan Kumar Srirama; Aravind Rajeswaran; Jyothish Pari; Kyle Hatch; Aryan Jain; Tianhe Yu; Pieter Abbeel; Lerrel Pinto; Chelsea Finn; Abhinav Gupta,,,offlinerl2022.txt
+3,2022,paper,Hybrid RL: Using both offline and online data can make RL efficient,Yuda Song; Yifei Zhou; Ayush Sekhari; James Bagnell; Akshay Krishnamurthy; Wen Sun,,,offlinerl2022.txt
+3,2022,paper,Choreographer: Learning and Adapting Skills in Imagination,Pietro Mazzaglia; Tim Verbelen; Bart Dhoedt; Alexandre Lacoste; Sai Rajeswar Mudumba,,,offlinerl2022.txt
+3,2022,paper,CORL: Research-oriented Deep Offline Reinforcement Learning Library,Denis Tarasov; Alexander Nikulin; Dmitry Akimov; Vladislav Kurenkov; Sergey Kolesnikov,,,offlinerl2022.txt
+3,2022,paper,"Q-Ensemble for Offline RL: Don't Scale the Ensemble, Scale the Batch Size",Alexander Nikulin; Vladislav Kurenkov; Denis Tarasov; Dmitry Akimov; Sergey Kolesnikov,,,offlinerl2022.txt
+3,2022,paper,Offline Reinforcement Learning for Customizable Visual Navigation,Dhruv Shah; Arjun Bhorkar; Hrishit Leen; Ilya Kostrikov; Nicholas Rhinehart; Sergey Levine,,,offlinerl2022.txt
+3,2022,paper,Efficient Planning in a Compact Latent Action Space,zhengyao Jiang; Tianjun Zhang; Michael Janner; Yueying (Lisa) Li; Tim Rocktäschel; Edward Grefenstette; Yuandong Tian,,,offlinerl2022.txt
+3,2022,paper,User-Interactive Offline Reinforcement Learning,Phillip Swazinna; Steffen Udluft; Thomas Runkler,,,offlinerl2022.txt
+3,2022,paper,Does Zero-Shot Reinforcement Learning Exist?,Ahmed Touati; Jérémy Rapin; Yann Ollivier,,,offlinerl2022.txt
+3,2022,paper,State Advantage Weighting for Offline RL,Jiafei Lyu; aicheng Gong; Le Wan; Zongqing Lu; Xiu Li,,,offlinerl2022.txt
+3,2022,paper,Optimal Transport for Offline Imitation Learning,Yicheng Luo; zhengyao Jiang; Samuel Cohen; Edward Grefenstette; Marc Deisenroth,,,offlinerl2022.txt
+3,2022,paper,Control Graph as Unified IO for Morphology-Task Generalization,Hiroki Furuta; Yusuke Iwasawa; Yutaka Matsuo; Shixiang (Shane) Gu,,,offlinerl2022.txt
+3,2022,paper,Mutual Information Regularized Offline Reinforcement Learning,Xiao Ma; Bingyi Kang; Zhongwen Xu; Min Lin; Shuicheng Yan,,,offlinerl2022.txt
+3,2022,paper,Uncertainty-Driven Pessimistic Q-Ensemble for Offline-to-Online Reinforcement Learning,Ingook Jang; Seonghyun Kim,,,offlinerl2022.txt
+3,2022,paper,Offline Robot Reinforcement Learning with Uncertainty-Guided Human Expert Sampling,Ashish Kumar; Ilya Kuzovkin,,,offlinerl2022.txt
+3,2022,paper,Near-Optimal Deployment Efficiency in Reward-Free Reinforcement Learning with Linear Function Approximation,Dan Qiao; Yu-Xiang Wang,,,offlinerl2022.txt
+3,2022,paper,Towards Universal Visual Reward and Representation via Value-Implicit Pre-Training,Jason Yecheng Ma; Shagun Sodhani; Dinesh Jayaraman; Osbert Bastani; Vikash Kumar; Amy Zhang,,,offlinerl2022.txt
+3,2022,paper,Imitation from Observation With Bootstrapped Contrastive Learning,Medric Sonwa; Johanna Hansen; Eugene Belilovsky,,,offlinerl2022.txt
+3,2022,paper,Provable Benefits of Representational Transfer in Reinforcement Learning,Alekh Agarwal; Yuda Song; Kaiwen Wang; Mengdi Wang; Wen Sun; Xuezhou Zhang,,,offlinerl2022.txt
+3,2022,paper,A Connection between One-Step Regularization and Critic Regularization in Reinforcement Learning,Benjamin Eysenbach; Matthieu Geist; Sergey Levine; Russ Salakhutdinov,,,offlinerl2022.txt
+3,2022,paper,Offline evaluation in RL: soft stability weighting to combine fitted Q-learning and model-based methods,Briton Park; Xian Wu; Bin Yu; Angela Zhou,,,offlinerl2022.txt
+3,2022,paper,Using Confounded Data in Offline RL,Maxime Gasse; Damien GRASSET; Guillaume Gaudron; Pierre-Yves Oudeyer,,,offlinerl2022.txt
+3,2022,paper,Hierarchical Abstraction for Combinatorial Generalization in Object Rearrangement,Michael Chang; Alyssa L Dayan; Franziska Meier; Tom Griffiths; Sergey Levine; Amy Zhang,,,offlinerl2022.txt
+3,2022,paper,Visual Backtracking Teleoperation: A Data Collection Protocol for Offline Image-Based RL,David Brandfonbrener; Stephen Tu; Avi Singh; Stefan Welker; Chad Boodoo; Nikolai Matni; Jake Varley,,,offlinerl2022.txt
+3,2022,paper,Towards Data-Driven Offline Simulations for Online Reinforcement Learning,Shengpu Tang; Felipe Vieira Frujeri; Dipendra Misra; Alex Lamb; John Langford; Paul Mineiro; Sebastian Kochman,,,offlinerl2022.txt
+3,2022,paper,Scaling Marginalized Importance Sampling to High-Dimensional State-Spaces via State Abstraction,Brahma Pavse; Josiah Hanna,,,offlinerl2022.txt
+3,2022,paper,Benchmarking Offline Reinforcement Learning Algorithms for E-Commerce Order Fraud Evaluation,Soysal Degirmenci; Christopher S Jones,,,offlinerl2022.txt
+3,2022,paper,Sparse Q-Learning: Offline Reinforcement Learning with Implicit Value Regularization,Haoran Xu; Li Jiang; Li Jianxiong; Zhuoran Yang; Zhaoran Wang; Xianyuan Zhan,,,offlinerl2022.txt
+3,2022,session,Organizers,,,,offlinerl2022.txt
+3,2022,talk,Organizing committee,Aviral Kumar (organizer); Rishabh Agarwal (organizer); Aravind Rajeswaran (organizer); Wenxuan Zhou (organizer); George Tucker (organizer); Doina Precup (organizer),Organizers,,offlinerl2022.txt

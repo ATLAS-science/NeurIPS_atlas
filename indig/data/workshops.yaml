@@ -1,0 +1,18 @@
+# All Indigenous in AI workshops known here, each held together with a conference, at the same place.
+#
+# n        entry number here (1, 2, 3...), not the workshop's own number
+# year     year it took place
+# dates    the days of the conference it was held with
+# place    the place of that conference
+# web      the page of the workshop on the site of the conference
+# program  the file in data/programs/ with its papers
+# checked  true when the days and the place were read on the record of the conference
+# host     the conference it was held together with: in the joint atlas the galaxy of the workshop
+#          touches the galaxies of its hosts
+
+- {n: 1, year: 2020, dates: "December 6-12, 2020", place: "online", web: "https://neurips.cc/virtual/2020/workshop/19537", program: "indig2020.txt", checked: true, host: neurips}
+- {n: 2, year: 2021, dates: "December 6-14, 2021", place: "online", web: "https://neurips.cc/virtual/2021/workshop/22886", program: "indig2021.txt", checked: true, host: neurips}
+- {n: 3, year: 2022, dates: "November 28 - December 9, 2022", place: "New Orleans, LA, USA, and online", web: "https://neurips.cc/virtual/2022/workshop/50035", program: "indig2022.txt", checked: true, host: neurips}
+- {n: 4, year: 2024, dates: "December 10-15, 2024", place: "Vancouver, Canada", web: "https://neurips.cc/virtual/2024/workshop/105016", program: "indig2024.txt", checked: true, host: neurips}
+- {n: 5, year: 2025, dates: "November 30 - December 7, 2025", place: "San Diego, CA, USA, and Mexico City, Mexico", web: "https://neurips.cc/virtual/2025/workshop/126049", program: "indig2025.txt", checked: true, host: neurips}
+- {n: 6, year: 2026, dates: "December 6-13, 2026", place: "Sydney, Australia; Atlanta, GA, USA; Paris, France", web: "https://neurips.cc/virtual/2026/workshop/180256", program: "indig2026.txt", checked: true, host: neurips}

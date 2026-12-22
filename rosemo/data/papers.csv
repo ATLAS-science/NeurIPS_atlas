@@ -1,0 +1,24 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,An Invariant Learning Characterization of Controlled Text Generation,Claudia Shi; Carolina Zheng; Keyon Vafa; Amir Feder; David Blei,,,rosemo2022.txt
+1,2022,paper,Exploiting Variable Correlation with Masked Modeling for Anomaly Detection in Time Series,Panagiotis Lymperopoulos; Yukun Li; Liping Liu,,,rosemo2022.txt
+1,2022,paper,Online Policy Optimization for Robust MDP,Jing Dong; Jingwei Li; Baoxiang Wang; Jingzhao Zhang,,,rosemo2022.txt
+1,2022,paper,Comparison of Uncertainty Quantification in Time Series Regression,Levente Foldesi; Matias Valdenegro-Toro,,,rosemo2022.txt
+1,2022,paper,Aging with GRACE: Lifelong Model Editing with Discrete Key-Value Adaptors,Thomas Hartvigsen; Swami Sankaranarayanan; Hamid Palangi; Yoon Kim; Marzyeh Ghassemi,,,rosemo2022.txt
+1,2022,paper,Out-of-Distribution Detection and Selective Generation for Conditional Language Models,Jie Ren; Jiaming Luo; Yao Zhao; Kundan Krishna; Mohammad Saleh; Balaji Lakshminarayanan; Peter Liu,,,rosemo2022.txt
+1,2022,paper,Perturbation Augmentation for Fairer NLP,Rebecca Qian; Candace Ross; Jude Fernandes; Eric Michael Smith; Douwe Kiela; Adina Williams,,,rosemo2022.txt
+1,2022,paper,Feature Restricted Group Dropout for Robust Electronic Health Record Predictions,Bret Nestor; Anna Goldenberg; Marzyeh Ghassemi,,,rosemo2022.txt
+1,2022,paper,CLIFT : Analysing Natural Distribution Shift on Question Answering Models in Clinical Domain,Ankit Pal,,,rosemo2022.txt
+1,2022,paper,Probabilistic thermal stability prediction through sparsity promoting transformer representation,Yevgen Zainchkovskyy; Jesper Ferkinghoff-Borg; Anja Bennett; Thomas Egebjerg; Nikolai Lorenzen; Per Greisen; Søren Hauberg; Carsten Stahlhut,,,rosemo2022.txt
+1,2022,paper,On the Abilities of Sequence Extrapolation with Implicit Models,Juliette Decugis; Alicia Tsai; Ashwin Ganesh; Max Emerling; Laurent El Ghaoui,,,rosemo2022.txt
+1,2022,paper,Robustness of Neural Networks used in Electrical Motor Time-Series,Sagar Verma; Kavya Gupta,,,rosemo2022.txt
+1,2022,paper,Quantifying Uncertainty in Foundation Models via Ensembles,Meiqi Sun; Wilson Yan; Pieter Abbeel; Igor Mordatch,,,rosemo2022.txt
+1,2022,paper,An Adaptive Temporal Attention Mechanism to Address Distribution Shifts,sepideh koohfar; Laura Dietz,,,rosemo2022.txt
+1,2022,paper,Defend Against Textual Backdoor Attacks By Token Substitution,Xinglin Li; Yao Li; Minhao Cheng,,,rosemo2022.txt
+1,2022,paper,Behavioral Classification of Sequential Neural Activity Using Time Varying Recurrent Neural Networks,Yongxu Zhang; Shreya Saxena,,,rosemo2022.txt
+1,2022,paper,Strategy-Aware Contextual Bandits,Keegan Harris; Chara Podimata; Steven Wu,,,rosemo2022.txt
+1,2022,paper,Are Deep Sequence Classifiers Good at Non-Trivial Generalization?,Francesco Cazzaro; Ariadna Quattoni; Xavier Carreras,,,rosemo2022.txt
+1,2022,paper,Conditional COT-GAN for Video Prediction with Kernel Smoothing,Tianlin Xu; Beatrice Acciaio,,,rosemo2022.txt
+1,2022,session,Talks and panels,,,,rosemo2022.txt
+1,2022,talk,Revealing the Bias in Large Language Models via Reward Structured Questions,Ezgi Korkmaz,Talks and panels,,rosemo2022.txt
+1,2022,session,Organizers,,,,rosemo2022.txt
+1,2022,talk,Organizing committee,Nathan Ng (organizer); Haoran Zhang (organizer); Vinith Suriyakumar (organizer); Chantal Shaib (organizer); Kyunghyun Cho (organizer); Yixuan Li (organizer); Alice Oh (organizer); Marzyeh Ghassemi (organizer),Organizers,,rosemo2022.txt

@@ -1,0 +1,26 @@
+# Settings of this atlas. The tools and the web page are the same in every conference atlas;
+# only this file and the data differ. See CONFERENCE-ATLAS.md for the shared format.
+id: neurips                    # short id, lower case; ids of papers start with it ("neurips2025:004")
+short: NeurIPS (NIPS)
+name: Conference on Neural Information Processing Systems (NeurIPS; NIPS until 2017)
+edition_word: conference       # "workshop" or "symposium" or "conference"
+repo: https://github.com/ATLAS-science/NeurIPS_atlas
+site: https://atlas-science.github.io/NeurIPS_atlas/
+intro: >-
+  Every circle is a person who took part in NeurIPS (the Conference on Neural Information Processing Systems,
+  called NIPS until 2017), one of the largest yearly conferences on machine learning: how a computer can learn from
+  examples instead of following rules written by hand. It has been held every year since 1987.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  Circles that touch nothing are people who wrote alone at NeurIPS.
+  The papers and their authors come from dblp, the computer science bibliography, which gives every
+  author an id of their own, so two people with the same name stay two circles; the papers dblp does not have yet
+  (NeurIPS 2026, the Creative AI Track of 2025, journal papers shown at the conference) come from the site of the conference.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the programmes (sessions, session chairs, invited talks, tutorials) of the years before 2006, and the
+  session chairs after 2014 (the programme does not name them).
+talks_note: >-
+  Demonstrations, journal papers, invited talks, tutorials, competitions, panels and session chairs are shown with a label
+  and counted apart from the papers; choose what to see in the list “Show”.

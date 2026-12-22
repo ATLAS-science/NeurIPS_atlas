@@ -1,0 +1,27 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,MFCL Vision: Benchmarking Tool Use in Multimodal Large Language Models for Visual Reasoning Tasks,Huanzhi Mao; Jad Bendarkawi; Evan Turner; Ritesh Chavan; Kevin Zhu,,,nora2025.txt
+1,2025,paper,"Warehouse Planning Assistant: Integrating Simulation, Knowledge Graphs and LLMs",Himabindu Thogaru; Saisubramaniam Gopalakrishnan; Zishan Ahmad; Anirudh Deodhar,,,nora2025.txt
+1,2025,paper,Self-Prompting LLM Agents for Dynamic Knowledge Graph Construction and Reasoning,Jongwon Ryu; Mingyu Jeon; Soomin Chung; Junyeong Kim,,,nora2025.txt
+1,2025,paper,"Diagnose, Localize, Align: A Full-Stack Framework for Reliable LLM Multi-Agent Systems under Instruction Conflicts",Guancheng Wan; Leixin Sun; Mengting Li,,,nora2025.txt
+1,2025,paper,ATLAS: Benchmarking and Adapting Large Language Models for Global Trade via Harmonized Tariff Code Classification,Pritish Yuvraj; Sivanvitha Devarakonda,,,nora2025.txt
+1,2025,paper,Are Hypervectors Enough? Single-Call LLM Reasoning over Knowledge Graphs,Yezi Liu; William Chung; Hanning Chen; Calvin Yeung; Mohsen Imani,,,nora2025.txt
+1,2025,paper,GAP: Graph-based Agent Planning with Parallel Tool Use and Reinforcement Learning,Jiaqi Wu; Qinlao Zhao; Zefeng Chen; Kai Qin; Yifei Zhao; Xueqian Wang; Yuhang Yao,,,nora2025.txt
+1,2025,paper,Beyond Magic Words: Sharpness-Aware Prompt Evolving for Robust Large Language Models with TARE,Guancheng Wan; Lucheng Fu; Mengting Li,,,nora2025.txt
+1,2025,paper,On the Knowledge Graph and LLM Agents Symbiosis,Sebastián Ferrada; Mustafa Jarrar; Tiffany Callahan; Btissam Er-Rahmadi,,,nora2025.txt
+1,2025,paper,Validation-Gated Hebbian Learning for Adaptive Agent Memory,Pragya Singh; Stanley Yu,,,nora2025.txt
+1,2025,paper,AgentTravel: Knowledge-Augmented LLM Agent Framework for Urban Travel Planning,Jie Zhao; Jie Feng; Yong Li,,,nora2025.txt
+1,2025,paper,Measuring What Matters: Probing Transit Reasoning Consistency in Large Language Models,Hariram Veeramani; Surendrabikram Thapa; Usman Naseem,,,nora2025.txt
+1,2025,paper,ATLAS: Benchmarking and Adapting LLMs for Global Trade via Harmonized Tariff Code Classification,Pritish Yuvraj; Siva Devarakonda,,,nora2025.txt
+1,2025,paper,Agentic Knowledge Computing for Automated Biomarker Validation: Triangulated Causal Graph Construction in ALS Research,Krishna Nidamarthi; Kevin Zhu,,,nora2025.txt
+1,2025,paper,RAPTOR: Reasoned Agentic Portfolio Trading with Orchestrated Rebalancing,Blake Almon; Matthew Caliboso; Alex Kim; Rohan Dutta; Rohan Raman; Mithil Srungarapu; Vasu Sharma; Kevin Zhu; Sunishchal Dev,,,nora2025.txt
+1,2025,paper,Graph Distance as Surprise: Free Energy Minimization in Knowledge Graph Reasoning,Gaganpreet Jhajj; Fuhua Lin,,,nora2025.txt
+1,2025,paper,RuleSum: Injecting Rulesets into Knowledge Graphs for Accurate and Accessible Legal Summarization,Saumya Chauhan; Aditi Chandrashekar,,,nora2025.txt
+1,2025,paper,Biomedical Evidence Retrieval with Agentic RAG and Dual Text Encoders,Dhruv Goyal; Ema Seibert; Ryan Ding; Matteo Migliarini; Kevin Zhu,,,nora2025.txt
+1,2025,paper,Elastic Weight Consolidation for Knowledge Graph Continual Learning: An Empirical Evaluation,Gaganpreet Jhajj; Fuhua Lin,,,nora2025.txt
+1,2025,session,Talks and panels,,,,nora2025.txt
+1,2025,talk,"Memory, Meaning, and Machines: Building the Knowledge Scaffolds of Agentic AI",Sebastián Ferrada,Talks and panels,,nora2025.txt
+1,2025,talk,KnoBuilder: An LLM-Agent for Autonomous and Personalized Knowledge Graph Construction from Unstructured Text,Bayron Mena,Talks and panels,,nora2025.txt
+1,2025,talk,Advances in Information Extraction and Knowledge Graphs,Mustafa Jarrar,Talks and panels,,nora2025.txt
+1,2025,talk,Simulators for the Unmeasured World,Tiffany Callahan,Talks and panels,,nora2025.txt
+1,2025,session,Organizers,,,,nora2025.txt
+1,2025,talk,Organizing committee,Btissam Er-Rahmadi (organizer); Sebastien Montella (organizer); Damien Graux (organizer); Hajira Jabeen (organizer),Organizers,,nora2025.txt

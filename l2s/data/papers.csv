@@ -1,0 +1,21 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,Deep Coded Wavefront Sensing: Bridging the Simulation-Experiment Gap,Syed Muhammad Kazim; Patrick Müller; Ivo Ihrke,,,l2s2025.txt
+1,2025,paper,Learning Binary Sampling Patterns for Single-Pixel Imaging using Bilevel Optimisation,Serban C. Tudosie; Alexander Denker; Željko Kereta; Simon Arridge,,,l2s2025.txt
+1,2025,paper,Hankel Dynamic Mode Decomposition for Radar-Based Respiratory Sensing and Tracking,Suhani Grover; M Gopal Krishna; Chhavi Dhiman,,,l2s2025.txt
+1,2025,paper,Negative Results in IMU-based Skiing Style Recognition: Skill Level Distribution Shift,Behrooz Azadi; Michael Haslgrübler; Alois Ferscha,,,l2s2025.txt
+1,2025,paper,Are Binary Neural Networks Input Bit-Invariant? Optimizing Sensor-Model Systems with Mean Hassanat Distance,Tushar Shinde; Avinash Kumar Sharma,,,l2s2025.txt
+1,2025,paper,Interpretable Adverse Lens Corruptions,Kai Bäuerle; Patrick Müller; Ivo Ihrke; Margret Keuper,,,l2s2025.txt
+1,2025,paper,Improving Generative Inverse Design of Rectangular Patch Antennas with Test-Time Optimization,Beck LaBash; Shahriar Khushrushahi; Fabian Ruehle,,,l2s2025.txt
+1,2025,paper,BRASS: Budget-Aware RAW Sensor Sampling for Edge Vision via Co-Design,Kailash Talreja; Saurabh Jha,,,l2s2025.txt
+1,2025,paper,Inference-Time Scaling of Diffusion Models for Infrared Data Generation,Kai A. Horstmann; Maxim Clouser; Kia Khezeli,,,l2s2025.txt
+1,2025,paper,Transformer Enabled Dual-Comb Ghost Imaging for Optical Fiber Sensing,David Dang; Myoung-Gyun Suh; Maodong Gao; Dong-Chel Shin; Aggraj Gupta; ByoungJun Park; Can Uzundal; Beyonce Hu; Yucheng Jin; Wilton Kort-Kamp; Ho Lee,,,l2s2025.txt
+1,2025,paper,Task-driven Sensing with Coarse-to-Fine Glimpse-based Active Perception,Oleh Kolner; Thomas Bohnstingl; Stanisław Woźniak; Angeliki Pantazi,,,l2s2025.txt
+1,2025,session,Talks and panels,,,,l2s2025.txt
+1,2025,talk,Learning in Low-level Vision,Michael Felsberg,Talks and panels,,l2s2025.txt
+1,2025,talk,Reinvention of the Imaging and Sensing Pipeline for AI,Daisuke Iso,Talks and panels,,l2s2025.txt
+1,2025,talk,Beyond Scaling: Adaptive Sensing for Neural Networks in the Physical World,Hyung-Sin Kim,Talks and panels,,l2s2025.txt
+1,2025,talk,BaSeOpt: Bayesian Image Sensor Layout Optimization for Efficient Vision Systems,Mishal Fatima,Talks and panels,,l2s2025.txt
+1,2025,talk,Cameras as Nanophotonic Optical Computers,Felix Heide,Talks and panels,,l2s2025.txt
+1,2025,talk,Transitioning to the Neural ISP,Michael Brown,Talks and panels,,l2s2025.txt
+1,2025,session,Organizers,,,,l2s2025.txt
+1,2025,talk,Organizing committee,Shashank Agnihotri (organizer); Mishal Fatima (organizer); Marius Bock (organizer); Kanchana Vaishnavi Gandikota (organizer); Jovita Lukasik (organizer); Margret Keuper (organizer); Michael Moeller (organizer),Organizers,,l2s2025.txt

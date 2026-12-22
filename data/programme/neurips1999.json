@@ -1,0 +1,68 @@
+{
+ "year": 1999,
+ "source": "http://www.cs.cmu.edu/Groups/NIPS/NIPS99/Tutorials.html",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: Data Mining and Scalability to Large Databases",
+     "authors": [
+      "Usama Fayyad {Usama M. Fayyad Dblpfxusamamfayyad}",
+      "Heikki Mannila {Heikki Mannila Dblpmxhmannila}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Probabilistic Models for Unsupervised Learning",
+     "authors": [
+      "Zoubin Ghahramani {Zoubin Ghahramani Dblpgxzoubinghahramani}",
+      "Sam Roweis {Sam T. Roweis Dblprxsamtroweis}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Probabilistic Language Models: 100 Years and Counting",
+     "authors": [
+      "John Lafferty {John D. Lafferty Dblpegxgicd}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Neural Computation: from Software Simulation to Hardware Emulation",
+     "authors": [
+      "Rodney Douglas {Rodney Douglas Dblpjhxbaagf}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: WARNING: Data-Snooping May Be Dangerous To Your Wealth!",
+     "authors": [
+      "Andrew W. Lo {Andrew W. Lo Dblpfhxbjbd}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: On-line Learning Algorithms: Concepts and Relative Loss Bounds",
+     "authors": [
+      "Manfred Warmuth {Manfred K. Warmuth Dblpwxmanfredkwarmuth}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpegxgicd": "46/6823",
+  "Dblpfhxbjbd": "57/1913",
+  "Dblpfxusamamfayyad": "f/UsamaMFayyad",
+  "Dblpgxzoubinghahramani": "g/ZoubinGhahramani",
+  "Dblpjhxbaagf": "97/10065",
+  "Dblpmxhmannila": "m/HMannila",
+  "Dblprxsamtroweis": "r/SamTRoweis",
+  "Dblpwxmanfredkwarmuth": "w/ManfredKWarmuth"
+ }
+}

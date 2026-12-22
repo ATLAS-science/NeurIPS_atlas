@@ -1,0 +1,39 @@
+edition,year,kind,title,people,session,track,programme
+1,2020,paper,Topo Sampler: A Topology Constrained Noise Sampling for GANs,Adrish Dey; Sayantan Das,,,tda2020.txt
+1,2020,paper,Weighting Vectors for Machine Learning: Numerical Harmonic Analysis Applied to Boundary Detection,Eric Bunch; Jeffery Kline; Daniel Dickinson; Glenn Fung,,,tda2020.txt
+1,2020,paper,Hypothesis Classes with a Unique Persistence Diagram are Nonuniformly Learnable,Nicholas Bishop; Long Tran-Thanh; Thomas Davies,,,tda2020.txt
+1,2020,paper,Quantifying Barley Morphology Using the Euler Characteristic Transform,Erik Amézquita; Elizabeth Munch; Michelle Quigley; Tim Ophelders; Jacob Landis; Daniel Chitwood; Daniel Koenig,,,tda2020.txt
+1,2020,paper,giotto-tda: A Topological Data Analysis Toolkit for Machine Learning and Data Exploration,Guillaume Tauzin; Umberto Lupo; Kathryn Hess; Lewis Tunstall; Julian Pérez; Matteo Caorsi; Wojciech Reise; ‪Anibal Medina-Mardones; Alberto Dassatti,,,tda2020.txt
+1,2020,paper,Sheaf Neural Networks,Jakob Hansen; Thomas Gebhart,,,tda2020.txt
+1,2020,paper,Characterizing the Latent Space of Molecular Generative Models with Persistent Homology Metrics,Yair Schiff; Payel Das; Vijil Chenthamarakshan; Karthikeyan Natesan Ramamurthy,,,tda2020.txt
+1,2020,paper,Permutation Invariant Networks to Learn Wasserstein Metrics,Arijit Sehanobish; Neal G Ravindra; David van Dijk,,,tda2020.txt
+1,2020,session,Talks and panels,,,,tda2020.txt
+1,2020,invited,Topological Insights in Neuroscience,Kathryn Hess,Talks and panels,,tda2020.txt
+1,2020,invited,Singularity Detection in Data,Vidit Nanda,Talks and panels,,tda2020.txt
+1,2020,invited,Industrial Application of TDA-ML technology: Achievement so far and expectations of future,Yuzuru Yamakage,Talks and panels,,tda2020.txt
+1,2020,invited,Talk,Katharine Turner,Talks and panels,,tda2020.txt
+1,2020,invited,Solving Partial Assignment Problems using Random Simplicial Complexes,Manohar Kaul,Talks and panels,,tda2020.txt
+1,2020,invited,Characterizing Rare Events in Persistent Homology,Yasuaki Hiraoka,Talks and panels,,tda2020.txt
+1,2020,invited,Topological Obstructions to Neural Networks’ Learning,Serguei Barannikov,Talks and panels,,tda2020.txt
+1,2020,invited,The Representation Theory of Filtered Hierarchical Clustering,Ulrich Bauer,Talks and panels,,tda2020.txt
+1,2020,invited,Talk,Gunnar Carlsson,Talks and panels,,tda2020.txt
+1,2020,invited,A Topological Insight on Neuronal Morphologies,Lida Kanari,Talks and panels,,tda2020.txt
+1,2020,invited,Talk,Peter Bubenik,Talks and panels,,tda2020.txt
+1,2020,invited,Andrew J. Blumberg,Andrew Blumberg,Talks and panels,,tda2020.txt
+1,2020,invited,Topology and Neuron Activations in Deep Learning,Bei Wang,Talks and panels,,tda2020.txt
+1,2020,invited,A Machine Learning Pipeline for Feature Selection and Association Mapping with 3D Shapes,Lorin Crawford,Talks and panels,,tda2020.txt
+1,2020,invited,Talk,Chao Chen,Talks and panels,,tda2020.txt
+1,2020,invited,Mathieu Carrière: Probabilistic and Statistical Aspects of Reeb spaces and Mappers,Mathieu Carrière,Talks and panels,,tda2020.txt
+1,2020,invited,Searching in the Space of Persistence Diagrams,Brittany Terese Fasy,Talks and panels,,tda2020.txt
+1,2020,invited,Don Sheehy,Donald Sheehy,Talks and panels,,tda2020.txt
+1,2020,invited,TDA on Covid 19 OMICS data,LAXMI PARIDA,Talks and panels,,tda2020.txt
+1,2020,invited,TALLEM – Topological Assembly of LocalLy Euclidean Models,Jose Perea,Talks and panels,,tda2020.txt
+1,2020,invited,Discrete Morse-based Graph Reconstruction and Data Analysis,Yusu Wang,Talks and panels,,tda2020.txt
+1,2020,invited,The Tarski Laplacian,Robert Ghrist,Talks and panels,,tda2020.txt
+1,2020,invited,Persistent Homology of Complex Networks for Dynamic State Detection in Time Series,Elizabeth Munch,Talks and panels,,tda2020.txt
+1,2020,invited,UMAP + MAPPER = UMAPPER,Leland McInnes,Talks and panels,,tda2020.txt
+1,2020,invited,Spatiotemporal Persistent Homology for Dynamic Metric Spaces,Facundo Mémoli,Talks and panels,,tda2020.txt
+1,2020,talk,k-simplex2vec: A Simplicial Extension of node2vec,Celia Hacker,Talks and panels,,tda2020.txt
+1,2020,talk,Multidimensional Persistence Module Classification via Lattice-Theoretic Convolutions,Hans Riess,Talks and panels,,tda2020.txt
+1,2020,session,Organizers,,,,tda2020.txt
+1,2020,talk,Organizing committee,Bastian Rieck (organizer); Frederic Chazal (organizer); Smita Krishnaswamy (organizer); Roland Kwitt (organizer); Karthikeyan Natesan Ramamurthy (organizer); Yuhei Umeda (organizer); Guy Wolf (organizer),Organizers,,tda2020.txt

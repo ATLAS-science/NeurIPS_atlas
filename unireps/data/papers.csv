@@ -1,0 +1,281 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,Characterizing pre-trained and task-adapted molecular representations,Celia Cintas; Payel Das; Jarret Ross; Brian Belgodere; Girmaw Abebe Tadesse; Vijil Chenthamarakshan; Jannis Born; Skyler D. Speakman,,,unireps2023.txt
+1,2023,paper,Duality of Bures and Shape Distances with Implications for Comparing Neural Representations,Sarah Harvey; Brett Larsen; Alex Williams,,,unireps2023.txt
+1,2023,paper,WavSpA: Wavelet Space Attention for Boosting Transformers' Long Sequence Learning Ability,Yufan Zhuang; Zihan Wang; Fangbo Tao; Jingbo Shang,,,unireps2023.txt
+1,2023,paper,NEUCORE: Neural Concept Reasoning for Composed Image Retrieval,Shu Zhao; Huijuan Xu,,,unireps2023.txt
+1,2023,paper,Grokking as Simplification: A Nonlinear Complexity Perspective,Ziming Liu; Ziqian Zhong; Max Tegmark,,,unireps2023.txt
+1,2023,paper,Leveraging Self-Consistency for Data-Efficient Amortized Bayesian Inference,Marvin Schmitt; Daniel Habermann; Paul-Christian Bürkner; Ullrich Köthe; Stefan Radev,,,unireps2023.txt
+1,2023,paper,Efficient Multimodal Alignment: To Freeze or Not to Freeze?,Till Aczel; Roger Wattenhofer,,,unireps2023.txt
+1,2023,paper,What Does Knowledge Distillation Distill?,Cindy Wu; Ekdeep S Lubana; Bruno Mlodozeniec; Robert Kirk; David Krueger,,,unireps2023.txt
+1,2023,paper,Comparing Representational and Functional Similarity in Small Transformer Language Models,Dan Friedman; Andrew Lampinen; Lucas Dixon; Danqi Chen; Asma Ghandeharioun,,,unireps2023.txt
+1,2023,paper,A Compact Representation for Bayesian Neural Networks By Removing Permutation Symmetry,Tim Xiao; Weiyang Liu; Robert Bamler,,,unireps2023.txt
+1,2023,paper,ReWaRD: Retinal Waves for Pre-Training Artificial Neural Networks Mimicking Real Prenatal Development,Benjamin Cappell; Andreas Stoll; Chukwudi Umah; Bernhard Egger,,,unireps2023.txt
+1,2023,paper,Multimodal decoding of human brain activity into images and text,Matteo Ferrante; Tommaso Boccato; Furkan Ozcelik; Rufin VanRullen; Nicola Toschi,,,unireps2023.txt
+1,2023,paper,Predictive variational autoencoder for learning robust representations of time-series data,Julia Wang; Dexter Tsin; Tatiana Engel,,,unireps2023.txt
+1,2023,paper,Instruction-tuned LLMs with World Knowledge are More Aligned to the Human Brain,Khai Loong Aw; Syrielle Montariol; Badr AlKhamissi; Martin Schrimpf; Antoine Bosselut,,,unireps2023.txt
+1,2023,paper,On Transferring Expert Knowledge from Tabular Data to Images,Jun-Peng Jiang; Han-Jia Ye; Leye Wang; Yang Yang; Yuan Jiang; De-Chuan Zhan,,,unireps2023.txt
+1,2023,paper,On the Robustness of Neural Collapse and the Neural Collapse of Robustness,Jingtong Su; Ya Shi Zhang; Nikolaos Tsilivis; Julia Kempe,,,unireps2023.txt
+1,2023,paper,"MeSa: Masked, Geometric, and Supervised Pre-training for Monocular Depth Estimation",Muhammad Osama Khan; Junbang Liang; Chun-Kai Wang; Shan Yang; Yu Lou,,,unireps2023.txt
+1,2023,paper,Linearly Structured World Representations in Maze-Solving Transformers,Michael Ivanitskiy; Alexander Spies; Tilman Räuker; Guillaume Corlouer; Christopher Mathwin; Lucia Quirke; Can Rager; Rusheb Shah; Dan Valentine; Cecilia Diniz Behn; Katsumi Inoue; Samy Wu Fung,,,unireps2023.txt
+1,2023,paper,A General Method for Testing Bayesian Models using Neural Data,Gabor Lengyel; Sabyasachi Shivkumar; Ralf Haefner,,,unireps2023.txt
+1,2023,paper,ZipIt!: Multitask Model Merging without Training,George Stoica; Daniel Bolya; Jakob Bjorner; Pratik Ramesh; Taylor Hearn; Judy Hoffman,,,unireps2023.txt
+1,2023,paper,Degradation and plasticity in convolutional neural networks: An investigation of internal representations,Jasmine Moore; Vibujithan Vigneshwaran; Matthias Wilms; Nils Daniel Forkert,,,unireps2023.txt
+1,2023,paper,On the Direct Alignment of Latent Spaces,Zorah Lähner; Michael Moeller,,,unireps2023.txt
+1,2023,paper,Reinforcement Learning with Augmentation Invariant Representation: A Non-contrastive Approach,Nasik Muhammad Nafi; William Hsu,,,unireps2023.txt
+1,2023,paper,SAM-CLIP: Merging Vision Foundation Models towards Semantic and Spatial Understanding,Haoxiang Wang; Pavan Kumar Anasosalu Vasu; Fartash Faghri; Raviteja Vemulapalli; Mehrdad Farajtabar; Sachin Mehta; Mohammad Rastegari; Oncel Tuzel; Hadi Pouransari,,,unireps2023.txt
+1,2023,paper,Comparing neural models using their perceptual discriminability predictions,Jingyang Zhou; Chanwoo Chun; Ajay Subramanian; Eero Simoncelli,,,unireps2023.txt
+1,2023,paper,Semi-Ensemble: A Simple Approach Over-parameterize Model Interpolation,Jiwoon Lee; Jaeho Lee,,,unireps2023.txt
+1,2023,paper,CLIP meets Model Zoo Experts: Pseudo-Supervision for Visual Enhancement,Mohammadreza (Reza) Salehi; Mehrdad Farajtabar; Maxwell Horton; Fartash Faghri; Hadi Pouransari; Raviteja Vemulapalli; Oncel Tuzel; Ali Farhadi; Mohammad Rastegari; Sachin Mehta,,,unireps2023.txt
+1,2023,paper,Understanding Learning Dynamics of Neural Representations via Feature Visualization at Scale,Chandana Kuntala; Deepak Sharma; Carlos Ponce; Binxu Wang,,,unireps2023.txt
+1,2023,paper,Unsupervised learning on spontaneous retinal activity leads to efficient neural representation geometry,Andrew Ligeralde; Yilun Kuang; Thomas Yerxa; Miah Pitcher; Marla Feller; SueYeon Chung,,,unireps2023.txt
+1,2023,paper,Estimating shape distances on neural representations with limited samples,Dean Pospisil; Brett Larsen; Sarah Harvey; Alex Williams,,,unireps2023.txt
+1,2023,paper,Growing Brains: Co-emergence of Anatomical and Functional Modularity in Recurrent Neural Networks,Ziming Liu; Mikail Khona; Ila Fiete; Max Tegmark,,,unireps2023.txt
+1,2023,paper,Towards Measuring Representational Similarity of Large Language Models,Max Klabunde; Mehdi Ben Amor; Michael Granitzer; Florian Lemmerich,,,unireps2023.txt
+1,2023,paper,Bio-inspired parameter reuse: Exploiting inter-frame representation similarity with recurrence for accelerating temporal visual processing,Zuowen Wang; Longbiao Cheng; Joachim Ott; Pehuen Moure; Shih-Chii Liu,,,unireps2023.txt
+1,2023,paper,UniCat: Crafting a Stronger Fusion Baseline for Multimodal Re-Identification,Jennifer Crawford; Haoli Yin; Luke McDermott; Daniel Cummings,,,unireps2023.txt
+1,2023,paper,Testing Assumptions Underlying a Unified Theory for the Origin of Grid Cells,Rylan Schaeffer; Mikail Khona; Adrian Bertagnoli; Sanmi Koyejo; Ila Fiete,,,unireps2023.txt
+1,2023,paper,Understanding Mode Connectivity via Parameter Space Symmetry,Bo Zhao; Nima Dehmamy; Robin Walters; Rose Yu,,,unireps2023.txt
+1,2023,paper,Channel Vision Transformers: An Image Is Worth C x 16 x 16 Words,Yujia Bao; Srinivasan Sivanandan; Theofanis Karaletsos,,,unireps2023.txt
+1,2023,paper,DisCoV: Disentangling Time Series Representations via Contrastive based $l$-Variational Inference,Khalid OUBLAL; Said Ladjal; David Benhaiem; Emmanuel LE BORGNE; François Roueff,,,unireps2023.txt
+1,2023,paper,Mixture of Multimodal Interaction Experts,Haofei Yu; Paul Pu Liang; Russ Salakhutdinov; Louis-Philippe Morency,,,unireps2023.txt
+1,2023,paper,Inverted-Attention Transformers can Learn Object Representations: Insights from Slot Attention,Yi-Fu Wu; Klaus Greff; Gamaleldin Elsayed; Michael Mozer; Thomas Kipf; Sjoerd van Steenkiste,,,unireps2023.txt
+1,2023,paper,Increasing Brain-LLM Alignment via Information-Theoretic Compression,Mycal Tucker; Greta Tuckute,,,unireps2023.txt
+1,2023,paper,NoPose-NeuS: Jointly Optimizing Camera Poses with Neural Implicit Surfaces for Multi-view Reconstruction,Mohamed Sabae; Hoda Baraka; Mayada Hadhoud,,,unireps2023.txt
+1,2023,paper,Functional Modularity in Mind and Machine,Devon Jarvis; Richard Klein; Benjamin Rosman; Andrew Saxe,,,unireps2023.txt
+1,2023,paper,Are Spiking Neural Networks more expressive than Artificial Neural Networks?,Manjot Singh; Adalbert Fono; Gitta Kutyniok,,,unireps2023.txt
+1,2023,paper,Disentangling Linear Mode Connectivity,Gül Sena Altıntaş; Gregor Bachmann; Lorenzo Noci; Thomas Hofmann,,,unireps2023.txt
+1,2023,paper,Model Merging by Gradient Matching,Nico Daheim; Thomas Möllenhoff; Edoardo Maria Ponti; Iryna Gurevych; Mohammad Emtiyaz Khan,,,unireps2023.txt
+1,2023,paper,Object-Centric Semantic Vector Quantization,Yi-Fu Wu; Minseung Lee; Sungjin Ahn,,,unireps2023.txt
+1,2023,paper,Evaluation of Representational Similarity Scores Across Human Visual Cortex,Francisco Acosta; Colin Conwell; David Klindt; Nina Miolane,,,unireps2023.txt
+1,2023,paper,Supervising Variational Autoencoder Latent Representations with Language,Thomas Lu; Aboli Marathe; Ada Martin,,,unireps2023.txt
+1,2023,paper,Implicit Representations for Image Segmentation,Jan Philipp Schneider; Mishal Fatima; Jovita Lukasik; Andreas Kolb; Margret Keuper; Michael Moeller,,,unireps2023.txt
+1,2023,paper,Ecological data and objectives align deep neural network representations with humans,Akash Nagaraj; Alekh Karkada Ashok; Drew Linsley; Francis Lewis; Peisen Zhou; Thomas Serre,,,unireps2023.txt
+1,2023,paper,Visual Expertise Explains Image Inversion Effects,Martha Gahl; Shubham Kulkarni; Nikhil Pathak; Alex Russell; Gary Cottrell,,,unireps2023.txt
+1,2023,paper,How Good is a Single Basin?,Kai Lion; Gregor Bachmann; Lorenzo Noci; Thomas Hofmann,,,unireps2023.txt
+1,2023,paper,Subjective Randomness and In-Context Learning,Eric Bigelow; Ekdeep S Lubana; Robert Dick; Hidenori Tanaka; Tomer Ullman,,,unireps2023.txt
+1,2023,paper,Deep Multimodal Emotion Recognition using Modality Aware Attention Network for Unifying Representations in Neural Models,Sungpil Woo; MUHAMMAD ZUBAIR; Sunhwan Lim; Daeyoung Kim,,,unireps2023.txt
+1,2023,paper,On Feature Learning of Recursive Feature Machines and Automatic Relevance Determination,Daniel Gedon; Amirhesam Abedsoltan; Thomas Schön; Misha Belkin,,,unireps2023.txt
+1,2023,paper,Revisiting Supervision for Continual Representation Learning,Daniel Marczak; Sebastian Cygert; Tomasz Trzcinski; Bartłomiej Twardowski,,,unireps2023.txt
+1,2023,paper,Role Taxonomy of Units in Deep Neural Networks,Yang Zhao; Hao Zhang; Xiuyuan Hu,,,unireps2023.txt
+1,2023,paper,A sparse null code emerges in deep neural networks,Brian Robinson; Nathan Drenkow; Colin Conwell; Michael Bonner,,,unireps2023.txt
+1,2023,paper,How does fine-tuning affect your model? Mechanistic analysis on procedural tasks,Samyak Jain; Robert Kirk; Ekdeep S Lubana; Robert Dick; Hidenori Tanaka; Tim Rocktäschel; Edward Grefenstette; David Krueger,,,unireps2023.txt
+1,2023,paper,Variational Classification,Shehzaad Dhuliawala; Mrinmaya Sachan; Carl Allen,,,unireps2023.txt
+1,2023,paper,Hybrid Early Fusion for Multi-Modal Biomedical Representations,Konstantin Hemker; Nikola Simidjievski; Mateja Jamnik,,,unireps2023.txt
+1,2023,paper,Randomly Weighted Neuromodulation in Neural Networks Facilitates Learning of Manifolds Common Across Tasks,Jinyung Hong; Theodore P. Pavlic,,,unireps2023.txt
+1,2023,paper,Linear Mode Connectivity in Sparse Neural Networks,Luke McDermott; Daniel Cummings,,,unireps2023.txt
+1,2023,paper,SimVAE: Narrowing the gap between Discriminative & Generative Representation Learning,Alice Bizeul; Carl Allen,,,unireps2023.txt
+1,2023,paper,Distributional Reinforcement Learning in the Mammalian Brain,Adam Lowet; Qiao Zheng; Melissa Meng; Sara Matias; Jan Drugowitsch; Naoshige Uchida,,,unireps2023.txt
+1,2023,paper,Soft Matching Distance: A metric on neural representations that captures single-neuron tuning,Meenakshi Khosla; Alex Williams,,,unireps2023.txt
+1,2023,paper,Universality of intrinsic dimension of latent representations across models,Teresa Scheidt; Lars Kai Hansen,,,unireps2023.txt
+1,2023,paper,On consequences of finetuning on data with highly discriminative features,Wojciech Masarczyk; Tomasz Trzcinski; Mateusz Ostaszewski,,,unireps2023.txt
+1,2023,paper,An Information-Theoretic Understanding of Maximum Manifold Capacity Representations,Berivan Isik; Victor Lecomte; Rylan Schaeffer; Yann LeCun; Mikail Khona; Ravid Shwartz-Ziv; Sanmi Koyejo; Andrey Gromov,,,unireps2023.txt
+1,2023,paper,SHARCS: Shared Concept Space for\\Explainable Multimodal Learning,Gabriele Dominici; Pietro Barbiero; Lucie Charlotte Magister; Pietro Lió; Nikola Simidjievski,,,unireps2023.txt
+1,2023,paper,Sufficient conditions for offline reactivation in recurrent neural networks,Nanda H Krishna; Colin Bredenberg; Daniel Levenstein; Blake Richards; Guillaume Lajoie,,,unireps2023.txt
+1,2023,paper,On the universality of neural codes in vision,Florentin Guth; Brice Ménard,,,unireps2023.txt
+1,2023,paper,Event-Based Contrastive Learning for Medical Time Series,Hyewon Jeong; Nassim Oufattole; Aparna Balagopalan; Matthew McDermott; Payal Chandak; Marzyeh Ghassemi; Collin Stultz,,,unireps2023.txt
+1,2023,paper,Multi-timescale reinforcement learning in the brain,Paul Masset; Pablo Tano; HyungGoo Kim; Athar Malik; Alexandre Pouget; Naoshige Uchida,,,unireps2023.txt
+1,2023,session,Talks and panels,,,,unireps2023.txt
+1,2023,talk,Representational constraints underlying similarity between task-optimized neural systems,Tahereh Toosi,Talks and panels,,unireps2023.txt
+1,2023,talk,Representational constraints underlying similarity between task-optimized neural systems,Tahereh Toosi,Talks and panels,,unireps2023.txt
+1,2023,session,Organizers,,,,unireps2023.txt
+1,2023,talk,Organizing committee,Marco Fumero (organizer); Emanuele Rodolà (organizer); Francesco Locatello (organizer); Gintare Karolina Dziugaite (organizer); Mathilde Caron (organizer); Clémentine Dominé (organizer),Organizers,,unireps2023.txt
+2,2024,paper,The Platonic Representation Hypothesis,Minyoung Huh; Brian Cheung; Tongzhou Wang; Phillip Isola,,,unireps2024.txt
+2,2024,paper,From Lazy to Rich: Exact Learning Dynamics in Deep Linear Networks,Clémentine Dominé; Nicolas Anguita; Alexandra Proca; Lukas Braun; Daniel Kunin; Pedro A.M Mediano; Andrew Saxe,,,unireps2024.txt
+2,2024,paper,Decision-margin consistency: a principled metric for human and machine performance alignment,George Alvarez; Talia Konkle,,,unireps2024.txt
+2,2024,paper,Winning Tickets from Random Initialization: Aligning Masks for Sparse Training,Rohan Jain; Mohammed Adnan; Ekansh Sharma; Yani Ioannou,,,unireps2024.txt
+2,2024,paper,A Framework for Standardizing Similarity Measures in a Rapidly Evolving Field,Nathan Cloos; Guangyu Robert Yang; Christopher Cueva,,,unireps2024.txt
+2,2024,paper,Position: Maximizing Neural Regression Scores May Not Identify Good Models of the Brain,Rylan Schaeffer; Mikail Khona; Sarthak Chandra; Mitchell Ostrow; Brando Miranda; Sanmi Koyejo,,,unireps2024.txt
+2,2024,paper,M3CoL: Harnessing Shared Relations via Multimodal Mixup Contrastive Learning for Multimodal Classification,Raja Kumar; Raghav Singhal; Pranamya Kulkarni; Deval Mehta; Kshitij Jadhav,,,unireps2024.txt
+2,2024,paper,Understanding Variational Autoencoders with Intrinsic Dimension and Information Imbalance,Charles Camboulin; Diego Doimo; Aldo Glielmo,,,unireps2024.txt
+2,2024,paper,Investigating the role of modality and training objective on representational alignment between transformers and the brain,Willow Han; Ruchira Dhar; Qingqing Yang; Maryam Behbahani; Maria Alejandra Martinez Ortiz; Tolulope Oladele; Diana C Dima; Hsin-Hung Li; Anders Søgaard; Yalda Mohsenzadeh,,,unireps2024.txt
+2,2024,paper,Federated GNNs for EEG-Based Stroke Assessment,Andrea Protani; Lorenzo Giusti; Albert Sund Aillet; Simona Sacco; Paolo Manganotti; Lucio Marinelli; Diogo Reis Santos; Pierpaolo Brutti; Pietro Caliandro; Luigi Serio,,,unireps2024.txt
+2,2024,paper,Language decoding from human brain activity via contrastive learning,Matteo Ferrante; Nicola Toschi; Alexander Huth,,,unireps2024.txt
+2,2024,paper,An Information Criterion for Controlled Disentanglement of Multimodal Data,Chenyu Wang; Sharut Gupta; Xinyi Zhang; Sana Tonekaboni; Stefanie Jegelka; Tommi Jaakkola; Caroline Uhler,,,unireps2024.txt
+2,2024,paper,Comparing the local information geometry of image representations,David Lipshutz; Jenelle Feather; Sarah Harvey; Alex Williams; Eero Simoncelli,,,unireps2024.txt
+2,2024,paper,Symmetry Discovery in Neural Network Parameter Spaces,Bo Zhao; Nima Dehmamy; Robin Walters; Rose Yu,,,unireps2024.txt
+2,2024,paper,Representation with a capital 'R',Jacob Prince; George Alvarez; Talia Konkle,,,unireps2024.txt
+2,2024,paper,Vision and language representations in multimodal AI models and human social brain regions during natural movie viewing,Hannah Small; Haemy Lee Masson; Leyla Isik,,,unireps2024.txt
+2,2024,paper,A Cognitive Framework for Learning Debiased and Interpretable Representations via Debiasing Global Workspace,Jinyung Hong; Eun Som Jeon; Changhoon Kim; Keun Hee Park; Utkarsh Nath; 'YZ' Yezhou Yang; Pavan Turaga; Theodore P. Pavlic,,,unireps2024.txt
+2,2024,paper,Unsupervised Learning of Categorical Structure,Matteo Alleman; Stefano Fusi,,,unireps2024.txt
+2,2024,paper,Topology Preserving Regularization for Independent Training of Inter-operable Models,Nicolas Zilberstein; Akshay Malhotra; Shahab Hamidi-Rad; Yugeswar Deenoo,,,unireps2024.txt
+2,2024,paper,Random Propagations in GNNs,Thu Bui; Anugunj Naman; Carola-Bibiane Schönlieb; Bruno Ribeiro; Beatrice Bevilacqua; Moshe Eliasof,,,unireps2024.txt
+2,2024,paper,Modern Hopfield Networks meet Encoded Neural Representations - Addressing Practical Considerations,Satyananda Kashyap; Niharika DSouza; Luyao Shi; Ken C. L. Wong; Hongzhi Wang; Tanveer Syeda-Mahmood,,,unireps2024.txt
+2,2024,paper,Hypernetworks for image recontextualization,Maciej Zieba; Jakub Balicki; Tomasz Dróżdż; Konrad Karanowski; Pawel Lorek; Hong Lyu; Aleksander Skorupa; Tomasz Trzcinski; Oriol Caudevilla; Jakub Tomczak,,,unireps2024.txt
+2,2024,paper,What Representational Similarity Measures Imply about Decodable Information,Sarah Harvey; David Lipshutz; Alex Williams,,,unireps2024.txt
+2,2024,paper,Connecting Neural Models Latent Geometries with Relative Geodesic Representations,Hanlin Yu; Berfin Inal; Marco Fumero,,,unireps2024.txt
+2,2024,paper,CopRA: A Progressive LoRA Training Strategy,Zhan Zhuang; XIEQUN WANG; Yulong Zhang; Wei Li; Yu Zhang; Ying Wei,,,unireps2024.txt
+2,2024,paper,DFM: Interpolant-free Dual Flow Matching,Denis Gudovskiy; Tomoyuki Okuno; Yohei Nakata,,,unireps2024.txt
+2,2024,paper,Look-Ahead Selective Plasticity for Continual Learning of Visual Tasks,Rouzbeh Meshkinnejad; Jie Mei; Zeduo Zhang; Daniel Lizotte; Yalda Mohsenzadeh,,,unireps2024.txt
+2,2024,paper,Emergence of Text Semantics in CLIP Image Encoders,Sreeram Vennam; Shashwat Singh; Anirudh Govil; Ponnurangam Kumaraguru,,,unireps2024.txt
+2,2024,paper,Hybrid Dynamic High-Order Functional Correlations and Divisive Normalization for Improved Classification of Schizophrenia and Bipolar Disorder,Qiang Li; Vince Calhoun,,,unireps2024.txt
+2,2024,paper,Video decoding from human fMRI data with a multi-stream sensory approach,Matteo Ferrante; Matteo Ciferri; Nicola Toschi,,,unireps2024.txt
+2,2024,paper,Invariant Learning with Annotation-free Environments,Phuong Quynh Le; Jörg Schlötterer; Christin Seifert,,,unireps2024.txt
+2,2024,paper,Workshop Submission: Towards Making Untrainable Networks Trainable,Vighnesh Subramaniam; Tomaso Poggio; Boris Katz; Brian Cheung; Andrei Barbu,,,unireps2024.txt
+2,2024,paper,Circular Learning Provides Biological Plausibility,Amin Tavakoli; ian domingo; Pierre Baldi,,,unireps2024.txt
+2,2024,paper,Auxiliary objectives improve generalization performance but reduce model specification for low-data neuroimaging-based brain age prediction,Donghyun Kim; Eloy Geenjaar; Vince Calhoun,,,unireps2024.txt
+2,2024,paper,Evidence from fMRI Supports a Two-Phase Abstraction Process in Language Models,Richard Antonello; Emily Cheng,,,unireps2024.txt
+2,2024,paper,Understanding Memorization using Representation Similarity Analysis and Model Stitching,Aishwarya Gupta; Indranil Saha; Piyush Rai,,,unireps2024.txt
+2,2024,paper,Correlating Variational Autoencoders Natively For Multi-View Imputation,Ella Orme; Marina Evangelou; Ulrich Paquet,,,unireps2024.txt
+2,2024,paper,On the cognitive alignment between humans and machines,Marco Rothermel; Soroush Daftarian; Tahmineh A. Koosha; Mohammad-Ali Nikouei Mahani; Hamidreza Jamalabadi,,,unireps2024.txt
+2,2024,paper,Joint Learning for Visual Reconstruction from the Brain Activity: Hierarchical Representation of Image Perception with EEG-Vision Transformer,Ali Ackbari; Kosar Arani; Tony Muhammad Yousefnezhad; Maryam Mirian; Emad Arasteh,,,unireps2024.txt
+2,2024,paper,Challenges in Explaining Representational Similarity through Identifiability,Beatrix M. G. Nielsen; Luigi Gresele; Andrea Dittadi,,,unireps2024.txt
+2,2024,paper,Multi-task Learning yields Disentangled World Models: Impact and Implications,Pantelis Vafidis; Aman Bhargava; Antonio Rangel,,,unireps2024.txt
+2,2024,paper,Improving OOD Generalization of Pre-trained Encoders via Aligned Embedding-Space Ensembles,Shuman Peng; Arash Khoeini; Sharan Vaswani; Martin Ester,,,unireps2024.txt
+2,2024,paper,Relative Representations: Topological and Geometric Perspectives,Alejandro García-Castellanos; Giovanni Luca Marchetti; Danica Kragic; Martina Scolamiero,,,unireps2024.txt
+2,2024,paper,Fast Imagic: Solving Overfitting in Text-guided Image Editing via Disentangled UNet with Forgetting Mechanism and Unified Vision-Language Optimization,Shiwen Zhang,,,unireps2024.txt
+2,2024,paper,Disentangling the Effects of Data Augmentation and Format Transform in Self-Supervised Learning of Image Representations,Neha Kalibhat; Warren Morningstar; Alex Bijamov; Luyang Liu; Karan Singhal; Philip Mansfield,,,unireps2024.txt
+2,2024,paper,It's All Relative: Relative Uncertainty in Latent Spaces using Relative Representations,Fabian Mager; Valentino Maiorca; Lars Kai Hansen,,,unireps2024.txt
+2,2024,paper,Inducing Human-like Biases in Moral Reasoning Language Models,Austin Meek; Artem Karpov; Seong Cho; Raymond Koopmanschap; Lucy Farnik; Bogdan-Ionut Cirstea,,,unireps2024.txt
+2,2024,paper,Revealing spatial-frequency channels in an ensemble encoding model of human fMRI,Furkan Ozcelik; Ajay Subramanian; Najib Majaj; Denis Pelli,,,unireps2024.txt
+2,2024,paper,VISTA: A Panoramic View of Neural Representations,Tom White,,,unireps2024.txt
+2,2024,paper,Representation Learning of Structured Data for Medical Foundation Models,Vijay Prakash Dwivedi; Viktor Schlegel; Andy Liu; Thanh-Tung Nguyen; Abhinav Ramesh Kashyap; Jeng Wei; Wei-Hsian Yin; Stefan Winkler; Robby Tan,,,unireps2024.txt
+2,2024,paper,Unifying Causal Representation Learning with the Invariance Principle,Dingling Yao; Dario Rancati; Riccardo Cadei; Marco Fumero; Francesco Locatello,,,unireps2024.txt
+2,2024,paper,Unsupervised Modality Adaptation in Human Action Recognition via Cross-modal Representation Learning,Abhi Kamboj; Duy Nguyen; Minh Do,,,unireps2024.txt
+2,2024,paper,"Monkey See, Model Knew: Large Language Models accurately Predict Human AND Macaque Visual Brain Activity",Colin Conwell; Emalie McMahon; Akshay Jagadeesh; Kasper Vinken; Saloni Sharma; Jacob Prince; George Alvarez; Talia Konkle; Leyla Isik; Margaret Livingstone,,,unireps2024.txt
+2,2024,paper,Rethinking Fine-tuning Through Geometric Perspective,Krishna Sri Ipsit Mantri; Moshe Eliasof; Carola-Bibiane Schönlieb; Bruno Ribeiro,,,unireps2024.txt
+2,2024,paper,Improving Model Merging with Natural Niches,João Abrantes; Robert Lange; Yujin Tang,,,unireps2024.txt
+2,2024,paper,Adapter to facilitate Foundation Model Communication for DLO Instance Segmentation,Omkar Joglekar; Shir Simon (Kozlovsky); Dotan Di Castro,,,unireps2024.txt
+2,2024,paper,Self-Supervised Pre-training of Spiking Neural Networks by Contrasting Events and Frames,Raghav Singhal; Jan Finkbeiner; Emre Neftci,,,unireps2024.txt
+2,2024,paper,Understanding Permutation Based Model Merging with Feature Visualizations,Congshu Zou; Geraldin Nanfack; Stefan Horoi; Eugene Belilovsky,,,unireps2024.txt
+2,2024,paper,DIETing: Self-Supervised Learning with Instance Discrimination Learns Identifiable Features,Attila Juhos; Alice Bizeul; Patrik Reizinger; David Klindt; Randall Balestriero; Mark Ibrahim; Julia Vogt; Wieland Brendel,,,unireps2024.txt
+2,2024,paper,Comparing Representations in Static and Dynamic Vision Models to the Human Brain,Hamed Karimi; Stefano Anzellotti,,,unireps2024.txt
+2,2024,paper,Locality-aware Concept Bottleneck Model,sujin jeon; Inwoo Hwang; Sanghack Lee; Byoung-Tak Zhang,,,unireps2024.txt
+2,2024,paper,Artificial Neural Networks Explain Continuous Speech Perception in Humans,Gasser Elbanna; Josh McDermott,,,unireps2024.txt
+2,2024,paper,Multimodal Lego: Model Merging and Fine-Tuning Across Topologies and Modalities,Konstantin Hemker; Nikola Simidjievski; Mateja Jamnik,,,unireps2024.txt
+2,2024,paper,Conic Activation Functions,Changqing Fu; Laurent Cohen,,,unireps2024.txt
+2,2024,paper,Shared Recurrent Memory Improves Multi-agent Pathfinding,Alsu Sagirova; Yury Kuratov; Mikhail Burtsev,,,unireps2024.txt
+2,2024,paper,Task-Relevant Covariance from Manifold Capacity Theory Improves Robustness in Deep Networks,William Yang; Chi-Ning Chou; SueYeon Chung,,,unireps2024.txt
+2,2024,paper,Small-scale adversarial perturbations expose differences between predictive encoding models of human fMRI responses,Nikolas McNeal; Mainak Deb; N Apurva Ratan Murty,,,unireps2024.txt
+2,2024,paper,Delays in generalization match delayed changes in representational geometry,Xingyu Zheng; Kyle Daruwalla; Ari Benjamin; David Klindt,,,unireps2024.txt
+2,2024,session,Talks and panels,,,,unireps2024.txt
+2,2024,talk,Learning dynamics describe the computational role of (universal) representations,Erin Grant,Talks and panels,,unireps2024.txt
+2,2024,talk,Interpretable Theories for Comparing Biological and Artificial Neural Networks,SueYeon Chung,Talks and panels,,unireps2024.txt
+2,2024,talk,On Using Optimal Transport Distances to Regularize Representation Learning,Marco Cuturi,Talks and panels,,unireps2024.txt
+2,2024,talk,Open Problems in Universality: A mechanistic interpretability perspective,Neel Nanda,Talks and panels,,unireps2024.txt
+2,2024,talk,Parameter Symmetries in Neural Networks: what they affect and what to do with them,Stefanie Jegelka,Talks and panels,,unireps2024.txt
+2,2024,talk,"Equivalence between representational similarity analysis, centered kernel alignment, and canonical correlations analysis",Alex Williams,Talks and panels,,unireps2024.txt
+2,2024,talk,Understanding Task Knowledge Entanglement in Protein Language Model Representations,Ria Vinod,Talks and panels,,unireps2024.txt
+2,2024,talk,"Equivalence between representational similarity analysis, centered kernel alignment, and canonical correlations analysis",Alex Williams,Talks and panels,,unireps2024.txt
+2,2024,panel,Panel Discussion,Alex Williams; Matthew Leavitt; Erin Grant,Talks and panels,,unireps2024.txt
+2,2024,session,Organizers,,,,unireps2024.txt
+2,2024,talk,Organizing committee,Marco Fumero (organizer); Zorah Lähner (organizer); Luca Moschella (organizer); Clémentine Dominé (organizer); Donato Crisostomi (organizer); Kimberly Stachenfeld (organizer),Organizers,,unireps2024.txt
+3,2025,paper,From Aggregation to Guidance: Strategies for Personalized Federated Fine-Tuning of Foundation Models,Mikołaj Piórczyński; Wojciech Łapacz; Xinyu Li; Chang Liu; Abby Turner; Artur Dubrawski,,,unireps2025.txt
+3,2025,paper,Task Matrices: Linear Maps for Cross-Model Finetuning Transfer across Modalities,Darrin O'Brien; Dhikshith Gajulapalli; Pranay Nalem; Alexander Ramsey; Eric Xia,,,unireps2025.txt
+3,2025,paper,Enhancing Multimodal Product Retrieval in E-Commerce by Reversing Typographic Attacks,Janet Jenq; Hongda Shen,,,unireps2025.txt
+3,2025,paper,Topological Alignment of Shared Vision-Language Embedding Space,Junwon You; Kang Dasol; Jae-Hun Jung,,,unireps2025.txt
+3,2025,paper,Contrastive Representations for Temporal Reasoning,Alicja Ziarko; Michał Bortkiewicz; Michał Zawalski; Benjamin Eysenbach; Piotr Miłoś,,,unireps2025.txt
+3,2025,paper,Condition-Dependent Representational Alignment between Whisper and the Human Speech Network,Chia-Chun Hsu; Francis Pingfan Chien; Rong Chao; Ching Sung; Yu-Te Wang; Po-Jang Hsieh; Yu Tsao,,,unireps2025.txt
+3,2025,paper,Hierarchical Memory World Models,Busra Tugce Gurbuz; Hafez Ghaemi; Christopher Pack; Shahab Bakhtiari; Eilif B. Muller,,,unireps2025.txt
+3,2025,paper,NeuroFusion: A Unified Framework for Generalized Visual Stimulus Decoding from fMRI Across Datasets and Subjects,Muhammad Kashif; Matteo Ferrante; Nicola Toschi,,,unireps2025.txt
+3,2025,paper,"Look, Then Speak: Social Tokens for Grounding LLMs in Visual Interactions",Kathy Garcia; Vighnesh Subramaniam; Boris Katz; Brian Cheung,,,unireps2025.txt
+3,2025,paper,All In: Bridging Input Feature Spaces Towards Graph Foundation Models,Moshe Eliasof; Krishna Sri Ipsit Mantri; Beatrice Bevilacqua; Bruno Ribeiro; Carola-Bibiane Schönlieb,,,unireps2025.txt
+3,2025,paper,LevyScore: A Fast Sample-Wise Confidence Score of Pretrained Joint Embedding Model,Lucas Maes; Damien Scieur; Randall Balestriero,,,unireps2025.txt
+3,2025,paper,On Defining Neural Averaging,Su Hyeong Lee; Richard Ngo,,,unireps2025.txt
+3,2025,paper,On the Training Dynamics of Contrastive Learning with Imbalanced Feature Distributions: A Theoretical Study of Feature Learning,Haixu Liao; Yating Zhou; Songyang Zhang; Shuai Zhang,,,unireps2025.txt
+3,2025,paper,LLM-JEPA: Large Language Models Meet Joint Embedding Predictive Architectures,Hai Huang; Yann LeCun; Randall Balestriero,,,unireps2025.txt
+3,2025,paper,Rethinking Objectives for Multi-View and Multi-Modal Contrastive Learning,Panagiotis Koromilas; Efthymios Georgiou; Giorgos Bouritsas; Theodoros Giannakopoulos; Mihalis Nicolaou; Yannis Panagakis,,,unireps2025.txt
+3,2025,paper,"Analyze the Neurons, not the Embeddings: Understanding When and Where LLM Representations Align with Humans",Masha Fedzechkina; Eleonora Gualdoni; Sinead Williamson; Katherine Metcalf; Skyler Seto; Barry-John Theobald,,,unireps2025.txt
+3,2025,paper,Radial-VCReg: More Informative Representation Learning through Radial Gaussianization,Yilun Kuang; Yash Dagade; Deep Chakraborty; Erik Learned-Miller; Randall Balestriero; Tim G. J. Rudner; Yann LeCun,,,unireps2025.txt
+3,2025,paper,Stable Single-Pixel Contrastive Learning for Semantic and Geometric Tasks,Leonid Pogorelyuk; Niels L Bracher; Aaron Verkleeren; Lars Kühmichel; Stefan Radev,,,unireps2025.txt
+3,2025,paper,An Empirical Study on Unifying JEPA and Language Supervision for Visual Representation Learning,Shixuan Liu; Daniel Li; Yiwei Lyu; Akhil Kondepudi; Honglak Lee; Todd Hollon,,,unireps2025.txt
+3,2025,paper,Linear Recurrent Networks Approximate Optimal Filtering in Hidden Markov Models,Andrew Mah; Alex Williams,,,unireps2025.txt
+3,2025,paper,Low-Rank Successor Representations Capture Human-Like Generalization,Eva Xie; nathaniel daw; Benjamin Eysenbach,,,unireps2025.txt
+3,2025,paper,VISGate: ROI-Conditioned Dual-Head Encoders that Align Visual Features and Brain Responses,Morteza Mahdiani; Ian Charest,,,unireps2025.txt
+3,2025,paper,Mice to Machines: Neural Representations from Visual Cortex for Domain Generalization,Ahmed Qazi; Hamd Jalil; Asim Iqbal,,,unireps2025.txt
+3,2025,paper,Better Together: Leveraging Unpaired Multimodal Data for Stronger Unimodal Models,Sharut Gupta; Shobhita Sundaram; Chenyu Wang; Stefanie Jegelka; Phillip Isola,,,unireps2025.txt
+3,2025,paper,Representing Neural Network Layers as Linear Operations via Koopman Operator Theory,Nishant Suresh Aswani; Saif Eddin Jabari; Muhammad Shafique,,,unireps2025.txt
+3,2025,paper,SoftStep: learning instance-wise similarity functions between neural representations,Aviad Susman; Baihan Lin; mayte suarez-farinas; Joseph Colonel,,,unireps2025.txt
+3,2025,paper,Towards Mitigating Systematics in Large-Scale Surveys via Few-Shot Optimal Transport-Based Feature Alignment,Sultan Hassan; Sambatra Andrianomena; Benjamin Wandelt,,,unireps2025.txt
+3,2025,paper,Brain–Language Model Alignment: Insights into the Platonic Hypothesis and Intermediate-Layer Advantage,Angela Lopez Cardona; Sebastian Idesis; Mireia Bruns; Sergi Abadal; Ioannis Arapakis,,,unireps2025.txt
+3,2025,paper,Misalignment Between Vision-Language Representations in Vision-Language Models,Yonatan Gideoni; Yoav Gelberg; Tim G. J. Rudner; Yarin Gal,,,unireps2025.txt
+3,2025,paper,Sparse Autoencoder Neural Operators: Model Recovery in Function Spaces,Bahareh Tolooshams; Ailsa Shen; Animashree Anandkumar,,,unireps2025.txt
+3,2025,paper,Blinded by Language: Multimodal LLMs Underuse Their Vision Backbone,Haider Al-Tahan; Randall Balestriero; Mark Ibrahim,,,unireps2025.txt
+3,2025,paper,MultiPersona-Align: Zero-Shot Multi-Subject Personalized Image Generation with Layout-Guidance via Dual Representation Alignment,Veddhanth Chakravarthy; Samir Kumar Das Mohapatra; Chandrakala S,,,unireps2025.txt
+3,2025,paper,Distinguishing probabilistic from non-probabilistic neural representations,Ishan Kalburge; Mate Lengyel,,,unireps2025.txt
+3,2025,paper,Building expertise through task-specific representational alignment in biological and artificial neural networks,Ashug Gurijala; Michael Nguyen; Sneha Aenugu; John P O'Doherty,,,unireps2025.txt
+3,2025,paper,Measuring the Measures: Discriminative Capacity of Representational Similarity Metrics Across Model Families,Jialin Wu; Shreya Saha; Yiqing Bo; Meenakshi Khosla,,,unireps2025.txt
+3,2025,paper,Interpreting convolutional neural networks to study wide-field amacrine cell inhibition in the retina,Michaela Vystrčilová; Shashwat Sridhar; Max Burg; Tim Gollisch; Alexander Ecker,,,unireps2025.txt
+3,2025,paper,Any-Subgroup Equivariant Networks via Symmetry Breaking,Abhinav Goel; Derek Lim; Hannah Lawrence; Stefanie Jegelka; Teresa Huang,,,unireps2025.txt
+3,2025,paper,Learning Resilient Molecular Representations with Dynamic Multi-Modal Fusion,Indra Priyadarsini S; Seiji Takeda; Lisa Hamada; Sina Klampt; Takao Moriyama,,,unireps2025.txt
+3,2025,paper,Scratchpad Thinking: Alternation Between Storage and Computation in Latent Reasoning Models,Sayam Goyal; Brad Peters; Maria Emilia Granda; Akshath Narmadha; Dharunish Yugeswardeenoo; Callum McDougall; Sean O'Brien; Ashwinee Panda; Kevin Zhu; Cole Blondin,,,unireps2025.txt
+3,2025,paper,A Circular Argument: Does RoPE need to be Equivariant for Vision?,Chase van de Geijn; Timo Lüddecke; Polina Turishcheva; Alexander Ecker,,,unireps2025.txt
+3,2025,paper,Ditch the Denoiser: Emergence of Noise Robustness in Self-Supervised Learning from Data Curriculum,Wenquan Lu; Jiaqi Zhang; Hugues Van Assel; Randall Balestriero,,,unireps2025.txt
+3,2025,paper,The Performance Cost of Representational Misalignment,Sudhanshu Srivastava; Ansh Soni; Meenakshi Khosla,,,unireps2025.txt
+3,2025,paper,"Better Representations, Better Speech BCIs: a Multitask Approach",Tommaso Boccato; Michał Olak; jamie Oliver; Chadwick Boulay; Spencer Kellis; Matteo Ferrante,,,unireps2025.txt
+3,2025,paper,Transformers as Unrolled Inference in Probabilistic Laplacian Eigenmaps,Aditya Ravuri; Neil Lawrence,,,unireps2025.txt
+3,2025,paper,Why and How Auxiliary Tasks Improve JEPA Representations,Jiacan Yu; Siyi Chen; Mingrui Liu; Nono Horiuchi; Vladimir Braverman; Zicheng Xu; Dan Haramati; Randall Balestriero,,,unireps2025.txt
+3,2025,paper,Neuron-Level Linguistic Selectivity in LLMs via Minimal Pairs: A Neuroscience-Inspired Framework,Linyang He; Nima Mesgarani,,,unireps2025.txt
+3,2025,paper,Windsock is Dancing: Adaptive Multimodal Retrieval-Augmented Generation,Shu Zhao; Tianyi Shen; Nilesh Ahuja; Omesh Tickoo; Vijaykrishnan Narayanan,,,unireps2025.txt
+3,2025,paper,Universal Properties of Activation Sparsity in Modern Large Language Models,Filip Szatkowski; Patryk Będkowski; Alessio Devoto; Jan Dubiński; Pasquale Minervini; Mikołaj Piórczyński; Simone Scardapane; Bartosz Wójcik,,,unireps2025.txt
+3,2025,paper,Echo of Bayes: Learned Memory Functions Can Recover Belief States,Juan Liévano-Karim; Peter Koepernik; George Konidaris; Cameron Allen,,,unireps2025.txt
+3,2025,paper,Unraveling the cognitive patterns of Large Language Models through module communities,Kushal Bhandari; Pin-Yu Chen; Jianxi Gao,,,unireps2025.txt
+3,2025,paper,stable-pretraining: Foundation Model Research Made Simple,Randall Balestriero; Hugues Van Assel; Sami BuGhanem; Lucas Maes,,,unireps2025.txt
+3,2025,paper,Shared Parameter Subspaces and Cross-Task Linearity in Emergently Misaligned Behavior,Eric Zhang; Daniel Arturi; Andrew Ansah; Kevin Zhu; Ashwinee Panda; Aishwarya Balwani,,,unireps2025.txt
+3,2025,paper,Bias-driven Alignment of Linear and ReLU Networks,Jirko Rubruck; Kai Sandbrink; Christopher Summerfield; Andrew Saxe; Devon Jarvis,,,unireps2025.txt
+3,2025,paper,Clifford Algebraic Rotor Embeddings : Maybe embeddings should start to CARE,Sameeksha Sriram; Alexander Ecker; Timo Lüddecke; Ayush Paliwal; Chase van de Geijn,,,unireps2025.txt
+3,2025,paper,DocQIR-Emb: Document Image Retrieval with Multi-lingual Question Query,Chih-Hui Ho; Giovanna Marinho; Felipe Viana; Varad Pimpalkhute; Rodolfo Tonoli; Andre Von Zuben,,,unireps2025.txt
+3,2025,paper,Improving Generation Quality of Long-Tailed Diffusion via Disentangled Latent Representations,Esther Rodriguez; Monica Welfert; Samuel McDowell; Nathan Stromberg; Julian Camarena; Lalitha Sankar,,,unireps2025.txt
+3,2025,paper,Quantifying information stored in synaptic connections rather than in firing activities of neural networks,Xinhao Fan; Shreesh Mysore,,,unireps2025.txt
+3,2025,paper,Learning using switching synaptic plasticity rules,Denis Turcu; Jonathan Cornford; Sven Dorkenwald; Stefan Mihalas,,,unireps2025.txt
+3,2025,paper,Quantum Relational Knowledge Distillation,Chen-Yu Liu; Kuan-Cheng Chen; Keisuke Murota; Samuel Yen-Chi Chen; Enrico Rinaldi,,,unireps2025.txt
+3,2025,paper,Cross-Modal Representational Alignment with LLM Priors for Image Generation,Mykola Vysotskyi; Zahar Kohut; Anna-Alina Bondarets; Taras Rumezhak; Volodymyr Karpiv,,,unireps2025.txt
+3,2025,paper,Task Priors: Enhancing Model Evaluation by Considering the Entire Space of Downstream Tasks,Niket Patel; Randall Balestriero,,,unireps2025.txt
+3,2025,paper,Signatures of the Auditory Cortex Reveal Discrepancies Across Speech Recognition Models,Gasser Elbanna; Ivy Brundege; Josh McDermott,,,unireps2025.txt
+3,2025,paper,Data symmetries generate drifting similarity matrices in manifold-tiling neural codes,Farhad Pashakhanloo; Jacob Zavatone-Veth,,,unireps2025.txt
+3,2025,paper,R²-CoD: Understanding Text-Graph Complementarity in Relational Reasoning via Knowledge Co-Distillation,Zhen Wu; Ritam Dutt; Luke Breitfeller; Armineh Nourbakhsh; Siddharth Parekh; Carolyn Rose,,,unireps2025.txt
+3,2025,paper,Perspective: Summary Statistics of Learning,Jacob Zavatone-Veth; Blake Bordelon; Cengiz Pehlevan,,,unireps2025.txt
+3,2025,paper,"No Clustering, No Routing: How Transformers Actually Process Rare Tokens",Jing Liu,,,unireps2025.txt
+3,2025,paper,Self-Supervised Learning from Structural Invariance,Yipeng Zhang; Hafez Ghaemi; Jungyoon Lee; Laurent Charlin,,,unireps2025.txt
+3,2025,paper,Unifying Vision-Language Latents for Zero-label Image Caption Enhancement,Sanghyun Byun; Jung Ick Guack; Mohanad Odema; Baisub Lee; Jacob Song; Woo Seong Chung,,,unireps2025.txt
+3,2025,paper,One Question at a Time: A Semantic Bottleneck for Interpretable Visual Brain Decoding from fMRI,Sara Cammarota; Matteo Ferrante; Nicola Toschi,,,unireps2025.txt
+3,2025,paper,Message-Passing State-Space Models: Improving Graph Learning with Modern Sequence Modeling,Andrea Ceni; Alessio Gravina; Carola-Bibiane Schönlieb; Claudio Gallicchio; Davide Bacciu; Moshe Eliasof,,,unireps2025.txt
+3,2025,paper,Deep neural network model of sound localization replicates “what” and “where” representations in auditory cortex,Chenggang Chen; Zhiyu Yang,,,unireps2025.txt
+3,2025,paper,Relational Representation Learning,Lucas Maes; Ian Hajra; Arnesh Batra; Hugues Van Assel; Damien Scieur; Randall Balestriero,,,unireps2025.txt
+3,2025,paper,Neural Embedding Alignment Reveals Nonlinear Latent Transformations across Brain Regions,Hanfei Cao; Mikio Aoi; Stephen Keeley,,,unireps2025.txt
+3,2025,paper,Spectral Insights into Data-Oblivious Critical Layers in Large Language Models,Xuyuan Liu; Lei Hsiung; Yaoqing Yang; Yujun Yan,,,unireps2025.txt
+3,2025,paper,Decoding Projections From Frozen Random Weights in Autoencoders: What Information Do They Encode?,Nancy Thomas; Keshav Ramani; Annita Vapsi; Daniel Borrajo,,,unireps2025.txt
+3,2025,paper,MASS: MoErging through Adaptive Subspace Selection,Donato Crisostomi; Alessandro Zirilli; Antonio Andrea Gargiulo; Maria Sofia Bucarelli; Simone Scardapane; Fabrizio Silvestri; Iacopo Masi; Emanuele Rodolà,,,unireps2025.txt
+3,2025,paper,Hand-Engineered Image-Computable Models Can Still Outperform DNNs in V1 Similarity,Tanish Mendki; Sudhanshu Srivastava; Ansh Soni,,,unireps2025.txt
+3,2025,paper,VQ-Kernels: Unraveling Deep Learning of High-Dimensional Data Geometry,T Roddenberry; Thomas Walker; Ronald Coifman; Richard Baraniuk; Randall Balestriero,,,unireps2025.txt
+3,2025,paper,Where does an LLM begin computing an instruction?,Aditya Pola; Vineeth N Balasubramanian,,,unireps2025.txt
+3,2025,paper,Superposition in Graph Neural Networks,Lukas Pertl; Han Xuanyuan; Pietro Lió,,,unireps2025.txt
+3,2025,paper,Neural Correlates of Language Models Are Specific to Human Language,Iñigo Parra,,,unireps2025.txt
+3,2025,paper,Evaluating Foundation Models' 3D Understanding Through Multi-View Correspondence Analysis,Valentina Lilova; Toyesh Chakravorty; Julian I. Bibo; Emma Boccaletti; Brandon li; Lívia Baxová; Cees Snoek; Mohammadreza (Reza) Salehi,,,unireps2025.txt
+3,2025,paper,Human-like individual differences emerge from random weight initializations in neural networks,Herrick Fung; N Apurva Ratan Murty; Dobromir Rahnev,,,unireps2025.txt
+3,2025,paper,On the Identifiability of Latent Action Policies,Sébastien Lachapelle,,,unireps2025.txt
+3,2025,paper,The Geometry and Topology of Modular Addition Representations,Gabriela Moisescu-Pareja; Gavin McCracken; Colin Daniels; Harley Wiltzer; Vincent Létourneau; Jonathan Love,,,unireps2025.txt
+3,2025,paper,Weight Weaving: Parameter Pooling for Data-Free Model Merging,Levy Chaves; Eduardo Valle; Sandra Avila,,,unireps2025.txt
+3,2025,paper,Universally Converging Representations of Matter Across Scientific Foundation Models,Sathya Edamadaka; Soojung Yang; Rafael Gomez-Bombarelli,,,unireps2025.txt
+3,2025,paper,SWAT-NN: Simultaneous Weights and Architecture Training for Neural Networks in a Latent Space,Zitong Huang; Ajitesh Srivastava; Mansooreh Montazerin,,,unireps2025.txt
+3,2025,paper,SemCLIP: A Semantic Memory-Aligned Vision Language Model,Tanveer Syeda-Mahmood; Niharika DSouza; Ken C. L. Wong; Raziuddin Mahmood; Luyao Shi; Ashutosh Jadhav; Satyananda Kashyap; David Beymer,,,unireps2025.txt
+3,2025,paper,Measuring and Controlling Solution Degeneracy across Task-Trained Recurrent Neural Networks,Ann Huang; Satpreet Harcharan Singh; Flavio Martinelli; Kanaka Rajan,,,unireps2025.txt
+3,2025,paper,Group Equivariance Meets Mechanistic Interpretability: Equivariant Sparse Autoencoders,Ege Erdogan; Ana Lucic,,,unireps2025.txt
+3,2025,paper,Superposition disentanglement of neural representations reveals hidden alignment,André Longon; Meenakshi Khosla; David Klindt,,,unireps2025.txt
+3,2025,paper,Two-Scale Latent Dynamics for Recurrent-Depth Transformers,Francesco Pappone; Donato Crisostomi; Emanuele Rodolà,,,unireps2025.txt
+3,2025,paper,GraphMatch: Fusing Language and Graph Representations in a Dynamic Two-Sided Work Marketplace,Mikolaj Sacha; Hammad Jafri; Mattie Terzolo; Ayan Sinha; Andrew Rabinovich,,,unireps2025.txt
+3,2025,paper,Leveraging Parameter Space Symmetries for Reasoning Skill Transfer in LLMs,Stefan Horoi; Sangwoo Cho; Supriyo Chakraborty; Shi-Xiong Zhang; Sambit Sahu; Guy Wolf; Genta Winata,,,unireps2025.txt
+3,2025,paper,An empirical study of task and feature correlations in the reuse of pre-trained models,Jama Hussein Mohamud; Willie Brink,,,unireps2025.txt
+3,2025,paper,Superclass-Guided Representation Disentanglement for Spurious Correlation Mitigation,Chenruo Liu; Hongjun Liu; Zeyu Lai; Yiqiu Shen; Chen Zhao; Qi Lei,,,unireps2025.txt
+3,2025,paper,Beyond [cls]: Exploring the true potential of Masked Image Modeling representations,Marcin Przewięźlikowski; Randall Balestriero; Wojciech Jasiński; Marek Śmieja; Bartosz Zieliński,,,unireps2025.txt
+3,2025,paper,On Task Vectors and Gradients,Luca Zhou; Daniele Solombrino; Donato Crisostomi; Maria Sofia Bucarelli; Giuseppe Alessio D'Inverno; Fabrizio Silvestri; Emanuele Rodolà,,,unireps2025.txt
+3,2025,paper,TextIT: Inference-Time Representation Alignment for Improved Visual Text Generation in Diffusion Models,Abhikhya Tripathy; Aishwarya Agarwal; Srikrishna Karanam; Balaji Vasan Srinivasan,,,unireps2025.txt
+3,2025,paper,On the Impact of Topological Regularization on Geometrical and Topological Alignment in Autoencoders: An Empirical Study,Samuel Graepler; Nico Scherf; Anna Wienhard; Diaaeldin Taha,,,unireps2025.txt
+3,2025,paper,Symmetry-Aware Fully-Amortized Optimization with Scale Equivariant Graph Metanetworks,Bart Kuipers; Freek Byrman; Daniel Uyterlinde; Alejandro García-Castellanos,,,unireps2025.txt
+3,2025,paper,Finding Fingerprints of Out-Of-Distribution Failures from In-Distribution Geometry,Chi-Ning Chou; Artem Kirsanov; Yao-Yuan Yang; SueYeon Chung,,,unireps2025.txt
+3,2025,paper,DIET-CP: Lightweight and Data Efficient Self Supervised Continued Pretraining,Bryan Rodas; Natalie Montesino; Jakob Ambsdorf; David Klindt; Randall Balestriero,,,unireps2025.txt
+3,2025,paper,Measure Before You Look: Grounding Embeddings Through Manifold Metrics,César Córdova; Matthew Scicluna; Shuang Ni; Smita Krishnaswamy; Simon Gravel; Guy Wolf,,,unireps2025.txt
+3,2025,paper,Exploring Augmentation-Driven Invariances for Graph Self-supervised Learning in Spatial Omics,Lovro Rabuzin; Michel Tarnow; Valentina Boeva,,,unireps2025.txt
+3,2025,paper,Towards Interpretable Deep Neural Networks for Tabular Data,Khawla Elhadri; Jörg Schlötterer; Christin Seifert,,,unireps2025.txt
+3,2025,paper,Escaping Plato’s Cave: JAM for Aligning Independently Trained Vision and Language Models,Lauren Hyoseo Yoon; Been Kim; Yisong Yue,,,unireps2025.txt
+3,2025,paper,Understanding Task Transfer in Vision-Language Models,Bhuvan Sachdeva; Karan Uppal; Abhinav Java; Vineeth N Balasubramanian,,,unireps2025.txt
+3,2025,paper,Data Augmentation Techniques to Reverse-Engineer Neural Network Weights from Input-Output Queries,Alexander Beiser; Flavio Martinelli; Wulfram Gerstner; Johanni Brea,,,unireps2025.txt
+3,2025,session,Talks and panels,,,,unireps2025.txt
+3,2025,talk,Exact Learning Dynamics of Bottlenecked and Wide Deep Linear Networks,Clémentine Dominé,Talks and panels,,unireps2025.txt
+3,2025,talk,Phase codes emerge in recurrent neural networks optimized for modular arithmetic,Keith Murray,Talks and panels,,unireps2025.txt
+3,2025,talk,Bridging Large Gaps in Neural Network Representations with Model Stitching,Neil Traft,Talks and panels,,unireps2025.txt
+3,2025,talk,The Fragility of Polarity: A Perturbative Analysis of the sign Hypothesis in Sparse Networks,Arindam Biswas,Talks and panels,,unireps2025.txt
+3,2025,talk,Equivalences between network modularity and diverse low-dimensional representations,Mikail Rubinov,Talks and panels,,unireps2025.txt
+3,2025,talk,A second-order perspective on liear mdoe connctivity modulo permutations,Beatrix Benkő,Talks and panels,,unireps2025.txt
+3,2025,talk,Dead Feature Counts in Sparse Autoencoders Predict Underlying Deep Q Networks' Effectiveness,Coleman DuPlessie,Talks and panels,,unireps2025.txt
+3,2025,session,Organizers,,,,unireps2025.txt
+3,2025,talk,Organizing committee,Marco Fumero (organizer); Zorah Laehner (organizer); Irene Cannistraci (organizer); Clémentine Dominé (organizer); Bo Zhao (organizer); Alex Williams (organizer),Organizers,,unireps2025.txt

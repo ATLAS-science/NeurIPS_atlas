@@ -1,0 +1,69 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,GInX-Eval: Towards In-Distribution Evaluation of Graph Neural Network Explanations,Kenza Amara; Mennatallah El-Assady; Rex Ying,,,xaiact2023.txt
+1,2023,paper,FRUNI and FTREE synthetic knowledge graphs for evaluating explainability,Pablo Sanchez-Martin; Tarek R. Besold; Priyadarshini Kumari,,,xaiact2023.txt
+1,2023,paper,Explainable AI in Music Performance: Case Studies from Live Coding and Sound Spatialisation,Jack Armitage; Nicola Privato; Victor Shepardson; Celeste Betancur Gutierrez,,,xaiact2023.txt
+1,2023,paper,Towards Explanatory Model Monitoring,Alexander Koebler; Thomas Decker; Michael Lebacher; Ingo Thon; Volker Tresp; Florian Buettner,,,xaiact2023.txt
+1,2023,paper,Lessons from Usable ML Deployments Applied to Wind Turbine Monitoring,Alexandra Zytek; Wei-En Wang; Sofia Koukoura; Kalyan Veeramachaneni,,,xaiact2023.txt
+1,2023,paper,DeepDecipher: Accessing and Investigating Neuron Activation in Large Language Models,Albert Garde; Esben Kran; Fazl Barez,,,xaiact2023.txt
+1,2023,paper,How Well Do Feature-Additive Explainers Explain Feature-Additive Predictors?,Zachariah Carmichael; Walter Scheirer,,,xaiact2023.txt
+1,2023,paper,Diagnosing Transformers: Illuminating Feature Spaces for Clinical Decision-Making,Aliyah Hsu; Yeshwanth Cherapanamjeri; Briton Park; Tristan Naumann; Anobel Odisho; Bin Yu,,,xaiact2023.txt
+1,2023,paper,AttributionLab: Faithfulness of Feature Attribution Under Controllable Environments,Yang Zhang; Yawei Li; Hannah Brown; Mina Rezaei; Bernd Bischl; Philip Torr; Ashkan Khakzar; Kenji Kawaguchi,,,xaiact2023.txt
+1,2023,paper,Geometric Remove-and-Retrain (GOAR): Coordinate-Invariant eXplainable AI Assessment,Yong-Hyun Park; Junghoon Seo; Beomseok Park; Seongsu Lee; Junghyo Jo,,,xaiact2023.txt
+1,2023,paper,Utilizing Explainability Techniques for Reinforcement Learning Model Assurance,Alexander Tapley; Kyle Gatesman; Luis Robaina; Brett Bissey; Joseph Weissman,,,xaiact2023.txt
+1,2023,paper,Detecting Spurious Correlations via Robust Visual Concepts in Real and AI-Generated Image Classification,Preetam Prabhu Srikar Dammu; Chirag Shah,,,xaiact2023.txt
+1,2023,paper,Towards the next generation explainable AI that promotes AI-human mutual understanding,Janet Hsiao; Antoni Chan,,,xaiact2023.txt
+1,2023,paper,Are VideoQA Models Truly Multimodal?,Ishaan Singh Rawal; Shantanu Jaiswal; Basura Fernando; Cheston Tan,,,xaiact2023.txt
+1,2023,paper,Piecewise Linear Parametrization of Policies: Towards Interpretable Deep Reinforcement Learning,Maxime Wabartha; Joelle Pineau,,,xaiact2023.txt
+1,2023,paper,COMET: Cost Model Explanation Framework,Isha Chaudhary; Alex Renda; Charith Mendis; Gagandeep Singh,,,xaiact2023.txt
+1,2023,paper,Interactive Visual Feature Search,Devon Ulrich; Ruth Fong,,,xaiact2023.txt
+1,2023,paper,Beyond Concept Bottleneck Models: How to Make Black Boxes Intervenable?,Ričards Marcinkevičs; Sonia Laguna; Moritz Vandenhirtz; Julia Vogt,,,xaiact2023.txt
+1,2023,paper,Estimation of Concept Explanations Should be Uncertainty Aware,Vihari Piratla; Juyeon Heo; Sukriti Singh; Adrian Weller,,,xaiact2023.txt
+1,2023,paper,Optimising Human-AI Collaboration by Learning Convincing Explanations,Alex Chan; Alihan Hüyük; Mihaela van der Schaar,,,xaiact2023.txt
+1,2023,paper,Inherent Inconsistencies of Feature Importance,Nimrod Harel; Uri Obolski; Ran Gilad-Bachrach,,,xaiact2023.txt
+1,2023,paper,ExpLIMEable: An exploratory framework for LIME,Sonia Laguna; Julian Heidenreich; Jiugeng Sun; Nilüfer Cetin; Ibrahim Al Hazwani; Udo Schlegel; Furui Cheng; Mennatallah El-Assady,,,xaiact2023.txt
+1,2023,paper,Influence Based Approaches to Algorithmic Fairness: A Closer Look,Soumya Ghosh; Prasanna Sattigeri; Inkit Padhi; Manish Nagireddy; Jie Chen,,,xaiact2023.txt
+1,2023,paper,Explaining black box text modules in natural language with language models,Chandan Singh; Aliyah Hsu; Richard Antonello; Shailee Jain; Alexander Huth; Bin Yu; Jianfeng Gao,,,xaiact2023.txt
+1,2023,paper,Use Perturbations when Learning from Explanations,Juyeon Heo; Vihari Piratla; Matthew Wicker; Adrian Weller,,,xaiact2023.txt
+1,2023,paper,Assessment of the Reliablity of a Model's Decision by Generalizing Attribution to the Wavelet Domain,Gabriel Kasmi; Laurent Dubus; Yves-Marie Saint-Drenan; Philippe BLANC,,,xaiact2023.txt
+1,2023,paper,Emergence of Segmentation with Minimalistic White-Box Transformers,Yaodong Yu; Tianzhe Chu; Shengbang Tong; Ziyang Wu; Druv Pai; Sam Buchanan; Yi Ma,,,xaiact2023.txt
+1,2023,paper,Scale Alone Does not Improve Mechanistic Interpretability in Vision Models,Roland S. Zimmermann; Thomas Klein; Wieland Brendel,,,xaiact2023.txt
+1,2023,paper,On Evaluating Explanation Utility for Human-AI Decision-Making in NLP,Fateme Hashemi Chaleshtori; Atreya Ghosal; Ana Marasovic,,,xaiact2023.txt
+1,2023,paper,Understanding Scalable Perovskite Solar Cell Manufacturing with Explainable AI,Lukas Klein; Sebastian Ziegler; Felix Laufer; Charlotte Debus; Markus Götz; Klaus Maier-Hein; Ulrich Paetzold; Fabian Isensee; Paul Jaeger,,,xaiact2023.txt
+1,2023,paper,A Critical Survey on Fairness Benefits of XAI,Luca Deck; Jakob Schoeffer; Maria De-Arteaga; Niklas Kuehl,,,xaiact2023.txt
+1,2023,paper,Exploring Practitioner Perspectives On Training Data Attribution Explanations,Elisa Nguyen; Evgenii Kortukov; Jean Song; Seong Joon Oh,,,xaiact2023.txt
+1,2023,paper,Explaining high-dimensional text classifiers,Odelia Melamed; Rich Caruana,,,xaiact2023.txt
+1,2023,paper,Sum-of-Parts Models: Faithful Attributions for Groups of Features,Weiqiu You; Helen Qu; Marco Gatti; Bhuvnesh Jain; Eric Wong,,,xaiact2023.txt
+1,2023,paper,Sanity Checks Revisited: An Exploration to Repair the Model Parameter Randomisation Test,Anna Hedström; Leander Weber; Sebastian Lapuschkin; Marina Höhne,,,xaiact2023.txt
+1,2023,paper,Stability Guarantees for Feature Attributions with Multiplicative Smoothing,Anton Xue; Rajeev Alur; Eric Wong,,,xaiact2023.txt
+1,2023,paper,On the Consistency of GNN Explainability Methods,Ehsan Hajiramezanali; Sepideh Maleki; Alex Tseng; Aicha BenTaieb; Gabriele Scalia; Tommaso Biancalani,,,xaiact2023.txt
+1,2023,paper,Transparent Anomaly Detection via Concept-based Explanations,Laya Rafiee Sevyeri; Ivaxi Sheth; Farhood Farahnak; Shirin Abbasinejad Enger,,,xaiact2023.txt
+1,2023,paper,Robust Recourse for Binary Allocation Problems,Meirav Segal; Anne-Marie George; Ingrid Yu; Christos Dimitrakakis,,,xaiact2023.txt
+1,2023,paper,Are Large Language Models Post Hoc Explainers?,Nicholas Kroeger; Dan Ley; Satyapriya Krishna; Chirag Agarwal; Himabindu Lakkaraju,,,xaiact2023.txt
+1,2023,paper,Rectifying Group Irregularities in Explanations for Distribution Shift,Adam Stein; Yinjun Wu; Eric Wong; Mayur Naik,,,xaiact2023.txt
+1,2023,paper,Explainable Alzheimer’s Disease Progression Prediction using Reinforcement Learning,Raja Farrukh Ali; Ayesha Farooq; Emmanuel Adeniji; John Woods; Vinny Sun; William Hsu,,,xaiact2023.txt
+1,2023,paper,A Simple Scoring Function to Fool SHAP: Stealing from the One Above,Jun Yuan; Aritra Dasgupta,,,xaiact2023.txt
+1,2023,paper,Explaining Longitudinal Clinical Outcomes using Domain-Knowledge driven Intermediate Concepts,Sayantan Kumar; Thomas Kannampallil; Aristeidis Sotiras; Philip Payne,,,xaiact2023.txt
+1,2023,paper,Visual Topics via Visual Vocabularies,Shreya Havaldar; Weiqiu You; Lyle Ungar; Eric Wong,,,xaiact2023.txt
+1,2023,paper,Extracting human interpretable structure-property relationships in chemistry using XAI and large language models,Geemi Wellawatte; Philippe Schwaller,,,xaiact2023.txt
+1,2023,paper,Interactive Model Correction with Natural Language,Yoonho Lee; Michelle Lam; Helena Vasconcelos; Michael Bernstein; Chelsea Finn,,,xaiact2023.txt
+1,2023,paper,On the Relationship Between Explanation and Prediction: A Causal View,Amir-Hossein Karimi; Krikamol Muandet; Simon Kornblith; Bernhard Schölkopf; Been Kim,,,xaiact2023.txt
+1,2023,paper,ReLax: An Efficient and Scalable Recourse Explanation Benchmarking Library using JAX,Hangzhi Guo; Xinchang Xiong; Wenbo Zhang; Amulya Yadav,,,xaiact2023.txt
+1,2023,paper,Caution to the Exemplars: On the Intriguing Effects of Example Choice on Human Trust in XAI,Tobias Leemann; Yao Rong; Thai-Trang Nguyen; Dr. Enkelejda Kasneci; Gjergji Kasneci,,,xaiact2023.txt
+1,2023,paper,Policy graphs in action: explaining single- and multi-agent behaviour using predicates,Sergio Alvarez-Napagao; Adrián Tormos; Victor Gimenez-Abalos; Dmitry Gnatyshak,,,xaiact2023.txt
+1,2023,paper,Explaining Tree Model Decisions in Natural Language for Network Intrusion Detection,Noah Ziems; Gang Liu; John Flanagan; Meng Jiang,,,xaiact2023.txt
+1,2023,paper,ObEy Anything: Quantifiable Object-based Explainability without Ground Truth Annotations,William Ho; Lennart Schulze; Richard Zemel,,,xaiact2023.txt
+1,2023,paper,Cost-aware counterfactuals for black box explanations,Natalia Martinez; Kanthi Sarpatwar; Sumanta Mukherjee; Roman Vaculin,,,xaiact2023.txt
+1,2023,paper,The Disagreement Problem in Faithfulness Metrics,Brian Barr; Noah Fatsi; Leif Hancox-Li; Peter Richter; Daniel Proano,,,xaiact2023.txt
+1,2023,paper,Empowering Domain Experts to Detect Social Bias in Generative AI with User-Friendly Interfaces,Roy Jiang; Rafal Kocielnik; Adhithya Prakash Saravanan; Pengrui Han; R. Michael Alvarez; Animashree Anandkumar,,,xaiact2023.txt
+1,2023,paper,Do Concept Bottleneck Models Obey Locality?,Naveen Raman; Mateo Espinosa Zarlenga; Juyeon Heo; Mateja Jamnik,,,xaiact2023.txt
+1,2023,paper,Diffusion-Guided Counterfactual Generation for Model Explainability,Nishtha Madaan; Srikanta Bedathur,,,xaiact2023.txt
+1,2023,paper,GLANCE: Global to Local Architecture-Neutral Concept-based Explanations,Avinash Kori; Ben Glocker; Francesca Toni,,,xaiact2023.txt
+1,2023,session,Talks and panels,,,,xaiact2023.txt
+1,2023,talk,Explanations: Let's talk about them!,Sameer Singh,Talks and panels,,xaiact2023.txt
+1,2023,talk,Theoretical guarantees for explainable AI?,Ulrike Luxburg,Talks and panels,,xaiact2023.txt
+1,2023,talk,Explainable AI: where we are and how to move forward for health AI,Su-In Lee,Talks and panels,,xaiact2023.txt
+1,2023,talk,Confronting the Faithfulness Challenge with Post-hoc Model Explanations,Julius Adebayo,Talks and panels,,xaiact2023.txt
+1,2023,talk,Explaining Self-Driving Cars for Accountable Autonomy,Leilani Gilpin,Talks and panels,,xaiact2023.txt
+1,2023,panel,Panel Discussion,Leilani Gilpin; Shai Ben-David; Julius Adebayo; Sameer Singh; Su-In Lee; Kamalika Chaudhuri,Talks and panels,,xaiact2023.txt
+1,2023,session,Organizers,,,,xaiact2023.txt
+1,2023,talk,Organizing committee,Chhavi Yadav (organizer); Michal Moshkovitz (organizer); Nave Frost (organizer); Suraj Srinivas (organizer); Bingqing Chen (organizer); Valentyn Boreiko (organizer); Himabindu Lakkaraju (organizer); J. Zico Kolter (organizer); Dotan Di Castro (organizer); Kamalika Chaudhuri (organizer),Organizers,,xaiact2023.txt

@@ -1,0 +1,33 @@
+# DiffCVGP 2020, held with NeurIPS 2020
+# source: https://neurips.cc/virtual/2020/workshop/16115 (read 2026-12-22)
+Sparse-input neural network augmentations for differentiable simulators | Eric Heiden {Eric Heiden Dblpbjjxjegf}; David Millard
+End-to-end differentiable 6DoF object pose estimation with local and global constraints | Anshul Gupta {Anshul Gupta Dblpejxdeaj}; Joydeep Medhi {Joydeep Medhi Dblpchjxdece}; Aratrik Chattopadhyay {Aratrik Chattopadhyay Dblpchjxdefi}; Vikram Gupta {Vikram Gupta Dblpgfxgcbf}
+@session Talks and panels |
+@talk Talk | Sanja Fidler {Sanja Fidler Dblpaixggah}
+@talk Talk | Andrea Tagliasacchi {Andrea Tagliasacchi Dblpegxffbe}
+@talk Talk | Peter Battaglia {Peter Battaglia Dblpebxdeaa}
+@talk Camillo Jose Taylor | Camillo Taylor
+@talk phiflow - A differentiable PDE solving framework for deep learning via physical simulations | Nils Thuerey {Nils Thuerey Dblpecxehi}
+@talk Differentiable HDR image synthesis using multi-exposure images | Jung Hee Kim {Jung Hee Kim Dblpcfxcfadyb}
+@talk DELUCA - Differentiable control library - environments, methods, and benchmarking | Paula Gradu {Paula Gradu Dblpchaxabce}
+@talk Blendshape-augmented facial action units detection | Zijun Cui {Zijun Cui Dblpcggxeghf}
+@talk Inverse articulated-body dynamics from video via variational sequential Monte-Carlo | Dan Biderman {Dan Biderman Dblpcffxhaai}
+@talk Talk | Bethany Lusch {Bethany Lusch Dblpbhcxbaeb}
+@talk Talk | Yuanming Hu {Yuanming Hu Dblpcaexebba}
+@talk Talk | Georgia Gkioxari {Georgia Gkioxari Dblpbdfxeijf}
+@talk Talk | Ming Lin
+@talk Using differentiable physics for self-supervised assimilation of chaotic dynamical systems | John McCabe {John McCabe Dblpcadxcfcd}
+@talk Learned equivariant rendering without transformation supervision | Cinjon Resnick {Cinjon Resnick Dblpbjjxbjdf}
+@talk Differentiable data augmentation with Kornia | Jian Shi {Jian Shi Dblphixecgg}
+@talk Semantic adversarial robustness with differentiable ray-tracing | Rahul Venkatesh {Rahul Venkatesh Dblpchhxjgba}
+@talk Inverse graphics GAN | Sebastian Lunz {Sebastian Lunz Dblpccaxfgje}
+@talk Instance-wise depth and motion learning from monocular videos | Seokju Lee
+@talk System level differentiable simulation of radio access networks | Dmitriy Rivkin {Dmitriy Rivkin Dblpchjxbbhe}
+@talk Solving physics puzzles by reasoning about paths | Augustin Harter {Augustin Harter Dblpchixhigd}
+@talk Tractable loss function and color image generation of multinary restricted Boltzmann machine | Juno Hwang {Juno Hwang Dblpchjxgehc}
+@talk Differentiable path tracing by regularizing discontinuities | Peter Quinn {Peter Quinn Dblpbfhxiehd}
+@talk Spring-Rod system identification via differentiable physics engine | Kun Wang
+@talk MSR-Net: Multi-scale relighting network for one-to-one relighting | Nisarg Shah {Nisarg Shah Dblpjfxjfaiyb}
+@talk Towards end-to-end training of proposal-based 3D human pose estimation | Daniel Ajisafe {Daniel Ajisafe Dblpchhxbcaf}
+@session Organizers |
+@talk Organizing committee | Krishna Murthy Jatavallabhula {Krishna Murthy Jatavallabhula Dblpbjcxhdje} [organizer]; Kelsey Allen {Kelsey Allen Dblpbfdxjfci} [organizer]; Victoria Dean {Victoria Dean Dblpchaxaehd} [organizer]; Johanna Hansen {Johanna Hansen Dblpcafxdaji} [organizer]; Shuran Song {Shuran Song Dblpbcdxeedd} [organizer]; Florian Shkurti {Florian Shkurti Dblpcbxbaddd} [organizer]; Liam Paull {Liam Paull Dblpfexheic} [organizer]; Derek Nowrouzezahrai {Derek Nowrouzezahrai Dblpdaxeccf} [organizer]; Josh Tenenbaum {Josh Tenenbaum Dblptxjoshuabtenenbaum} [organizer]

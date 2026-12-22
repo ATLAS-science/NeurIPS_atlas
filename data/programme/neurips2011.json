@@ -1,0 +1,970 @@
+{
+ "year": 2011,
+ "source": "https://neurips.cc/Conferences/2011/Schedule",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Oral Session 1",
+   "chairs": [
+    "Remi Munos {Rémi Munos Dblpgjxgibf}"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Learning About Sensorimotor Data",
+     "authors": [
+      "Richard Sutton {Richard S. Sutton Dblpeixgaha}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "A Non-Parametric Approach to Dynamic Programming",
+     "authors": [
+      "Oliver Kroemer",
+      "Jan Peters"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Oral Session 2",
+   "chairs": [
+    "Michael Collins {Michael Collins Dblpcjxbdeayb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "On the Completeness of First-Order Knowledge Compilation for Lifted Probabilistic Inference",
+     "authors": [
+      "Guy Van den Broeck"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Oral Session 3",
+   "chairs": [
+    "Amir Globerson {Amir Globerson Dblpaixebgc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Modelling Genetic Variations using Fragmentation-Coagulation Processes",
+     "authors": [
+      "Yee Whye Teh",
+      "Charles Blundell",
+      "Lloyd T Elliott"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Priors over Recurrent Continuous Time Processes",
+     "authors": [
+      "Ardavan Saeedi",
+      "Alexandre Bouchard-Côté"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Oral Session 4",
+   "chairs": [
+    "Shai Shalev-Shwartz {Shai Shalev-Shwartz Dblpjfxchfa}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Generalization Bounds and Consistency for Latent Structural Probit and Ramp Loss",
+     "authors": [
+      "David Mcallester",
+      "Joseph Keshet"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Oral Session 5",
+   "chairs": [
+    "Pradeep Ravikumar {Pradeep Ravikumar Dblpjexdfje}"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Sparsity: algorithms, approximations, and analysis",
+     "authors": [
+      "Anna Gilbert {Anna C. Gilbert Dblpabxfgfh}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Sparse Representations of High Dimensional Data on Large Scale Dictionaries",
+     "authors": [
+      "Zhen James Xiang",
+      "Hao Xu",
+      "Peter J Ramadge"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "High-dimensional regression with noisy and missing data: Provable guarantees with non-convexity",
+     "authors": [
+      "Po-Ling Loh",
+      "Martin J Wainwright"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Oral Session 6",
+   "chairs": [
+    "Raquel Urtasun {Raquel Urtasun Dblpuxraquelurtasun}"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "From kernels to causal inference",
+     "authors": [
+      "Bernhard Schölkopf {Bernhard Schölkopf Dblpjhxbbj}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "High-Dimensional Graphical Model Selection: Tractable Graph Families and Necessary Conditions",
+     "authors": [
+      "Animashree Anandkumar",
+      "Vincent Tan",
+      "Alan S Willsky"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Oral Session 7",
+   "chairs": [
+    "Katherine Heller {Katherine A. Heller Dblpdcxeead}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Efficient Inference in Fully Connected CRFs with Gaussian Edge Potentials",
+     "authors": [
+      "Philipp Krähenbühl",
+      "Vladlen Koltun"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Oral Session 8",
+   "chairs": [
+    "Phil Long {Phil Long Dblpbfbxcjhh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Efficient Online Learning via Randomized Rounding",
+     "authors": [
+      "Nicolò Cesa-Bianchi",
+      "Ohad Shamir"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Convergence Rates of Inexact Proximal-Gradient Methods for Convex Optimization",
+     "authors": [
+      "Mark Schmidt",
+      "Nicolas Le Roux",
+      "Francis Bach"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Oral Session 9",
+   "chairs": [
+    "Cedric Archambeau {Cédric Archambeau Dblpfjxbihi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "k-NN Regression Adapts to Local Intrinsic Dimension",
+     "authors": [
+      "Samory Kpotufe"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Oral Session 10",
+   "chairs": [
+    "Joelle Pineau {Joelle Pineau Dblppxjoellepineau}"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Natural Algorithms",
+     "authors": [
+      "Bernard Chazelle {Bernard Chazelle Dblpcxbernardchazelle}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Iterative Learning for Reliable Crowdsourcing Systems",
+     "authors": [
+      "David R Karger",
+      "Sewoong Oh",
+      "Devavrat Shah"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "A Collaborative Mechanism for Crowdsourcing Prediction Problems",
+     "authors": [
+      "Jacob D Abernethy",
+      "Rafael Frongillo"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Oral Session 11",
+   "chairs": [
+    "Mate Lengyel {Máté Lengyel Dblpeixgdch}"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "The Neuronal Replicator Hypothesis: Novel Mechanisms for Information Transfer and Search in the Brain",
+     "authors": [
+      "Eörs Szathmáry {Eörs Szathmáry Dblpibxihgd}",
+      "Chrisantha Fernando {Chrisantha Fernando Dblpffxdihh}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Continuous-Time Regression Models for Longitudinal Networks",
+     "authors": [
+      "Duy Q Vu",
+      "Arthur Asuncion",
+      "David Hunter",
+      "Padhraic Smyth"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Oral Session 12",
+   "chairs": [
+    "Sasha Rakhlin {Alexander Rakhlin Dblpfjxeah}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Scalable Training of Mixture Models via Coresets",
+     "authors": [
+      "Dan Feldman",
+      "Matthew Faulkner",
+      "Andreas Krause"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Fast and Accurate k-means For Large Datasets",
+     "authors": [
+      "Michael Shindler",
+      "Alex Wong",
+      "Adam W Meyerson"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Oral Session 13",
+   "chairs": [
+    "Jonathan W Pillow {Jonathan W. Pillow Dblpagxdega}"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Diversity in an Olfactory Network",
+     "authors": [
+      "Gilles Laurent {Gilles Laurent Dblphdxfjhayb}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Empirical models of spiking in neural populations",
+     "authors": [
+      "Jakob H Macke",
+      "Lars Buesing",
+      "John P Cunningham",
+      "Byron M Yu",
+      "Krishna V Shenoy",
+      "Maneesh Sahani"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Oral Session 14",
+   "chairs": [
+    "Ronan Collobert {Ronan Collobert Dblpadxeadc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The Manifold Tangent Classifier",
+     "authors": [
+      "Salah Rifai",
+      "Yann N Dauphin",
+      "Pascal Vincent",
+      "Yoshua Bengio",
+      "Xavier Muller"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Reconstructing Patterns of Information Diffusion from Incomplete Observations",
+     "authors": [
+      "Flavio Chierichetti",
+      "Jon Kleinberg",
+      "David Liben-Nowell"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Spotlight Session 1",
+   "chairs": [
+    "Rob Fergus {Rob Fergus Dblphhxdhgd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Structural equations and divisive normalization for energy-dependent component analysis",
+     "authors": [
+      "Jun-ichiro Hirayama",
+      "Aapo Hyvarinen"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Uniqueness of Belief Propagation on Signed Graphs",
+     "authors": [
+      "Yusuke Watanabe"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Probabilistic amplitude and frequency demodulation",
+     "authors": [
+      "Richard Turner",
+      "Maneesh Sahani"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "On the accuracy of l1-filtering of signals with block-sparse structure",
+     "authors": [
+      "Anatoli Juditsky",
+      "Fatma Kilinc Karzan",
+      "Arkadi S Nemirovski",
+      "Boris T Polyak"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Active dendrites: adaptation to spike-based communication",
+     "authors": [
+      "Balazs B Ujfalussy",
+      "Mate Lengyel"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Spotlight Session 2",
+   "chairs": [
+    "Remi Munos {Rémi Munos Dblpgjxgibf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Action-Gap Phenomenon in Reinforcement Learning",
+     "authors": [
+      "Amir-massoud Farahmand"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "The Fixed Points of Off-Policy TD",
+     "authors": [
+      "J. Zico Kolter"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Inductive reasoning about chimeric creatures",
+     "authors": [
+      "Charles Kemp"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Evaluating computational models of preference learning",
+     "authors": [
+      "Alan Jern",
+      "Christopher G Lucas",
+      "Charles Kemp"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Identifying Alzheimer's Disease-Related Brain Regions from Multi-Modality Neuroimaging Data using Sparse Composite Linear Discrimination Analysis",
+     "authors": [
+      "Shuai Huang",
+      "Jing Li",
+      "Jieping Ye",
+      "Teresa Wu",
+      "Kewei Chen",
+      "Adam Fleisher",
+      "Eric Reiman"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Decoding of Finger Flexion from Electrocorticographic Signals Using Switching Non-Parametric Dynamic Systems",
+     "authors": [
+      "Zuoguan Wang",
+      "Gerwin Schalk",
+      "Qiang Ji"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Active learning of neural response functions with Gaussian processes",
+     "authors": [
+      "Mijung Park",
+      "Greg Horwitz",
+      "Jonathan W Pillow"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Spotlight Session 3",
+   "chairs": [
+    "Amir Globerson {Amir Globerson Dblpaixebgc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Neuronal Adaptation for Sampling-Based Probabilistic Inference in Perceptual Bistability",
+     "authors": [
+      "David Reichert",
+      "Peggy Series",
+      "Amos Storkey"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Sequence learning with hidden units in spiking neural networks",
+     "authors": [
+      "Johanni Brea",
+      "Walter Senn",
+      "Jean-Pascal Pfister"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Information Rates and Optimal Decoding in Large Neural Populations",
+     "authors": [
+      "Kamiar Rahnama Rad",
+      "Liam Paninski"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "A blind sparse deconvolution method for neural spike identification",
+     "authors": [
+      "Chaitanya Ekanadham",
+      "Daniel Tranchina",
+      "Eero Simoncelli"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Accelerated Adaptive Markov Chain for Partition Function Computation",
+     "authors": [
+      "Stefano Ermon",
+      "Carla Gomes",
+      "Ashish Sabharwal",
+      "Bart Selman"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "The Kernel Beta Process",
+     "authors": [
+      "Lu Ren",
+      "Yingjian Wang",
+      "David B Dunson",
+      "Lawrence Carin"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Solving Decision Problems with Limited Information",
+     "authors": [
+      "Denis Maua",
+      "Cassio P de Campos"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Spotlight Session 4",
+   "chairs": [
+    "Shai Shalev-Shwartz {Shai Shalev-Shwartz Dblpjfxchfa}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Algorithms and hardness results for parallel large margin learning",
+     "authors": [
+      "Rocco A Servedio",
+      "Phil Long"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Non-Asymptotic Analysis of Stochastic Approximation Algorithms for Machine Learning",
+     "authors": [
+      "Francis Bach",
+      "Eric Moulines"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Online Submodular Set Cover, Ranking, and Repeated Active Learning",
+     "authors": [
+      "Andrew Guillory",
+      "Jeffrey A Bilmes"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Sparse Estimation with Structured Dictionaries",
+     "authors": [
+      "David P Wipf"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Universal low-rank matrix recovery from Pauli measurements",
+     "authors": [
+      "Yi-Kai Liu"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "See the Tree Through the Lines: The Shazoo Algorithm",
+     "authors": [
+      "Fabio Vitale",
+      "Nicolò Cesa-Bianchi",
+      "Claudio Gentile",
+      "Giovanni Zappella"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "On U-processes and clustering performance",
+     "authors": [
+      "Stéphan Clémençon"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Spotlight Session 5",
+   "chairs": [
+    "Raquel Urtasun {Raquel Urtasun Dblpuxraquelurtasun}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Minimax Localization of Structural Information in Large Noisy Matrices",
+     "authors": [
+      "Mladen Kolar",
+      "Sivaraman Balakrishnan",
+      "Alessandro Rinaldo",
+      "Aarti Singh"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "On Learning Discrete Graphical Models using Greedy Methods",
+     "authors": [
+      "Ali Jalali",
+      "Christopher C Johnson",
+      "Pradeep Ravikumar"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Learning to Learn with Compound HD Models",
+     "authors": [
+      "Russ Salakhutdinov",
+      "Josh Tenenbaum",
+      "Antonio Torralba"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Probabilistic Joint Image Segmentation and Labeling",
+     "authors": [
+      "Adrian Ion",
+      "Joao Carreira",
+      "Cristian Sminchisescu"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Object Detection with Grammar Models",
+     "authors": [
+      "Ross B Girshick",
+      "Pedro Felzenszwalb",
+      "David Mcallester"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Rapid Deformable Object Detection using Dual-Tree Branch-and-Bound",
+     "authors": [
+      "Iasonas Kokkinos"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Im2Text: Describing Images Using 1 Million Captioned Photographs",
+     "authors": [
+      "Vicente Ordonez",
+      "Girish Kulkarni",
+      "Tamara L Berg"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Spotlight Session 6",
+   "chairs": [
+    "Phil Long {Phil Long Dblpbfbxcjhh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Improved Algorithms for Linear Stochastic Bandits",
+     "authors": [
+      "Yasin Abbasi Yadkori",
+      "David Pal",
+      "Csaba Szepesvari"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "From Bandits to Experts: On the Value of Side-Observations",
+     "authors": [
+      "Shie Mannor",
+      "Ohad Shamir"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Lower Bounds for Passive and Active Learning",
+     "authors": [
+      "Maxim Raginsky",
+      "Sasha Rakhlin"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Active Classification based on Value of Classifier",
+     "authors": [
+      "Tianshi Gao",
+      "Daphne Koller"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Budgeted Optimization with Concurrent Stochastic-Duration Experiments",
+     "authors": [
+      "Javad Azimi",
+      "Alan Fern",
+      "Xiaoli Fern"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Projection onto A Nonnegative Max-Heap",
+     "authors": [
+      "Jun Liu",
+      "Liang Sun",
+      "Jieping Ye"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Phase transition in the family of p-resistances",
+     "authors": [
+      "Morteza Alamgir",
+      "Ulrike von Luxburg"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Spotlight Session 7",
+   "chairs": [
+    "Cedric Archambeau {Cédric Archambeau Dblpfjxbihi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Complexity of Inference in Latent Dirichlet Allocation",
+     "authors": [
+      "David Sontag",
+      "Daniel Roy"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Practical Variational Inference for Neural Networks",
+     "authors": [
+      "Alex Graves"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "A Multilinear Subspace Regression Method Using Orthogonal Tensors Decompositions",
+     "authors": [
+      "Qibin Zhao",
+      "Cesar F Caiafa",
+      "Danilo Mandic",
+      "Liqing Zhang",
+      "Tonio Ball",
+      "Andreas Schulze-bonhage",
+      "Andrzej S CICHOCKI"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Sparse Filtering",
+     "authors": [
+      "Jiquan Ngiam",
+      "Pang Wei Koh",
+      "Zhenghao Chen",
+      "Sonia A Bhaskar",
+      "Andrew Y Ng"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Directed Graph Embedding: an Algorithm based on Continuous Limits of Laplacian-type Operators",
+     "authors": [
+      "Dominique C Perrault-Joncas",
+      "Marina Meila"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Noise Thresholds for Spectral Clustering",
+     "authors": [
+      "Sivaraman Balakrishnan",
+      "Min Xu",
+      "Akshay Krishnamurthy",
+      "Aarti Singh"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: Flexible, Multivariate Point Process Models for Unlocking the Neural Code",
+     "authors": [
+      "Jonathan W Pillow {Jonathan W. Pillow Dblpagxdega}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Linear Programming Relaxations for Graphical Models",
+     "authors": [
+      "Amir Globerson {Amir Globerson Dblpaixebgc}",
+      "Tommi Jaakkola {Tommi Jaakkola Dblpeehxihac}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Modern Bayesian Nonparametrics",
+     "authors": [
+      "Peter Orbanz {Peter Orbanz Dblpgixebgc}",
+      "Yee Whye Teh {Yee Whye Teh Dblpiixceid}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Lagrangian Relaxation Algorithms for Inference in Natural Language Processing",
+     "authors": [
+      "Alexander Rush {Alexander M. Rush Dblpghxjabc}",
+      "Michael Collins {Michael Collins Dblpcjxbdeayb}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Graphical Models for the Internet",
+     "authors": [
+      "Amr Ahmed {Amr Ahmed Dblpejxcjfb}",
+      "Alexander Smola {Alexander J. Smola Dblpsxalexanderjsmola}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Information Theory in Learning and Control",
+     "authors": [
+      "Naftali Tishby {Naftali Tishby Dblpadxcbhg}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Demonstrations",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "demo",
+     "title": "Haptic Belt with Pedestrian Detection",
+     "authors": [
+      "Jean Feng {Jean Feng Dblpcccxjjac}",
+      "Marc Rasi {Marc Rasi Dblpcigxfahe}",
+      "Andrew Y Ng {Andrew Y. Ng Dblpnxandrewyng}",
+      "Quoc V. Le {Quoc V. Le Dblpcjxgbgg}",
+      "Morgan Quigley {Morgan Quigley Dblphixbbjh}",
+      "Justin K Chen",
+      "Tiffany Low {Tiffany Low Dblpigxjici}",
+      "Will Y Zou {Will Y. Zou Dblpjfxjjij}"
+     ]
+    },
+    {
+     "kind": "demo",
+     "title": "A smartphone 3D functional brain scanner",
+     "authors": [
+      "Carsten Stahlhut {Carsten Stahlhut Dblpggxhjhj}",
+      "Arkadiusz Stopczynski {Arkadiusz Stopczynski Dblpdbxjbha}",
+      "Jakob Eg Larsen {Jakob Eg Larsen Dblpbixhebh}",
+      "Michael K Petersen",
+      "Lars K Hansen {Lars K. Hansen Dblpfbxbfcd}"
+     ]
+    },
+    {
+     "kind": "demo",
+     "title": "Reproducing biologically realistic firing patterns on a highly-accelerated neuromorphic hardware system",
+     "authors": [
+      "Marc-Olivier Schwartz {Marc-Olivier Schwartz Dblpedxjhej}"
+     ]
+    },
+    {
+     "kind": "demo",
+     "title": "SENNA Natural Language Processing Demo",
+     "authors": [
+      "Ronan Collobert {Ronan Collobert Dblpadxeadc}"
+     ]
+    },
+    {
+     "kind": "demo",
+     "title": "Real-time social media analysis with TWIMPACT",
+     "authors": [
+      "Mikio L Braun {Mikio L. Braun Dblpejxfeha}",
+      "Matthias L Jugel {Matthias L. Jugel Dblpgcxgd}",
+      "Klaus-Robert Müller {Klaus-Robert Müller Dblpmxkrmuller}"
+     ]
+    },
+    {
+     "kind": "demo",
+     "title": "Detecting Quakes with Clouds and Phones: the Community Seismic Network",
+     "authors": [
+      "Matthew Faulkner {Matthew Faulkner Dblpaexhfieyb}"
+     ]
+    },
+    {
+     "kind": "demo",
+     "title": "Contour-Based Large Scale Image Retrieval Platform",
+     "authors": [
+      "Rong Zhou",
+      "Liqing Zhang {Liqing Zhang Dblpcaxegchyb}"
+     ]
+    },
+    {
+     "kind": "demo",
+     "title": "AISoy1, a Robot that Perceives, Feels and Makes Decisions",
+     "authors": [
+      "Diego R García Sánchez",
+      "David Rios Insua {David Ríos Insua Dblpdjxcabb}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpabxfgfh": "01/5657",
+  "Dblpadxcbhg": "03/2176",
+  "Dblpadxeadc": "03/4032",
+  "Dblpaexhfieyb": "04/7584-1",
+  "Dblpagxdega": "06/3460",
+  "Dblpaixebgc": "08/4162",
+  "Dblpbfbxcjhh": "151/2977",
+  "Dblpbixhebh": "18/7417",
+  "Dblpcaxegchyb": "20/4627-1",
+  "Dblpcccxjjac": "222/9902",
+  "Dblpcigxfahe": "286/5074",
+  "Dblpcjxbdeayb": "29/1340-1",
+  "Dblpcjxgbgg": "29/6166",
+  "Dblpcxbernardchazelle": "c/BernardChazelle",
+  "Dblpdbxjbha": "31/9170",
+  "Dblpdcxeead": "32/4403",
+  "Dblpdjxcabb": "39/2011",
+  "Dblpedxjhej": "43/9749",
+  "Dblpeehxihac": "447/8702",
+  "Dblpeixgaha": "48/6070",
+  "Dblpeixgdch": "48/6327",
+  "Dblpejxcjfb": "49/2951",
+  "Dblpejxfeha": "49/5470",
+  "Dblpfbxbfcd": "51/1523",
+  "Dblpffxdihh": "55/3877",
+  "Dblpfjxbihi": "59/1878",
+  "Dblpfjxeah": "59/407",
+  "Dblpgcxgd": "62/63",
+  "Dblpggxhjhj": "66/7979",
+  "Dblpghxjabc": "67/9012",
+  "Dblpgixebgc": "68/4162",
+  "Dblpgjxgibf": "69/6815",
+  "Dblphdxfjhayb": "73/5970-1",
+  "Dblphhxdhgd": "77/3763",
+  "Dblphixbbjh": "78/1197",
+  "Dblpibxihgd": "81/8763",
+  "Dblpigxjici": "86/9828",
+  "Dblpiixceid": "88/2483",
+  "Dblpjexdfje": "94/3594",
+  "Dblpjfxchfa": "95/2750",
+  "Dblpjfxjjij": "95/9989",
+  "Dblpjhxbbj": "97/119",
+  "Dblpmxkrmuller": "m/KRMuller",
+  "Dblpnxandrewyng": "n/AndrewYNg",
+  "Dblppxjoellepineau": "p/JoellePineau",
+  "Dblpsxalexanderjsmola": "s/AlexanderJSmola",
+  "Dblpuxraquelurtasun": "u/RaquelUrtasun"
+ }
+}

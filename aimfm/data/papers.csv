@@ -1,0 +1,78 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,Development and bilingual evaluation of Japanese medical large language model within reasonably low computational resources,Issey Sukeda,,,aimfm2024.txt
+1,2024,paper,Anatomical 3D Style Transfer Enabling Efficient Federated Learning with Extremely Low Communication Costs,Yuto Shibata; Yasunori Kudo; Yohei Sugawara,,,aimfm2024.txt
+1,2024,paper,VidLPRO: A Video-Language Pre-training Framework for Robotic and Laparoscopic Surgery,Mohammadmahdi Honarmand; Muhammad Abdullah Jamal; Omid Mohareri,,,aimfm2024.txt
+1,2024,paper,Biomedical SAM-2: Segment Anything in Biomedical Images and Videos,Zhiling Yan; Weixiang Sun; Rong Zhou; Zhengqing Yuan; Kai Zhang; Yiwei Li; Sekeun Kim; Sifan Song; Hui Ren; Tianming Liu; Quanzheng Li; Xiang Li; Lifang He; Lichao Sun,,,aimfm2024.txt
+1,2024,paper,Universal Speech Disorder Recognition: Towards a Foundation Model for Cross-Pathology Generalisation,Giulia Sanguedolce; Dragos-Cristian Gruia; Sophie Brook; Patrick Naylor; Fatemeh Geranmayeh,,,aimfm2024.txt
+1,2024,paper,DAug: Diffusion-based Channel Augmentation for Radiology Image Retrieval and Classification,Zhuoran Zhou; Haoquan Fang; Jenq-Neng Hwang,,,aimfm2024.txt
+1,2024,paper,Exploring Fairness in Long-Term Prediction of Type 2 Diabetes Microvascular Complications,Elizabeth Remfry; Rafael Henkin; Zainab Awan; Rohini Mathur; Michael Barnes; Aakanksha Naik,,,aimfm2024.txt
+1,2024,paper,MediConfusion: Can you trust your AI radiologist? Probing the reliability of multimodal medical foundation models,Mohammad Shahab Sepehri; Zalan Fabian; Maryam Soltanolkotabi; Mahdi Soltanolkotabi,,,aimfm2024.txt
+1,2024,paper,Going beyond H&E and Oncology: how do Histopathology Foundation Models perform for multi-stain IHC & Immunology?,Amaya Gallagher-Syed; ELENA PONTARINI; Myles Lewis; Greg Slabaugh; Michael Barnes,,,aimfm2024.txt
+1,2024,paper,M3H: Multimodal Multitask Machine Learning for Healthcare,Dimitris Bertsimas; Yu Ma,,,aimfm2024.txt
+1,2024,paper,Reliability in AI-Assisted Critical Care: Assessing Large Language Model Robustness and Instruction Following for Cardiac Arrest Identification,Ugurcan Vurgun; Sy Hwang; Danielle Mowery,,,aimfm2024.txt
+1,2024,paper,Armadillo: Robust Secure Aggregation for Federated Learning with Input Validation,Yiping Ma; Yue Guo; Harish Karthikeyan; Antigoni Polychroniadou,,,aimfm2024.txt
+1,2024,paper,DiversityMedQA: A Benchmark for Assessing Demographic Biases in Medical Diagnosis using Large Language Models,Rajat Rawat; Hudson McBride; Rajarshi Ghosh; Dhiyaan Nirmal; Jong Moon; Dhruv Alamari; Kevin Zhu; Sean O& x27 Brien,,,aimfm2024.txt
+1,2024,paper,Demographic Bias of Expert-Level Vision-Language Foundation Models in Medical Imaging,Yuzhe Yang; Yujia Liu; Xin Liu; Wei Wu; Shwetak Patel,,,aimfm2024.txt
+1,2024,paper,Hetero-UNet: Heterogeneous Transformer with Mamba for Medical Image Segmentation,Zhiling Yan; yixin liu; Xiang Li; Lichao Sun,,,aimfm2024.txt
+1,2024,paper,GPT Sonograpy: Hand Gesture Decoding from Forearm Ultrasound Images via VLM,Keshav Bimbraw; Ye Wang; Jing Liu; Toshiaki Koike-Akino,,,aimfm2024.txt
+1,2024,paper,Deep Generative Models Unveil Patterns in Medical Images Through Vision- “Language” Conditioning,Xiaodan Xing; Junzhi Ning; Yang Nan; Guang Yang,,,aimfm2024.txt
+1,2024,paper,Synthetic Multimodal Data Generation and Training Optimization For Computed Tomography Cardiac Imaging Applications,Masaki Ikuta; Quanqi Hu; Ashok Addala; Ravi Soni; Avinash Gopal,,,aimfm2024.txt
+1,2024,paper,PATIENT-Ψ: Using Large Language Models to Simulate Patients for Training Mental Health Professionals,Ruiyi Wang; Stephanie Milani; Jamie Chiu; Jiayin Zhi; Shaun Eack; Travis Labrum; Samuel Murphy; Nev Jones; Kate Hardy; Hong Shen; Fei Fang; Zhiyu Chen,,,aimfm2024.txt
+1,2024,paper,Learning biologically relevant features in a pathology foundation model using sparse autoencoders,Nhat Le; Neel Patel; Ciyue Shen; Blake Martin; Alfred Eng; Chintan Shah; Sean Grullon; Dinkar Juyal,,,aimfm2024.txt
+1,2024,paper,Controlling for Unobserved Confounding with Large Language Model Classification of Patient Smoking Status,Samuel Lee; Zach Wood-Doughty,,,aimfm2024.txt
+1,2024,paper,Necessity of Uncertainty Quantification for Audio-driven Healthcare Diagnosis,Shubham Kulkarni; Hideaki Watanabe; Fuminori Homma,,,aimfm2024.txt
+1,2024,paper,ProMISe: Promptable Medical Image Segmentation using SAM,Jinfeng Wang; Sifan Song; Xinkun Wang; yiyi wang; Yiyi Miao; Jionglong Su; S. Kevin Zhou,,,aimfm2024.txt
+1,2024,paper,Best of Both Worlds: Harmonizing LLM Capabilities in Decision-Making and Question-Answering for Treatment Regimes,Hongxuan Liu; Zhiyao Luo; Tingting Zhu,,,aimfm2024.txt
+1,2024,paper,Do Large Language Models have Shared Weaknesses in Medical Question Answering?,Andrew M. Bean; Karolina Korgul; Felix Krones; Robert McCraith; Adam Mahdi,,,aimfm2024.txt
+1,2024,paper,Med-FastSAM: Improving Transfer Efficiency of SAM to Domain-Generalised Medical Image Segmentation,Yuxiang Luo; Qing Xu; Jinglei Feng; Guangwu Qian; Wenting Duan,,,aimfm2024.txt
+1,2024,paper,Sentiment Reasoning for Healthcare,Khai-Nguyen Nguyen; Khai Le-Duc; Bach Phan Tat; Duy Le; Phuc H Ngo; Long Vo-Dang; Anh Nguyen; Truong Son Hy,,,aimfm2024.txt
+1,2024,paper,Surgical SAM 2: Real-time Segment Anything in Surgical Video by Efficient Frame Pruning,Haofeng Liu; Erli Zhang; Junde Wu; Mingxuan Hong; Yueming Jin,,,aimfm2024.txt
+1,2024,paper,Do Histopathological Foundation Models Eliminate Batch Effects? A Comparative Study,Jonah Kömen; Hannah Marienwald; Jonas Dippel; Julius Hense,,,aimfm2024.txt
+1,2024,paper,Integrating Image Interpretation and Textual Context for Improved Breast Imaging Classification,Ibrahim Gulluk; Olivier Gevaert,,,aimfm2024.txt
+1,2024,paper,A Self-Supervised Model for Multi-modal Stroke Risk Prediction,Camille Delgrange; Olga Demler; Samia Mora; bjoern menze; Ezequiel De la Rosa; Neda Davoudi,,,aimfm2024.txt
+1,2024,paper,Improving the Classification Effect of Clinical Images of Diseases for Multi-Source Privacy Protection,Bowen Tian; Zhengyang Xu; Zihao Yin; JingyingWang; Yutao Yue,,,aimfm2024.txt
+1,2024,paper,DMM: Distributed Matrix Mechanism for Differentially-Private Federated Learning using Packed Secret Sharing,Alexander Bienstock; Ujjwal Kumar; Antigoni Polychroniadou,,,aimfm2024.txt
+1,2024,paper,Contextual Evaluation of Large Language Models for Classifying Tropical and Infectious Diseases,Mercy Asiedu; Nenad Tomasev; Chintan Ghate; Tiya Tiyasirichokchai; Awa Dieng; Geoffrey Siwo; Steve Adudans; Oluwatosin Akande; Katherine Heller,,,aimfm2024.txt
+1,2024,paper,A Textbook Remedy for Domain Shifts: Knowledge Priors for Medical Image Analysis,Yue Yang; Mona Gandhi; Yufei Wang; Yifan Wu; Michael Yao; Chris Callison-Burch; James Gee; Mark Yatskar,,,aimfm2024.txt
+1,2024,paper,Research Journey of Generative Protein Modeling,Xinhui Chen; Yiwen Yuan; Joseph Liu; Chak Tou Leong; Zhen Xie; Xiaoye Zhu; Ying Chen; Songyue Chen; Chenyi Wang; Kun Li; Jie Zhang; Zuchao Li; Jiaqi Chen,,,aimfm2024.txt
+1,2024,paper,An Autonomous Dual-channel Entity Recognition Method for Chinese Acupuncture,Changshuai Zhang; Yuxin Zhang; Wenjun Tan,,,aimfm2024.txt
+1,2024,paper,MambaHealth: A Lightweight Foundation Model for Efficient Drug Recommendation,Yuda Wang; Xuxin He; Shengxin Zhu,,,aimfm2024.txt
+1,2024,paper,Application of Contrastive Learning on ECG Data: Evaluating Performance in Japanese and Classification with Around 100 Labels,Junichiro Takahashi; JingChuan Guan; Kaito Baba; satoshi kodera,,,aimfm2024.txt
+1,2024,paper,Towards Foundation Models for Critical Care Time Series,Manuel Burger; Fedor Sergeev; Malte Londschien; Daphné Chopard; Hugo Yèche; Eike Gerdes; Polina Leshetkina; Alexander Morgenroth; Zeynep Babür; Jasmina Bogojeska; Martin Faltys; Rita Kuznetsova; Gunnar Rätsch,,,aimfm2024.txt
+1,2024,paper,How Does Diverse Interpretability of Textual Prompts Impact Medical Vision-Language Zero-Shot Tasks?,Sicheng Wang; Che Liu; Rossella Arcucci,,,aimfm2024.txt
+1,2024,paper,Random Token Fusion for Multi-View Medical Diagnosis,Jingyu Guo; Christos Matsoukas; Fredrik Strand; Kevin Smith,,,aimfm2024.txt
+1,2024,paper,A self-supervised framework for learning whole slide representations,Xinhai Hou; Cheng Jiang; Akhil Kondepudi; Yiwei Lyu; Asadur Chowdury; Honglak Lee; Todd Hollon,,,aimfm2024.txt
+1,2024,paper,SAM-MPA: Applying SAM to Few-shot Medical Image Segmentation using Mask Propagation and Auto-prompting,Jie Xu; LiXiaokang; Chengyuyue; Chen Ma; yi guo; Yuanyuan Wang,,,aimfm2024.txt
+1,2024,paper,TTT-UNet: Enhancing U-Net with Test-Time Training Layers for Biomedical Image Segmentation,Rong Zhou; Zhengqing Yuan; Zhiling Yan; Weixiang Sun; Kai Zhang; Yiwei Li; Xiang Li; Quanzheng Li; Lifang He; Lichao Sun,,,aimfm2024.txt
+1,2024,paper,Promoting cross-modal representations to improve multimodal foundation models for physiological signals,Ching Fang; Christopher Sandino; Behrooz Mahasseni; Juri Minxha; Hadi Pouransari; Erdrin Azemi; Ali Moin; Ellen Zippi,,,aimfm2024.txt
+1,2024,paper,JRadiEvo: A Japanese Radiology Report Generation Model Enhanced by Evolutionary Optimization of Model Merging,Kaito Baba; Ryota Yagi; Junichiro Takahashi; Risa Kishikawa; satoshi kodera,,,aimfm2024.txt
+1,2024,paper,Surgical-LLaVA: Toward Surgical Scenario Understanding via Large Language and Vision Models,Juseong Jin; Chang Jeong,,,aimfm2024.txt
+1,2024,paper,Fairness Of AI Models in vector embedded Chest X-ray representations,Gebreyowhans H. Bahre; Hassan Hamidi; Francesco Calimeri; Andrew Sellergren; Leo Anthony Celi; Laleh Seyyed-Kalantari,,,aimfm2024.txt
+1,2024,paper,Precise Lens Status Classification via Projection Tuning for Efficient Adaptation to Data Shifts in Small Cataract Image Datasets,Ji Young Byun; Jordan Shuff; Kunal S. Parikh; Rama Chellappa,,,aimfm2024.txt
+1,2024,paper,PICASO: Secure Aggregation for Federated Learning with Minimal Synchronization,Harish Karthikeyan; Antigoni Polychroniadou,,,aimfm2024.txt
+1,2024,paper,Catching the Spikes: Heteroscedastic Uncertainty Quantification for Enhanced Malaria Prediction,Feng Chen; Qi Qi; Jiayu Qiu; Kemeng Zhang; Xiang Li,,,aimfm2024.txt
+1,2024,paper,Multimodal Lego: Model Merging and Fine-Tuning Across Topologies and Modalities,Konstantin Hemker; Nikola Simidjievski; Mateja Jamnik,,,aimfm2024.txt
+1,2024,paper,Neural machine translation of clinical procedure codes for medical diagnosis and uncertainty quantification,Pei-Hung Chung; Shuhan He; Norawit Kijpaisalratana; Abdel Ariss; Byung-Jun Yoon,,,aimfm2024.txt
+1,2024,paper,A Benchmark for Long-Form Medical Question Answering,Pedram Hosseini; Jessica Sin; Bing Ren; Bryceton Thomas; Elnaz Nouri; Ali Farahanchi; Saeed Hassanpour,,,aimfm2024.txt
+1,2024,paper,Gaze-Assisted Medical Image Segmentation,Leila Khaertdinova; Ilya Pershin; Tatyana Shmykova; Bulat Ibragimov,,,aimfm2024.txt
+1,2024,paper,Cell ontology guided transcriptome foundation model,XINYU YUAN; Zhihao Zhan; Zuobai Zhang; Manqi Zhou; Jianan Zhao; Boyu Han; Yue Li; Jian Tang,,,aimfm2024.txt
+1,2024,paper,Explaining Chest X-ray Pathology Models using Textual Concepts,Vijay Sadashivaiah; Pingkun Yan; James Hendler,,,aimfm2024.txt
+1,2024,paper,RespLLM: Unifying Audio and Text with Multimodal LLMs for Generalized Respiratory Health Prediction,Yuwei Zhang; Tong Xia; Aaqib Saeed; Cecilia Mascolo,,,aimfm2024.txt
+1,2024,paper,Towards a Personal Health Large Language Model,Justin Cosentino; Anastasiya Belyaeva; Xin Liu; Zhun Yang; Yun Liu; Shyam Tailor; Tim Althoff; John Hernandez; Yossi Matias; Greg Corrado; Shwetak Patel; Shravya Shetty; Jiening Zhan; Daniel McDuff; Cory McLean,,,aimfm2024.txt
+1,2024,paper,ASTRID - An Automated and Scalable TRIaD for the Evaluation of RAG-based Clinical Question Answering Systems,Mohita Chowdhury; Yajie He; Ernest Lim; Aisling Higham,,,aimfm2024.txt
+1,2024,session,Talks and panels,,,,aimfm2024.txt
+1,2024,talk,Introduction,Yixuan Yuan,Talks and panels,,aimfm2024.txt
+1,2024,talk,Talk,Pearse Keane,Talks and panels,,aimfm2024.txt
+1,2024,talk,Talk,Faisal Mahmood,Talks and panels,,aimfm2024.txt
+1,2024,talk,Talk,Sheng Wang,Talks and panels,,aimfm2024.txt
+1,2024,talk,Talk,Tianming Liu,Talks and panels,,aimfm2024.txt
+1,2024,talk,Talk,James Zou,Talks and panels,,aimfm2024.txt
+1,2024,talk,Talk,Animashree Anandkumar,Talks and panels,,aimfm2024.txt
+1,2024,talk,Talk,Karan Singhal,Talks and panels,,aimfm2024.txt
+1,2024,talk,Assessment of Medical Foundation Models for Survival Prediction with Whole Slide Images,Elena Menand,Talks and panels,,aimfm2024.txt
+1,2024,talk,Federated Self-Supervised Single-cell Clustering of scRNA-seq Data,Shentong Mo,Talks and panels,,aimfm2024.txt
+1,2024,talk,MSA-LM: Integrating DNA-level Inductive Biases into DNA Language Models,Vishrut Thoutam,Talks and panels,,aimfm2024.txt
+1,2024,talk,Masked Modeling for Single-cell Clustering of scRNA‐seq Data,Shentong Mo,Talks and panels,,aimfm2024.txt
+1,2024,panel,Panel Discussion,Pearse Keane; James Zou; Tianming Liu; Faisal Mahmood; Shekoofeh Azizi,Talks and panels,,aimfm2024.txt
+1,2024,session,Organizers,,,,aimfm2024.txt
+1,2024,talk,Organizing committee,Yixuan Yuan (organizer); Yao Qin (organizer); Xiang Li (organizer); Ying Wei (organizer); Bulat Ibragimov (organizer); Linda Petzold (organizer),Organizers,,aimfm2024.txt

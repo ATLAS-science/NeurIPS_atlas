@@ -1,0 +1,37 @@
+# DiffGeo4DL 2020, held with NeurIPS 2020
+# source: https://neurips.cc/virtual/2020/workshop/16116 (read 2026-12-22)
+Learning Hyperbolic Representations for Unsupervised 3D Segmentation | Joy Hsu {Joy Hsu Dblpcfixfabc}; Jeffrey Gu {Jeffrey Gu Dblpciaxajje}; Serena Yeung {Serena Yeung Dblpbehxfacd}
+Witness Autoencoder: Shaping the Latent Space with Witness Complexes | Anastasiia Varava {Anastasiia Varava Dblpbdbxajjf}; Danica Kragic {Danica Kragic Dblpicxbcbb}; Simon Schönenberger {Simon Schönenberger Dblpdbjxcbdb}; Jen Jen Chung {Jen Jen Chung Dblpbcdxghbe}; Roland Siegwart {Roland Siegwart Dblpffxeagd}; Vladislav Polianskii {Vladislav Polianskii Dblpcecxdieb}
+A Riemannian gradient flow perspective on learning deep linear neural networks | Ulrich Terstiege {Ulrich Terstiege Dblpbfdxcadg}; Holger Rauhut {Holger Rauhut Dblpfcxfgaa}; Bubacarr Bah {Bubacarr Bah Dblphixhjjh}; Michael Westdickenberg {Michael Westdickenberg Dblpbjxjgjj}
+Directional Graph Networks | Dominique Beaini {Dominique Beaini Dblpcabxifcg}; Saro Passaro {Saro Passaro Dblpchgxagcj}; Vincent Létourneau {Vincent Létourneau Dblpchgxbcch}; Will Hamilton; Gabriele Corso {Gabriele Corso Dblpcgcxgejj}; Pietro Liò {Pietro Liò Dblplxpietrolio}
+A New Neural Network Architecture Invariant to the Action of Symmetry Subgroups | Mete Ozay {Mete Ozay Dblpcgxffbf}; Piotr Kicki {Piotr Kicki Dblpcdexcfjf}; Piotr Skrzypczynski {Piotr Skrzypczynski Dblpcaxbbab}
+Quaternion Graph Neural Networks | Dai Quoc Nguyen {Dai Quoc Nguyen Dblpdfxjbcf}; Tu Dinh Nguyen {Tu Dinh Nguyen Dblpbcjxcgci}; Dinh Phung {Dinh Phung Dblphbxfifj}
+Universal Approximation Property of Neural Ordinary Differential Equations | Takeshi Teshima {Takeshi Teshima Dblpcchxcfha}; Koichi Tojo {Koichi Tojo Dblpcdaxefaj}; Masahiro Ikeda {Masahiro Ikeda Dblpedxffhc}; Isao Ishikawa {Isao Ishikawa Dblpccaxfdgb}; Kenta Oono {Kenta Oono Dblpbgixicad}
+Hermitian Symmetric Spaces for Graph Embeddings | Federico López {Federico López Dblpbhgxfdchyc}; Beatrice Pozzetti {Beatrice Pozzetti Dblpcjcxibge}; Steve Trettel {Steve Trettel Dblpcfixaffb}; Anna Wienhard {Anna Wienhard Dblpbigxjcdf}
+Isometric Gaussian Process Latent Variable Model | Martin Jørgensen {Martin Jørgensen Dblpcecxjceh}; Søren Hauberg {Søren Hauberg Dblpdjxhccg}
+Grassmann Iterative Linear Discriminant Analysis with Proxy Matrix Optimization | Navya Nagananda {Navya Nagananda Dblpcifxiaie}; Breton Minnehan; Andreas Savakis
+Tree Covers: An Alternative to Metric Embeddings | Roshni Sahoo {Roshni Sahoo Dblpcgexcgge}; Ines Chami {Ines Chami Dblpbiexcaca}; Christopher Ré {Christopher Ré Dblprxchristopherre}
+Deep Networks and the Multiple Manifold Problem | Samuel Buchanan {Samuel Buchanan Dblpccgxfhja}; Dar Gilboa {Dar Gilboa Dblpcadxeegj}; John Wright {John Wright Dblpbaxdaehyb}
+GENNI: Visualising the Geometry of Equivalences for Neural Network Identifiability | Arinbjörn Kolbeinsson {Arinbjörn Kolbeinsson Dblpcdgxgchd}; Nicholas Jennings {Nicholas Jennings Dblpdbjxehcc}; Marc Deisenroth {Marc Deisenroth Dblphgxfaed}; Daniel Lengyel {Daniel Lengyel Dblpcfjxcfab}; Janith Petangoda {Janith Petangoda Dblpdjixdiij}; Michalis Lazarou {Michalis Lazarou Dblpchixiebe}; Kate Highnam {Kate Highnam Dblpbihxaifh}; John IF Falk {John IF Falk Dblpdccxbjie}
+Graph of Thrones : Adversarial Perturbations dismantle Aristocracy in Graphs | Adarsh Jamadandi {Adarsh Jamadandi Dblpcfaxfffd}; Uma Mudenagudi {Uma Mudenagudi Dblphfxfeji}
+A Metric for Linear Symmetry-Based Disentanglement | Luis Armando Pérez Rey {Luis Armando Pérez Rey Dblpcdexihcd}; Loek Tonnaer {Loek Tonnaer Dblpcdaxdffg}; Vlado Menkovski {Vlado Menkovski Dblpagxhcg}; Mike Holenderski {Mike Holenderski Dblphjxggcb}; Jim Portegies {Jim Portegies Dblpbjjxcbhe}
+The Intrinsic Dimension of Images and Its Impact on Learning | Chen Zhu {Chen Zhu Dblpfjxbafccyb}; Micah Goldblum {Micah Goldblum Dblpcebxhcdb}; Ahmed Abdelkader {Ahmed Abdelkader Dblphcxhiga}; Tom Goldstein {Tom Goldstein Dblpcfxibie}; Phillip Pope {Phillip Pope Dblpcfexbjfc}
+Sparsifying networks by traversing Geodesics | Guruprasad Raghavan {Guruprasad Raghavan Dblpcecxiaif}; Matt Thomson {Matt Thomson Dblpbffxdfigyb}
+Convex Optimization for Blind Source Separation on a Statistical Manifold | Simon Luo {Simon Luo Dblpbjjxcgci}; lamiae azizi {lamiae azizi Dblpbffxdjee}; Mahito Sugiyama {Mahito Sugiyama Dblpafxiecb}
+Unsupervised Orientation Learning Using Autoencoders | Rembert Daems {Rembert Daems Dblpdccxjbgh}; Francis Wyffels {Francis Wyffels Dblpggxbdgh}
+Towards Geometric Understanding of Low-Rank Approximation | Mahito Sugiyama {Mahito Sugiyama Dblpafxiecb}; Kazu Ghalamkari {Kazu Ghalamkari Dblpcghxbdjg}
+Deep Riemannian Manifold Learning | Aaron Lou {Aaron Lou Dblpcdcxdifi}; Maximilian Nickel {Maximilian Nickel Dblpidxbagcc}; Brandon Amos {Brandon Amos Dblpbddxeiab}
+Leveraging Smooth Manifolds for Lexical Semantic Change Detection across Corpora | Anmol Goel {Anmol Goel Dblpcidxajic}; Ponnurangam Kumaraguru {Ponnurangam Kumaraguru Dblpjhxfbeh}
+Extendable and invertible manifold learning with geometry regularized autoencoders | Andres F Duque {Andres F Duque Dblpcedxfjda}; Sacha Morin {Sacha Morin Dblpchaxdgad}; Guy Wolf {Guy Wolf Dblpbcaxbdai}; Kevin Moon {Kevin Moon Dblpbdfxhbid}
+QuatRE: Relation-Aware Quaternions for Knowledge Graph Embeddings | Dai Quoc Nguyen {Dai Quoc Nguyen Dblpdfxjbcf}; Dinh Phung {Dinh Phung Dblphbxfifj}
+Affinity guided Geometric Semi-Supervised Metric Learning | Ujjal Dutta; Mehrtash Harandi {Mehrtash Harandi Dblpjcxfjcb}; C Chandra Shekhar
+@session Talks and panels |
+@invited Geometric deep learning for 3D human body synthesis | Michael Bronstein {Michael Bronstein Dblpahxcggi}
+@invited Gauge Theory in Geometric Deep Learning | Taco Cohen {Taco Cohen Dblpbecxcjad}
+@invited Reparametrization invariance in representation learning | Søren Hauberg {Søren Hauberg Dblpdjxhccg}
+@invited An introduction to the Calderon and Steklov inverse problems on Riemannian manifolds with boundary | Niky Kamran {Niky Kamran Dblpgixiaic}
+@invited Disentangling Orientation and Camera Parameters from Cryo-Electron Microscopy Images Using Differential Geometry and Variational Autoencoders | Nina Miolane {Nina Miolane Dblpbgbxiejd}
+@invited Learning a robust classifier in hyperbolic space | Melanie Weber {Melanie Weber Dblpbfdxffcd}
+@panel Panel Discussion | Joey Bose {Joey Bose Dblpbhexddhc}; Emile Mathieu {Emile Mathieu Dblpccdxgaie}; Charline Le Lan {Charline Le Lan Dblpcdexjaab}; Ines Chami {Ines Chami Dblpbiexcaca}
+@session Organizers |
+@talk Organizing committee | Joey Bose {Joey Bose Dblpbhexddhc} [organizer]; Emile Mathieu {Emile Mathieu Dblpccdxgaie} [organizer]; Charline Le Lan {Charline Le Lan Dblpcdexjaab} [organizer]; Ines Chami {Ines Chami Dblpbiexcaca} [organizer]; Frederic Sala {Frederic Sala Dblpbddxdgac} [organizer]; Christopher De Sa {Christopher De Sa Dblpbfexgddg} [organizer]; Maximilian Nickel {Maximilian Nickel Dblpidxbagcc} [organizer]; Christopher Ré {Christopher Ré Dblprxchristopherre} [organizer]; Will Hamilton [organizer]

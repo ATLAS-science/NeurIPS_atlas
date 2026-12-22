@@ -1,0 +1,41 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:andrew-chong-dblpjjxhggb, dblp: "99/7661"}
+  - {id: name:caleb-scoville-dblpdcbxbacj, dblp: "321/1029"}
+  - {id: name:carl-boettiger-dblpbfdxbijh, dblp: "153/1897"}
+  - {id: name:evi-micha-dblpcaexdabb, dblp: "204/3011"}
+  - {id: name:finale-doshi-velez-dblpgexhafg, dblp: "64/7056"}
+  - {id: name:frank-pasquale-dblpbcgxfbjj, dblp: "126/5199"}
+  - {id: name:ivana-dusparic-dblphhxhcd, dblp: "77/723"}
+  - {id: name:jake-goldenfein-dblpcbdxddhf, dblp: "213/3375"}
+  - {id: name:jessica-forde-dblpcdjxiejg, dblp: "239/8496"}
+  - {id: name:jonathan-stray-dblpbfdxhhdb, dblp: "153/7731"}
+  - {id: name:koen-holtman-dblpfjxecef, dblp: "59/4245"}
+  - {id: name:mark-nitzberg-dblpggxbggb, dblp: "66/1661"}
+  - {id: name:mason-kortz-dblpcaxhcig, dblp: "20/7286"}
+  - {id: name:melissa-chapman-dblpdcfxdhca, dblp: "325/3720"}
+  - {id: name:michael-dennis-dblpbijxajfdyb, dblp: "189/0953-1"}
+  - {id: name:michael-littman-dblplxmllittman, dblp: "l/MLLittman"}
+  - {id: name:mireille-hildebrandt-dblpcbxbbddf, dblp: "21/11335"}
+  - {id: name:natasha-jaques-dblpbefxhhdc, dblp: "145/7732"}
+  - {id: name:nicolas-eschenbaum-dblpeddxcdei, dblp: "433/2348"}
+  - {id: name:philipp-zahn-dblpbefxaefh, dblp: "145/0457"}
+  - {id: name:rachel-thomas-dblpddgxjjdh, dblp: "336/9937"}
+  - {id: name:salome-viljoen-dblpcfexbhib, dblp: "254/1781"}
+  - {id: name:sirui-song-dblpbeixgjhe, dblp: "148/6974"}
+  - {id: name:stuart-j-russell-dblprxsjrussell, dblp: "r/SJRussell"}
+  - {id: name:thomas-gilbert-dblpehxijad, dblp: "47/8903"}
+  - {id: name:xue-liu-dblplxxueliu, dblp: "l/XueLiu"}
+  - {id: name:yang-hu-dblpedxegif, dblp: "43/4685"}
+  - {id: name:yang-yu-dblpegxcbib, dblp: "46/2181"}
+  - {id: name:zhui-zhu-dblpdahxdbhf, dblp: "307/3175"}

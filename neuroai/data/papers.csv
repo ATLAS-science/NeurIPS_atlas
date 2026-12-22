@@ -1,0 +1,46 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,Asynchronous Hebbian/anti-Hebbian networks,Henrique Reis Aguiar; Matthias Hennig,,,neuroai2024.txt
+1,2024,paper,Common visual learning constraints in transformers and newborn brains: Evidence from line drawings,Lalit Pandey; Samantha Wood; Justin Wood,,,neuroai2024.txt
+1,2024,paper,Decoupling the Contributions of Spatio-Temporal Coding: From ANNs to SNNs,Yihao Li; Hanle Zheng; Jiaxin Guo; Lei Deng,,,neuroai2024.txt
+1,2024,paper,Partial observation can induce mechanistic mismatches in data-constrained RNNs,William Qian; Jacob Zavatone-Veth; Ben Ruben; Cengiz Pehlevan,,,neuroai2024.txt
+1,2024,paper,Natural Language-guided Neural Encoding Benchmark for Vision,Taha Razzaq; Hisan Naeem; Asim Iqbal,,,neuroai2024.txt
+1,2024,paper,Need is All You Need: Homeostatic Neural Networks Adapt to Concept Shift,Kingson Man; Antonio Damasio; Hartmut Neven,,,neuroai2024.txt
+1,2024,paper,Learning Bayes-Optimal Representation in Partially Observable Environments via Meta-Reinforcement Learning with Predictive Coding,Po-Chen Kuo; Han Hou; Will Dabney; Edgar Walker,,,neuroai2024.txt
+1,2024,paper,Brain in the Dark: Design Principles for Neuromimetic Inference under the Free Energy Principle,Mehran Hossein Zadeh Bazargani; Szymon Urbas; Karl Friston,,,neuroai2024.txt
+1,2024,paper,Dyadic Learning in Recurrent and Feedforward Models,Rasmus Høier; Kirill Kalinin; Maxence Ernoult; Christopher Zach,,,neuroai2024.txt
+1,2024,paper,Multiple temporal credit assignment rules achieve comparable neural data similarity,Yuhan Helena Liu; Guangyu Robert Yang; Christopher Cueva,,,neuroai2024.txt
+1,2024,paper,Population Transformer: Learning Population-level Representations of Intracranial Activity,Geeling Chau; Christopher Wang; Sabera Talukder; Vighnesh Subramaniam; Saraswati Soedarmadji; Yisong Yue; Boris Katz; Andrei Barbu,,,neuroai2024.txt
+1,2024,paper,Doing More with Less: Computational Role of Information Structure in Neural Networks based on Entropy Maximization,Alexandre Pitti; Claudio Weidmann; Krzysztof Lebioda,,,neuroai2024.txt
+1,2024,paper,Neuron-Astrocyte Associative Memory,Leo Kozachkov; Jean-Jacques Slotine; Dmitry Krotov,,,neuroai2024.txt
+1,2024,paper,The Brain's Bitter Lesson: Scaling Speech Decoding With Self-Supervised Learning,Dulhan Jayalath; Gilad Landau; Brendan Shillingford; Mark Woolrich; Oiwi Parker Jones,,,neuroai2024.txt
+1,2024,paper,Neural Embedding Ranks: Aligning 3D latent dynamics with movement for long-term decoding,Chenggang Chen; Zhiyu Yang; Xiaoqin Wang,,,neuroai2024.txt
+1,2024,paper,NetFormer: An interpretable model for recovering identity and structure in neural population dynamics,Wuwei Zhang; Ziyu Lu; Trung Le; Hao Wang; Uygar Sümbül; Eric Shea-Brown; Lu Mi,,,neuroai2024.txt
+1,2024,paper,Beyond Directed Acyclic Computation Graph with Cyclic Neural Network,Liangwei Yang; Hengrui Zhang; Weizhi Zhang; Zihe Song; Jing Ma; Jiawei Zhang; Philip S Yu,,,neuroai2024.txt
+1,2024,paper,Hierarchical Control of Reaching Movements Via Compositional Gain Modulation,Alessandro Salatiello; Martin Giese,,,neuroai2024.txt
+1,2024,paper,Why learn if you can infer? Robot arm control with Hierarchical Active Inference,Corrado Pezzato; Christopher L Buckley; Tim Verbelen,,,neuroai2024.txt
+1,2024,paper,Homeostasis-aware Direct Spike Encoding for Deep Spiking Neural Networks,Yechan Kang; Mingyeong Seo; Jeonghee Jo; Hyun Jae Jang; Jongkil Park; Jaewook Kim; Suyoun Lee; Jinkyu Kim; Seongsik Park,,,neuroai2024.txt
+1,2024,paper,Proliferation of cosine-tuning in both artificial spiking and cortical neural networks during learning,Tengjun Liu; Yansong Chua; Yiwei Zhang; Yuxiao Ning; Guihua Wan; Zijun Wan; Shaomin Zhang; Weidong Chen,,,neuroai2024.txt
+1,2024,paper,Improving out-of-distribution generalization by mimicking the human visual diet,Spandan Madan; You Li; Mengmi Zhang; Hanspeter Pfister; Gabriel Kreiman,,,neuroai2024.txt
+1,2024,paper,Uncovering Neural Encoding Variability with Infinite Gaussian Process Factor Analysis,Changmin Yu; Mate Lengyel,,,neuroai2024.txt
+1,2024,paper,RNN Replay: Leakage and Underdamped Dynamics,Josue Casco-Rodriguez; Richard Baraniuk,,,neuroai2024.txt
+1,2024,paper,Predictive Learning Induces Probabilistic Cognitive Maps,Yeowon Kim; Yul HR Kang,,,neuroai2024.txt
+1,2024,paper,How do Active Dendrite Networks Mitigate Catastrophic Forgetting?,Sankarshan Damle; Satya Lokam; Navin Goyal,,,neuroai2024.txt
+1,2024,paper,Parallel Decision-Making yields Disentangled World Models: Impact and Implications,Pantelis Vafidis; Aman Bhargava; Antonio Rangel,,,neuroai2024.txt
+1,2024,paper,Dynamics Based Neural Encoding with Inter-Intra Region Connectivity,Mai Gamal; Muhammed Abdel Hamid; Eman Nasef; Seif Eldawlatly; Mennatullah Siam,,,neuroai2024.txt
+1,2024,paper,Prospective Learning: Learning for a Dynamic Future,Ashwin De Silva; Rahul Ramesh; Rubing Yang; Siyu Yu; Joshua T Vogelstein; Pratik Chaudhari,,,neuroai2024.txt
+1,2024,paper,Not so griddy: Internal representations of RNNs path integrating more than one agent,William Redman; Francisco Acosta; Santiago Acosta-Mendoza; Nina Miolane,,,neuroai2024.txt
+1,2024,paper,Invariant Spatiotemporal Representation Learning for Cross-patient Seizure Classification,Yuntian Wu; Yuntian Yang; Jiabao Sean Xiao; Haochen Sui; Haoxuan Li,,,neuroai2024.txt
+1,2024,paper,Liquid Resistance Liquid Capacitance Networks,Mónika Farsang; Sophie Neubauer; Radu Grosu,,,neuroai2024.txt
+1,2024,paper,SynapsNet: Enhancing Neuronal Population Dynamics Modeling via Learning Functional Connectivity,Parsa Delavari; Ipek Oruc; Timothy Murphy,,,neuroai2024.txt
+1,2024,paper,What should a neuron aim for? Designing local objective functions based on information theory,Andreas Schneider; Valentin Neuhaus; David A. Ehrlich; Alexander Ecker; Abdullah Makkeh; Viola Priesemann; Michael Wibral,,,neuroai2024.txt
+1,2024,paper,Towards zero-shot adaptation of predictive models of neurons encoding posterior probability,Suhas Shrinivasan; Ralf Haefner; Fabian Sinz; Edgar Walker,,,neuroai2024.txt
+1,2024,paper,A Walsh Hadamard Derived Linear Vector Symbolic Architecture,Mohammad Mahmudul Alam; Alexander Oberle; Edward Raff; Stella Biderman; Tim Oates; James Holt,,,neuroai2024.txt
+1,2024,paper,Path Divergence Objective: Boundedly-Rational Decision Making in Partially Observable Environments,Tomáš Gavenčiak; David Hyland; Lancelot Da Costa; Michael Wooldridge; Jan Kulveit,,,neuroai2024.txt
+1,2024,paper,The Role of Cortical Varibility in Supporting Few-shot Generalization: Theory and Empirical Evidence,Praveen Venkatesh; Jiaqi Shang; Corbett Bennett; Sam Gale; Greggory Heller; Tamina Ramirez; Severine Durand; Eric Shea-Brown; Shawn Olsen; Stefan Mihalas,,,neuroai2024.txt
+1,2024,session,Talks and panels,,,,neuroai2024.txt
+1,2024,talk,NeuroAI at NIH/BRAIN Initiative,Joseph Monaco,Talks and panels,,neuroai2024.txt
+1,2024,talk,A call for intrinsic learning,Andy C Kitchen,Talks and panels,,neuroai2024.txt
+1,2024,talk,Predictive Coding Graphs are a Superset of Feedforward Neural Networks,Björn van Zwol,Talks and panels,,neuroai2024.txt
+1,2024,panel,Panel Discussion,Karl Friston; Yoshua Bengio,Talks and panels,,neuroai2024.txt
+1,2024,session,Organizers,,,,neuroai2024.txt
+1,2024,talk,Organizing committee,Forough Habibollahi (organizer); Moein Khajehnejad (organizer); Adeel Razi (organizer); Jason Eshraghian (organizer); Noor Sajid (organizer); Anthony M Zador (organizer); Yoshua Bengio (organizer),Organizers,,neuroai2024.txt

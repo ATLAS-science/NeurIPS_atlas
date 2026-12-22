@@ -1,0 +1,284 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,A versatile and efficient approach to summarize speech into utterance-level representations,Joao Monteiro; JAHANGIR ALAM; Tiago H Falk,,,enlsp2021.txt
+1,2021,paper,Towards Zero and Few-shot Knowledge-seeking Turn Detection in Task-orientated Dialogue Systems,Di Jin; Shuyang Gao; Seokhwan Kim; Yang Liu; Dilek Hakkani-Tur,,,enlsp2021.txt
+1,2021,paper,Consistent Accelerated Inference via Confident Adaptive Transformers,Tal Schuster; Adam Fisch; Tommi Jaakkola; Regina Barzilay,,,enlsp2021.txt
+1,2021,paper,CTR-BERT: Cost-effective knowledge distillation for billion-parameter teacher models,Aashiq Muhamed; Iman Keivanloo; Sujan Perera; James Mracek; Yi Xu; Qingjun Cui; Santosh Rajagopalan; Belinda Zeng; Trishul Chilimbi,,,enlsp2021.txt
+1,2021,paper,Communication-Efficient Federated Learning for Neural Machine Translation,Tanya Roosta; Peyman Passban; Ankit Chadha,,,enlsp2021.txt
+1,2021,paper,Dynamic-TinyBERT: Further Enhance the Inference Efficiency of TinyBERT by Dynamic Sequence Length,Shira Guskin; Ke Ding; Gyuwan Kim,,,enlsp2021.txt
+1,2021,paper,Cutting Down on Prompts and Parameters:Simple Few-Shot Learning with Language Models,Robert Logan; Ivana Balazevic; Eric Wallace; Fabio Petroni; Sameer Singh; Sebastian Riedel,,,enlsp2021.txt
+1,2021,paper,"Weight, Block or Unit? Exploring Sparsity Tradeoffs for Speech Enhancement on Tiny Neural Accelerators",Marko Stamenovic; Nils L. Westhausen; Li-Chia Yang; Carl Jensen; Alex Pawlicki,,,enlsp2021.txt
+1,2021,paper,Best Papers and Closing Remarks,Ali Ghodsi; Pascal Poupart,,,enlsp2021.txt
+1,2021,paper,Towards Textual Out-of-Domain Detection without any In-Domain Labels,Di Jin; Shuyang Gao; Seokhwan Kim; Yang Liu; Dilek Hakkani-Tur,,,enlsp2021.txt
+1,2021,paper,Efficient Variational Graph Autoencoders for Unsupervised Cross-domain Prerequisite Chains,Irene Li; Vanessa Yan; Dragomir R. Radev,,,enlsp2021.txt
+1,2021,paper,Unsupervised Domain Adaptation with Adapter,Rongsheng Zhang; Yinhe Zheng; Xiaoxi Mao; Minlie Huang,,,enlsp2021.txt
+1,2021,paper,Efficient Strategies of Few-Shot On-Device Voice Cloning,Tasnima Sadekova; Vladimir Gogoryan; Ivan Vovk; Mikhail Kudinov,,,enlsp2021.txt
+1,2021,paper,Adversarial Conversational Shaping for Intelligent Agents,Piotr Tarasiewicz; Sultan Kenjeyev; Ilana Sebag; Shehab Alshehabi,,,enlsp2021.txt
+1,2021,paper,Adaptive Fine-tuning for Vision and Language Pre-trained Models,Shentong Mo; Jingfei Xia; Ihor Markevych,,,enlsp2021.txt
+1,2021,paper,Towards Continual Entity Learning in LanguageModels for Conversational Agents,Ravi Teja Gadde; Ivan Bulyko,,,enlsp2021.txt
+1,2021,paper,Magic Pyramid: Accelerating Inference with Early Exiting and Token Pruning,Xuanli He; Iman Keivanloo; Yi Xu; Xiang He; Belinda Zeng; Santosh Rajagopalan; Trishul Chilimbi,,,enlsp2021.txt
+1,2021,paper,A Short Study on Compressing Decoder-Based Language Models,Tianda Li; Yassir El Mesbahi; Ivan Kobyzev; Ahmad Rashid; Atif Mahmud; Nithin Anchuri; Habib Hajimolahoseini; Yang Liu; Mehdi Rezagholizadeh,,,enlsp2021.txt
+1,2021,paper,Towards efficient end-to-end speech recognition with biologically-inspired neural networks,Thomas Bohnstingl; Ayush Garg; Stanisław Woźniak; George Saon; Evangelos Eleftheriou; Angeliki Pantazi,,,enlsp2021.txt
+1,2021,paper,Compressing Pre-trained Language Models using Progressive Low Rank Decomposition,Habib Hajimolahoseini; Mehdi Rezaghoizadeh; Vahid Partovi Nia; Marzieh Tahaei; Omar Mohamed Awad; Yang Liu,,,enlsp2021.txt
+1,2021,paper,User-in-the-Loop Named Entity Recognition via Counterfactual Learning,Tong Yu; Junda Wu; Ruiyi Zhang; Handong Zhao; Shuai Li,,,enlsp2021.txt
+1,2021,paper,Pruning Encoders with a Multitask Objective,Patrick Xia; Richard Shin,,,enlsp2021.txt
+1,2021,paper,Undivided Attention: Are Intermediate Layers Necessary for BERT?,Sharath Nittur Sridhar; Anthony Sarah,,,enlsp2021.txt
+1,2021,paper,Prune Once for All: Sparse Pre-Trained Language Models,Ofir Zafrir; Haihao Shen,,,enlsp2021.txt
+1,2021,paper,Kronecker Decomposition for GPT Compression,Ali Edalati; Marzieh Tahaei; Ahmad Rashid; Vahid Partovi Nia; James J. Clark; Mehdi Rezaghoizadeh,,,enlsp2021.txt
+1,2021,paper,Evaluating robustness of You Only Hear Once(YOHO) Algorithm on noisy audios in the VOICe Dataset,Soham Tiwari; Manjunath Mulimani,,,enlsp2021.txt
+1,2021,session,Talks and panels,,,,enlsp2021.txt
+1,2021,talk,Continual Learning in Large-Scale Pre-Training,Xu Sun,Talks and panels,,enlsp2021.txt
+1,2021,talk,Efficient Multi-lingual Neural Machine Translation,Boxing Chen,Talks and panels,,enlsp2021.txt
+1,2021,talk,Compression and Acceleration of Pre-trained Language Models,Lu Hou,Talks and panels,,enlsp2021.txt
+1,2021,talk,Summarization in Quantized Transformer Spaces,Mirella Lapata,Talks and panels,,enlsp2021.txt
+1,2021,talk,Data-Efficient Cross-Lingual Natural Language Processing,Barbara Plank,Talks and panels,,enlsp2021.txt
+1,2021,talk,From model compression to self-distillation: a review,Samira Ebrahimi Kahou,Talks and panels,,enlsp2021.txt
+1,2021,talk,How to Win LMs and Influence Predictions: Using Short Phrases to Control NLP Models,Sameer Singh,Talks and panels,,enlsp2021.txt
+1,2021,talk,Benchmarks for Multi-objective Hyperparameter Optimization,Kevin Duh,Talks and panels,,enlsp2021.txt
+1,2021,talk,NLP with Synthetic Text,Mohammad Norouzi,Talks and panels,,enlsp2021.txt
+1,2021,talk,Toward Efficient Training of Large Language Models with Balanced Conditional Compute,Luke Zettlemoyer,Talks and panels,,enlsp2021.txt
+1,2021,talk,Why We Want Contrastive Learning in Language Models,Danqi Chen,Talks and panels,,enlsp2021.txt
+1,2021,talk,Battling with Larger Models through Grounding and Searching,Yejin Choi,Talks and panels,,enlsp2021.txt
+1,2021,panel,Panel Discussion,Pascal Poupart; Ali Ghodsi; Luke Zettlemoyer; Sameer Singh; Kevin Duh; Yejin Choi; Lu Hou,Talks and panels,,enlsp2021.txt
+1,2021,session,Organizers,,,,enlsp2021.txt
+1,2021,talk,Organizing committee,Mehdi Rezaghoizadeh (organizer); Lili Mou (organizer); Yue Dong (organizer); Pascal Poupart (organizer); Ali Ghodsi (organizer); Qun Liu (organizer),Organizers,,enlsp2021.txt
+2,2022,paper,Collective Knowledge Graph Completion with Mutual Knowledge Distillation,Weihang Zhang; Ovidiu Serban; Jiahao Sun; Yike Guo,,,enlsp2022.txt
+2,2022,paper,Attribute Controlled Dialogue Prompting,Runcheng Liu; Ahmad Rashid; Ivan Kobyzev; Mehdi Rezaghoizadeh; Pascal Poupart,,,enlsp2022.txt
+2,2022,paper,Fast DistilBERT on CPUs,Haihao Shen; Ofir Zafrir; Bo Dong; Hengyu Meng; Xinyu Ye; Zhe Wang; Yi Ding; Hanwen Chang; Guy Boudoukh; Moshe Wasserblat,,,enlsp2022.txt
+2,2022,paper,SmoothQuant: Accurate and Efficient Post-Training Quantization for Large Language Models,Guangxuan Xiao; Ji Lin; Mickaël Seznec; Hao Wu; Julien Demouth; Song Han,,,enlsp2022.txt
+2,2022,paper,Colossal-AI: A Unified Deep Learning System For Large-Scale Parallel Training,Shenggui Li; Hongxin Liu; Zhengda Bian; Jiarui Fang; Haichen Huang; Yuliang Liu; Boxiang Wang; Yang You,,,enlsp2022.txt
+2,2022,paper,Efficient Few-Shot Learning Without Prompts,Oren Pereg; Daniel Korat; Moshe Wasserblat; Lewis Tunstall; Unso Eun Seo Jo; Luke Bates; Nils Reimers,,,enlsp2022.txt
+2,2022,paper,PCFG-based Natural Language Interface Improves Generalization for Controlled Text Generation,Jingyu Zhang; Jim Glass; Tianxing He,,,enlsp2022.txt
+2,2022,paper,PromptDA: Label-guided Data Augmentation for Prompt-based Few Shot Learners,Canyu Chen; Kai Shu,,,enlsp2022.txt
+2,2022,paper,"Improving the Robustness of DistilHuBERT to Unseen Noisy Conditions via Data Augmentation, Curriculum Learning, and Multi-Task Enhancement",Heitor Guimarães; Arthur Pimentel; Anderson R. Avila; Mehdi Rezaghoizadeh; Tiago H Falk,,,enlsp2022.txt
+2,2022,paper,Gradient Knowledge Distillation for Pre-trained Language Models,Lean Wang; Lei Li; Xu Sun,,,enlsp2022.txt
+2,2022,paper,Neuro-Symbolic Language Modeling with Automaton-augmented Retrieval,Uri Alon; Frank F. Xu; Junxian He; Sudipta Sengupta; Dan Roth; Graham Neubig,,,enlsp2022.txt
+2,2022,paper,Parameter-Efficient Low-Resource Dialogue State Tracking by Prompt Tuning,Mingyu Derek Ma; Jiun-Yu Kao; Shuyang Gao; arpit gupta; Di Jin; Tagyoung Chung; Nanyun Peng,,,enlsp2022.txt
+2,2022,paper,BERT on a Data Diet: Finding Important Examples by Gradient-Based Pruning,Mohsen Fayyaz; Ehsan Aghazadeh; Seyed MohammadAli Modarressi; Mohammad Taher Pilehvar; Yadollah Yaghoobzadeh; Samira Ebrahimi Kahou,,,enlsp2022.txt
+2,2022,paper,Pre-Training a Graph Recurrent Network for Language Representation,Yile Wang; Linyi Yang; Zhiyang Teng; Ming Zhou; Yue Zhang,,,enlsp2022.txt
+2,2022,paper,An Efficient Memory-Augmented Transformer for Knowledge-Intensive NLP Tasks,Yuxiang Wu; Yu Zhao; Baotian Hu; Pasquale Minervini; Pontus Lars Erik Saito Stenetorp; Sebastian Riedel,,,enlsp2022.txt
+2,2022,paper,QuaLA-MiniLM: a Quantized Length Adaptive MiniLM,Shira Guskin; Moshe Wasserblat; Haihao Shen; Chang Wang,,,enlsp2022.txt
+2,2022,paper,Towards Data Efficient And Robust Speech Representation Model Distillation,Pheobe Sun; Ruibo Shi; Ahmad Emami; Sean Moran,,,enlsp2022.txt
+2,2022,paper,On Spectral and Temporal Feature Encoding Behaviour in Stacked Architectures,Vaibhav Singh; Vinayak Abrol; Karan Nathwani,,,enlsp2022.txt
+2,2022,paper,Few-Shot Aspect Extraction using Prompt Training,Oren Pereg; Daniel Korat; Moshe Wasserblat; Kfir Bar,,,enlsp2022.txt
+2,2022,paper,Can we get smarter than majority vote? Efficient use of individual rater’s labels for content moderation,Changho Shin; Alice Schoenauer-Sebag,,,enlsp2022.txt
+2,2022,paper,BudgetLongformer: Can we Cheaply Pretrain a SOTA Legal Language Model From Scratch?,Joel Niklaus; Daniele Giofrè,,,enlsp2022.txt
+2,2022,paper,Parameter-Efficient Finetuning of Transformers for Source Code,Shamil Ayupov; Nadezhda Chirkova,,,enlsp2022.txt
+2,2022,paper,Graph Masking Pre-training for Graph-to-Text Generation,Jiuzhou Han; Ehsan Shareghi,,,enlsp2022.txt
+2,2022,paper,The Ineffectiveness of TKGE Models in Encoding Real-World Knowledge Graphs,Chuan Ming Ong; Jiahao Sun; Ovidiu Serban; Yike Guo,,,enlsp2022.txt
+2,2022,paper,PEST: Combining Parameter-Efficient Fine-Tuning with Self-Training and Co-Training,Hunter Lang; Monica Agrawal; Yoon Kim; David Sontag,,,enlsp2022.txt
+2,2022,paper,ContextNER: Contextual Phrase Generation at Scale,Himanshu Gupta; Shreyas Verma; Tarun Kumar; Swaroop Mishra; Tamanna Agrawal; Amogh Badugu; Himanshu Bhatt,,,enlsp2022.txt
+2,2022,paper,Efficient Speech Translation with Pre-trained models,Zhaolin Li; Jan Niehues,,,enlsp2022.txt
+2,2022,paper,Dynamic Query Representation for Extractive Question Answering,Urchade Zaratiana; Niama El Khbir; Dennis Núñez-Fernández; Pierre Holat; Nadi Tomeh; Thierry Charnois,,,enlsp2022.txt
+2,2022,paper,Strategies for Applying Low Rank Decomposition to Transformer-Based Models,Habib Hajimolahoseini; Walid Ahmed; Mehdi Rezaghoizadeh; Vahid Partovi Nia; Yang Liu,,,enlsp2022.txt
+2,2022,paper,DyLoRA: Parameter Efficient Tuning of Pre-trained Models using Dynamic Search-Free Low Rank Adaptation,Mojtaba Valipour; Mehdi Rezaghoizadeh; Ivan Kobyzev; Ali Ghodsi,,,enlsp2022.txt
+2,2022,paper,Pyramid Dynamic Inference: Encouraging Faster Inference via Early Exit Boosting,Ershad Banijamali; Pegah Kharazmi; Samridhi Choudhary; Sepehr Eghbali; Clement Chung,,,enlsp2022.txt
+2,2022,paper,An efficient RNN Language Model using activity sparsity and sparse back-propagation through time,Mark Schoene; Khaleelulla Khan Nazeer; David Kappel; Christian Mayr; Anand Subramoney,,,enlsp2022.txt
+2,2022,paper,An Exploration of Methods for Zero-shot Transfer in Small Language Models,Alon Albalak; Akshat Shrivastava; Chinnadhurai Sankar; Adithya Sagar; Mike Ross,,,enlsp2022.txt
+2,2022,paper,On the impact of the quality of pseudo-labels on the self-supervised speaker verification task,Abderrahim Fathan; JAHANGIR ALAM; Woo Hyun Kang,,,enlsp2022.txt
+2,2022,paper,INT8 Transformers for Inference Acceleration,Andy Rock; Omar Khalil; Ofer Shai; Paul Grouchy,,,enlsp2022.txt
+2,2022,paper,Parameter and Data Efficient Continual Pre-training for Robustness to Dialectal Variance in Arabic,Soumajyoti Sarkar; Saab Mansour; Sailik Sengupta; Sheng Zha; Kaixiang Lin,,,enlsp2022.txt
+2,2022,paper,Depth-Wise Attention (DWAtt): A Layer Fusion Method for Data-Efficient Classification,Muhammad ElNokrashy; Badr AlKhamissi; Mona Diab,,,enlsp2022.txt
+2,2022,paper,SymbolicGPT: A Generative Transformer Model for Symbolic Regression,Mojtaba Valipour; Bowen You; Maysum H Panju; Ali Ghodsi,,,enlsp2022.txt
+2,2022,paper,Using Informative Data Subsets for Efficient Training of Large Language Models: An Initial Study,H S V N S Kowndinya Renduchintala; Krishnateja Killamsetty; Sumit Bhatia; Milan Aggarwal; Ganesh Ramakrishnan; Rishabh Iyer,,,enlsp2022.txt
+2,2022,paper,Using Selective Masking as a Bridge between Pre-training and Fine-tuning,Tanish Lad; Himanshu Maheshwari; Shreyas Kottukkal; Radhika Mamidi,,,enlsp2022.txt
+2,2022,paper,Improved Knowledge Distillation by Utilizing Backward Pass Knowledge in Neural Networks,Aref Jafari; Mehdi Rezaghoizadeh; Ali Ghodsi,,,enlsp2022.txt
+2,2022,paper,Topic Segmentation in the Wild: Towards Segmentation of Semi-structured & Unstructured Chats,Reshmi Ghosh; Sharanya Kamath; Soundararajan Srinivasan; Dhuri Shrivastava; Samyadeep Basu; Harjeet Kajal,,,enlsp2022.txt
+2,2022,paper,A Theory of Unsupervised Translation for Understanding Animal Communication,Shafi Goldwasser; David Gruber; Adam Tauman Kalai; Orr Paradise,,,enlsp2022.txt
+2,2022,session,Talks and panels,,,,enlsp2022.txt
+2,2022,talk,Fine-grained Interactive Vision Language Pre-training,Lu Hou,Talks and panels,,enlsp2022.txt
+2,2022,talk,Efficiency Tradeoffs in the Design of Neural Search Systems,Jimmy Lin,Talks and panels,,enlsp2022.txt
+2,2022,talk,Last Advances in End-to-End Speech Recognition,Tara Sainath,Talks and panels,,enlsp2022.txt
+2,2022,talk,Building Language Models Based on Retrieval,Danqi Chen,Talks and panels,,enlsp2022.txt
+2,2022,talk,Efficient Identify Event Causality with Knowledge and Analogy,Bang Liu,Talks and panels,,enlsp2022.txt
+2,2022,talk,Do we still need inductive biases after Transformer language models?,Siva Reddy,Talks and panels,,enlsp2022.txt
+2,2022,talk,8-bit Methods for Efficient Deep Learning,Tim Dettmers,Talks and panels,,enlsp2022.txt
+2,2022,talk,Efficient Controllable Generative Models for Music and Performance Synthesis,Cheng-Zhi Anna Huang,Talks and panels,,enlsp2022.txt
+2,2022,panel,Interactive Industrial Panel,Jiahao Sun; Ahmed Ibrahim; Marjan Ghazvininejad; Yu Cheng; Boxing Chen; Mohammad Norouzi; Rahul Gupta,Talks and panels,,enlsp2022.txt
+2,2022,session,Organizers,,,,enlsp2022.txt
+2,2022,talk,Organizing committee,Mehdi Rezagholizadeh (organizer); Peyman Passban (organizer); Yue Dong (organizer); Lili Mou (organizer); Pascal Poupart (organizer); Ali Ghodsi (organizer); Qun Liu (organizer),Organizers,,enlsp2022.txt
+3,2023,paper,Simple and efficient self-training approaches for speech recognition,Tatiana Likhomanenko; Samy Bengio,,,enlsp2023.txt
+3,2023,paper,Oral 1] Query-Dependent Prompt Evaluation and Optimization with Offline Inverse RL,Hao Sun; Alihan Hüyük; Mihaela van der Schaar,,,enlsp2023.txt
+3,2023,paper,Oral 2] MatFormer: Nested Transformer for Elastic Inference,Fnu Devvrit; Sneha Kudugunta; Aditya Kusupati; Tim Dettmers; Kaifeng Chen; Inderjit Dhillon; Yulia Tsvetkov; Hannaneh Hajishirzi; Sham Kakade; Ali Farhadi; Prateek Jain,,,enlsp2023.txt
+3,2023,paper,Oral 3] Decoding Data Quality via Synthetic Corruptions: Embedding-guided Pruning of Code Data,Yu Yang; Aaditya Singh; Mostafa Elhoushi; Anas Mahmoud; Kushal Tirumala; Fabian Gloeckle; Baptiste Roziere; Carole-Jean Wu; Ari Morcos; Newsha Ardalani,,,enlsp2023.txt
+3,2023,paper,Oral 4] FlashFFTConv: Efficient Convolutions for Long Sequences with Tensor Cores,Dan Fu; Hermann Kumbong; Eric Nguyen; Christopher Ré,,,enlsp2023.txt
+3,2023,paper,Oral 5] Ensemble of low-rank adapters for large language model fine-tuning,Xi Wang; Laurence Aitchison; Maja Rudolph,,,enlsp2023.txt
+3,2023,paper,Branch-Train-Merge: Embarrassingly Parallel Training of Expert Language Models,Margaret Li; Suchin Gururangan; Tim Dettmers; Mike Lewis; Tim Althoff; Noah A. Smith; Luke Zettlemoyer,,,enlsp2023.txt
+3,2023,paper,Oral 6] LoDA: Low-Dimensional Adaptation of Large Language Models,Jing Liu; Toshiaki Koike-Akino; Perry Wang; Matthew Brand; Ye Wang; Kieran Parsons,,,enlsp2023.txt
+3,2023,paper,Oral 7] MultiPrompter: Cooperative Prompt Optimization with Multi-Agent Reinforcement Learning,Dong-Ki Kim; Sungryull Sohn; Lajanugen Logeswaran; Dongsub Shim; Honglak Lee,,,enlsp2023.txt
+3,2023,paper,Oral 8] LoftQ: LoRA-Fine-Tuning-Aware Quantization for Large Language Models,Yixiao Li; Yifan Yu; Chen Liang; Nikos Karampatziakis; Pengcheng He; Weizhu Chen; Tuo Zhao,,,enlsp2023.txt
+3,2023,paper,Oral 9] Improving Linear Attention via Softmax Mimicry,Michael Zhang; Kush Bhatia; Hermann Kumbong; Christopher Ré,,,enlsp2023.txt
+3,2023,paper,Oral 10] PaSS: Parallel Speculative Sampling,Giovanni Monea; Armand Joulin; Edouard Grave,,,enlsp2023.txt
+3,2023,paper,What is Lost in Knowledge Distillation?,Manas Ranjan Mohanty; Tanya Roosta; Peyman Passban,,,enlsp2023.txt
+3,2023,paper,DePT: Decomposed Prompt Tuning for Parameter-Efficient Fine-tuning,Zhengxiang Shi; Aldo Lipani,,,enlsp2023.txt
+3,2023,paper,LLM-MQ: Mixed-precision Quantization for Efficient LLM Deployment,Shiyao Li; Xuefei Ning; Ke Hong; Tengxuan Liu; Luning Wang; Xiuhong Li; Kai Zhong; Guohao Dai; Huazhong Yang; Yu Wang,,,enlsp2023.txt
+3,2023,paper,Transfer Learning for Structured Pruning under Limited Task Data,Lucio M Dery; Awni Hannun; David Grangier,,,enlsp2023.txt
+3,2023,paper,Embedding User-Generated Content using Structural Supervision and Generative Models,Vinay Shukla; Yang Yang; Siddarth Malreddy; Jinoo Baek; Dale Johnson; Wenfei Zou; Karthik Lakshmanan; Mark Williams; Minh Pham,,,enlsp2023.txt
+3,2023,paper,Parameter Efficient Finetuning for Reducing Activation Density in Transformers,Bharat Runwal; Tejaswini Pedapati; Pin-Yu Chen,,,enlsp2023.txt
+3,2023,paper,"GQKVA: Efficient Pre-training of Transformers by Grouping Queries, Keys, and Values",Farnoosh Javadi; Walid Ahmed; Habib Hajimolahoseini; Foozhan Ataiefard; Mohammad Hassanpour; Saina Asani; Austin Wen; Omar Mohamed Awad; Kangling Liu; Yang Liu,,,enlsp2023.txt
+3,2023,paper,Structure Discovery in Prompted Weak Supervision,Jinyan Su; Peilin Yu; Jieyu Zhang; Stephen Bach,,,enlsp2023.txt
+3,2023,paper,SPEED: Speculative Pipelined Execution for Efficient Decoding,Coleman Hooper; Sehoon Kim; Hiva Mohammadzadeh; Hasan Genc; Kurt Keutzer; Amir Gholami; Sophia Shao,,,enlsp2023.txt
+3,2023,paper,Efficiently Adapting Pretrained Language Models to New Languages,Zoltan Csaki; Pian Pawakapan; Urmish Thakker; Qiantong Xu,,,enlsp2023.txt
+3,2023,paper,Efficient LLM Inference on CPUs,Haihao Shen; Hanwen Chang; Bo Dong; Hengyu Meng; Yu Luo,,,enlsp2023.txt
+3,2023,paper,"Efficient Long-Range Transformers: You Need to Attend More, but Not Necessarily at Every Layer",Qingru Zhang; Dhananjay Ram; Cole Hawkins; Sheng Zha; Tuo Zhao,,,enlsp2023.txt
+3,2023,paper,IceFormer: Accelerated Inference with Long-Sequence Transformers on CPUs,Yuzhen Mao; Martin Ester; Ke Li,,,enlsp2023.txt
+3,2023,paper,On the Zero-Shot Generalization of Machine-Generated Text Detectors,Xiao Pu; Jingyu Zhang; Xiaochuang Han; Yulia Tsvetkov; Tianxing He,,,enlsp2023.txt
+3,2023,paper,Intra-Class Similarity-Guided Feature Distillation,Khouloud Saadi; Jelena Mitrović; Michael Granitzer,,,enlsp2023.txt
+3,2023,paper,"Less is More! A slim architecture, optimal for language tasks",Luca Herranz-Celotti; Ermal Rrapaj,,,enlsp2023.txt
+3,2023,paper,Comprehensive Bench-marking of Entropy and Margin Based Scoring Metrics for Data Selection,Anusha Sabbineni; Nikhil Anand; Maria Minakova,,,enlsp2023.txt
+3,2023,paper,Lightweight Retrieval Tuning for Black-Box Language Models,Xiao-Wen Yang; Hong-Jie You; Pengxiao Song; Hao-Ran Hao; Jie-Jing Shao; Yu-Feng Li,,,enlsp2023.txt
+3,2023,paper,Skeleton-of-Thought: Large Language Models Can Do Parallel Decoding,Xuefei Ning; Zinan Lin; Zixuan Zhou; Zifu Wang; Huazhong Yang; Yu Wang,,,enlsp2023.txt
+3,2023,paper,Investigating the Impact of Compression on Parametric Knowledge in Language Models,Satya Sai Srinath Namburi; Makesh Narsimhan Sreedhar; Srinath Srinivasan; Frederic Sala,,,enlsp2023.txt
+3,2023,paper,Get more for less: Principled Data Selection for Warming Up Fine-Tuning in LLMs,Feiyang Kang; Hoang Anh Just; Himanshu Jahagirdar; Yifan Sun; Yuanzhi Zhang; Rongxing Du; Anit Kumar Sahu; Ruoxi Jia,,,enlsp2023.txt
+3,2023,paper,Exploiting Transformer Activation Sparsity with Dynamic Inference,Mikołaj Piórczyński; Filip Szatkowski; Klaudia Bałazy; Bartosz Wójcik,,,enlsp2023.txt
+3,2023,paper,Retrieval Augmented Generation for Dialog Modeling,Lilly Kumari; Usama Bin Shafqat; Nikhil Sarda,,,enlsp2023.txt
+3,2023,paper,TCNCA: Temporal Convolution Network with Chunked Attention for Scalable Sequence Processing,Aleksandar Terzic; Michael Hersche; Geethan Karunaratne; Luca Benini; Abu Sebastian; Abbas Rahimi,,,enlsp2023.txt
+3,2023,paper,Sorted LLaMA: Unlocking the Potential of Intermediate Layers of Large Language Models for Dynamic Inference Using Sorted Fine-Tuning (SoFT),Parsa Kavehzadeh; Mojtaba Valipour; Marzieh Tahaei; Ali Ghodsi; Boxing Chen; Mehdi Rezaghoizadeh,,,enlsp2023.txt
+3,2023,paper,Sheared LLaMA: Accelerating Language Model Pre-training via Structured Pruning,Mengzhou Xia; Tianyu Gao; Zhiyuan Zeng; Danqi Chen,,,enlsp2023.txt
+3,2023,paper,Automatic Construction of a Korean Toxic Query Dataset for Ethical Tuning of Large Language Models,SungJoo Byun; Dongjun Jang; Hyemi Jo; HYOPIL SHIN,,,enlsp2023.txt
+3,2023,paper,BTLM-3B-8K: 7B Parameter Performance in a 3B Parameter Model,Nolan Dey; Daria Soboleva; Faisal Al-Khateeb; Bowen Yang; Ribhu Pathria; Hemant Khachane; Shaheer Muhammad; Zhiming (Charles) Chen; Robert Myers; Jacob Robert Steeves; Natalia Vassilieva; Marvin Tom; Joel Hestness,,,enlsp2023.txt
+3,2023,paper,Sparse Fine-Tuning for Inference Acceleration of Large Language Models,Eldar Kurtic; Denis Kuznedelev; Elias Frantar; Michael Goin; Dan Alistarh,,,enlsp2023.txt
+3,2023,paper,Model Tells You What to Discard: Adaptive KV Cache Compression for LLMs,Suyu Ge; Yunan Zhang; Liyuan Liu; Minjia Zhang; Jiawei Han; Jianfeng Gao,,,enlsp2023.txt
+3,2023,paper,MUX-PLMs: Data Multiplexing for High-throughput Language Models,Vishvak Murahari; Ameet Deshpande; Carlos Jimenez; Izhak Shafran; Mingqiu Wang; Yuan Cao; Karthik Narasimhan,,,enlsp2023.txt
+3,2023,paper,Towards End-to-end 4-Bit Inference on Generative Large Language Models,Saleh Ashkboos; Ilia Markov; Elias Frantar; Tingxuan Zhong; Xincheng Wang; Jie Ren; Torsten Hoefler; Dan Alistarh,,,enlsp2023.txt
+3,2023,paper,"SortedNet, a Place for Every Network and Every Network in its Place",Mojtaba Valipour; Mehdi Rezaghoizadeh; Hossein Rajabzadeh; Marzieh Tahaei; Boxing Chen; Ali Ghodsi,,,enlsp2023.txt
+3,2023,paper,FineQuant: Unlocking Efficiency with Fine-Grained Weight-Only Quantization for LLMs,Young Jin Kim; Rawn Henry; Raffy Fahim; Hany Awadalla,,,enlsp2023.txt
+3,2023,paper,KronA: Parameter Efficient Tuning with Kronecker Adapter,Ali Edalati; Marzieh Tahaei; Ivan Kobyzev; Vahid Partovi Nia; James J. Clark; Mehdi Rezaghoizadeh,,,enlsp2023.txt
+3,2023,paper,ReLU Strikes Back: Exploiting Activation Sparsity in Large Language Models,Seyed Iman Mirzadeh; Keivan Alizadeh-Vahid; Sachin Mehta; Carlo C Del Mundo; Oncel Tuzel; Golnoosh Samei; Mohammad Rastegari; Mehrdad Farajtabar,,,enlsp2023.txt
+3,2023,paper,SwiftLearn: A Data-Efficient Training Method of Deep Learning Models using Importance Sampling,Habib Hajimolahoseini; Omar Mohamed Awad; Walid Ahmed; Austin Wen; Saina Asani; Mohammad Hassanpour; Farnoosh Javadi; Mehdi Ahmadi; Foozhan Ataiefard; Kangling Liu; Yang Liu,,,enlsp2023.txt
+3,2023,paper,Efficient Stagewise Pretraining via Progressive Subnetworks,Abhishek Panigrahi; Nikunj Saunshi; Kaifeng Lyu; Sobhan Miryoosefi; Sashank Reddi; Satyen Kale; Sanjiv Kumar,,,enlsp2023.txt
+3,2023,paper,"Herd: Using multiple, smaller LLMs to match the performances of proprietary, large LLMs via an intelligent composer",Surya Narayanan Hari; Matt Thomson,,,enlsp2023.txt
+3,2023,paper,Efficient Online Data Mixing For Language Model Pre-Training,Alon Albalak; Liang-Ming Pan; Colin Raffel; William Yang Wang,,,enlsp2023.txt
+3,2023,paper,Student as an Inherent Denoiser of Noisy Teacher,Jiachen Zhao,,,enlsp2023.txt
+3,2023,paper,UT5: Pretraining Non autoregressive T5 with unrolled denoising,Mahmoud Salem; Jiayu Ye; Frederick Liu; Chu-Cheng Lin,,,enlsp2023.txt
+3,2023,paper,LatticeGen: A Cooperative Framework Which Hides Generated Text in A Lattice For Privacy-Aware Generation on Cloud,Zhang; Tianxing He; Tianle Wang; Lu Mi; Niloofar Mireshghallah; Binyi Chen; Hao Wang; Yulia Tsvetkov,,,enlsp2023.txt
+3,2023,paper,Measuring and Improving Recall in Convolutional Language Models,Evan Sabri Eyuboglu; Simran Arora; Aman Timalsina; Isys Johnson; Michael Poli; James Zou; Atri Rudra; Christopher Ré,,,enlsp2023.txt
+3,2023,paper,Multimodal Multi-Hop Question Answering Through a Conversation Between Tools and Efficiently Finetuned Large Language Models,Hossein Rajabzadeh; Suyuchen Wang; HYOCK JU KWON; Bang Liu,,,enlsp2023.txt
+3,2023,paper,Beyond Chinchilla-Optimal: Accounting for Inference in Language Model Scaling Laws,Nikhil Sardana; Jonathan Frankle,,,enlsp2023.txt
+3,2023,paper,Continual Pre-Training of Large Language Models: How to (re)warm your model?,Kshitij Gupta; Benjamin Thérien; Adam Ibrahim; Mats L Richter; Quentin Anthony; Eugene Belilovsky; Irina Rish; Timothee Lesort,,,enlsp2023.txt
+3,2023,paper,Improving Natural Language Understanding with Computation-Efficient Retrieval Representation Fusion,Shangyu Wu; Ying Xiong; Yufei CUI; Xue (Steve) Liu; Buzhou Tang; Tei-Wei Kuo; Chun Jason XUE,,,enlsp2023.txt
+3,2023,paper,Mixture of Quantized Experts (MoQE): Complementary Effect of Low-bit Quantization and Robustness,Young Jin Kim; Raffy Fahim; Hany Awadalla,,,enlsp2023.txt
+3,2023,paper,DiffTune: A Diffusion-Based Approach to Diverse Instruction-Tuning Data Generation,Suyuchen Wang; Bang Liu,,,enlsp2023.txt
+3,2023,paper,QDyLoRA: Quantized Dynamic Low-Rank Adaptation for Efficient Large Language Model Tuning,Hossein Rajabzadeh; Mojtaba Valipour; Marzieh Tahaei; HYOCK JU KWON; Ali Ghodsi; Boxing Chen; Mehdi Rezaghoizadeh,,,enlsp2023.txt
+3,2023,paper,Model Fusion through Bayesian Optimization in Language Model Fine-Tuning,Chaeyun Jang; Jungtaek Kim; Hyungi Lee; Juho Lee,,,enlsp2023.txt
+3,2023,paper,Group Preference Optimization: Few-Shot Alignment of Large Language Models,Siyan Zhao; John Dang; Aditya Grover,,,enlsp2023.txt
+3,2023,paper,Fast-ELECTRA for Efficient Pre-training,Chengyu Dong; Liyuan Liu; Hao Cheng; Jingbo Shang; Jianfeng Gao; Xiaodong Liu,,,enlsp2023.txt
+3,2023,paper,Parameter-Efficient Fine-tuning of InstructBLIP for Visual Reasoning Tasks,Sungkyung Kim; Adam Lee; Junyoung Park; Sounho Chung; Jusang Oh; Jay Yoon Lee,,,enlsp2023.txt
+3,2023,paper,Local LoRA: Memory-Efficient Fine-Tuning of Large Language Models,Oscar Key; Jean Kaddour; Pasquale Minervini,,,enlsp2023.txt
+3,2023,paper,A Leap Forward in LLMs Post-Training W4A8 Quantization Using Floating-Point Formats,Xiaoxia Wu; Zhewei Yao; Yuxiong He,,,enlsp2023.txt
+3,2023,paper,Exploring Post-training Quantization in LLMs from Comprehensive Study to Low Rank Compensation,Zhewei Yao; Xiaoxia Wu; Cheng Li; Stephen Youn; Yuxiong He,,,enlsp2023.txt
+3,2023,paper,DeepSpeed Data Efficiency: Improving Deep Learning Model Quality and Training Efficiency via Efficient Data Sampling and Routing,Conglong Li; Zhewei Yao; Xiaoxia Wu; Minjia Zhang; Connor Holmes; Cheng Li; Yuxiong He,,,enlsp2023.txt
+3,2023,paper,Arabic Mini-ClimateGPT : A Climate Change and Sustainability Tailored Arabic LLM,Sahal Shaji Mullappilly; Abdelrahman Shaker; Omkar Thawakar; Hisham Cholakkal; Rao Anwer; Salman Khan; Fahad Shahbaz,,,enlsp2023.txt
+3,2023,paper,Multimodal Data and Resource Efficient Device-directed Speech Detection with Large Foundation Models,Dominik Wagner; Alexander Churchill; Siddharth Sigtia; Panayiotis Georgiou; Matt Mirsamadi; Aarshee Mishra; Erik Marchi,,,enlsp2023.txt
+3,2023,paper,Representative Subset Selection for Efficient Fine-Tuning in Self-Supervised Speech Recognition,Abdul Hameed Azeemi; Ihsan Ayyub Qazi; Agha Ali Raza,,,enlsp2023.txt
+3,2023,paper,ASR Data Selection from Multiple Sources: A Practical Approach on Performance Scaling,Hoang Anh Just; I-Fan Chen; Feiyang Kang; Yuanzhi Zhang; Anit Kumar Sahu; Ruoxi Jia,,,enlsp2023.txt
+3,2023,paper,Fed-EE: Federating Heterogeneous ASR Models using Early-Exit Architectures,Mohamed Nabih Ali Mohamed Nawar; Alessio Brutti; Falavigna Daniele,,,enlsp2023.txt
+3,2023,paper,Recursive Joint Cross-Attention for Audio-Visual Speaker Verification,Gnana Praveen Rajasekhar; JAHANGIR ALAM,,,enlsp2023.txt
+3,2023,paper,Efficient infusion of self-supervised representations in Automatic Speech Recognition,Darshan Prabhu; Sai Ganesh Mirishkar; Pankaj Wasnik,,,enlsp2023.txt
+3,2023,paper,An efficient clustering algorithm for self-supervised speaker recognition,Abderrahim Fathan; Xiaolin Zhu; JAHANGIR ALAM,,,enlsp2023.txt
+3,2023,paper,HateXplain Space Model: Fusing Robustness with Explainability in Hate Speech Analysis,Md Fahim; Md Shihab Shahriar; Mohammad Ruhul Amin,,,enlsp2023.txt
+3,2023,session,Talks and panels,,,,enlsp2023.txt
+3,2023,talk,Deploying efficient translation at every level of the stack,Kenneth Heafield,Talks and panels,,enlsp2023.txt
+3,2023,talk,Knowledge Consolidation and Utilization (In)Ability of Large Language Models,Sarath Chandar,Talks and panels,,enlsp2023.txt
+3,2023,talk,LLMs for Protein Design: A Research Journey,Ali Madani,Talks and panels,,enlsp2023.txt
+3,2023,talk,End-to-End Speech Recognition: The Journey from Research to Production,Tara Sainath,Talks and panels,,enlsp2023.txt
+3,2023,talk,NLLB-CLIP - train performant multilingual image retrieval model on a budget,Alexander Visheratin,Talks and panels,,enlsp2023.txt
+3,2023,talk,Disclosing the Biases in Large Language Models via Reward Based Questioning,Ezgi Korkmaz,Talks and panels,,enlsp2023.txt
+3,2023,talk,Evaluating task specific finetuning for protein language models,Robert Schmirler,Talks and panels,,enlsp2023.txt
+3,2023,panel,Interactive Panel Discussion,Nazneen Rajani; Tim Dettmers; Minjia Zhang,Talks and panels,,enlsp2023.txt
+3,2023,session,Organizers,,,,enlsp2023.txt
+3,2023,talk,Organizing committee,Mehdi Rezagholizadeh (organizer); Peyman Passban (organizer); Yue Dong (organizer); Yu Cheng (organizer); Soheila Samiee (organizer); Lili Mou (organizer); Qun Liu (organizer); Boxing Chen (organizer),Organizers,,enlsp2023.txt
+4,2024,paper,Efficiency through Learning from Experience,Bhavana Dalvi Mishra; Peter Clark,,,enlsp2024.txt
+4,2024,paper,Sparsified State-Space Models are Efficient Highway Networks,Woomin Song; Jihoon Tack; Sangwoo Mo; Seunghyuk Oh; Jinwoo Shin,,,enlsp2024.txt
+4,2024,paper,Longhorn: State Space Models are Amortized Online Learners,Bo Liu; Rui Wang; Lemeng Wu; Yihao Feng; Peter Stone; Qiang Liu,,,enlsp2024.txt
+4,2024,paper,An Evolved Universal Transformer Memory,Edoardo Cetin; Qi Sun; Tianyu Zhao; Yujin Tang,,,enlsp2024.txt
+4,2024,paper,OLMoE: Open Mixture-of-Experts Language Models,Niklas Muennighoff; Luca Soldaini; Dirk Groeneveld; Kyle Lo; Jacob Morrison; Sewon Min; Weijia Shi; Evan Walsh; Oyvind Tafjord; Nathan Lambert; Yuling Gu; Shane Arora; Akshita Bhagia; Dustin Schwenk; David Wadden; Alexander Wettig; Binyuan Hui; Tim Dettmers; Douwe Kiela; Noah Smith; Pang Wei Koh; Amanpreet Singh; Hannaneh Hajishirzi,,,enlsp2024.txt
+4,2024,paper,RetrievalAttention: Accelerating Long-Context LLM Inference via Vector Retrieval,Di Liu; Meng Chen; Baotong Lu; Huiqiang Jiang; Zhenhua Han; Qianxi Zhang; Qi Chen; Chengruidong Zhang; Bailu Ding; Kai Zhang; Chen Chen; Fan Yang; Yuqing Yang; Lili Qiu,,,enlsp2024.txt
+4,2024,paper,"Bio-xLSTM: Generative modeling, representation and in-context learning of biological and chemical sequences",Niklas Schmidinger; Lisa Schneckenreiter; Philipp Seidl; Johannes Schimunek; Pieter-Jan Hoedt; Johannes Brandstetter; Andreas Mayr; Sohvi Luukkonen; Sepp Hochreiter; Günter Klambauer,,,enlsp2024.txt
+4,2024,paper,One Initialization to Rule them All: Fine-tuning via Explained Variance Adaptation,Fabian Paischer; Lukas Hauzenberger; Thomas Schmied; Benedikt Alkin; Marc Deisenroth; Sepp Hochreiter,,,enlsp2024.txt
+4,2024,paper,BiRNA-BERT: Adaptive Tokenization for Efficient RNA Language Modeling,Toki Tahmid; Haz Sameen Shahgir; Sazan Mahbub; Yue Dong; Md. Shamsuzzoha Bayzid,,,enlsp2024.txt
+4,2024,paper,ThinK: Thinner Key Cache by Query-Driven Pruning,Yuhui Xu; Allan Jie; Hanze Dong; Lei Wang; Xudong LU; Aojun Zhou; Amrita Saha; Caiming Xiong; Doyen Sahoo,,,enlsp2024.txt
+4,2024,paper,A dynamic parallel method for performance optimization on hybrid CPUs,Yu Luo; Yucheng Liu; Haihao Shen,,,enlsp2024.txt
+4,2024,paper,Disentangling Questions from Query Generation for Task-Adaptive Retrieval,Yoonsang Lee; Minsoo Kim; seung-won hwang,,,enlsp2024.txt
+4,2024,paper,Different Rates for Different Weights: Decoupled Relative Learning Rate Schedules,Jan Ludziejewski; Jan Małaśnicki; Maciej Pióro; Michał Krutul; Kamil Ciebiera; Jakub Krajewski; Marek Cygan; Kamil Adamczewski; Sebastian Jaszczur,,,enlsp2024.txt
+4,2024,paper,XC-Cache: Cross-Attending to Cached Context for Efficient LLM Inference,Joao Monteiro; Etienne Marcotte; Pierre-Andre Noel; Valentina Zantedeschi; David Vazquez; Nicolas Chapados; Christopher Pal; Perouz Taslakian,,,enlsp2024.txt
+4,2024,paper,How Redundant Is the Transformer Stack in Speech Representation Models?,Albert Kjøller Jacobsen; Teresa Scheidt; Lenka Hýlová; Lars Kai Hansen,,,enlsp2024.txt
+4,2024,paper,Accelerating Inference of Retrieval-Augmented Generation via Sparse Context Selection,Yun Zhu; Jia-Chen Gu; Caitlin Sikora; Ho Ko; Yinxiao Liu; Chu-Cheng Lin; Lei Shu; Liangchen Luo; Lei Meng; Bang Liu; Jindong Chen,,,enlsp2024.txt
+4,2024,paper,Composite Attention: A Framework for Combining Sequence Mixing Primitives,Jake Cunningham; Marc Deisenroth,,,enlsp2024.txt
+4,2024,paper,S2D: Sorted Speculative Decoding For More Efficient Deployment of Large Language Models,Parsa Kavehzadeh; Mohammadreza Pourreza; Mojtaba Valipour; Tianshu Zhu; Haoli Bai; Ali Ghodsi; Boxing Chen; Mehdi Rezaghoizadeh,,,enlsp2024.txt
+4,2024,paper,Approximations may be all you need: Towards Pre-training LLMs with Low-Rank Decomposition and Optimizers,Namrata Shivagunde; Mayank Kulkarni; Giannis Karamanolakis; Jack FitzGerald; Yannick Versley; Saleh Soltan; Volkan Cevher; Jianhua Lu; Anna Rumshisky,,,enlsp2024.txt
+4,2024,paper,Towards Low-bit Communication for Tensor Parallel LLM Inference,Harry Dong; Tyler Johnson; Minsik Cho; Emad Soroush,,,enlsp2024.txt
+4,2024,paper,A Systematic Evaluation of Decoding-Free Generative Candidate Selection Methods,Mingyu Derek Ma; Yanna Ding; Zijie Huang; Jianxi Gao; Yizhou Sun; Wei Wang,,,enlsp2024.txt
+4,2024,paper,Dynamic layer selection in decoder-only transformers,Theodore Glavas; Joud Chataoui; florence regol; Wassim Jabbour; Antonios Valkanas; Mark Coates; Boris Oreshkin,,,enlsp2024.txt
+4,2024,paper,A Unified Framework for Speculative Decoding with Multiple Drafters as a Bandit,Taehyeon Kim; Hojung Jung; Se-Young Yun,,,enlsp2024.txt
+4,2024,paper,CROSS-JEM: Accurate and Efficient Cross-encoders for Short-text Ranking Tasks,Bhawna Paliwal; Deepak Saini; Mudit Dhawan; Siddarth Asokan; Nagarajan Natarajan; Surbhi Aggarwal; Pankaj Malhotra; Jian Jiao; Manik Varma,,,enlsp2024.txt
+4,2024,paper,On the Implicit Relation between Low-Rank Adaptation and Differential Privacy,Saber Malekmohammadi; Golnoosh Farnadi,,,enlsp2024.txt
+4,2024,paper,Approximate Top-k for Increased Parallelism,Oscar Key; Luka Ribar; Alberto Cattaneo; Luke Hudlass-Galley; Douglas Orr,,,enlsp2024.txt
+4,2024,paper,A Simple and Effective L2 Norm-Based Strategy for KV Cache Compression,Alessio Devoto; Yu Zhao; Simone Scardapane; Pasquale Minervini,,,enlsp2024.txt
+4,2024,paper,RAEE: A Robust Retrieval-Augmented Early Exiting Framework for Efficient Inference,Lianming HUANG; Shangyu Wu; Yufei CUI; Ying Xiong; Xue (Steve) Liu; Tei-Wei Kuo; Nan Guan; Chun Jason XUE,,,enlsp2024.txt
+4,2024,paper,Speculative Diffusion Decoding for Accelerated Language Generation,Jacob K Christopher; Brian Bartoldson; Tal Ben-Nun; Michael Cardei; Bhavya Kailkhura; Nando Fioretto,,,enlsp2024.txt
+4,2024,paper,Inducing Elasticity in Foundation Models: Post-Training Techniques for Adaptable Inference,Aashiq Muhamed; Jiarui Liu; Mona Diab; Virginia Smith,,,enlsp2024.txt
+4,2024,paper,NeuZip: Memory-Efficient Training and Inference with Dynamic Compression of Neural Networks,Yongchang Hao; Yanshuai Cao; Lili Mou,,,enlsp2024.txt
+4,2024,paper,Enabling Resource-Efficient On-Device Fine-Tuning of LLMs Using Only Inference Engines,Lei Gao; Amir Ziashahabi; Yue Niu; Salman Avestimehr; Murali Annavaram,,,enlsp2024.txt
+4,2024,paper,Beyond Token Generation: Adaptive Chunk-Distilled Language Modeling,Yanhong Li; Karen Livescu; Jiawei Zhou,,,enlsp2024.txt
+4,2024,paper,Dataset Distillation for Audio Classification: A Data-Efficient Alternative to Active Learning,Gautham Krishna Gudur; Edison Thomaz,,,enlsp2024.txt
+4,2024,paper,SharedContextBench: How Lossy are Long-context Methods in KV Cache Reuse,Yucheng LI; Huiqiang Jiang; Qianhui Wu; Xufang Luo; Surin Ahn; Chengruidong Zhang; Amir Abdi; Dongsheng Li; Jianfeng Gao; Yuqing Yang; Lili Qiu,,,enlsp2024.txt
+4,2024,paper,Dynamic Vocabulary Pruning in Early-Exit LLMs,Karim Abdel Sadek; Joan Velja; Matteo Nulli; Metod Jazbec,,,enlsp2024.txt
+4,2024,paper,FastDraft: How to Train Your Draft,Ofir Zafrir; Igor Margulis; Dorin Shteyman; Guy Boudoukh,,,enlsp2024.txt
+4,2024,paper,LoRC: Low-Rank Compression for LLMs KV Cache with a Progressive Compression Strategy,Rongzhi Zhang; Kuan Wang; Liyuan Liu; Shuohang Wang; Hao Cheng; Chao Zhang; Yelong Shen,,,enlsp2024.txt
+4,2024,paper,Flash Inference: Near Linear Time Inference for Long Convolution Sequence Models and Beyond,Costin-Andrei Oncescu; Sanket Purandare; Stratos Idreos; Sham Kakade,,,enlsp2024.txt
+4,2024,paper,Sparse Upcycling: Inference Inefficient Finetuning,Sasha Doubov; Nikhil Sardana; Vitaliy Chiley,,,enlsp2024.txt
+4,2024,paper,Speculative Streaming: Fast LLM Inference without Auxiliary Models,Nikhil Bhendawade; Irina Belousova; Qichen Fu; Henry Mason; Mohammad Rastegari; Mahyar Najibi,,,enlsp2024.txt
+4,2024,paper,CSKV: Training-Efficient Channel Shrinking for KV Cache in Long-Context Scenarios,Luning Wang; Shiyao Li; Xuefei Ning; Zhihang Yuan; Shengen Yan; Guohao Dai; Yu Wang,,,enlsp2024.txt
+4,2024,paper,Text Summarization With Graph Attention Networks,Mohammadreza Ardestani; Yllias Chali,,,enlsp2024.txt
+4,2024,paper,Dense Backpropagation Improves Routing for Sparsely-Gated Mixture-of-Experts,Ashwinee Panda; Vatsal Baherwani; Zain Sarwar; Benjamin Thérien; Sambit Sahu; Stephen Rawls; Supriyo Chakraborty; Tom Goldstein,,,enlsp2024.txt
+4,2024,paper,Enhanced label noise robustness through early adaptive filtering for the self-supervised speaker verification task,Abderrahim Fathan; Xiaolin Zhu; Jahangir Alam,,,enlsp2024.txt
+4,2024,paper,"EchoAtt: Attend, Copy, then Adjust for More Efficient Large Language Models",Hossein Rajabzadeh; Aref Jafari; Aman Sharma; Benyamin Jami; HYOCK JU KWON; Ali Ghodsi; Boxing Chen; Mehdi Rezagholizadeh,,,enlsp2024.txt
+4,2024,paper,Efficient Alignment of Large Language Models via Data Sampling,Amrit Khera; Rajat Ghosh; Debojyoti Dutta,,,enlsp2024.txt
+4,2024,paper,Improving Multi-candidate Speculative Decoding,Xiaofan Lu; Yixiao Zeng; Marco Levorato; Feiyang Ma; Zixu Yu,,,enlsp2024.txt
+4,2024,paper,SuperPos-Prompt: Enhancing Soft Prompt Tuning of Language Models with Superposition of Multi Token Embeddings,Mohammad Ali Sadraei Javaheri; Ehsaneddin Asgari; Alice C. McHardy; Hamid R. Rabiee,,,enlsp2024.txt
+4,2024,paper,Partially Shared Query-Key for Lightweight Language Models,Kai Yang; Vahid Partovi Nia; Boxing Chen; Masoud Asgharian,,,enlsp2024.txt
+4,2024,paper,VL-Mamba: Exploring State Space Models for Multimodal Learning,Yanyuan Qiao; Zheng Yu; Zijia Zhao; Sihan Chen; Mingzhen Sun; Longteng Guo; Qi Wu; Jing Liu,,,enlsp2024.txt
+4,2024,paper,Scaling Smart: Accelerating Large Language Model Pre-Training with Small Model Initialization,Mohammad Samragh; Seyed-Iman Mirzadeh; Keivan Alizadeh-Vahid; Fartash Faghri; Minsik Cho; Moin Nabi; Devang Naik; Mehrdad Farajtabar,,,enlsp2024.txt
+4,2024,paper,Lightweight Neural Networks for Speech Emotion Recognition using Layer-wise Adaptive Quantization,Tushar Shinde; Ritika Jain; Avinash Kumar Sharma,,,enlsp2024.txt
+4,2024,paper,Beyond Parameter Count: Implicit Bias in Soft Mixture of Experts,Youngseog Chung; Dhruv Malik; Jeff Schneider; Yuanzhi Li; Aarti Singh,,,enlsp2024.txt
+4,2024,paper,MisD-MoE: A Multimodal Misinformation Detection Framework with Adaptive Feature Selection,Moyang Liu; Kaiying Yan; Yukun Liu; Ruibo Fu; Zhengqi Wen; Xuefei Liu; Chenxing Li,,,enlsp2024.txt
+4,2024,paper,Post Training Quantization of Large Language Models with Microscaling Formats,Sayeh Sharify; Utkarsh Saxena; Zifei Xu; Wanzin Yazar; Ilya Soloveychik; Xin Wang,,,enlsp2024.txt
+4,2024,paper,Rephrasing natural text data with different languages and quality levels for Large Language Model pre-training,Michael Pieler; Marco Bellagente; Hannah Teufel; Duy Phung; Nathan Cooper; Jonathan Tow; Paulo Rocha; Reshinth Adithyan; Zaid Alyafeai; Nikhil Pinnaparaju; Maksym Zhuravinskyi; Carlos Riquelme,,,enlsp2024.txt
+4,2024,paper,Residual vector quantization for KV cache compression in large language model,Ankur Kumar,,,enlsp2024.txt
+4,2024,paper,Post-Training Statistical Calibration for Higher Activation Sparsity,Vui Seng Chua; Yujie Pan; Nilesh Jain,,,enlsp2024.txt
+4,2024,paper,Is 3D Convolution with 5D Tensors Really Necessary for Video Analysis?,Habib Hajimolahoseini; Walid Ahmed; Shuangyue Wen; Yang Liu,,,enlsp2024.txt
+4,2024,paper,Accelerating the Low-Rank Decomposed Models,Habib Hajimolahoseini; Walid Ahmed; Shuangyue Wen; Yang Liu,,,enlsp2024.txt
+4,2024,paper,RGP: Achieving Memory-Efficient Model Fine-tuning Via Randomized Gradient Projection,Ali Saheb Pasand; Pouya Bashivan,,,enlsp2024.txt
+4,2024,paper,"ChemTEB: Chemical Text Embedding Benchmark, an Overview of Embedding Models Performance & Efficiency on a Specific Domain",Ali Shiraee Kasmaee; Mohammad Khodadad; Mohammad Arshi Saloot; Nick Sherck; Stephen Dokas; Hamidreza Mahyar; Soheila Samiee,,,enlsp2024.txt
+4,2024,paper,Efficiently Dispatching Flash Attention For Partially Filled Attention Masks,Agniv Sharma; Jonas Geiping,,,enlsp2024.txt
+4,2024,paper,StructMoE: Structured Mixture of Experts Using Low Rank Experts,Zain Sarwar; Ashwinee Panda; Benjamin Thérien; Stephen Rawls; Anirban Das; Kartik Balasubramaniam; Berkcan Kapusuzoglu; Shixiong Zhang; Sambit Sahu; Milind R. Naphade; Supriyo Chakraborty,,,enlsp2024.txt
+4,2024,paper,Computational Bottlenecks of Training Small-scale Large Language Models,Saleh Ashkboos; Seyed-Iman Mirzadeh; Keivan Alizadeh-Vahid; Mohammad Hossein Sekhavat; Moin Nabi; Mehrdad Farajtabar; Fartash Faghri,,,enlsp2024.txt
+4,2024,paper,On the Efficiency of NLP-Inspired Methods for Tabular Deep Learning,Anton Frederik Thielmann; Soheila Samiee,,,enlsp2024.txt
+4,2024,paper,The EarlyBird Gets the WORM: Heuristically Accelerating EarlyBird Convergence,Adithya G. Vasudev,,,enlsp2024.txt
+4,2024,paper,Revisiting SMoE Language Models by Evaluating Inefficiencies with Task Specific Expert Pruning,Soumajyoti Sarkar; Leonard Lausen; Volkan Cevher; Thomas Brox; Sheng Zha; George Karypis,,,enlsp2024.txt
+4,2024,paper,The N-Grammys: Accelerating Autoregressive Inference with Learning-Free Batched Speculation,Lawrence Stewart; Matthew Trager; Sujan K. Gonugondla; Stefano Soatto,,,enlsp2024.txt
+4,2024,paper,OnlySportsLM: Optimizing Sports-Domain Language Models with SOTA Performance under Billion Parameters,Zexin Chen; Chengxi Li; Xiangyu Xie; Parijat Dube,,,enlsp2024.txt
+4,2024,paper,Distributed Speculative Inference of Large Language Models is Provably Faster,Nadav Timor; Jonathan Mamou; Oren Pereg; Moshe Berchansky; Daniel Korat; Moshe Wasserblat; Tomer Galanti; Michal Gordon; David Harel,,,enlsp2024.txt
+4,2024,paper,Hysteresis Activation Function for Efficient Inference,Moshe Kimhi; Idan Kashani; Chaim Baskin; Avi Mendelson,,,enlsp2024.txt
+4,2024,paper,AdaEDL: Early Draft Stopping for Speculative Decoding of Large Language Models via an Entropy-based Lower Bound on Token Acceptance Probability,Sudhanshu Agrawal; Wonseok Jeon; Mingu Lee,,,enlsp2024.txt
+4,2024,paper,GEAR: An Efficient Error Reduction Framework for KV Cache Compression in LLM Inference,Hao Kang; Qingru Zhang; Souvik Kundu; Geonhwa Jeong; Zaoxing Liu; Tushar Krishna; Tuo Zhao,,,enlsp2024.txt
+4,2024,paper,Dynamic Speculation Lookahead Accelerates Speculative Decoding of Large Language Models,Jonathan Mamou; Oren Pereg; Daniel Korat; Moshe Berchansky; Nadav Timor; Moshe Wasserblat; Roy Schwartz,,,enlsp2024.txt
+4,2024,paper,Less is Enough: Adapting Pre-trained Vision Transformers for Audio-Visual Speaker Verification,Gnana Praveen Rajasekhar; Jahangir Alam,,,enlsp2024.txt
+4,2024,paper,Scaling laws for post-training quantized large language models,Zifei Xu; Alexander Lan; Wanzin Yazar; Tristan Webb; Sayeh Sharify; Xin Wang,,,enlsp2024.txt
+4,2024,paper,KD-LoRA: A Hybrid Approach to Efficient Fine-Tuning with LoRA and Knowledge Distillation,Rambod Azimi; Rishav Rishav; Marek Teichmann; Samira Ebrahimi Kahou,,,enlsp2024.txt
+4,2024,paper,Snakes and Ladders: Accelerating SSM Inference with Speculative Decoding,Yangchao Wu; Yonatan Dukler; Matthew Trager; Alessandro Achille; Wei Xia; Stefano Soatto,,,enlsp2024.txt
+4,2024,paper,Zipper: A Multi-Tower Decoder Architecture for Fusing Modalities,Vicky Zayats; Peter Chen; Melissa Ferrari; Dirk Padfield,,,enlsp2024.txt
+4,2024,paper,Mai Ho'omāuna i ka 'Ai: Language Models Improve Automatic Speech Recognition in Hawaiian,Kaavya Chaparala; Guido Zarrella; Bruce Torres Fischer; Larry Kimura; Oiwi Parker Jones,,,enlsp2024.txt
+4,2024,paper,Inference-Friendly Models With MixAttention,Shashank Rajput; Ying Sheng; Sean Owen; Vitaliy Chiley,,,enlsp2024.txt
+4,2024,paper,Duo-LLM: A Framework for Studying Adaptive Computation in Large Language Models,Keivan Alizadeh-Vahid; Seyed-Iman Mirzadeh; Hooman Shahrkokhi; Dmitry Belenko; Frank Sun; Minsik Cho; Mohammad Hossein Sekhavat; Moin Nabi; Mehrdad Farajtabar,,,enlsp2024.txt
+4,2024,paper,QuAILoRA: Quantization-Aware Initialization for LoRA,Neal Lawton; Aishwarya Padmakumar; Judith Gaspers; Jack FitzGerald; Anoop Kumar; Greg Ver Steeg; Aram Galstyan,,,enlsp2024.txt
+4,2024,session,Talks and panels,,,,enlsp2024.txt
+4,2024,talk,Multi-Teacher Distillation: An Ensemble-Then-Distill Approach,Lili Mou,Talks and panels,,enlsp2024.txt
+4,2024,talk,Hardware-aware Algorithms for Language Modeling,Tri Dao,Talks and panels,,enlsp2024.txt
+4,2024,talk,Speech generative modeling with little tokenization,Navdeep Jaitly,Talks and panels,,enlsp2024.txt
+4,2024,talk,Optimizing Data Use for Efficient Pre-training,Danqi Chen,Talks and panels,,enlsp2024.txt
+4,2024,talk,The LoRA Journey and Learnings: from Creation to Industrial-Scale Adoption,Weizhu Chen,Talks and panels,,enlsp2024.txt
+4,2024,talk,How to build fully open language models: from pre-training to post-training,Hannaneh Hajishirzi,Talks and panels,,enlsp2024.txt
+4,2024,panel,Panel Discussion,Joel Hestness; Navdeep Jaitly; Marjan Ghazvininejad; Katie Derthick; Yue Dong; Soheila Samiee,Talks and panels,,enlsp2024.txt
+4,2024,session,Organizers,,,,enlsp2024.txt
+4,2024,talk,Organizing committee,Mehdi Rezagholizadeh (organizer); Peyman Passban (organizer); Yu Cheng (organizer); Soheila Samiee (organizer); Yue Dong (organizer); Vahid Partovi Nia (organizer); Qun Liu (organizer); Boxing Chen (organizer),Organizers,,enlsp2024.txt

@@ -1,0 +1,43 @@
+# All NeurIPS conferences. n = the number of the conference: NIPS 1987 was the first, and it was held every year.
+# Dates and places: the dblp records of the proceedings; 1988, 1993, 1997, 2000: the announcements sent to the mailing list Connectionists;
+# 2025, 2026: https://neurips.cc/. Where only the year is given, the days are not checked yet.
+- {n: 1, year: 1987, dates: "1987", place: "Denver, CO, USA", web: "https://proceedings.neurips.cc/paper_files/paper/1987", program: "neurips1987.txt", checked: true}
+- {n: 2, year: 1988, dates: "November 29 - December 1, 1988", place: "Denver, CO, USA", web: "https://proceedings.neurips.cc/paper_files/paper/1988", program: "neurips1988.txt", checked: true}
+- {n: 3, year: 1989, dates: "November 27-30, 1989", place: "Denver, CO, USA", web: "https://proceedings.neurips.cc/paper_files/paper/1989", program: "neurips1989.txt", checked: true}
+- {n: 4, year: 1990, dates: "November 26-29, 1990", place: "Denver, CO, USA", web: "https://proceedings.neurips.cc/paper_files/paper/1990", program: "neurips1990.txt", checked: true}
+- {n: 5, year: 1991, dates: "December 2-5, 1991", place: "Denver, CO, USA", web: "https://proceedings.neurips.cc/paper_files/paper/1991", program: "neurips1991.txt", checked: true}
+- {n: 6, year: 1992, dates: "November 30 - December 3, 1992", place: "Denver, CO, USA", web: "https://proceedings.neurips.cc/paper_files/paper/1992", program: "neurips1992.txt", checked: true}
+- {n: 7, year: 1993, dates: "November 29 - December 2, 1993", place: "Denver, CO, USA", web: "https://proceedings.neurips.cc/paper_files/paper/1993", program: "neurips1993.txt", checked: true}
+- {n: 8, year: 1994, dates: "1994", place: "Denver, CO, USA", web: "https://proceedings.neurips.cc/paper_files/paper/1994", program: "neurips1994.txt", checked: true}
+- {n: 9, year: 1995, dates: "November 27-30, 1995", place: "Denver, CO, USA", web: "https://proceedings.neurips.cc/paper_files/paper/1995", program: "neurips1995.txt", checked: true}
+- {n: 10, year: 1996, dates: "December 2-5, 1996", place: "Denver, CO, USA", web: "https://proceedings.neurips.cc/paper_files/paper/1996", program: "neurips1996.txt", checked: true}
+- {n: 11, year: 1997, dates: "December 1-6, 1997", place: "Denver, CO, USA", web: "https://proceedings.neurips.cc/paper_files/paper/1997", program: "neurips1997.txt", checked: true}
+- {n: 12, year: 1998, dates: "November 30 - December 5, 1998", place: "Denver, CO, USA", web: "https://proceedings.neurips.cc/paper_files/paper/1998", program: "neurips1998.txt", checked: true}
+- {n: 13, year: 1999, dates: "November 29 - December 4, 1999", place: "Denver, CO, USA", web: "https://proceedings.neurips.cc/paper_files/paper/1999", program: "neurips1999.txt", checked: true}
+- {n: 14, year: 2000, dates: "November 27 - December 2, 2000", place: "Denver, CO, USA", web: "https://proceedings.neurips.cc/paper_files/paper/2000", program: "neurips2000.txt", checked: true}
+- {n: 15, year: 2001, dates: "December 3-8, 2001", place: "Vancouver, Canada", web: "https://proceedings.neurips.cc/paper_files/paper/2001", program: "neurips2001.txt", checked: true}
+- {n: 16, year: 2002, dates: "December 9-14, 2002", place: "Vancouver, Canada", web: "https://proceedings.neurips.cc/paper_files/paper/2002", program: "neurips2002.txt", checked: true}
+- {n: 17, year: 2003, dates: "December 8-13, 2003", place: "Vancouver and Whistler, Canada", web: "https://proceedings.neurips.cc/paper_files/paper/2003", program: "neurips2003.txt", checked: true}
+- {n: 18, year: 2004, dates: "December 13-18, 2004", place: "Vancouver, Canada", web: "https://proceedings.neurips.cc/paper_files/paper/2004", program: "neurips2004.txt", checked: true}
+- {n: 19, year: 2005, dates: "December 5-8, 2005", place: "Vancouver, Canada", web: "https://proceedings.neurips.cc/paper_files/paper/2005", program: "neurips2005.txt", checked: true}
+- {n: 20, year: 2006, dates: "December 4-7, 2006", place: "Vancouver, Canada", web: "https://neurips.cc/Conferences/2006", program: "neurips2006.txt", checked: true}
+- {n: 21, year: 2007, dates: "December 3-6, 2007", place: "Vancouver, Canada", web: "https://neurips.cc/Conferences/2007", program: "neurips2007.txt", checked: true}
+- {n: 22, year: 2008, dates: "December 8-11, 2008", place: "Vancouver, Canada", web: "https://neurips.cc/Conferences/2008", program: "neurips2008.txt", checked: true}
+- {n: 23, year: 2009, dates: "December 7-10, 2009", place: "Vancouver, Canada", web: "https://neurips.cc/Conferences/2009", program: "neurips2009.txt", checked: true}
+- {n: 24, year: 2010, dates: "December 6-9, 2010", place: "Vancouver, Canada", web: "https://neurips.cc/Conferences/2010", program: "neurips2010.txt", checked: true}
+- {n: 25, year: 2011, dates: "December 12-14, 2011", place: "Granada, Spain", web: "https://neurips.cc/Conferences/2011", program: "neurips2011.txt", checked: true}
+- {n: 26, year: 2012, dates: "December 3-6, 2012", place: "Lake Tahoe, NV, USA", web: "https://neurips.cc/Conferences/2012", program: "neurips2012.txt", checked: true}
+- {n: 27, year: 2013, dates: "December 5-8, 2013", place: "Lake Tahoe, NV, USA", web: "https://neurips.cc/Conferences/2013", program: "neurips2013.txt", checked: true}
+- {n: 28, year: 2014, dates: "December 8-13, 2014", place: "Montreal, Canada", web: "https://neurips.cc/Conferences/2014", program: "neurips2014.txt", checked: true}
+- {n: 29, year: 2015, dates: "December 7-12, 2015", place: "Montreal, Canada", web: "https://neurips.cc/Conferences/2015", program: "neurips2015.txt", checked: true}
+- {n: 30, year: 2016, dates: "December 5-10, 2016", place: "Barcelona, Spain", web: "https://neurips.cc/Conferences/2016", program: "neurips2016.txt", checked: true}
+- {n: 31, year: 2017, dates: "December 4-9, 2017", place: "Long Beach, CA, USA", web: "https://neurips.cc/Conferences/2017", program: "neurips2017.txt", checked: true}
+- {n: 32, year: 2018, dates: "December 3-8, 2018", place: "Montreal, Canada", web: "https://neurips.cc/Conferences/2018", program: "neurips2018.txt", checked: true}
+- {n: 33, year: 2019, dates: "December 8-14, 2019", place: "Vancouver, Canada", web: "https://neurips.cc/Conferences/2019", program: "neurips2019.txt", checked: true}
+- {n: 34, year: 2020, dates: "December 6-12, 2020", place: "online", web: "https://neurips.cc/Conferences/2020", program: "neurips2020.txt", checked: true}
+- {n: 35, year: 2021, dates: "December 6-14, 2021", place: "online", web: "https://neurips.cc/Conferences/2021", program: "neurips2021.txt", checked: true}
+- {n: 36, year: 2022, dates: "November 28 - December 9, 2022", place: "New Orleans, LA, USA, and online", web: "https://neurips.cc/Conferences/2022", program: "neurips2022.txt", checked: true}
+- {n: 37, year: 2023, dates: "December 10-16, 2023", place: "New Orleans, LA, USA", web: "https://neurips.cc/Conferences/2023", program: "neurips2023.txt", checked: true}
+- {n: 38, year: 2024, dates: "December 10-15, 2024", place: "Vancouver, Canada", web: "https://neurips.cc/Conferences/2024", program: "neurips2024.txt", checked: true}
+- {n: 39, year: 2025, dates: "November 30 - December 7, 2025", place: "San Diego, CA, USA, and Mexico City, Mexico", web: "https://neurips.cc/Conferences/2025", program: "neurips2025.txt", checked: true}
+- {n: 40, year: 2026, dates: "December 6-13, 2026", place: "Sydney, Australia; Atlanta, GA, USA; Paris, France", web: "https://neurips.cc/Conferences/2026", program: "neurips2026.txt", checked: true}

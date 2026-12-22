@@ -1,0 +1,22 @@
+edition,year,kind,title,people,session,track,programme
+1,2015,paper,Modular Autoencoders for Ensemble Feature Extraction,Henry W. J. Reeve; Gavin Brown,,,fe2015.txt
+1,2015,paper,A Computationally Efficient Method for Estimating Semi Parametric Regression Functions,Xia Cui; Ying Lu; Heng Peng,,,fe2015.txt
+1,2015,paper,A Survey of Modern Questions and Challenges in Feature Extraction,Dmitry Storcheus; Afshin Rostamizadeh; Sanjiv Kumar,,,fe2015.txt
+1,2015,paper,Learning Multi-channel Deep Feature Representations for Face Recognition,Xue-wen Chen; Melih S. Aslan; Kunlei Zhang; Thomas S. Huang,,,fe2015.txt
+1,2015,paper,Covariance Selection in the Linear Mixed Effect Mode,Jonathan P. Williams; Ying Lu,,,fe2015.txt
+1,2015,paper,Convolutional Dictionary Learning through Tensor Factorization,Furong Huang; Animashree Anandkumar,,,fe2015.txt
+1,2015,paper,Generalization Bounds for Supervised Dimensionality Reduction,Mehryar Mohri; Afshin Rostamizadeh; Dmitry Storcheus,,,fe2015.txt
+1,2015,paper,Spatiotemporal Feature Extraction with Data-Driven Koopman Operators,Dimitrios Giannakis; Joanna Slawinska; Zhizhen Zhao,,,fe2015.txt
+1,2015,paper,A Dimension-Independent Generalization Bound for Kernel Supervised Principal Component Analysis,Hassan Ashtiani; Ali Ghodsi,,,fe2015.txt
+1,2015,paper,Deep Clustered Convolutional Kernels,Minyoung Kim; Luca Rigazio,,,fe2015.txt
+1,2015,paper,Minimum description length (MDL) regularization for online learning,Gil I. Shamir,,,fe2015.txt
+1,2015,paper,"Learning Sparse Metrics, One Feature at a Time",Yuval Atzmon; Uri Shalit; Gal Chechik,,,fe2015.txt
+1,2015,paper,Hierarchical Feature Extraction for Efficient Design of Microfluidic Flow Patterns,Kin Gwn Lore; Daniel Stoecklein; Michael Davies; Baskar Ganapathysubramanian; Soumik Sarkar,,,fe2015.txt
+1,2015,paper,Convergent Learning: Do different neural networks learn the same representations?,Yixuan Li; Jason Yosinski; Jeff Clune; Hod Lipson; John E. Hopcroft,,,fe2015.txt
+1,2015,paper,Kernel Extraction via Voted Risk Minimization,Corinna Cortes; Prasoon Goyal; Vitaly Kuznetsov; Mehryar Mohri,,,fe2015.txt
+1,2015,paper,Theory and Algorithms for the Localized Setting of Learning Kernels,Yunwen Lei; Alexander Binder; Ürün Dogan; Marius Kloft,,,fe2015.txt
+1,2015,paper,The Deep Feed-Forward Gaussian Process: An Effective Generalization to Covariance Priors,Melih Kandemir; Fred A. Hamprecht,,,fe2015.txt
+1,2015,paper,Stage-wise Training: An Improved Feature Learning Strategy for Deep Models,Elnaz Barshan; Paul W. Fieguth,,,fe2015.txt
+1,2015,paper,FEAST at Play: Feature ExtrAction using Score function Tensors,Majid Janzamin; Hanie Sedghi; U. N. Niranjan; Animashree Anandkumar,,,fe2015.txt
+1,2015,session,Organizers,,,,fe2015.txt
+1,2015,talk,Organizing committee,Dmitry Storcheus (organizer); Sanjiv Kumar (organizer); Afshin Rostamizadeh (organizer),Organizers,,fe2015.txt

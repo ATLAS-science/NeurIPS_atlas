@@ -1,0 +1,36 @@
+edition,year,kind,title,people,session,track,programme
+1,2020,paper,Learning Hyperbolic Representations for Unsupervised 3D Segmentation,Joy Hsu; Jeffrey Gu; Serena Yeung,,,diffgeo4dl2020.txt
+1,2020,paper,Witness Autoencoder: Shaping the Latent Space with Witness Complexes,Anastasiia Varava; Danica Kragic; Simon Schönenberger; Jen Jen Chung; Roland Siegwart; Vladislav Polianskii,,,diffgeo4dl2020.txt
+1,2020,paper,A Riemannian gradient flow perspective on learning deep linear neural networks,Ulrich Terstiege; Holger Rauhut; Bubacarr Bah; Michael Westdickenberg,,,diffgeo4dl2020.txt
+1,2020,paper,Directional Graph Networks,Dominique Beaini; Saro Passaro; Vincent Létourneau; Will Hamilton; Gabriele Corso; Pietro Liò,,,diffgeo4dl2020.txt
+1,2020,paper,A New Neural Network Architecture Invariant to the Action of Symmetry Subgroups,Mete Ozay; Piotr Kicki; Piotr Skrzypczynski,,,diffgeo4dl2020.txt
+1,2020,paper,Quaternion Graph Neural Networks,Dai Quoc Nguyen; Tu Dinh Nguyen; Dinh Phung,,,diffgeo4dl2020.txt
+1,2020,paper,Universal Approximation Property of Neural Ordinary Differential Equations,Takeshi Teshima; Koichi Tojo; Masahiro Ikeda; Isao Ishikawa; Kenta Oono,,,diffgeo4dl2020.txt
+1,2020,paper,Hermitian Symmetric Spaces for Graph Embeddings,Federico López; Beatrice Pozzetti; Steve Trettel; Anna Wienhard,,,diffgeo4dl2020.txt
+1,2020,paper,Isometric Gaussian Process Latent Variable Model,Martin Jørgensen; Søren Hauberg,,,diffgeo4dl2020.txt
+1,2020,paper,Grassmann Iterative Linear Discriminant Analysis with Proxy Matrix Optimization,Navya Nagananda; Breton Minnehan; Andreas Savakis,,,diffgeo4dl2020.txt
+1,2020,paper,Tree Covers: An Alternative to Metric Embeddings,Roshni Sahoo; Ines Chami; Christopher Ré,,,diffgeo4dl2020.txt
+1,2020,paper,Deep Networks and the Multiple Manifold Problem,Samuel Buchanan; Dar Gilboa; John Wright,,,diffgeo4dl2020.txt
+1,2020,paper,GENNI: Visualising the Geometry of Equivalences for Neural Network Identifiability,Arinbjörn Kolbeinsson; Nicholas Jennings; Marc Deisenroth; Daniel Lengyel; Janith Petangoda; Michalis Lazarou; Kate Highnam; John IF Falk,,,diffgeo4dl2020.txt
+1,2020,paper,Graph of Thrones : Adversarial Perturbations dismantle Aristocracy in Graphs,Adarsh Jamadandi; Uma Mudenagudi,,,diffgeo4dl2020.txt
+1,2020,paper,A Metric for Linear Symmetry-Based Disentanglement,Luis Armando Pérez Rey; Loek Tonnaer; Vlado Menkovski; Mike Holenderski; Jim Portegies,,,diffgeo4dl2020.txt
+1,2020,paper,The Intrinsic Dimension of Images and Its Impact on Learning,Chen Zhu; Micah Goldblum; Ahmed Abdelkader; Tom Goldstein; Phillip Pope,,,diffgeo4dl2020.txt
+1,2020,paper,Sparsifying networks by traversing Geodesics,Guruprasad Raghavan; Matt Thomson,,,diffgeo4dl2020.txt
+1,2020,paper,Convex Optimization for Blind Source Separation on a Statistical Manifold,Simon Luo; lamiae azizi; Mahito Sugiyama,,,diffgeo4dl2020.txt
+1,2020,paper,Unsupervised Orientation Learning Using Autoencoders,Rembert Daems; Francis Wyffels,,,diffgeo4dl2020.txt
+1,2020,paper,Towards Geometric Understanding of Low-Rank Approximation,Mahito Sugiyama; Kazu Ghalamkari,,,diffgeo4dl2020.txt
+1,2020,paper,Deep Riemannian Manifold Learning,Aaron Lou; Maximilian Nickel; Brandon Amos,,,diffgeo4dl2020.txt
+1,2020,paper,Leveraging Smooth Manifolds for Lexical Semantic Change Detection across Corpora,Anmol Goel; Ponnurangam Kumaraguru,,,diffgeo4dl2020.txt
+1,2020,paper,Extendable and invertible manifold learning with geometry regularized autoencoders,Andres F Duque; Sacha Morin; Guy Wolf; Kevin Moon,,,diffgeo4dl2020.txt
+1,2020,paper,QuatRE: Relation-Aware Quaternions for Knowledge Graph Embeddings,Dai Quoc Nguyen; Dinh Phung,,,diffgeo4dl2020.txt
+1,2020,paper,Affinity guided Geometric Semi-Supervised Metric Learning,Ujjal Dutta; Mehrtash Harandi; C Chandra Shekhar,,,diffgeo4dl2020.txt
+1,2020,session,Talks and panels,,,,diffgeo4dl2020.txt
+1,2020,invited,Geometric deep learning for 3D human body synthesis,Michael Bronstein,Talks and panels,,diffgeo4dl2020.txt
+1,2020,invited,Gauge Theory in Geometric Deep Learning,Taco Cohen,Talks and panels,,diffgeo4dl2020.txt
+1,2020,invited,Reparametrization invariance in representation learning,Søren Hauberg,Talks and panels,,diffgeo4dl2020.txt
+1,2020,invited,An introduction to the Calderon and Steklov inverse problems on Riemannian manifolds with boundary,Niky Kamran,Talks and panels,,diffgeo4dl2020.txt
+1,2020,invited,Disentangling Orientation and Camera Parameters from Cryo-Electron Microscopy Images Using Differential Geometry and Variational Autoencoders,Nina Miolane,Talks and panels,,diffgeo4dl2020.txt
+1,2020,invited,Learning a robust classifier in hyperbolic space,Melanie Weber,Talks and panels,,diffgeo4dl2020.txt
+1,2020,panel,Panel Discussion,Joey Bose; Emile Mathieu; Charline Le Lan; Ines Chami,Talks and panels,,diffgeo4dl2020.txt
+1,2020,session,Organizers,,,,diffgeo4dl2020.txt
+1,2020,talk,Organizing committee,Joey Bose (organizer); Emile Mathieu (organizer); Charline Le Lan (organizer); Ines Chami (organizer); Frederic Sala (organizer); Christopher De Sa (organizer); Maximilian Nickel (organizer); Christopher Ré (organizer); Will Hamilton (organizer),Organizers,,diffgeo4dl2020.txt

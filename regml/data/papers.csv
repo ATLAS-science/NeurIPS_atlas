@@ -1,0 +1,155 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,Learning from Label Proportions: Bootstrapping Supervised Learners via Belief Propagation,Shreyas Havaldar; Navodita Sharma; Shubhi Sareen; Karthikeyan Shanmugam; Aravindan Raghuveer,,,regml2023.txt
+1,2023,paper,Regulation Games for Trustworthy Machine Learning,Mohammad Yaghini; Patty Liu; Franziska Boenisch; Nicolas Papernot,,,regml2023.txt
+1,2023,paper,Who Leaked the Model? Tracking IP Infringers in Accountable Federated Learning,Shuyang Yu; Junyuan Hong; Yi Zeng; Fei Wang; Ruoxi Jia; Jiayu Zhou,,,regml2023.txt
+1,2023,paper,Reading the drafts of the AI Act with a technical lens,Tiphaine Viard; Melanie Gornet; Winston Maxwell,,,regml2023.txt
+1,2023,paper,In Pursuit of Regulatable LLMs,Eoin Kenny; Julie A Shah,,,regml2023.txt
+1,2023,paper,Policy Comparison Under Confounding,Luke Guerdan; Amanda Coston; Steven Wu; Kenneth Holstein,,,regml2023.txt
+1,2023,paper,You Still See Me: How Data Protection Supports the Architecture of ML Surveillance,Rui-Jie Yew; Lucy Qin; Suresh Venkatasubramanian,,,regml2023.txt
+1,2023,paper,Advancing Clinical Trials via Real-World Aligned ML Best Practices,Karen Sayal; Markus Trengove; Finnian Firth; Lea Goetz,,,regml2023.txt
+1,2023,paper,Necessity of Processing Sensitive Data for Bias Detection and Monitoring: A Techno-Legal Exploration,Ioanna Papageorgiou; Carlos Mougan,,,regml2023.txt
+1,2023,paper,Can copyright be reduced to privacy,Niva Elkin-Koren; Uri Hacohen; Roi Livni; Shay Moran,,,regml2023.txt
+1,2023,paper,RényiTester: A Variational Approach to Testing Differential Privacy,Weiwei Kong; Andres Munoz Medina; Mónica Ribero,,,regml2023.txt
+1,2023,paper,Conformal Prediction via Regression-as-Classification,Etash Guha; Shlok Natarajan; Thomas Möllenhoff; Mohammad Emtiyaz Khan; Eugene Ndiaye,,,regml2023.txt
+1,2023,paper,A Unified Analysis of Label Inference Attacks,Andres Munoz Medina; Travis Dick; Claudio Gentile; Róbert Busa-Fekete; Marika Swanberg,,,regml2023.txt
+1,2023,paper,Detecting Pretraining Data from Large Language Models,Weijia Shi; Anirudh Ajith; Mengzhou Xia; Yangsibo Huang; Daogao Liu; Terra Blevins; Danqi Chen; Luke Zettlemoyer,,,regml2023.txt
+1,2023,paper,Anthropomorphization of AI: Opportunities and Risks,Ameet Deshpande; Tanmay Rajpurohit; Karthik Narasimhan; Ashwin Kalyan,,,regml2023.txt
+1,2023,paper,A Brief Tutorial on Sample Size Calculations for Fairness Audits,Harvineet Singh; Fan Xia; Mi-Ok Kim; Romain Pirracchio; Rumi Chunara; Jean Feng,,,regml2023.txt
+1,2023,paper,AnchMark: Anchor-contrastive Watermarking vs GenAI-based Image Modifications,Minzhou Pan; Yi Zeng; Xue Lin; Ning Yu; Cho-Jui Hsieh; Ruoxi Jia,,,regml2023.txt
+1,2023,paper,A new Framework for Measuring Re-Identification Risk,CJ Carey; Travis Dick; Alessandro Epasto; Adel Javanmard; Josh Karlin; Shankar Kumar; Andres Munoz Medina; Vahab Mirrokni; Gabriel H. Nunes; Sergei Vassilvitskii; Peilin Zhong,,,regml2023.txt
+1,2023,paper,An Alternative to Regulation: The Case for Public AI,Nicholas Vincent; David Bau; Sarah Schwettmann; Joshua Tan,,,regml2023.txt
+1,2023,paper,Towards Responsible Governance of Biological Design Tools,Richard Moulange; Max Langenkamp; Tessa Alexanian; Samuel Curtis; Morgan Livingston,,,regml2023.txt
+1,2023,paper,"Learning to Walk Impartially on the Pareto Frontier of Fairness, Privacy, and Utility",Mohammad Yaghini; Patty Liu; Franziska Boenisch; Nicolas Papernot,,,regml2023.txt
+1,2023,paper,Can LLM-Generated Misinformation Be Detected?,Canyu Chen; Kai Shu,,,regml2023.txt
+1,2023,paper,Limitations of the “Four-Fifths Rule” and Statistical Parity Tests for Measuring Fairness,Manish Raghavan; Pauline Kim,,,regml2023.txt
+1,2023,paper,Navigating Dataset Documentation in ML: A Large-Scale Analysis of Dataset Cards on Hugging Face,Xinyu Yang; Weixin Liang; James Zou,,,regml2023.txt
+1,2023,paper,Towards a Post-Market Monitoring Framework for Machine Learning-based Medical Devices: A case study,Jean Feng; Adarsh Subbaswamy; Alexej Gossmann; Harvineet Singh; Berkman Sahiner; Mi-Ok Kim; Gene Pennello; Nicholas Petrick; Romain Pirracchio; Fan Xia,,,regml2023.txt
+1,2023,paper,Is EMA Robust? Examining the Robustness of Data Auditing and a Novel Non-calibration Extension,Ayush Alag; Yangsibo Huang; Kai Li,,,regml2023.txt
+1,2023,paper,Algorithmically Mediated User Relations: Exploring Data's Relationality in Recommender Systems,Athina Kyriakou; Oana Inel; Asia Biega; Abraham Bernstein,,,regml2023.txt
+1,2023,paper,Scaling up Trustless DNN Inference with Zero-Knowledge Proofs,Daniel Kang; Tatsunori Hashimoto; Ion Stoica; Yi Sun,,,regml2023.txt
+1,2023,paper,Racial Disregard in Algorithmic Fairness,Jamelle Watson-Daniels; Alexander Tolbert,,,regml2023.txt
+1,2023,paper,Outliers Exist: What Happens if You are a Data-Driven Exception?,Sarah Cen; Manish Raghavan,,,regml2023.txt
+1,2023,paper,Membership Inference Attack on Diffusion Models via Quantile Regression,Steven Wu; Shuai Tang; Sergul Aydore; Michael Kearns; Aaron Roth,,,regml2023.txt
+1,2023,paper,PROSAC: Provably Safe Certification for Machine Learning Models under Adversarial Attacks,Ziquan Liu; zhuo zhi; Ilija Bogunovic; Carsten Gerner-Beuerle; Miguel Rodrigues,,,regml2023.txt
+1,2023,paper,Where did you learn that?: Tracing the Impact of Training Data with Diffusion Model Ensembles,Zheng Dai; Rui-Jie Yew; David Gifford,,,regml2023.txt
+1,2023,paper,Merging (EU)-Regulation and Model Reporting,Danilo Brajovic; Vincent Philipp Göbels; Janika Kutz; Marco Huber,,,regml2023.txt
+1,2023,paper,Missing Value Chain in Generative AI Governance: China as an example,Yulu Pi,,,regml2023.txt
+1,2023,paper,Assessing AI Impact Assessments: A Classroom Study,Nari Johnson; Hoda Heidari,,,regml2023.txt
+1,2023,paper,SILO Language Models: Isolating Legal Risk In a Nonparametric Datastore,Sewon Min; Suchin Gururangan; Eric Wallace; Weijia Shi; Hannaneh Hajishirzi; Noah Smith; Luke Zettlemoyer,,,regml2023.txt
+1,2023,paper,Assessing the Impact of Distribution Shift on Reinforcement Learning Performance,Ted Fujimoto; Joshua Suetterlein; Samrat Chatterjee; Auroop Ganguly,,,regml2023.txt
+1,2023,session,Organizers,,,,regml2023.txt
+1,2023,talk,Organizing committee,Jiaqi Ma (organizer); Chirag Agarwal (organizer); Sarah Tan (organizer); Himabindu Lakkaraju (organizer); Usha Bhalla (organizer); Zana Bucinca (organizer); Zixi Chen (organizer); Junwei Deng (organizer); Xudong Shen (organizer); Varshini Subhash (organizer),Organizers,,regml2023.txt
+2,2024,paper,Interactive Discussion on A Path for Science‑ and Evidence‑based AI Policy,Dawn Song; Rishi Bommasani,,,regml2024.txt
+2,2024,paper,Navigating the Future of AI Regulation and Governance - Global Perspectives and Challenges,Rob Reich; Gillian Hadfield; Surdas Mohit; Wan Sie Lee; Sella Nevo; Savannah Thais,,,regml2024.txt
+2,2024,paper,GPAI Evaluations Standards Taskforce: towards effective AI governance,Patricia Paskov; Lukas Berglund; Everett Smith; Lisa Soder,,,regml2024.txt
+2,2024,paper,Powering LLM Regulation through Data: Bridging the Gap from Compute Thresholds to Customer Experiences,Wesley Pasfield,,,regml2024.txt
+2,2024,paper,Feature Responsiveness Scores: Model-Agnostic Explanations for Recourse,Seung Hyun Cheon; Anneke Wernerfelt; Sorelle Friedler; Berk Ustun,,,regml2024.txt
+2,2024,paper,CopyBench: Measuring Literal and Non-Literal Reproduction of Copyright-Protected Text in Language Model Generation,Tong Chen; Akari Asai; Niloofar Mireshghallah; Sewon Min; James Grimmelmann; Yejin Choi; Hannaneh Hajishirzi; Luke Zettlemoyer; Pang Wei Koh,,,regml2024.txt
+2,2024,paper,Exploiting Interpretable Capabilities with Concept-Enhanced Diffusion and Prototype Networks,Alba Carballo Castro; Sonia Laguna; Moritz Vandenhirtz; Julia Vogt,,,regml2024.txt
+2,2024,paper,Public Procurement for Responsible AI? Understanding U.S. Cities' Practices and Needs,Nari Johnson; Elise Silva; Harrison Leon; Motahhare Eslami; Beth Schwanke; Ravit Dotan; Hoda Heidari,,,regml2024.txt
+2,2024,paper,Influence-based Attributions can be Manipulated,Chhavi Yadav; Ruihan Wu; Kamalika Chaudhuri,,,regml2024.txt
+2,2024,paper,Mitigating Bias in Facial Recognition Systems: Centroid Fairness Loss Optimization,Jean-Rémy Conti; Stephan Clémençon,,,regml2024.txt
+2,2024,paper,A False Sense of Privacy: Evaluating Textual Data Sanitization Beyond Surface-level Privacy Leakage,Rui Xin; Niloofar Mireshghallah; Stella Li; Hyunwoo Kim; Michael Duan; Yejin Choi; Yulia Tsvetkov; Sewoong Oh; Pang Wei Koh,,,regml2024.txt
+2,2024,paper,Non-Interactive and Publicly Verifiable Zero-Knowledge Proof for Fair Decision Trees,Elisaweta Masserova; Antigoni Polychroniadou; Akira Takahashi,,,regml2024.txt
+2,2024,paper,"Regulation of Algorithmic Collusion, Refined: Testing Worst-case Calibrated Regret",Jason Hartline; Chang Wang; Chenhao Zhang,,,regml2024.txt
+2,2024,paper,FairProof : Confidential and Certifiable Fairness for Neural Networks,Chhavi Yadav; Amrita Roy Chowdhury; Dan Boneh; Kamalika Chaudhuri,,,regml2024.txt
+2,2024,paper,Optimal Selection Using Algorithmic Rankings with Side Information,Kate Donahue; Nicole Immorlica; Brendan Lucier,,,regml2024.txt
+2,2024,paper,Active Fourier Auditor for Estimating Distributional Properties of ML Models,Ayoub Ajarra; Bishwamittra Ghosh; Debabrota Basu,,,regml2024.txt
+2,2024,paper,Position: Participatory Assessment of Large Language Model Applications in an Academic Medical Center,Giorgia Carra; Bogdan Kulynych; François Bastardot; Noémie Boillat-Blanco; Jean Raisaro,,,regml2024.txt
+2,2024,paper,Towards Safe Multilingual Frontier AI,Arturs Kanepajs; Vladimir Ivanov; Richard Moulange,,,regml2024.txt
+2,2024,paper,Knowledge Distillation-Based Model Extraction Attack using GAN-based Private Counterfactual Explanations,Fatima Ezzeddine; Omran Ayoub; Silvia Giordano,,,regml2024.txt
+2,2024,paper,The Data Minimization Principle in Machine Learning,Prakhar Ganesh; Cuong Tran; Reza Shokri; Nando Fioretto,,,regml2024.txt
+2,2024,paper,Verification methods for international AI agreements,Akash Wasil; Thomas Reed; Jack Miller; Peter Barnett,,,regml2024.txt
+2,2024,paper,AI-Generated Content and Public Persuasion: The Limited Effect of AI Authorship Labels,Isabel Gallegos; Chen Shani; Weiyan Shi; Federico Bianchi; Robb Willer; Dan Jurafsky,,,regml2024.txt
+2,2024,paper,Foundation Models and the EU AI Act,Rishi Bommasani; Alice Hau; Kevin Klyman; Percy Liang,,,regml2024.txt
+2,2024,paper,"Responsible Artificial Intelligence (RAI) in US Federal Government : Principles, Policies, and Practices",Atul Rawal; Katie Johnson; Curtis Mitchell; Michael Walton; Diamond Nwankwo,,,regml2024.txt
+2,2024,paper,Generative AI regulation can learn from social media regulation,Ruth Elisabeth Appel,,,regml2024.txt
+2,2024,paper,How Many Van Goghs Does It Take to Van Gogh? Finding the Imitation Threshold,Sahil Verma; Royi Rassin; Arnav Das; Gantavya Bhatt; Preethi Seshadri; Chirag Shah; Jeff A Bilmes; Hannaneh Hajishirzi; Yanai Elazar,,,regml2024.txt
+2,2024,paper,Policy Trees for Prediction: Interpretable and Adaptive Model Selection for Machine Learning,Matthew Peroni; Dimitris Bertsimas,,,regml2024.txt
+2,2024,paper,Quantifying Variance in Evaluation Benchmarks,Lovish Madaan; Aaditya Singh; Rylan Schaeffer; Andrew Poulton; Sanmi Koyejo; Pontus Lars Erik Saito Stenetorp; Sharan Narang; Dieuwke Hupkes,,,regml2024.txt
+2,2024,paper,Towards Data Governance of Frontier AI Models,Jason Hausenloy; Duncan McClements; Madhavendra Thakur,,,regml2024.txt
+2,2024,paper,Fairness Implications of Machine Unlearning: Bias Risks in Removing NSFW Content from Text-to-Image Models,Xiwen Wei; Guihong Li; Radu Marculescu,,,regml2024.txt
+2,2024,paper,Declare and Justify: Explicit assumptions in AI evaluations are necessary for effective regulation,Peter Barnett; Lisa Thiergart,,,regml2024.txt
+2,2024,paper,Integration of Generative AI in the Digital Markets Act: Contestability and Fairness from a Cross-Disciplinary Perspective,Ayse Yasar; Andrew Chong; Evan Dong; Thomas Gilbert; Carlos Mougan; Xudong Shen; Shubham Singh; Ana-Andreea Stoica; Savannah Thais,,,regml2024.txt
+2,2024,paper,Promoting User Data Autonomy During the Dissolution of a Monopolistic Firm,Rushabh Solanki; Elliot Creager,,,regml2024.txt
+2,2024,paper,A Black-Box Watermarking Modulation for Semantic Segmentation Models,Mohammed Lansari; Lucas Mattioli; Boussad ADDAD; Paul-Marie RAFFI; Martin Gonzalez; Katarzyna Kapusta,,,regml2024.txt
+2,2024,paper,Position: Challenges and Opportunities for Differential Privacy in the U.S. Federal Government,Amol Khanna; Adam Mccormick; Andre Nguyen; Christopher Aguirre; Edward Raff,,,regml2024.txt
+2,2024,paper,LLM-Generated Black-box Explanations Can Be Adversarially Helpful,Rohan Deepak Ajwani; Shashidhar Reddy Javaji; Frank Rudzicz; Zining Zhu,,,regml2024.txt
+2,2024,paper,Weak-to-Strong Confidence Prediction,Tracy Zhu; Yukai Yang; Marco Morucci; Tim G. J. Rudner,,,regml2024.txt
+2,2024,paper,An Autonomy-Based Classification: Liability in the Age of AI Agents,Julia Smakman; Lisa Soder; Connor Dunlop; Weiwei Pan; Siddharth Swaroop,,,regml2024.txt
+2,2024,paper,Examining Data Compartmentalization for AI Governance,Nicole Mitchell; Eleni Triantafillou; Peter Kairouz,,,regml2024.txt
+2,2024,paper,Fundamental Limits in the Search for Less Discriminatory Algorithms—and How to Avoid Them,Benjamin Laufer; Manish Raghavan; Solon Barocas,,,regml2024.txt
+2,2024,paper,Homogeneous Algorithms Can Reduce Competition in Personalized Pricing,Nathanael Jo; Kathleen Creel; Ashia Wilson; Manish Raghavan,,,regml2024.txt
+2,2024,paper,Compliance Cards: Automated EU AI Act Compliance Analyses amidst a Complex AI Supply Chain,Bill Marino; Yaqub Chaudhary; Yulu Pi; Rui-Jie Yew; Preslav Aleksandrov; Carwyn Rahman; William Shen; Isaac Robinson; Nicholas Lane,,,regml2024.txt
+2,2024,paper,"Multilingual Compliance: A Comparative Study of Privacy Policies in Chinese, Japanese, and Korean",Muhammad Hassan; Phillip Nakamura; Yuanye Ma,,,regml2024.txt
+2,2024,paper,vTune: Verification of fine-tuning through backdooring,Eva Zhang; Akilesh Potti; Micah Goldblum,,,regml2024.txt
+2,2024,paper,Robustness and Cybersecurity in the EU Artificial Intelligence Act,Henrik Nolte; Miriam Rateike; Michèle Finck,,,regml2024.txt
+2,2024,paper,IDs for AI Systems,Alan Chan; Noam Kolt; Peter Wills; Usman Anwar; Christian Schroeder de Witt; Nitarshan Rajkumar; Lewis Hammond; David Krueger; Lennart Heim; Markus Anderljung,,,regml2024.txt
+2,2024,session,Talks and panels,,,,regml2024.txt
+2,2024,invited,Talk,Rumman Chowdhury,Talks and panels,,regml2024.txt
+2,2024,talk,Why and how to regulate Frontier AI?,Yoshua Bengio,Talks and panels,,regml2024.txt
+2,2024,talk,The Challenges of Pre-Deployment Regulability for General-purpose AI Systems,Peter Henderson,Talks and panels,,regml2024.txt
+2,2024,talk,Real World Matters: What Actually Happens When People Use AI? The NIST Assessing Risks and Impacts of AI (ARIA) Program,Reva Schwartz,Talks and panels,,regml2024.txt
+2,2024,session,Organizers,,,,regml2024.txt
+2,2024,talk,Organizing committee,Jiaqi Ma (organizer); Chirag Agarwal (organizer); Sarah Tan (organizer); Himabindu Lakkaraju (organizer); Usha Bhalla (organizer); Zana Bucinca (organizer); Junwei Deng (organizer); Alex Oesterling (organizer); Shichang (Ray) Zhang (organizer),Organizers,,regml2024.txt
+3,2025,paper,Military AI Cyber Agents (MAICAs) Constitute a Global Threat to Critical Infrastructure,Timothy Dubber; Seth Lazar,,,regml2025.txt
+3,2025,paper,Regulating the Agency of LLM-based Agents,Seán Boddy; Joshua Joseph,,,regml2025.txt
+3,2025,paper,"AI, Climate, and Transparency: Operationalizing and Improving the AI Act",Nicolas Alder; Kai Ebert; Ralf Herbrich; Philipp Hacker,,,regml2025.txt
+3,2025,paper,ValueDCG: Framework for Investigating Human Value Understanding Ability of Language Models through Discriminator-Critique Gap,Zhaowei Zhang; Fengshuo Bai; Jun Gao; Yaodong Yang,,,regml2025.txt
+3,2025,paper,AgentCrypt: Advancing Privacy and (Secure) Computation in AI Agent Collaboration,Harish Karthikeyan; Yue Guo; Udari Sehwag; Leo de Castro; Antigoni Polychroniadou; Leo Ardon; Sumitra Ganesh,,,regml2025.txt
+3,2025,paper,Differentially Private Adaptation of Diffusion Models via Noisy Aggregated Embeddings,Pura Peetathawatchai; Wei-Ning Chen; Berivan Isik; Sanmi Koyejo; Albert No,,,regml2025.txt
+3,2025,paper,A Framework for the Categorisation of General-Purpose AI Models under the EU AI Act,Lorenzo Pacchiardi; John Burden; Fernando Martínez-Plumed; José Hernández-Orallo; Emilia Gomez; David Fernández-Llorca,,,regml2025.txt
+3,2025,paper,Are You Getting What You Pay For? Auditing Model Substitution in LLM APIs,Will Cai; Tianneng Shi; Xuandong Zhao; Dawn Song,,,regml2025.txt
+3,2025,paper,Interpreting and Steering LLMs with Mutual Information-based Explanations on Sparse Autoencoders,Xuansheng Wu; Jiayi Yuan; Wenlin Yao; Xiaoming Zhai; Ninghao Liu,,,regml2025.txt
+3,2025,paper,LatentGuard: Controllable Latent Steering for Robust Refusal of Attacks and Reliable Response Generation,Huizhen Shu; xuying li; Zhuo Li,,,regml2025.txt
+3,2025,paper,ENCORE: Entropy-guided Reward Composition for Multi-head Safety Reward Models,Xiaomin Li; Xupeng Chen; Jingxuan Fan; Eric Hanchen Jiang; Mingye Gao,,,regml2025.txt
+3,2025,paper,Scratchpad Thinking: Alternation Between Storage and Computation in Latent Reasoning Models,Sayam Goyal; Brad Peters; Maria Emilia Granda; Akshath Narmadha; Dharunish Yugeswardeenoo; Callum McDougall; Sean O'Brien; Ashwinee Panda; Kevin Zhu; Cole Blondin,,,regml2025.txt
+3,2025,paper,PersonaTeaming: Exploring How Introducing Personas Can Improve Automated AI Red-Teaming,Wesley Deng; Sunnie S. Y. Kim; Akshita Jha; Kenneth Holstein; Motahhare Eslami; Lauren Wilcox; Leon Gatys,,,regml2025.txt
+3,2025,paper,Specifying Computational Compliance for AI: Blueprint for a New Research Domain,Bill Marino; Nicholas Lane,,,regml2025.txt
+3,2025,paper,HashMark: Watermarking Tabular/Synthetic Data For Machine Learning Via Cryptographic Hash Functions,Harish Karthikeyan; Leo de Castro; Antigoni Polychroniadou,,,regml2025.txt
+3,2025,paper,"Local Differences, Global Lessons: Insights from Organisation Policies for Legislation",Lucie-Aimée Kaffee; Pepa Atanasova; Anna Rogers,,,regml2025.txt
+3,2025,paper,Debugging Concept Bottleneck Models through Removal and Retraining,Eric Enouen; Sainyam Galhotra,,,regml2025.txt
+3,2025,paper,How do data owners say no? A case study of data consent mechanisms in web-scraped vision-language AI training datasets,Chung Peng Lee; Rachel Hong; Harry H. Jiang; Aster Plotnik; William Agnew; Jamie Morgenstern,,,regml2025.txt
+3,2025,paper,SemScore: Practical Explainable AI through Quantitative Methods to Measure Semantic Spuriosity,Jovin Leong; Wei May Chen; Tiong Kai Tan,,,regml2025.txt
+3,2025,paper,Data Forging Attacks on Cryptographic Model Certification,Carter Luck; Olive Franzese; Elisaweta Masserova; Akira Takahashi; Antigoni Polychroniadou,,,regml2025.txt
+3,2025,paper,SPEAR++: Scaling Gradient Inversion via Sparsely-Used Dictionary Learning,Alexander Bakarsky; Dimitar I. Dimitrov; Maximilian Baader; Martin Vechev,,,regml2025.txt
+3,2025,paper,Statutory Construction and Interpretation for Artificial Intelligence,Luxi He; Nimra Nadeem; Michel Liao; Howard Chen; Danqi Chen; Peter Henderson,,,regml2025.txt
+3,2025,paper,Anatomy of a Machine Learning Ecosystem: 2 Million Models on Hugging Face,Hamidah Oderinwale; Benjamin Laufer; Jon Kleinberg,,,regml2025.txt
+3,2025,paper,EU-Agent-Bench: Measuring Illegal Behavior of LLM Agents Under EU Law,Ilija Lichkovski; Alexander Müller; Mariam Ibrahim; Tiwai Mhundwa,,,regml2025.txt
+3,2025,paper,SpecEval: Evaluating Model Adherence to Behavior Specifications,Ahmed Ahmed; Kevin Klyman; Yi Zeng; Sanmi Koyejo; Percy Liang,,,regml2025.txt
+3,2025,paper,The Contribution of XAI for the Safe Development and Certification of AI: An Expert-Based Analysis,Benjamin Fresz; Vincent Philipp Göbels; Safa Omri; Danilo Brajovic; Andreas Aichele; Janika Kutz; Jens Neuhüttler; Marco Huber,,,regml2025.txt
+3,2025,paper,From Proposals to Enactment: The Procedural Bottleneck in AI Safety Regulation,Mansur Khan; Mehmet Efe Akengin; Ahmad Rushdi,,,regml2025.txt
+3,2025,paper,How Data-Related AI Research can Support Technical Solutions for Regulatory Compliance,Danilo Brajovic; David Kreplin; Marco Huber,,,regml2025.txt
+3,2025,paper,Perspective: Lessons from Cybersecurity for Biological AI Safety and Regulation,Azmine Toushik Wasi; Mst Islam,,,regml2025.txt
+3,2025,paper,The Hidden Cost of Modeling $P(X)$: Membership Inference Attacks in Generative Text Classifiers,Owais Makroo; Karan Gupta; Siva Rajesh Kasa; Sumegh Roychowdhury; Pattisapu Priyatam; SANTHOSH KASA; Sumit Negi,,,regml2025.txt
+3,2025,paper,Deepfakes in Political Manipulation: Evaluating Risks Under the AI Act,Mst Islam; Azmine Toushik Wasi,,,regml2025.txt
+3,2025,paper,Position: Bridge the Gaps between Machine Unlearning and AI Regulation,Bill Marino; Meghdad Kurmanji; Nicholas Lane,,,regml2025.txt
+3,2025,paper,MaskSQL: Safeguarding Privacy for LLM-Based Text-to-SQL via Abstraction,Sepideh Abedini; Shubhankar Mohapatra; David B. Emerson; Masoumeh Shafieinejad; Jesse Cresswell; Xi He,,,regml2025.txt
+3,2025,paper,Explanation-Driven Counterfactual Testing for Faithfulness in Vision-Language Model Explanations,Sihao Ding; Santosh Vasa; Aditi Ramadwar,,,regml2025.txt
+3,2025,paper,"The Model Openness Framework: Promoting Completeness and Openness for Reproducibility, Transparency, and Usability in Artificial Intelligence",Matt White; Cailean Osborne; Xiaoyang Liu; Keyi Wang; Sachin Varghese,,,regml2025.txt
+3,2025,paper,The Backfiring Effect of Weak AI Safety Regulation,Benjamin Laufer; Jon Kleinberg; Hoda Heidari,,,regml2025.txt
+3,2025,paper,Inducing Uncertainty on Open-Weight Models for Test-Time Privacy in Image Recognition,Muhammad Ashiq; Peter Triantafillou; Hung Tseng; Grigorios Chrysos,,,regml2025.txt
+3,2025,paper,Cost Efficient Fairness Audit Under Partial Feedback,Nirjhar Das; mohit sharma; Praharsh Nanavati; Kirankumar Shiragur; Amit Deshpande,,,regml2025.txt
+3,2025,paper,Beware! The AI Act Can Also Apply to Your AI Research Practices,Alina Wernick; Kristof Meding,,,regml2025.txt
+3,2025,paper,Policy-as-Prompt: Turning AI Governance Rules into Guardrails for AI Agents,Gauri Kholkar; Ratinder Ahuja,,,regml2025.txt
+3,2025,paper,On the Regulatory Potential of User Interfaces for AI Agent Governance,Kevin Feng; Tae Soo Kim; Rock Yuren Pang; Faria Huq; Tal August; Amy Zhang,,,regml2025.txt
+3,2025,paper,Refining Inverse Constitutional AI for Dataset Validation under the EU AI Act,Carl-Leander Henneking; Claas Beger,,,regml2025.txt
+3,2025,paper,Emergency Response Measures for Catastrophic Risk,James Zhang; Miles Kodama; Zongze Wu; Michael Chen; Yue Zhu; Geng Hong,,,regml2025.txt
+3,2025,paper,Auditable AI Literacy Interventions: Embedding Regulatory Principles into Higher Education,Edisy Kin Wai Chan; Beatrice Yan-yan Dang,,,regml2025.txt
+3,2025,paper,StealthEval: A Probe-Rewrite-Evaluate Workflow for Reliable Benchmarks,Lang Xiong; Nishant Bhargava; Jeremy Chang; Jianhang Hong; Haihao Liu; Kevin Zhu,,,regml2025.txt
+3,2025,paper,Harmful Information Management Practices in Frontier AI Development,Carson Ezell; Benjamin Bucknall,,,regml2025.txt
+3,2025,paper,Check Yourself Before You Wreck Yourself: Selectively Quitting Improves LLM Agent Safety,Vamshi Krishna Bonagiri; Ponnurangam Kumaraguru; Khanh Nguyen; Benjamin Plaut,,,regml2025.txt
+3,2025,paper,Examining the Vulnerability of Multi-Agent Medical Systems to Human Interventions for Clinical Reasoning,Benjamin Liu; Dillon Mehta; Rishi Malhotra; Adam Zobian; Yong Tan; Samir Chopra; Daniella Rand; Natalie Pang; Abhiram Gudimella; Raghav Thallapragada; Derek Jiu; Kevin Zhu,,,regml2025.txt
+3,2025,paper,Do AI Companies Make Good on Voluntary Commitments to the White House?,Jennifer Wang; Kayla Huang; Kevin Klyman; Rishi Bommasani,,,regml2025.txt
+3,2025,paper,The Right to be Forgotten in Pruning: Unveil Machine Unlearning on Sparse Models,Yang Xiao; Gen Li; Jie Ji; Ruimeng Ye; Xiaolong Ma; Bo Hui,,,regml2025.txt
+3,2025,session,Talks and panels,,,,regml2025.txt
+3,2025,invited,"Hallucinations, jailbreaks, and beyond",Yarin Gal,Talks and panels,,regml2025.txt
+3,2025,invited,Technical safeguards from epistemically cautious AI: Scientist AI,Yoshua Bengio,Talks and panels,,regml2025.txt
+3,2025,invited,Observations at the Intersection of Privacy and Machine Learning,Gary Howarth,Talks and panels,,regml2025.txt
+3,2025,invited,"Guarding the Age of Agents: Advancing Risk Assessment, Guardrails, and Security Certification",Bo Li,Talks and panels,,regml2025.txt
+3,2025,talk,(When) Should We Delegate AI Governance to AIs? Some Lessons from Administrative Law,Nicholas Caputo,Talks and panels,,regml2025.txt
+3,2025,talk,It's complicated. The relationship of algorithmic fairness and non-discrimination regulations for high-risk systems in the EU AI Act,Kristof Meding,Talks and panels,,regml2025.txt
+3,2025,talk,Empirical Evidence for Alignment Faking in a Small LLM and Prompt-Based Mitigation Techniques,Jeanice Koorndijk,Talks and panels,,regml2025.txt
+3,2025,panel,"The AI Wars: Regulation, Open Science, and the Race for Global Power",Rich Caruana; Jiahao Chen; Avijit Ghosh; melissa g fabros; Ian Eisenberg; Chirag Agarwal,Talks and panels,,regml2025.txt
+3,2025,session,Organizers,,,,regml2025.txt
+3,2025,talk,Organizing committee,Chirag Agarwal (organizer); Jiaqi Ma (organizer); Sarah Tan (organizer); Himabindu Lakkaraju (organizer); Junwei Deng (organizer); Pingbang Hu (organizer); Eileanor LaRocco (organizer); Karolina Naranjo (organizer); Shichang (Ray) Zhang (organizer),Organizers,,regml2025.txt

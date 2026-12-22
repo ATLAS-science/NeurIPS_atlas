@@ -1,0 +1,869 @@
+{
+ "year": 2022,
+ "source": "https://neurips.cc/virtual/2022/calendar",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Invited Talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Could a Large Language Model be Conscious?",
+     "authors": [
+      "David Chalmers {David Chalmers Dblpbbhxegag}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Algorithms On the Bench: Examining Validity of ML Systems in the Public Sphere",
+     "authors": [
+      "Rediet Abebe {Rediet Abebe Dblpbjaxhffc}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Conformal Prediction in 2022",
+     "authors": [
+      "Emmanuel Candes {Emmanuel Candès Dblpeedxfgeb}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Interaction-Centric AI",
+     "authors": [
+      "Juho Kim"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Blueprint for an AI Bill of Rights Making Automated Systems Work for the American People",
+     "authors": [
+      "Alondra Nelson {Alondra Nelson Dblpcbfxggjg}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "The Data-Centric Era: How ML is Becoming an Experimental Science",
+     "authors": [
+      "Isabelle Guyon {Isabelle Guyon Dblpdbxgbhg}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "The Forward-Forward Algorithm for Training Deep Neural Networks",
+     "authors": [
+      "Geoffrey Hinton {Geoffrey E. Hinton Dblpbaxdcei}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: The Role of Meta-learning for Few-shot Learning",
+     "authors": [
+      "Eleni Triantafillou {Eleni Triantafillou Dblpbidxieda}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Lifelong Learning Machines",
+     "authors": [
+      "Tyler Hayes",
+      "Dhireesha Kudithipudi {Dhireesha Kudithipudi Dblpcexhei}",
+      "Gido van de Ven {Gido van de Ven Dblpcdjxgabi}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Foundational Robustness of Foundation Models",
+     "authors": [
+      "Pin-Yu Chen {Pin-Yu Chen Dblpdjxijgj}",
+      "Sijia Liu {Sijia Liu Dblpbcixgjhcyb}",
+      "Sayak Paul {Sayak Paul Dblpcebxjgag}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Advances in NLP and their Applications to Healthcare",
+     "authors": [
+      "Ndapa Nakashole {Ndapandula Nakashole Dblpjixfd}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Probabilistic Circuits: Representations, Inference, Learning and Applications",
+     "authors": [
+      "Antonio Vergari {Antonio Vergari Dblpbghxdcbe}",
+      "YooJung Choi {YooJung Choi Dblpcaexcjdh}",
+      "Robert Peharz {Robert Peharz Dblpdaxjcdc}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Neurosymbolic Programming",
+     "authors": [
+      "Swarat Chaudhuri {Swarat Chaudhuri Dblpdhxgbaa}",
+      "Jennifer J Sun {Jennifer J. Sun Dblpcdcxbfgd}",
+      "Armando Solar-Lezama {Armando Solar-Lezama Dblpjfxgjbj}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Incentive-Aware Machine Learning: A Tale of Robustness, Fairness, Improvement, and Performativity",
+     "authors": [
+      "Chara Podimata {Chara Podimata Dblpcajxjhfc}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Advances in Bayesian Optimization",
+     "authors": [
+      "Janardhan Rao Doppa {Jana Doppa Dblpddxidff}",
+      "Virginia Aglietti {Virginia Aglietti Dblpccaxffjd}",
+      "Jacob Gardner {Jacob R. Gardner Dblpbeexhhhd}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Algorithmic fairness: at the intersections",
+     "authors": [
+      "Golnoosh Farnadi {Golnoosh Farnadi Dblpbeixbdjh}",
+      "Q.Vera Liao {Q. Vera Liao Dblpabxhjif}",
+      "Elliot Creager {Elliot Creager Dblpbicxcaff}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Creative Culture and Machine Learning",
+     "authors": [
+      "Negar Rostamzadeh {Negar Rostamzadeh Dblpbcgxajic}",
+      "Cheng-Zhi Anna Huang {Anna Huang Dblpfjxjaag}",
+      "Mark Riedl {Mark Riedl Dblpecexgibe}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Data Compression with Machine Learning",
+     "authors": [
+      "Karen Ullrich {Karen Ullrich Dblpbffxiacf}",
+      "Yibo Yang {Yibo Yang Dblpcixhhbh}",
+      "Stephan Mandt {Stephan Mandt Dblpbehxfabi}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Fair and Socially Responsible ML for Recommendations: Challenges and Perspectives",
+     "authors": [
+      "Ashudeep Singh {Ashudeep Singh Dblpbdbxcjce}",
+      "Manish Raghavan {Manish Raghavan Dblpbedxjech}",
+      "Hannah Korevaar {Hannah Korevaar Dblpdehxiacg}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Theory and Practice of Efficient and Accurate Dataset Construction",
+     "authors": [
+      "Frederic Sala {Frederic Sala Dblpbddxdgac}",
+      "Ramya Korlakai Vinayak {Ramya Korlakai Vinayak Dblpbeixjgcg}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Competitions",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Competition: NeurIPS 2022 Competition Track: Overview & Results",
+     "authors": [
+      "Marco Ciccone {Marco Ciccone Dblpbjbxjdhf} [organizer]",
+      "Gustavo Stolovitzky {Gustavo Stolovitzky Dblpsxgstolovitzky} [organizer]",
+      "Jake Albrecht {Jake Albrecht Dblpdehxcjjj} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Competition: IGLU: Interactive Grounded Language Understanding in a Collaborative Environment",
+     "authors": [
+      "Julia Kiseleva {Julia Kiseleva Dblpjjxdeeg} [organizer]",
+      "Alexey Skrynnik {Alexey Skrynnik Dblpcccxcgji} [organizer]",
+      "Artem Zholus {Artem Zholus Dblpcgcxdgha} [organizer]",
+      "Shrestha Mohanty {Shrestha Mohanty Dblpcbcxafga} [organizer]",
+      "Negar Arabzadeh {Negar Arabzadeh Dblpccixcfhb} [organizer]",
+      "Marc-Alexandre Côté {Marc-Alexandre Côté Dblpbbixjgdg} [organizer]",
+      "Mohammad Aliannejadi {Mohammad Aliannejadi Dblpbhixgaai} [organizer]",
+      "Milagro Teruel {Milagro Teruel Dblpcabxfbjd} [organizer]",
+      "Ziming Li {Ziming Li Dblpgbxfacfyb} [organizer]",
+      "Mikhail Burtsev {Mikhail Burtsev Dblpifxfecf} [organizer]",
+      "Maartje Anne ter Hoeve [organizer]",
+      "Zoya Volovikova {Zoya Volovikova Dblpdcbxbhbd} [organizer]",
+      "Aleksandr Panov {Aleksandr Panov Dblpbhhxjjhf} [organizer]",
+      "Yuxuan Sun {Yuxuan Sun Dblpbjexdahjye} [organizer]",
+      "arthur szlam {Arthur Szlam Dblpccxghdd} [organizer]",
+      "Ahmed Awadallah {Ahmed Hassan Awadallah Dblpbehxjbei} [organizer]",
+      "Kavya Srinet {Kavya Srinet Dblpcahxichj} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Competition: Cross-Domain MetaDL: Any-Way Any-Shot Learning Competition with Novel Datasets from Practical Domains",
+     "authors": [
+      "Dustin Carrión-Ojeda {Dustin Carrión-Ojeda Dblpcgbxcaah} [organizer]",
+      "Ihsan Ullah {Ihsan Ullah Dblpddxheff} [organizer]",
+      "Sergio Escalera {Sergio Escalera Dblphhxffch} [organizer]",
+      "Isabelle Guyon {Isabelle Guyon Dblpdbxgbhg} [organizer]",
+      "Felix Mohr {Felix Mohr Dblpbeaxcbhc} [organizer]",
+      "Manh Hung Nguyen {Manh Hung Nguyen Dblphcxjejf} [organizer]",
+      "Joaquin Vanschoren {Joaquin Vanschoren Dblpifxfaef} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Competition: Traffic4cast 2022 – Predict Dynamics along Graph Edges from Sparse Node Data: Whole City Traffic and ETA from simple Road Counters",
+     "authors": [
+      "Moritz Neun {Moritz Neun Dblpchxhabg} [organizer]",
+      "Christian Eichenberger {Christian Eichenberger Dblpgbxhchi} [organizer]",
+      "Michael Kopp {Michael Kopp Dblpbfaxcgifyb} [organizer]",
+      "David Kreil {David P. Kreil Dblpbfxbgec} [organizer]",
+      "Sepp Hochreiter {Sepp Hochreiter Dblphxsepphochreiter} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Competition: Real Robot Challenge III - Learning Dexterous Manipulation from Offline Data in the Real World",
+     "authors": [
+      "Nico Gürtler {Nico Gürtler Dblpccdxeagd} [organizer]",
+      "Georg Martius {Georg Martius Dblpehxchag} [organizer]",
+      "Sebastian Blaes {Sebastian Blaes Dblpbgdxibbh} [organizer]",
+      "Pavel Kolev {Pavel Kolev Dblpbfdxfibi} [organizer]",
+      "Cansu Sancaktar {Cansu Sancaktar Dblpcfgxfdef} [organizer]",
+      "Stefan Bauer {Stefan Bauer Dblpefxjbba} [organizer]",
+      "Manuel Wuethrich [organizer]",
+      "Markus Wulfmeier {Markus Wulfmeier Dblpbggxbffc} [organizer]",
+      "Martin Riedmiller {Martin A. Riedmiller Dblprxmartinariedmiller} [organizer]",
+      "Arthur Allshire {Arthur Allshire Dblpcijxbgdj} [organizer]",
+      "Annika Buchholz {Annika Buchholz Dblpdacxdfih} [organizer]",
+      "Bernhard Schölkopf {Bernhard Schölkopf Dblpjhxbbj} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Competition: The MineRL BASALT Competition on Fine-tuning from Human Feedback",
+     "authors": [
+      "Anssi Kanervisto {Anssi Kanervisto Dblpbigxhhig} [organizer]",
+      "Stephanie Milani {Stephanie Milani Dblpcdjxgadh} [organizer]",
+      "Karolis Ramanauskas {Karolis Ramanauskas Dblpcjexeicd} [organizer]",
+      "Byron Galbraith {Byron Galbraith Dblpcadxjebf} [organizer]",
+      "Steven Wang {Steven Wang Dblpjfxbehc} [organizer]",
+      "Brandon Houghton {Brandon Houghton Dblpcdjxgagf} [organizer]",
+      "Sharada Mohanty {Sharada P. Mohanty Dblpbhjxccad} [organizer]",
+      "Rohin Shah {Rohin Shah Dblpbefxbaaj} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Competition: Causal Insights for Learning Paths in Education",
+     "authors": [
+      "Wenbo Gong {Wenbo Gong Dblpcccxdcgfyb} [organizer]",
+      "Digory Smith {Digory Smith Dblpdchxggfe} [organizer]",
+      "Jack Wang [organizer]",
+      "Simon Woodhead {Simon Woodhead Dblpfcxbaifeyc} [organizer]",
+      "Nick Pawlowski {Nick Pawlowski Dblpbjixbaea} [organizer]",
+      "Joel Jennings {Joel Jennings Dblpcbhxbjje} [organizer]",
+      "Cheng Zhang {Cheng Zhang Dblpicxgdieyf} [organizer]",
+      "Craig Barton {Craig Barton Dblpchbxaaca} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Competition: Driving SMARTS",
+     "authors": [
+      "Amir Rasouli {Amir Rasouli Dblpbefxhgeh} [organizer]",
+      "Matthew Taylor {Matthew Taylor Dblpbdxhafg} [organizer]",
+      "Iuliia Kotseruba {Iuliia Kotseruba Dblpbigxibfj} [organizer]",
+      "Tianpei Yang {Tianpei Yang Dblpbiexiccb} [organizer]",
+      "Randolph Goebel {Randolph Goebel Dblpeadxbdjb} [organizer]",
+      "Soheil Mohamad Alizadeh Shabestary {Soheil Alizadeh Dblpcdbxfhed} [organizer]",
+      "Montgomery Alban {Montgomery Alban Dblpchhxaggg} [organizer]",
+      "Florian Shkurti {Florian Shkurti Dblpcbxbaddd} [organizer]",
+      "Liam Paull {Liam Paull Dblpfexheic} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Competition: MyoChallenge: Learning contact-rich manipulation using a musculoskeletal hand",
+     "authors": [
+      "Vittorio Caggiano {Vittorio Caggiano Dblphaxcgic} [organizer]",
+      "Guillaume Durandau {Guillaume Durandau Dblpbefxhgdd} [organizer]",
+      "Seungmoon Song {Seungmoon Song Dblpaexfbj} [organizer]",
+      "Yuval Tassa {Yuval Tassa Dblpcaxeebf} [organizer]",
+      "Massimo Sartori {Massimo Sartori Dblpjjxffce} [organizer]",
+      "Vikash Kumar {Vikash Kumar Dblpicxhehf} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Competition: The SENSORIUM competition on predicting large scale mouse primary visual cortex activity",
+     "authors": [
+      "Konstantin Willeke {Konstantin Willeke Dblpcjfxfefj} [organizer]",
+      "Paul Fahey {Paul Fahey Dblpdfxcagc} [organizer]",
+      "Mohammad Bashiri {Mohammad Bashiri Dblpccjxajhb} [organizer]",
+      "Laura Hansel {Laura Hansel Dblpdgcxbiei} [organizer]",
+      "Max Burg {Max F. Burg Dblpdbbxhgbd} [organizer]",
+      "Christoph Blessing {Christoph Blessing Dblpcgexeega} [organizer]",
+      "Santiago Cadena {Santiago A. Cadena Dblpccexacee} [organizer]",
+      "Zhiwei Ding {Zhiwei Ding Dblpbdfxiijc} [organizer]",
+      "Konstantin-Klemens Lurz {Konstantin-Klemens Lurz Dblpcjfxfdee} [organizer]",
+      "Kayla Ponder {Kayla Ponder Dblpdccxeahe} [organizer]",
+      "Subash Prakash {Subash Prakash Dblpdbaxebce} [organizer]",
+      "Kishan Naik {Kishan Naik Dblpdgcxbeeh} [organizer]",
+      "Kantharaju Narayanappa {Kantharaju Narayanappa Dblpchgxgjeb} [organizer]",
+      "Alexander Ecker {Alexander S. Ecker Dblpcgxhcci} [organizer]",
+      "Andreas Tolias {Andreas Tolias Dblpeejxhaaj} [organizer]",
+      "Fabian Sinz {Fabian H. Sinz Dblpfdxfide} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Competition: EURO Meets NeurIPS 2022 Vehicle Routing Competition",
+     "authors": [
+      "Wouter Kool {Wouter Kool Dblpbdaxcegdyb} [organizer]",
+      "Laurens Bliek {Laurens Bliek Dblpbddxifij} [organizer]",
+      "Yingqian Zhang {Yingqian Zhang Dblphixbcgb} [organizer]",
+      "Kevin Tierney {Kevin Tierney Dblpbdxheah} [organizer]",
+      "Eduardo Uchoa {Eduardo Uchoa Dblpjbxcagg} [organizer]",
+      "Thibaut Vidal {Thibaut Vidal Dblpeaxbbeib} [organizer]",
+      "Joaquim Gromicho {Joaquim A. S. Gromicho Dblpchxcggd} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Competition: Multimodal Single-Cell Integration Across Time, Individuals, and Batches",
+     "authors": [
+      "Daniel Burkhardt {Daniel Burkhardt Dblpccexjadi} [organizer]",
+      "Jonathan Bloom {Jonathan Bloom Dblpebxdaj} [organizer]",
+      "Robrecht Cannoodt {Robrecht Cannoodt Dblpcfhxdcja} [organizer]",
+      "Malte Luecken {Malte D. Lücken Dblpbgjxfcjb} [organizer]",
+      "Smita Krishnaswamy {Smita Krishnaswamy Dblphexcefh} [organizer]",
+      "Christopher Lance {Christopher Lance Dblpdbjxhahh} [organizer]",
+      "Angela Pisco {Angela Pisco Dblpdbjxgifj} [organizer]",
+      "Fabian Theis {Fabian J. Theis Dblptxfabianjtheis} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Competition: Weakly Supervised Cell Segmentation in Multi-modality High-Resolution Microscopy Images",
+     "authors": [
+      "JUN MA [organizer]",
+      "Ronald Xie {Ronald Xie Dblpdegxabdg} [organizer]",
+      "Shamini Ayyadhury {Shamini Ayyadhury Dblpdfexjhbe} [organizer]",
+      "Sweta Banerjee {Sweta Banerjee Dblpdejxcjhf} [organizer]",
+      "Ritu Gupta {Ritu Gupta Dblphixfhig} [organizer]",
+      "Gary Bader {Gary D. Bader Dblpdfxchjg} [organizer]",
+      "Bo Wang {Bo Wang Dblphcxgibbyee} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Competition: AutoML Decathlon: Diverse Tasks, Modern Methods, and Efficiency at Scale",
+     "authors": [
+      "Samuel Guo {Samuel Guo Dblpdcdxffag} [organizer]",
+      "Cong Xu {Cong Xu Dblpehxeiae} [organizer]",
+      "Nicholas Roberts {Nicholas Roberts Dblpcajxfdic} [organizer]",
+      "Misha Khodak {Misha Khodak Dblpdegxaigi} [organizer]",
+      "Junhong Shen {Junhong Shen Dblpcfgxjfhf} [organizer]",
+      "Evan Sparks {Evan Randall Sparks Dblpbdgxfhgf} [organizer]",
+      "Ameet Talwalkar {Ameet Talwalkar Dblpfgxffci} [organizer]",
+      "Yuriy Nevmyvaka {Yuriy Nevmyvaka Dblpjcxbifj} [organizer]",
+      "Frederic Sala {Frederic Sala Dblpbddxdgac} [organizer]",
+      "Anderson Schneider {Anderson Schneider Dblpddbxbggc} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Competition: Second AmericasNLP Competition: Speech-to-Text Translation for Indigenous Languages of the Americas",
+     "authors": [
+      "Manuel Mager {Manuel Mager Dblpcbixgeda} [organizer]",
+      "Katharina Kann {Katharina Kann Dblpbicxbjcd} [organizer]",
+      "Abteen Ebrahimi {Abteen Ebrahimi Dblpcecxhifj} [organizer]",
+      "Félix Arturo Oncevay Marcos [organizer]",
+      "Rodolfo Joel Zevallos Salazar {Rodolfo Zevallos Dblpchbxeiei} [organizer]",
+      "Adam Wiemerslage {Adam Wiemerslage Dblpcaexbcbg} [organizer]",
+      "Pavel Denisov {Pavel Denisov Dblpccexacei} [organizer]",
+      "John E. Ortega {John E. Ortega Dblpcigxeggf} [organizer]",
+      "Kristine Stenzel {Kristine Stenzel Dblpdgcxbddc} [organizer]",
+      "Aldo Alvarez {Aldo Andrés Alvarez López Dblpddaxfhae} [organizer]",
+      "Luis Chiruzzo {Luis Chiruzzo Dblpbgcxbffh} [organizer]",
+      "Rolando Coto-Solano {Rolando Coto-Solano Dblpbjjxifdi} [organizer]",
+      "Hilaria Cruz {Hilaria Cruz Dblpbiexigai} [organizer]",
+      "Sofía Flores-Solórzano {Sofía Flores-Solórzano Dblpbjjxifhe} [organizer]",
+      "Ivan Vladimir Meza Ruiz {Iván V. Meza-Ruíz Dblpeaxhihb} [organizer]",
+      "Alexis Palmer {Alexis Palmer Dblpbhxbeje} [organizer]",
+      "Thang Vu {Thang Vu Dblpcafxhjee} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Competition: The CityLearn Challenge 2022",
+     "authors": [
+      "Zoltan Nagy {Zoltán Nagy Dblpgbxchgeyc} [organizer]",
+      "Kingsley Nweye {Kingsley Nweye Dblpchjxfjgi} [organizer]",
+      "Sharada Mohanty {Sharada P. Mohanty Dblpbhjxccad} [organizer]",
+      "Siva Sankaranarayanan {Siva Sankaranarayanan Dblpddhxbfjc} [organizer]",
+      "Jan Drgona {Ján Drgona Dblpbedxfhfa} [organizer]",
+      "Tianzhen Hong {Tianzhen Hong Dblpcbhxgjdg} [organizer]",
+      "Sourav Dey {Sourav Dey Dblpccdxeadb} [organizer]",
+      "Gregor Henze {Gregor Henze Dblpjgxhifg} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Competition: Reconnaissance Blind Chess: An Unsolved Challenge for Multi-Agent Decision Making Under Uncertainty",
+     "authors": [
+      "Ryan Gardner {Ryan Gardner Dblpjdxhjdh} [organizer]",
+      "Gino Perrotta {Gino Perrotta Dblpciaxeafc} [organizer]",
+      "Corey Lowman {Corey Lowman Dblpciaxeagh} [organizer]",
+      "Casey Richardson {Casey Richardson Dblpbfjxacbb} [organizer]",
+      "Andrew Newman {Andrew Newman Dblpbcxgfbh} [organizer]",
+      "Jared Markowitz {Jared Markowitz Dblpcadxdahc} [organizer]",
+      "Nathan Drenkow {Nathan Drenkow Dblpbecxebbg} [organizer]",
+      "Bart Paulhamus [organizer]",
+      "Ashley J Llorens {Ashley J. Llorens Dblpaixjihi} [organizer]",
+      "Todd Neller [organizer]",
+      "Raman Arora {Raman Arora Dblpfexdcac} [organizer]",
+      "Bo Li [organizer]",
+      "Mykel J Kochenderfer {Mykel J. Kochenderfer Dblpdexcacj} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Competition: Inferring Physical Properties of Exoplanets From Next-Generation Telescopes",
+     "authors": [
+      "Kai Hou Yip {Kai Hou Yip Dblpcgexafcd} [organizer]",
+      "Ingo Waldmann {Ingo P. Waldmann Dblpcgexadfb} [organizer]",
+      "Quentin Changeat {Quentin Changeat Dblpcgexadif} [organizer]",
+      "Nikos Nikolaou {Nikos Nikolaou Dblpebexdiec} [organizer]",
+      "Mario Morvan {Mario Morvan Dblpcgexafja} [organizer]",
+      "Ahmed Al-Refaie [organizer]",
+      "Billy Edwards {Billy Edwards Dblpcgexaceb} [organizer]",
+      "Angelos Tsiaras {Angelos Tsiaras Dblpcgexaccb} [organizer]",
+      "Catarina Alves de Oliveira {Catarina Alves de Oliveira Dblpdgcxbbec} [organizer]",
+      "James Cho {James Cho Dblpjjxjbe} [organizer]",
+      "Pierre-Olivier Lagage {Pierre-Olivier Lagage Dblpcghxcjha} [organizer]",
+      "Clare Jenner {Clare Jenner Dblpdgcxbieb} [organizer]",
+      "Jeyan Thiyagalingam {Jeyan Thiyagalingam Dblpjaxbibi} [organizer]",
+      "Giovanna Tinetti {Giovanna Tinetti Dblpchhxgdfe} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Competition: NL4Opt: Formulating Optimization Problems Based on Their Natural Language Descriptions",
+     "authors": [
+      "Rindranirina Ramamonjison {Rindranirina Ramamonjison Dblpacxijgi} [organizer]",
+      "Timothy Yu {Timothy Yu Dblpeehxdefi} [organizer]",
+      "Giuseppe Carenini {Giuseppe Carenini Dblpdaxdjje} [organizer]",
+      "Bissan Ghaddar {Bissan Ghaddar Dblpigxefj} [organizer]",
+      "Raymond Li {Raymond Li Dblpcbxhacf} [organizer]",
+      "Shiqi He {Shiqi He Dblpdbixdabh} [organizer]",
+      "Haley Li {Haley Li Dblpddaxcfde} [organizer]",
+      "Amin Banitalebi-Dehkordi {Amin Banitalebi-Dehkordi Dblpbdgxfcgj} [organizer]",
+      "Zirui Zhou {Zirui Zhou Dblpbddxdihg} [organizer]",
+      "Yong Zhang {Yong Zhang Dblpggxegbfye} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Competition: Weather4cast - Super-Resolution Rain Movie Prediction under Spatio-temporal Shifts",
+     "authors": [
+      "Aleksandra Gruca {Aleksandra Gruca Dblpijxhafe} [organizer]",
+      "Pedro Herruzo {Pedro Herruzo Dblpbidxggcg} [organizer]",
+      "Pilar Rípodas {Pilar Rípodas Dblpdafxaaid} [organizer]",
+      "Xavier Calbet {Xavier Calbet Dblpidxfahd} [organizer]",
+      "Llorenç Lliso Valverde [organizer]",
+      "Federico Serva {Federico Serva Dblpdbjxfcgg} [organizer]",
+      "Bertrand Le Saux {Bertrand Le Saux Dblpegxeabj} [organizer]",
+      "Michael Kopp {Michael Kopp Dblpbfaxcgifyb} [organizer]",
+      "David Kreil {David P. Kreil Dblpbfxbgec} [organizer]",
+      "Sepp Hochreiter {Sepp Hochreiter Dblphxsepphochreiter} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Competition: OGB-LSC 2022: A Large-Scale Challenge for ML on Graphs",
+     "authors": [
+      "Weihua Hu {Weihua Hu Dblpecxbcdc} [organizer]",
+      "Matthias Fey {Matthias Fey Dblpbiaxjbhe} [organizer]",
+      "Hongyu Ren {Hongyu Ren Dblpdaxbaiif} [organizer]",
+      "Maho Nakata {Maho Nakata Dblpdfxgbaa} [organizer]",
+      "Yuxiao Dong {Yuxiao Dong Dblpbhxjcgh} [organizer]",
+      "Jure Leskovec {Jure Leskovec Dblplxjureleskovec} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Competition: Open Catalyst Challenge",
+     "authors": [
+      "Abhishek Das {Abhishek Das Dblpeaxfcgcyc} [organizer]",
+      "Muhammed Shuaibi {Muhammed Shuaibi Dblpchgxhfbg} [organizer]",
+      "Aini Palizhati {Aini Palizhati Dblpchgxhfdh} [organizer]",
+      "Siddharth Goyal {Siddharth Goyal Dblpdjxdcda} [organizer]",
+      "Adeesh Kolluru {Adeesh Kolluru Dblpcjfxieea} [organizer]",
+      "Janice Lan {Janice Lan Dblpcebxfcji} [organizer]",
+      "Ammar Rizvi {Ammar Rizvi Dblpdccxdihg} [organizer]",
+      "Nima Shoghi {Nima Shoghi Dblpchgxbhej} [organizer]",
+      "Anuroop Sriram {Anuroop Sriram Dblpcaaxhjfb} [organizer]",
+      "Brook Wander {Brook Wander Dblpddexhfgf} [organizer]",
+      "Brandon Wood {Brandon Wood Dblpdfbxjefe} [organizer]",
+      "Zachary Ulissi {Zachary W. Ulissi Dblpbcgxdjfj} [organizer]",
+      "Larry Zitnick {C. Lawrence Zitnick Dblpbaxgiii} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Competition: Habitat Rearrangement Challenge",
+     "authors": [
+      "Andrew Szot {Andrew Szot Dblpchhxjebi} [organizer]",
+      "Karmesh Yadav {Karmesh Yadav Dblpcgexdhac} [organizer]",
+      "Alexander Clegg {Alexander Clegg Dblpbgfxjhgb} [organizer]",
+      "Vincent-Pierre Berges {Vincent-Pierre Berges Dblpcchxdddj} [organizer]",
+      "Aaron Gokaslan {Aaron Gokaslan Dblpccaxgibg} [organizer]",
+      "Angel Chang {Angel X. Chang Dblpegxbaeij} [organizer]",
+      "Manolis Savva {Manolis Savva Dblpcbxjjce} [organizer]",
+      "Zsolt Kira {Zsolt Kira Dblpdgxebch} [organizer]",
+      "Dhruv Batra {Dhruv Batra Dblpghxgfig} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Competition: VisDA 2022 Challenge: Sim2Real Domain Adaptation for Industrial Recycling",
+     "authors": [
+      "Dina Bashkirova {Dina Bashkirova Dblpcccxbhad} [organizer]",
+      "Samarth Mishra {Samarth Mishra Dblpbjexcjhh} [organizer]",
+      "Piotr Teterwak {Piotr Teterwak Dblpcehxgbci} [organizer]",
+      "Donghyun Kim {Donghyun Kim Dblpddxghejyg} [organizer]",
+      "Rachel Lai [organizer]",
+      "Fadi Alladkani {Fadi M. Alladkani Dblpcgdxjgci} [organizer]",
+      "James Akl {James Akl Dblpcjcxcjgh} [organizer]",
+      "Vitaly Ablavsky {Vitaly Ablavsky Dblpbhxcbaj} [organizer]",
+      "Sarah Bargal {Sarah Adel Bargal Dblpbggxeici} [organizer]",
+      "Berk Calli {Berk Çalli Dblpgdxhgaa} [organizer]",
+      "Kate Saenko {Kate Saenko Dblpiixchfe} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Competition: The Trojan Detection Challenge",
+     "authors": [
+      "Mantas Mazeika {Mantas Mazeika Dblpcbfxeeeh} [organizer]",
+      "Dan Hendrycks {Dan Hendrycks Dblpbicxcfae} [organizer]",
+      "Huichen Li {Huichen Li Dblpcbixfcdc} [organizer]",
+      "Xiaojun Xu {Xiaojun Xu Dblpehxigbh} [organizer]",
+      "Andy Zou {Andy Zou Dblpchexcdgc} [organizer]",
+      "Sidney Hough {Sidney Q. Hough Dblpdbixijff} [organizer]",
+      "Arezoo Rajabi {Arezoo Rajabi Dblpcacxccba} [organizer]",
+      "Dawn Song {Dawn Song Dblpsxdxsong} [organizer]",
+      "Radha Poovendran {Radha Poovendran Dblpcjxfaee} [organizer]",
+      "Bo Li [organizer]",
+      "David Forsyth {David A. Forsyth Dblpfxdavidaforsyth} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Competition: The Third Neural MMO Challenge: Learning to Specialize in Massively Multiagent Open Worlds",
+     "authors": [
+      "Joseph Suarez {Joseph Suarez Dblpcadxided} [organizer]",
+      "Hanmo Chen {Hanmo Chen Dblpdaixhcjb} [organizer]",
+      "Arbin Chen [organizer]",
+      "Bo Wu {Bo Wu Dblpehxgfde} [organizer]",
+      "Xiaolong Zhu {Xiaolong Zhu Dblphexejdc} [organizer]",
+      "enhong liu {Enhong Liu Dblpdbgxcbff} [organizer]",
+      "JUN HU {Jun Hu Dblpcixeebybe} [organizer]",
+      "Chenghui Yu {Chenghui Yu Dblpcjfxfcfi} [organizer]",
+      "Phillip Isola {Phillip Isola Dblpdgxjjii} [organizer]"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpabxhjif": "01/7985",
+  "Dblpacxijgi": "02/8968",
+  "Dblpaexfbj": "04/519",
+  "Dblpaixjihi": "08/9878",
+  "Dblpbaxdcei": "10/3248",
+  "Dblpbaxgiii": "10/6888",
+  "Dblpbbhxegag": "117/4606",
+  "Dblpbbixjgdg": "118/9636",
+  "Dblpbcgxajic": "126/0982",
+  "Dblpbcgxdjfj": "126/3959",
+  "Dblpbcixgjhcyb": "128/6972-1",
+  "Dblpbcxgfbh": "12/6517",
+  "Dblpbdaxcegdyb": "130/2463-1",
+  "Dblpbdbxcjce": "131/2924",
+  "Dblpbddxdgac": "133/3602",
+  "Dblpbddxdihg": "133/3876",
+  "Dblpbddxifij": "133/8589",
+  "Dblpbdfxiijc": "135/8892",
+  "Dblpbdgxfcgj": "136/5269",
+  "Dblpbdgxfhgf": "136/5765",
+  "Dblpbdxhafg": "13/7056",
+  "Dblpbdxheah": "13/7407",
+  "Dblpbeaxcbhc": "140/2172",
+  "Dblpbecxebbg": "142/4116",
+  "Dblpbedxfhfa": "143/5750",
+  "Dblpbedxjech": "143/9427",
+  "Dblpbeexhhhd": "144/7773",
+  "Dblpbefxbaaj": "145/1009",
+  "Dblpbefxhgdd": "145/7633",
+  "Dblpbefxhgeh": "145/7647",
+  "Dblpbehxfabi": "147/5018",
+  "Dblpbehxjbei": "147/9148",
+  "Dblpbeixbdjh": "148/1397",
+  "Dblpbeixjgcg": "148/9626",
+  "Dblpbfaxcgifyb": "150/2685-1",
+  "Dblpbfdxfibi": "153/5818",
+  "Dblpbffxiacf": "155/8025",
+  "Dblpbfjxacbb": "159/0211",
+  "Dblpbfxbgec": "15/1642",
+  "Dblpbgcxbffh": "162/1557",
+  "Dblpbgdxibbh": "163/8117",
+  "Dblpbgfxjhgb": "165/9761",
+  "Dblpbggxbffc": "166/1552",
+  "Dblpbggxeici": "166/4828",
+  "Dblpbghxdcbe": "167/3214",
+  "Dblpbgjxfcjb": "169/5291",
+  "Dblpbhhxjjhf": "177/9975",
+  "Dblpbhixgaai": "178/6008",
+  "Dblpbhjxccad": "179/2203",
+  "Dblpbhxbeje": "17/1494",
+  "Dblpbhxcbaj": "17/2109",
+  "Dblpbhxjcgh": "17/9267",
+  "Dblpbiaxjbhe": "180/9174",
+  "Dblpbicxbjcd": "182/1923",
+  "Dblpbicxcaff": "182/2055",
+  "Dblpbicxcfae": "182/2504",
+  "Dblpbidxggcg": "183/6626",
+  "Dblpbidxieda": "183/8430",
+  "Dblpbiexiccb": "184/8221",
+  "Dblpbiexigai": "184/8608",
+  "Dblpbigxhhig": "186/7786",
+  "Dblpbigxibfj": "186/8159",
+  "Dblpbjaxhffc": "190/7552",
+  "Dblpbjbxjdhf": "191/9375",
+  "Dblpbjexcjhh": "194/2977",
+  "Dblpbjexdahjye": "194/3079-4",
+  "Dblpbjixbaea": "198/1040",
+  "Dblpbjjxifdi": "199/8538",
+  "Dblpbjjxifhe": "199/8574",
+  "Dblpcaaxhjfb": "200/7951",
+  "Dblpcabxfbjd": "201/5193",
+  "Dblpcacxccba": "202/2210",
+  "Dblpcadxdahc": "203/3072",
+  "Dblpcadxided": "203/8343",
+  "Dblpcadxjebf": "203/9415",
+  "Dblpcaexbcbg": "204/1216",
+  "Dblpcaexcjdh": "204/2937",
+  "Dblpcafxhjee": "205/7944",
+  "Dblpcahxichj": "207/8279",
+  "Dblpcajxfdic": "209/5382",
+  "Dblpcajxjhfc": "209/9752",
+  "Dblpcaxeebf": "20/4415",
+  "Dblpcbcxafga": "212/0560",
+  "Dblpcbfxeeeh": "215/4447",
+  "Dblpcbfxggjg": "215/6696",
+  "Dblpcbhxbjje": "217/1994",
+  "Dblpcbhxgjdg": "217/6936",
+  "Dblpcbixfcdc": "218/5232",
+  "Dblpcbixgeda": "218/6430",
+  "Dblpcbxbaddd": "21/10333",
+  "Dblpcbxhacf": "21/7025",
+  "Dblpcbxjjce": "21/9924",
+  "Dblpccaxffjd": "220/5593",
+  "Dblpccaxgibg": "220/6816",
+  "Dblpcccxbhad": "222/1703",
+  "Dblpcccxcgji": "222/2698",
+  "Dblpcccxdcgfyb": "222/3265-1",
+  "Dblpccdxeadb": "223/4031",
+  "Dblpccdxeagd": "223/4063",
+  "Dblpccexacee": "224/0244",
+  "Dblpccexacei": "224/0248",
+  "Dblpccexjadi": "224/9038",
+  "Dblpcchxdddj": "227/3339",
+  "Dblpccixcfhb": "228/2571",
+  "Dblpccjxajhb": "229/0971",
+  "Dblpccxghdd": "22/6733",
+  "Dblpcdbxfhed": "231/5743",
+  "Dblpcdcxbfgd": "232/1563",
+  "Dblpcdjxgabi": "239/6018",
+  "Dblpcdjxgadh": "239/6037",
+  "Dblpcdjxgagf": "239/6065",
+  "Dblpcebxfcji": "241/5298",
+  "Dblpcebxjgag": "241/9606",
+  "Dblpcecxhifj": "242/7859",
+  "Dblpcehxgbci": "247/6128",
+  "Dblpcexhei": "24/748",
+  "Dblpcfgxfdef": "256/5345",
+  "Dblpcfgxjfhf": "256/9575",
+  "Dblpcfhxdcja": "257/3290",
+  "Dblpcgbxcaah": "261/2007",
+  "Dblpcgcxdgha": "262/3670",
+  "Dblpcgdxjgci": "263/9628",
+  "Dblpcgexaccb": "264/0221",
+  "Dblpcgexaceb": "264/0241",
+  "Dblpcgexadfb": "264/0351",
+  "Dblpcgexadif": "264/0385",
+  "Dblpcgexafcd": "264/0523",
+  "Dblpcgexafja": "264/0590",
+  "Dblpcgexdhac": "264/3702",
+  "Dblpcgexeega": "264/4460",
+  "Dblpcghxcjha": "267/2970",
+  "Dblpcgxhcci": "26/7228",
+  "Dblpchbxaaca": "271/0020",
+  "Dblpchbxeiei": "271/4848",
+  "Dblpchexcdgc": "274/2362",
+  "Dblpchgxbhej": "276/1749",
+  "Dblpchgxgjeb": "276/6941",
+  "Dblpchgxhfbg": "276/7516",
+  "Dblpchgxhfdh": "276/7537",
+  "Dblpchhxaggg": "277/0666",
+  "Dblpchhxgdfe": "277/6354",
+  "Dblpchhxjebi": "277/9418",
+  "Dblpchjxfjgi": "279/5968",
+  "Dblpchxcggd": "27/2663",
+  "Dblpchxhabg": "27/7016",
+  "Dblpciaxeafc": "280/4052",
+  "Dblpciaxeagh": "280/4067",
+  "Dblpcigxeggf": "286/4665",
+  "Dblpcijxbgdj": "289/1639",
+  "Dblpcixeebybe": "28/441-14",
+  "Dblpcixhhbh": "28/7717",
+  "Dblpcjcxcjgh": "292/2967",
+  "Dblpcjexeicd": "294/4823",
+  "Dblpcjfxfcfi": "295/5258",
+  "Dblpcjfxfdee": "295/5344",
+  "Dblpcjfxfefj": "295/5459",
+  "Dblpcjfxieea": "295/8440",
+  "Dblpcjxfaee": "29/5044",
+  "Dblpdacxdfih": "302/3587",
+  "Dblpdafxaaid": "305/0083",
+  "Dblpdaixhcjb": "308/7291",
+  "Dblpdaxbaiif": "30/10885",
+  "Dblpdaxdjje": "30/3994",
+  "Dblpdaxjcdc": "30/9232",
+  "Dblpdbaxebce": "310/4124",
+  "Dblpdbbxhgbd": "311/7613",
+  "Dblpdbgxcbff": "316/2155",
+  "Dblpdbixdabh": "318/3017",
+  "Dblpdbixijff": "318/8955",
+  "Dblpdbjxfcgg": "319/5266",
+  "Dblpdbjxgifj": "319/6859",
+  "Dblpdbjxhahh": "319/7077",
+  "Dblpdbxgbhg": "31/6176",
+  "Dblpdcbxbhbd": "321/1713",
+  "Dblpdccxdihg": "322/3876",
+  "Dblpdccxeahe": "322/4074",
+  "Dblpdcdxffag": "323/5506",
+  "Dblpdchxggfe": "327/6654",
+  "Dblpddaxcfde": "330/2534",
+  "Dblpddaxfhae": "330/5704",
+  "Dblpddbxbggc": "331/1662",
+  "Dblpddexhfgf": "334/7565",
+  "Dblpddhxbfjc": "337/1592",
+  "Dblpddxghejyg": "33/6749-6",
+  "Dblpddxheff": "33/7455",
+  "Dblpddxidff": "33/8355",
+  "Dblpdegxabdg": "346/0136",
+  "Dblpdegxaigi": "346/0868",
+  "Dblpdehxcjjj": "347/2999",
+  "Dblpdehxiacg": "347/8026",
+  "Dblpdejxcjhf": "349/2975",
+  "Dblpdexcacj": "34/2029",
+  "Dblpdfbxjefe": "351/9454",
+  "Dblpdfexjhbe": "354/9714",
+  "Dblpdfxcagc": "35/2062",
+  "Dblpdfxchjg": "35/2796",
+  "Dblpdfxgbaa": "35/6100",
+  "Dblpdgcxbbec": "362/1142",
+  "Dblpdgcxbddc": "362/1332",
+  "Dblpdgcxbeeh": "362/1447",
+  "Dblpdgcxbieb": "362/1841",
+  "Dblpdgcxbiei": "362/1848",
+  "Dblpdgxebch": "36/4127",
+  "Dblpdgxjjii": "36/9988",
+  "Dblpdhxgbaa": "37/6100",
+  "Dblpdjxdcda": "39/3230",
+  "Dblpdjxijgj": "39/8969",
+  "Dblpeadxbdjb": "403/1391",
+  "Dblpeaxbbeib": "40/11481",
+  "Dblpeaxfcgcyc": "40/5262-2",
+  "Dblpeaxhihb": "40/7871",
+  "Dblpebexdiec": "414/3842",
+  "Dblpebxdaj": "41/309",
+  "Dblpecexgibe": "424/6814",
+  "Dblpecxbcdc": "42/1232",
+  "Dblpeedxfgeb": "443/5641",
+  "Dblpeehxdefi": "447/3458",
+  "Dblpeejxhaaj": "449/7009",
+  "Dblpefxjbba": "45/9110",
+  "Dblpegxbaeij": "46/10489",
+  "Dblpegxeabj": "46/4019",
+  "Dblpehxchag": "47/2706",
+  "Dblpehxeiae": "47/4804",
+  "Dblpehxgfde": "47/6534",
+  "Dblpehxigbh": "47/8617",
+  "Dblpfcxbaifeyc": "52/10854-2",
+  "Dblpfdxfide": "53/5834",
+  "Dblpfexdcac": "54/3202",
+  "Dblpfexheic": "54/7482",
+  "Dblpfgxffci": "56/5528",
+  "Dblpfjxjaag": "59/9006",
+  "Dblpfxdavidaforsyth": "f/DavidAForsyth",
+  "Dblpgbxchgeyc": "61/2764-2",
+  "Dblpgbxfacfyb": "61/5025-1",
+  "Dblpgbxhchi": "61/7278",
+  "Dblpgdxhgaa": "63/7600",
+  "Dblpggxegbfye": "66/4615-4",
+  "Dblpghxgfig": "67/6586",
+  "Dblphaxcgic": "70/2682",
+  "Dblphcxgibbyee": "72/6811-44",
+  "Dblphcxjejf": "72/9495",
+  "Dblphexcefh": "74/2457",
+  "Dblphexejdc": "74/4932",
+  "Dblphhxffch": "77/5527",
+  "Dblphixbcgb": "78/1261",
+  "Dblphixfhig": "78/5786",
+  "Dblphxsepphochreiter": "h/SeppHochreiter",
+  "Dblpicxgdieyf": "82/6384-5",
+  "Dblpicxhehf": "82/7475",
+  "Dblpidxfahd": "83/5073",
+  "Dblpifxfaef": "85/5045",
+  "Dblpifxfecf": "85/5425",
+  "Dblpigxefj": "86/459",
+  "Dblpiixchfe": "88/2754",
+  "Dblpijxhafe": "89/7054",
+  "Dblpjaxbibi": "90/1818",
+  "Dblpjbxcagg": "91/2066",
+  "Dblpjcxbifj": "92/1859",
+  "Dblpjdxhjdh": "93/7937",
+  "Dblpjfxbehc": "95/1472",
+  "Dblpjfxgjbj": "95/6919",
+  "Dblpjgxhifg": "96/7856",
+  "Dblpjhxbbj": "97/119",
+  "Dblpjixfd": "98/53",
+  "Dblpjjxdeeg": "99/3446",
+  "Dblpjjxffce": "99/5524",
+  "Dblpjjxjbe": "99/914",
+  "Dblplxjureleskovec": "l/JureLeskovec",
+  "Dblprxmartinariedmiller": "r/MartinARiedmiller",
+  "Dblpsxdxsong": "s/DXSong",
+  "Dblpsxgstolovitzky": "s/GStolovitzky",
+  "Dblptxfabianjtheis": "t/FabianJTheis"
+ }
+}

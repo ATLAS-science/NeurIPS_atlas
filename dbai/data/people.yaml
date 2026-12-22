@@ -1,0 +1,44 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alessandro-moschitti-dblpfexcbea, dblp: "54/2140"}
+  - {id: name:alexander-ratner-dblpbiaxffbd, dblp: "180/5513"}
+  - {id: name:angjela-davitkova-dblpcgbxbijd, dblp: "261/1893"}
+  - {id: name:avi-shinnar-dblpbcxfajg, dblp: "12/5096"}
+  - {id: name:benjamin-moseley-dblpcixfgdi, dblp: "28/5638"}
+  - {id: name:damjan-gjurovski-dblpcggxgbga, dblp: "266/6160"}
+  - {id: name:dan-olteanu-dblpoxdanolteanu, dblp: "o/DanOlteanu"}
+  - {id: name:david-chiang-dblpijxcddyb, dblp: "89/233-1"}
+  - {id: name:eriq-augustine-dblpghxbbcaf, dblp: "67/11205"}
+  - {id: name:guy-van-den-broeck-dblpjgxhfcb, dblp: "96/7521"}
+  - {id: name:hong-min-dblpehxbjhg, dblp: "47/1976"}
+  - {id: name:ilias-fountalis-dblpbhgxffce, dblp: "176/5524"}
+  - {id: name:jiani-huang-dblpcddxibcj, dblp: "233/8129"}
+  - {id: name:kiran-kate-dblpbcxidcb, dblp: "12/8321"}
+  - {id: name:kirk-pruhs-dblppxkirkpruhs, dblp: "p/KirkPruhs"}
+  - {id: name:konstantinos-karanasos-dblpfjxhjjc, dblp: "59/7992"}
+  - {id: name:manish-gupta-dblpbibxcicd, dblp: "181/2823"}
+  - {id: name:martin-hirzel-dblpdexgedb, dblp: "34/6431"}
+  - {id: name:maximilian-schleich-dblpbibxficd, dblp: "181/5823"}
+  - {id: name:mayur-naik-dblpjcxghje, dblp: "92/6794"}
+  - {id: name:molham-aref-dblpdgxfghe, dblp: "36/5674"}
+  - {id: name:nantia-makrynioti-dblpbggxfbfi, dblp: "166/5158"}
+  - {id: name:nicolaas-jedema-dblpdbhxaaci, dblp: "317/0028"}
+  - {id: name:nikolaos-vasiloglou-dblpjgxefch, dblp: "96/4527"}
+  - {id: name:olga-papaemmanouil-dblpdhxdace, dblp: "37/3024"}
+  - {id: name:parisa-kordjamshidi-dblphdxdecd, dblp: "73/3423"}
+  - {id: name:paroma-varma-dblpbiixgcdg, dblp: "188/6236"}
+  - {id: name:sebastian-michel-dblpmxsebastianmichel, dblp: "m/SebastianMichel"}
+  - {id: name:thanh-lam-hoang-dblpggxdigg, dblp: "66/3866"}
+  - {id: name:thuy-vu-dblpccxfcga, dblp: "22/5260"}
+  - {id: name:zenna-tavares-dblpccjxifee, dblp: "229/8544"}
+  - {id: name:ziyang-li-dblpjaxbajdjyc, dblp: "90/10939-2"}

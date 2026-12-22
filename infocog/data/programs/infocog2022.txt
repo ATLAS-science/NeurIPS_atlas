@@ -1,0 +1,50 @@
+# InfoCog 2022, held with NeurIPS 2022
+# source: https://neurips.cc/virtual/2022/workshop/49977 (read 2026-12-22)
+Neural networks learn an environment's geometry in latent space by performing predictive coding on visual scenes | James Gornet {James Gornet Dblpcdixaecd}; Matt Thomson {Matt Thomson Dblpbffxdfigyb}
+Compression supports low-dimensional representations of behavior across neural circuits | Dale Zhou {Dale Zhou Dblpccdxafif}; Jason Kim; Adam Pines; Valerie Sydnor; David Roalf; John Detre; Ruben Gur; Raquel Gur; Theodore Satterthwaite {Theodore Satterthwaite Dblpebixhfih}; Danielle S Bassett {Danielle S Bassett Dblpgixbahef}
+Information-theoretic Neural Decoding Reproduces Several Laws of Human Behavior | S. Thomas Christie; Paul R Schrater {Paul R Schrater Dblpsxpaulrschrater}
+Generalization and Translatability in Emergent Communication via Informational Constraints | Mycal Tucker {Mycal Tucker Dblpcfgxfbeg}; Roger Levy {Roger Levy Dblpcdxja}; Julie A Shah {Julie A Shah Dblpdaxghhi}; Noga Zaslavsky {Noga Zaslavsky Dblpbgaxiida}
+On the informativeness of supervision signals | Ilia Sucholutsky {Ilia Sucholutsky Dblpcdjxfbai}; Raja Marjieh {Raja Marjieh Dblpchbxhigh}; Tom Griffiths {Tom Griffiths Dblpdexeehc}
+A Theory of Unsupervised Translation for Understanding Animal Communication | Shafi Goldwasser {Shafi Goldwasser Dblpgxshafigoldwasser}; David Gruber; Adam Kalai {Adam Kalai Dblpkxadamtaumankalai}; Orr Paradise {Orr Paradise Dblpcdgxedgj}
+Chunking Space and Time with Information Geometry | Tim Verbelen {Tim Verbelen Dblphbxiifd}; Daria de Tinguy {Daria de Tinguy Dblpdchxdbda}; Pietro Mazzaglia {Pietro Mazzaglia Dblpcggxgaie}; Ozan Catal {Ozan Catal Dblpcdjxffjd}; Adam Safron {Adam Safron Dblpcbbxghee}
+The more human-like the language model, the more surprisal is the best predictor of N400 amplitude | James Michaelov {James Michaelov Dblpchgxfejd}; Benjamin Bergen {Benjamin Bergen Dblpbcxdhidyb}
+A (dis-)information theory of revealed and unrevealed preferences | Nitay Alon {Nitay Alon Dblpdghxdhef}; Lion Schulz {Lion Schulz Dblpdeixhacd}; Peter Dayan {Peter Dayan Dblpccxfcc}; Jeffrey S Rosenschein {Jeffrey S Rosenschein Dblprxjeffreysrosenschein}
+Successive Refinement and Coarsening of the Information Bottleneck | Hippolyte Charvin {Hippolyte Charvin Dblpdfjxeefh}; Daniel Polani {Daniel Polani Dblphgxfjae}; Nicola Catenacci Volpi {Nicola Catenacci Volpi Dblpijxbaabb}
+Shannon Information of Synaptic Weights Post Induction of Long-Term Potentiation (Learning) is Nearly Maximized | Mohammad Samavat {Mohammad Samavat Dblpbfgxbdgg}; Tom Bartol {Tom Bartol Dblpcaxiid}; Cailey Bromer; Jared Bowden; Dusten Hubbard; Dakota Hanka; Masaaki Kuwajima {Masaaki Kuwajima Dblpeeaxfiea}; John Mendenhall {John Mendenhall Dblpfgxceg}; Patrick Parker; Wickliffe Abraham {Wickliffe Abraham Dblpcdxhecb}; Kristen Harris {Kristen Harris Dblpcefxbhbf}; Terrence Sejnowski {Terrence Sejnowski Dblpcgxcbjh}
+Relaxing the Kolmogorov Structure Function for Realistic Computational Constraints | Yoonho Lee {Yoonho Lee Dblpcbdxiaig}; Chelsea Finn {Chelsea Finn Dblpbdbxbhid}; Stefano Ermon {Stefano Ermon Dblpehxibdf}
+Using Shannon Information to Probe the Precision of Synaptic Strengths | Mohammad Samavat {Mohammad Samavat Dblpbfgxbdgg}; Tom Bartol {Tom Bartol Dblpcaxiid}; Kristen Harris {Kristen Harris Dblpcefxbhbf}; Terrence Sejnowski {Terrence Sejnowski Dblpcgxcbjh}
+Learning the Feedback Connections from V1 to LGN via Information Maximization | Reza Eghbali {Reza Eghbali Dblpbeixibbd}; Fritz Sommer {Fritz Sommer Dblpbffxbjff}; Murray Sherman
+Challenges and Approaches to an Information-Theoretic Framework for the Analysis of Embodied Cognitive Systems | Madhavun Candadai {Madhavun Candadai Dblpbjjxcaja}; Eduardo Izquierdo {Eduardo Izquierdo Dblpaaxbcic}
+Directed Information for Point Process Systems | Shailaja Akella {Shailaja Akella Dblpccjxagib}; Andre Bastos {Andre Bastos Dblpeagxgfhb}; Jose C Principe {Jose C Principe Dblppxjosecprincipe}
+When to choose: The role of information seeking in the speed-accuracy tradeoff | Javier Alejandro Masís Obando; David Melnikoff {David Melnikoff Dblpdhexcahd}; Lisa Feldman Barrett {Lisa Feldman Barrett Dblpjjxjebb}; Jonathan D Cohen {Jonathan D Cohen Dblpdbxffajyd}
+Behavioral Engagement and Manifold Representation in the Hippocampus: Evidence from the Mutual Information of Population Encoding and Location | Shagesh Sridharan {Shagesh Sridharan Dblpdfexgchf}; Anirvan Sengupta
+On Narrative Information and the Distillation of Stories | Dylan Ashley {Dylan Ashley Dblpcbdxicig}; Vincent Herrmann {Vincent Herrmann Dblpceixiggd}; Zachary Friggstad {Zachary Friggstad Dblpchxfhdh}; Jürgen Schmidhuber {Jürgen Schmidhuber Dblpsxjurgenschmidhuber}
+Compressed information is all you need: unifying intrinsic motivations and representation learning | Arthur Aubret {Arthur Aubret Dblpcehxgddg}; Mathieu Lefort {Mathieu Lefort Dblpjhxjhdg}; Céline Teulière {Céline Teulière Dblpgbxhhjc}; Laetitia Matignon {Laetitia Matignon Dblpgixcdhj}; Salima Hassas {Salima Hassas Dblpdixchej}; Jochen Triesch {Jochen Triesch Dblpcexcjbi}
+Machine Learning Explainability from an Information-theoretic Perspective | Debargha Ganguly {Debargha Ganguly Dblpdghxabgi}; Debayan Gupta {Debayan Gupta Dblpbcbxedcc}
+How Predictive Minds Explain and Control Dynamical Systems | Roman Tikhonov {Roman Tikhonov Dblpcbbxbbbi}; Sarah Marzen {Sarah Marzen Dblpbedxhdjc}; Simon DeDeo {Simon DeDeo Dblpbdcxijhc}
+A unified information-theoretic model of EEG signatures of human language processing | Jiaxuan Li {Jiaxuan Li Dblpbecxjiig}; Richard Futrell {Richard Futrell Dblpbgjxdbhc}
+Efficient coding explains neural response homeostasis and stimulus-specific adaptation | Edward Young {Edward Young Dblpdajxabcd}; Yashar Ahmadian {Yashar Ahmadian Dblpaexifdg}
+An information-theoretic perspective on intrinsic motivation in reinforcement learning | Arthur Aubret {Arthur Aubret Dblpcehxgddg}; Laetitia Matignon {Laetitia Matignon Dblpgixcdhj}; Salima Hassas {Salima Hassas Dblpdixchej}
+The Information Bottleneck Principle in Corporate Hierarchies | Cameron Gordon {Cameron Gordon Dblpedxicbi}
+Information-theoretic analysis of disfluencies in speech | Shiva Upadhye {Shiva Upadhye Dblpchixiejf}; Richard Futrell {Richard Futrell Dblpbgjxdbhc}
+Higher-order mutual information reveals synergistic sub-networks for multi-neuron importance | Kenzo Clauw {Kenzo Clauw Dblpdafxibcj}; Daniele Marinazzo {Daniele Marinazzo Dblpafxgbei}; Sebastiano Stramaglia {Sebastiano Stramaglia Dblpdfxeacf}
+Information Bottleneck for Multi-Task LSTMs | Bradley Baker {Bradley Baker Dblpiexijdd}; Noah Lewis {Noah Lewis Dblpcacxgdch}; Debbrata Kumar Saha {Debbrata Kumar Saha Dblpcaexcjha}; Md Abdur Rahaman {Md Abdur Rahaman Dblpcfgxahhh}; Sergey Plis {Sergey Plis Dblpahxcch}; Vince Calhoun {Vince Calhoun Dblpeixdicb}
+Bayesian Oracle for bounding information gain in neural encoding models | Konstantin-Klemens Lurz {Konstantin-Klemens Lurz Dblpcjfxfdee}; Mohammad Bashiri {Mohammad Bashiri Dblpccjxajhb}; Fabian Sinz {Fabian Sinz Dblpfdxfide}
+On Rate-Distortion Theory in Capacity-Limited Cognition & Reinforcement Learning | Dilip Arumugam {Dilip Arumugam Dblpbgfxbdad}; Mark Ho {Mark Ho Dblpbjbxggic}; Noah Goodman {Noah Goodman Dblpjgxbcbg}; Benjamin Van Roy {Benjamin Van Roy Dblpebxedbe}
+Similarity-preserving Neural Networks from GPLVM and Information Theory | Yanis Bahroun {Yanis Bahroun Dblpbjfxgbii}; Atithi Acharya {Atithi Acharya Dblpcjcxhaii}; Dmitri Chklovskii {Dmitri Chklovskii Dblpagxchjg}; Anirvan Sengupta {Anirvan Sengupta Dblpgfxbfgc}
+Learning in Factored Domains with Information-Constrained Visual Representations | Tyler Malloy {Tyler Malloy Dblpchgxajed}; Chris Sims; Tim Klinger {Tim Klinger Dblpdfxgccd}; Matthew Riemer {Matthew Riemer Dblpbggxbejj}; Miao Liu {Miao Liu Dblpgaxgdeiyb}; Gerald Tesauro {Gerald Tesauro Dblpgixcbjh}
+There Are Fewer Facts Than Words: Communication With A Growing Complexity | Lukasz Debowski {Lukasz Debowski Dblpgjxdfid}
+@session Talks and panels |
+@talk How behavioral and evolutionary constraints sculpt early visual processing | Stephanie Palmer {Stephanie Palmer Dblpbffxcagd}
+@talk Information-based exploration under active inference | Noor Sajid {Noor Sajid Dblpcdaxhhjd}
+@talk Information theory, learning, & hyperbolic geometry in neural representations in the hippocampus | Tatyana Sharpee {Tatyana Sharpee Dblpeexei}
+@talk Information is not enough | Chris Sims
+@talk Generalizing with overly complex representations | Marina Dubova {Marina Dubova Dblpcccxjeae}
+@talk Information-Theoretic Methods in the Study of the Lexicon | Ryan Cotterell {Ryan Cotterell Dblpbegxedgb}
+@talk Information-Constrained Coordination of Economic Behavior | Michael Woodford {Michael Woodford Dblpeixbbbca}
+@talk Hourglass Emergence | Jessica Flack
+@talk Explicitly Nonlinear Connectivity-Matrix Independent Component Analysis in Resting fMRI Data | Sara Motlaghian {Sara Motlaghian Dblpdfgxehij}
+@talk Generalizing with overly complex representations | Marina Dubova {Marina Dubova Dblpcccxjeae}
+@panel Panel Discussion: The Bandwagon Revisited | Michael Woodford {Michael Woodford Dblpeixbbbca}; Noor Sajid {Noor Sajid Dblpcdaxhhjd}; Chris Sims; Jessica Flack; Ryan Cotterell {Ryan Cotterell Dblpbegxedgb}
+@session Organizers |
+@talk Organizing committee | Noga Zaslavsky {Noga Zaslavsky Dblpbgaxiida} [organizer]; Mycal Tucker {Mycal Tucker Dblpcfgxfbeg} [organizer]; Sarah Marzen {Sarah Marzen Dblpbedxhdjc} [organizer]; Irina Higgins {Irina Higgins Dblpbffxhegb} [organizer]; Stephanie Palmer {Stephanie Palmer Dblpbffxcagd} [organizer]; Samuel J Gershman {Samuel J Gershman Dblpeexbaedc} [organizer]

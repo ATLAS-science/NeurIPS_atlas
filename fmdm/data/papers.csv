@@ -1,0 +1,162 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,Intelligent Variable Selection for Branch \& Bound Methods,Priya Shanmugasundaram; Saurabh Jha; Sailendu Patra,,,fmdm2022.txt
+1,2022,paper,Skill Decision Transformer,Shyam Sudhakaran; Sebastian Risi,,,fmdm2022.txt
+1,2022,paper,PACT: Perception-Action Causal Transformer for Autoregressive Robotics Pretraining,Rogerio Bonatti; Sai Vemprala; shuang ma; Felipe Vieira Frujeri; Shuhang Chen; Ashish Kapoor,,,fmdm2022.txt
+1,2022,paper,SMART: Self-supervised Multi-task pretrAining with contRol Transformers,Yanchao Sun; shuang ma; Ratnesh Madaan; Rogerio Bonatti; Furong Huang; Ashish Kapoor,,,fmdm2022.txt
+1,2022,paper,LATTE: LAnguage Trajectory TransformEr,A Bucker; Luis Figueredo; Sami Haddadin; Ashish Kapoor; shuang ma; Sai Vemprala; Rogerio Bonatti,,,fmdm2022.txt
+1,2022,paper,Build generally reusable agent-environment interaction models,Jun Jin; Hongming Zhang; Jun Luo,,,fmdm2022.txt
+1,2022,paper,Adapting Pretrained Vision-Language Foundational Models to Medical Imaging Domains,Pierre Chambon; Christian Bluethgen; Curtis Langlotz; Akshay Chaudhari,,,fmdm2022.txt
+1,2022,paper,What Makes Certain Pre-Trained Visual Representations Better for Robotic Learning?,Kyle Hsu; Tyler Lum; Ruohan Gao; Shixiang (Shane) Gu; Jiajun Wu; Chelsea Finn,,,fmdm2022.txt
+1,2022,paper,Large Language Models Still Can't Plan (A Benchmark for LLMs on Planning and Reasoning about Change),Karthik Valmeekam; Alberto Olmo; Sarath Sreedharan; Subbarao Kambhampati,,,fmdm2022.txt
+1,2022,paper,A Control-Centric Benchmark for Video Prediction,Stephen Tian; Chelsea Finn; Jiajun Wu,,,fmdm2022.txt
+1,2022,paper,CabiNet: Scaling Neural Collision Detection for Object Rearrangement with Procedural Scene Generation,Adithyavairavan Murali; Arsalan Mousavian; Clemens Eppner; Adam Fishman; Dieter Fox,,,fmdm2022.txt
+1,2022,paper,Planning With Large Language Models Via Corrective Re-Prompting,Shreyas Sundara Raman; Vanya Cohen; Eric Rosen; Ifrah Idrees; David Paulius; Stefanie Tellex,,,fmdm2022.txt
+1,2022,paper,Decision Making as Language Generation,Roland Memisevic; Sunny P Panchal; Mingu Lee,,,fmdm2022.txt
+1,2022,paper,Multi-step Planning for Automated Hyperparameter Optimization with OptFormer,Lucio M Dery; Abram Friesen; Nando de Freitas; Marc'Aurelio Ranzato; Yutian Chen,,,fmdm2022.txt
+1,2022,paper,A Mixture-of-Expert Approach to RL-based Dialogue Management,Yinlam Chow; Azamat Tulepbergenov; Ofir Nachum; Dhawal Gupta; Moonkyung Ryu; Mohammad Ghavamzadeh; Craig Boutilier,,,fmdm2022.txt
+1,2022,paper,Foundation Models for Semantic Novelty in Reinforcement Learning,Tarun Gupta; Peter Karkus; Tong Che; Danfei Xu; Marco Pavone,,,fmdm2022.txt
+1,2022,paper,Large Language Models Are Human-Level Prompt Engineers,Yongchao Zhou; Andrei Muresanu; Ziwen Han; Silviu Pitis; Harris Chan; Keiran Paster; Jimmy Ba,,,fmdm2022.txt
+1,2022,paper,Proto-Value Networks: Scaling Representation Learning with Auxiliary Tasks,Jesse Farebrother; Joshua Greaves; Rishabh Agarwal; Charline Le Lan; Ross Goroshin; Pablo Samuel Castro; Marc Bellemare,,,fmdm2022.txt
+1,2022,paper,Return Augmentation gives Supervised RL Temporal Compositionality,Keiran Paster; Silviu Pitis; Sheila McIlraith; Jimmy Ba,,,fmdm2022.txt
+1,2022,paper,Offline Q-learning on Diverse Multi-Task Data Both Scales And Generalizes,Aviral Kumar; Rishabh Agarwal; XINYANG GENG; George Tucker; Sergey Levine,,,fmdm2022.txt
+1,2022,paper,Pre-Training for Robots: Leveraging Diverse Multitask Data via Offline Reinforcement Learning,Aviral Kumar; Anikait Singh; Frederik Ebert; Yanlai Yang; Chelsea Finn; Sergey Levine,,,fmdm2022.txt
+1,2022,paper,Offline Reinforcement Learning from Heteroskedastic Data Via Support Constraints,Anikait Singh; Aviral Kumar; Quan Vuong; Yevgen Chebotar; Sergey Levine,,,fmdm2022.txt
+1,2022,paper,Planning with Large Language Models for Code Generation,Shun Zhang; Zhenfang Chen; Yikang Shen; Mingyu Ding; Josh Tenenbaum; Chuang Gan,,,fmdm2022.txt
+1,2022,paper,Learning Control by Iterative Inversion,Gal Leibovich; Guy Jacob; Or Avner; Gal Novik; Aviv Tamar,,,fmdm2022.txt
+1,2022,paper,Multi-Environment Pretraining Enables Transfer to Action Limited Datasets,David Venuto; Mengjiao (Sherry) Yang; Pieter Abbeel; Doina Precup; Igor Mordatch; Ofir Nachum,,,fmdm2022.txt
+1,2022,paper,Active Acquisition for Multimodal Temporal Data: A Challenging Decision-Making Task,Jannik Kossen; Cătălina Cangea; Eszter Vértes; Andrew Jaegle; Viorica Patraucean; Ira Ktena; Nenad Tomasev; Danielle Belgrave,,,fmdm2022.txt
+1,2022,paper,Foundation Models for History Compression in Reinforcement Learning,Fabian Paischer; Thomas Adler; Andreas Radler; Markus Hofmarcher; Sepp Hochreiter,,,fmdm2022.txt
+1,2022,paper,Using Both Demonstrations and Language Instructions to Efficiently Learn Robotic Tasks,Albert Yu; Raymond Mooney,,,fmdm2022.txt
+1,2022,paper,How crucial is Transformer in Decision Transformer?,Max Siebenborn; Boris Belousov; Junning Huang; Jan Peters,,,fmdm2022.txt
+1,2022,paper,Pareto-Efficient Decision Agents for Offline Multi-Objective Reinforcement Learning,Baiting Zhu; Meihua Dang; Aditya Grover,,,fmdm2022.txt
+1,2022,paper,Is Conditional Generative Modeling all you need for Decision-Making?,Anurag Ajay; Yilun Du; Abhi Gupta; Josh Tenenbaum; Tommi Jaakkola; Pulkit Agrawal,,,fmdm2022.txt
+1,2022,paper,Wall Street Tree Search: Risk-Aware Planning for Offline Reinforcement Learning,Dan Elbaz; Gal Novik; Oren Salzman,,,fmdm2022.txt
+1,2022,paper,In-Context Policy Iteration,Ethan Brooks; Logan Walls; Richard L Lewis; Satinder Singh,,,fmdm2022.txt
+1,2022,paper,In-context Reinforcement Learning with Algorithm Distillation,Michael Laskin; Luyu Wang; Junhyuk Oh; Emilio Parisotto; Stephen Spencer; Richie Steigerwald; DJ Strouse; Steven Hansen; Angelos Filos; Ethan Brooks; Maxime Gazeau; Himanshu Sahni; Satinder Singh; Volodymyr Mnih,,,fmdm2022.txt
+1,2022,paper,Contextual Transformer for Offline Meta Reinforcement Learning,Runji Lin; Ye Li; Xidong Feng; Zhaowei Zhang; XIAN HONG WU FUNG; Haifeng Zhang; Jun Wang; Yali Du; Yaodong Yang,,,fmdm2022.txt
+1,2022,paper,Generative Pretraining for Black-Box Optimization,Siddarth Krishnamoorthy; Satvik Mashkaria; Aditya Grover,,,fmdm2022.txt
+1,2022,paper,Understanding Hindsight Goal Relabeling Requires Rethinking Divergence Minimization,Lunjun Zhang; Bradly Stadie,,,fmdm2022.txt
+1,2022,paper,REACT: Synergizing Reasoning and Acting in Language Models,Shunyu Yao; Jeffrey Zhao; Dian Yu; Izhak Shafran; Karthik Narasimhan; Yuan Cao,,,fmdm2022.txt
+1,2022,paper,ConserWeightive Behavioral Cloning for Reliable Offline Reinforcement Learning,Tung Nguyen; Qinqing Zheng; Aditya Grover,,,fmdm2022.txt
+1,2022,paper,Skill Acquisition by Instruction Augmentation on Offline Datasets,Ted Xiao; Harris Chan; Pierre Sermanet; Ayzaan Wahid; Anthony Brohan; Karol Hausman; Sergey Levine; Jonathan Tompson,,,fmdm2022.txt
+1,2022,paper,On the Feasibility of Cross-Task Transfer with Model-Based Reinforcement Learning,yifan xu; Nicklas Hansen; Zirui Wang; Yung-Chieh Chan; Hao Su; Zhuowen Tu,,,fmdm2022.txt
+1,2022,paper,CLaP: Conditional Latent Planners for Offline Reinforcement Learning,Harry Shin; Rose Wang,,,fmdm2022.txt
+1,2022,paper,Deep Transformer Q-Networks for Partially Observable Reinforcement Learning,Kevin Esslinger; Robert Platt; Christopher Amato,,,fmdm2022.txt
+1,2022,paper,Control Graph as Unified IO for Morphology-Task Generalization,Hiroki Furuta; Yusuke Iwasawa; Yutaka Matsuo; Shixiang (Shane) Gu,,,fmdm2022.txt
+1,2022,paper,Hyper-Decision Transformer for Efficient Online Policy Adaptation,Mengdi Xu; Yuchen Lu; Yikang Shen; Shun Zhang; DING ZHAO; Chuang Gan,,,fmdm2022.txt
+1,2022,paper,Towards Universal Visual Reward and Representation via Value-Implicit Pre-Training,Jason Ma; Shagun Sodhani; Dinesh Jayaraman; Osbert Bastani; Vikash Kumar; Amy Zhang,,,fmdm2022.txt
+1,2022,paper,VIMA: General Robot Manipulation with Multimodal Prompts,Yunfan Jiang; Agrim Gupta; Zichen Zhang; Guanzhi Wang; Yongqiang Dou; Yanjun Chen; Fei-Fei Li; Animashree Anandkumar; Yuke Zhu; Linxi Fan,,,fmdm2022.txt
+1,2022,paper,Constrained MDPs can be Solved by Eearly-Termination with Recurrent Models,Hao Sun; Ziping Xu; Meng Fang; Zhenghao Peng; Taiyi Wang; Bolei Zhou,,,fmdm2022.txt
+1,2022,paper,Supervised Q-Learning can be a Strong Baseline for Continuous Control,Hao Sun; Ziping Xu; Taiyi Wang; Meng Fang; Bolei Zhou,,,fmdm2022.txt
+1,2022,paper,Solving PDDL Planning Problems with Pretrained Large Language Models,Tom Silver; Varun Hariprasad; Reece Shuttleworth; Nishanth Kumar; Tomás Lozano-Pérez; Leslie Kaelbling,,,fmdm2022.txt
+1,2022,paper,Collaborating with language models for embodied reasoning,Ishita Dasgupta; Christine Kaeser-Chen; Kenneth Marino; Arun Ahuja; Sheila Babayan; Felix Hill; Rob Fergus,,,fmdm2022.txt
+1,2022,paper,Elicitation Inference Optimization for Multi-Principal-Agent Alignment,Andrew Konya; Yeping L Qiu; Michael Varga; Aviv Ovadya,,,fmdm2022.txt
+1,2022,paper,LMPriors: Pre-Trained Language Models as Task-Specific Priors,Kristy Choi; Chris Cundy; Sanjari Srivastava; Stefano Ermon,,,fmdm2022.txt
+1,2022,session,Talks and panels,,,,fmdm2022.txt
+1,2022,talk,Revealing the Bias in Large Language Models via Reward Structured Questions,Ezgi Korkmaz,Talks and panels,,fmdm2022.txt
+1,2022,talk,"Robotic Navigation with Large Pre-Trained Models of Language, Vision, and Action",Dhruv Shah,Talks and panels,,fmdm2022.txt
+1,2022,session,Organizers,,,,fmdm2022.txt
+1,2022,talk,Organizing committee,Mengjiao (Sherry) Yang (organizer); Yilun Du (organizer); Jack Parker-Holder (organizer); Siddharth Karamcheti (organizer); Igor Mordatch (organizer); Shixiang (Shane) Gu (organizer); Ofir Nachum (organizer),Organizers,,fmdm2022.txt
+2,2023,paper,WebArena: A Realistic Web Environment for Building Autonomous Agents,Shuyan Zhou; Frank F. Xu; Hao Zhu; Xuhui Zhou; Robert Lo; Abishek Sridhar; Xianyi Cheng; Tianyue Ou; Yonatan Bisk; Daniel Fried; Uri Alon; Graham Neubig,,,fmdm2023.txt
+2,2023,paper,Towards General-Purpose In-Context Learning Agents,Louis Kirsch; James Harrison; Daniel Freeman; Jascha Sohl-Dickstein; Jürgen Schmidhuber,,,fmdm2023.txt
+2,2023,paper,Agnostic Architecture for Heterogeneous Multi-Environment Reinforcement Learning,Kukjin Kim; Changhee Joo,,,fmdm2023.txt
+2,2023,paper,Pairwise Proximal Policy Optimization: Harnessing Relative Feedback for LLM Alignment,Tianhao Wu; Banghua Zhu; Ruoyu Zhang; Zhaojin Wen; Kannan Ramchandran; Jiantao Jiao,,,fmdm2023.txt
+2,2023,paper,Target Rate Optimization: Avoiding Iterative Error Exploitation,Braham Snyder; Amy Zhang; Yuke Zhu,,,fmdm2023.txt
+2,2023,paper,Unleashing the Power of Pre-trained Language Models for Offline Reinforcement Learning,Ruizhe Shi; Yuyao Liu; Yanjie Ze; Simon Du; Huazhe Xu,,,fmdm2023.txt
+2,2023,paper,H-GAP: Humanoid Control with a Generalist Planner,zhengyao Jiang; Yingchen Xu; Nolan Wagener; Yicheng Luo; Michael Janner; Edward Grefenstette; Tim Rocktäschel; Yuandong Tian,,,fmdm2023.txt
+2,2023,paper,Reasoning about Action Preconditions with Programs,Lajanugen Logeswaran; Sungryull Sohn; Yiwei Lyu; Anthony Liu; Dong-Ki Kim; Dongsub Shim; Moontae Lee; Honglak Lee,,,fmdm2023.txt
+2,2023,paper,VELMA: Verbalization Embodiment of LLM Agents for Vision and Language Navigation in Street View,Raphael Schumann; Wanrong Zhu; Weixi Feng; Tsu-Jui Fu; Stefan Riezler; William Yang Wang,,,fmdm2023.txt
+2,2023,paper,Chain of Code: Reasoning with a Language Model-Augmented Code Interpreter,Chengshu Li; Jacky Liang; Fei Xia; Andy Zeng; Sergey Levine; Dorsa Sadigh; Karol Hausman; Xinyun Chen; Fei-Fei Li; brian ichter,,,fmdm2023.txt
+2,2023,paper,Skill Reinforcement Learning and Planning for Open-World Long-Horizon Tasks,Haoqi Yuan; Chi Zhang; Hongcheng Wang; Feiyang Xie; Penglin Cai; Hao Dong; Zongqing Lu,,,fmdm2023.txt
+2,2023,paper,Language Agents as Digital Representatives in Collective Decision-Making,Daniel Jarrett; Miruna Pislar; Michael Tessler; Michiel Bakker; Raphael Koster; Jan Balaguer; Romuald Elie; Christopher Summerfield; Andrea Tacchetti,,,fmdm2023.txt
+2,2023,paper,Selective Perception: Learning Concise State Descriptions for Language Model Actors,Kolby T Nottingham; Yasaman Razeghi; Kyungmin Kim; JB Lanier; Pierre Baldi; Roy Fox; Sameer Singh,,,fmdm2023.txt
+2,2023,paper,LASER: LLM Agent with State-Space Exploration for Web Navigation,Kaixin Ma; Hongming Zhang; Hongwei Wang; Xiaoman Pan; Dong Yu,,,fmdm2023.txt
+2,2023,paper,Free from Bellman Completeness: Trajectory Stitching via Model-based Return-conditioned Supervised Learning,Zhaoyi Zhou; Chuning Zhu; Runlong Zhou; Qiwen Cui; Abhishek Gupta; Simon Du,,,fmdm2023.txt
+2,2023,paper,Towards End-to-End Embodied Decision Making with Multi-modal Large Language Model,Liang Chen; Yichi Zhang; Shuhuai Ren; Haozhe Zhao; Zefan Cai; Yuchi Wang; Tianyu Liu; Baobao Chang,,,fmdm2023.txt
+2,2023,paper,Zero-Shot Goal-Directed Dialogue via RL on Imagined Conversations,Joey Hong; Sergey Levine; Anca Dragan,,,fmdm2023.txt
+2,2023,paper,PASTA: Pretrained Action-State Transformer Agents,Raphael Boige; Yannis Flet-Berliac; Arthur Flajolet; Guillaume Richard; Thomas PIERROT,,,fmdm2023.txt
+2,2023,paper,Synapse: Trajectory-as-Exemplar Prompting with Memory for Computer Control,Longtao Zheng; Rundong Wang; Xinrun Wang; Bo An,,,fmdm2023.txt
+2,2023,paper,Building Cooperative Embodied Agents Modularly with Large Language Models,Hongxin Zhang; Weihua Du; Jiaming Shan; Qinhong Zhou; Yilun Du; Josh Tenenbaum; Tianmin Shu; Chuang Gan,,,fmdm2023.txt
+2,2023,paper,FoMo rewards: Casting foundation models as generic reward functions,Ekdeep S Lubana; Pim de Haan; Taco Cohen; Johann Brehmer,,,fmdm2023.txt
+2,2023,paper,A Universal World Model Learned from Large Scale and Diverse Videos,Hanchen Cui; Yang Gao,,,fmdm2023.txt
+2,2023,paper,From Text to Tactic: Evaluating LLMs Playing the Game of Avalon,Jonathan Light; Min Cai; Sheng Shen; Ziniu Hu,,,fmdm2023.txt
+2,2023,paper,When Do Transformers Shine in RL? Decoupling Memory from Credit Assignment,Tianwei Ni; Michel Ma; Benjamin Eysenbach; Pierre-Luc Bacon,,,fmdm2023.txt
+2,2023,paper,Self-Select: Optimizing Instruction Selection for Large Language Models,Keshav Ramji; Alexander Kyimpopkin,,,fmdm2023.txt
+2,2023,paper,Benchmarking Large Language Models as AI Research Agents,Qian Huang; Jian Vora; Percy Liang; Jure Leskovec,,,fmdm2023.txt
+2,2023,paper,The Unsolved Challenges of LLMs in Open-Ended Web Tasks: A Case Study,Rim Assouel; Tom Marty; Massimo Caccia; Issam Hadj Laradji; Alexandre Drouin; Sai Rajeswar Mudumba; Hector Palacios; Quentin Cappart; David Vazquez; Nicolas Chapados; Maxime Gasse; Alexandre Lacoste,,,fmdm2023.txt
+2,2023,paper,TAIL: Task-specific Adapters for Imitation Learning with Large Pretrained Models,ZUXIN LIU; Jesse Zhang; Kavosh Asadi; Yao Liu; DING ZHAO; Shoham Sabach; Rasool Fakoor,,,fmdm2023.txt
+2,2023,paper,MMToM-QA: Multimodal Theory of Mind Question Answering,Chuanyang Jin; Yutong Wu; Jing Cao; Jiannan Xiang; Yen-Ling Kuo; Zhiting Hu; Tomer Ullman; Antonio Torralba; Josh Tenenbaum; Tianmin Shu,,,fmdm2023.txt
+2,2023,paper,Compositional Foundation Models for Hierarchical Planning,Anurag Ajay; Seungwook Han; Yilun Du; Shuang Li; Abhi Gupta; Tommi Jaakkola; Josh Tenenbaum; Leslie Kaelbling; Akash Srivastava; Pulkit Agrawal,,,fmdm2023.txt
+2,2023,paper,"Multimodal Pretrained Models for Verifiable Sequential Decision-Making: Planning, Grounding, and Perception",Yunhao Yang; Cyrus Neary; Ufuk Topcu,,,fmdm2023.txt
+2,2023,paper,RF-POLICY: Rectified Flows are Computation-Adaptive Decision Makers,Xixi Hu; Bo Liu; Xingchao Liu; Qiang Liu,,,fmdm2023.txt
+2,2023,paper,Creative Robot Tool Use with Large Language Models,Mengdi Xu; Wenhao Yu; Peide Huang; Shiqi Liu; Xilun Zhang; Yaru Niu; Tingnan Zhang; Fei Xia; Jie Tan; DING ZHAO,,,fmdm2023.txt
+2,2023,paper,Investigating the Effectiveness of Self-critiquing in LLMs solving Planning Tasks,Karthik Valmeekam; Matthew Marquez; Subbarao Kambhampati,,,fmdm2023.txt
+2,2023,paper,Capture the Flag: Uncovering Data Insights with Large Language Models,Issam Hadj Laradji; Perouz Taslakian; Sai Rajeswar Mudumba; Valentina Zantedeschi; Alexandre Lacoste; Nicolas Chapados; David Vazquez; Chris Pal; Alexandre Drouin,,,fmdm2023.txt
+2,2023,paper,$S^2AC$: ENERGY-BASED REINFORCEMENT LEARNING WITH STEIN SOFT ACTOR CRITIC,Safa Messaoud; Billel Mokeddem; Zhenghai Xue; Bo An; Haipeng Chen; Sanjay Chawla,,,fmdm2023.txt
+2,2023,paper,Ring Attention with Blockwise Transformers for Near-Infinite Context,Hao Liu; Matei A Zaharia; Pieter Abbeel,,,fmdm2023.txt
+2,2023,paper,GPT4GEO: How a Language Model Sees the World’s Geography,Jonathan Roberts; Timo Lüddecke; Sowmen Das; Kai Han; Samuel Albanie,,,fmdm2023.txt
+2,2023,paper,Vision-and-Language Navigation in Real World using Foundation Models,Chengguang Xu; Hieu T. Nguyen; Christopher Amato; Lawson Wong,,,fmdm2023.txt
+2,2023,paper,D$^3$Fields: Dynamic 3D Descriptor Fields for Zero-Shot Generalizable Robotic Manipulation,Yixuan Wang; Zhuoran Li; Mingtong Zhang; Katherine Driggs-Campbell; Jiajun Wu; Fei-Fei Li; Yunzhu Li,,,fmdm2023.txt
+2,2023,paper,Zero-Shot Robotic Manipulation with Pre-Trained Image-Editing Diffusion Models,Kevin Black; Mitsuhiko Nakamoto; Pranav Atreya; Homer Walke; Chelsea Finn; Aviral Kumar; Sergey Levine,,,fmdm2023.txt
+2,2023,paper,On the Tool Manipulation Capability of Open-sourced Large Language Models,Qiantong Xu; Fenglu Hong; Bo Li; Changran Hu; Zhengyu Chen; Jian Zhang,,,fmdm2023.txt
+2,2023,paper,CodePlan: Repository-level Coding using LLMs and Planning,Ramakrishna Bairi; Atharv Sonwane; Aditya Kanade; Vageesh C; Arun Iyer; Suresh Parthasarathy; Sriram Rajamani; B. Ashok; Shashank Shet,,,fmdm2023.txt
+2,2023,paper,Exploration with Principles for Diverse AI Supervision,Hao Liu; Matei A Zaharia; Pieter Abbeel,,,fmdm2023.txt
+2,2023,paper,"Reason for Future, Act for Now: A Principled Architecture for Autonomous LLM Agents",Zhihan Liu; Hao Hu; Shenao Zhang; Hongyi Guo; Shuqi Ke; Boyi Liu; Zhaoran Wang,,,fmdm2023.txt
+2,2023,paper,AdaPlanner: Adaptive Planning from Feedback with Language Models,Haotian Sun; Yuchen Zhuang; Lingkai Kong; Bo Dai; Chao Zhang,,,fmdm2023.txt
+2,2023,paper,Language Model Agents Suffer from Compositional Decision Making,Hiroki Furuta; Yutaka Matsuo; Aleksandra Faust; Izzeddin Gur,,,fmdm2023.txt
+2,2023,paper,Semantically-Driven Object Search Using Partially Observed 3D Scene Graphs,Isaac Remy; Abhishek Gupta; Karen Leung,,,fmdm2023.txt
+2,2023,paper,Prospector: Improving LLM Agents with Self-Asking and Trajectory Ranking,Byoungjip Kim; Youngsoo Jang; Lajanugen Logeswaran; Geon-Hyeong Kim; Yu Jin Kim; Honglak Lee; Moontae Lee,,,fmdm2023.txt
+2,2023,paper,$\texttt{PREMIER-TACO}$ is a Few-Shot Policy Learner: Pretraining Multitask Representation via Temporal Action-Driven Contrastive Loss,Ruijie Zheng; Yongyuan Liang; Xiyao Wang; shuang ma; Hal Daumé III; Huazhe Xu; John Langford; Praveen Palanisamy; Kalyan Basu; Furong Huang,,,fmdm2023.txt
+2,2023,paper,Plan-Seq-Learn: Language Model Guided RL for Solving Long Horizon Robotics Tasks,Murtaza Dalal; Tarun Chiruvolu; Devendra Singh Chaplot; Russ Salakhutdinov,,,fmdm2023.txt
+2,2023,paper,METRA: Scalable Unsupervised RL with Metric-Aware Abstraction,Seohong Park; Oleh Rybkin; Sergey Levine,,,fmdm2023.txt
+2,2023,paper,Decision ConvFormer: Local Filtering in MetaFormer is Sufficient for Decision Making,Jeonghye Kim; Suyoung Lee; Woojun Kim; Youngchul Sung,,,fmdm2023.txt
+2,2023,paper,Reward Model Ensembles Help Mitigate Overoptimization,Thomas Coste; Usman Anwar; Robert Kirk; David Krueger,,,fmdm2023.txt
+2,2023,paper,Universal Visual Decomposer: Long-Horizon Manipulation Made Easy,"Zichen ""Charles"" Zhang; Yunshuang Li; Osbert Bastani; Abhishek Gupta; Dinesh Jayaraman; Jason Ma; Luca Weihs",,,fmdm2023.txt
+2,2023,paper,Fast Imitation via Behavior Foundation Models,Matteo Pirotta; Andrea Tirinzoni; Ahmed Touati; Alessandro Lazaric; Yann Ollivier,,,fmdm2023.txt
+2,2023,paper,O3D: Offline Data-driven Discovery and Distillation for Sequential Decision-Making with Large Language models,Yuchen Xiao; Yanchao Sun; Mengda Xu; Udari Madhushani; Jared Vann; Deepeka Garg; Sumitra Ganesh,,,fmdm2023.txt
+2,2023,paper,Robotic Offline RL from Internet Videos via Value-Function Pre-Training,Chethan Bhateja; Derek Guo; Dibya Ghosh; Anikait Singh; Manan Tomar; Quan Vuong; Yevgen Chebotar; Sergey Levine; Aviral Kumar,,,fmdm2023.txt
+2,2023,paper,RoboVQA: Multimodal Long-Horizon Reasoningfor Robotics,Pierre Sermanet; Tianli Ding; Jeffrey Zhao; Fei Xia; Debidatta Dwibedi; Keerthana Gopalakrishnan; Gabriel Dulac-Arnold; sharath maddineni; Nikhil Joshi; Pete Florence; Wei Han; Robert Baruch; Yao Lu; Suvir Mirchandani; Peng Xu; Pannag Sanketi; Karol Hausman; Izhak Shafran; brian ichter; Yuan Cao,,,fmdm2023.txt
+2,2023,paper,Importance of Directional Feedback for LLM-based Optimizers,Allen Nie; Ching-An Cheng; Andrey Kolobov; Adith Swaminathan,,,fmdm2023.txt
+2,2023,paper,STEVE-1: A Generative Model for Text-to-Behavior in Minecraft,Shalev Lifshitz; Keiran Paster; Harris Chan; Jimmy Ba; Sheila McIlraith,,,fmdm2023.txt
+2,2023,paper,GPT-Driver: Learning to Drive with GPT,Jiageng Mao; Yuxi Qian; Hang Zhao; Yue Wang,,,fmdm2023.txt
+2,2023,paper,GPT-4 Doesn’t Know It’s Wrong: An Analysis of Iterative Prompting for Reasoning Problems,Kaya Stechly; Matthew Marquez; Subbarao Kambhampati,,,fmdm2023.txt
+2,2023,paper,Alphazero-like Tree-Search can Guide Large Language Model Decoding and Training,Xidong Feng; Ziyu Wan; Muning Wen; Ying Wen; Weinan Zhang; Jun Wang,,,fmdm2023.txt
+2,2023,paper,Voyager: An Open-Ended Embodied Agent with Large Language Models,Guanzhi Wang; Yuqi Xie; Yunfan Jiang; Ajay Mandlekar; Chaowei Xiao; Yuke Zhu; Linxi Fan; Animashree Anandkumar,,,fmdm2023.txt
+2,2023,paper,Double Policy Estimation for Importance Sampling in Sequence Modeling-Based Reinforcement Learning,Hanhan Zhou; Tian Lan; Vaneet Aggarwal,,,fmdm2023.txt
+2,2023,paper,Strategic Reasoning with Language Models,Kanishk Gandhi; Dorsa Sadigh; Noah Goodman,,,fmdm2023.txt
+2,2023,paper,LLMs-augmented Contextual Bandit,Ali Baheri; Cecilia Alm,,,fmdm2023.txt
+2,2023,paper,N-Critics: Self-Refinement of Large Language Models with Ensemble of Critics,Sajad Mousavi; Ricardo Luna Gutierrez; Desik Rengarajan; Vineet Gundecha; Ashwin Ramesh Babu; Avisek Naug; Antonio Guillen-Perez; Soumyendu Sarkar,,,fmdm2023.txt
+2,2023,paper,VoxPoser: Composable 3D Value Maps for Robotic Manipulation with Language Models,Wenlong Huang; Chen Wang; Ruohan Zhang; Yunzhu Li; Jiajun Wu; Fei-Fei Li,,,fmdm2023.txt
+2,2023,paper,Vision-Language Models are Zero-Shot Reward Models for Reinforcement Learning,Juan Rocamonde; Victoriano Montesinos; Elvis Nava; Ethan Perez; David Lindner,,,fmdm2023.txt
+2,2023,paper,Goal Masked Diffusion Policies for Unified Navigation and Exploration,Ajay Sridhar; Dhruv Shah; Catherine Glossop; Sergey Levine,,,fmdm2023.txt
+2,2023,paper,Learning to Solve New sequential decision-making Tasks with In-Context Learning,Sharath Chandra Raparthy; Eric Hambro; Robert Kirk; Mikael Henaff; Roberta Raileanu,,,fmdm2023.txt
+2,2023,paper,ExPT: Scaling Foundation Models for Experimental Design via Synthetic Pretraining,Tung Nguyen; Sudhanshu Agrawal; Aditya Grover,,,fmdm2023.txt
+2,2023,paper,Natural Language-based State Representation in Deep Reinforcement Learning,Masudur Rahman; Yexiang Xue,,,fmdm2023.txt
+2,2023,paper,AVIS: Autonomous Visual Information Seeking with Large Language Model Agent,Ziniu Hu; Ahmet Iscen; Chen Sun; Kai-Wei Chang; Yizhou Sun; David Ross; Cordelia Schmid; Alireza Fathi,,,fmdm2023.txt
+2,2023,paper,Enhancing Small Medical Learners with Privacy-preserving Contextual Prompting,Xinlu Zhang; Shiyang Li; Xianjun Yang; Chenxin Tian; Yao Qin; Linda Petzold,,,fmdm2023.txt
+2,2023,paper,LLM Augmented Hierarchical Agents,Bharat Prakash; Tim Oates; Tinoosh Mohsenin,,,fmdm2023.txt
+2,2023,paper,TPTU: Task Planning and Tool Usage of Large Language Model-based AI Agents,Jingqing Ruan; YiHong Chen; Bin Zhang; Zhiwei Xu; Tianpeng Bao; du qing; shi shiwei; Hangyu Mao; Xingyu Zeng; Rui Zhao,,,fmdm2023.txt
+2,2023,paper,$\mathcal{B}$-Coder: On Value-Based Deep Reinforcement Learning for Program Synthesis,Zishun Yu; Yunzhe Tao; Liyu Chen; Tao Sun; Hongxia Yang,,,fmdm2023.txt
+2,2023,paper,"TD-MPC2: Scalable, Robust World Models for Continuous Control",Nicklas Hansen; Hao Su; Xiaolong Wang,,,fmdm2023.txt
+2,2023,paper,Scaling Offline Q-Learning with Vision Transformers,Yingjie Miao; Jordi Orbay; Rishabh Agarwal; Aviral Kumar; George Tucker; Aleksandra Faust,,,fmdm2023.txt
+2,2023,paper,Identifying the Risks of LM Agents with an LM-Emulated Sandbox,Yangjun Ruan; Honghua Dong; Andrew Wang; Silviu Pitis; Yongchao Zhou; Jimmy Ba; Yann Dubois; Chris Maddison; Tatsunori Hashimoto,,,fmdm2023.txt
+2,2023,paper,Using Large Language Models for Hyperparameter Optimization,Michael Zhang; Nishkrit Desai; Juhan Bae; Jonathan Lorraine; Jimmy Ba,,,fmdm2023.txt
+2,2023,paper,Large Language Models as Commonsense Knowledge for Large-Scale Task Planning,Zirui Zhao; Wee Sun Lee; David Hsu,,,fmdm2023.txt
+2,2023,paper,Policy-Gradient Training of Language Models for Ranking,Ge Gao; Jonathan Chang; Claire Cardie; Kianté Brantley; Thorsten Joachims,,,fmdm2023.txt
+2,2023,paper,Transformers as Decision Makers: Provable In-Context Reinforcement Learning via Supervised Pretraining,Licong Lin; Yu Bai; Song Mei,,,fmdm2023.txt
+2,2023,paper,Vision-Language Models Provide Promptable Representations for Reinforcement Learning,William Chen; Oier Mees; Aviral Kumar; Sergey Levine,,,fmdm2023.txt
+2,2023,paper,Motif: Intrinsic Motivation from Artificial Intelligence Feedback,Martin Klissarov; Pierluca D& x27 Oro; Shagun Sodhani; Roberta Raileanu; Pierre-Luc Bacon; Pascal Vincent; Amy Zhang; Mikael Henaff,,,fmdm2023.txt
+2,2023,paper,Eureka: Human-Level Reward Design via Coding Large Language Models,Jason Ma; William Liang; Guanzhi Wang; De-An Huang; Osbert Bastani; Dinesh Jayaraman; Yuke Zhu; Linxi Fan; Animashree Anandkumar,,,fmdm2023.txt
+2,2023,paper,Language Conditioned Semantic Search Based Policy for Robotic Manipulation Tasks,Jannik Sheikh; Andrew Melnik; Gora Chand Nandi; Robert Haschke,,,fmdm2023.txt
+2,2023,paper,NexusRaven: A Commercially-Permissive Language Model for Function Calling,Venkat Krishna Srinivasan; Zhen Dong; Banghua Zhu; Brian Yu; Hanzi Mao; Damon Mosk-Aoyama; Kurt Keutzer; Jiantao Jiao; Jian Zhang,,,fmdm2023.txt
+2,2023,paper,Mitigating Generative Agent Social Dilemmas,Julian Yocum; Phillip Christoffersen; Mehul Damani; Justin Svegliato; Dylan Hadfield-Menell; Stuart J Russell,,,fmdm2023.txt
+2,2023,paper,In-Context Multi-Armed Bandits via Supervised Pretraining,Fred Zhang; Jiaxin Ye; Zhuoran Yang,,,fmdm2023.txt
+2,2023,paper,GROOT: Learning to Follow Instructions by Watching Gameplay Videos,Shaofei Cai; Bowei Zhang; Zihao Wang; Xiaojian (Shawn) Ma; Anji Liu; Yitao Liang,,,fmdm2023.txt
+2,2023,paper,Asking Clarifying Questions using Language Models and Probabilistic Reasoning,Top Piriyakulkij; Volodymyr Kuleshov; Kevin Ellis,,,fmdm2023.txt
+2,2023,paper,Pre-Training and Fine-Tuning Generative Flow Networks,Ling Pan; Moksh Jain; Kanika Madan; Yoshua Bengio,,,fmdm2023.txt
+2,2023,paper,Confronting Reward Model Overoptimization with Constrained RLHF,Ted Moskovitz; Aaditya Singh; DJ Strouse; Tuomas Sandholm; Russ Salakhutdinov; Anca Dragan; Stephen McAleer,,,fmdm2023.txt
+2,2023,session,Talks and panels,,,,fmdm2023.txt
+2,2023,talk,Linear diffusion models meet contextual bandits with large action spaces,Imad Aouali,Talks and panels,,fmdm2023.txt
+2,2023,talk,Linear diffusion models meet contextual bandits with large action spaces,Imad Aouali,Talks and panels,,fmdm2023.txt
+2,2023,session,Organizers,,,,fmdm2023.txt
+2,2023,talk,Organizing committee,Mengjiao (Sherry) Yang (organizer); Ofir Nachum (organizer); Yilun Du (organizer); Stephen McAleer (organizer); Igor Mordatch (organizer); Linxi Fan (organizer); Jeannette Bohg (organizer); Dale Schuurmans (organizer),Organizers,,fmdm2023.txt

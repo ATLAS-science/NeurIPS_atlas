@@ -1,0 +1,15 @@
+# All Imperfect Decision Makers workshops known here, each held together with a conference, at the same place.
+#
+# n        entry number here (1, 2, 3...), not the workshop's own number
+# year     year it took place
+# dates    the days of the conference it was held with
+# place    the place of that conference
+# web      the page of the workshop on the site of the conference
+# program  the file in data/programs/ with its papers
+# checked  true when the days and the place were read on the record of the conference
+# host     the conference it was held together with: in the joint atlas the galaxy of the workshop
+#          touches the galaxies of its hosts
+
+- {n: 1, year: 2010, dates: "December 6-9, 2010", place: "Vancouver, Canada", web: "https://neurips.cc/Conferences/2010/Schedule?showEvent=2003", program: "idm2010.txt", checked: true, host: neurips}
+- {n: 2, year: 2011, dates: "December 12-14, 2011", place: "Granada, Spain", web: "https://neurips.cc/Conferences/2011/Schedule?showEvent=2541", program: "idm2011.txt", checked: true, host: neurips}
+- {n: 3, year: 2016, dates: "December 5-10, 2016", place: "Barcelona, Spain", web: "https://neurips.cc/Conferences/2016/Schedule?showEvent=6243", program: "idm2016.txt", checked: true, host: neurips}

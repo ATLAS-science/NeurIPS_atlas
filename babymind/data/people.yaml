@@ -1,0 +1,27 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:angelo-cangelosi-dblphjxeeea, dblp: "79/4440"}
+  - {id: name:byoung-tak-zhang-dblpajxfgic, dblp: "09/5682"}
+  - {id: name:celeste-kidd-dblpbhgxaccb, dblp: "176/0221"}
+  - {id: name:david-vernon-dblpgjxfdjd, dblp: "69/5393"}
+  - {id: name:deokgun-park-dblpbeexfedh, dblp: "144/5437"}
+  - {id: name:eon-suk-ko-dblpjhxjceh, dblp: "97/9247"}
+  - {id: name:gary-marcus-dblpbgexfjbj, dblp: "164/5919"}
+  - {id: name:jaeseo-lim-dblpcdgxgcea, dblp: "236/6240"}
+  - {id: name:jelena-sucevic-dblpcbcxeacb, dblp: "212/4021"}
+  - {id: name:josh-tenenbaum-dblptxjoshuabtenenbaum, dblp: "t/JoshuaBTenenbaum"}
+  - {id: name:klaus-obermayer-dblpoxklausobermayer, dblp: "o/KlausObermayer"}
+  - {id: name:oliver-brock-dblpbxoliverbrock, dblp: "b/OliverBrock"}
+  - {id: name:pia-knoeferle-dblpdbxgfib, dblp: "31/6581"}
+  - {id: name:sabera-talukder-dblpchixaaae, dblp: "278/0004"}
+  - {id: name:zack-dulberg-dblpchaxacai, dblp: "270/0208"}

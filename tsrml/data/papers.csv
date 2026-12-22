@@ -1,0 +1,99 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,Revisiting Robustness in Graph Machine Learning,Lukas Gosch; Daniel Sturm; Simon Geisler; Stephan Günnemann,,,tsrml2022.txt
+1,2022,paper,Controllable Attack and Improved Adversarial Training in Multi-Agent Reinforcement Learning,Xiangyu Liu; Souradip Chakraborty; Furong Huang,,,tsrml2022.txt
+1,2022,paper,DensePure: Understanding Diffusion Models towards Adversarial Robustness,Zhongzhu Chen; Kun Jin; Jiongxiao Wang; Weili Nie; Mingyan Liu; Anima Anandkumar; Bo Li; Dawn Song,,,tsrml2022.txt
+1,2022,paper,Differentially Private Bias-Term only Fine-tuning of Foundation Models,Zhiqi Bu; Yu-Xiang Wang; Sheng Zha; George Karypis,,,tsrml2022.txt
+1,2022,paper,TalkToModel: Explaining Machine Learning Models with Interactive Natural Language Conversations,Dylan Slack; Satyapriya Krishna; Himabindu Lakkaraju; Sameer Singh,,,tsrml2022.txt
+1,2022,paper,zPROBE: Zero Peek Robustness Checks for Federated Learning,Zahra Ghodsi; Mojan Javaheripi; Nojan Sheybani; Xinqiao Zhang; Ke Huang; Farinaz Koushanfar,,,tsrml2022.txt
+1,2022,paper,Improving Fairness in Image Classification via Sketching,Ruichen Yao; cui ziteng; Xiaoxiao Li; Lin Gu,,,tsrml2022.txt
+1,2022,paper,Inferring Class Label Distribution of Training Data from Classifiers: An Accuracy-Augmented Meta-Classifier Attack,Raksha Ramakrishna; György Dán,,,tsrml2022.txt
+1,2022,paper,Case Study: Applying Decision Focused Learning in the Real World,Shresth Verma; Aditya Mate; Kai Wang; Aparna Taneja; Milind Tambe,,,tsrml2022.txt
+1,2022,paper,Assessing Performance and Fairness Metrics in Face Recognition - Bootstrap Methods,Jean-Rémy Conti; Stéphan Clémençon,,,tsrml2022.txt
+1,2022,paper,Generating Intuitive Fairness Specifications for Natural Language Processing,Florian E. Dorner; Momchil Peychev; Nikola Konstantinov; Naman Goel; Elliott Ash; Martin Vechev,,,tsrml2022.txt
+1,2022,paper,Learning from uncertain concepts via test time interventions,Ivaxi Sheth; Aamer Abdul Rahman; Laya Rafiee Sevyeri; Mohammad Havaei; Samira Ebrahimi Kahou,,,tsrml2022.txt
+1,2022,paper,Towards Reasoning-Aware Explainable VQA,Rakesh Vaideeswaran; Feng Gao; ABHINAV MATHUR; Govindarajan Thattai,,,tsrml2022.txt
+1,2022,paper,Beyond Protected Attributes: Disciplined Detection of Systematic Deviations in Data,Adebayo Oshingbesan; Winslow Omondi; Girmaw Abebe Tadesse; Celia Cintas; Skyler D. Speakman,,,tsrml2022.txt
+1,2022,paper,A Stochastic Optimization Framework for Fair Risk Minimization,Andrew Lowy; Sina Baharlouei; Rakesh Pavan; Meisam Razaviyayn; Ahmad Beirami,,,tsrml2022.txt
+1,2022,paper,On the Trade-Off between Actionable Explanations and the Right to be Forgotten,Martin Pawelczyk; Tobias Leemann; Asia Biega; Gjergji Kasneci,,,tsrml2022.txt
+1,2022,paper,But Are You Sure? Quantifying Uncertainty in Model Explanations,Charles Marx; Youngsuk Park; Hilaf Hasson; Yuyang (Bernie) Wang; Stefano Ermon; Chaitanya Baru,,,tsrml2022.txt
+1,2022,paper,Fairness-aware Missing Data Imputation,Yiliang Zhang; Qi Long,,,tsrml2022.txt
+1,2022,paper,When Personalization Harms: Reconsidering the Use of Group Attributes of Prediction,Vinith Suriyakumar; Marzyeh Ghassemi; Berk Ustun,,,tsrml2022.txt
+1,2022,paper,An Analysis of Social Biases Present in BERT Variants Across Multiple Languages,Parishad BehnamGhader; Aristides Milios,,,tsrml2022.txt
+1,2022,paper,Denoised Smoothing with Sample Rejection for Robustifying Pretrained Classifiers,Fatemeh Sheikholeslami; Wan-Yi Lin; Jan Hendrik Metzen; Huan Zhang; J. Zico Kolter,,,tsrml2022.txt
+1,2022,paper,On the Robustness of deep learning-based MRI Reconstruction to image transformations,jinghan jia; Mingyi Hong; Yimeng Zhang; Mehmet Akcakaya; Sijia Liu,,,tsrml2022.txt
+1,2022,paper,Real world relevance of generative counterfactual explanations,Swami Sankaranarayanan; Thomas Hartvigsen; Lauren Oakden-Rayner; Marzyeh Ghassemi; Phillip Isola,,,tsrml2022.txt
+1,2022,paper,Quantifying Social Biases Using Templates is Unreliable,Preethi Seshadri; Pouya Pezeshkpour; Sameer Singh,,,tsrml2022.txt
+1,2022,paper,A Fair Loss Function for Network Pruning,Robbie Meyer; Alexander Wong,,,tsrml2022.txt
+1,2022,paper,Benchmarking the Effect of Poisoning Defenses on the Security and Bias of the Final Model,Nathalie Baracaldo; Kevin Eykholt; Farhan Ahmed; Yi Zhou; Shriti Priya; Taesung Lee; Swanand Kadhe; Yusong Tan; Sridevi Polavaram; Sterling Suggs,,,tsrml2022.txt
+1,2022,paper,Private Data Leakage via Exploiting Access Patterns of Sparse Features in Deep Learning-based Recommendation Systems,Hanieh Hashemi; Wenjie Xiong; Liu Ke; Kiwan Maeng; Murali Annavaram; G. Edward Suh; Hsien-Hsin Lee,,,tsrml2022.txt
+1,2022,paper,A Brief Overview of AI Governance for Responsible Machine Learning Systems,Navdeep Gill; Marcos Conde,,,tsrml2022.txt
+1,2022,paper,Forgetting Data from Pre-trained GANs,Zhifeng Kong; Kamalika Chaudhuri,,,tsrml2022.txt
+1,2022,paper,Training Differentially Private Graph Neural Networks with Random Walk Sampling,Morgane Ayle; Jan Schuchardt; Lukas Gosch; Daniel Zügner; Stephan Günnemann,,,tsrml2022.txt
+1,2022,paper,Physically-Constrained Adversarial Attacks on Brain-Machine Interfaces,Xiaying Wang; Rodolfo Octavio Siller Quintanilla; Michael Hersche; Luca Benini; Gagandeep Singh,,,tsrml2022.txt
+1,2022,paper,Striving for data-model efficiency: Identifying data externalities on group performance,Esther Rolf; Ben Packer; Alex Beutel; Fernando Diaz,,,tsrml2022.txt
+1,2022,paper,A Closer Look at the Intervention Procedure of Concept Bottleneck Models,Sungbin Shin; Yohan Jo; Sungsoo Ahn; Namhoon Lee,,,tsrml2022.txt
+1,2022,paper,Cooperation or Competition: Avoiding Player Domination for Multi-target Robustness by Adaptive Budgets,Yimu Wang; Dinghuai Zhang; Yihan Wu; Heng Huang; Hongyang Zhang,,,tsrml2022.txt
+1,2022,paper,GFairHint: Improving Individual Fairness for Graph Neural Networks via Fairness Hint,Paiheng Xu; Yuhang Zhou; Bang An; Wei Ai; Furong Huang,,,tsrml2022.txt
+1,2022,paper,Uncertainty-aware predictive modeling for fair data-driven decisions,Patrick Kaiser; Christoph Kern; David Rügamer,,,tsrml2022.txt
+1,2022,paper,Information-Theoretic Evaluation of Free-Text Rationales with Conditional $\mathcal{V}$-Information,Hanjie Chen; Faeze Brahman; Xiang Ren; Yangfeng Ji; Yejin Choi; Swabha Swayamdipta,,,tsrml2022.txt
+1,2022,paper,Few-shot Backdoor Attacks via Neural Tangent Kernels,Jonathan Hayase; Sewoong Oh,,,tsrml2022.txt
+1,2022,paper,Interactive Rationale Extraction for Text Classification,Jiayi Dai; Mi-Young Kim; Randolph Goebel,,,tsrml2022.txt
+1,2022,paper,Just Avoid Robust Inaccuracy: Boosting Robustness Without Sacrificing Accuracy,Yannick Merkli; Pavol Bielik; Petar Tsankov; Martin Vechev,,,tsrml2022.txt
+1,2022,paper,Honest Students from Untrusted Teachers: Learning an Interpretable Question-Answering Pipeline from a Pretrained Language Model,Jacob Eisenstein; Daniel Andor; Bernd Bohnet; Michael Collins; David Mimno,,,tsrml2022.txt
+1,2022,paper,FL-Talk: Covert Communication in Federated Learning via Spectral Steganography,Huili Chen; Farinaz Koushanfar,,,tsrml2022.txt
+1,2022,paper,Accelerating Open Science for AI in Heliophysics,Dolores Garcia; Paul Wright; Mark Cheung; Meng Jin; James Parr,,,tsrml2022.txt
+1,2022,paper,A Theory of Learning with Competing Objectives and User Feedback,Pranjal Awasthi; Corinna Cortes; Yishay Mansour; Mehryar Mohri,,,tsrml2022.txt
+1,2022,paper,PINTO: Faithful Language Reasoning Using Prompt-Generated Rationales,Peifeng Wang; Aaron Chan; Filip Ilievski; Muhao Chen; Xiang Ren,,,tsrml2022.txt
+1,2022,paper,Hidden Poison: Machine Unlearning Enables Camouflaged Poisoning Attacks,Jimmy Di; Jack Douglas; Jayadev Acharya; Gautam Kamath; Ayush Sekhari,,,tsrml2022.txt
+1,2022,paper,Individual Privacy Accounting with Gaussian Differential Privacy,Antti Koskela; Marlon Tobaben; Antti Honkela,,,tsrml2022.txt
+1,2022,paper,Distributed Differential Privacy in Multi-Armed Bandits,Sayak Ray Chowdhury; Xingyu Zhou,,,tsrml2022.txt
+1,2022,paper,Explainability in Practice: Estimating Electrification Rates from Mobile Phone Data in Senegal,Laura State; Hadrien Salat; Stefania Rubrichi; Zbigniew Smoreda,,,tsrml2022.txt
+1,2022,paper,Learning to Take a Break: Sustainable Optimization of Long-Term User Engagement,Eden Saig; Nir Rosenfeld,,,tsrml2022.txt
+1,2022,paper,Addressing Bias in Face Detectors using Decentralised Data collection with incentives,Ahan M R; Robin Lehmann; Richard Blythman,,,tsrml2022.txt
+1,2022,paper,Strategy-Aware Contextual Bandits,Keegan Harris; Chara Podimata; Steven Wu,,,tsrml2022.txt
+1,2022,paper,Group Excess Risk Bound of Overparameterized Linear Regression with Constant-Stepsize SGD,Arjun Subramonian; Levent Sagun; Kai-Wei Chang; Yizhou Sun,,,tsrml2022.txt
+1,2022,paper,Certified Training: Small Boxes are All You Need,Mark Müller; Franziska Eckert; Marc Fischer; Martin Vechev,,,tsrml2022.txt
+1,2022,paper,Evaluating the Practicality of Counterfactual Explanation,Nina Spreitzer; Hinda Haned; Ilse van der Linden,,,tsrml2022.txt
+1,2022,paper,A Deep Dive into Dataset Imbalance and Bias in Face Identification,Valeriia Cherepanova; Steven Reich; Samuel Dooley; Hossein Souri; John Dickerson; Micah Goldblum; Tom Goldstein,,,tsrml2022.txt
+1,2022,paper,Differentially Private Gradient Boosting on Linear Learners for Tabular Data,Saeyoung Rho; Shuai Tang; Sergul Aydore; Michael Kearns; Aaron Roth; Yu-Xiang Wang; Steven Wu; Cedric Archambeau,,,tsrml2022.txt
+1,2022,paper,Participatory Systems for Personalized Prediction,Hailey James; Chirag Nagpal; Katherine Heller; Berk Ustun,,,tsrml2022.txt
+1,2022,paper,On the Impact of Adversarially Robust Models on Algorithmic Recourse,Satyapriya Krishna; Chirag Agarwal; Himabindu Lakkaraju,,,tsrml2022.txt
+1,2022,paper,What Makes a Good Explanation?: A Unified View of Properties of Interpretable ML,Zixi Chen; Varshini Subhash; Marton Havasi; Weiwei Pan; Finale Doshi-Velez,,,tsrml2022.txt
+1,2022,paper,REGLO: Provable Neural Network Repair for Global Robustness Properties,Feisi Fu; Zhilu Wang; Jiameng Fan; Yixuan Wang; Chao Huang; Xin Chen; Qi Zhu; Wenchao Li,,,tsrml2022.txt
+1,2022,paper,A View From Somewhere: Human-Centric Face Representations,Jerone Andrews; Przemyslaw Joniak; Alice Xiang,,,tsrml2022.txt
+1,2022,paper,On Causal Rationalization,Wenbo Zhang; TONG WU; Yunlong Wang; Yong Cai; Hengrui Cai,,,tsrml2022.txt
+1,2022,paper,Poisoning Generative Models to Promote Catastrophic Forgetting,Siteng Kang; Xinhua Zhang,,,tsrml2022.txt
+1,2022,paper,On the Importance of Architectures and Hyperparameters for Fairness in Face Recognition,Samuel Dooley; Rhea Sukthanker; John Dickerson; Colin White; Frank Hutter; Micah Goldblum,,,tsrml2022.txt
+1,2022,paper,Finding Safe Zones of Markov Decision Processes Policies,Michal Moshkovitz; Lee Cohen; Yishay Mansour,,,tsrml2022.txt
+1,2022,paper,Indiscriminate Data Poisoning Attacks on Neural Networks,Yiwei Lu; Gautam Kamath; Yaoliang Yu,,,tsrml2022.txt
+1,2022,paper,Hybrid-EDL: Improving Evidential Deep Learning for Uncertainty Quantification on Imbalanced Data,Tong Xia; Jing Han; Lorena Qendro; Ting Dang; Cecilia Mascolo,,,tsrml2022.txt
+1,2022,paper,Bias Amplification in Image Classification,Melissa Hall; Laurens van der Maaten; Laura Gustafson; Maxwell Jones; Aaron Adcock,,,tsrml2022.txt
+1,2022,paper,Certified Defences Against Adversarial Patch Attacks on Semantic Segmentation,Maksym Yatsura; Kaspar Sakmann; N. Grace Hua; Matthias Hein; Jan Hendrik Metzen,,,tsrml2022.txt
+1,2022,paper,Cold Posteriors through PAC-Bayes,Konstantinos Pitas; Julyan Arbel,,,tsrml2022.txt
+1,2022,paper,Men Also Do Laundry: Multi-Attribute Bias Amplification,Dora Zhao; Jerone Andrews; Alice Xiang,,,tsrml2022.txt
+1,2022,paper,Anonymization for Skeleton Action Recognition,Saemi Moon; Myeonghyeon Kim; Zhenyue Qin; Yang Liu; Dongwoo Kim,,,tsrml2022.txt
+1,2022,paper,Provable Re-Identification Privacy,Zachary Izzo; Jinsung Yoon; Sercan Arik; James Zou,,,tsrml2022.txt
+1,2022,paper,Attack-Agnostic Adversarial Detection,Jiaxin Cheng; Mohamed Hussein; Jayadev Billa; Wael Abd-Almageed,,,tsrml2022.txt
+1,2022,paper,Visual Prompting for Adversarial Robustness,Aochuan Chen; Peter Lorenz; Yuguang Yao; Pin-Yu Chen; Sijia Liu,,,tsrml2022.txt
+1,2022,paper,When Fairness Meets Privacy: Fair Classification with Semi-Private Sensitive Attributes,Canyu Chen; Yueqing Liang; Xiongxiao Xu; Shangyu Xie; Yuan Hong; Kai Shu,,,tsrml2022.txt
+1,2022,paper,On the Feasibility of Compressing Certifiably Robust Neural Networks,Pratik Vaishnavi; Veena Krish; Farhan Ahmed; Kevin Eykholt; Amir Rahmati,,,tsrml2022.txt
+1,2022,paper,COVID-Net Biochem: An Explainability-driven Framework to Building Machine Learning Models for Predicting Survival and Kidney Injury of COVID-19 Patients from Clinical and Biochemistry Data,Hossein Aboutalebi; Maya Pavlova; Mohammad Javad Shafiee; Adrian Florea; Andrew Hryniowski; Alexander Wong,,,tsrml2022.txt
+1,2022,paper,Towards Algorithmic Fairness in Space-Time: Filling in Black Holes,Cheryl Flynn; Aritra Guha; Subhabrata Majumdar; Divesh Srivastava; Zhengyi Zhou,,,tsrml2022.txt
+1,2022,paper,Just Following AI Orders: When Unbiased People Are Influenced By Biased AI,Hammaad Adam; Aparna Balagopalan; Emily Alsentzer; Fotini Christia; Marzyeh Ghassemi,,,tsrml2022.txt
+1,2022,paper,Not All Knowledge Is Created Equal: Mutual Distillation of Confident Knowledge,ZIYUN LI; Xinshao Wang; Christoph Meinel; Neil Robertson; David Clifton; Haojin Yang,,,tsrml2022.txt
+1,2022,paper,Scalable and Improved Algorithms for Individually Fair Clustering,Mohammadhossein Bateni; Vincent Cohen-Addad; Alessandro Epasto; Silvio Lattanzi,,,tsrml2022.txt
+1,2022,paper,Membership Inference Attacks via Adversarial Examples,Hamid Jalalzai; Elie Kadoche; Rémi Leluc; Vincent Plassier,,,tsrml2022.txt
+1,2022,paper,Take 5: Interpretable Image Classification with a Handful of Features,Thomas Norrenbrock; Marco Rudolph; Bodo Rosenhahn,,,tsrml2022.txt
+1,2022,session,Talks and panels,,,,tsrml2022.txt
+1,2022,invited,Aleksander Mądry,Aleksander Madry,Talks and panels,,tsrml2022.txt
+1,2022,invited,Talk,Milind Tambe,Talks and panels,,tsrml2022.txt
+1,2022,invited,Talk,Nika Haghtalab,Talks and panels,,tsrml2022.txt
+1,2022,invited,Talk,Kamalika Chaudhuri,Talks and panels,,tsrml2022.txt
+1,2022,invited,Talk,Been Kim,Talks and panels,,tsrml2022.txt
+1,2022,invited,Talk,Yi Ma,Talks and panels,,tsrml2022.txt
+1,2022,invited,Talk,Dorsa Sadigh,Talks and panels,,tsrml2022.txt
+1,2022,invited,Talk,Marco Pavone,Talks and panels,,tsrml2022.txt
+1,2022,talk,Is the Next Winter Coming for AI?The Elements of Making Secure and Robust AI,Josh Harguess,Talks and panels,,tsrml2022.txt
+1,2022,panel,Panel Discussion,Kamalika Chaudhuri; Been Kim; Dorsa Sadigh; Huan Zhang; Linyi Li,Talks and panels,,tsrml2022.txt
+1,2022,session,Organizers,,,,tsrml2022.txt
+1,2022,talk,Organizing committee,Huan Zhang (organizer); Linyi Li (organizer); Chaowei Xiao (organizer); J. Zico Kolter (organizer); Anima Anandkumar (organizer); Bo Li (organizer),Organizers,,tsrml2022.txt

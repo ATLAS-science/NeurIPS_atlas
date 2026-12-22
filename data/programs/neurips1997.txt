@@ -1,0 +1,170 @@
+# NIPS 1997
+# source: https://dblp.org/db/conf/nips/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# programme: https://mailman.srv.cs.cmu.edu/pipermail/connectionists/1997-September/017927.html (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 55 papers of the proceedings placed in their sessions, 1 talks only in the programme, 101 papers of the proceedings not named in the programme (kept at the top), 6 papers of the programme not in the proceedings (left out)
+Synchronized Auditory and Cognitive 40 Hz Attentional Streams, and the Impact of Rhythmic Expectation on Auditory Scene Analysis | Bill Baird {Bill Baird Dblpcfxcgbd}
+On Parallel versus Serial Processing: A Computational Study of Visual Search | Eyal Cohen {Eyal Cohen Dblpfbxfcii}; Eytan Ruppin {Eytan Ruppin Dblpfhxdigc}
+Task and Spatial Frequency Effects on Face Specialization | Matthew N. Dailey {Matthew N. Dailey Dblpdxmatthewndailey}; Garrison W. Cottrell {Garrison W. Cottrell Dblpcxgwcottrell}
+A Neural Network Model of Naive Preference and Filial Imprinting in the Domestic Chick | Lucy E. Hadden {Lucy E. Hadden Dblpfexgajc}
+Multi-modular Associative Memory | Nir Levy {Nir Levy Dblpgdxgjee}; David Horn {David Horn Dblpahxfdeeyb}; Eytan Ruppin {Eytan Ruppin Dblpfhxdigc}
+Serial Order in Reading Aloud: Connectionist Models and Neighborhood Structure | Jeanne C. Milostan {Jeanne C. Milostan Dblphhxdgeh}; Garrison W. Cottrell {Garrison W. Cottrell Dblpcxgwcottrell}
+A Hippocampal Model of Recognition Memory | Randall C. O'Reilly {Randall C. O'Reilly Dblpegxgdfa}; Kenneth A. Norman {Kenneth A. Norman Dblpjjxghhc}; James L. McClelland {James L. McClelland Dblpejxfidb}
+Correlates of Attention in a Model of Dynamic Visual Recognition | Rajesh P. N. Rao {Rajesh P. N. Rao Dblprxrajeshpnrao}
+Recurrent Neural Networks Can Learn to Implement Symbol-Sensitive Counting | Paul Rodríguez {Paul Rodríguez Dblpifxhaea}; Janet Wiles {Janet Wiles Dblpdaxfcjg}
+Comparison of Human and Machine Word Recognition | Markus Schenkel {Markus Schenkel Dblpgcxcdid}; Cyril Latimer {Cyril Latimer Dblpdhxdddj}; Marwan A. Jabri {Marwan A. Jabri Dblpgexcccf}
+Characterizing Neurons in the Primary Auditory Cortex of the Awake Primate Using Reverse Correlation | R. Christopher DeCharms {R. Christopher DeCharms Dblpgfxffdg}; Michael Merzenich {Michael Merzenich Dblpbbxebje}
+Using Helmholtz Machines to Analyze Multi-channel Neuronal Recordings | Virginia R. de Sa {Virginia R. de Sa Dblpjexegfi}; R. Christopher DeCharms {R. Christopher DeCharms Dblpgfxffdg}; Michael Merzenich {Michael Merzenich Dblpbbxebje}
+Instabilities in Eye Movement Control: A Model of Periodic Alternating Nystagmus | Ernst R. Dow {Ernst R. Dow Dblpfdxhag}; Thomas J. Anastasio {Thomas J. Anastasio Dblphcxbdaj}
+Hippocampal Model of Rat Spatial Abilities Using Temporal Difference Learning | David J. Foster {David J. Foster Dblphixfhec}; Richard G. M. Morris {Richard G. M. Morris Dblpjixcdjj}; Peter Dayan {Peter Dayan Dblpccxfcc}
+Gradients for Retinotectal Mapping | Geoffrey J. Goodhill {Geoffrey J. Goodhill Dblpcixfaj}
+Perturbative M-Sequences for Auditory Systems Identification | Mark Kvale {Mark Kvale Dblpehxfcb}; Christoph E. Schreiner {Christoph E. Schreiner Dblpigxigi}
+Dynamic Stochastic Synapses as Computational Units | Wolfgang Maass {Wolfgang Maass Dblpmxwolfgangmaass}; Anthony M. Zador {Anthony M. Zador Dblpagxhce}
+Synaptic Transmission: An Information-Theoretic Perspective | Amit Manwani {Amit Manwani Dblpdaxeigd}; Christof Koch {Christof Koch Dblphbxegad}
+Toward a Single-Cell Account for Binocular Disparity Tuning: An Energy Model May Be Hiding in Your Dendrites | Bartlett W. Mel {Bartlett W. Mel Dblpejxdagj}; Daniel L. Ruderman {Daniel L. Ruderman Dblpfjxbaji}; Kevin A. Archie {Kevin A. Archie Dblpdixebci}
+Just One View: Invariances in Inferotemporal Cell Tuning | Maximilian Riesenhuber {Maximilian Riesenhuber Dblpggxfdie}; Tomaso A. Poggio {Tomaso A. Poggio Dblpbcxffee}
+On the Separation of Signals from Neighboring Cells in Tetrode Recordings | Maneesh Sahani {Maneesh Sahani Dblpeexdbjh}; John S. Pezaris {John S. Pezaris Dblpdaxbfde}; Richard A. Andersen {Richard A. Andersen Dblpehxgcgi}
+Independent Component Analysis for Identification of Artifacts in Magnetoencephalographic Recordings | Ricardo Vigário {Ricardo Vigário Dblphixgbaf}; Veikko Jousmäki {Veikko Jousmäki Dblphixhabc}; Matti Hämäläinen {Matti Hämäläinen Dblpcdaxjdai}; Riitta Hari {Riitta Hari Dblpbdxfaic}; Erkki Oja {Erkki Oja Dblpibxcbhi}
+Modeling Complex Cells in an Awake Macaque during Natural Image Viewing | William E. Vinje {William E. Vinje Dblpfdxdaaf}; Jack L. Gallant {Jack L. Gallant Dblpihxeiia}
+The Canonical Distortion Measure in Feature Space and 1-NN Classification | Jonathan Baxter {Jonathan Baxter Dblpggxfhca}; Peter L. Bartlett {Peter L. Bartlett Dblpgixeaca}
+Multiple Threshold Neural Logic | Vasken Bohossian {Vasken Bohossian Dblpeaxbbh}; Jehoshua Bruck {Jehoshua Bruck Dblpbxjehoshuabruck}
+Selecting Weighting Factors in Logarithmic Opinion Pools | Tom Heskes {Tom Heskes Dblpadxbbef}
+New Approximations of Differential Entropy for Independent Component Analysis and Projection Pursuit | Aapo Hyvärinen {Aapo Hyvärinen Dblpfgxdgcd}
+Boltzmann Machine Learning Using Mean Field Theory and Linear Response Correction | Hilbert J. Kappen {Hilbert J. Kappen Dblphjxcajc}; Francisco de Borja Rodríguez Ortiz {Francisco de Borja Rodríguez Ortiz Dblpfjxfchb}
+Relative Loss Bounds for Multidimensional Regression Problems | Jyrki Kivinen {Jyrki Kivinen Dblpcexbbbi}; Manfred K. Warmuth {Manfred K. Warmuth Dblpwxmanfredkwarmuth}
+Asymptotic Theory for Regularization: One-Dimensional Linear Case | Petri Koistinen {Petri Koistinen Dblpdgxbfhg}
+Two Approaches to Optimal Annealing | Todd K. Leen {Todd K. Leen Dblpicxedca}; Bernhard Schottky {Bernhard Schottky Dblphixccfb}; David Saad {David Saad Dblpfhxbbhh}
+Structural Risk Minimization for Nonparametric Time Series Prediction | Ron Meir {Ron Meir Dblpmxronmeir}
+Analytical Study of the Interplay between Architecture and Predictability | Avner Priel {Avner Priel Dblpdixbdde}; Ido Kanter {Ido Kanter Dblpddxdcc}; David A. Kessler {David A. Kessler Dblpejxeecc}
+Minimax and Hamiltonian Dynamics of Excitatory-Inhibitory Networks | H. Sebastian Seung {H. Sebastian Seung Dblpadxeiid}; Tom J. Richardson {Tom J. Richardson Dblpeexejed}; J. C. Lagarias {J. C. Lagarias Dblplxjeffreyclagarias}; John J. Hopfield {John J. Hopfield Dblpfbxdcbh}
+The Rectified Gaussian Distribution | Nicholas D. Socci {Nicholas D. Socci Dblpjaxebaj}; Daniel D. Lee {Daniel D. Lee Dblpdixfjgh}; H. Sebastian Seung {H. Sebastian Seung Dblpadxeiid}
+On-line Learning from Finite Training Sets in Nonlinear Networks | Peter Sollich {Peter Sollich Dblpdgxdigf}; David Barber {David Barber Dblpehxehga}
+Competitive On-line Linear Regression | Volodya Vovk {Vladimir Vovk Dblpvxvolodyavovk}
+The Storage Capacity of a Fully-Connected Committee Machine | Yuansheng Xiong {Yuansheng Xiong Dblpeixfeeh}; Chulan Kwon {Chulan Kwon Dblpibxfeb}; Jong-Hoon Oh {Jong-Hoon Oh Dblpfcxfehf}
+The Efficiency and the Robustness of Natural Gradient Descent Learning Rule | Howard Hua Yang {Howard Hua Yang Dblpiixeaj}; Shun-ichi Amari {Shun-ichi Amari Dblpbbxdcga}
+Radial Basis Functions: A Bayesian Treatment | David Barber {David Barber Dblpehxehga}; Bernhard Schottky {Bernhard Schottky Dblphixccfb}
+Shared Context Probabilistic Transducers | Yoshua Bengio {Yoshua Bengio Dblpfgxjfd}; Samy Bengio {Samy Bengio Dblpbxsamybengio}; Jean-Franc Isabelle {Jean-Franc Isabelle Dblpebxdiad}; Yoram Singer {Yoram Singer Dblpsxyoramsinger}
+Approximating Posterior Distributions in Belief Networks Using Mixtures | Christopher M. Bishop {Christopher M. Bishop Dblpbxchristophermbishop}; Neil D. Lawrence {Neil D. Lawrence Dblplxneildlawrence}; Tommi S. Jaakkola {Tommi S. Jaakkola Dblpjxtommijaakkola}; Michael I. Jordan {Michael I. Jordan Dblpjxmichaelijordan}
+Receptive Field Formation in Natural Scene Environments: Comparison of Single Cell Learning Rules | Brian S. Blais {Brian S. Blais Dblpbgxgjgj}; Nathan Intrator {Nathan Intrator Dblpihxedda}; Harel Z. Shouval {Harel Z. Shouval Dblpfjxffdf}; Leon N. Cooper {Leon N. Cooper Dblpjjxgeef}
+An Annealed Self-Organizing Map for Source Channel Coding | Matthias Burger {Matthias Burger Dblpjfxgadf}; Thore Graepel {Thore Graepel Dblpgxthoregraepel}; Klaus Obermayer {Klaus Obermayer Dblpoxklausobermayer}
+Incorporating Test Inputs into Learning | Zehra Cataltepe {Zehra Cataltepe Dblpgjxgdcc}; Malik Magdon-Ismail {Malik Magdon-Ismail Dblpfdxbjje}
+Regularisation in Sequential Learning Algorithms | João F. G. de Freitas {João F. G. de Freitas Dblpefxhdf}; Mahesan Niranjan {Mahesan Niranjan Dblpbfxggea}; Andrew H. Gee {Andrew H. Gee Dblphbxjdc}
+Agnostic Classification of Markovian Sequences | Ran El-Yaniv {Ran El-Yaniv Dblpaexbijg}; Shai Fine {Shai Fine Dblpdfxgied}; Naftali Tishby {Naftali Tishby Dblpadxcbhg}
+Ensemble and Modular Approaches for Face Detection: A Comparison | Raphaël Féraud {Raphaël Féraud Dblpihxccge}; Olivier Bernier {Olivier Bernier Dblpeaxddbe}
+Regression with Input-dependent Noise: A Gaussian Process Treatment | Paul W. Goldberg {Paul W. Goldberg Dblpibxhga}; Christopher K. I. Williams {Christopher K. I. Williams Dblpwxchristopherkiwilliams}; Christopher M. Bishop {Christopher M. Bishop Dblpbxchristophermbishop}
+Linear Concepts and Hidden Variables: An Empirical Study | Adam J. Grove {Adam J. Grove Dblpicxbcfg}; Dan Roth {Dan Roth Dblprxdanroth}
+Unsupervised On-line Learning of Decision Trees for Hierarchical Data Analysis | Marcus Held {Marcus Held Dblpgexcjid}; Joachim M. Buhmann {Joachim M. Buhmann Dblpbxjmbuhmann}
+Nonlinear Markov Networks for Continuous Variables | Reimar Hofmann {Reimar Hofmann Dblpiaxcaeg}; Volker Tresp {Volker Tresp Dblptxvolkertresp}
+Function Approximation with the Sweeping Hinge Algorithm | Don R. Hush {Don R. Hush Dblphbxcifb}; Fernando Lozano {Fernando Lozano Dblpbjxfiaf}; Bill G. Horne {Bill G. Horne Dblpifxehif}
+The Error Coding and Substitution PaCTs | Gareth James {Gareth James Dblpcjxfjha}; Trevor Hastie {Trevor Hastie Dblphxtrevorhastie}
+S-Map: A Network with a Simple Self-Organization Algorithm for Generative Topographic Mappings | Kimmo Kiviluoto {Kimmo Kiviluoto Dblpbcxcafi}; Erkki Oja {Erkki Oja Dblpibxcbhi}
+Factorizing Multivariate Function Classes | Juan K. Lin {Juan K. Lin Dblpbaxcfhc}
+An Application of Reversible-Jump MCMC to Multivariate Spherical Gaussian Mixtures | Alan D. Marrs {Alan D. Marrs Dblpdixdbji}
+Combining Classifiers Using Correspondence Analysis | Christopher J. Merz {Christopher J. Merz Dblpaaxedii}
+Learning Path Distributions Using Nonequilibrium Diffusion Networks | Paul Mineiro {Paul Mineiro Dblpdfxfgbd}; Javier R. Movellan {Javier R. Movellan Dblpebxeefi}; Ruth J. Williams {Ruth J. Williams Dblpbexdbhg}
+Learning Generative Models with the Up-Propagation Algorithm | Jong-Hoon Oh {Jong-Hoon Oh Dblpfcxfehf}; H. Sebastian Seung {H. Sebastian Seung Dblpadxeiid}
+An Incremental Nearest Neighbor Algorithm with Queries | Joel Ratsaby {Joel Ratsaby Dblpgaxfghe}
+RCC Cannot Compute Certain FSA, Even with Arbitrary Transfer Functions | Mark B. Ring {Mark B. Ring Dblphfxgfba}
+Local Dimensionality Reduction | Stefan Schaal {Stefan Schaal Dblpdcxdjfc}; Sethu Vijayakumar {Sethu Vijayakumar Dblpgixbdeh}; Christopher G. Atkeson {Christopher G. Atkeson Dblpffxbaac}
+Monotonic Networks | Joseph Sill {Joseph Sill Dblpccxbfgg}
+Bidirectional Retrieval from Associative Memory | Friedrich T. Sommer {Friedrich T. Sommer Dblpebxeag}; Günther Palm {Günther Palm Dblppxguntherpalm}
+Mapping a Manifold of Perceptual Observations | Joshua B. Tenenbaum {Josh Tenenbaum Dblptxjoshuabtenenbaum}
+Graph Matching with Hierarchical Discrete Relaxation | Richard C. Wilson {Richard C. Wilson Dblphdxgdfd}; Edwin R. Hancock {Edwin R. Hancock Dblphxedwinrhancock}
+Multiplicative Updating Rule for Blind Separation Derived from the Method of Scoring | Howard Hua Yang {Howard Hua Yang Dblpiixeaj}
+A 1, 000-Neuron System with One Million 7-bit Physical Interconnections | Yuzo Hirai {Yuzo Hirai Dblpcixffbc}
+Silicon Retina with Adaptive Filtering Properties | Shih-Chii Liu {Shih-Chii Liu Dblpbaxdgii}
+An Analog VLSI Neural Network for Phase-based Machine Vision | Bertram Emil Shi {Bertram Emil Shi Dblpdhxfgca}; Kwok Fai Hui {Kwok Fai Hui Dblpjbxebcc}
+Analysis of Drifting Dynamics with Neural Network Hidden Markov Models | Jens Kohlmorgen {Jens Kohlmorgen Dblpgbxdjhf}; Klaus-Robert Müller {Klaus-Robert Müller Dblpmxkrmuller}; Klaus Pawelzik {Klaus Pawelzik Dblppxklauspawelzik}
+Hybrid NN/HMM-Based Speech Recognition with a Discriminant Neural Feature Extraction | Daniel Willett {Daniel Willett Dblpgaxbbga}; Gerhard Rigoll {Gerhard Rigoll Dblphixcidf}
+Recovering Perspective Pose with a Dual Step EM Algorithm | Andrew D. J. Cross {Andrew D. J. Cross Dblpiixbfab}; Edwin R. Hancock {Edwin R. Hancock Dblphxedwinrhancock}
+Detection of First and Second Order Motion | Alexander Grunewald {Alexander Grunewald Dblpjhxecgf}; Heiko Neumann {Heiko Neumann Dblpnxheikoneumann}
+A Simple and Fast Neural Network Approach to Stereovision | Rolf D. Henkel {Rolf D. Henkel Dblpijxgggb}
+Self-similarity Properties of Natural Images | Antonio Turiel {Antonio Turiel Dblphfxdhef}; Germán Mato {Germán Mato Dblpjhxgcgc}; Néstor Parga {Néstor Parga Dblpicxdi}; Jean-Pierre Nadal {Jean-Pierre Nadal Dblpddxfbbi}
+Multiresolution Tangent Distance for Affine-invariant Classification | Nuno Vasconcelos {Nuno Vasconcelos Dblphixeiag}; Andrew Lippman {Andrew Lippman Dblpgaxcgbg}
+Phase Transitions and the Perceptual Organization of Video Sequences | Yair Weiss {Yair Weiss Dblpeexbajc}
+A General Purpose Image Processing Chip: Orientation Detection | Ralph Etienne-Cummings {Ralph Etienne-Cummings Dblpexralphetiennecummings}; Donghui Cai {Donghui Cai Dblpgcxdaah}
+An Analog VLSI Model of the Fly Elementary Motion Detector | Reid R. Harrison {Reid R. Harrison Dblpddxeifb}; Christof Koch {Christof Koch Dblphbxegad}
+MELONET I: Neural Nets for Inventing Baroque-Style Chorale Variations | Dominik Hörnel {Dominik Hörnel Dblpiixcdfi}
+A Generic Approach for Identification of Event Related Brain Potentials via a Competitive Neural Network Structure | Daniel H. Lange {Daniel H. Lange Dblpjexechi}; Hava T. Siegelmann {Hava T. Siegelmann Dblpsxhavatsiegelmann}; Hillel Pratt {Hillel Pratt Dblpebxgjeh}; Gideon F. Inbar {Gideon F. Inbar Dblpjfxbhc}
+A Neural Network Based Head Tracking System | Daniel D. Lee {Daniel D. Lee Dblpdixfjgh}; H. Sebastian Seung {H. Sebastian Seung Dblpadxeiid}
+Wavelet Models for Video Time-Series | Sheng Ma {Sheng Ma Dblphaxjhc}; Chuanyi Ji {Chuanyi Ji Dblpcdxbgf}
+Learning to Schedule Straight-Line Code | J. Eliot B. Moss {J. Eliot B. Moss Dblpmxjeliotbmoss}; Paul E. Utgoff {Paul E. Utgoff Dblpuxpauleutgoff}; John Cavazos {John Cavazos Dblphbxffdi}; Doina Precup {Doina Precup Dblppxdoinaprecup}; Darko Stefanovic {Darko Stefanovic Dblpsxdarkostefanovic}; Carla E. Brodley {Carla E. Brodley Dblpcexbjeb}; David Scheeff {David Scheeff Dblpabxfged}
+Enhancing Q-Learning for Optimal Asset Allocation | Ralph Neuneier {Ralph Neuneier Dblpfgxejfd}
+Bach in a Box - Real-Time Harmony | Randall R. Spangler {Randall R. Spangler Dblpfixbcdb}; Rodney M. Goodman {Rodney M. Goodman Dblpgxrodneymgoodman}; Jim Hawkins {Jim Hawkins Dblpdfxeebd}
+Experiences with Bayesian Learning in a Real World Application | Peter Sykacek {Peter Sykacek Dblpbdxdgdc}; Georg Dorffner {Georg Dorffner Dblpibxgccj}; Peter Rappelsberger {Peter Rappelsberger Dblpdbxecd}; Josef Zeitlhofer {Josef Zeitlhofer Dblpjgxcdjf}
+Use of a Multi-Layer Perceptron to Predict Malignancy in Ovarian Tumors | Herman Verrelst {Herman Verrelst Dblpehxiie}; Yves Moreau {Yves Moreau Dblpfcxfdhc}; Joos Vandewalle {Joos Vandewalle Dblpvxjoosvandewalle}; Dirk Timmerman {Dirk Timmerman Dblpigxccdf}
+Modelling Seasonality and Trends in Daily Rainfall Data | Peter M. Williams {Peter M. Williams Dblpcbxgefg}
+The Observer-Observation Dilemma in Neuro-Forecasting | Hans-Georg Zimmermann {Hans-Georg Zimmermann Dblpadxegaf}; Ralph Neuneier {Ralph Neuneier Dblpfgxejfd}
+Generalized Prioritized Sweeping | David Andre {David Andre Dblpgcxcfcc}; Nir Friedman {Nir Friedman Dblpigxcej}; Ronald Parr {Ronald Parr Dblpcgxegha}
+Automated Aircraft Recovery via Reinforcement Learning: Initial Experiments | Jeffrey F. Monaco {Jeffrey F. Monaco Dblpcjxffib}; David G. Ward {David G. Ward Dblpadxdfgd}; Andrew G. Barto {Andrew G. Barto Dblpaxandrewgbarto}
+Reinforcement Learning for Continuous Stochastic Control Problems | Rémi Munos {Rémi Munos Dblpgjxgibf}; Paul Bourgine {Paul Bourgine Dblpijxfijh}
+Adaptive Choice of Grid and Time in Reinforcement Learning | Stephan Pareigis {Stephan Pareigis Dblpdfxggdd}
+Multi-time Models for Temporally Abstract Planning | Doina Precup {Doina Precup Dblppxdoinaprecup}; Richard S. Sutton {Richard S. Sutton Dblpeixgaha}
+How to Dynamically Merge Markov Decision Processes | Satinder Singh {Satinder Singh Dblpajxdafi}; David Cohn {David Cohn Dblpjaxdjaf}
+Hybrid Reinforcement Learning and Its Application to Biped Robot Control | Satoshi Yamada {Satoshi Yamada Dblpfcxciec}; Akira Watanabe {Akira Watanabe Dblpgjxebac}; Michio Nakashima {Michio Nakashima Dblpfexcdbc}
+Odor Encoding by the Olfactory System - from Biology to a Receptorless Artificial Nose | John Kauer {John Kauer Dblpfgxcebj}
+Inferring Sparse, Overcomplete Image Codes Using an Efficient Coding Framework | Michael S. Lewicki {Michael S. Lewicki Dblphaxbieg}; Bruno A. Olshausen {Bruno A. Olshausen Dblpdaxdigj}
+@session Banquet Talk | 
+Psychological Studies of Visual Perception | Ken Nakayama {Ken Nakayama Dblpgjxbaab}
+@session Tuesday, December 2, morning I | 
+@invited DNA2DNA Computation: A Potential Killer Application? | Richard J. Lipton {Richard J. Lipton Dblplxrichardjlipton}
+Incorporating Contextual Information in White Blood Cell Identification | Xubo B. Song {Xubo B. Song Dblpcjxedac}; Yaser S. Abu-Mostafa {Yaser S. Abu-Mostafa Dblpgjxdaai}; Joseph Sill {Joseph Sill Dblpccxbfgg}; Harvey Kasdan {Harvey Kasdan Dblpfhxcjid}
+Extended ICA Removes Artifacts from Electroencephalographic Recordings | Tzyy-Ping Jung {Tzyy-Ping Jung Dblphbxcahj}; Colin Humphries {Colin Humphries Dblpibxcihg}; Te-Won Lee {Te-Won Lee Dblpicxfiag}; Scott Makeig {Scott Makeig Dblpdixceje}; Martin J. McKeown {Martin J. McKeown Dblpbfxhi}; Vicente Iragui {Vicente Iragui Dblpbaxfaej}; Terrence J. Sejnowski {Terrence J. Sejnowski Dblpcgxcbjh}
+A Solution for Missing Data in Recurrent Neural Networks with an Application to Blood Glucose Prediction | Volker Tresp {Volker Tresp Dblptxvolkertresp}; Thomas Briegel {Thomas Briegel Dblpecxciad}
+Reinforcement Learning for Call Admission Control and Routing in Integrated Service Networks | Peter Marbach {Peter Marbach Dblpgbxgcag}; Oliver Mihatsch {Oliver Mihatsch Dblphjxgeij}; Miriam Schulte {Miriam Schulte Dblpefxbbfi}; John N. Tsitsiklis {John N. Tsitsiklis Dblpaaxefgd}
+Intrusion Detection with Neural Networks | Jake Ryan {Jake Ryan Dblpiixgfh}; Meng-Jang Lin {Meng-Jang Lin Dblphhxihe}; Risto Miikkulainen {Risto Miikkulainen Dblpmxristomiikkulainen}
+Structure Driven Image Database Retrieval | Jeremy S. De Bonet {Jeremy S. De Bonet Dblpbjxbide}; Paul A. Viola {Paul A. Viola Dblpvxpaulaviola}
+Analog VLSI Model of Intersegmental Coordination with Nearest-Neighbor Coupling | Girish N. Patel {Girish N. Patel Dblpbcxeijj}; Jeremy H. Holleman {Jeremy H. Holleman Dblpfjxbacig}; Stephen P. DeWeerth {Stephen P. DeWeerth Dblpdxstephenpdeweerth}
+@session Tuesday, December 2, morning II | 
+A Framework for Multiple-Instance Learning | Oded Maron {Oded Maron Dblpdgxcibj}; Tomás Lozano-Pérez {Tomás Lozano-Pérez Dblpjaxhfc}
+Hierarchical Non-linear Factor Analysis and Topographic Maps | Zoubin Ghahramani {Zoubin Ghahramani Dblpgxzoubinghahramani}; Geoffrey E. Hinton {Geoffrey E. Hinton Dblpbaxdcei}
+Learning Continuous Attractors in Recurrent Networks | H. Sebastian Seung {H. Sebastian Seung Dblpadxeiid}
+Classification by Pairwise Coupling | Trevor Hastie {Trevor Hastie Dblphxtrevorhastie}; Robert Tibshirani {Robert Tibshirani Dblptxroberttibshirani}
+EM Algorithms for PCA and SPCA | Sam T. Roweis {Sam T. Roweis Dblprxsamtroweis}
+Training Methods for Adaptive Boosting of Neural Networks | Holger Schwenk {Holger Schwenk Dblpjcxgdcc}; Yoshua Bengio {Yoshua Bengio Dblpfgxjfd}
+Learning to Order Things | William W. Cohen {William W. Cohen Dblpcxwwcohen}; Robert E. Schapire {Robert E. Schapire Dblpsxroberteschapire}; Yoram Singer {Yoram Singer Dblpsxyoramsinger}
+On Efficient Heuristic Ranking of Hypotheses | Steve A. Chien {Steve A. Chien Dblpcxsteveachien}; Andre Stechert {Andre Stechert Dblpejxcidh}; Darren Mutz {Darren Mutz Dblpeixfibc}
+Estimating Dependency Structure as a Hidden Variable | Marina Meila {Marina Meila Dblpmxmarinameila}; Michael I. Jordan {Michael I. Jordan Dblpjxmichaelijordan}
+@session Tuesday, December 2, afternoon | 
+@invited Learning in Rational Agents | Stuart Russell {Stuart Russell Dblprxsjrussell}
+Visual Navigation in a Robot Using Zig-Zag Behavior | M. Anthony Lewis {M. Anthony Lewis Dblplxmanthonylewis}
+Nonparametric Model-Based Reinforcement Learning | Christopher G. Atkeson {Christopher G. Atkeson Dblpffxbaac}
+Reinforcement Learning with Hierarchies of Machines | Ronald Parr {Ronald Parr Dblpcgxegha}; Stuart Russell {Stuart Russell Dblprxsjrussell}
+On the Infeasibility of Training Neural Networks with Small Squared Errors | Van H. Vu {Van Vu Dblpvxvanhvu}
+Data-Dependent Structural Risk Minimization for Perceptron Decision Trees | John Shawe-Taylor {John Shawe-Taylor Dblpfjxeb}; Nello Cristianini {Nello Cristianini Dblpbbxedia}
+Generalization in Decision Trees and DNF: Does Size Matter? | Mostefa Golea {Mostefa Golea Dblpfjxceji}; Peter L. Bartlett {Peter L. Bartlett Dblpgixeaca}; Wee Sun Lee {Wee Sun Lee Dblpigxbeji}; Llew Mason {Llew Mason Dblpdhxfcij}
+The Asymptotic Convergence-Rate of Q-learning | Csaba Szepesvári {Csaba Szepesvári Dblpgcxfgh}
+An Improved Policy Iteration Algorithm for Partially Observable MDPs | Eric A. Hansen {Eric A. Hansen Dblpacxghha}
+@session Wednesday, December 3, morning I | 
+@invited Relative Loss Bounds, the Minimum Relative Entropy Principle, and EM | Manfred K. Warmuth {Manfred K. Warmuth Dblpwxmanfredkwarmuth}
+From Regularization Operators to Support Vector Kernels | Alexander J. Smola {Alexander J. Smola Dblpsxalexanderjsmola}; Bernhard Schölkopf {Bernhard Schölkopf Dblpjhxbbj}
+Globally Optimal On-line Learning Rules | Magnus Rattray {Magnus Rattray Dblpgdxdgbb}; David Saad {David Saad Dblpfhxbbhh}
+Prior Knowledge in Support Vector Kernels | Bernhard Schölkopf {Bernhard Schölkopf Dblpjhxbbj}; Patrice Y. Simard {Patrice Y. Simard Dblpsxpysimard}; Alexander J. Smola {Alexander J. Smola Dblpsxalexanderjsmola}; Vladimir Vapnik {Vladimir Vapnik Dblpdbxgeie}
+A Revolution: Belief Propagation in Graphs with Cycles | Brendan J. Frey {Brendan J. Frey Dblpbfxbbfj}; David J. C. MacKay {David J. C. MacKay Dblpjgxdhja}
+@session Wednesday, December 3, morning II | 
+Using Expectation to Guide Processing: A Study of Three Real-World Applications | Shumeet Baluja {Shumeet Baluja Dblphixeeeh}
+Bayesian Robustification for Audio Visual Fusion | Javier R. Movellan {Javier R. Movellan Dblpebxeefi}; Paul Mineiro {Paul Mineiro Dblpdfxfgbd}
+Active Data Clustering | Thomas Hofmann {Thomas Hofmann Dblphxthhofmann}; Joachim M. Buhmann {Joachim M. Buhmann Dblpbxjmbuhmann}
+Learning Nonlinear Overcomplete Representations for Efficient Coding | Michael S. Lewicki {Michael S. Lewicki Dblphaxbieg}; Terrence J. Sejnowski {Terrence J. Sejnowski Dblpcgxcbjh}
+A Non-Parametric Multi-Scale Statistical Model for Natural Images | Jeremy S. De Bonet {Jeremy S. De Bonet Dblpbjxbide}; Paul A. Viola {Paul A. Viola Dblpvxpaulaviola}
+Modeling Acoustic Correlations by Factor Analysis | Lawrence K. Saul {Lawrence K. Saul Dblpggxggbb}; Mazin G. Rahim {Mazin G. Rahim Dblpccxfhgh}
+Blind Separation of Radio Signals in Fading Channels | Kari Torkkola {Kari Torkkola Dblpfhxedij}
+Features as Sufficient Statistics | Davi Geiger {Davi Geiger Dblphgxbbef}; Archisman Rudra {Archisman Rudra Dblpbixdfgi}; Laurance T. Maloney {Laurance T. Maloney Dblpjaxcfgb}
+Bayesian Model of Surface Perception | William T. Freeman {Bill Freeman Dblpigxggfa}; Paul A. Viola {Paul A. Viola Dblpvxpaulaviola}
+2D Observers for Human 3D Object Recognition? | Zili Liu {Zili Liu Dblpaaxccbi}; Daniel J. Kersten {Daniel J. Kersten Dblpghxbgjg}
+@session Wednesday, December 3, afternoon | 
+@invited Computing with Action Potentials | John J. Hopfield {John J. Hopfield Dblpfbxdcbh}; Carlos D. Brody {Carlos D. Brody Dblpgaxcbgj}; Sam T. Roweis {Sam T. Roweis Dblprxsamtroweis}
+Coding of Naturalistic Stimuli by Auditory Midbrain Neurons | Hagai Attias {Hagai Attias Dblpaxhtattias}; Christoph E. Schreiner {Christoph E. Schreiner Dblpigxigi}
+Refractoriness and Neural Precision | Michael J. Berry II {Michael J. Berry II Dblpaaxfgge}; Markus Meister {Markus Meister Dblphgxdcgb}
+A Mathematical Model of Axon Guidance by Diffusible Factors | Geoffrey J. Goodhill {Geoffrey J. Goodhill Dblpcixfaj}
+Neural Basis of Object-Centered Representations | Sophie Denève {Sophie Denève Dblpihxfagf}; Alexandre Pouget {Alexandre Pouget Dblpbaxcgfj}
+A Model of Early Visual Processing | Laurent Itti {Laurent Itti Dblpdbxdcfg}; Jochen Braun {Jochen Braun Dblpgexefii}; Dale K. Lee {Dale K. Lee Dblpcaxcaaf}; Christof Koch {Christof Koch Dblphbxegad}
+Effects of Spike Timing Underlying Binocular Integration and Rivalry in a Neural Model of Early Visual Cortex | Erik D. Lumer {Erik D. Lumer Dblpcixdddd}
+Statistical Models of Conditioning | Peter Dayan {Peter Dayan Dblpccxfcc}; Theresa Long {Theresa Long Dblpbixcdf}
+@session Thursday, December 4, morning I | 
+@invited Odor Coding by the Olfactory System: Distributed Processing in Biological and Artificial Systems | John S. Kauer {John Kauer Dblpfgxcebj}
+Adaptation in Speech Motor Control | John F. Houde {John F. Houde Dblpgixbfhj}; Michael I. Jordan {Michael I. Jordan Dblpjxmichaelijordan}
+A Superadditive-Impairment Theory of Optic Aphasia | Michael Mozer {Michael Mozer Dblpmxmichaelcmozer}; Mark Sitton {Mark Sitton Dblpggxcdah}; Martha J. Farah {Martha J. Farah Dblpfgxcijc}
+Learning Human-like Knowledge by Singular Value Decomposition: A Progress Report | Thomas K. Landauer {Thomas K. Landauer Dblpgaxfbba}; Darrell Laham {Darrell Laham Dblpjjxcghf}; Peter W. Foltz {Peter W. Foltz Dblpjfxedjj}
+@session Thursday, December 4, morning II | 
+Stacked Density Estimation | Padhraic Smyth {Padhraic Smyth Dblpsxpadhraicsmyth}; David H. Wolpert {David H. Wolpert Dblpwxdavidwolpert}
+Ensemble Learning for Multi-Layer Networks | David Barber {David Barber Dblpehxehga}; Christopher M. Bishop {Christopher M. Bishop Dblpbxchristophermbishop}

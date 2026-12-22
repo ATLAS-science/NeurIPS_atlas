@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+
+# working list of names to check: kept on the owner's computer, not in the public repository
+data/name-review.md
+**/data/name-review.md

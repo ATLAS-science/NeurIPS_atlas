@@ -1,0 +1,251 @@
+{
+ "year": 2001,
+ "source": "https://neurips.cc/Conferences/2001/CMUPage",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Invited Talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "How brains evolve, and the consequences for computation",
+     "authors": [
+      "Barbara Finlay {Barbara L. Finlay Dblpbfxjghi}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Babies and Bayes-nets: Causal inference and theory-formation in children, chimps, scientists and computers",
+     "authors": [
+      "Alison Gopnik {Alison Gopnik Dblpejxcaii}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Decentralized network algorithms: Small-world phenomena and the dynamics of information",
+     "authors": [
+      "Jon M. Kleinberg {Jon M. Kleinberg Dblpkxjonmkleinberg}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Computing with Life",
+     "authors": [
+      "Tom Knight {Tom Knight Dblpifxbfdd}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Causal inference as an exercise in computational learning",
+     "authors": [
+      "Judea Pearl {Judea Pearl Dblppxjudeapearl}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Common principles in auditory and visual processing",
+     "authors": [
+      "Shihab Shamma {Shihab A. Shamma Dblpacxedeh}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Oral presentations",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Intransitive Likelihood ratio classifiers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Pranking with Ranking",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ACh, Uncertainty, and Cortical Inference",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Approximate Dynamic Programming via Linear Programming",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Variance Reduction Techniques for Gradient Estimates in Reinforcement Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multiagent Planning with Factored MDPs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Information Geometrical Framework for Analyzing Belief Propagation Decoder",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Natural Language Grammar Induction using a Constituent-Context Model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sampling Techniques for Kernel Methods",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On Spectral Clustering: Analysis and an algorithm",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Musical Turing Test",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Infinite Mixtures of Gaussian Process Experts",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fragment completion in humans and machines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Global Coordination of Local Linear Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Characterizing neural gain control using spike-triggered covariance",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Correlation Codes in Neuronal Populations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning spike-based correlations and conditional probabilities in silicon",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Gaussian Process Regression with Mismatched Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Risk Sensitive Particle Filters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Contextual Modulation of Target Saliency",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fast and Robust Classification using Asymmetric AdaBoost and a Detector Cascade",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Tree-based reparameterization for approximate estimation on loopy graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Active Learning in the Drug Discovery Process",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Rotation and Translation Invariant Discrete Saliency Network",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Concave-Convex Principle (CCCP)",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: Nonparametric density estimation: VC to the rescue",
+     "authors": [
+      "Luc Devroye {Luc Devroye Dblpdxlucdevroye}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Learning Bayesian networks from data",
+     "authors": [
+      "Daphne Koller {Daphne Koller Dblpkxdaphnekoller}",
+      "Nir Friedman {Nir Friedman Dblpigxcej}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Why the worm turns: How to analyze the behavior of an animal and model its neuronal basis",
+     "authors": [
+      "Shawn Lockery {Shawn R. Lockery Dblpgjxdegh}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Probabilistic linguistics and probabilistic models of natural language processing",
+     "authors": [
+      "Christopher Manning {Christopher D. Manning Dblpmxchristopherdmanning}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: SVM and Kernel methods",
+     "authors": [
+      "Bernhard Schölkopf {Bernhard Schölkopf Dblpjhxbbj}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Probabilistic robotics",
+     "authors": [
+      "Sebastian Thrun {Sebastian Thrun Dblptxsebastianthrun}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpacxedeh": "02/4347",
+  "Dblpbfxjghi": "15/9678",
+  "Dblpdxlucdevroye": "d/LucDevroye",
+  "Dblpejxcaii": "49/2088",
+  "Dblpgjxdegh": "69/3467",
+  "Dblpifxbfdd": "85/1533",
+  "Dblpigxcej": "86/249",
+  "Dblpjhxbbj": "97/119",
+  "Dblpkxdaphnekoller": "k/DaphneKoller",
+  "Dblpkxjonmkleinberg": "k/JonMKleinberg",
+  "Dblpmxchristopherdmanning": "m/ChristopherDManning",
+  "Dblppxjudeapearl": "p/JudeaPearl",
+  "Dblptxsebastianthrun": "t/SebastianThrun"
+ }
+}

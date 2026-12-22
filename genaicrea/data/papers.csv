@@ -1,0 +1,45 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,Art and Copyright,Kelly McKernan; Ben Brooks; A. Feder Cooper; Jillian Arnold; Edward Lee,,,genaicrea2024.txt
+1,2024,paper,"My Voice, Your Voice, Our Voice: Attitudes Towards Collective Governance of a Choral AI Dataset",Jennifer Ding; Eva Jäger; Victoria Ivanova; Mercedes Bunz,,,genaicrea2024.txt
+1,2024,paper,Steering LLMs to Evaluate and Amplify Creativity,Matthew Olson; Neale Ratzlaff; Musashi Hinck; Shao-Yen Tseng; VASUDEV LAL,,,genaicrea2024.txt
+1,2024,paper,Alien Recombination: Exploring Concept Blends Beyond Human Cognitive Availability in Visual Art,Alejandro Hernandez; Levin Brinkmann; Ignacio Serna; Nasim Rahaman; Hassan Abu Alhaija; Hiromu Yakura; Mar Canet Sola; Bernhard Schölkopf; Iyad Rahwan,,,genaicrea2024.txt
+1,2024,paper,FicSim: An Ethically Constructed Dataset for Long-Context Semantic Similarity Comparison within Fiction,Natasha Johnson; Amanda Bertsch; Emma Strubell,,,genaicrea2024.txt
+1,2024,paper,Composers’ Evaluations of an AI Music Tool: Insights for Human-Centered Design,Eleanor Row; George Fazekas,,,genaicrea2024.txt
+1,2024,paper,Copiloting Creative 3D Scene Modeling and Visualization with Generative Agents,Yiqin Zhao; Yu Shen; Stefano Petrangeli; Matheus Gadelha; Cuong Nguyen; Gang Wu,,,genaicrea2024.txt
+1,2024,paper,Narrative Information Theory,Lion Schulz; Miguel Patrício; Daan Odijk,,,genaicrea2024.txt
+1,2024,paper,"Show, Don't Tell: Uncovering Implicit Character Portrayal using LLMs",Brandon Jaipersaud; Zining Zhu; Frank Rudzicz; Elliot Creager,,,genaicrea2024.txt
+1,2024,paper,Denoising Monte Carlo Renders with Diffusion Models,Vaibhav Vavilala; David Forsyth; Rahul Vasanth,,,genaicrea2024.txt
+1,2024,paper,Autolume: A GAN-based No-Code AI Tool for Art Creation,Arshia Sobhan; Ahmed M. Abuzuraiq; Philippe Pasquier,,,genaicrea2024.txt
+1,2024,paper,PDMX: A Large-Scale Public Domain MusicXML Dataset for Symbolic Music Processing,Phillip Long; Zachary Novack; Taylor Berg-Kirkpatrick; Julian McAuley,,,genaicrea2024.txt
+1,2024,paper,Automated Black-box Prompt Engineering for Personalized Text-to-Image Generation,Yutong He; Alexander Robey; Naoki Murata; Yiding Jiang; Joshua Williams; George J. Pappas; Hamed Hassani; Yuki Mitsufuji; Ruslan Salakhutdinov; J. Zico Kolter,,,genaicrea2024.txt
+1,2024,paper,Real-Time Neuro-Augmented Cinema via Generative AI,Philipp Thölke; Antoine Bellemare; Yann Harel; Karim Jerbi,,,genaicrea2024.txt
+1,2024,paper,Iterative Optimization of SDS Loss for Video Generation from Multi-Object Sketches,Donghun Kim; Changho Choi; Junmo Kim,,,genaicrea2024.txt
+1,2024,paper,Localized Text-to-Image Generation For Free via Cross Attention Control,Yutong He; Ruslan Salakhutdinov; J. Zico Kolter,,,genaicrea2024.txt
+1,2024,paper,An Object is Worth 64x64 Pixels: Generating 3D Object via Image Diffusion,Xingguang (Kevin) Yan; Han-Hung Lee; Ziyu Wan; Angel Chang,,,genaicrea2024.txt
+1,2024,paper,Musical Agent Systems: MACAT and MACataRT,Keon Ju M. Lee; Philippe Pasquier,,,genaicrea2024.txt
+1,2024,paper,ComicCamp: A Framework for Comic-Style Campaign Narration,Ashutosh Ranjan; Vivek Srivastava; Shirish Karande,,,genaicrea2024.txt
+1,2024,paper,Spectra,Jean-Philippe Jullin; Ariane Levasseur,,,genaicrea2024.txt
+1,2024,paper,La Solitudine delle Moltitudini,Marco Buongiorno Nardelli; Alice Grishchenko; Gabor Kitzinger; Albert-Laszlo Barabasi,,,genaicrea2024.txt
+1,2024,paper,Typologies,Margaret Schedel; Kevin Yager,,,genaicrea2024.txt
+1,2024,paper,Ecotones of the Mind,Antoine Bellemare; Mar Estarellas,,,genaicrea2024.txt
+1,2024,paper,Elyra Vunaris Presents the Music of Varexia: Interview and Music,Jeffrey Morris; Matthew Campbell; Will Connor,,,genaicrea2024.txt
+1,2024,paper,Revival: Collaborative Artistic Creation through Human-AI Interactions in Musical Creativity,Keon Ju M. Lee; Philippe Pasquier; VJ Amagi,,,genaicrea2024.txt
+1,2024,paper,Navigating Neural Fields with Vision-Language Models,Neale Ratzlaff; Phillip Howard; VASUDEV LAL,,,genaicrea2024.txt
+1,2024,session,Talks and panels,,,,genaicrea2024.txt
+1,2024,talk,AI in Hollywood: Acts 1 & 2,Jillian Arnold,Talks and panels,,genaicrea2024.txt
+1,2024,talk,Talk,Kelly McKernan,Talks and panels,,genaicrea2024.txt
+1,2024,talk,DEEPFAKE DETECTION USING PARALLEL VISION TRANSFORMERS,B CHETAN KUMAR,Talks and panels,,genaicrea2024.txt
+1,2024,talk,Rethinking Artificial Intelligence creativity and ideation systems,Steve DiPaola,Talks and panels,,genaicrea2024.txt
+1,2024,talk,Collaborative Creativity in AI-Enhanced Brainstorming Sessions,Maja Rudolph,Talks and panels,,genaicrea2024.txt
+1,2024,talk,GoGo Musebots,Arne Eigenfeldt,Talks and panels,,genaicrea2024.txt
+1,2024,talk,mind-meld,Brinnae Bent,Talks and panels,,genaicrea2024.txt
+1,2024,talk,Regenerate,Briana Brownell,Talks and panels,,genaicrea2024.txt
+1,2024,talk,Forrest Dance,Steve DiPaola,Talks and panels,,genaicrea2024.txt
+1,2024,talk,Dreaming Species,Melanie Wilson,Talks and panels,,genaicrea2024.txt
+1,2024,talk,Immaculate Conception Inc,Mariane Laporte,Talks and panels,,genaicrea2024.txt
+1,2024,talk,The Tale of Punyakoti: An AI-Enhanced Audio Experience,Harini S,Talks and panels,,genaicrea2024.txt
+1,2024,talk,Walter Benjamin's The Destructive Character AI-fication,Kosmas Giannoutakis,Talks and panels,,genaicrea2024.txt
+1,2024,talk,The Opportunity to Connect People Through GenAI,Carl Kwoh,Talks and panels,,genaicrea2024.txt
+1,2024,panel,Round tables,Isabelle Levent; Carl Kwoh; James Yu; Kelly McKernan; Ben Brooks; Jillian Arnold,Talks and panels,,genaicrea2024.txt
+1,2024,session,Organizers,,,,genaicrea2024.txt
+1,2024,talk,Organizing committee,Y Cooper (organizer); Holden Lee (organizer); Hugo Berard (organizer),Organizers,,genaicrea2024.txt

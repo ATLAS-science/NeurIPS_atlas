@@ -1,0 +1,70 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:abraham-flaxman-dblpfxabrahamdflaxman, dblp: "f/AbrahamDFlaxman"}
+  - {id: name:aditya-mate-dblpcdhxjfdh, dblp: "237/9537"}
+  - {id: name:africa-perianez-dblpbjcxfbic, dblp: "192/5182"}
+  - {id: name:aishwarya-jadhav-dblpbjaxcbbj, dblp: "190/2119"}
+  - {id: name:alexander-rodriguez-dblpcijxbibf, dblp: "289/1815"}
+  - {id: name:andrea-g-parker-dblpgexbaicb, dblp: "64/10821"}
+  - {id: name:anjana-susarla-dblpehxcfaf, dblp: "47/2505"}
+  - {id: name:anton-stengel-dblpddhxafge, dblp: "337/0564"}
+  - {id: name:arinbjorn-kolbeinsson-dblpcdgxgchd, dblp: "236/6273"}
+  - {id: name:aviral-chharia-dblpchgxehad, dblp: "276/4703"}
+  - {id: name:aviva-prins-dblpcjfxjadd, dblp: "295/9033"}
+  - {id: name:ben-chugg-dblpccixgide, dblp: "228/6834"}
+  - {id: name:byron-wallace-dblpecaxaejj, dblp: "420/0499"}
+  - {id: name:chirag-patel-dblpggxecdi, dblp: "66/4238"}
+  - {id: name:christine-herlihy-dblpceexjghf, dblp: "244/9675"}
+  - {id: name:daniel-e-ho-dblpceaxjdde, dblp: "240/9334"}
+  - {id: name:daniel-lizotte-dblplxdanieljlizotte, dblp: "l/DanielJLizotte"}
+  - {id: name:daniela-paolotti-dblpbghxdcbf, dblp: "167/3215"}
+  - {id: name:dario-antweiler-dblpdcfxibdb, dblp: "325/8131"}
+  - {id: name:donald-brown-dblpbjxbbej, dblp: "19/1149"}
+  - {id: name:edward-thorpe-woods-dblpcibxgfhe, dblp: "281/6574"}
+  - {id: name:esra-suel-dblpcgcxebgb, dblp: "262/4161"}
+  - {id: name:ezgi-korkmaz-dblpdaaxhida, dblp: "300/7830"}
+  - {id: name:geoffroy-dubourg-felonneau-dblpcdaxhibd, dblp: "230/7813"}
+  - {id: name:girmaw-abebe-tadesse-dblpbicxigfg, dblp: "182/8656"}
+  - {id: name:haipeng-chen-dblpfdxiahdyb, dblp: "53/8073-1"}
+  - {id: name:jaan-altosaar-dblpbghxdiag, dblp: "167/3806"}
+  - {id: name:jing-gao-dblpghxeide, dblp: "67/4834"}
+  - {id: name:john-dickerson-dblphfxiehj, dblp: "75/8479"}
+  - {id: name:jonathan-passerat-palmbach-dblphaxbbcah, dblp: "70/11207"}
+  - {id: name:joyce-ho-dblpbeexejgb, dblp: "144/4961"}
+  - {id: name:latifa-jackson-dblpcfjxcdei, dblp: "259/2348"}
+  - {id: name:luca-foschini-dblpbbxcbchyc, dblp: "11/2127-2"}
+  - {id: name:luyang-kong-dblpcfixbcbf, dblp: "258/1215"}
+  - {id: name:madhav-marathe-dblpfcxjjb, dblp: "52/991"}
+  - {id: name:mayank-agarwal-dblpdixfgjd, dblp: "38/5693"}
+  - {id: name:minhae-kwon-dblpbbjxijhd, dblp: "119/8973"}
+  - {id: name:neeraj-kumar-dblpgexcfie, dblp: "64/2584"}
+  - {id: name:nicholas-johnson-dblpcixibec, dblp: "28/8142"}
+  - {id: name:noemie-elhadad-dblpjcxgcab, dblp: "92/6201"}
+  - {id: name:paiheng-xu-dblpcgcxdfid, dblp: "262/3583"}
+  - {id: name:parminder-bhatia-dblpbgixigbf, dblp: "168/8615"}
+  - {id: name:prateek-chanda-dblpcgbxadbb, dblp: "261/0311"}
+  - {id: name:raghu-kainkaryam-dblpcjhxiajc, dblp: "297/8092"}
+  - {id: name:renhao-wang-dblpcedxhbfa, dblp: "243/7150"}
+  - {id: name:rumi-chunara-dblpbdaxaeha, dblp: "130/0470"}
+  - {id: name:sachin-grover-dblpbjfxfchf, dblp: "195/5275"}
+  - {id: name:sanjay-basu-dblpdcxggcd, dblp: "32/6623"}
+  - {id: name:scott-weichenthal-dblpcecxjcid, dblp: "242/9283"}
+  - {id: name:shivani-patel-dblpbefxajbh, dblp: "145/0917"}
+  - {id: name:stephane-ghozzi-dblpdbcxaejd, dblp: "312/0493"}
+  - {id: name:stephen-price-dblpbfcxiheb, dblp: "152/8741"}
+  - {id: name:subhrajit-guhathakurta-dblpeexcbgf, dblp: "44/2165"}
+  - {id: name:sujin-ahn-dblpacxbbbhh, dblp: "02/11177"}
+  - {id: name:tang-li-dblpabxbbjayf, dblp: "01/1190-5"}
+  - {id: name:tathagata-banerjee-dblpgixdiii, dblp: "68/3888"}
+  - {id: name:tathagata-chakraborti-dblpbdxbagaf, dblp: "13/10605"}
+  - {id: name:xi-peng-dblpbejxhhgcyf, dblp: "149/7762-5"}

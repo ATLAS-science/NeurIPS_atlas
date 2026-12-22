@@ -1,0 +1,31 @@
+# Differentiable Programming 2021, held with NeurIPS 2021
+# source: https://neurips.cc/virtual/2021/workshop/21882 (read 2026-12-22)
+SYMPAIS: SYMbolic Parallel Adaptive Importance Sampling for Probabilistic Program Analysis | Yicheng Luo {Yicheng Luo Dblpbgcxfagd}; Antonio Filieri {Antonio Filieri Dblpeaxicge}; Yuan Zhou {Yuan Zhou Dblpeaxhabiyci}
+A research framework for writing differentiable PDE discretizations in JAX | Antonio Stanziola {Antonio Stanziola Dblpbgfxibai}; Simon Arridge
+Equinox: neural networks in JAX via callable PyTrees and filtered transformations | Patrick Kidger {Patrick Kidger Dblpcebxhcgc}; Cristian Garcia {Cristian Garcia Dblpcccxgicg}
+GPU Accelerated Automatic Differentiation with Clad | Vassil Vassilev {Vassil Vassilev Dblpegxcjfc}; David Lange {David Lange Dblpcajxjhff}
+Unbiased Reparametrisation Gradient via Smoothing and Diagonalisation | Dominik Wagner {Dominik Wagner Dblpbiaxidgeyb}; Luke Ong {Luke Ong Dblpoxchlukeong}
+Differentiable Parametric Optimization Approach to Power System Load Modeling | Jan Drgona {Jan Drgona Dblpbedxfhfa}; Andrew August {Andrew August Dblpcgdxhbba}; Elliott Skomski {Elliott Skomski Dblpcbdxbfji}
+On automatic differentiation for the Matern covariance | Oana Marin {Oana Marin Dblpbicxacci}; Paul Hovland {Paul Hovland Dblphjxdbed}
+Neural Differentiable Predictive Control | Jan Drgona {Jan Drgona Dblpbedxfhfa}; Aaron Tuor {Aaron Tuor Dblpbjfxibgb}; Draguna Vrabie
+AbstractDifferentiation.jl: Backend-Agnostic Differentiable Programming in Julia | Frank Schäfer {Frank Schäfer Dblpjjxgaic}; Mohamed Tarek {Mohamed Tarek Dblpcfixbdbb}; Lyndon White {Lyndon White Dblpbhexaaai}; Christopher Rackauckas {Christopher Rackauckas Dblpccdxgaia}
+Backpropagation through Back substitution with a Backslash | Ekin Akyürek {Ekin Akyürek Dblpcbgxdeeg}; Alan Edelman {Alan Edelman Dblphjxebgg}; Bernie Wang {Bernie Wang Dblpedxidff}
+Escaping the abstraction: a foreign function interface for the Unified Form Language [UFL] | Nacime Bouziani {Nacime Bouziani Dblpcjjxijce}; David A. Ham {David A. Ham Dblpccxihhb}
+Towards Denotational Semantics of AD for Higher-Order, Recursive, Probabilistic Languages | Alexander Lew; Mathieu Huot {Mathieu Huot Dblpcdexijec}; Vikash Mansinghka {Vikash Mansinghka Dblpcdxbhdb}
+Generalizability of density functionals learned from differentiable programming on weakly correlated spin-polarized systems | Bhupalee Kalita {Bhupalee Kalita Dblpdafxabec}; Ryan Pederson {Ryan Pederson Dblpchexhdff}; Li Li {Li Li Dblpfdxcbijyga}; kieron burke {kieron burke Dblpfbxbaghb}
+@session Talks and panels |
+@talk Parallel-Friendly Automatic Differentiation in Dex and JAX | Adam Paszke {Adam Paszke Dblpbiaxfhbg}
+@talk Differentiable Scripting | Uwe Naumann {Uwe Naumann Dblpnxuwenaumann}
+@talk Differentiable Programming in Molecular Physics | Frank Noe {Frank Noe Dblpegxgaah}
+@talk Diffractor.jl: High Level, High Performance AD for Julia | Keno Fischer {Keno Fischer Dblpcbdxhidd}
+@talk A fully-differentiable compressible high-order computational fluid dynamics solver | Deniz Bezgin
+@talk Extended Abstract – Enzyme.jl: Low levelauto-differentiation meets high-level language | Valentin Churavy {Valentin Churavy Dblpbidxgbag}
+@talk Gradients of the Big Bang: Solving the Einstein-Boltzmann Equations with Automatic Differentiation | James Sullivan {James Sullivan Dblpaexfdff}
+@talk Aggregated type handling in AD tape implementations | Max Sagebaum {Max Sagebaum Dblpccxbdee}
+@talk Learning from Data through the Lens of Ocean Models, Surrogates, and their Derivatives | Patrick Heimbach {Patrick Heimbach Dblpfaxehjc}
+@talk Learnable Physics Models | Karen Liu
+@talk Differentiable Programming for Protein Sequences and Structure | Sergey Ovchinnikov
+@talk Approximate High Performance Computing Guided by Automatic Differentiation | Harshitha Menon Menon
+@talk A Complete Axiomatization of Forward Differentiation | Gordon Plotkin
+@session Organizers |
+@talk Organizing committee | Ludger Paehler {Ludger Paehler Dblpcdjxfbii} [organizer]; William Moses {William Moses Dblpeacxgdeg} [organizer]; Maria I Gorinova {Maria I Gorinova Dblpbhjxehff} [organizer]; Assefaw H. Gebremedhin {Assefaw H. Gebremedhin Dblpfhxbhji} [organizer]; Jan Hueckelheim [organizer]; Sri Hari Krishna Narayanan {Sri Hari Krishna Narayanan Dblpgaxifi} [organizer]

@@ -1,0 +1,24 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,Semi-Implicit Neural Ordinary Differential Equations for Learning Chaotic Systems,Hong Zhang; Ying Liu; Romit Maulik,,,heavytails2023.txt
+1,2023,paper,From Mutual Information to Expected Dynamics: New Generalization Bounds for Heavy-Tailed SGD,Benjamin Bernard Louis DUPUIS; Paul Viallard,,,heavytails2023.txt
+1,2023,paper,Instance-Aware Repeat Factor Sampling for Long-Tailed Object Detection,Burhan Yaman; Tanvir Mahmud; Chun-Hao Liu,,,heavytails2023.txt
+1,2023,paper,Meta-Analysis of Randomized Experiments with Applications to Heavy-Tailed Response Data,Nilesh Tripuraneni; Dominique Perrault-Joncas; Dhruv Madeka; Dean Foster; Michael Jordan,,,heavytails2023.txt
+1,2023,paper,The Effects of Ensembling on Long-Tailed Data,Estefany Kelly Buchanan; Geoff Pleiss; John Cunningham,,,heavytails2023.txt
+1,2023,paper,High-dimensional robust regression under heavy-tailed data: Asymptotics and Universality,Urte Adomaityte; Leonardo Defilippis; Bruno Loureiro; Gabriele Sicuro,,,heavytails2023.txt
+1,2023,paper,Large Deviations and Metastability Analysis for Heavy-Tailed Dynamical Systems,Chang-Han Rhee; Xingyu Wang,,,heavytails2023.txt
+1,2023,paper,Associative Memories with Heavy-Tailed Data,Vivien Cabannes; Elvis Dohmatob; Alberto Bietti,,,heavytails2023.txt
+1,2023,paper,Outliers with Opposing Signals Have an Outsized Effect on Neural Network Optimization,Elan Rosenfeld; Andrej Risteski,,,heavytails2023.txt
+1,2023,paper,"Deep neural networks with dependent weights: \\Gaussian Process mixture limit, heavy tails, sparsity and compressibility",Hoil Lee; Fadhel Ayed; Paul Jung; Juho Lee; Hongseok Yang; Francois Caron,,,heavytails2023.txt
+1,2023,paper,Adaptive Gradient Methods at the Edge of Stability,Jeremy M Cohen; Behrooz Ghorbani; Shankar Krishnan; Naman Agarwal; Sourabh Medapati; Michal Badura; Daniel Suo; Zachary Nado; George Dahl; Justin Gilmer,,,heavytails2023.txt
+1,2023,paper,Online Student-$t$ Processes with an Overall-local Scale Structure for Modelling Non-stationary Data,Taole Sha; Michael Minyi Zhang,,,heavytails2023.txt
+1,2023,paper,On the Varied Faces of Overparameterization in Supervised and Self-Supervised Learning,Matteo Gamba; Arna Ghosh; Kumar Krishna Agrawal; Blake Richards; Hossein Azizpour; Mårten Björkman,,,heavytails2023.txt
+1,2023,paper,Neural network compression with heavy-tailed SGD,Yijun Wan; Abdellatif Zaidi; Umut Simsekli,,,heavytails2023.txt
+1,2023,paper,Representation Learning for Extremes,Ali Hasan; Yuting Ng; Jose Blanchet; Vahid Tarokh,,,heavytails2023.txt
+1,2023,paper,High Probability Guarantees for Random Reshuffling,Hengxu Yu; Xiao Li,,,heavytails2023.txt
+1,2023,paper,Towards Fully Adaptive Regret Minimization in Heavy-Tailed Bandits,Gianmarco Genalti; Lupo Marsigli; Nicola Gatti; Alberto Maria Metelli,,,heavytails2023.txt
+1,2023,paper,Robust gradient estimation in the presence of heavy-tailed noise,Fabian Schaipp; Umut Simsekli; Robert Gower,,,heavytails2023.txt
+1,2023,paper,Generalised Hyperbolic State-space Models for Inference in Dynamic Systems,Yaman Kindap; Simon Godsill,,,heavytails2023.txt
+1,2023,paper,Variational Inference for SDEs Driven by Fractional Noise,Rembert Daems; Manfred Opper; Guillaume Crevecoeur; Tolga Birdal,,,heavytails2023.txt
+1,2023,paper,Revisiting the noise Model of SGD,Barak Battash; Ofir Lindenbaum,,,heavytails2023.txt
+1,2023,session,Organizers,,,,heavytails2023.txt
+1,2023,talk,Organizing committee,Mert Gurbuzbalaban (organizer); Stefanie Jegelka (organizer); Michael Mahoney (organizer); Umut Simsekli (organizer),Organizers,,heavytails2023.txt

@@ -1,0 +1,37 @@
+# DDM 2021, held with NeurIPS 2021
+# source: https://neurips.cc/virtual/2021/workshop/21881 (read 2026-12-22)
+Spotlight Talk Introduction | Somil Bansal {Somil Bansal Dblpbfixfcji}; Lukas Brunke {Lukas Brunke Dblpcgexfbcd}
+Learning for Agile Control in the Real World: Challenges and Opportunities | Yisong Yue {Yisong Yue Dblpcixbcee}; Ivan Dario D Jimenez Rodriguez
+Safe Learning for Decision Making | Angela Schoellig {Angela Schoellig Dblpaixbbfaf}; SiQi Zhou {SiQi Zhou Dblpcaaxiedfye}; Lukas Brunke {Lukas Brunke Dblpcgexfbcd}; Animesh Garg {Animesh Garg Dblpbcdxfhci}; Melissa Greeff {Melissa Greeff Dblpcahxhghg}; Somil Bansal {Somil Bansal Dblpbfixfcji}
+Zero-Shot Uncertainty-Aware Deployment of Simulation Trained Policies on Real-World Robots | Krishan Rana {Krishan Rana Dblphaxebec}; Vibhavari Dasagi {Vibhavari Dasagi Dblpbeixddad}; Michael Milford {Michael Milford Dblpabxeach}; Niko Suenderhauf
+Validate on Sim, Detect on Real - Model Selection for Domain Randomization | Guy Jacob {Guy Jacob Dblpcfbxifif}; Gal Leibovich {Gal Leibovich Dblpcjcxechj}; Shadi Endrawis {Shadi Endrawis Dblpcjcxebha}; Gal Novik {Gal Novik Dblpcccxdbed}; Aviv Tamar {Aviv Tamar Dblpejxbagcc}
+Learning Vision-Guided Quadrupedal Locomotion End-to-End with Cross-Modal Transformers | Ruihan Yang {Ruihan Yang Dblpccfxeide}; Minghao Zhang {Minghao Zhang Dblpbdhxafgg}; Nicklas Hansen {Nicklas Hansen Dblpcfixaheeyb}; Huazhe Xu {Huazhe Xu Dblpbgexjaag}; Xiaolong Wang {Xiaolong Wang Dblpjbxjfcye}
+3D Neural Scene Representations for Visuomotor Control | Yunzhu Li {Yunzhu Li Dblpbicxbidb}; Shuang Li {Shuang Li Dblpedxgcjeybd}; Vincent Sitzmann {Vincent Sitzmann Dblpbjcxbjfi}; Pulkit Agrawal {Pulkit Agrawal Dblpbejxcghcyb}; Antonio Torralba {Antonio Torralba Dblptxantoniobtorralba}
+Safe Evaluation For Offline Learning: \\Are We Ready To Deploy? | Hager Radi {Hager Radi Dblpcedxhbjf}; Josiah Hanna {Josiah Hanna Dblpbdfxgddg}; Peter Stone {Peter Stone Dblpsxpeterstone}; Matthew Taylor {Matthew Taylor Dblpegxecih}
+Equidistant Hyperspherical Prototypes Improve Uncertainty Quantification | Gertjan Burghouts {Gertjan Burghouts Dblpiexcagb}; Pascal Mettes {Pascal Mettes Dblpbehxeaai}
+What Would the Expert $do(\cdot)$?: Causal Imitation Learning | Gokul Swamy {Gokul Swamy Dblpdbxbbfajyb}; Sanjiban Choudhury {Sanjiban Choudhury Dblpbdfxicah}; James Bagnell {James Bagnell Dblpgfxcacb}; Steven Wu {Steven Wu Dblpbdhxidfa}
+Conservative and Adaptive Penalty for Model-Based Safe Reinforcement Learning | Jason Yecheng Ma {Jason Yecheng Ma Dblpchjxgedgyb}; Andrew Shen {Andrew Shen Dblpcdjxigja}; Osbert Bastani {Osbert Bastani Dblpcbxbbchf}; Dinesh Jayaraman {Dinesh Jayaraman Dblpbefxdiha}
+Vision-Guided Quadrupedal Locomotion in the Wild with Multi-Modal Delay Randomization | Chieko Imai; Minghao Zhang {Minghao Zhang Dblpbdhxafgg}; Ruihan Yang {Ruihan Yang Dblpccfxeide}; Yuzhe Qin {Yuzhe Qin Dblpcebxjddh}; Xiaolong Wang {Xiaolong Wang Dblpjbxjfcye}
+Towards Safe Global Optimality in Robot Learning with GoSafe | Bhavya Sukhija {Bhavya Sukhija Dblpdbcxehec}; Matteo Turchetta {Matteo Turchetta Dblpbicxbjgg}; Andreas Krause {Andreas Krause Dblpihxbidbyb}; Sebastian Trimpe {Sebastian Trimpe Dblpbfxibdf}; Dominik Baumann {Dominik Baumann Dblpcbfxeejc}
+Learning Impedance Actions for Safe Reinforcement Learning in Contact-Rich Tasks | Quantao Yang {Quantao Yang Dblpdaexjbgc}; Elin Topp; Todor Stoyanov {Todor Stoyanov Dblpbfxbgjg}; Johannes A. Stork {Johannes A. Stork Dblpbdfxiegb}
+Extraneousness-Aware Imitation Learning | Ray Zheng; Kaizhe Hu {Kaizhe Hu Dblpddaxejea}; Boyuan Chen {Boyuan Chen Dblpbjdxhbheyd}; Huazhe Xu {Huazhe Xu Dblpbgexjaag}
+Reward-Based Environment States for Robot Manipulation Policy Learning | Isabelle Ferrane {Isabelle Ferrane Dblpfdxfdh}; Heriberto Cuayahuitl {Heriberto Cuayahuitl Dblphhxcfa}
+Look Closer: Bridging Egocentric and Third-Person Views with Transformers for Robotic Manipulation | Rishabh Jangir {Rishabh Jangir Dblpbjjxgfgg}; Nicklas Hansen {Nicklas Hansen Dblpcfixaheeyb}; Mohit Jain {Mohit Jain Dblpebxjafj}; Xiaolong Wang {Xiaolong Wang Dblpjbxjfcye}
+Deep Reinforcement Learning Policies for Underactuated Satellite Attitude Control | Matteo El Hariry {Matteo El Hariry Dblpdejxeehe}; Andrea Cini {Andrea Cini Dblpcejxiccd}; Giacomo Mellone {Giacomo Mellone Dblpeahxgifh}; Alessandro Balossino {Alessandro Balossino Dblpdicxfffg}
+GRILC: Gradient-based Reprogrammable Iterative Learning Control for Autonomous Systems | Kuan-Yu Tseng {Kuan-Yu Tseng Dblpbbhxiaab}; Jeff Shamma {Jeff Shamma Dblpgexbgeg}; Geir Dullerud {Geir Dullerud Dblpdxgeiredullerud}
+A Unified Approach to Obstacle Avoidance and Motion Learning | Lukas Huber {Lukas Huber Dblpbiaxidag}; Aude G Billard {Aude G Billard Dblpicxejad}; Jean-Jacques Slotine {Jean-Jacques Slotine Dblpccxdaaj}
+@session Talks and panels |
+@talk Reinforcement Learning in Real-World Control Systems | Martin Riedmiller {Martin Riedmiller Dblprxmartinariedmiller}
+@talk Deployable Robot Learning with Self-supervised Spatial Action Maps | Shuran Song {Shuran Song Dblpbcdxeedd}
+@talk Learning Abstractions for Robust and Tractable Planning | Nick Roy {Nick Roy Dblpbjixfeij}
+@talk Learning Closed-form Control Law for Adaptive and Fast Decision | Aude G Billard {Aude G Billard Dblpicxejad}
+@talk Evaluation as a Process for Engineering Responsibility in AI | Deborah Raji {Deborah Raji Dblpceaxedbj}
+@talk Theme B Introduction | Animesh Garg {Animesh Garg Dblpbcdxfhci}
+@talk Robust Embedded Learned Models | Dragos Margineantu
+@talk Human-in-the-loop Bayesian Deep Learning | Yarin Gal {Yarin Gal Dblpghxjahg}
+@talk Enforcing Robustness for Neural Network Policies | J. Zico Kolter {J. Zico Kolter Dblpghxcfcg}
+@talk ilpyt: Imitation Learning Research Code Base in PyTorch | Amanda Vu {Amanda Vu Dblpchgxabhj}
+@panel Panel A: Deployable Learning Algorithms for Embodied Systems | Shuran Song {Shuran Song Dblpbcdxeedd}; Martin Riedmiller {Martin Riedmiller Dblprxmartinariedmiller}; Nick Roy {Nick Roy Dblpbjixfeij}; Aude G Billard {Aude G Billard Dblpicxejad}; Angela Schoellig {Angela Schoellig Dblpaixbbfaf}; SiQi Zhou {SiQi Zhou Dblpcaaxiedfye}
+@panel Panel B: Safe Learning and Decision Making in Uncertain and Unstructured Environments | Yisong Yue {Yisong Yue Dblpcixbcee}; J. Zico Kolter {J. Zico Kolter Dblpghxcfcg}; Ivan Dario D Jimenez Rodriguez; Dragos Margineantu; Animesh Garg {Animesh Garg Dblpbcdxfhci}; Melissa Greeff {Melissa Greeff Dblpcahxhghg}
+@session Organizers |
+@talk Organizing committee | Angela Schoellig {Angela Schoellig Dblpaixbbfaf} [organizer]; Animesh Garg {Animesh Garg Dblpbcdxfhci} [organizer]; Somil Bansal {Somil Bansal Dblpbfixfcji} [organizer]; SiQi Zhou {SiQi Zhou Dblpcaaxiedfye} [organizer]; Melissa Greeff {Melissa Greeff Dblpcahxhghg} [organizer]; Lukas Brunke {Lukas Brunke Dblpcgexfbcd} [organizer]

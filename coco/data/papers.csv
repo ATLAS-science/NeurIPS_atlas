@@ -1,0 +1,33 @@
+edition,year,kind,title,people,session,track,programme
+1,2015,paper,Neural Network Model of Semantic Processing in the Remote Associates Test,Ivana Kajic; Thomas Wennekers,,,coco2015.txt
+1,2015,paper,Probability Matching via Deterministic Neural Networks,Milad Kharratzadeh; Thomas R. Shultz,,,coco2015.txt
+1,2015,paper,Predicting Embedded Syntactic Structures from Natural Language Sentences with Neural Network Approaches,Grégory Senay; Fabio Massimo Zanzotto; Lorenzo Ferrone; Luca Rigazio,,,coco2015.txt
+1,2015,paper,Efficient Neural Computation in the Laplace Domain,Marc W. Howard; Karthik H. Shankar; Zoran Tiganj,,,coco2015.txt
+1,2015,paper,Extracting Interpretable Models from Matrix Factorization Models,Iván Sánchez Carmona; Sebastian Riedel,,,coco2015.txt
+1,2015,paper,A Recurrent Neural Network for Multiple Language Acquisition: Starting with English and French,Xavier Hinaut; Johannes Twiefel; Maxime Petit; Peter Ford Dominey; Stefan Wermter,,,coco2015.txt
+1,2015,paper,Request Confirmation Networks for Neuro-Symbolic Script Execution,Joscha Bach; Priska Herger,,,coco2015.txt
+1,2015,paper,Relational Knowledge Extraction from Neural Networks,Manoel Vitor Macedo França; Artur S. d'Avila Garcez; Gerson Zaverucha,,,coco2015.txt
+1,2015,paper,Turing Computation with Recurrent Artificial Neural Networks,Giovanni S. Carmantini; Peter beim Graben; Mathieu Desroches; Serafim Rodrigues,,,coco2015.txt
+1,2015,paper,Fractal Grammars which Recover from Perturbations,Whitney Tabor,,,coco2015.txt
+1,2015,paper,Symbol Grounding in Multimodal Sequences using Recurrent Neural Networks,Federico Raue; Wonmin Byeon; Thomas M. Breuel; Marcus Liwicki,,,coco2015.txt
+1,2015,paper,Analogy Making and Logical Inferences on Images using Cellular Automata based Hyperdimensional Computing,Özgür Yilmaz,,,coco2015.txt
+1,2015,paper,Building Memory with Concept Learning Capabilities from Large-Scale Knowledge Bases,Jiaxin Shi; Jun Zhu,,,coco2015.txt
+1,2015,paper,Early Detection of Combustion Instability by Neural-Symbolic Analysis on Hi-Speed Video,Soumalya Sarkar; Kin Gwn Lore; Soumik Sarkar,,,coco2015.txt
+1,2015,paper,The Usefulness of Past Knowledge when Learning a New Task in Deep Neural Networks,Guglielmo Montone; J. Kevin O'Regan; Alexander V. Terekhov,,,coco2015.txt
+1,2015,paper,Tree-Structured Composition in Neural Networks without Tree-Structured Architectures,Samuel R. Bowman; Christopher D. Manning; Christopher Potts,,,coco2015.txt
+1,2015,paper,Lifted Relational Neural Networks,Gustav Sourek; Vojtech Aschenbrenner; Filip Zelezný; Ondrej Kuzelka,,,coco2015.txt
+1,2015,paper,Combinatorial Structures and Processing in Neural Blackboard Architectures,Frank van der Velde; Marc de Kamps,,,coco2015.txt
+1,2015,session,Organizers,,,,coco2015.txt
+1,2015,talk,Organizing committee,Artur S. d'Avila Garcez (organizer); Tarek R. Besold (organizer); Risto Miikkulainen (organizer); Gary Marcus (organizer),Organizers,,coco2015.txt
+2,2016,paper,Pre-Wiring and Pre-Training: What Does a Neural Network Need to Learn Truly General Identity Rules?,Raquel G. Alhama; Willem H. Zuidema,,,coco2016.txt
+2,2016,paper,ReasoNet: Learning to Stop Reading in Machine Comprehension,Yelong Shen; Po-Sen Huang; Jianfeng Gao; Weizhu Chen,,,coco2016.txt
+2,2016,paper,Diagnostic Classifiers Revealing how Neural Networks Process Hierarchical Structure,Sara Veldhoen; Dieuwke Hupkes; Willem H. Zuidema,,,coco2016.txt
+2,2016,paper,Accuracy and Interpretability Trade-Offs in Machine Learning Applied to Safer Gambling,Sanjoy Sarkar; Tillman Weyde; Artur S. d'Avila Garcez; Gregory G. Slabaugh; Simo Dragicevic; Chris Percy,,,coco2016.txt
+2,2016,paper,"Crossmodal Language Grounding, Learning, and Teaching",Stefan Heinrich; Cornelius Weber; Stefan Wermter; Ruobing Xie; Yankai Lin; Zhiyuan Liu,,,coco2016.txt
+2,2016,paper,Analogy-Based Reasoning with Memory Networks for Future Prediction,Daniel Andrade; Bing Bai; Ramkumar Rajendran; Yotaro Watanabe,,,coco2016.txt
+2,2016,paper,MS MARCO: A Human Generated MAchine Reading COmprehension Dataset,Tri Nguyen; Mir Rosenberg; Xia Song; Jianfeng Gao; Saurabh Tiwary; Rangan Majumder; Li Deng,,,coco2016.txt
+2,2016,paper,Top-Down and Bottom-Up Interactions between Low-Level Reactive Control and Symbolic Rule Learning in Embodied Agents,Clément Moulin-Frier; Xerxes D. Arsiwalla; Jordi-Ysard Puigbo; Martí Sánchez-Fibla; Armin Duff; Paul F. M. J. Verschure,,,coco2016.txt
+2,2016,paper,Neuro-Symbolic EDA-Based Optimization Using ILP-Enhanced DBNs,Sarmimala Saikia; Lovekesh Vig; Ashwin Srinivasan; Gautam Shroff; Puneet Agarwal; Richa Rawat,,,coco2016.txt
+2,2016,paper,Variable Binding through Assemblies in Spiking Neural Networks,Robert Legenstein; Christos H. Papadimitriou; Santosh S. Vempala; Wolfgang Maass,,,coco2016.txt
+2,2016,session,Organizers,,,,coco2016.txt
+2,2016,talk,Organizing committee,Tarek R. Besold (organizer); Antoine Bordes (organizer); Gregory Wayne (organizer); Artur S. d'Avila Garcez (organizer),Organizers,,coco2016.txt

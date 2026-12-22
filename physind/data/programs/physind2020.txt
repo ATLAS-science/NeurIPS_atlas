@@ -1,0 +1,43 @@
+# Inductive Biases 2020, held with NeurIPS 2020
+# source: https://neurips.cc/virtual/2020/workshop/16120 (read 2026-12-22)
+Tailoring: encoding inductive biases by optimizing unsupervised objectives at prediction time | Ferran Alet {Ferran Alet Dblpcahxhgcg}; Maria Bauzá {Maria Bauzá Dblpbhjxcdec}; Kenji Kawaguchi {Kenji Kawaguchi Dblpbchxhebb}; Nurullah Giray Kuru {Nurullah Giray Kuru Dblpdbjxecej}; Tomás Lozano-Pérez {Tomás Lozano-Pérez Dblpjaxhfc}; Leslie Pack Kaelbling {Leslie Pack Kaelbling Dblpkxlesliepackkaelbling}
+@session Talks and panels |
+@talk Learning Compositional Neural Programs for Continuous Control | Thomas PIERROT {Thomas PIERROT Dblpccixhhdj}
+@talk Structured Computation and Representation in Deep Reinforcement Learning | Jessica Hamrick {Jessica Hamrick Dblpbffxbiif}
+@talk Deep learning of normal form autoencoders for universal, parameter-dependent dynamics | Manu Kalia {Manu Kalia Dblpcjexihbi}
+@talk Physics-Guided AI for Learning Spatiotemporal Dynamics | Rose Yu {Rose Yu Dblpbgexhdbe}
+@talk Frank Noé - PauliNet: Deep Neural Network Solution of the Electronic Schrödinger Equation | Frank Noe {Frank Noe Dblpegxgaah}
+@talk Graph Networks with Spectral Message Passing | Kimberly Stachenfeld {Kimberly Stachenfeld Dblpebdxgcgj}
+@talk Inductive Biases for Models and Learning-to-Learn | Franziska Meier {Franziska Meier Dblpidxbidg}
+@talk Shapley Explanation Networks | Rui Wang {Rui Wang Dblpagxccjdyig}
+@talk Jeanette Bohg - One the Role of Hierarchies for Learning Manipulation Skills | Jeannette Bohg {Jeannette Bohg Dblpfcxhdhh}
+@talk 1 - Real-time Classification from Short Event-Camera Streams using Input-filtering Neural ODEs | Giorgio Giannone {Giorgio Giannone Dblpcdcxbibj}
+@talk 2 - Relevance of Rotationally Equivariant Convolutions for Predicting Molecular Properties | Benjamin K Miller
+@talk 3 - Improving the trustworthiness of image classification models by utilizing bounding-box annotations | Dharma R KC
+@talk 4 - Physics-informed Generative Adversarial Networks for Sequence Generation with Limited Data | Chacha Chen {Chacha Chen Dblpcebxgbah}
+@talk 5 - On the Structure of Cyclic Linear Disentangled Representations | Matthew Painter {Matthew Painter Dblpcchxdbji}
+@talk 6 - Interpretable Models for Granger Causality Using Self-explaining Neural Networks | Ričards Marcinkevičs {Ričards Marcinkevičs Dblpcdexiffd}
+@talk 7 - A Symmetric and Object-Centric World Model for Stochastic Environments | Patrick Emami {Patrick Emami Dblpbfdxhhbg}
+@talk 8 - Individuality in the hive - Learning to embed lifetime social behavior of honey bees | Benjamin Wild {Benjamin Wild Dblpbdbxjfaa}
+@talk 9 - Thermodynamic Consistent Neural Networks for Learning Material Interfacial Mechanics | Jiaxin Zhang
+@talk 10 - A Trainable Optimal Transport Embedding for Feature Aggregation | Grégoire Mialon {Grégoire Mialon Dblpccixjbjb}
+@talk 11 - A novel approach for semiconductor etching process with inductive biases | Sanghoon Myung {Sanghoon Myung Dblpcijxhabd}
+@talk 12 - Physics-aware, data-driven discovery of slow and stable coarse-grained dynamics for high-dimensional multiscale systems | Sebastian Kaltenbach {Sebastian Kaltenbach Dblpchfxdifj}
+@talk 12 - IV-Posterior: Inverse Value Estimation forInterpretable Policy Certificates | Tatiana López-Guevara {Tatiana López-Guevara Dblpcaixajjg}
+@talk 13 - Gradient-based Optimization for Multi-resource Spatial Coverage | Nitin Kamra {Nitin Kamra Dblpbgjxceci}
+@talk 14 - Learning Dynamical Systems Requires Rethinking Generalization | Rui Wang {Rui Wang Dblpagxccjdyig}
+@talk 15 - Lie Algebra Convolutional Networks with Automatic Symmetry Extraction | Nima Dehmamy {Nima Dehmamy Dblpbjixbddi}
+@talk 16 - An Image is Worth 16 × 16 Tokens: Visual Priors for Efficient Image Synthesis with Transformers | Robin Rombach {Robin Rombach Dblpcgdxjhif}
+@talk 17 - Uncovering How Neural Network Representations Vary with Width and Depth | Thao Nguyen {Thao Nguyen Dblphhxcjcc}
+@talk 19 - Choice of Representation Matters for Adversarial Robustness | Amartya Sanyal {Amartya Sanyal Dblpcadxiiah}
+@talk 20 -SOrT-ing VQA Models : Contrastive Gradient Learning for Improved Consistency | Sameer Dharur {Sameer Dharur Dblpchhxahjf}
+@talk 21 - Solving Physics Puzzles by Reasoning about Paths | Augustin Harter {Augustin Harter Dblpchixhigd}
+@talk 22 - Modelling Advertising Awareness, an Interpretable and Differentiable Approach | Luz Blaz
+@talk 23 - Constraining neural networks output by an interpolating loss function with region priors | Hannes Bergkvist {Hannes Bergkvist Dblpcjjxccda}
+@talk 24 - Deep Context-Aware Novelty Detection | Ellen Rushe {Ellen Rushe Dblpcedxgged}
+@talk 25 - Complex Skill Acquisition through Simple Skill Imitation Learning | Pranay Pasula {Pranay Pasula Dblpchaxjdcb}
+@talk 26 - Is the Surrogate Model Interpretable? | Sangwon Kim
+@talk Liwei Chen - Deep Learning Surrogates for Computational Fluid Dynamics | Nils Thuerey {Nils Thuerey Dblpecxehi}
+@talk Hidden Physics Models | Maziar Raissi {Maziar Raissi Dblpbhjxcbfe}
+@session Organizers |
+@talk Organizing committee | Michael Lutter {Michael Lutter Dblpcdexcfcc} [organizer]; Alexander Terenin {Alexander Terenin Dblpbifxbaea} [organizer]; Shirley Ho {Shirley Ho Dblpbgcxccbi} [organizer]; Lei Wang [organizer]

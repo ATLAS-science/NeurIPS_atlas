@@ -1,0 +1,113 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,Adapting Vision-Language Models for Evaluating World Models,Mariya Hendriksen; Tabish Rashid; David Bignell; Raluca Stevenson; Abdelhak Lemkhenter; Katja Hofmann; Sam Devlin; Sarah Parisot,,,law2025.txt
+1,2025,paper,What Limits Virtual Agent Application? OmniBench: A Scalable Multi-Dimensional Benchmark for Essential Virtual Agent Capabilities,Wendong Bu; Yang Wu; Qifan Yu; Minghe Gao; Bingchen Miao; Zhenkui Zhang; Kaihang Pan; Yunfei Li; Mengze Li; Wei Ji; Juncheng Li; Siliang Tang; Yueting Zhuang,,,law2025.txt
+1,2025,paper,Modeling Others' Minds as Code,Kunal Jha; Aydan Huang; Eric Ye; Natasha Jaques; Max Kleiman-Weiner,,,law2025.txt
+1,2025,paper,The Personality Illusion: Revealing Dissociation Between Self-Reports & Behavior in LLMs,Pengrui Han; Rafal Kocielnik; Peiyang Song; Ramit Debnath; Dean Mobbs; Animashree Anandkumar; R. Michael Alvarez,,,law2025.txt
+1,2025,paper,Spatial Mental Modeling from Limited Views,Baiqiao Yin; Qineng Wang; Pingyue Zhang; Jianshu Zhang; Kangrui Wang; Zihan Wang; Jieyu Zhang; Keshigeyan Chandrasegaran; Han Liu; Ranjay Krishna; Saining Xie; Manling Li; Jiajun Wu; Fei-Fei Li,,,law2025.txt
+1,2025,paper,Assessing Adaptive World Models in Machines with Novel Games,Lance Ying; Katie Collins; Prafull Sharma; Cédric Colas; Kaiya Zhao; Adrian Weller; Zenna Tavares; Phillip Isola; Samuel J Gershman; Jacob Andreas; Tom Griffiths; Francois Chollet; Kelsey Allen; Josh Tenenbaum,,,law2025.txt
+1,2025,paper,World Model Driven Episodic Memory for LLMs,Shreyas Rajesh; Pavan Holur; Chenda Duan; David Chong; vwani Roychowdhury,,,law2025.txt
+1,2025,paper,Bridging Tool Dependencies and Domain Knowledge: A Graph-Based Framework for In-Context Planning,Shengjie LIU; Li Dong; Zhenyu Zhang,,,law2025.txt
+1,2025,paper,Behavioral Systems Require Behavioral Tests,Manuel Cherep; Nikhil Singh; Patricia Maes,,,law2025.txt
+1,2025,paper,Planning with Generative Cognitive Maps,Jeffrey Qin; Albert Yang; Cole Wyeth; Ziheng Xu; Kevin Ellis; Marta Kryven,,,law2025.txt
+1,2025,paper,Measuring Rhetorical Style in Scientific Writing with LLM Personas,Jingyi Qiu; Hong Chen; Zongyi Li,,,law2025.txt
+1,2025,paper,CORTEX: Collaborative LLM Agents for High-Stakes Alert Triage,Bowen Wei; Yuan Tay; Howard Liu; Jinhao Pan; Kun Luo; Ziwei Zhu; Chris Jordan,,,law2025.txt
+1,2025,paper,DeepPersona: Generative Engine for Scaling Deep Synthetic Personas,Zhen Wang; Yufan Zhou; Zhongyan Luo; Lyumanshan Ye; Adam Wood; Man Yao; Luoshang Pan,,,law2025.txt
+1,2025,paper,Anemoi: A Semi-Centralized Multi-agent System Based on Agent-to-Agent Communication MCP server from Coral Protocol,Xinxing Ren; Caelum Forder; Qianbo Zang; Ahsen Tahir; Roman Georgio; Suman Deb; Peter Carroll; Önder GÜRCAN; Zekun Guo,,,law2025.txt
+1,2025,paper,Higher Embedding Dimension Creates a Stronger World Model for a Simple Sorting Task,Brady Bhalla; Honglu Fan; Nancy Chen; Tony YU,,,law2025.txt
+1,2025,paper,UISim: An Interactive Image-Based UI Simulator for Dynamic Mobile Environments,Jiannan Xiang; Yun Zhu; Lei Shu; Maria Wang; Lijun Yu; Gabriel Barcik; James Lyon; Srinivas Sunkara; Jindong Chen,,,law2025.txt
+1,2025,paper,DiffusionPack: Bin Packing with Custom Human Preferences,Anurag Maurya; Shivam Vats; Gautham Balachandran; Ravi Prakash,,,law2025.txt
+1,2025,paper,Gaze-Guided Multimodal LLMs for Social Scene Understanding,Shayan Nasiriboukani; Muhammad Awais; Sara Atito,,,law2025.txt
+1,2025,paper,Beyond Semantics: The Unreasonable Effectiveness of Reasonless Intermediate Tokens,Kaya Stechly; Karthik Valmeekam; Vardhan Palod; Atharva Gundawar; Subbarao Kambhampati,,,law2025.txt
+1,2025,paper,World Models must live in Parallel Worlds,Sahithya Ravi; Aditya Chinchure; Pushkar Shukla; Vered Shwartz; Leonid Sigal,,,law2025.txt
+1,2025,paper,ToolComp: A Multi-Tool Reasoning & Process Supervision Benchmark,Vaskar Nath; Pranav Raja; Jane Yu; Claire Yoon; Sean Hendryx,,,law2025.txt
+1,2025,paper,"STRIDE: A Systematic Framework for Selecting AI Modalities—Agentic AI, AI Assistants, or LLM Calls",SHUBHI ASTHANA; Ruchi Mahindru; Bing Zhang; Hima Patel; Chad DeLuca,,,law2025.txt
+1,2025,paper,Avi: A 3D Vision-Language Action Model Architecture generating Action from Volumetric Inference,Harris Song; Long Le,,,law2025.txt
+1,2025,paper,R2P: Reformulate–Retrieve–Program for Robust Mathematical Reasoning in LLMs,Yu Zhang; Shujun Peng; Xinhan Lin; Yang Hu; Shouyi Yin,,,law2025.txt
+1,2025,paper,Evaluating Long-Context Reasoning in LLM-Based WebAgents,Andy Chung; Yichi Zhang; Kaixiang Lin; Aditya Rawal; Qiaozi Gao; Joyce Chai,,,law2025.txt
+1,2025,paper,MetaSynth: Multi-Agent Metadata Generation from Implicit Feedback in Black-Box Systems,Shreeranjani srirangamsridharan; Ali Abavisani; Reza Yousefi Maragheh; Ramin Giahi; Kai Zhao; Jason Cho; Sushant Kumar,,,law2025.txt
+1,2025,paper,LLM Economist: Large Population Models and Mechanism Design in Multi-Agent Generative Simulacra,Seth Karten; Wenzhe Li; Zihan Ding; Samuel Kleiner; Yu Bai; Chi Jin,,,law2025.txt
+1,2025,paper,"Trust, Risk, and Security in Agentic AI: A Short Survey",Shaina Raza; Ranjan Sapkota; Manoj Karkee; Christos Emmanouilidis,,,law2025.txt
+1,2025,paper,"Model Context Protocol for Vision Agents: Schema, Memory, and World Model Implications",Aditi Tiwari; Akshit Bhalla; Darshan Prasad,,,law2025.txt
+1,2025,paper,CausalARC: Abstract Reasoning with Causal World Models,Jacqueline Maasch; John Kalantari; Kia Khezeli,,,law2025.txt
+1,2025,paper,AgentMaster: A Modular Multi-Agent Framework with A2A and MCP Protocols via a Unified Conversational Interface,Callie Liao; Duoduo Liao; Sai Gadiraju,,,law2025.txt
+1,2025,paper,"ROSE: Reconstructing Objects, Scenes, and Trajectories from Casual Videos for Robotic Manipulation",Peihao Li; Haoran Geng; Jameson Crate; Yanbing Han; Junyi Zhang; Feishi Wang; Charlie Cheng; Runpei Dong; Yen-Jen Wang; HAOZHE LOU; Trevor Darrell; Pieter Abbeel; Jitendra Malik,,,law2025.txt
+1,2025,paper,AUGUSTUS: An LLM-Driven Multimodal Agent System with Contextualized User Memory,Jitesh Jain; Shubham Maheshwari; Ning Yu; Wen-Mei Hwu; Humphrey Shi,,,law2025.txt
+1,2025,paper,Position: Hierarchical World Models with Causal Curation for Generalizing Agents,Fei Dai; Hanqi Zhou; Alison Gopnik,,,law2025.txt
+1,2025,paper,Stop Anthropomorphizing Intermediate Tokens as Reasoning/Thinking Traces!,Subbarao Kambhampati; Kaya Stechly; Karthik Valmeekam; Lucas Saldyt; Siddhant Bhambri; Vardhan Palod; Atharva Gundawar; Soumya Rani Samineni; Durgesh Kalwar; Upasana Biswas,,,law2025.txt
+1,2025,paper,AirTrafficGen: Configurable Air Traffic Scenario Generation with Large Language Models,Dewi Gould; George De Ath; Ben Carvell; Nick Pepper,,,law2025.txt
+1,2025,paper,WorldAgen: Unified State-Action Prediction with Test-Time World Model Training,Chi Wan; Kangrui Wang; Yuan Si; Pingyue Zhang; Huang Huang; Manling Li,,,law2025.txt
+1,2025,paper,Mind-Map Agent: Enhancing Cooperative Task Planning through Communication Alignment with Large Language Models,HOBEOM JEON; Hyungmin Kim; DohyungKim; Minsu Jang; Jaehong Kim,,,law2025.txt
+1,2025,paper,SCALAR: Self-Supervised Composition and Learning of Skills with LLM Planning and RL,Renos Zabounidis; Yue Wu; Simon Stepputtis; Tom Mitchell; Yuanzhi Li; Katia Sycara,,,law2025.txt
+1,2025,paper,MIRAI: Evaluating LLM Agents for International Event Forecasting,Chenchen Ye; Ziniu Hu; Yihe Deng; Zijie Huang; Mingyu Derek Ma; Yanqiao Zhu; Wei Wang,,,law2025.txt
+1,2025,paper,Automated Reward Design for Gran Turismo,Michel Ma; Takuma Seno; Kaushik Subramanian; Peter Wurman; Peter Stone; Craig Sherstan,,,law2025.txt
+1,2025,paper,LLM-Driven Composite Neural Architecture Search for Multi-Source RL State Encoding,Yu Yu; Qian Xie; Li Jin,,,law2025.txt
+1,2025,paper,ValuePilot: A Two-Phase Framework for Value-Driven Decision-Making,Yitong Luo; Ziang Chen; Hou Hei Lam; Jiayu Zhan; Junqi Wang; Zhenliang Zhang; Xue Feng,,,law2025.txt
+1,2025,paper,HugAgent: Evaluating LLMs in Simulating Individual-Level Human Reasoning on Open-Ended Tasks,Chance Jiajie Li; Zhenze MO; Yuhan Tang; Ao Qu; Jiayi Wu; Kaiya Zhao; Yulu Gan; Jie Fan; Jiangbo Yu; Jinhua Zhao; Paul Liang; Luis Pastor; Kent Larson,,,law2025.txt
+1,2025,paper,RealWebAssist: A Benchmark for Long-Horizon Web Assistance with Real-World Users,Suyu Ye; Haojun Shi; Darren Shih; Hyokun Yun; Tanya Roosta; Tianmin Shu,,,law2025.txt
+1,2025,paper,DDCG: Decoupled Dual-Critic Guidance for Embodied Agents,Shaojin Ma; Min Zhang; Hongyao Tang; Jianye Hao; YAN ZHENG,,,law2025.txt
+1,2025,paper,Evaluating LLM Planning in Partially Observable Environments via Observation Representations and Action Sequences,Hayeong Lee; Jun Ho Seo; Sunguk Shin; Jinho Lee; Myunsoo Kim; Minsuk Chang; Byung-Jun Lee,,,law2025.txt
+1,2025,paper,"Beyond Generative AI: World Models for Clinical Prediction, Counterfactuals, and Planning",Mohammad Qazi; Maryam Nadeem; Mohammad Yaqub,,,law2025.txt
+1,2025,paper,VideoAgent: Self-Improving Video Generation for Embodied Planning,Achint Soni; Sreyas Venkataraman; Abhranil Chandra; Sebastian Fischmeister; Percy Liang; Bo Dai; Sherry Yang,,,law2025.txt
+1,2025,paper,DR. WELL: Dynamic Reasoning and Learning with Symbolic World Model for Embodied LLM-Based Multi-Agent Collaboration,Narjes Nourzad; Hanqing Yang; Shiyu Chen; Carlee Joe-Wong,,,law2025.txt
+1,2025,paper,EvoMem: Improving Multi-Agent Planning with Dual-Evolving Memory,Wenzhe Fan; Ning Yan; Masood Seyed Mortazavi,,,law2025.txt
+1,2025,paper,The SWE-Bench Illusion: When State-of-the-Art LLMs Remember Instead of Reason,Shanchao Liang; Spandan Garg; Roshanak Zilouchian Moghaddam,,,law2025.txt
+1,2025,paper,Computer-Use Agents as Judges for Automatic GUI Design,Kevin Qinghong Lin; Siyuan Hu; Linjie Li; Zhengyuan Yang; Lijuan Wang; Philip Torr; Mike Zheng Shou,,,law2025.txt
+1,2025,paper,Position: The Physics-Physical Reasoning Interplay is Key for Future Embodied World Models,Terry Jingchen Zhang; Kun Xiang; Yinya Huang; Jixi He; Zirong Liu; yueling tang; Ruizhe Zhou; Chengyu Yu; Xiaodan Liang,,,law2025.txt
+1,2025,paper,Test-Time Scaling for Multistep Reasoning in Small Language Models via A* Search,Alexander Braverman; Weitong Zhang; Quanquan Gu,,,law2025.txt
+1,2025,paper,GRIT: Teaching MLLMs to Think with Images,Yue Fan; Xuehai He; Diji Yang; Kaizhi Zheng; Ching-Chen Kuo; Yuting Zheng; Xinze Guan; Xin Wang,,,law2025.txt
+1,2025,paper,Loong: Synthesize Long Chain-of-Thoughts at Scale through Verifiers,Xingyue Huang; Rishabh; Gregor Franke; Ziyi Yang; Jiamu Bai; Weijie Bai; Jinhe Bi; Zifeng Ding; Yiqun Duan; Chengyu Fan; Wendong Fan; Xin Gao; Ruohao Guo; Yuan He; Yicheng He; Xianglong Hu; Neil Johnson; Bowen Li; Fangru Lin; Siyu Lin; Tong Liu; Yunpu Ma; HAO SHEN; Hao Sun; Beibei Wang; Fangyijie Wang; Hao Wang; Haoran Wang; Yang Wang; Yifeng Wang; Zhaowei Wang; Ziyang Wang; Yifan Wu; Zikai Xiao; Chengxing Xie; Fan Yang; Junxiao Yang; Qianshuo Ye; Ziyu Ye; Guangtao Zeng; Yuwen Zhang; Zeyu Zhang; Zihao Zhu; Bernard Ghanem; Philip Torr; Guohao Li,,,law2025.txt
+1,2025,paper,Causal Masking on Spatial Data: An Information-Theoretic Case for Learning Spatial Datasets with Unimodal Language Models,Jared Junkin; Samuel Nathanson,,,law2025.txt
+1,2025,paper,EconWebArena: Benchmarking Autonomous Agents on Economic Tasks in Realistic Web Environments,Zefang Liu; Yinzhu Quan,,,law2025.txt
+1,2025,paper,AI Agents for Web Testing: A Case Study in the Wild,Naimeng Ye; Xiao Yu; Ruize Xu; Tianyi Peng; Zhou Yu,,,law2025.txt
+1,2025,paper,GAZE: Governance-Aware pre-annotation for Zero-shot World Model Environments,Leela Krishna; Mengyang Zhao; Sai Charith Pasula; Harshit Rajgarhia; Abhishek Mukherji; Vasudevan Sundarababu,,,law2025.txt
+1,2025,paper,GenPlanX. Integrating LLMs and Classical AI for Generation of Plans and Execution,Daniel Borrajo; Giuseppe Canonaco; Tomás Rosa; Alfredo Garrachon Ruiz; Sriram Gopalakrishnan; Simerjot Kaur; Marianela Morales; Sunandita Patra; Alberto Pozanco; Keshav Ramani; Charese Smiley; Pietro Totis; Manuela Veloso,,,law2025.txt
+1,2025,paper,Law in Silico: Simulating Legal Society with LLM-Based Agents,Yiding Wang; Yuxuan Chen; Fanxu Meng; Xifan Chen; Xiaolei Yang; Muhan Zhang,,,law2025.txt
+1,2025,paper,Position: Human-Robot Interaction Demands a Shift From Static Privacy Controls to Dynamic Learning,Shuning Zhang; Hong Jia; Simin Li; Ting Dang; Yongquan Hu; Xin Yi; Hewu Li,,,law2025.txt
+1,2025,paper,"Grounded-Retrieval Adversarial Imitation Loop: Integrating Language, Agent, and World Models",Liv d'Aliberti; Manoel Ribeiro,,,law2025.txt
+1,2025,paper,"Blocks, Bots, and Bottlenecks: Studying Real-time and Adaptive Multi-Agent LLM Collaboration",Isadora White; Kolby Nottingham; Max Robinson; Ayush Maniar; Mehul Maheshwari; Hansen Lillemark; Lianhui Qin; Prithviraj Ammanabrolu,,,law2025.txt
+1,2025,paper,Reasoning Under Pressure: LLMs in Competitive Pokémon Battles,Tadisetty Yashwanth; Dhatri C,,,law2025.txt
+1,2025,paper,A Framework for Studying AI Agent Behavior: Evidence from Consumer Choice Experiments,Manuel Cherep; Chengtian Ma; Abigail Xu; Maya Shaked; Patricia Maes; Nikhil Singh,,,law2025.txt
+1,2025,paper,"Similar: A Step-Wise, Multi-Dimensional Reward Model for Virtual Agent Learning and Reasoning",Bingchen Miao; Yang Wu; Minghe Gao; Qifan Yu; Wendong Bu; Wenqiao Zhang; Yunfei Li; Siliang Tang; Tat-Seng Chua; Juncheng Li,,,law2025.txt
+1,2025,paper,Credit-Budgeted ICPC-Style Coding: When LLM Agents Must Pay for Every Decision,Lingfeng Zhou; Junhao Shi; Jin Gao; Dequan Wang,,,law2025.txt
+1,2025,paper,Thinking vs. Doing: Agents that Reason by Scaling Test-Time Interaction,Junhong Shen; Hao Bai; Lunjun Zhang; Yifei Zhou; Amrith Setlur; Peter Tong; Diego Caples; Nan Jiang; Tong Zhang; Ameet Talwalkar; Aviral Kumar,,,law2025.txt
+1,2025,paper,Measuring Physical-World Privacy Awareness of Large Language Models: An Evaluation Benchmark,Xinjie Shen; Mufei Li; Pan Li,,,law2025.txt
+1,2025,paper,Sample-Efficient Online Learning in LM Agents via Hindsight Trajectory Rewriting,Michael Hu; Ben Van Durme; Jacob Andreas; Harsh Jhamtani,,,law2025.txt
+1,2025,paper,BioVerge: A Comprehensive Benchmark and Study of Self-Evaluating Agents for Biomedical Hypothesis Generation,Fuyi Yang; Chenchen Ye; Mingyu Derek Ma; Yijia Xiao; Matthew Yang; Wei Wang,,,law2025.txt
+1,2025,paper,Do Cognitively Interpretable Reasoning Traces Improve LLM Performance?,Siddhant Bhambri; Upasana Biswas; Subbarao Kambhampati,,,law2025.txt
+1,2025,paper,Every Answer Counts: Efficient Entity-Centric QA by Bayesian-Guided Subquery Sampling,Binyamin Perets; Zohar Shnaider; Dvir Aran; Shie Mannor,,,law2025.txt
+1,2025,paper,NiceWebRL: a Python library for human subject experiments with reinforcement learning environments,Wilka Carvalho; Vikram Goddla; Ishaan Sinha; Hoon Shin; Kunal Jha,,,law2025.txt
+1,2025,paper,Acting Less is Reasoning More! Teaching Language Model to Act Efficiently,Hongru WANG; Cheng Qian; Wanjun Zhong; Xiusi Chen; Jiahao Qiu; Shijue Huang; Bowen Jin; Mengdi Wang; Kam-Fai Wong; Heng Ji,,,law2025.txt
+1,2025,paper,VideoMind: A Chain-of-LoRA Agent for Temporal-Grounded Video Reasoning,Ye Liu; Kevin Qinghong Lin; Chang Chen; Mike Zheng Shou,,,law2025.txt
+1,2025,paper,Knot So Simple: A Minimalistic Environment for Spatial Reasoning,Zizhao Chen; Yoav Artzi,,,law2025.txt
+1,2025,paper,QueryBandits for Hallucination Mitigation: Exploiting Semantic Features for No-Regret Rewriting,Nicole Cho; Bill Watson; Alec Koppel; Sumitra Ganesh; Manuela Veloso,,,law2025.txt
+1,2025,paper,Who Gets the Reward & Who Gets the Blame? Evaluation-Aligned Post-Training for Multi-LLM Agents,Chih-Hsuan Yang; Tanwi Mallick; Ian Foster; Amal Gueroudji; Rajeev Thakur,,,law2025.txt
+1,2025,paper,ABBEL: LLM Agents Acting through Belief Bottlenecks Expressed in Language,Alyssa L Dayan; Jakob Bjorner; Satvik Golechha; Alane Suhr,,,law2025.txt
+1,2025,paper,RL in Name Only? Analyzing the Structural Assumptions in RL post-training for LLMs,Soumya Rani Samineni; Durgesh Kalwar; Karthik Valmeekam; Kaya Stechly; Subbarao Kambhampati,,,law2025.txt
+1,2025,paper,Bootstrapping World Models from Dynamics Models in Multimodal Foundation Models,Yifu QIU; Yftah Ziser; Anna Korhonen; Shay Cohen; Edoardo Maria Ponti,,,law2025.txt
+1,2025,paper,Language-conditioned world model improves policy generalization by reading environmental descriptions,Joe Nguyen; Stefan Lee,,,law2025.txt
+1,2025,paper,Can LLMs Reliably Evaluate Themselves? A Probabilistic VC Framework,Jae Oh Woo; Mengdie (Flora) Wang; Rahul Ghosh; Baishali Chaudhury; Mun Kim,,,law2025.txt
+1,2025,paper,Democratizing Agentic RAG: Distillation-Guided Policy Optimization for Compact Language Models,Rikuto Kotoge; Mai Nishimura; JIAXIN MA,,,law2025.txt
+1,2025,paper,Benchmarking Large Language Models for Zero-shot and Few-shot Phishing URL Detection,Najmul Hasan; Prashanth BusiReddyGari,,,law2025.txt
+1,2025,paper,"Observer, Not Player: Simulating Theory of Mind in Large Language Models through Game Observation",Jerry Wang; Ting Yu Liu,,,law2025.txt
+1,2025,paper,AgentChangeBench: A Multi-Dimensional Evaluation Framework for Goal-Shift Robustness in Conversational AI,Manik Rana; Calissa Man; Jeffrey Paine; Anotida Expected Msiiwa; Ahan M R; Kevin Zhu; Vasu Sharma; Sunishchal Dev,,,law2025.txt
+1,2025,paper,ATLAS: Actor-Critic Task-completion with Look-ahead Action Simulation,Jiali Cheng; Anjishnu Kumar; Rishi Rajasekaran; Roshan Lal; Hani Ramezani; Oleg Rokhlenko; Omar Khan; Sunny Chiu-Webster; Gang Hua; Hadi Amiri,,,law2025.txt
+1,2025,paper,Agentic Design Patterns: A System-Theoretic Framework,Dung Dao; Quy Le; Thanh Lam Hoang; Duc-Trong Le; Quoc-Viet Pham; Barry O'Sullivan; Harry Nguyen,,,law2025.txt
+1,2025,paper,RECOLLAB: Retrieval-Augmented LLMs for Cooperative Ad-hoc Teammate Modeling,Conor Wallace; Umer Siddique; Yongcan Cao,,,law2025.txt
+1,2025,paper,Demystify the Potential of Large Language Models as World Models of Code,Bohan Lyu; Siqiao Huang; Zichen Liang; Wenjia Yang; Qian Sun; Jiaming Zhang,,,law2025.txt
+1,2025,paper,SAND: Boosting LLM Agents with Self-Taught Action Deliberation,Yu Xia; Yiran Shen; Junda Wu; Tong Yu; Sungchul Kim; Ryan Rossi; Lina Yao; Julian McAuley,,,law2025.txt
+1,2025,paper,Bridging Symbols from Language and Hierarchical Reinforcement Learning with Active Imitation,Ziqi Ma; Sao Mai Nguyen; Philippe Xu,,,law2025.txt
+1,2025,paper,CORE: Full-Path Evaluation of LLM Agents Beyond Final State,Panagiotis Michelakis; Yiannis Hadjiyianni; Dimitrios Stamoulis,,,law2025.txt
+1,2025,paper,ENACT: Evaluating Embodied Cognition with World Modeling of Egocentric Interaction,Qineng Wang; Wenlong Huang; Yu Zhou; Hang Yin; Tianwei Bao; Jianwen Lyu; Weiyu Liu; Ruohan Zhang; Jiajun Wu; Fei-Fei Li; Manling Li,,,law2025.txt
+1,2025,paper,Physics Supernova: AI Agent Matches Elite Gold Medalists at IPhO 2025,Jiahao Qiu; Jingzhe Shi; Xinzhe Juan; Zelin Zhao; Jiayi Geng; Shilong Liu; Hongru WANG; Sanfeng Wu; Mengdi Wang,,,law2025.txt
+1,2025,paper,Modeling Open World Cognition as On-Demand Synthesis of Probabilistic Models,Catherine Wong; Katie Collins; Lance Ying; Cedegao (Ced) Zhang; Adrian Weller; Tobias Gerstenberg; Timothy O'Donnell; Alexander Lew; Jacob Andreas; Josh Tenenbaum; Tyler Brooke-Wilson,,,law2025.txt
+1,2025,paper,Are LLMs Generalist Hanabi Agents?,Mahesh Ramesh; Aswinkumar Ramkumar; Pavan Thodima; Kaousheik Jayakumar; Aniket Rege,,,law2025.txt
+1,2025,paper,Democratizing Microgrid Optimization: An LLM Agent for Dispatching Mobile Chargers to Construction Electric Vehicles,Daniela Rojas Lozano; Yuanyuan Shi,,,law2025.txt
+1,2025,paper,CaughtCheating: Is Your MLLM a Good Cheating Detective? Exploring the Boundary of Visual Perception and Reasoning,Ming Li; Chenguang Wang; Tianyi Zhou,,,law2025.txt
+1,2025,paper,SAPO: Safety-Aware Embodied Task Planning with fully Partially-Observable environment and physical constraints,Hyungmin Kim; HOBEOM JEON; DohyungKim; Minsu Jang; Jaehong Kim,,,law2025.txt
+1,2025,paper,"LLMs as Scalable, General-Purpose Simulators For Evolving Digital Agent Training",Yiming Wang; Da Yin; Yuedong Cui; Zhiqian Li; Ruichen Zheng; Johnson Lin; Di Wu; Xueqing Wu; Chenchen Ye; Yu Zhou; Kai-Wei Chang,,,law2025.txt
+1,2025,paper,GroundedPRM: Tree-Guided and Fidelity-Aware Process Reward Modeling for Step-Level Reasoning,Yao Zhang; Yu Wu; Haowei Zhang; Weiguo Li; Haokun Chen; Guohao Li; Zhen Han; Volker Tresp,,,law2025.txt
+1,2025,paper,Let’s Try Again: Eliciting Multi-Turn Reasoning in Language Models via Simplistic Feedback,Licheng Liu; Zihan Wang; Linjie Li; Chenwei Xu; Yiping Lu; Han Liu; Avirup Sil; Manling Li,,,law2025.txt
+1,2025,session,Talks and panels,,,,law2025.txt
+1,2025,talk,Scaling LLM Planning: NL2FLow for Parametric Workflow Problem Generation and Rigorous Evaluation,Jungkoo Kang,Talks and panels,,law2025.txt
+1,2025,session,Organizers,,,,law2025.txt
+1,2025,talk,Organizing committee,Zhen Wang (organizer); Ziqiao Ma (organizer); Jessy Lin (organizer); Melanie Sclar (organizer); Jianwen Xie (organizer); Kelsey Allen (organizer); Alane Suhr (organizer); Jacob Andreas (organizer); Tianmin Shu (organizer); Zhiting Hu (organizer),Organizers,,law2025.txt

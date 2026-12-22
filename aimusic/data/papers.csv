@@ -1,0 +1,77 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,The Name-Free Gap: Policy-Aware Stylistic Control in Music Generation,Ashwin Nagarajan; Hao-Wen Dong,,,aimusic2025.txt
+1,2025,paper,The Ghost in the Keys: A Disklavier Demo for Human-AI Musical Co-Creativity,Louis Bradshaw; Alexander Spangher; Stella Biderman; Simon Colton,,,aimusic2025.txt
+1,2025,paper,Robust Personalized Human-AI Collaboration with SmartLooper,Sageev Oore; Finlay Miller; Chandramouli Shama Sastry; Sri Harsha Dumpala; Marvin da Silva; Daniel Oore; Scott C. Lowe,,,aimusic2025.txt
+1,2025,paper,Soundtrack Retrieval for Film Production,Bill Wang; Haven Kim; Leduo Chen; Minje Kim; Julian McAuley,,,aimusic2025.txt
+1,2025,paper,Generative Multi-modal Feedback for Singing Voice Synthesis Evaluation,Xueyan Li; Yuxin Wang; Mengjie Jiang; Qingzi Zhu; Jing Zhang; Zoey Kim; Yazhe Niu,,,aimusic2025.txt
+1,2025,paper,Zero-shot Geometry-Aware Diffusion Guidance for Music Restoration,Jia-Wei Liao; Pin-Chi Pan; Li-Xuan Peng; Sheng-Ping Yang; Yen-Tung Yeh; Cheng-Fu Chou; Yi-Hsuan Yang,,,aimusic2025.txt
+1,2025,paper,Hierarchical Tokenization of Multimodal Music Data for LLM-Compatible Semantic Representations,Wo Jae Lee; Emanuele Coviello; Rifat Joyee; Sudev Mukherjee,,,aimusic2025.txt
+1,2025,paper,A Loopy Framework and Tool for Real-time Human-AI Music Collaboration,Sageev Oore; Finlay Miller; Chandramouli Shama Sastry; Sri Harsha Dumpala; Marvin da Silva; Daniel Oore; Scott C. Lowe,,,aimusic2025.txt
+1,2025,paper,PANDORA: Diffusion Policy Learning for Dexterous Robotics Piano Playing with a Train-only LLM Expressiveness Reward,Yanjia Huang; Renjie Li; Zhengzhong Tu,,,aimusic2025.txt
+1,2025,paper,Slimmable NAM: Neural Amp Models with adjustable runtime computational cost,Steven Atkinson,,,aimusic2025.txt
+1,2025,paper,FlashFoley: Fast Interactive Sketch2Audio Generation,Zachary Novack; Koichi Saito; Zhi Zhong; Takashi Shibuya; Shuyang Cui; Julian McAuley; Taylor Berg-Kirkpatrick; christian simon; Shusuke Takahashi; Yuki Mitsufuji,,,aimusic2025.txt
+1,2025,paper,When Creative Machines Learn from Each Other,Haven Kim; Yusong Wu; Taylor Berg-Kirkpatrick; Julian McAuley,,,aimusic2025.txt
+1,2025,paper,Enhancing Text-to-Music Generation through Retrieval-Augmented Prompt Rewrite Demo,Meiying Ding; Brian McFee; Sunny Yang; Chenkai Hu; Juhua Huang,,,aimusic2025.txt
+1,2025,paper,ENHANCING TEXT-TO-MUSIC GENERATION THROUGH RETRIEVAL-AUGMENTED PROMPT REWRITE,Meiying Ding; Brian McFee; Chenkai Hu; Sunny Yang; Juhua Huang,,,aimusic2025.txt
+1,2025,paper,LyricLens: An Interactive System for Multi-Label Music Content Rating,Kai-Yu Lu; Malhar Ghogare; Zihan Su; Shanu Sushmita,,,aimusic2025.txt
+1,2025,paper,MGE-LDM: Joint Latent Diffusion for Simultaneous Music Generation and Source Extraction,Yunkee Chae; Kyogu Lee,,,aimusic2025.txt
+1,2025,paper,Segment-Factorized Full-Song Generation on Symbolic Piano Music,Ping-Yi Chen; Chih-Pin Tan; Yi-Hsuan Yang,,,aimusic2025.txt
+1,2025,paper,My Music My Choice: Adversarial Protection Against Vocal Cloning in Songs,Ilke Demir; Gerald Vargas; Alicia Unterreiner; David Ponce; Umur Ciftci,,,aimusic2025.txt
+1,2025,paper,Advancing Multi-Instrument Music Transcription: Results from the 2025 AMT Challenge,Ojas Chaturvedi; Kayshav Bhardwaj; Tanay Gondil; Benjamin Chou; Yujia Yan; Kristen Yeon-Ji Yun; Yung-Hsiang Lu,,,aimusic2025.txt
+1,2025,paper,Bias beyond Borders: Global Inequalities in AI-Generated Music,Ahmet Solak; Florian Grötschla; Luca Lanzendörfer; Roger Wattenhofer,,,aimusic2025.txt
+1,2025,paper,Audio-to-Audio Schrodinger Bridges,Kevin Shih; Zhifeng Kong; Weili Nie; Arash Vahdat; Sang-gil Lee; Joao Felipe Santos; Ante Jukić; Rafael Valle; Bryan Catanzaro,,,aimusic2025.txt
+1,2025,paper,Midi-LLM: Adapting Large Language Models for Text-to-MIDI Music Generation,Shih-Lun Wu; Yoon Kim; Anna Huang,,,aimusic2025.txt
+1,2025,paper,AIBA: Attention-based Instrument Band Alignment for Text-to-Audio Diffusion,Junyoung Koh; Soo Kim; GYU CHOI; Yongwon choi,,,aimusic2025.txt
+1,2025,paper,"StylePitcher: Generating Style-Following, Expressive Pitch Curves for Versatile Singing Tasks",Jingyue Huang; Qihui Yang; Fei-Yueh Chen; Randal Leistikow; Yongyi Zang,,,aimusic2025.txt
+1,2025,paper,E-Motion Baton: Human-in-the-Loop Music Generation via Expression and Gesture,Mingchen Ma; Stephen Ni-Hahn; Simon Mak; Yue Jiang; Cynthia Rudin,,,aimusic2025.txt
+1,2025,paper,Chord-conditioned Melody and Bass Generation,Alexandra Salem; Mohammad Shokri; Johanna Devaney,,,aimusic2025.txt
+1,2025,paper,Composer Vector: Style-steering Symbolic Music Generation in a Latent Space,Xunyi Jiang; Xin Xu,,,aimusic2025.txt
+1,2025,paper,AMBISONIC-DML: Higher-Order Ambisonic Music Dataset for Spatial AI Generation,Seungryeol Paik; Kyogu Lee,,,aimusic2025.txt
+1,2025,paper,Perceptually Aligning Representations of Music via Noise-Augmented Autoencoders,Mathias Rose Bjare; Giorgia Cantisani; Marco Pasini; Stefan Lattner; Gerhard Widmer,,,aimusic2025.txt
+1,2025,paper,SepACap: Source Separation for A Cappella Music,Luca Lanzendörfer; Constantin Pinkl; Florian Grötschla; Roger Wattenhofer,,,aimusic2025.txt
+1,2025,paper,Ethics Statements in AI Music Papers: The Effective and the Ineffective,Julia Barnett; Patrick O'Reilly; Jason Smith; Annie Chu; Bryan Pardo,,,aimusic2025.txt
+1,2025,paper,Do Joint Language-Audio Embeddings Encode Perceptual Timbre Semantics?,Qixin Deng; Bryan Pardo; Thrasyvoulos Pappas,,,aimusic2025.txt
+1,2025,paper,Discovering Interpretable Concepts in Large Generative Music Models,Nikhil Singh; Manuel Cherep; Patricia Maes,,,aimusic2025.txt
+1,2025,paper,MusicSem: A Semantically Rich Language-Audio Dataset of Organic Musical Discourse,Rebecca Salganik; Teng Tu; Fei-Yueh Chen; Xiaohao Liu; Kaifeng Lu; Ethan Luvisia; Zhiyao Duan; Guillaume SALHA; Anson Kahng; Yunshan Ma; Jian Kang,,,aimusic2025.txt
+1,2025,paper,CLAM: Safeguarding Authenticity and Addressing Implications for the Music Industry,Arnesh Batra; Krish Thukral; Naman Batra; Dev Sharma; Ruhani Bhatia; Aditya Gautam,,,aimusic2025.txt
+1,2025,paper,Multi-bit Audio Watermarking for Music,Luca Lanzendörfer; Kyle Fearne; Florian Grötschla; Roger Wattenhofer,,,aimusic2025.txt
+1,2025,paper,to-Music Generation for Film Production: A Dataset and Framework,Haven Kim; Leduo Chen; Bill Wang; Hao-Wen Dong; Julian McAuley,,,aimusic2025.txt
+1,2025,paper,HARP 3.0: Generalizing I/O and API Support for Machine Learning in Digital Audio Workstations,Frank Cwitkowitz; Christodoulos Benetatos; Qixin Deng; Huiran Yu; Nathan Pruyne; Patrick O'Reilly; Hugo Flores; Zhiyao Duan; Bryan Pardo,,,aimusic2025.txt
+1,2025,paper,Linear RNNs for autoregressive generation of long music samples,Konrad Szewczyk; Daniel Gallo Fernández; James Townsend,,,aimusic2025.txt
+1,2025,paper,MuCPT: Music-related Natural Language Model Continued Pretraining,Kai Tian; Yirong Mao; Wendong Bi; Hanjie Wang; Que Wenhui,,,aimusic2025.txt
+1,2025,paper,LEGATO: Large-scale End-to-end Generalizable Approach to Typeset OMR,Guang Yang; Victoria Ebert; Nazif Tamer; Luiza A Pozzobon; Noah Smith,,,aimusic2025.txt
+1,2025,paper,Towards AI Rapper: Creating an Interactive Rap Battle Experience with Generative AI,Nikita Kozodoi; Elizaveta Zinovyeva; Zainab Afolabi; Egor Krasheninnikov,,,aimusic2025.txt
+1,2025,paper,Beyond Collaborative Filtering: Using Decoders for Personalized Music Recommendation,Timothy Greer; Nicholas Capel; Emanuele Coviello; Amina Shabbeer,,,aimusic2025.txt
+1,2025,paper,Music to Video Matching Based on Beats and Tempo,Aleksandr Mikheev; Ilya Makarov,,,aimusic2025.txt
+1,2025,paper,Demonstrating Singing accompaniment capabilities for MuseControlLite,Fang-Duo Tsai; Yi-Hsuan Yang,,,aimusic2025.txt
+1,2025,paper,Embedding Alignment in Code Generation for Audio,Sam Kouteili; Hiren Madhu; George Typaldos; Mark Santolucito,,,aimusic2025.txt
+1,2025,paper,Conversational Music Recommendation with LLM Tool Calling,Seungheon Doh; Keunwoo Choi; Juhan Nam,,,aimusic2025.txt
+1,2025,paper,ACappellaSet: A Multilingual A Cappella Dataset for Source Separation and AI-assisted Rehearsal Tools,"TIng-Yu Pan; Kexin ""Phyllis"" Ju; Hao-Wen Dong",,,aimusic2025.txt
+1,2025,paper,Evaluating Multimodal Large Language Models on Core Music Perception Tasks,Brandon Carone; Iran Roman; Pablo Ripollés,,,aimusic2025.txt
+1,2025,paper,Robust Neural Audio Fingerprinting using Music Foundation Models,Shubhr Singh; Kiran Bhat; Benjamin Resnick; Xavier Riley; John Thickstun; Walter De Brouwer,,,aimusic2025.txt
+1,2025,paper,Using a Joint-Embedding Predictive Architecture for Symbolic Music Understanding,Rafik Hachana; Bader Rasheed,,,aimusic2025.txt
+1,2025,paper,"DAWZY: A New Addtion to AI powered ""Human in the Loop"" Music Co-creation",Aaron Elkins; Sanchit Singh; Adrian Kieback; Sawyer Blankenship; Uyiosa Amadasun; Aman Chadha,,,aimusic2025.txt
+1,2025,paper,"Generating Piano Music with Transformers: A Comparative Study of Scale, Data and Metrics",Jonathan Lehmkuhl; Ábel Ilyés-Kun; Nico Bremes; Cemhan Özaltan; Frederik Muthers; Jiayi Yuan,,,aimusic2025.txt
+1,2025,paper,Why Do Music Models Plagiarize? A Motif-Centric Perspective,Tatsuro Inaba; Kentaro Inui,,,aimusic2025.txt
+1,2025,paper,DAWZY: Human-in-the-Loop Natural-Language Control of REAPER,Aaron Elkins; Sanchit Singh; Sawyer Blankenship; Adrian Kieback; Uyiosa Amadasun; Aman Chadha,,,aimusic2025.txt
+1,2025,paper,From Generation to Attribution: Music AI Agent Architectures for the Post-Streaming Era,Wonil Kim; Hyeongseok Wi; Seungsoon Park; Taejun Kim; Sangeun Keum; Keunhyoung Kim; Taewan Kim; Jongmin Jung; Taehyoung Kim; Gaetan Guerrero; Maël Le Goff; Julie Po; Dongjoo Moon; Juhan Nam; Jongpil Lee,,,aimusic2025.txt
+1,2025,paper,No Encore: Unlearning as Opt-Out in Music Generation,Jinju Kim; Taehan Kim; ABDUL WAHEED; Jong Hwan Ko; Rita Singh,,,aimusic2025.txt
+1,2025,paper,Memership and Dataset Inference Attacks on Large Audio Generative Models,Jakub Proboszcz; Paweł Kochański; Karol Korszun; Katarzyna Stankiewicz; Donato Crisostomi; Giorgio Strano; Emanuele Rodolà; Kamil Deja; Jan Dubiński,,,aimusic2025.txt
+1,2025,paper,Mozart AI: Browser-Based AI Music Co-Production,Pascual Merita Torres; Petr Ivan; Immanuel Rajadurai; Sundar Arvind; Arjun Khanna,,,aimusic2025.txt
+1,2025,paper,MusPyExpress: Extending MusPy with Enhanced Expression Text Support,Phillip Long; Hao-Wen Dong; Julian McAuley; Zachary Novack,,,aimusic2025.txt
+1,2025,paper,Who Gets Heard? Rethinking Fairness in AI for Music Systems,Atharva Mehta; Shivam Chauhan; Megha Sharma; Gus Xia; Kaustuv Ganguli; Nishanth Chandran; Zeerak Talat; Monojit Choudhury,,,aimusic2025.txt
+1,2025,paper,Adapting Speech Language Model to Singing Voice Synthesis,Yiwen Zhao; Jiatong Shi; Jinchuan Tian; Yuxun Tang; Jiarui Hai; Jionghao Han; Shinji Watanabe,,,aimusic2025.txt
+1,2025,paper,Leveraging Diffusion Models For Predominant Instrument Recognition,Charis Cochran; Yeongheon Lee; Youngmoo E Kim,,,aimusic2025.txt
+1,2025,paper,Persian Musical Instruments Classification Using Polyphonic Data Augmentation,Diba Esfangereh; Mohammad Hossein Sameti; Sepehr Moridani; Leili Javidpour; Mahdieh Soleymani,,,aimusic2025.txt
+1,2025,paper,Learning Music Style Through Cross-Modal Bootstrapping,Jingwei Zhao; Ziyu Wang; Gus Xia; Ye Wang,,,aimusic2025.txt
+1,2025,paper,BNMusic: Blending Environmental Noises into Personalized Music,Chi Zuo; Martin Møller; Pablo Martínez-Nuevo; Huayang Huang; Yu Wu; Ye Zhu,,,aimusic2025.txt
+1,2025,paper,Rhythmic Stability and Synchronization in Multi-Track Music Generation,Hongrui Wang; Fan Zhang; Zhiyuan Yu; Ziya Zhou; Xi CHEN; Yang Wang; Can Yang,,,aimusic2025.txt
+1,2025,paper,Semitone-Aware Fourier Encoding: A Music-Structured Approach to Audio-Text Alignment,Chengze Du; JinYang Zhang; Wenxin Zhang,,,aimusic2025.txt
+1,2025,session,Talks and panels,,,,aimusic2025.txt
+1,2025,talk,Prompt-Based Music Discovery: A Prototype Using Source Separation And LLMs,Vansh Chugh,Talks and panels,,aimusic2025.txt
+1,2025,talk,Immersive AI-Assisted Music Composition and Performance in Virtual and Mixed Reality,Strong Bear,Talks and panels,,aimusic2025.txt
+1,2025,talk,AI Harmonica: A Smart Electronic Harmonica for Music Learning and Co-Creativity,Sherry Ruan,Talks and panels,,aimusic2025.txt
+1,2025,talk,Asura's Harp: Direct Latent Control of Neural Sound,Kaj Bostrom,Talks and panels,,aimusic2025.txt
+1,2025,talk,EVxRAVE: Incorporating Neural Synthesis in an Augmented String Instrument Platform,Brian Lindgren,Talks and panels,,aimusic2025.txt
+1,2025,session,Organizers,,,,aimusic2025.txt
+1,2025,talk,Organizing committee,Hao-Wen Dong (organizer); Zachary Novack (organizer); Yung-Hsiang Lu (organizer); Kristen Yeon-Ji Yun (organizer); Benjamin Chou (organizer),Organizers,,aimusic2025.txt

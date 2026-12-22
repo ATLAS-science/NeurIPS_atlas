@@ -1,0 +1,95 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,Mindstorms in Natural Language-Based Societies of Mind,Mingchen Zhuge; Haozhe Liu; Francesco Faccio; Dylan R. Ashley; Róbert Csordás; Anand Gopalakrishnan; Abdullah Hamdi; Hasan Hammoud; Vincent Herrmann; Kazuki Irie; Louis Kirsch; Bing Li; Guohao Li; Shuming Liu; Jinjie Mai; Piotr Piękos; Aditya Ramesh; Imanol Schlag; Weimin Shi; Aleksandar Stanić; Wenyi Wang; Yuhui Wang; Mengmeng Xu; Deng-Ping Fan; Bernard Ghanem; Jürgen Schmidhuber,,,r0fomo2023.txt
+1,2023,paper,"Foundation Models Can Robustify Themselves, For Free",Dyah Adila; Changho Shin; Linrong Cai; Frederic Sala,,,r0fomo2023.txt
+1,2023,paper,Teaching language models with canonical examples,John Hewitt; Sarah Chen; Percy Liang; Christopher D Manning,,,r0fomo2023.txt
+1,2023,paper,The Consensus Game: Language Model Generation via Equilibrium Search,Athul Jacob; Yikang Shen; Gabriele Farina; Jacob Andreas,,,r0fomo2023.txt
+1,2023,paper,Evoke: Evoking Critical Thinking Abilities in LLMs via Reviewer-Author Prompt Editing,Xinyu Hu; Pengfei Tang; Simiao Zuo; Zihan Wang; Bowen Song; Qiang Lou; Jian Jiao; Denis Charles,,,r0fomo2023.txt
+1,2023,paper,Dissecting In-Context Learning of Translations,Vikas Raunak; Arul Menezes; Hany Awadalla,,,r0fomo2023.txt
+1,2023,paper,FedJETs: Efficient Just-In-Time Personalization with Federated Mixture of Experts,Chen Dun; Mirian Hipolito Garcia; Guoqing Zheng; Ahmed Awadallah; Robert Sim; Anastasios Kyrillidis; Dimitrios Dimitriadis,,,r0fomo2023.txt
+1,2023,paper,Your CLIP Model Might Be Undertrained,Alaa Khaddaj; Hadi Salman; Andrew Ilyas; Guillaume Leclerc; Aleksander Madry,,,r0fomo2023.txt
+1,2023,paper,Tensor Trust: Interpretable Prompt Injection Attacks from an Online Game,Sam Toyer; Olivia Watkins; Ethan Mendes; Justin Svegliato; Luke Bailey; Tiffany Wang; Isaac Ong; Karim Elmaaroufi; Pieter Abbeel; Trevor Darrell; Alan Ritter; Stuart J Russell,,,r0fomo2023.txt
+1,2023,paper,Provable Robust Watermarking for AI-Generated Text,Xuandong Zhao; Prabhanjan Ananth; Lei Li; Yu-Xiang Wang,,,r0fomo2023.txt
+1,2023,paper,Neural Sandbox Framework for Classification: A Concept Based Method of Leveraging LLMs for Text Classification,Mostafa Mushsharat; Nabeel Mohammed; Mohammad Ruhul Amin,,,r0fomo2023.txt
+1,2023,paper,Understanding In-Context Learning in Transformers and LLMs by Learning to Learn Discrete Functions,Satwik Bhattamishra; Arkil Patel; Phil Blunsom; Varun Kanade,,,r0fomo2023.txt
+1,2023,paper,Can LLM-Generated Misinformation Be Detected?,Canyu Chen; Kai Shu,,,r0fomo2023.txt
+1,2023,paper,Jailbreaking Black Box Large Language Models in Twenty Queries,Patrick Chao; Alexander Robey; Edgar Dobriban; Hamed Hassani; George J. Pappas; Eric Wong,,,r0fomo2023.txt
+1,2023,paper,Learning Through Consistency for Prompt Tuning,Shuvendu Roy; Ali Etemad,,,r0fomo2023.txt
+1,2023,paper,How does fine-tuning affect your model? Mechanistic analysis on procedural tasks,Samyak Jain; Robert Kirk; Ekdeep S Lubana; Robert Dick; Hidenori Tanaka; Tim Rocktäschel; Edward Grefenstette; David Krueger,,,r0fomo2023.txt
+1,2023,paper,How Robust is Google's Bard to Adversarial Image Attacks?,Yinpeng Dong; Huanran Chen; Jiawei Chen; Zhengwei Fang; Xiao Yang; Yichi Zhang; Yu Tian; Hang Su; Jun Zhu,,,r0fomo2023.txt
+1,2023,paper,Effective Data Augmentation With Diffusion Models,Brandon Trabucco; Kyle Doherty; Max Gurinas; Russ Salakhutdinov,,,r0fomo2023.txt
+1,2023,paper,Leveraging Cross-Modal Neighbor Representation for Improved CLIP Classification,Chao Yi; Lu Ren; De-Chuan Zhan; Han-Jia Ye,,,r0fomo2023.txt
+1,2023,paper,Group Preference Optimization: Few-Shot Alignment of Large Language Models,Siyan Zhao; John Dang; Aditya Grover,,,r0fomo2023.txt
+1,2023,paper,HART: Efficient Adaptation via Regularized Autoregressive Parameter Generation,Chen Liang; Nikos Karampatziakis; Tuo Zhao; Weizhu Chen,,,r0fomo2023.txt
+1,2023,paper,SELF-EXPLAIN: Teaching Large Language Models to Reason Complex Questions by Themselves,Jiachen Zhao; Zonghai Yao; Zhichao Yang; Hong Yu,,,r0fomo2023.txt
+1,2023,paper,SmoothLLM: Defending Large Language Models Against Jailbreaking Attacks,Alexander Robey; Eric Wong; Hamed Hassani; George J. Pappas,,,r0fomo2023.txt
+1,2023,paper,Evaluating Adversarial Defense in the Era of Large Language Models,Joachim Studnia; Simiao Zuo; Xiaodong Liu; Qiang Lou; Jian Jiao; Denis Charles,,,r0fomo2023.txt
+1,2023,paper,LoraHub: Efficient Cross-Task Generalization via Dynamic LoRA Composition,Chengsong Huang; Qian Liu; Bill Yuchen Lin; Chao Du; Tianyu Pang; Min Lin,,,r0fomo2023.txt
+1,2023,paper,ICL-Markup: Structuring In-Context Learning using Soft-Token Tags,Marc-Etienne Brunet; Ashton Anderson; Richard Zemel,,,r0fomo2023.txt
+1,2023,paper,Lag-Llama: Towards Time-Series Foundation Models,Kashif Rasul; Arjun Ashok; Marin Biloš; Andrew Williams; Arian Khorasani; George Adamopoulos; Rishika Bhagwatkar; Hena Ghonia; Nadhir Hassen; Anderson Schneider; Sahil Garg; Alexandre Drouin; Nicolas Chapados; Yuriy Nevmyvaka; Irina Rish,,,r0fomo2023.txt
+1,2023,paper,Analyzing Zero-Shot Abilities of Vision-Language Models on Video Understanding Tasks,Avinash Madasu; Anahita Bhiwandiwalla; VASUDEV LAL,,,r0fomo2023.txt
+1,2023,paper,TART: A plug-and-play Transformer module for task-agnostic reasoning,Kush Bhatia; Avanika Narayan; Christopher De Sa; Christopher Ré,,,r0fomo2023.txt
+1,2023,paper,READ: Recurrent Adaptation of Large Transformers,Sid Wang; John Nguyen; Ke Li; Carole-Jean Wu,,,r0fomo2023.txt
+1,2023,paper,Hierarchical Network Fusion for Multi-Modal Electron Micrograph Representation Learning with Foundational Large Language Models,Sagar Srinivas Sakhinana; Sannidhi G N K Geethan; Venkataramana Runkana,,,r0fomo2023.txt
+1,2023,paper,SAD: Segment Any RGBD,Jun CEN; Yizheng Wu; Kewei Wang; Xingyi Li; Jingkang Yang; Yixuan Pei; Lingdong Kong; Ziwei Liu; Qifeng Chen,,,r0fomo2023.txt
+1,2023,paper,Estimating Uncertainty in Multimodal Foundation Models using Public Internet Data,Shiladitya Dutta; Hongbo Wei; Lars van der Laan; Ahmed Alaa,,,r0fomo2023.txt
+1,2023,paper,Crossing New Frontiers: Knowledge-Augmented Large Language Model Prompting for Zero-Shot Text-Based De Novo Molecule Design,Sagar Srinivas Sakhinana; Venkataramana Runkana,,,r0fomo2023.txt
+1,2023,paper,Investigating Hiring Bias in Large Language Models,Akshaj Kumar Veldanda; Fabian Grob; Shailja Thakur; Hammond Pearce; Benjamin Tan; Ramesh Karri; Siddharth Garg,,,r0fomo2023.txt
+1,2023,paper,LOWA: Localize Objects in the Wild with Attributes,Xiaoyuan Guo; Kezhen Chen; Jinmeng Rao; Yawen Zhang; Baochen Sun; Jie Yang,,,r0fomo2023.txt
+1,2023,paper,Understanding the Vulnerability of CLIP to Image Compression,Cangxiong Chen; Vinay Namboodiri; Julian Padget,,,r0fomo2023.txt
+1,2023,paper,Towards General-Purpose In-Context Learning Agents,Louis Kirsch; James Harrison; Daniel Freeman; Jascha Sohl-Dickstein; Jürgen Schmidhuber,,,r0fomo2023.txt
+1,2023,paper,HePCo: Data-Free Heterogeneous Prompt Consolidation for Continual Federated Learning,Shaunak Halbe; James S Smith; Junjiao Tian; Zsolt Kira,,,r0fomo2023.txt
+1,2023,paper,Image Clustering Conditioned on Text Criteria,Sehyun Kwon; Jaeseung Park; Minkyu Kim; Jaewoong Cho; Ernest Ryu; Kangwook Lee,,,r0fomo2023.txt
+1,2023,paper,On the Relationship between Skill Neurons and Robustness in Prompt Tuning,Leon Ackermann; Xenia Ohmer,,,r0fomo2023.txt
+1,2023,paper,Latent Skill Discovery for Chain-of-Thought Reasoning,Zifan Xu; Haozhu Wang; Dmitriy Bespalov; Peter Stone; Yanjun Qi,,,r0fomo2023.txt
+1,2023,paper,Visual Cropping Improves Zero-Shot Question Answering of Multimodal Large Language Models,jiarui zhang; Mahyar Khayatkhoei; Prateek Chhikara; Filip Ilievski,,,r0fomo2023.txt
+1,2023,paper,Uncertainty In Natural Language Explanations Of Large Language Models,Sree Harsha Tanneru; Chirag Agarwal; Himabindu Lakkaraju,,,r0fomo2023.txt
+1,2023,paper,Benchmarking Robustness of Text-Image Composed Retrieval,Shitong Sun; Jindong Gu; Shaogang Gong,,,r0fomo2023.txt
+1,2023,paper,Improving Few-Shot Generalization by Exploring and Exploiting Auxiliary Data,Alon Albalak; Colin Raffel; William Yang Wang,,,r0fomo2023.txt
+1,2023,paper,Predicting the Performance of Foundation Models via Agreement-on-the-line,Rahul Saxena; Aman Mehra; Taeyoun Kim; Christina Baek; J. Zico Kolter; Aditi Raghunathan,,,r0fomo2023.txt
+1,2023,paper,Automatic Hallucination Assessment for Aligned Large Language Models via Transferable Adversarial Attacks,Xiaodong Yu; Hao Cheng; Xiaodong Liu; Dan Roth; Jianfeng Gao,,,r0fomo2023.txt
+1,2023,paper,Task Arithmetic with LoRA for Continual Learning,Rajas Chitale; Ankit Vaidya; Aditya Kane; Archana Ghotkar,,,r0fomo2023.txt
+1,2023,paper,Batch Calibration: Rethinking Calibration for In-Context Learning and Prompt Engineering,Han Zhou; Xingchen Wan; Lev Proleev; Diana Mincu; Jilin Chen; Katherine Heller; Subhrajit Roy,,,r0fomo2023.txt
+1,2023,paper,How Do Large Multimodal Models Really Fare in Classical Vision Few-Shot Challenges? A Deep Dive,Qing Guo; Prashan Wanigasekara; Jian Zheng; Jacob Fang; Xinwei Deng; Chenyang Tao,,,r0fomo2023.txt
+1,2023,paper,Think before you speak: Training Language Models With Pause Tokens,Sachin Goyal; Ziwei Ji; Ankit Rawat; Aditya Menon; Sanjiv Kumar; Vaishnavh Nagarajan,,,r0fomo2023.txt
+1,2023,paper,Stepwise Inference in Transformers: Exploring a Synthetic Graph Navigation Task,Mikail Khona; Maya Okawa; Rahul Ramesh; Kento Nishi; Robert Dick; Ekdeep S Lubana; Hidenori Tanaka,,,r0fomo2023.txt
+1,2023,paper,DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines,Omar Khattab; Arnav Singhvi; Paridhi Maheshwari; Zhiyuan Zhang; Keshav Santhanam; Sri Vardhamanan A; Saiful Haq; Ashutosh Sharma; Thomas Joshi; Hanna Moazam; Heather Miller; Matei A Zaharia; Christopher Potts,,,r0fomo2023.txt
+1,2023,paper,Fooling GPT with adversarial in-context examples for text classification,Sudhanshu Ranjan; Chung-En Sun; Linbo Liu; Lily Weng,,,r0fomo2023.txt
+1,2023,paper,Dr.ICL: Demonstration-Retrieved In-context Learning,Man Luo; Xin Xu; Zhuyun Dai; Panupong Pasupat; Mehran Kazemi; Chitta Baral; Vaiva Imbrasaite; Vincent Zhao,,,r0fomo2023.txt
+1,2023,paper,Trained Transformers Learn Linear Models In-Context,Ruiqi Zhang; Spencer Frei; Peter Bartlett,,,r0fomo2023.txt
+1,2023,paper,Zero-shot Conversational Summarization Evaluations with small Large Language Models,Ramesh Manuvinakurike; Saurav Sahay; Sangeeta Manepalli; Lama Nachman,,,r0fomo2023.txt
+1,2023,paper,In-Context Learning and Bayesian Inference,Madhur Panwar; Kabir Ahuja; Navin Goyal,,,r0fomo2023.txt
+1,2023,paper,AutoVP: An Automated Visual Prompting Framework and Benchmark,Hsi-Ai Tsao; Lei Hsiung; Pin-Yu Chen; Sijia Liu; Tsung-Yi Ho,,,r0fomo2023.txt
+1,2023,paper,"How Capable Can a Transformer Become? A Study on Synthetic, Interpretable Tasks",Rahul Ramesh; Mikail Khona; Robert Dick; Hidenori Tanaka; Ekdeep S Lubana,,,r0fomo2023.txt
+1,2023,paper,What’s important here?: Opportunities and Challenges of LLM in retrieving information from Web Interface,Faria Huq; Jeffrey Bigham; Nikolas Martelaro,,,r0fomo2023.txt
+1,2023,paper,One shot localization and segmentation of medical images with Foundation Models,Deepa Anand; Gurunath Reddy Madhumani; Vanika Singhal; Dattesh Shanbhag; Shriram KS; Uday Patil; Chitresh Bhushan; Kavitha Manickam; Dawei Gui; Rakesh Mullick; Avinash Gopal; Parminder Bhatia; Taha Kass-Hout,,,r0fomo2023.txt
+1,2023,paper,A Universal Prompt Generator for Large Language Models,Gurusha Juneja; Amit Sharma,,,r0fomo2023.txt
+1,2023,paper,AutoMix: Mixing Models with Few-shot Self and Meta Verification,Aman Madaan; Pranjal Aggarwal; Ankit Anand; Srividya Pranavi Potharaju; Swaroop Mishra; Pei Zhou; Aditya Gupta; Dheeraj Rajagopal; Yiming Yang; Shyam Upadhyay; - Mausam; Manaal Faruqui,,,r0fomo2023.txt
+1,2023,paper,Coded Prompts for Large Language Models,Ziqian Lin; Yicong Chen; Yuchen Zeng; Kangwook Lee,,,r0fomo2023.txt
+1,2023,paper,Deep Embedded Clustering in Few-shot Representations (DECiFR),Yasaman Esfandiari; Rodolfo Valiente Romero; Amir Rahimi,,,r0fomo2023.txt
+1,2023,paper,Divide and Conquer: Two-Level Problem Remodeling for Large-Scale Few-Shot Learning,Mohamadreza Fereydooni; Hosein Hasani; Ali Razghandi; Mahdieh Soleymani,,,r0fomo2023.txt
+1,2023,paper,JAB: Joint Adversarial Prompting and Belief Augmentation,Ninareh Mehrabi; Palash Goyal; Anil Ramakrishna; Jwala Dhamala; Shalini Ghosh; Richard Zemel; Kai-Wei Chang; Aram Galstyan; Rahul Gupta,,,r0fomo2023.txt
+1,2023,paper,Function Constrained Program Synthesis,Patrick A. Hajali; Ignas Budvytis,,,r0fomo2023.txt
+1,2023,paper,On the Out of Distribution Robustness of Foundation Models in Medical Image Segmentation,Duy M. H. Nguyen; Tan Ngoc Pham; Nghiem Diep; Nghi Phan; Quang Pham; Vinh Tong; Binh Nguyen; Ngan Le; Nhat Ho; Pengtao Xie; Daniel Sonntag; Mathias Niepert,,,r0fomo2023.txt
+1,2023,paper,Sweeping Heterogeneity with Smart MoPs: Mixture of Prompts for LLM Task Adaptation,Chen Dun; Mirian Hipolito Garcia; Guoqing Zheng; Ahmed Awadallah; Anastasios Kyrillidis; Robert Sim,,,r0fomo2023.txt
+1,2023,paper,Zero-shot Improvement of Object Counting with CLIP,Ruisu Zhang; Yicong Chen; Kangwook Lee,,,r0fomo2023.txt
+1,2023,paper,Efficient Online Data Mixing For Language Model Pre-Training,Alon Albalak; Liangming Pan; Colin Raffel; William Yang Wang,,,r0fomo2023.txt
+1,2023,paper,Cross-Modal Learning for Chemistry Property Prediction: Large Language Models Meet Graph Machine Learning,Sagar Srinivas Sakhinana; Venkataramana Runkana,,,r0fomo2023.txt
+1,2023,paper,Trainable Transformer in Transformer,Abhishek Panigrahi; Sadhika Malladi; Mengzhou Xia; Sanjeev Arora,,,r0fomo2023.txt
+1,2023,paper,OverPrompt: Enhancing ChatGPT through Efficient In-Context Learning,Jiazheng Li; Runcong Zhao; Yongxin Yang; Yulan He; Lin Gui,,,r0fomo2023.txt
+1,2023,paper,Fewshot learning on global multimodal embeddings for earth observation tasks,Matthew Allen; Francisco Dorr; Joseph Alejandro Gallego Mejia; Laura Martínez-Ferrer; Anna Jungbluth; Freddie Kalaitzis; Raul Ramos-Pollán,,,r0fomo2023.txt
+1,2023,paper,Selective Prediction For Open-Ended Question Answering in Black-Box Vision-Language Models,Zaid Khan; Yun Fu,,,r0fomo2023.txt
+1,2023,paper,LOVM: Language-Only Vision Model Selection,Orr Zohar; Shih-Cheng Huang; Kuan-Chieh Wang; Serena Yeung,,,r0fomo2023.txt
+1,2023,paper,Context is Environment,Sharut Gupta; David Lopez-Paz; Stefanie Jegelka; Kartik Ahuja,,,r0fomo2023.txt
+1,2023,paper,InstructEval: Systematic Evaluation of Instruction Selection Methods,Anirudh Ajith; Mengzhou Xia; Ameet Deshpande; Karthik Narasimhan,,,r0fomo2023.txt
+1,2023,paper,PATHFINDER: Guided Search over Multi-Step Reasoning Paths,Olga Golovneva; Sean O'Brien; Ramakanth Pasunuru; Tianlu Wang; Luke Zettlemoyer; Maryam Fazel-Zarandi; Asli Celikyilmaz,,,r0fomo2023.txt
+1,2023,paper,Enhancing Large Language Models with Ensemble of Critics for Mitigating Toxicity and Hallucination,Sajad Mousavi; Ricardo Luna Gutierrez; Desik Rengarajan; Vineet Gundecha; Ashwin Ramesh Babu; Avisek Naug; Antonio Guillen-Perez; Soumyendu Sarkar,,,r0fomo2023.txt
+1,2023,paper,Meta- (out-of-context) learning in neural networks,Dmitrii Krasheninnikov; Egor Krasheninnikov; Bruno Mlodozeniec; David Krueger,,,r0fomo2023.txt
+1,2023,paper,Zero-shot Clustering of Embeddings with Pretrained and Self-Supervised Learnt Encoders,Scott Lowe; Joakim Bruslund Haurum; Sageev Oore; Thomas Moeslund; Graham Taylor,,,r0fomo2023.txt
+1,2023,paper,Flexible visual prompts for in context learning in computer vision,Thomas Foster; Ioana Croitoru; Robert Dorfman; Christoffer Edlund; Thomas Varsavsky; Jon Almazan,,,r0fomo2023.txt
+1,2023,paper,Why Larger Language Models Do In-context Learning Differently?,Zhenmei Shi; Junyi Wei; Zhuoyan Xu; Yingyu Liang,,,r0fomo2023.txt
+1,2023,paper,Analyzing ChatGPT’s Behavior Shifts Over Time,Lingjiao Chen; Matei A Zaharia; James Zou,,,r0fomo2023.txt
+1,2023,paper,Are Large Language Models Post Hoc Explainers?,Nicholas Kroeger; Dan Ley; Satyapriya Krishna; Chirag Agarwal; Himabindu Lakkaraju,,,r0fomo2023.txt
+1,2023,paper,"CLIPA-v2: Scaling CLIP Training with 81.1% Zero-shot ImageNet Accuracy within a $10,000 Budget",Xianhang Li; Zeyu Wang; Cihang Xie,,,r0fomo2023.txt
+1,2023,paper,Inferring Latent Class Statistics from Text for Robust Visual Few-Shot Learning,Yassir BENDOU; Bastien Pasdeloup; Giulia Lioi; Vincent Gripon; Fabien Cardinaux; Ghouthi BOUKLI HACENE; Lukas Mauch,,,r0fomo2023.txt
+1,2023,session,Organizers,,,,r0fomo2023.txt
+1,2023,talk,Organizing committee,Ananth Balashankar (organizer); Saurabh Garg (organizer); Jindong Gu (organizer); Amrith Setlur (organizer); Yao Qin (organizer); Aditi Raghunathan (organizer); Ahmad Beirami (organizer),Organizers,,r0fomo2023.txt

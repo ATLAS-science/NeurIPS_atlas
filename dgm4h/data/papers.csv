@@ -1,0 +1,46 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,Best Paper Award: Protein Inpainting Co-Design with ProtFill,Elizaveta Kozlova; Arthur Valentin; Daniel Nakhaee-Zadeh Gutierrez,,,dgm4h2023.txt
+1,2023,paper,Hierarchical Protein Representation for Interface Co-design with HICON,Aous Khadhraoui; Daniel Nakhaee-Zadeh Gutierrez; Elizaveta Kozlova,,,dgm4h2023.txt
+1,2023,paper,Generative Time Series Models with Interpretable Latent Processes for Complex Disease Trajectories,Cécile Trottet; Manuel Schürch; Maolaaisha Aminanmu; Ahmed Allam; Michael Krauthammer,,,dgm4h2023.txt
+1,2023,paper,Synthetic Sleep EEG Signal Generation using Latent Diffusion Models,Bruno Aristimunha; Raphael Yokoingawa de Camargo; Sylvain Chevallier; Oeslle Lucena; Adam Thomas; M. Jorge Cardoso; Walter Lopez Pinaya; Jessica Dafflon,,,dgm4h2023.txt
+1,2023,paper,Counterfactual Generative Models for Time-Varying Treatments,Shenghao Wu; Wenbin Zhou; Minshuo Chen; Shixiang Zhu,,,dgm4h2023.txt
+1,2023,paper,Prot2Text: Multimodal Protein’s Function Generation with GNNs and Transformers,Hadi Abdine; Michail Chatzianastasis; Costas Bouyioukos; Michalis Vazirgiannis,,,dgm4h2023.txt
+1,2023,paper,Lesion in-and-out painting for medical image augmentation,Yisak Kim; Kyungmin Jeon; Soyeon Kim; Chang Min Park,,,dgm4h2023.txt
+1,2023,paper,Adversarial Fine-tuning using Generated Respiratory Sound to Address Class Imbalance,June-Woo Kim; Chihyeon Yoon; Miika Toikkanen; Sangmin Bae; Ho-Young Jung,,,dgm4h2023.txt
+1,2023,paper,Clinical Time Series Imputation using Conditional Information Bottleneck,MinGyu Choi; Changhee Lee,,,dgm4h2023.txt
+1,2023,paper,fcVI: Flow Cytometry Variational Inference,Kemal Inecik; Adil Meric; Fabian Theis,,,dgm4h2023.txt
+1,2023,paper,A GAN Model with Controllable Lesion Generation for Synthetic Capsule Endoscopy Datasets,Hyundong Choi; Heechul Jung,,,dgm4h2023.txt
+1,2023,paper,Semantic Map Guided Synthesis of Wireless Capsule Endoscopy Images using Diffusion Models,Haejin Lee; Jeongwoo Ju; Jonghyuck Lee; Yeoun Joo Lee; Heechul Jung,,,dgm4h2023.txt
+1,2023,paper,Federated learning for causal inference using deep generative disentangled models,Alejandro Almodóvar; Juan Parras; Santiago Zazo,,,dgm4h2023.txt
+1,2023,paper,CHIRon: A Generative Foundation Model for Structured Sequential Medical Data,Brian Hill; Melika Emami; Vijay Nori; Aldo Cordova-Palomera; Robert Tillman; Eran Halperin,,,dgm4h2023.txt
+1,2023,paper,Mapping and Diagnosing Augmented Whole Slide Image Datasets with Training Dynamics,Wenqi Shi; Benoit Marteau; May Dongmei Wang,,,dgm4h2023.txt
+1,2023,paper,Automated clinical coding using off-the-shelf large language models,Joseph Boyle; Antanas Kascenas; Pat Lok; Maria Liakata; Alison O'Neil,,,dgm4h2023.txt
+1,2023,paper,mmNormVAE: Normative Modeling on Multimodal Neuroimaging Data using Variational Autoencoders,Sayantan Kumar; Philip Payne; Aristeidis Sotiras,,,dgm4h2023.txt
+1,2023,paper,DySurv: Dynamic Deep Learning Model for Survival Prediction in the ICU,Munib Mesinovic; Peter Watkinson; Tingting Zhu,,,dgm4h2023.txt
+1,2023,paper,Semi-Supervised Diffusion Model for Brain Age Prediction,Ayodeji Ijishakin; Sophie Martin; Florence Townend; James Cole,,,dgm4h2023.txt
+1,2023,paper,Uncovering the latent dynamics of whole-brain fMRI tasks with a sequential variational autoencoder,Eloy Geenjaar; Donghyun Kim; Riyasat Ohib; Marlena Duda; Amrit Kashyap; Sergey Plis; Vince Calhoun,,,dgm4h2023.txt
+1,2023,paper,Generative Multimodal Decoding: Reconstructing Images and Text from Human fMRI,Matteo Ferrante; Tommaso Boccato; Furkan Ozcelik; Rufin VanRullen; Nicola Toschi,,,dgm4h2023.txt
+1,2023,paper,Texture synthesis for realistic-looking virtual colonoscopy using mask-aware transformer,Seunghyun Jang; Yisak Kim; Dongheon Lee; Chang Min Park,,,dgm4h2023.txt
+1,2023,paper,DDxT: Deep Generative Transformer Models for Differential Diagnosis,Mohammad Mahmudul Alam; Edward Raff; Tim Oates; Cynthia Matuszek,,,dgm4h2023.txt
+1,2023,paper,Large Language Models with Retrieval-Augmented Generation for Zero-Shot Disease Phenotyping,Will Thompson; David Vidmar; Jessica De Freitas; Gabriel Altay; Kabir Manghnani; Andrew Nelsen; Kellie Morland; John Pfeifer; Brandon Fornwalt; RuiJun Chen; Martin Stumpe; Riccardo Miotto,,,dgm4h2023.txt
+1,2023,paper,JoLT: Jointly Learned Representations of Language and Time-Series,Yifu Cai; Mononito Goswami; Arjun Choudhry; Arvind Srinivasan; Artur Dubrawski,,,dgm4h2023.txt
+1,2023,paper,A 3D Conditional Diffusion Model for Image Quality Transfer - An Application to Low-Field MRI,Seunghoi Kim; Daniel Alexander; Ahmed Karam Eldaly; Matteo Figini,,,dgm4h2023.txt
+1,2023,paper,The Negative Impact of Denoising on Automated Classification of Electrocardiograms,Federica Granese; Ahmad Fall; Alex Lence; Joe-Elie Salem; Jean-Daniel Zucker; Edi Prifti,,,dgm4h2023.txt
+1,2023,paper,Generating Personalized Insulin Treatments Strategies with Conditional Generative Time Series Models,Manuel Schürch; Xiang Li; Ahmed Allam; Giulia Hofer; Maolaaisha Aminanmu; Claudia Cavelti-Weder; Michael Krauthammer,,,dgm4h2023.txt
+1,2023,paper,LC-SD: Realistic Endoscopic Image Generation with Limited Training Data,Joanna Kaleta; Diego Dall'alba; Szymon Plotka; Przemyslaw Korzeniowski,,,dgm4h2023.txt
+1,2023,paper,DiffRNAFold: Generating RNA Tertiary Structures with Latent Space Diffusion,Mihir Bafna; Vikranth Keerthipati; Subhash Kanaparthi; Ruochi Zhang,,,dgm4h2023.txt
+1,2023,paper,Effectively Fine-tune to Improve Large Multimodal Models for Radiology Report Generation,Yuzhe Lu; Sungmin Hong; Yash Shah; Panpan Xu,,,dgm4h2023.txt
+1,2023,paper,Adversarial Denoising Diffusion Model for Unsupervised Anomaly Detection,Jongmin Yu; Hyeontaek Oh; Jinhong Yang,,,dgm4h2023.txt
+1,2023,paper,Robust semi-supervised segmentation with timestep ensembling diffusion models,Margherita Rosnati; Mélanie Roschewitz; Ben Glocker,,,dgm4h2023.txt
+1,2023,paper,ECG Inpainting with denoising diffusion prior,Lisa Bedin; Gabriel Cardoso; Remi Dubois; Eric Moulines,,,dgm4h2023.txt
+1,2023,paper,Investigating Causality Between Genotype And Clinical Phenotype In Neurological Disorders Using Structural Causal Model and Normalizing Flow,Fanyang Yu; Rongguang Wang; Pratik Chaudhari; Christos Davatzikos,,,dgm4h2023.txt
+1,2023,paper,Transferring Movement Understanding for Parkinson’s Therapy by Generative Pre-Training,Emily Napier; Gavia Gray; Sageev Oore,,,dgm4h2023.txt
+1,2023,paper,Language models are susceptible to incorrect patient self-diagnosis in medical applications,Rojin Ziaei; Samuel Schmidgall,,,dgm4h2023.txt
+1,2023,paper,JMedLoRA:Medical Domain Adaptation on Japanese Large Language Models using Instruction-tuning,Issey Sukeda; Masahiro Suzuki; Hiroki Sakaji; satoshi kodera,,,dgm4h2023.txt
+1,2023,paper,Generative models for wearables data,Arinbjörn Kolbeinsson; Luca Foschini,,,dgm4h2023.txt
+1,2023,paper,Synthetic Data: Can We Trust Statistical Estimators?,Alexander Decruyenaere; Paloma Rabaey; Christiaan Polet; Johan Decruyenaere; Stijn Vansteelandt; Thomas Demeester; Heidelinde Dehaene,,,dgm4h2023.txt
+1,2023,paper,BuDDI: Bulk Deconvolution with Domain Invariance to predict cell-type-specific perturbations from bulk,Natalie Davidson; Casey Greene,,,dgm4h2023.txt
+1,2023,paper,Multi-V-Stain: Multiplexed Virtual Staining of Histopathology Whole-Slide Images,Sonali Andani; Boqi Chen; Joanna Ficek-Pascual; Simon Heinke; Ruben Casanova; Bettina Sobottka; Bernd Bodenmiller; Viktor H Koelzer; Gunnar Rätsch,,,dgm4h2023.txt
+1,2023,paper,MEDiC: Mitigating EEG Data Scarcity Via Class-Conditioned Diffusion Model,Gulshan Sharma; Abhinav Dhall; Ramanathan Subramanian,,,dgm4h2023.txt
+1,2023,session,Organizers,,,,dgm4h2023.txt
+1,2023,talk,Organizing committee,Emanuele Palumbo (organizer); Laura Manduchi (organizer); Sonia Laguna (organizer); Melanie F. Pradier (organizer); Vincent Fortuin (organizer); Stephan Mandt (organizer); Julia Vogt (organizer),Organizers,,dgm4h2023.txt

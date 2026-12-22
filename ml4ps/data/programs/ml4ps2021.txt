@@ -1,0 +1,161 @@
+# ML4PS 2021, held with NeurIPS 2021
+# source: https://neurips.cc/virtual/2021/workshop/21862 (read 2026-12-22)
+Accelerating simulations of nature, both classical and quantum, with equivariant deep learning | Max Welling {Max Welling Dblpbgxccig}; Atilim Gunes Baydin {Atilim Gunes Baydin Dblpdhxdcfi}
+Predicting material properties with the help of machine learning | Bingqing Cheng {Bingqing Cheng Dblpcdexjgai}; Atilim Gunes Baydin {Atilim Gunes Baydin Dblpdhxdcfi}
+Crystal Diffusion Variational Autoencoder for Periodic Material Generation | Tian Xie {Tian Xie Dblpbixefieyc}; Xiang Fu {Xiang Fu Dblpjhxdheyf}; Octavian Ganea {Octavian Ganea Dblpbgixicec}; Regina Barzilay {Regina Barzilay Dblpbxreginabarzilay}; Tommi Jaakkola {Tommi Jaakkola Dblpjxtommijaakkola}
+NASA's efforts & opportunities to support ML in the Physical Sciences | Megan Ansdell {Megan Ansdell Dblpchjxeech}; Atilim Gunes Baydin {Atilim Gunes Baydin Dblpdhxdcfi}
+Self-supervised similarity search for large scientific datasets | George Stein {George Stein Dblpccaxffeb}; Peter Harrington {Peter Harrington Dblpcchxhegc}; Jacqueline Blaum {Jacqueline Blaum Dblpdaexejha}; Tomislav Medan {Tomislav Medan Dblpdaexeibc}; Zarija Lukic {Zarija Lukic Dblpecxjjbi}
+From the geometry of high dimensional energy landscapes to optimal annealing in a dissipative many body quantum optimizer | Surya Ganguli {Surya Ganguli Dblpfgxbaefd}; Atilim Gunes Baydin {Atilim Gunes Baydin Dblpdhxdcfi}
+The future of climate modeling in the age of machine learning | Laure Zanna {Laure Zanna Dblpdahxcjba}; Atilim Gunes Baydin {Atilim Gunes Baydin Dblpdhxdcfi}
+Amortized Bayesian inference of gravitational waves with normalizing flows | Maximilian Dax {Maximilian Dax Dblpcejxibef}; Stephen Green; Jakob Macke {Jakob Macke Dblpjhxbbbag}; Bernhard Schölkopf {Bernhard Schölkopf Dblpjhxbbj}
+Flood Segmentation on Sentinel-1 SAR Imagery with Semi-Supervised Learning | Siddha Ganju {Siddha Ganju Dblpbjjxcdde}; Sayak Paul {Sayak Paul Dblpcebxjgag}
+A General Method for Calibrating Stochastic Radio Channel Models with Kernels | Ayush Bharti {Ayush Bharti Dblpcdcxdjfh}; Francois-Xavier Briol {Francois-Xavier Briol Dblpbhdxejic}
+A Multi-Survey Dataset and Benchmark for First Break Picking in Hard Rock Seismic Exploration | Pierre-Luc St-Charles {Pierre-Luc St-Charles Dblpbehxchfc}; Joumana Ghosn {Joumana Ghosn Dblpdgxcaai}
+Using Mask R-CNN to detect and mask ghosting and scattered-light artifacts in astronomical images | Dimitrios Tanoglidis {Dimitrios Tanoglidis Dblpchjxgfai}; Aleksandra Ciprijanovic {Aleksandra Ciprijanovic Dblpchjxgcgh}
+Neural density estimation and uncertainty quantification for laser induced breakdown spectroscopy spectra | Katiana Kontolati {Katiana Kontolati Dblpcjixaiea}; Nishant Panda {Nishant Panda Dblpbegxjhai}; Diane Oyen {Diane Oyen Dblpihxbaibd}
+Robustness of deep learning algorithms in astronomy - galaxy morphology studies | Aleksandra Ciprijanovic {Aleksandra Ciprijanovic Dblpchjxgcgh}; Diana Kafkes {Diana Kafkes Dblpciexajie}; Gabriel Nathan Perdue {Gabriel Nathan Perdue Dblpcacxgaea}; Sandeep Madireddy {Sandeep Madireddy Dblpcafxhfch}; Stefan Wild {Stefan Wild Dblpffxibj}; Brian Nord {Brian Nord Dblpcfcxeeih}
+Uncertainty quantification for ptychography using normalizing flows | Agnimitra Dasgupta {Agnimitra Dasgupta Dblpcfaxgfha}; Zichao Wendy Di {Zichao Di Dblpbhixaiib}
+Model Inversion for Spatio-temporal Processes using the Fourier Neural Operator | Daniel MacKinlay {Daniel MacKinlay Dblpcehxihhe}; Daniel Pagendam; Petra Kuhnert {Petra Kuhnert Dblpcjaxdhjg}
+Amortized Variational Inference for Type Ia Supernova Light Curves | Alexis Sánchez; Pablo And Huijse; Francisco Förster {Francisco Förster Dblpbhcxecab}; Guillermo Cabrera-Vives {Guillermo Cabrera-Vives Dblpbijxedei}
+Neural Symplectic Integrator with Hamiltonian Inductive Bias for the Gravitational N-body Problem | Maxwell Xu Cai {Maxwell Xu Cai Dblpcgcxdeef}; Simon Portegies Zwart {Simon Portegies Zwart Dblpefxfcj}; Damian Podareanu {Damian Podareanu Dblpcbaxcbji}
+Using neural networks to reduce communication in numerical solution of partial differential equations | Laurent White {Laurent White Dblpjaxjhfg}; Ganesh Dasika {Ganesh Dasika Dblpbhfxgcei}
+Modeling Advection on Directed Graphs using Mat\'{e}rn Gaussian Processes for Traffic Flow | Nadim Saad {Nadim Saad Dblpdbaxbgfd}; Danielle Maddix {Danielle Maddix Dblpcbgxiiae}; Bernie Wang {Bernie Wang Dblpedxidffyb}
+Unsupervised Spectral Unmixing for Telluric Correction using a Neural Network Autoencoder | Rune Kjærsgaard; Line Clemmensen
+S3RP: Self-Supervised Super-Resolution and Prediction for Advection-Diffusion Process | Chulin Wang {Chulin Wang Dblpchhxjffb}; Kyongmin Yeo {Kyongmin Yeo Dblpeaxjhef}; Andres Codas {Andres Codas Dblpbffxahga}; Xiao Jin {Xiao Jin Dblpbedxbaij}; Bruce Elmegreen {Bruce Elmegreen Dblpcgcxaaah}
+Automatically detecting anomalous exoplanet transits | Christoph Hönes {Christoph Hönes Dblpdhbxeeei}; Benjamin K Miller
+DeepZipper: A Novel Deep Learning Architecture for Lensed Supernovae Identification | Robert Morgan {Robert Morgan Dblpcbxggcf}; Brian Nord {Brian Nord Dblpcfcxeeih}
+Using physics-informed regularization to improve extrapolation capabilities of neural networks | Ganesh Dasika {Ganesh Dasika Dblpbhfxgcei}; Laurent White {Laurent White Dblpjaxjhfg}
+Single Image Super-Resolution with Uncertainty Estimation for Lunar Satellite Images | Jose Delgado-Centeno; Paula Harder {Paula Harder Dblpcgexfffd}; Ben Moseley {Ben Moseley Dblpcjhxfffi}; Valentin Bickel; Siddha Ganju {Siddha Ganju Dblpbjjxcdde}; Miguel Olivares; Freddie Kalaitzis {Freddie Kalaitzis Dblpchixiaga}
+Deep learning reconstruction of the neutrino energy with a shallow Askaryan detector | Stephen McAleer {Stephen McAleer Dblpccaxecdi}; Christian Glaser {Christian Glaser Dblpdexeged}; Pierre Baldi {Pierre Baldi Dblpfexbfge}
+Stochastic Adversarial Koopman Model for Dynamical Systems | Kaushik Balakrishnan {Kaushik Balakrishnan Dblpcgbxaedd}; devesh upadhyay {devesh upadhyay Dblpbdfxedge}
+Discovering PDEs from Multiple Experiments | Georges Tod {Georges Tod Dblpcjgxaffg}; Gert-Jan Both {Gert-Jan Both Dblpchixddci}; Remy Kusters {Remy Kusters Dblpbcfxhjii}
+Nonlinear pile-up separation with LSTM neural networks for cryogenic particle detectors | Felix Wagner {Felix Wagner Dblpbchxadjdyd}
+Machine learning accelerated particle-in-cell plasma simulations | Ralph Kube {Ralph Kube Dblpcfbxgadg}; Randy Churchill
+Re-calibrating Photometric Redshift Probability Distributions Using Feature-space Regression | Biprateep Dey {Biprateep Dey Dblpdcbxdchb}; Ann Lee; Rafael Izbicki {Rafael Izbicki Dblpbdjxgecf}; David Zhao {David Zhao Dblpijxfhbj}
+Towards Improved Global River Discharge Prediction in Ungauged Basins Using Machine Learning and Satellite Observations | Aggrey Muhebwa {Aggrey Muhebwa Dblpcdcxcaib}; Jay Taneja {Jay Taneja Dblpdgxcgif}
+Visualization of nonlinear modal structures for three-dimensional unsteady fluid flows with customized decoder design | Kazuto Hasegawa {Kazuto Hasegawa Dblpdaexgijf}; Kai Fukami {Kai Fukami Dblpcidxgeie}; Koji Fukagata {Koji Fukagata Dblpcidxgeje}
+Sharpness-Aware Minimization for Robust Molecular Dynamics Simulations | Hikaru Ibayashi {Hikaru Ibayashi Dblpbhexhdgb}; Ken-ichi Nomura {Ken-ichi Nomura Dblphfxddcb}; Pankaj Rajak {Pankaj Rajak Dblpbjbxccce}; Aravind Krishnamoorthy {Aravind Krishnamoorthy Dblpbfcxdhhf}; Aiichiro Nakano {Aiichiro Nakano Dblphexbbea}
+A posteriori learning for quasi-geostrophic turbulence parametrization | Hugo Frezat {Hugo Frezat Dblpchgxbfgj}; ronan fablet {ronan fablet Dblpfhxfgee}; Redouane Lguensat {Redouane Lguensat Dblpbejxcejf}
+Vision transformers and techniques for improving solar wind speed forecasts using solar EUV images | Filip Svoboda {Filip Svoboda Dblpcdhxcfdb}; Edward Brown {Edward Brown Dblpigxfbhg}
+Deep-DFT: Physics-ML hybrid method to predict DFT energy using Transformer | Youngwoo Cho {Youngwoo Cho Dblpchgxghbf}; Seunghoon Yi {Seunghoon Yi Dblpdfexecae}; Jaegul Choo {Jaegul Choo Dblpahxcahe}; Joonseok Lee {Joonseok Lee Dblphhxbdbj}; Sookyung Kim {Sookyung Kim Dblpbbjxdfej}
+Fine-tuning Vision Transformers for the Prediction of State Variables in Ising Models | Onur Kara {Onur Kara Dblpcgixfdhi}; Arijit Sehanobish {Arijit Sehanobish Dblpcejxfdcc}; HECTOR CORZO {HECTOR CORZO Dblpcgixgagg}
+Physics-informed neural network for inversely predicting effective electric permittivities of metamaterials | Parama Pal {Parama Pal Dblpdcbxddge}; Prajith P
+Learning Size and Shape of Calabi-Yau Spaces | Magdalena Larfors {Magdalena Larfors Dblpcgaxgfej}; André Lukas {André Lukas Dblpccxhdii}; Fabian Ruehle {Fabian Ruehle Dblpchhxfihd}; Robin Schneider {Robin Schneider Dblpcgaxgjej}
+Learning Full Configuration Interaction Electron Correlations with Deep Learning | HECTOR CORZO {HECTOR CORZO Dblpcgixgagg}; Arijit Sehanobish {Arijit Sehanobish Dblpcejxfdcc}; Onur Kara {Onur Kara Dblpcgixfdhi}
+Learning Discrete Neural Reaction Class to Improve Retrosynthesis Prediction | Théophile Gaudin {Théophile Gaudin Dblpbibxdfjj}; Animesh Garg {Animesh Garg Dblpbcdxfhci}; Alan Aspuru-Guzik {Alan Aspuru-Guzik Dblpabxfdcj}
+Classical variational simulation of the Quantum Approximate Optimization Algorithm | Matija Medvidović {Matija Medvidović Dblpcdhxfjha}; Giuseppe Carleo {Giuseppe Carleo Dblpcdgxfhjj}
+Deep Surrogate for Direct Time Fluid Dynamics | Lucas Meyer {Lucas Meyer Dblpcdhxdgga}; Bruno Raffin {Bruno Raffin Dblphexcggc}
+Machine Learning and Dynamical Models for Sub-seasonal Climate Forecasting | Sijie He; Xinyan Li; Laurie Trenary {Laurie Trenary Dblpdaexeije}; Benjamin Cash {Benjamin Cash Dblpcfexhfdi}; Timothy DelSole {Timothy DelSole Dblpcghxfeda}; Arindam Banerjee {Arindam Banerjee Dblpicxeiah}
+Multiway Ensemble Kalman Filter | Yu Wang {Yu Wang Dblpacxfiijybee}; Alfred Hero {Alfred Hero Dblpdidxceii}
+A Quasi-Universal Neural Network to Model Structure Formation in the Universe | Neerav Kaushal {Neerav Kaushal Dblpdbaxbgdc}; Elena Giusarma {Elena Giusarma Dblpcfaxjdad}; Mauricio Reyes Hurtado {Mauricio Reyes Hurtado Dblpcfaxjeeb}
+Marrying the benefits of Automatic and Numerical Differentiation in Physics-Informed Neural Network | Pao-Hsiung Chiu {Pao-Hsiung Chiu Dblpdgxjejf}; Chin Chun Ooi {Chin Chun Ooi Dblpcjcxdjdi}; Yew Soon Ong {Yew Soon Ong Dblpgexebdg}
+G-SpaNet: Generalized Permutationless Set Assignment for Particle Physics using Symmetry Preserving Attention | Alexander Shmakov {Alexander Shmakov Dblpccaxebea}; Shih-chieh Hsu {Shih-chieh Hsu Dblpjfxbbeba}; Pierre Baldi {Pierre Baldi Dblpfexbfge}
+Scaling Up Machine Learning For Quantum Field Theory with Equivariant Continuous Flows | Pim de Haan {Pim de Haan Dblpccdxfgcb}; Roberto Bondesan {Roberto Bondesan Dblpcecxjbae}
+Equivariant Transformers for Neural Network based Molecular Potentials | Philipp Thölke {Philipp Thölke Dblpdbdxceje}; Gianni De Fabritiis {Gianni De Fabritiis Dblpcjxgaf}
+3D Pre-training improves GNNs for Molecular Property Prediction | Hannes Stärk {Hannes Stärk Dblpdaaxegch}; Gabriele Corso {Gabriele Corso Dblpcgcxgejj}; Christian Dallago {Christian Dallago Dblpcebxccha}; Stephan Günnemann {Stephan Günnemann Dblpedxdabb}; Pietro Lió {Pietro Lió Dblplxpietrolio}
+Learning the exchange-correlation functional from nature with differentiable density functional theory | Muhammad Firmansyah Kasim {Muhammad Firmansyah Kasim Dblpcffxgcfi}; Sam Vinko
+RBSRICNN: Raw Burst Super-Resolution through Iterative Convolutional Neural Network | Rao Muhammad Umer {Rao Muhammad Umer Dblpceixjcfi}; CHRISTIAN MICHELONI {CHRISTIAN MICHELONI Dblpcixdi}
+Classifying Anomalies THrough Outer Density Estimation (CATHODE) | Joshua Isaacson {Joshua Isaacson Dblpcfgxfecf}; Gregor Kasieczka {Gregor Kasieczka Dblpciixhhag}; Benjamin Nachman {Benjamin Nachman Dblpbghxebfi}; David Shih {David Shih Dblpcabxfhja}; Manuel Sommerhalder
+Unsupervised topological learning approach of crystal nucleation in pure Tantalum | Emilie Devijver {Emilie Devijver Dblpbhcxajhg}; Rémi Molinier {Rémi Molinier Dblpcjdxjfee}
+DeepBO: Deep Neural-Network Bayesian Optimization of Polaritonic Metasurfaces in Continuous Space | Zihan Zhang {Zihan Zhang Dblpbhixifjj}; Kehang Cui; Jintao Chen {Jintao Chen Dblpbcfxghehyb}
+Extending turbulence model uncertainty quantification using machine learning | Marcel Matha {Marcel Matha Dblpdbdxcfab}; Christian Morsbach {Christian Morsbach Dblpdbdxbhgj}
+Arbitrary Marginal Neural Ratio Estimation for Simulation-based Inference | François Rozet {François Rozet Dblpdadxeggi}; Gilles Louppe {Gilles Louppe Dblpafxjdic}
+Automatic differentiation approach for reconstructing spectral functions with neural networks | Lingxiao Wang {Lingxiao Wang Dblpbeaxbccjyg}; Kai Zhou {Kai Zhou Dblpicxbfbcybh}
+Characterizing γ-ray maps of the Galactic Center with neural density estimation | Siddharth Mishra-Sharma {Siddharth Mishra-Sharma Dblpdaexejec}; Kyle Cranmer {Kyle Cranmer Dblpcgxdcjc}
+Generative models for hadron shower simulation | Sascha Diefenbacher {Sascha Diefenbacher Dblpdbfxdgdj}; Erik Buhmann {Erik Buhmann Dblpcjgxdhaj}; Engin Eren {Engin Eren Dblpdbfxdhaf}; Frank Gaede {Frank Gaede Dblpdbfxdhdd}; Daniel C. Hundhausen; Gregor Kasieczka {Gregor Kasieczka Dblpciixhhag}; William Korcari {William Korcari Dblpcjgxedcj}; Katja Krueger; Peter McKeown {Peter McKeown Dblpdcixaeac}; Lennart Rustige {Lennart Rustige Dblpdcixadci}
+Detecting Spatiotemporal Lightning Patterns: An Unsupervised Graph-Based Approach | Emma Benjaminson {Emma Benjaminson Dblpciexciag}; Juan Emmanuel Johnson {Juan Emmanuel Johnson Dblpccjxgbgb}; Milad Memarzadeh {Milad Memarzadeh Dblpbiaxhgie}; Nadia Ahmed {Nadia Ahmed Dblpbeixgigh}
+Uncertainty Aware Learning for High Energy Physics With A Cautionary Tale | Aishik Ghosh {Aishik Ghosh Dblpcdcxfhhi}; Benjamin Nachman {Benjamin Nachman Dblpbghxebfi}
+Error Analysis of Kilonova Surrogate Models | Kamile Lukosiute {Kamile Lukosiute Dblpdddxajee}; Brian Nord {Brian Nord Dblpcfcxeeih}
+Can semi-supervised learning reduce the amount of manual labelling required for effective radio galaxy morphology classification? | Inigo V Slijepcevic {Inigo V Slijepcevic Dblpdafxiagj}; Anna Scaife {Anna Scaife Dblpciaxabei}
+A simple equivariant machine learning method for dynamics based on scalars | Weichi Yao {Weichi Yao Dblpcajxejdb}; Kate Storey-Fisher {Kate Storey-Fisher Dblpcjexihfb}; David W Hogg {David W Hogg Dblpiixbjhj}; Soledad Villar {Soledad Villar Dblpbfaxgfcc}
+Physics-enhanced Neural Networks in the Small Data Regime | Sebastian Kaltenbach {Sebastian Kaltenbach Dblpchfxdifj}; Phaedon S Koutsourelakis
+Approximate Latent Force Model Inference | Jacob Moss {Jacob Moss Dblpcgbxcddc}; Felix Opolka; Pietro Lió {Pietro Lió Dblplxpietrolio}
+Rethinking the modeling of the instrumental response of telescopes with a differentiable optical model | Tobias Liaudat; Jean-Luc Starck {Jean-Luc Starck Dblpjdxbbif}
+Quantum Machine Learning for Radio Astronomy | Mohammad Kordzanganeh {Mohammad Kordzanganeh Dblpdddxbibg}; Anna Scaife {Anna Scaife Dblpciaxabei}
+Proximal Biasing for Bayesian Optimization and Characterization of Physical Systems | Ryan Roussel {Ryan Roussel Dblpdjdxbdaf}; Auralee Edelen {Auralee Edelen Dblpcfbxjghe}
+Learning the solar latent space: sigma-variational autoencoders for multiple channel solar imaging | Edward Brown {Edward Brown Dblpigxfbhg}; Christopher Bridges {Christopher Bridges Dblpcibxhgce}; Bernard Benson {Bernard Benson Dblpdajxijge}; Atilim Gunes Baydin {Atilim Gunes Baydin Dblpdhxdcfi}
+Digital Twin Earth - Coasts: Developing a fast and physics-informed surrogate model for coastal floods via neural operators | Peishi Jiang {Peishi Jiang Dblpbjjxjijh}; Constantin Weisser {Constantin Weisser Dblpdjdxeebd}; Björn Lütjens {Björn Lütjens Dblpccixicda}; Dava Newman {Dava Newman Dblpbjixfjhb}
+Robust and Provably Monotonic Networks | Niklas S Nolte {Niklas S Nolte Dblpdaixajcb}; Ouail Kitouni {Ouail Kitouni Dblpcifxhjid}; Mike Williams {Mike Williams Dblpjaxdhj}
+Predicting flux in Discrete Fracture Networks via Graph Informed Neural Networks | Stefano Berrone {Stefano Berrone Dblpedxbefi}; Francesco Della Santa {Francesco Della Santa Dblpdajxajfc}; Antonio Mastropietro {Antonio Mastropietro Dblpdajxagfg}; Sandra Pieraccini {Sandra Pieraccini Dblphexeefa}; Francesco Vaccarino {Francesco Vaccarino Dblpbcaxhdeh}
+Stronger symbolic summary statistics for the LHC | Nathalie Soybelman {Nathalie Soybelman Dblpdhaxjjej}; Anja Butter {Anja Butter Dblpdaexhihi}; Tilman Plehn {Tilman Plehn Dblpcjaxjafb}; Johann Brehmer {Johann Brehmer Dblpccaxfhgd}
+Symmetries and self-supervision in particle physics | Barry M Dillon {Barry M Dillon Dblpcihxfabe}; Tilman Plehn {Tilman Plehn Dblpcjaxjafb}; Gregor Kasieczka {Gregor Kasieczka Dblpciixhhag}
+Cooperative multi-agent reinforcement learning outperforms decentralized execution in high-dimensional nonequilibrium control for steady-state design | Shriram Chennakesavalu {Shriram Chennakesavalu Dblpdhixbcaj}; Grant Rotskoff {Grant Rotskoff Dblpccaxfdgh}
+Supplementing Recurrent Neural Network Wave Functions with Symmetry and Annealing to Improve Accuracy | Mohamed Hibat Allah {Mohamed Hibat Allah Dblpciexbbid}; Juan Carrasquilla {Juan Carrasquilla Dblpchcxfdce}; Roger Melko {Roger Melko Dblpeehxhjie}
+An Imperfect machine to search for New Physics: systematic uncertainties in a machine-learning based signal extraction | Gaia Grosso {Gaia Grosso Dblpdbhxgibh}; Maurizio Pierini {Maurizio Pierini Dblpcbixgead}
+Optimizing High-Dimensional Physics Simulations via Composite Bayesian Optimization | Wesley Maddox {Wesley Maddox Dblpcdgxeghf}; Qing Feng {Qing Feng Dblpeixecig}; Maximilian Balandat {Maximilian Balandat Dblpebxjbif}
+Out of equilibrium learning dynamics in physical allosteric resistor networks | Menachem Stern {Menachem Stern Dblpdbbxehjf}; Andrea Liu {Andrea Liu Dblpcdbxgegc}
+A New sPHENIX Heavy Quark Trigger Algorithm Based on Graph Neutral Networks | Yimin Zhu; Tingting Xuan {Tingting Xuan Dblpcdhxdfge}
+Particle Graph Autoencoders and Differentiable, Learned Energy Mover's Distance | Steven Tsan {Steven Tsan Dblpdahxgifd}; Sukanya Krishna {Sukanya Krishna Dblpdahxghah}; Raghav Kansal {Raghav Kansal Dblpciaxagcc}; Anthony Aportela {Anthony Aportela Dblpdaexibde}; Farouk Mokhtar {Farouk Mokhtar Dblpcjjxbgeb}; Daniel Diaz {Daniel Diaz Dblpdxddiazyd}; Javier Duarte {Javier Duarte Dblpcbixgfci}; Maurizio Pierini {Maurizio Pierini Dblpcbixgead}; jean-roch vlimant {jean-roch vlimant Dblpcbbxhijd}
+Rethinking Neural Networks with Benford's Law | Surya Kant Sahu {Surya Kant Sahu Dblpciexjabc}; Abhinav Java {Abhinav Java Dblpciexjabd}; Arshad Shaikh {Arshad Shaikh Dblpcgxdgej}
+A Convolutional Autoencoder-Based Pipeline For Anomaly Detection And Classification Of Periodic Variables | Ho-Sang Chan; Siu Hei Cheung; Shirley Ho {Shirley Ho Dblpbgcxccbi}
+Partial-Attribution Instance Segmentation for Astronomical Source Detection and Deblending | Ryan Hausen {Ryan Hausen Dblpbfjxbbhh}; Brant Robertson {Brant Robertson Dblpcedxhaie}
+Cross-Modal Virtual Sensing for Combustion Instability Monitoring | Tryambak Gangopadhyay {Tryambak Gangopadhyay Dblpcgixfedh}; Vikram Ramanan {Vikram Ramanan Dblpcidxehdg}; Chakravarthy S.R; Soumik Sarkar {Soumik Sarkar Dblpddxhafd}
+PlasmaNet: a framework to study and solve elliptic differential equations using neural networks in plasma fluid simulations | Lionel Cheng {Lionel Cheng Dblpdadxbchb}; Michaël Bauerheim {Michaël Bauerheim Dblpbigxhedc}
+Equivariant and Modular DeepSets with Applications in Cluster Cosmology | Leander Thiele {Leander Thiele Dblpcchxchgf}; Miles Cranmer {Miles Cranmer Dblpcafxcejd}; Shirley Ho {Shirley Ho Dblpbgcxccbi}; David Spergel {David Spergel Dblpcehxgchc}
+A debiasing framework for deep learning applied to the morphological classification of galaxies | Esteban Medina {Esteban Medina Dblpbcixcbee}; Guillermo Cabrera-Vives {Guillermo Cabrera-Vives Dblpbijxedei}
+The Quantum Trellis: A classical algorithm for sampling the parton shower with interference effects | Sebastian Macaluso {Sebastian Macaluso Dblpcfjxcedd}; Kyle Cranmer {Kyle Cranmer Dblpcgxdcjc}
+Variational framework for partially-measured physical system control | Babak Rahmani {Babak Rahmani Dblpceexceab}; Demetri Psaltis {Demetri Psaltis Dblpgdxbhee}
+Analyzing High-Resolution Clouds and Convection using Multi-Channel VAEs | Harshini Mangipudi {Harshini Mangipudi Dblpdaixcgeb}; Griffin Mooers {Griffin Mooers Dblpcgixibfi}; Mike Pritchard {Mike Pritchard Dblpcgdxgidc}; Tom Beucler {Tom Beucler Dblpcedxdgdg}; Stephan Mandt {Stephan Mandt Dblpbehxfabi}
+Implicit Quantile Neural Networks for Jet Simulation and Correction | Michelle Kuchera; Raghuram Ramanujan {Raghuram Ramanujan Dblpjcxicca}
+Real-time Detection of Anomalies in Multivariate Time Series of Astronomical Data | Daniel Muthukrishna {Daniel Muthukrishna Dblpcdjxfhad}; Kaisey S. Mandel {Kaisey S. Mandel Dblpcdjxfjch}; Michelle Lochner {Michelle Lochner Dblpccdxgaej}; Sara Webb {Sara Webb Dblpdafxeehe}; Gautham Narayan {Gautham Narayan Dblpcdjxfjai}
+Neural network is heterogeneous: Phase matters more | Yuqi Nie {Yuqi Nie Dblpcfexfhih}; Hui Yuan {Hui Yuan Dblpcbxhia}
+Simultaneous Multivariate Forecast of Space Weather Indices using Deep Neural Network Ensembles | Bernard Benson {Bernard Benson Dblpdajxijge}; Christopher Bridges {Christopher Bridges Dblpcibxhgce}; Atilim Gunes Baydin {Atilim Gunes Baydin Dblpdhxdcfi}
+Symmetry Discovery with Deep Learning | Krish Desai {Krish Desai Dblpdebxiaic}; Benjamin Nachman {Benjamin Nachman Dblpbghxebfi}; Jesse Thaler {Jesse Thaler Dblpcjcxebff}
+Approximate Bayesian Computation for Physical Inverse Modeling | Neel Chatterjee {Neel Chatterjee Dblpcjbxgahg}; Somya Sharma {Somya Sharma Dblpbdjxjibc}; Ansu Chatterjee {Ansu Chatterjee Dblpbgcxecag}
+Noether Networks: Meta-Learning Useful Conserved Quantities | Ferran Alet {Ferran Alet Dblpcahxhgcg}; Dylan Doblar {Dylan Doblar Dblpdaixfjge}; Allan Zhou {Allan Zhou Dblpbjfxgjah}; Josh Tenenbaum {Josh Tenenbaum Dblptxjoshuabtenenbaum}; Kenji Kawaguchi {Kenji Kawaguchi Dblpbchxhebb}; Chelsea Finn {Chelsea Finn Dblpbdbxbhid}
+Explaining machine-learned particle-flow reconstruction | Farouk Mokhtar {Farouk Mokhtar Dblpcjjxbgeb}; Raghav Kansal {Raghav Kansal Dblpciaxagcc}; Daniel Diaz {Daniel Diaz Dblpdxddiazyd}; Javier Duarte {Javier Duarte Dblpcbixgfci}; Maurizio Pierini {Maurizio Pierini Dblpcbixgead}; jean-roch vlimant {jean-roch vlimant Dblpcbbxhijd}
+Physics Informed RNN-DCT Networks for Time-Dependent Partial Differential Equations | Benjamin Wu {Benjamin Wu Dblpbjjxhadj}; Oliver Hennigh {Oliver Hennigh Dblpcahxieic}; Jan Kautz {Jan Kautz Dblpeixgcbe}; Sanjay Choudhry {Sanjay Choudhry Dblpcicxbdfe}; Wonmin Byeon {Wonmin Byeon Dblpeaxbacab}
+End-To-End Online sPHENIX Trigger Detection Pipeline | Tingting Xuan {Tingting Xuan Dblpcdhxdfge}; Yimin Zhu
+Geometric Priors for Scientific Generative Models in Inertial Confinement Fusion | Ankita Shukla {Ankita Shukla Dblpbdjxbaai}; Rushil Anirudh {Rushil Anirudh Dblpbdgxfdjb}; Eugene Kur {Eugene Kur Dblpdahxfbfj}; Jayaraman Thiagarajan {Jayaraman Thiagarajan Dblpbgxhiad}; Timo Bremer {Timo Bremer Dblpcaxdfjb}; Brian K Spears {Brian K Spears Dblpbgfxhged}; Tammy Ma {Tammy Ma Dblpdahxfbhd}; Pavan Turaga {Pavan Turaga Dblpiaxbgic}
+Neural Tensor Contractions and the Expressive Power of Deep Neural Quantum States | Or Sharir {Or Sharir Dblpbgexgbea}; Amnon Shashua {Amnon Shashua Dblpehxbejc}; Giuseppe Carleo {Giuseppe Carleo Dblpcdgxfhjj}
+Embedding temporal error propagation on CNN for unsteady flow simulations | Ekhi Ajuria Illarramendi {Ekhi Ajuria Illarramendi Dblpdacxeddh}; Michaël Bauerheim {Michaël Bauerheim Dblpbigxhedc}
+An Emulation Framework for Fire Front Spread | Andrew Bolt {Andrew Bolt Dblpcebxfdcb}; Petra Kuhnert {Petra Kuhnert Dblpcjaxdhjg}; Joel Dabrowski
+Score-based Graph Generative Model for Neutrino Events Classification and Reconstruction | Yiming Sun {Yiming Sun Dblpdgxcecdyg}; Zixing Song {Zixing Song Dblpihxbacec}; Irwin King {Irwin King Dblpkxirwinking}
+E(2) Equivariant Self-Attention for Radio Astronomy | Micah Bowles {Micah Bowles Dblpciaxaagd}; Matthew Bromley {Matthew Bromley Dblpdafxhice}; Max Allen {Max Allen Dblpbgfxjjfa}; Anna M. M. Scaife {Anna Scaife Dblpciaxabei}
+Unbiased Monte Carlo Cluster Updates with Autoregressive Neural Networks | Dian Wu {Dian Wu Dblpcchxchji}; Riccardo Rossi {Riccardo Rossi Dblpeaxjgcbyb}; Giuseppe Carleo {Giuseppe Carleo Dblpcdgxfhjj}
+Crystal graph convolutional neural networks for per-site property prediction | Jessica Karaguesian {Jessica Karaguesian Dblpdiixdhaf}; Jaclyn Lunger; Rafael Gomez-Bombarelli {Rafael Gomez-Bombarelli Dblpbgixifbe}
+Probing the Structure of String Theory Vacua with Genetic Algorithms and Reinforcement Learning | Andreas Schachner {Andreas Schachner Dblpcefxhecd}; Sven Krippendorf {Sven Krippendorf Dblpcchxcdfb}; Alex Cole {Alex Cole Dblpeexbbbba}; Gary Shiu {Gary Shiu Dblpcefxhefe}
+Deep-SWIM: A few-shot learning approach to classify Solar WInd Magnetic field structures | Sudeshna Boro Saikia {Sudeshna Boro Saikia Dblpecaxaghj}; Hala Lamdouar {Hala LAMDOUAR Dblpchjxdhhe}; Sairam Sundaresan {Sairam Sundaresan Dblpcdjxgagb}; Anna Jungbluth {Anna Jungbluth Dblpcfcxejfi}; Marcella Scoczynski Ribeiro Martins {Marcella Scoczynski Ribeiro Martins Dblpbcjxdabd}; Anthony Sarah {Anthony Sarah Dblphgxbaeie}; Andres Munoz-Jaramillo {Andres Munoz-Jaramillo Dblpcdixbaea}
+Factorized Fourier Neural Operators | Alasdair Tran {Alasdair Tran Dblpccexcgdf}; Alexander Mathews {Alexander Mathews Dblpbgjxdbjb}; Lexing Xie {Lexing Xie Dblpfjxeaac}; Cheng Soon Ong {Cheng Soon Ong Dblpfixccid}
+Equivariant graph neural networks as surrogate for computational fluid dynamics in 3D artery models | Julian Suk {Julian Suk Dblpcdexiiej}; Phillip Lippe {Phillip Lippe Dblpcghxjedb}; Christoph Brune {Christoph Brune Dblpdjxfebi}; Jelmer Wolterink
+Probabilistic segmentation of overlapping galaxies for large cosmological surveys | Hubert Bretonniere; Marc Huertas-Company {Marc Huertas-Company Dblpccgxaeaa}
+Turbo-Sim: a generalised generative model with a physical latent space | Guillaume Quétant {Guillaume Quétant Dblpdajxgajh}; Vitaliy Kinakh {Vitaliy Kinakh Dblpdaaxjaae}; Tobias Golling {Tobias Golling Dblpccdxffdc}; Slava Voloshynovskiy {Slava Voloshynovskiy Dblpfbxggfc}
+Deterministic particle flows for constraining SDEs | Dimitra Maoutsa {Dimitra Maoutsa Dblpchexabjd}; Manfred Opper {Manfred Opper Dblpaexechd}
+Graph Segmentation in Scientific Datasets | Rajat Sahay {Rajat Sahay Dblpdbexfjci}; Savannah Thais {Savannah Thais Dblpccdxfghc}
+CaloDVAE : Discrete Variational Autoencoders for Fast Calorimeter Shower Simulation | Abhishek Abhishek {Abhishek Abhishek Dblpcbixhbhb}; Eric Drechsler {Eric Drechsler Dblpddbxdfdf}; Wojciech Fedorko {Wojciech Fedorko Dblpbjjxcbfe}; Bernd Stelzer {Bernd Stelzer Dblpbgdxajah}
+Efficient kernel methods for model-independent new physics searches | Marco Letizia {Marco Letizia Dblpdbhxgicd}; Lorenzo Rosasco {Lorenzo Rosasco Dblpabxghii}; Marco Rando {Marco Rando Dblpcjfxifef}
+Analysis of ODE2VAE with Examples | Batuhan Koyuncu {Batuhan Koyuncu Dblpcjjxhhgg}
+Rethinking Graph Transformers with Spectral Attention | Devin Kreuzer {Devin Kreuzer Dblpcjexffde}; Will Hamilton; Vincent Létourneau {Vincent Létourneau Dblpchgxbcch}
+@session Talks and panels |
+@talk Mixture-of-Experts Ensemble with Hierarchical Deep Metric Learning for Spectroscopic Identification | Masaki Adachi {Masaki Adachi Dblpdbhxcacd}
+@talk Scalable Bayesian Optimization Accelerates Process Optimization of Penicillin Production | Qiaohao Liang {Qiaohao Liang Dblpcgfxggcc}
+@talk Deep learning techniques for a real-time neutrino classifier | Astrid Anker
+@talk Inferring dark matter substructure with global astrometry beyond the power spectrum | Siddharth Mishra-Sharma {Siddharth Mishra-Sharma Dblpdaexejec}
+@talk Calibrating Electrons and Photons in the CMS ECAL using Graph Neural Networks | Simon Rothman {Simon Rothman Dblpdaexhjce}
+@talk A deep ensemble approach to X-ray polarimetry | Abel Peirson
+@talk Normalizing Flows for Random Fields in Cosmology | Adam Rouhiainen {Adam Rouhiainen Dblpdfexjcgc}
+@talk Neural quantum states for supersymmetric quantum gauge theories | Enrico Rinaldi {Enrico Rinaldi Dblpbefxebcj}
+@talk Learning governing equations of interacting particle systems using Gaussian process regression | Sui Tang {Sui Tang Dblpbfjxcbga}
+@talk Critical parametric quantum sensing with machine learning | Enrico Rinaldi {Enrico Rinaldi Dblpbefxebcj}
+@talk Fast Approximate Model for the 3D Matter Power Spectrum | Arrykrishna Mootoovaloo {Arrykrishna Mootoovaloo Dblpcefxchjd}
+@talk A data-driven wall model for the prediction of turbulent flow separation over periodic hills | Margaux Boxho
+@talk Missing Data Imputation for Galaxy Redshift Estimation | Kieran Luken {Kieran Luken Dblpebhxdida}
+@talk Weight Pruning and Uncertainty in Radio Galaxy Classification | Anna Scaife {Anna Scaife Dblpciaxabei}
+@talk Bayesian Stokes inversion with Normalizing flows | Carlos Díaz Baso
+@talk Inorganic Synthesis Reaction Condition Prediction with Generative Machine Learning | Christopher Karpovich {Christopher Karpovich Dblpddbxfjjd}
+@talk Probabilistic neural networks for predicting energy dissipation rates in geophysical turbulent flows | Sam Lewin
+@talk Photometric Redshifts for Cosmology: Improving Accuracy and Uncertainty Estimates Using Bayesian Neural Networks | Evan Jones {Evan Jones Dblpbiexajcc}
+@talk Simulation-Based Inference of Strong Gravitational Lensing Parameters | Ronan Legin {Ronan Legin Dblpddcxgadh}
+@talk Electromagnetic Counterpart Identification of Gravitational-wave candidates using deep-learning | Deep Chatterjee {Deep Chatterjee Dblpdgexdaeh}
+@talk An ML Framework for Estimating Bayesian Posteriors of Galaxy Morphological Parameters | Aritra Ghosh
+@talk Detecting Low Surface Brightness Galaxies with Mask R-CNN | Caleb Levy
+@talk Online Bayesian Optimization for Beam Alignment in the SECAR Recoil Mass Separator | Sara Miskovich
+@talk A Granular Method for Finding Anomalous Light Curves and their Analogs | Kushal Tirumala {Kushal Tirumala Dblpchgxajdh}
+@talk Galaxy Morphological Classification with Efficient Vision Transformer | Joshua Yao-Yu Lin {Joshua Yao-Yu Lin Dblpchhxbgjd}
+@talk Accelerator Tuning with Deep Reinforcement Learning | Yuchen Wang
+@talk Fast synthesis and inversion of spectral lines in stellar chromospheres with graph networks | Andres Vicente Arevalo
+@talk Phenomenological classification of the Zwicky Transient Facility astronomical event alerts | Dmitry Duev
+@talk Using Deep Learning for estimation of river surface elevation from photogrammetric Digital Surface Models | Marcin Pietroń {Marcin Pietroń Dblpeixihag}
+@talk Differentiable Strong Lensing for Complex Lens Modelling | Luca Biggio {Luca Biggio Dblpchjxcddd}
+@session Organizers |
+@talk Organizing committee | Anima Anandkumar {Animashree Anandkumar Dblpcfxbfcj} [organizer]; Kyle Cranmer {Kyle Cranmer Dblpcgxdcjc} [organizer]; Mr. Prabhat [organizer]; Lenka Zdeborová {Lenka Zdeborová Dblpchxgage} [organizer]; Atilim Gunes Baydin {Atilim Gunes Baydin Dblpdhxdcfi} [organizer]; Juan Carrasquilla {Juan Carrasquilla Dblpchcxfdce} [organizer]; Emine Kucukbenli {Emine Kucukbenli Dblpchexajdj} [organizer]; Gilles Louppe {Gilles Louppe Dblpafxjdic} [organizer]; Benjamin Nachman {Benjamin Nachman Dblpbghxebfi} [organizer]; Brian Nord {Brian Nord Dblpcfcxeeih} [organizer]; Savannah Thais {Savannah Thais Dblpccdxfghc} [organizer]

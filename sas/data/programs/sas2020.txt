@@ -1,0 +1,27 @@
+# SAS 2020, held with NeurIPS 2020
+# source: https://neurips.cc/virtual/2020/workshop/16153 (read 2026-12-22)
+Self-supervised Pre-training Reduces Label Permutation Instability of Speech Separation | Sung-Feng Huang {Sung-Feng Huang Dblpcbhxdafc}; Shun-Po Chuang {Shun-Po Chuang Dblpbjaxhcea}; Da-Rong Liu {Da-Rong Liu Dblpbjaxhica}; Yi-Chen Chen {Yi-Chen Chen Dblpgixbab}; Gene-Ping Yang {Gene-Ping Yang Dblpcdjxfgee}; Hung-yi Lee {Hung-yi Lee Dblpibxiafg}
+Neural Composition: Learning to Generate from Multiple Models | Denis Filimonov {Denis Filimonov Dblpbexibga}; Ravi Teja Gadde {Ravi Teja Gadde Dblpcdaxdgad}; Ariya Rastrow {Ariya Rastrow Dblpgixhicd}
+The Zero Resource Speech Benchmark 2021. Metrics and baselines for unsupervised spoken language modeling | Tu Anh Nguyen {Tu Anh Nguyen Dblpdhxbbbcb}; Maureen de Seyssel {Maureen de Seyssel Dblpcefxaadf}; Patricia Rozé {Patricia Rozé Dblpchjxdigc}; Morgane Rivière {Morgane Rivière Dblpbeixiijb}; Evgeny Kharitonov {Evgeny Kharitonov Dblpadxidbg}; Alexei Baevski {Alexei Baevski Dblpcchxddhe}; Ewan Dunbar {Ewan Dunbar Dblpbcixgaje}; Emmanuel Dupoux {Emmanuel Dupoux Dblpebxibga}
+Towards Localisation of Keywords in Speech Using Weak Supervision | Kayode Olaleye {Kayode Olaleye Dblpcibxhbfe}; Benjamin van Niekerk {Benjamin van Niekerk Dblpbgjxjacd}; Herman Kamper {Herman Kamper Dblpjjxbagei}
+Text-Free Image-to-Speech Synthesis Using Learned Segmental Units | Wei-Ning Hsu {Wei-Ning Hsu Dblpbgaxjjcd}; David Harwath {David Harwath Dblpbcaxhbhh}; Tyler Miller {Tyler Miller Dblpcegxabcd}; Christopher Song {Christopher Song Dblpcdfxehhj}; James R. Glass {James R. Glass Dblpdhxgfia}
+Multi-Format Contrastive Learning of Audio Representations | Luyu Wang {Luyu Wang Dblpbjdxjcih}; Aäron van den Oord {Aäron van den Oord Dblpbbixdcaf}
+Similarity Analysis of Self-Supervised Speech Representations | Yu-An Chung {Yu-An Chung Dblpbgixdadf}; Yonatan Belinkov {Yonatan Belinkov Dblpbdgxihaf}; James R. Glass {James R. Glass Dblpdhxgfia}
+Pushing the Limits of Semi-Supervised Learning for Automatic Speech Recognition | Yu Zhang {Yu Zhang Dblpfaxghbydd}; James Qin {James Qin Dblpcdgxgaca}; Daniel S. Park {Daniel S. Park Dblpcdjxgfea}; Wei Han {Wei Han Dblpicxbjbbyc}; Chung-Cheng Chiu {Chung-Cheng Chiu Dblpjjxcage}; Ruoming Pang {Ruoming Pang Dblpdcxcjea}; Quoc V. Le {Quoc V. Le Dblpcjxgbgg}; Yonghui Wu {Yonghui Wu Dblpcgxcbij}
+HUBERT: How much can a bad teacher benefit ASR pre-training? | Wei-Ning Hsu {Wei-Ning Hsu Dblpbgaxjjcd}; Yao-Hung Hubert Tsai {Yao-Hung Hubert Tsai Dblpbfexdhac}; Benjamin Bolte {Benjamin Bolte Dblpaaxjahj}; Ruslan Salakhutdinov {Ruslan Salakhutdinov Dblpgcxfiie}; Abdelrahman Mohamed {Abdelrahman Mohamed Dblpcixihfj}
+@session Talks and panels |
+@invited A Broad Perspective into Self Supervised Learning for Speech Recognition | Bhuvana Ramabhadran {Bhuvana Ramabhadran Dblpdjxbiej}
+@invited Multimodal Distant Supervision | Mark Hasegawa-Johnson {Mark Hasegawa-Johnson Dblphaxdbig}
+@invited Speech Processing with Weak Supervision | Dong Yu {Dong Yu Dblphbxefjiyb}
+@invited Underfitting and Uncertainty in Self-Supervised Predictive Models | Chelsea Finn {Chelsea Finn Dblpbdbxbhid}
+@invited Towards robust self-supervised learning of speech representations | Mirco Ravanelli {Mirco Ravanelli Dblpbdixacie}
+@invited Flexible contextualized speech representation learning for diverse downstream tasks | Katrin Kirchhhoff
+@invited De-noising Sequence-to-Sequence Pre-training | Luke Zettlemoyer {Luke Zettlemoyer Dblpcbxghjd}
+@talk Self-Supervised Learning using Contrastive Mixtures for Personalized Speech Enhancement | Aswin Sivaraman {Aswin Sivaraman Dblpcbdxicad}
+@talk Augmentation adversarial training for self-supervised speaker recognition | Jaesung Huh {Jaesung Huh Dblpcefxejch}
+@talk Towards Semi-Supervised Semantics Understanding from Speech | Cheng-I Jeff Lai {Cheng-I Jeff Lai Dblpccgxcadj}
+@talk Self-Supervised Audio-Visual Separation of On-Screen Sounds from Unlabeled Videos | Efthymios Tzinis {Efthymios Tzinis Dblpcabxhagh}
+@talk Representation Learning for Sequence Data with Deep Autoencoding Predictive | Junwen Bai {Junwen Bai Dblpbiixgehj}
+@talk A Correspondence Variational Autoencoder for Unsupervised Acoustic Word Embedding | Puyuan Peng {Puyuan Peng Dblpciaxdedb}
+@session Organizers |
+@talk Organizing committee | Abdelrahman Mohamed {Abdelrahman Mohamed Dblpcixihfj} [organizer]; Hung-yi Lee {Hung-yi Lee Dblpibxiafg} [organizer]; Shinji Watanabe {Shinji Watanabe Dblpdjxdcefyb} [organizer]; Shang-Wen Li {Shang-Wen Li Dblpdfxjcdcyb} [organizer]; Tara Sainath {Tara Sainath Dblpeafxcccb} [organizer]; Karen Livescu {Karen Livescu Dblpfbxcege} [organizer]

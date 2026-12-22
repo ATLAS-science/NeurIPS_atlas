@@ -1,0 +1,21 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,Playful Interactions for Representation Learning,Sarah Young; Pieter Abbeel; Lerrel Pinto,,,physreason2021.txt
+1,2021,paper,Efficient and Interpretable Robot Manipulation with Graph Neural Networks,Yixin Lin; Austin Wang; Eric Undersander; Akshara Rai,,,physreason2021.txt
+1,2021,paper,Vision-based system identification and 3D keypoint discovery using dynamics constraints,Miguel Jaques; Martin Asenov; Michael Burke; Timothy Hospedales,,,physreason2021.txt
+1,2021,paper,3D Neural Scene Representations for Visuomotor Control,Yunzhu Li; Shuang Li; Vincent Sitzmann; Pulkit Agrawal; Antonio Torralba,,,physreason2021.txt
+1,2021,paper,Learning Graph Search Heuristics,Michal Pándy; Rex Ying; Gabriele Corso; Petar Veličković; Jure Leskovec; Pietro Liò,,,physreason2021.txt
+1,2021,paper,Efficient Partial Simulation Quantitatively Explains Deviations from Optimal Physical Predictions,Ilona Bass; Kevin Smith; Elizabeth Bonawitz; Tomer Ullman,,,physreason2021.txt
+1,2021,paper,TorchDyn: Implicit Models and Neural Numerical Methods in PyTorch,Michael Poli; Stefano Massaroli; Atsushi Yamashita; Hajime Asama; Jinkyoo Park; Stefano Ermon,,,physreason2021.txt
+1,2021,paper,3D-OES: Viewpoint-Invariant Object-FactorizedEnvironment Simulators,Hsiao-Yu Tung; Zhou Xian; Mihir Prabhudesai; Katerina Fragkiadaki,,,physreason2021.txt
+1,2021,paper,DLO@Scale: A Large-scale Meta Dataset for Learning Non-rigid Object Pushing Dynamics,Robert Gieselmann; Danica Kragic; Florian T. Pokorny; Alberta Longhini,,,physreason2021.txt
+1,2021,paper,AVoE: A Synthetic 3D Dataset on Understanding Violation of Expectation for Artificial Cognition,Arijit Dasgupta; Jiafei Duan; Marcelo Ang Jr; Cheston Tan,,,physreason2021.txt
+1,2021,paper,Physics-guided Learning-based Adaptive Control on the SE(3) Manifold,Thai Duong; Nikolay Atanasov,,,physreason2021.txt
+1,2021,paper,Neural NID Rules,Luca Viano; Johanni Brea,,,physreason2021.txt
+1,2021,session,Talks and panels,,,,physreason2021.txt
+1,2021,talk,Talk,Nils Thuerey,Talks and panels,,physreason2021.txt
+1,2021,talk,Talk,Karen Liu,Talks and panels,,physreason2021.txt
+1,2021,talk,Talk,Kelsey Allen,Talks and panels,,physreason2021.txt
+1,2021,talk,Talk,Kyle Cranmer,Talks and panels,,physreason2021.txt
+1,2021,talk,Talk,Shuran Song,Talks and panels,,physreason2021.txt
+1,2021,session,Organizers,,,,physreason2021.txt
+1,2021,talk,Organizing committee,Krishna Murthy Jatavallabhula (organizer); Rika Antonova (organizer); Kevin Smith (organizer); Hsiao-Yu Tung (organizer); Florian Shkurti (organizer); Jeannette Bohg (organizer); Josh Tenenbaum (organizer),Organizers,,physreason2021.txt

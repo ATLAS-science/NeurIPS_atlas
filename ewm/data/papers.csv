@@ -1,0 +1,68 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,Scaling World Models to Power Evaluation and Validation,Gianluca Corrado; Lorenzo Bertoni,,,ewm2025.txt
+1,2025,paper,CRISP: Contact-guided Real2Sim from Monocular Video with Planar Scene Primitives,Zihan Wang; Jiashun Wang; Jeff Tan; Yiwen Zhao; Jessica Hodgins; Shubham Tulsiani; Deva Ramanan,,,ewm2025.txt
+1,2025,paper,EnerVerse-AC: Envisioning Embodied Environments with Action Condition,Yuxin Jiang; Shengcong Chen; Siyuan Huang; Liliang Chen; Pengfei Zhou; Yue Liao; Xindong HE; Chiming Liu; Hongsheng Li; Maoqing Yao; Guanghui Ren,,,ewm2025.txt
+1,2025,paper,Opinion: Learning Intuitive Physics Requires More Than Visual Data,Ellen Su; Solim LeGris; Todd Gureckis; Mengye Ren,,,ewm2025.txt
+1,2025,paper,The Physical Basis of Prediction: World Model Formation in Neural Organoids via an LLM-Generated Curriculum,Brennen Hill,,,ewm2025.txt
+1,2025,paper,Vision-Language Reasoning for Burn Depth Assessment with Structured Diagnostic Hypotheses,Masudur Rahman; Mohamed Masry; Kristo Nuutila; Gayle Gordillo; Juan Wachs,,,ewm2025.txt
+1,2025,paper,"Communicating Plans, Not Percepts: Scalable Multi-Agent Coordination with Embodied World Models",Brennen Hill; Mant Wei; Jishnuanandh Thangavel,,,ewm2025.txt
+1,2025,paper,OpenGVL - Benchmarking Visual Temporal Progress for Data Curation,Paweł Budzianowski; Emilia Wiśnios; Gracjan Góral; Igor Kulakov; Viktor Petrenko; Krzysztof Walas,,,ewm2025.txt
+1,2025,paper,Improvisational Reasoning with Vision-Language Models for Grounded Procedural Planning,Masudur Rahman; Yupeng Zhuo; Juan Wachs,,,ewm2025.txt
+1,2025,paper,Robotic World Model: A Neural Network Simulator for Robust Policy Optimization in Robotics,Chenhao Li; Andreas Krause; Marco Hutter,,,ewm2025.txt
+1,2025,paper,Sim-to-Real Contact-Rich Pivoting via Optimization-Guided RL with Vision and Touch,Yuki Shirai; Kei Ota; Devesh Jha; Diego Romeres,,,ewm2025.txt
+1,2025,paper,ScenePhys — Controllable Physics Videos for World-Model Evaluation,Arshia Hemmat; Emad Aghahosseini; Alireza Nasri; Mohammad Hossein Shaker Ardakani; Amirmasoud Rismanchian; Ali Mamanpoosh; Afsaneh Fatemi,,,ewm2025.txt
+1,2025,paper,Latent Weight Diffusion: Generating reactive policies instead of trajectories,Shashank Hegde; Satyajeet Das; Gautam Salhotra; Gaurav Sukhatme,,,ewm2025.txt
+1,2025,paper,NinA: Normalizing Flows in Action. Training VLA Models with Normalizing Flows,Denis Tarasov; Alexander Nikulin; Ilya Zisman; Albina Klepach; Nikita Lyubaykin; Andrei Polubarov; Alexander Derevyagin; Vladislav Kurenkov,,,ewm2025.txt
+1,2025,paper,In-Context Policy Iteration for Dynamic Manipulation,Mark Van der Merwe; Devesh Jha,,,ewm2025.txt
+1,2025,paper,Towards Fine-tuning a Small Vision-Language Model for Aerial Navigation,Hakob Tamazyan; Narek Nurijanyan; Boris Martirosyan; Hrant Khachatrian,,,ewm2025.txt
+1,2025,paper,How Foundational Skills Influence VLM-based Embodied Agents: A Native Perspective,Bo Peng; Pi Bu; Keyu Pan; Xinrun Xu; Miao Chen; Yang Du; Lin Li; Jun Song; Tong Xu; Bo Zheng,,,ewm2025.txt
+1,2025,paper,Ada-Diffuser: Latent-Aware Adaptive Diffusion for Decision-Making,Fan Feng; Selena Ge; Minghao Fu; Zijian Li; Yujia Zheng; Zeyu Tang; Yingyao Hu; Biwei Huang; Kun Zhang,,,ewm2025.txt
+1,2025,paper,Beyond Experience: Fictive Learning as an Inherent Advantage of World Models,Jianning Chen; Masakazu Taira; Kenji Doya,,,ewm2025.txt
+1,2025,paper,Adversarial Diffusion for Robust Reinforcement Learning,Daniele Foffano; Alessio Russo; Alexandre Proutiere,,,ewm2025.txt
+1,2025,paper,Mobile Manipulation with Active Inference for Long-Horizon Rearrangement Tasks,Corrado Pezzato; Ozan Catal; Toon Van de Maele; Riddhi Pitliya; Tim Verbelen,,,ewm2025.txt
+1,2025,paper,Opinion: Towards Unified Expressive Policy Optimization for Robust Robot Learning,Haidong Huang; Haiyue Zhu; Jiayu Song; Xixin Zhao; Yaohua Zhou; Jiayi Zhang; Yuze Zhai; Xiaocong Li,,,ewm2025.txt
+1,2025,paper,Coupled Distributional Random Expert Distillation for World Model Online Imitation Learning,Shangzhe Li; Zhiao Huang; Hao Su,,,ewm2025.txt
+1,2025,paper,RDAR: Reward-Driven Agent Relevance Estimation for Autonomous Driving,Carlo Bosio; Greg Woelki; Noureldin Hendy; Nick Roy; Byungsoo Kim,,,ewm2025.txt
+1,2025,paper,Exploring exploration with foundation agents in interactive environments,Daniel Sawyer; Nan Rosemary Ke; Hubert Soyer; Martin Engelcke; John Reid; David Reichert; Drew Hudson; Alexander Lerchner; Danilo Jimenez Rezende; Timothy Lillicrap; Michael Mozer; Jane Wang,,,ewm2025.txt
+1,2025,paper,Bridging the Sim-to-Real Gap in Humanoid Dynamics via Learned Nonlinear Operators,Jieming Cui; Zhenghao Qi; Yutang Lin; Yifei Zhao; Yuntian Hu; Lei Kuang; Shuang Qiu; Rita Zhang; Bin He; Yixin Zhu,,,ewm2025.txt
+1,2025,paper,VLA-OS: Structuring and Dissecting Planning Representations and Paradigms in Vision-Language-Action Models,Chongkai Gao; Zixuan Liu; Zhenghao Chi; Junshan Huang; Xin Fei; Yiwen Hou; Yuxuan Zhang; Yudi Lin; Zhirui Fang; Zeyu Jiang; Lin Shao,,,ewm2025.txt
+1,2025,paper,A Smooth Sea Never Made a Skilled $\texttt{SAILOR}$: Robust Imitation via Learning to Search,Arnav Kumar Jain; Vibhakar Mohta; Subin Kim; Atiksh Bhardwaj; Juntao Ren; Yunhai Feng; Sanjiban Choudhury; Gokul Swamy,,,ewm2025.txt
+1,2025,paper,Divide and Merge: Motion and Semantic Learning in End-to-End Autonomous Driving,Yinzhe Shen; Omer Sahin Tas; Kaiwen Wang; Royden Wagner; Christoph Stiller,,,ewm2025.txt
+1,2025,paper,Stable Planning through Aligned Representations in Model-Based Reinforcement Learning,Misagh Soltani; Forest Agostinelli,,,ewm2025.txt
+1,2025,paper,"PolicyGRID: Acting to Understand, Understanding to Act",Taqiya Ehsan; Shuren Xia; Jorge Ortiz,,,ewm2025.txt
+1,2025,paper,WHALE: Towards Generalizable and Scalable World Models for Embodied Decision-making,Zhilong Zhang; Ruifeng Chen; Junyin Ye; Yihao Sun; Haoxiang Ren; Xinghao Du; Pengyuan Wang; Jing-Cheng Pang; Kaiyuan Li; Tian-Shuo Liu; Haoxin Lin; Yang Yu; Zhi-Hua Zhou,,,ewm2025.txt
+1,2025,paper,HDFlow: Hierarchical Diffusion-Flow Planning for Long-horizon Robotic Assembly,Gireesh Nandiraju; Yuanliang Ju; Chaoyi Xu; He Wang,,,ewm2025.txt
+1,2025,paper,ROPES: Robotic Pose Estimation via Score-based Causal Representation Learning,Pranamya Kulkarni; Puranjay Datta; Emre Acartürk; Burak Varıcı; Karthikeyan Shanmugam; Ali Tajer,,,ewm2025.txt
+1,2025,paper,FalconWing: An Ultra-Light Fixed-Wing Platform for Indoor Aerial Applications,Yan Miao; Will Shen; Hang Cui; Sayan Mitra,,,ewm2025.txt
+1,2025,paper,Foundation Models as World Models: A Foundational Study in Text-Based GridWorlds,Remo Sasso; Michelangelo Conserva; Dominik Jeurissen; Paulo Rauber,,,ewm2025.txt
+1,2025,paper,Abstract Sim2Real through Approximate Information States,Yunfu Deng; Josiah Hanna,,,ewm2025.txt
+1,2025,paper,SPUR: Scaling Reward Learning from Human Demonstrations,Anthony Liang; Yigit Korkmaz; Jiahui Zhang; Jesse Zhang; Abrar Anwar; Sid Kaushik; Yufei Wang; Yu Xiang; David Held; Dieter Fox; Abhishek Gupta; Stephen Tu; Erdem Bıyık,,,ewm2025.txt
+1,2025,paper,Opinion: Small VLAs Self-Learn Consistency,Francesco Capuano; Adil Zouitine; Michel Aractingi,,,ewm2025.txt
+1,2025,paper,FLAM: Scaling Latent Action Models with Factorization,Chang Shi; Zizhao Wang; Jiaheng Hu; Roberto Martín-Martín; Peter Stone,,,ewm2025.txt
+1,2025,paper,Learning to Focus: Prioritizing Informative Histories with Structured Attention Mechanisms in Partially Observable Reinforcement Learning,Daniel De Dios Allegue; Jinke He; Frans Oliehoek,,,ewm2025.txt
+1,2025,paper,ViPRA: Video Prediction for Robot Actions,Sandeep Kumar Routray; Hengkai Pan; Unnat Jain; Shikhar Bahl; Deepak Pathak,,,ewm2025.txt
+1,2025,paper,Plan Verification for LLM-Based Embodied Task Completion Agents,Ananth Hariharan; Vardhan Dongre; Dilek Hakkani-Tur; Gokhan Tur,,,ewm2025.txt
+1,2025,paper,LLM-Guided Probabilistic Program Induction for POMDP Model Estimation,Aidan Curtis; Hao Tang; Thiago Veloso; Kevin Ellis; Josh Tenenbaum; Tomás Lozano-Pérez; Leslie Kaelbling,,,ewm2025.txt
+1,2025,paper,Avi: A 3D Vision-Language Action Model Architecture generating Action from Volumetric Inference,Harris Song; Long Le,,,ewm2025.txt
+1,2025,paper,Hierarchical Task Environments as the Next Frontier for Embodied World Models in Robot Soccer,Brennen Hill,,,ewm2025.txt
+1,2025,paper,SpatialThinker: Reinforcing 3D Reasoning in Multimodal LLMs via Spatial Rewards,Hunar Batra; Haoqin Tu; Hardy Chen; Yuanze Lin; Cihang Xie; Ronald Clark,,,ewm2025.txt
+1,2025,paper,Opinion: How Can Causal AI Benefit World Models?,Qiuling Pan; Hong ZHOU,,,ewm2025.txt
+1,2025,session,Talks and panels,,,,ewm2025.txt
+1,2025,invited,Keynote #1 Towards Causal Artificial Intelligence,Elias Bareinboim,Talks and panels,,ewm2025.txt
+1,2025,invited,Keynote #2 Towards World Models for Autonomous Driving,Sanja Fidler,Talks and panels,,ewm2025.txt
+1,2025,invited,Keynote #3 Massively Multitask World Models for Continuous Control,Nick Hansen,Talks and panels,,ewm2025.txt
+1,2025,invited,Keynote #4 Developing Long-Term Autonomy,Chelsea Finn,Talks and panels,,ewm2025.txt
+1,2025,invited,Keynote #5 Beyond Sim2Real: Leveraging Simulation in Support of Embodied World Models for Real-World Robot Learning,Peter Stone,Talks and panels,,ewm2025.txt
+1,2025,invited,Keynote #6 Using Foundational Models for Embodied Control,Glen Berseth,Talks and panels,,ewm2025.txt
+1,2025,invited,Keynote #7 Next-Latent Prediction Transformers Learn Compact World Models,John Langford,Talks and panels,,ewm2025.txt
+1,2025,invited,Keynote #8 Building Intelligent Robots with World Models,Yilun Du,Talks and panels,,ewm2025.txt
+1,2025,invited,Keynote #9 Genie 3: A new frontier for world models,Philip J. Ball,Talks and panels,,ewm2025.txt
+1,2025,invited,Keynote #10 World Model Powered Robotic Manipulation,Jianlan Luo,Talks and panels,,ewm2025.txt
+1,2025,invited,Keynote #11 Automated Reward Machines via Foundation Models for Compositional Reinforcement Learning,Pablo Samuel Castro,Talks and panels,,ewm2025.txt
+1,2025,talk,Steering Diffusion Policies with Value-Guided Denoising,Hanming Ye,Talks and panels,,ewm2025.txt
+1,2025,talk,"Opinion: A Unified World Model is the cornerstone for integrating perception, reasoning, and decision-making in embodied AI",Yipeng Xu,Talks and panels,,ewm2025.txt
+1,2025,talk,Geosteering Through the Lens of Decision Transformers: Toward Embodied Sequence Decision-Making,Hibat Errahmen DJECTA,Talks and panels,,ewm2025.txt
+1,2025,talk,Decoupled Planning and Execution with LLM-Driven World Models for Efficient Task Planning,Guoqing Ma,Talks and panels,,ewm2025.txt
+1,2025,panel,Panel Discussion,Yilun Du; Jiajun Wu; John Langford; Glen Berseth; Lin Shao; Gianluca Corrado,Talks and panels,,ewm2025.txt
+1,2025,session,Organizers,,,,ewm2025.txt
+1,2025,talk,Organizing committee,Yunbo Wang (organizer); Qi Wang (organizer); Mengyue Yang (organizer); Shenyuan Gao (organizer); Huazhe Xu (organizer); Xin Jin (organizer); Mingqi Yuan (organizer); Nedko Savov (organizer); Guozheng Ma (organizer); Bo Liu (organizer); Siheng Chen (organizer); Yongquan Hu (organizer); Jenny Zhang (organizer); Minting Pan (organizer); Luc V Gool (organizer),Organizers,,ewm2025.txt

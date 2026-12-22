@@ -1,0 +1,35 @@
+# Your Model is Wrong 2021, held with NeurIPS 2021
+# source: https://neurips.cc/virtual/2021/workshop/21872 (read 2026-12-22)
+Bayesian Calibration of imperfect computer models using Physics-informed priors | Michail Spitieris {Michail Spitieris Dblpdbbxehgb}; Ingelin Steinsland {Ingelin Steinsland Dblpjcxdgba}
+Bayesian Data Selection | Eli N Weinstein {Eli N Weinstein Dblpcjgxjcch}; Jeffrey Miller {Jeffrey Miller Dblpcixjfaj}
+Uncertainty estimation under model misspecification in neural network regression | Maria Cervera {Maria Cervera Dblpcghxjibj}; Rafael Dätwyler {Rafael Dätwyler Dblpdahxdbei}; Francesco D'Angelo {Francesco D'Angelo Dblpdcxbageg}; Hamza Keurti {Hamza Keurti Dblpdahxcjeh}; Benjamin F. Grewe {Benjamin F. Grewe Dblpcecxhjbd}; Christian Henning {Christian Henning Dblpehxcbcg}
+Fast approximate BayesBag model selection via Taylor expansions | Neil Spencer {Neil Spencer Dblpbgexhchd}; Jeffrey Miller {Jeffrey Miller Dblpcixjfaj}
+Diversity and Generalization in Neural Network Ensembles | Luis Antonio Ortega Andrés {Luis Antonio Ortega Andrés Dblpdaexiidj}; Andres Masegosa {Andres Masegosa Dblphaxciac}; Rafael Cabañas {Rafael Cabañas Dblpbdbxjicg}
+Invariant Priors for Bayesian Quadrature | Masha Naslidnyk {Masha Naslidnyk Dblpcfbxjccb}; Javier González {Javier González Dblpdggxiabb}; Maren Mahsereci {Maren Mahsereci Dblpbfjxbjef}
+Composite Goodness-of-fit Tests with Kernels | Oscar Key {Oscar Key Dblpchgxbcad}; Tamara Fernandez {Tamara Fernandez Dblpbjbxggid}; Arthur Gretton {Arthur Gretton Dblpfgxcfhe}; Francois-Xavier Briol {Francois-Xavier Briol Dblpbhdxejic}
+Inferior Clusterings in Misspecified Gaussian Mixture Models | Siva Rajesh Kasa {Siva Rajesh Kasa Dblpcfixchdj}; Vaibhav Rajan {Vaibhav Rajan Dblpffxeag}
+Blindness of score-based methods to isolated components and mixing proportions | Li Kevin Wenliang {Li Kevin Wenliang Dblpcffxhaaj}; Heishiro Kanagawa {Heishiro Kanagawa Dblpbicxijfh}
+Bounding Wasserstein distance with couplings | Niloy Biswas {Niloy Biswas Dblpcffxhadc}; Lester Mackey {Lester Mackey Dblpafxcjgb}
+Relaxing the I.I.D. Assumption: Adaptively Minimax Optimal Regret via Root-Entropic Regularization | Blair Bilodeau {Blair Bilodeau Dblpcgixibac}; Jeffrey Negrea {Jeffrey Negrea Dblpcfcxfhih}; Dan Roy {Dan Roy Dblpcdcxjcjf}
+Measuring the sensitivity of Gaussian processes to kernel choice | Will Stephenson {Will Stephenson Dblpbhixddcf}; Soumya Ghosh {Soumya Ghosh Dblpfixfbdi}; Tin Nguyen {Tin Nguyen Dblpcdbxhgjd}; Mikhail Yurochkin {Mikhail Yurochkin Dblpbjbxghbj}; Sameer Deshpande {Sameer Deshpande Dblpcgixgihd}; Tamara Broderick {Tamara Broderick Dblpeaxhebc}
+Robust Bayesian Inference for Simulator-based Models via the MMD Posterior Bootstrap | Harita Dellaporta {Harita Dellaporta Dblpdbexfjgh}; Jeremias Knoblauch {Jeremias Knoblauch Dblpccaxfegc}; Theodoros Damoulas {Theodoros Damoulas Dblpdbxbjcj}; Francois-Xavier Briol {Francois-Xavier Briol Dblpbhdxejic}
+Your Bandit Model is Not Perfect: Introducing Robustness to Restless Bandits Enabled by Deep Reinforcement Learning | Jackson Killian {Jackson Killian Dblpcdgxeeic}; Lily Xu {Lily Xu Dblpbdjxdfda}; Arpita Biswas {Arpita Biswas Dblpbgcxfada}; Milind Tambe {Milind Tambe Dblpghxcggh}
+Forcing a model to be correct for classification | Jiae Kim {Jiae Kim Dblpcgexjhib}; Steven MacEachern {Steven MacEachern Dblpcdexiifh}
+Make cross-validation Bayes again | Yuling Yao {Yuling Yao Dblpihxgfjh}; Aki Vehtari {Aki Vehtari Dblpfhxfeia}
+Robust Generalised Bayesian Inference for Intractable Likelihoods | Takuo Matsubara {Takuo Matsubara Dblpccaxfgbd}; Jeremias Knoblauch {Jeremias Knoblauch Dblpccaxfegc}; Francois-Xavier Briol {Francois-Xavier Briol Dblpbhdxejic}; Chris Oates {Chris Oates Dblpbbixgahg}
+Boosting heterogeneous VAEs via multi-objective optimization | Adrián Javaloy {Adrián Javaloy Dblpcfjxcabb}; Maryam Meghdadi {Maryam Meghdadi Dblpdccxbadd}; Isabel Valera {Isabel Valera Dblpbcgxbhgi}
+PAC^m-Bayes: Narrowing the Empirical Risk Gap in the Misspecified Bayesian Regime | Joshua Dillon {Joshua Dillon Dblphixihaa}; Warren Morningstar; Alexander Alemi {Alexander Alemi Dblpbgaxibfi}
+@session Talks and panels |
+@talk How to train your model when it's wrong: Bayesian nonparametric learning in M-open | Chris C Holmes {Chris C Holmes Dblpaixgbcj}
+@talk BayesCG: A probabilistic numeric linear solver | Ilse Ipsen {Ilse Ipsen Dblpcjxfidd}
+@talk Bayesian Model Averaging is not Model Combination: A PAC-Bayesian Analysis of Deep Ensembles | Andres Masegosa {Andres Masegosa Dblphaxciac}
+@talk Statistically Robust Inference with Stochastic Gradient Algorithms | Jonathan Huggins {Jonathan Huggins Dblpbeaxdagh}
+@talk Your Model is Wrong (but Might Still Be Useful) | Lester Mackey {Lester Mackey Dblpafxcjgb}
+@talk Statistical and Computational Tradeoffs in Variational Bayes | Yixin Wang
+@talk A shared parameter model accounting for drop-out not at random in a predictive model for systolic bloodpressure using the HUNT study | Aurora Christine Hofman
+@talk Influential Observations in Bayesian Regression Tree Models | Matthew Pratola {Matthew Pratola Dblpejxfjbf}
+@talk Evaluating Bayesian Hierarchical Models for sc-RNA seq Data | Sijia Li
+@talk On Robustness of Counterfactuals in Structural Models | Yaroslav Mukhin {Yaroslav Mukhin Dblpbchxbbib}
+@panel Research panel | David Dunson {David Dunson Dblpbdgxchcf}; Marta Kwiatkowska {Marta Kwiatkowska Dblpkxmartazkwiatkowska}; Steven MacEachern {Steven MacEachern Dblpcdexiifh}; Jeffrey Miller {Jeffrey Miller Dblpcixjfaj}; Briana Joy Stephenson; Anirban Bhattacharya {Anirban Bhattacharya Dblpbdxbaaaj}
+@session Organizers |
+@talk Organizing committee | Diana Cai {Diana Cai Dblpbjbxggjd} [organizer]; Sameer Deshpande {Sameer Deshpande Dblpcgixgihd} [organizer]; Michael Hughes {Michael Hughes Dblpbbhxibig} [organizer]; Tamara Broderick {Tamara Broderick Dblpeaxhebc} [organizer]; Trevor Campbell {Trevor Campbell Dblpbdaxdicc} [organizer]; Nick Foti {Nick Foti Dblpcajxejgg} [organizer]; Barbara Engelhardt {Barbara Engelhardt Dblpfdxdci} [organizer]; Sinead Williamson {Sinead Williamson Dblpihxddid} [organizer]

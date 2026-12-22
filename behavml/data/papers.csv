@@ -1,0 +1,76 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,StepCountJITAI: simulation environment for RL with application to physical activity adaptive intervention,Karine Karine; Benjamin Marlin,,,behavml2024.txt
+1,2024,paper,Beyond Demographics: Aligning Role-playing LLM-based Agents Using Human Belief Networks,Yun-Shiuan Chuang; Krirk Nirunwiroj; Zach Studdiford; Agam Goyal; Vincent Frigo; Sijia Yang; Dhavan Shah; Junjie Hu; Timothy T Rogers,,,behavml2024.txt
+1,2024,paper,Mitigating Overconfidence in Large Language Models: A Behavioral Lens on Confidence Estimation and Calibration,Bingbing Wen; Chenjun Xu; Bin Han; Robert Wolfe; Lucy Lu Wang; Bill Howe,,,behavml2024.txt
+1,2024,paper,Computational discovery of human reinforcement learning dynamics from choice behavior,Daniel Weinhardt; Maria Eckstein; Sebastian Musslick,,,behavml2024.txt
+1,2024,paper,Learning to Cooperate with Humans using Generative Agents,Yancheng Liang; Daphne Chen; Abhishek Gupta; Simon Du; Natasha Jaques,,,behavml2024.txt
+1,2024,paper,LLMs and Personalities: Inconsistencies Across Scales,Tommaso Tosato; Mahmood Hegazy; David Lemay; Mohammed Abukalam; Irina Rish; Guillaume Dumas,,,behavml2024.txt
+1,2024,paper,Predicting human decisions with behavioral theories and machine learning,Ori Plonsky; Reut Apel; Eyal Ert; Moshe Tennenholtz; David Bourgin; Joshua Peterson; Daniel Reichman; Tom Griffiths; Stuart J Russell; Evan Carter; James Cavanagh; Ido Erev,,,behavml2024.txt
+1,2024,paper,Investigating Same-Different Concept Understanding in Generative Multimodal Models,Sunayana Rane; Declan Campbell; Tom Griffiths,,,behavml2024.txt
+1,2024,paper,The Double-Edged Sword of Behavioral Responses in Strategic Classification,Raman Ebrahimi; Kristen Vaccaro; Parinaz Naghizadeh,,,behavml2024.txt
+1,2024,paper,Virtual Personas for Language Models via an Anthology of Backstories,Suhong Moon; Marwa Abdulhai; Minwoo Kang; Joseph Suh; Widyadewi Soedarmadji; Eran Kohen Behar; David Chan,,,behavml2024.txt
+1,2024,paper,Words that work: Using language to generate hypotheses,Rafael Batista; James Ross,,,behavml2024.txt
+1,2024,paper,Visual Sketchpad: Sketching as a Visual Chain of Thought for Multimodal Language Models,Yushi Hu; Weijia Shi; Xingyu Fu; Dan Roth; Mari Ostendorf; Luke Zettlemoyer; Noah Smith; Ranjay Krishna,,,behavml2024.txt
+1,2024,paper,Empowering Neural Networks with Control and Planning Abilities,Shuyuan Wang; Philip Loewen; Bhushan Gopaluni; Michael Forbes,,,behavml2024.txt
+1,2024,paper,Unexploited Information Value in Human-AI Collaboration,Ziyang Guo; Yifan Wu; Jason Hartline; Jessica Hullman,,,behavml2024.txt
+1,2024,paper,Generating and Validating Agent and Environment Code for Simulating Realistic Personality Profiles with Large Language Models,Nathan Cloos; M Ganesh Kumar; Adam Manoogian; Christopher Cueva; Shawn Rhoads,,,behavml2024.txt
+1,2024,paper,MuMA-ToM: Multi-modal Multi-Agent Theory of Mind,Haojun Shi; Suyu Ye; Xinyu Fang; Chuanyang Jin; Leyla Isik; Yen-Ling Kuo; Tianmin Shu,,,behavml2024.txt
+1,2024,paper,Deep and shallow thinking in a single forward pass,Jennifer Hu; Michael Franke,,,behavml2024.txt
+1,2024,paper,Ultimatum Bargaining: Algorithms vs. Humans,Ali Ozkes; Nobuyuki Hanaki; Dieter Vanderelst; Jurgen Willems,,,behavml2024.txt
+1,2024,paper,Reassessing Number-Detector Units in Convolutional Neural Networks,Nhut Truong; Shahryar Noei; Alireza Karami,,,behavml2024.txt
+1,2024,paper,Attention Redistribution During Event Segmentation In Large Language Model,Yuyang Xu; Qingqing Yang,,,behavml2024.txt
+1,2024,paper,Probing LLM World Models: Enhancing Guesstimation with Wisdom of Crowds Decoding,Yun-Shiuan Chuang; Nikunj Harlalka; Sameer Narendran; Alexander Cheung; Sizhe Gao; Siddharth Suresh; Junjie Hu; Timothy T Rogers,,,behavml2024.txt
+1,2024,paper,Improving optimal control and estimation for realistic noise models of the sensorimotor system,Francesco Damiani; Akiyuki Anzai; Jan Drugowitsch; Gregory DeAngelis; Ruben Moreno Bote,,,behavml2024.txt
+1,2024,paper,What you say or how you say it? Predicting Conflict Outcomes in Real and LLM-Generated Conversations,Priya DCosta; Evan Rowbotham; Xinlan Emily Hu,,,behavml2024.txt
+1,2024,paper,Are LLMs good pragmatic speakers?,Mingyue Jian; Siddharth N,,,behavml2024.txt
+1,2024,paper,Optimizing Reward Models with Proximal Policy Exploration in Preference-Based Reinforcement Learning,Yiwen Zhu; Jinyi Liu; Yifu Yuan; Wenya Wei; Zhenxing Ge; qianyi fu; Zhou Fang; Yujing Hu; Bo An,,,behavml2024.txt
+1,2024,paper,Accuracy Isn’t Everything: Understanding the Desiderata of AI Tools in Legal-Financial Settings,Sudhan Chitgopkar; Noah Dohrmann; Stephanie Monson; Jimmy Mendez; Finale Doshi-Velez; Weiwei Pan,,,behavml2024.txt
+1,2024,paper,Measuring Implicit Bias in Explicitly Unbiased Large Language Models,Xuechunzi Bai; Angelina Wang; Ilia Sucholutsky; Tom Griffiths,,,behavml2024.txt
+1,2024,paper,Towards Deliberating Agents: Evaluating the Ability of Large Language Models to Deliberate,Arjun Karanam; Farnaz Jahanbakhsh; Sanmi Koyejo,,,behavml2024.txt
+1,2024,paper,Understanding Graphical Perception in Data Visualization through Zero-shot Prompting of Vision-Language Models,Grace Guo; Jenna Kang; Raj Sanjay Shah; Hanspeter Pfister; Sashank Varma,,,behavml2024.txt
+1,2024,paper,Non-local Exchange: Introduce Non-locality via Graph Re-wiring to Graph Neural Networks,Ziquan Wei; Guorong Wu,,,behavml2024.txt
+1,2024,paper,Self-Attention Limits Working Memory Capacity of Transformer-Based Models,Dongyu Gong; Hantao Zhang,,,behavml2024.txt
+1,2024,paper,"Superficial Alignment, Subtle Divergence, and Nudge Sensitivity in LLM Decision-Making",Manuel Cherep; Nikhil Singh; Patricia Maes,,,behavml2024.txt
+1,2024,paper,Cognitive Bias for Human-AI ad hoc Teamwork,Shray Bansal; Jin Xu; Miguel Morales; Jonathan Streater; Ayanna Howard; Charles Isbell,,,behavml2024.txt
+1,2024,paper,HuLE-Nav: Human-Like Exploration for Zero-Shot Object Navigation via Vision-Language Models,Peilong Han; Min Zhang; Jianye Hao; Hongyao Tang; YAN ZHENG,,,behavml2024.txt
+1,2024,paper,Limitations in Planning Ability in AlphaZero,Daisy Lin; Brenden Lake; Wei Ji,,,behavml2024.txt
+1,2024,paper,A Spatio-Temporal Flow Matching Framework for Pedestrian Trajectory Prediction,Hui Zhang; Gang Li; Zebin Guan; Jian Wu; Shuo Bu; Jinchuan Chai,,,behavml2024.txt
+1,2024,paper,Behavioral Sequence Modeling with Ensemble Learning,Maxime Kawawa-Beaudan; Srijan Sood; Soham Palande; Ganapathy Mani; Tucker Balch; Manuela Veloso,,,behavml2024.txt
+1,2024,paper,Towards Robust Estimation of Human Intention Hierarchy in Robot Teleoperation,Nikki Lijing Kuang; Songpo Li; Soshi Iba,,,behavml2024.txt
+1,2024,paper,Monitoring Behavioral Changes Using Spatiotemporal Graphs: A Case Study on the StudentLife Dataset,Anoushka Harit; Zhongtian Sun; Jongmin Yu; Noura Al Moubayed,,,behavml2024.txt
+1,2024,paper,Assessing Social Alignment: Do Personality-Prompted Large Language Models Behave Like Humans?,Ivan Zakazov; Mikolaj Boronski; Lorenzo Drudi; Robert West,,,behavml2024.txt
+1,2024,paper,Assessing Behavioral Alignment of Personality-Driven Generative Agents in Social Dilemma Games,Ritwik Bose; Mattson Ogg; Michael Wolmetz; Christopher Ratto,,,behavml2024.txt
+1,2024,paper,Do Language Models Have Bayesian Brains? Distinguishing Stochastic and Deterministic Decision Patterns within Large Language Models,Andrea Cui; Pengfei Yu,,,behavml2024.txt
+1,2024,paper,A New Approach to Generate Individual Level Data of Walled Garden Platforms: Linear Programming Reconstruction,Yifei Pang; Sreenidhi Ganachari; Yuan Yuan; Steven Wu; Xiaojing Dong; Jin Xu; Zhenyu Yan,,,behavml2024.txt
+1,2024,paper,ExpressivityArena: Can LLMs Express Information Implicitly?,Joshua Tint; Som Sagar; Aditya Taparia; Caleb Liu; Kelly Raines; Bimsara Pathiraja; Ransalu Senanayake,,,behavml2024.txt
+1,2024,paper,Multivariate Prediction of Human Behavior in Task fMRI,Alessandra Camassa; Joseph Park; Margot Wagner; Terrence Sejnowski; Gerald M Pao,,,behavml2024.txt
+1,2024,paper,Debiasing Global Workspace: A Cognitive Neural Framework for Learning Debiased and Interpretable Representations,Jinyung Hong; Eun Som Jeon; Changhoon Kim; Keun Hee Park; Utkarsh Nath; 'YZ' Yezhou Yang; Pavan Turaga; Theodore P. Pavlic,,,behavml2024.txt
+1,2024,paper,Analyzing Reward Functions via Trajectory Alignment,Calarina Muslimani; Suyog Chandramouli; Serena Booth; Brad Knox; Matthew Taylor,,,behavml2024.txt
+1,2024,paper,A Behavioral Economics Approach to Principled Multi-Agent Reinforcement Learning,Eric Mazumdar; Kishan Panaganti; Laixi Shi,,,behavml2024.txt
+1,2024,paper,Multimodal Integration in Audio-Visual Speech Recognition --- How Far Are We From Human-Level Robustness?,Marianne Schweitzer; Anna Montagnini; Abdellah Fourtassi; Thomas Schatz,,,behavml2024.txt
+1,2024,paper,Principles of Animal Cognition for LLM Evaluations: A Case Study on Transitive Inference,Sunayana Rane; Cyrus Kirkman; Amanda Royka; Graham Todd; Ryan Law; Jacob Foster; Erica Cartmill,,,behavml2024.txt
+1,2024,paper,Comparing Human and LLM Ratings of Music-Recommendation Quality with User Context,Sherol Chen; Yuri Vasilevski; Andrew Lampinen; Amnah Ahmad; Ndaba Ndebele; Sally Goldman; Michael Mozer; Jie Ren,,,behavml2024.txt
+1,2024,paper,Using LLMs to Model the Beliefs and Preferences of Targeted Populations,Keiichi Namikoshi; Alexandre Filipowicz; David Shamma; Rumen Iliev; Candice Hogan; Nikos Arechiga,,,behavml2024.txt
+1,2024,paper,Designing Algorithmic Delegates,Sophie Greenwood; Karen Levy; Solon Barocas; Jon Kleinberg; Hoda Heidari,,,behavml2024.txt
+1,2024,paper,Outcome-Irrelevant and State-Independent Learning Mechanisms in Human Reinforcement Learning,Ido Ben-Artzi; Nitzan Shahar,,,behavml2024.txt
+1,2024,paper,Modulating Language Model Experiences through Frictions,Katie Collins; Valerie Chen; Ilia Sucholutsky; Hannah Rose Kirk; Malak Sadek; Holli Sargeant; Ameet Talwalkar; Adrian Weller; Umang Bhatt,,,behavml2024.txt
+1,2024,paper,Rediscovering the Latent Dimensions of Personality with Large Language Models as Trait Descriptors,Joseph Suh; Suhong Moon; Minwoo Kang; David Chan,,,behavml2024.txt
+1,2024,paper,LLM to Bridge Human Instructions with a Dynamic Symbolic Representation in Hierarchical Reinforcement Learning,Sao Mai Nguyen; Mehdi Zadem; Zihe Ji,,,behavml2024.txt
+1,2024,paper,From Text to Emoji: How PEFT-Driven Personality Manipulation Unleashes the Emoji Potential in LLMs,Navya Jain; Zekun Wu; CRISTIAN VILLALOBOS; Airlie Hilliard; Adriano Koshiyama; Emre Kazim; Philip Treleaven,,,behavml2024.txt
+1,2024,paper,Evidence from the Synthetic Laboratory: Language Models as Auction Participants,Kehang Zhu; John Horton; Yanchen Jiang; David Parkes; Anand Shah,,,behavml2024.txt
+1,2024,paper,Rational Metareasoning for Large Language Models,Camillo Nicolò De Sabbata; Ted Sumers; Tom Griffiths,,,behavml2024.txt
+1,2024,paper,Integrating Preference-Aware Modeling of Human Spatial Behavior in Cyber-Physical-Human Systems,Maral Doctorarastoo; Katherine Flanigan; Mario Berges; Christopher McComb,,,behavml2024.txt
+1,2024,paper,PAL: Pluralistic Alignment Framework for Learning from Heterogeneous Preferences,Daiwei Chen; Yi Chen; Aniket Rege; Ramya Korlakai Vinayak,,,behavml2024.txt
+1,2024,paper,Does GPT Really Get It? A Hierarchical Scale to Quantify Human and AI's Understanding of Algorithms,Mirabel Reid; Santosh Vempala,,,behavml2024.txt
+1,2024,paper,CoS: Enhancing Personalization with Context Steering,Sashrika Pandey; Jerry He; Mariah Schrum; Anca Dragan,,,behavml2024.txt
+1,2024,paper,Impact of a biomimetic training regimen based on early visual experience on neural network organization and behavior,Marin Vogelsang; Lukas Vogelsang; Gordon Pipa; Sidney Diamond; Pawan Sinha,,,behavml2024.txt
+1,2024,paper,An Experimental Study of Competitive Market Behavior Through LLMs,Jingru (Jessica) Jia; Zehua Yuan,,,behavml2024.txt
+1,2024,paper,Selective Preference Aggregation,Shreyas Kadekodi; Hayden McTavish; Berk Ustun,,,behavml2024.txt
+1,2024,paper,Principled probing of foundation models in the auditory modality,Etienne Bost; Mitsuko Aramaki; Richard Kronland-Martinet; Sølvi Ystad; Thierry Artières; Thomas Schatz,,,behavml2024.txt
+1,2024,paper,Meaning Through Motion: DUET – A Multimodal Dataset for Kinesics Analysis in Dyadic Activities,Cheyu Lin; Katherine Flanigan; Sirajum Munir,,,behavml2024.txt
+1,2024,paper,Helping People Predict Agent Behaviors by Operationalizing the Variation Theory of Learning,Tiffany Horter; Serena Booth; Vinitha Gadiraju,,,behavml2024.txt
+1,2024,paper,WildFeedback: Aligning LLMs With In-situ User Interactions And Feedback,Taiwei Shi; Zhuoer Wang; Longqi Yang; Ying-Chun Lin; Zexue He; Mengting Wan; Pei Zhou; Sujay Kumar Jauhar; Xiaofeng Xu; XIA SONG; Jennifer Neville,,,behavml2024.txt
+1,2024,session,Talks and panels,,,,behavml2024.txt
+1,2024,talk,pSAE-chiatry: Utilizing Sparse Autoencoders to Uncover Mental-Health-Related Features in Language Models,Declan Grabb,Talks and panels,,behavml2024.txt
+1,2024,session,Organizers,,,,behavml2024.txt
+1,2024,talk,Organizing committee,Keyon Vafa (organizer); Serina Chang (organizer); Katie Collins (organizer); Diag Davenport (organizer); Katy Gero (organizer); Jon Kleinberg (organizer); Ilia Sucholutsky (organizer); Kawin Ethayarajh (organizer),Organizers,,behavml2024.txt

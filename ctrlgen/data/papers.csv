@@ -1,0 +1,27 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,Sound-Guided Semantic Image Manipulation,SEUNG HYUN LEE; Sang Ho Yoon; Jinkyu Kim; Sangpil Kim,,,ctrlgen2021.txt
+1,2021,paper,PPL-MCTS: Constrained Textual Generation Through Discriminator-Guided Decoding,Antoine Chaffin; Vincent Claveau; Ewa Kijak,,,ctrlgen2021.txt
+1,2021,paper,Hamiltonian prior to Disentangle Content and Motion in Image Sequences,Asif Khan; Amos Storkey,,,ctrlgen2021.txt
+1,2021,paper,Controlled Cue Generation for Play Scripts,Alara Dirik; Hilal Dönmez; Pinar Yanardag,,,ctrlgen2021.txt
+1,2021,paper,Controlling Conditional Language Models with Distributional Policy Gradients,Tomasz Korbak; Hady Elsahar; Germán Kruszewski; Marc Dymetman,,,ctrlgen2021.txt
+1,2021,paper,Towards Unsupervised Content Disentanglement in Sentence Representations via Syntactic Roles,Ghazi FELHI; Joseph Roux; Djame Seddah,,,ctrlgen2021.txt
+1,2021,paper,Diamond in the rough: Improving image realism by traversing the GAN latent space,Jeffrey Wen; Fabian Benitez-Quiroz; Qianli Feng; Aleix Martinez,,,ctrlgen2021.txt
+1,2021,paper,Sampling from Discrete Energy-Based Models with Quality/Efficiency Trade-offs,Bryan Eikema; Germán Kruszewski; Hady Elsahar; Marc Dymetman,,,ctrlgen2021.txt
+1,2021,paper,XCI-Sketch: Extraction of Color Information from Images for Generation of Colored Outlines and Sketches,V MANUSHREE; Sameer Saxena; Parna Chowdhury; MANISIMHA VARMA MANTHENA; Harsh Rathod; Ankita Ghosh; Sahil Khose,,,ctrlgen2021.txt
+1,2021,paper,Continuous Emotion Transfer Using Kernels,Alex Lambert; Sanjeel Parekh; Zoltan Szabo; Florence d'Alché-Buc,,,ctrlgen2021.txt
+1,2021,paper,Self-supervised Enhancement of Latent Discovery in GANs,ADARSH KAPPIYATH; Silpa Vadakkeeveetil Sreelatha,,,ctrlgen2021.txt
+1,2021,paper,Learning to Compose Visual Relations,Nan Liu; Shuang Li; Yilun Du,,,ctrlgen2021.txt
+1,2021,paper,Learning Representations for Zero-Shot Image Generation without Text,Gautam Singh; Fei Deng; Sungjin Ahn,,,ctrlgen2021.txt
+1,2021,paper,C^3: Contrastive Learning for Cross-domain Correspondence in Few-shot Image Generation,Hyukgi Lee; Gi-Cheon Kang; Chang-Hoon Jeong; Hanwool Sul; Byoung-Tak Zhang,,,ctrlgen2021.txt
+1,2021,paper,MIDI-DDSP: Hierarchical Modeling of Music for Detailed Control,Yusong Wu; Ethan Manilow; Kyle Kastner; Tim Cooijmans; Aaron Courville; Cheng-Zhi Anna Huang; Jesse Engel,,,ctrlgen2021.txt
+1,2021,paper,Neural Abstructions: Abstractions that Support Construction for Grounded Language Learning,Kaylee Burns; Christopher D Manning; Li Fei-Fei,,,ctrlgen2021.txt
+1,2021,paper,Fair Data Generation using Language Models with Hard Constraints,SK Mainul Islam; Abhinav Nagpal; Balaji Ganesan; Pranay Lohia,,,ctrlgen2021.txt
+1,2021,paper,Robust Text Generation using Sequence-to-Sequence Pre-Training,Nishtha Madaan; Srikanta Bedathur,,,ctrlgen2021.txt
+1,2021,paper,LUMINOUS: Indoor Scene Generation for Embodied AI Challenges,Yizhou Zhao; Kaixiang Lin; Zhiwei Jia; Qiaozi Gao; Govindarajan Thattai; Jesse Thomason; Gaurav Sukhatme,,,ctrlgen2021.txt
+1,2021,session,Talks and panels,,,,ctrlgen2021.txt
+1,2021,invited,Disentanglement for Controllable Image Generation,Irina Higgins,Talks and panels,,ctrlgen2021.txt
+1,2021,invited,Generating and Editing Images Using StyleGAN and CLIP,Or Patashnik,Talks and panels,,ctrlgen2021.txt
+1,2021,invited,Controllable Text Generation with Multiple Constraints,Yulia Tsvetkov,Talks and panels,,ctrlgen2021.txt
+1,2021,talk,Controllable Paraphrase Generation with Multiple Types of Constraints,Gwénolé Lecorvé,Talks and panels,,ctrlgen2021.txt
+1,2021,session,Organizers,,,,ctrlgen2021.txt
+1,2021,talk,Organizing committee,Steven Y. Feng (organizer); Dor Arad Hudson (organizer); Tatsunori Hashimoto (organizer); DONGYEOP Kang (organizer); Varun Prashant Gangal (organizer); Anusha Balakrishnan (organizer); Joel Tetreault (organizer),Organizers,,ctrlgen2021.txt

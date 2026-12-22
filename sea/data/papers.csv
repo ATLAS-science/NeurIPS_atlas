@@ -1,0 +1,103 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,Shop-R1: Rewarding LLMs to Simulate Human Behavior in Online Shopping via Reinforcement Learning,Yimeng Zhang; Ziyi Wang; Yuxuan Lu; Simon Zhan; Dakuo Wang,,,sea2025.txt
+1,2025,paper,GEM: A Gym for Agentic LLMs,Zichen Liu; Anya Sims; Keyu Duan; Changyu CHEN; Haotian Xu; Simon Yu; Chenmien Tan; Shaopan Xiong; Weixun Wang; Bo Liu; Hao Zhu; Weiyan Shi; Diyi Yang; Wee Sun Lee; Min Lin,,,sea2025.txt
+1,2025,paper,VideoAgent2: Enhancing the LLM-Based Agent System for Long-Form Video Understanding by Uncertainty-Aware CoT,zhuo zhi; Qiangqiang Wu; Minghe Shen; Wenbo Li; Yinchuan Li; Kun Shao; Kaiwen Zhou,,,sea2025.txt
+1,2025,paper,YuLan-OneSim: Towards the Next Generation of Social Simulator with Large Language Models,Lei Wang; Heyang Gao; Xiaohe Bo; Xu Chen; Ji-Rong Wen,,,sea2025.txt
+1,2025,paper,Shaping Smart Personal Assistants through Generative Interactive Environments for Scalable Design and Evaluation,Ziyi Xuan; Yiwen Wu; Vinod Namboodiri; Yu Yang,,,sea2025.txt
+1,2025,paper,Mobile-Agent-E: Self-Evolving Mobile Assistant for Complex Tasks,Zhenhailong Wang; Haiyang Xu; Junyang Wang; Xi Zhang; Ming Yan; Ji Zhang; Fei Huang; Heng Ji,,,sea2025.txt
+1,2025,paper,"Model Context Protocol for Vision Agents: Schema, Memory, and World Model Implications",Aditi Tiwari; Akshit Bhalla,,,sea2025.txt
+1,2025,paper,IndusGCC: A Data Benchmark and Evaluation Framework for GUI-Based General Computer Control in Industrial Automation,Xiaoran Yang; Yuyang Du; Kexin Chen; Soung Chang Liew; Jiamin Lu; Ziyu Guo; Xiaoyan Liu; Qun Yang; Shiqi XU; Xingyu Fan; Yuchen Pan; Taoyong Cui; Hongyu Deng; Boris Düdder; Jianzhang Pan; Qun Fang; Pheng-Ann Heng,,,sea2025.txt
+1,2025,paper,BrowseMaster: Towards Scalable Web Browsing via Tool-Augmented Programmatic Agent Pair,Xianghe Pang; Shuo Tang; Rui Ye; Yuwen Du; Du Yaxin; Siheng Chen,,,sea2025.txt
+1,2025,paper,Paper2Video: Automatic Video Generation from Scientific Papers,Zeyu Zhu; Kevin Qinghong Lin; Mike Zheng Shou,,,sea2025.txt
+1,2025,paper,Verifiable Chemical Reasoning through Tool-Calling Agentic Workflow,Gabrielle Gaudeau; Shinnosuke Tanaka; Defne Circi; Ian Kennedy; Movina Moses; Mohab Elkaref,,,sea2025.txt
+1,2025,paper,Beyond Fixed Tasks: Unsupervised Environment Design for Task-Level Pairs,Daniel Furelos-Blanco; Charles Pert; Frederik Kelbel; Alexander Spies; Alessandra Russo; Michael Dennis,,,sea2025.txt
+1,2025,paper,SpatialThinker: Reinforcing 3D Reasoning in Multimodal LLMs via Spatial Rewards,Hunar Batra; Haoqin Tu; Hardy Chen; Yuanze Lin; Cihang Xie; Ronald Clark,,,sea2025.txt
+1,2025,paper,What Limits Agentic Systems Efficiency?,Song Bian; Minghao Yan; Anand Jayarajan; Gennady Pekhimenko; Shivaram Venkataraman,,,sea2025.txt
+1,2025,paper,MAPGD: Multi-Agent Prompt Gradient Descent for Collaborative Prompt Optimization,Yichen Han; Bojun Liu; Zhengpeng zhou; Guanyu Liu; Zeng Zhang; Yang Yang; Wenli Wang; Isaac Shi; Yunyan Zhang; Lewei He; TIANYU SHI,,,sea2025.txt
+1,2025,paper,Vision-Language Models Unlock Task-Centric Latent Actions,Alexander Nikulin; Ilya Zisman; Albina Klepach; Denis Tarasov; Alexander Derevyagin; Andrei Polubarov; Nikita Lyubaykin; Vladislav Kurenkov,,,sea2025.txt
+1,2025,paper,Automated Specialization of Stateful Agent Systems,Myan Vu; Harrish Ayyanar; PANG JIANG; Anwiketh Reddy; Mayank Goel; Kevin Zhu,,,sea2025.txt
+1,2025,paper,Ludax: A GPU-Accelerated Domain Specific Language for Board Games,Graham Todd; Alexander Padula; Dennis Soemers; Julian Togelius,,,sea2025.txt
+1,2025,paper,The Influence of Scaffolds on Coordination Scaling Laws in LLM Agents,Mariana Meireles; Niklas Lauffer; Rupali Bhati; Cameron Allen,,,sea2025.txt
+1,2025,paper,Faithful Simulation of User–Agent–Environment Interactions for Scalable LLM Agent Evaluation,Aleksei Kudrinskii; Saibo Geng; Luca Beurer-Kellner; Marc Fischer,,,sea2025.txt
+1,2025,paper,ReMAC: Large Language Model-Driven Reward Design for Multi-Agent Manipulation Collaboration,Pengyi Li; Hongyao Tang; Yifu Yuan; Jianye Hao,,,sea2025.txt
+1,2025,paper,DefenderBench: A Toolkit for Evaluating Language Agents in Cybersecurity Environments,Chiyu Zhang; Marc-Alexandre Côté; Michael Albada; Anush Sankaran; Jack Stokes; Tong Wang; Amir Abdi; William Blum; Muhammad Abdul-Mageed,,,sea2025.txt
+1,2025,paper,Enabling User-Created Multi-Agent Simulations: Interactive and Customizable 2D Environments to Study Team Dynamics with LLM Agents,Mohammed Almutairi; Charles Chiang; Haoze Guo; Nandini Banerjee; Maria Milkowski; Daniel Nguyen; Michael Yankoski; Tim Weninger; Svitlana Volkova; Trenton W. Ford; Diego Gomez-Zara,,,sea2025.txt
+1,2025,paper,GR-Agent: Adaptive Graph Reasoning Agent under Incomplete Knowledge,Dongzhuoran Zhou; Yuqicheng Zhu; Xiaxia Wang; Hongkuan Zhou; Jiaoyan Chen; Steffen Staab; Yuan He; Evgeny Kharlamov,,,sea2025.txt
+1,2025,paper,"Scaling Environments for LLM Agents: Fundamentals, Approaches, and Future Directions",Yuchen Huang; Sijia Li; Zhiyuan Fan; Minghao LIU; Wei Liu; Yi R. (May) Fung,,,sea2025.txt
+1,2025,paper,WebArena Verified: Reliable Evaluation for Web Agents,Amine El hattami; Megh Thakkar; Nicolas Chapados; Chris Pal,,,sea2025.txt
+1,2025,paper,Scaling Open-Ended Reasoning to Predict the Future,Nikhil Chandak; Shashwat Goel; Ameya Prabhu; Moritz Hardt; Jonas Geiping,,,sea2025.txt
+1,2025,paper,Are LLMs Generalist Hanabi Agents?,Mahesh Ramesh; Aswinkumar Ramkumar; Pavan Thodima; Kaousheik Jayakumar; Aniket Rege,,,sea2025.txt
+1,2025,paper,Protein Design with Agent Rosetta: A Case Study for Specialized Scientific Agents,Jacopo Teneggi; Tanya Marwah; Alberto Bietti; P. Renfrew; Vikram Mulligan; Siavash Golkar,,,sea2025.txt
+1,2025,paper,SimuGen: Multi-modal Agentic Framework for Constructing Block Diagram-Based Simulation Models,Xinxing Ren; Qianbo Zang; Zekun Guo,,,sea2025.txt
+1,2025,paper,Scaling Multi-Agent Coordination Through Explicit Intention Communication,Brennen Hill; Mant Wei; Jishnuanandh Thangavel,,,sea2025.txt
+1,2025,paper,RAISE: Reliable Agent Improvement via Simulated Experience,Sahar Omidi Shayegan; Joshua Meyer; Victor Shih; Sebastian Sosa; Tianyi Peng; Kostis Kaffes; Eugene Wu; Andi Partovi; Mehdi Jamei,,,sea2025.txt
+1,2025,paper,You Don't Know Until You Click: Automated GUI Testing for Production-Ready Software Evaluation,Yutong Bian; Xianhao Lin; Yupeng Xie; Tianyang Liu; Mingchen Zhuge; Siyuan Lu; Haoming Tang; Jinlin Wang; Jiayi Zhang; Jiaqi Chen; Robert Tang; Yongxin Ni; Hong; Chenglin Wu,,,sea2025.txt
+1,2025,paper,Characterizing Deep Research: A Benchmark and Formal Definition,Abhinav Java; Ashmit Khandelwal; Sukruta Midigeshi; Aaron Halfaker; Amit Deshpande; Navin Goyal; Ankur Gupta; Nagarajan Natarajan; Amit Sharma,,,sea2025.txt
+1,2025,paper,Survival of the Useful: Evolutionary Boids as a Sandbox for Agent Societies,Xisen Wang; Qi Zhang,,,sea2025.txt
+1,2025,paper,CoLLAB: A Framework for Designing Scalable Benchmarks for Agentic LLMs,Saaduddin Mahmud; Eugene Bagdasarian; Shlomo Zilberstein,,,sea2025.txt
+1,2025,paper,MCP-Bench: Benchmarking Tool-Using LLM Agents with Complex Real-World Tasks via MCP Servers,Zhenting Wang; Qi Chang; Hemani Patel; Shashank Biju; Cheng-En Wu; Quan Liu; Aolin Ding; Alireza Rezazadeh; ANKIT PARAG SHAH; Yujia Bao; Eugene Siow,,,sea2025.txt
+1,2025,paper,AgentSynth: Scalable Task Generation for Generalist Computer-Use Agents,Jingxu Xie; Dylan Xu; Xuandong Zhao; Dawn Song,,,sea2025.txt
+1,2025,paper,Licence to Scale: A Microservice Simulation Environment for Benchmarking Agentic AI,Christopher Lohse; Adrian Selk; Amadou Ba; Jonas Wahl; Marco Ruffini,,,sea2025.txt
+1,2025,paper,Thinking vs. Doing: Agents that Reason by Scaling Test-Time Interaction,Junhong Shen; Hao Bai; Lunjun Zhang; Yifei Zhou; Amrith Setlur; Peter Tong; Diego Caples; Nan Jiang; Tong Zhang; Ameet Talwalkar; Aviral Kumar,,,sea2025.txt
+1,2025,paper,RPGBENCH: Evaluating Large Language Models as Role-Playing Game Engines,Pengfei Yu; Dongming Shen; Silin Meng; Jaewon Lee; Weisu Yin; Andrea Cui; Zhenlin Xu; Yi Zhu; Xingjian Shi; Mu Li; Alexander Smola,,,sea2025.txt
+1,2025,paper,What Limits Virtual Agent Application? OmniBench: A Scalable Multi-Dimensional Benchmark for Essential Virtual Agent Capabilities,Wendong Bu; Yang Wu; Qifan Yu; Minghe Gao; Bingchen Miao; Zhenkui Zhang; Kaihang Pan; Yunfei Li; Mengze Li; Wei Ji; Juncheng Li; Siliang Tang; Yueting Zhuang,,,sea2025.txt
+1,2025,paper,MAS-ZERO: Designing Multi-Agent Systems with Zero Supervision,Zixuan Ke; Austin Xu; Yifei Ming; Xuan Phi Nguyen; Caiming Xiong; Shafiq Joty,,,sea2025.txt
+1,2025,paper,Mobile-Agent-V: A Video-Guided Approach for Effortless and Efficient Operational Knowledge Injection in Mobile Automation,Junyang Wang; Haiyang Xu; Xi Zhang; Ming Yan; Ji Zhang; Fei Huang; Jitao Sang,,,sea2025.txt
+1,2025,paper,"LLMs as Scalable, General-Purpose Simulators For Evolving Digital Agent Training",Yiming Wang; Da Yin; Yuedong Cui; Zhiqian Li; Ruichen Zheng; Johnson Lin; Di Wu; Xueqing Wu; Chenchen Ye; Yu Zhou; Kai-Wei Chang,,,sea2025.txt
+1,2025,paper,GLEE: A Unified Framework and Benchmark for Language-based Economic Environments,Eilam Shapira; Omer Madmon; Itamar Reinman; Samuel Amouyal; Roi Reichart; Moshe Tennenholtz,,,sea2025.txt
+1,2025,paper,Enabling multi-agent collaboration in knowledge graph environments,Iñaki Arango; Ayush Noori; Lucas Vittor; Joaquin Polonuer; Marinka Zitnik,,,sea2025.txt
+1,2025,paper,Structured Response Diversity with Mutual Information,Devan Shah; Owen Yang; Daniel Yang; Chongyi Zheng; Benjamin Eysenbach,,,sea2025.txt
+1,2025,paper,Agent Context Protocols Enhance Collective Inference,Arjun Beniwal; Devansh Bhardwaj; Shreyas Chaudhari; Ashwin Kalyan; Tanmay Rajpurohit; Karthik Narasimhan; Ameet Deshpande; Vishvak Murahari,,,sea2025.txt
+1,2025,paper,When Agents go Astray: Course-Correcting SWE Agents with PRMs,Shubham Gandhi; Jason Tsay; Jatin Ganhotra; Kiran Kate; Yara Rizk,,,sea2025.txt
+1,2025,paper,RealWebAssist: A Benchmark for Long-Horizon Web Assistance with Real-World Users,Suyu Ye; Haojun Shi; Darren Shih; Hyokun Yun; Tanya Roosta; Tianmin Shu,,,sea2025.txt
+1,2025,paper,All Life is Problem Creation: Learning to Generate Environments that Maximize Performance Gain,Titas Anciukevicius; Yuhui Wang; Piotr Piękos; Nanbo Li; Wenyi Wang; Jürgen Schmidhuber,,,sea2025.txt
+1,2025,paper,GroundedPRM: Tree-Guided and Fidelity-Aware Process Reward Modeling for Step-Level Reasoning,Yao Zhang; Yu Wu; Haowei Zhang; Weiguo Li; Haokun Chen; Guohao Li; Zhen Han; Volker Tresp,,,sea2025.txt
+1,2025,paper,Traxgen: Ground-Truth Trajectory Generation for AI Agent Evaluation,Maria Emilia Mazzolenis; Ruirui Zhang,,,sea2025.txt
+1,2025,paper,Go-Browse: Training Web Agents with Structured Exploration,Apurva Gandhi; Graham Neubig,,,sea2025.txt
+1,2025,paper,Player-Coach Teamwork: Multi-agent Collaboration for Improving LLM Reasoning,Heewon Park; Minhae Kwon,,,sea2025.txt
+1,2025,paper,On the Importance of Task Complexity in Evaluating LLM-Based Multi-Agent Systems,Bohan Tang; Huidong Liang; Keyue Jiang; Xiaowen Dong,,,sea2025.txt
+1,2025,paper,PuzzleJAX: A Benchmark for Reasoning and Learning,Sam Earle; Graham Todd; Yuchen Li; Ahmed Khalifa; Zehua Jiang; Muhammad Umair Nasir; Andrzej Banburski; Julian Togelius,,,sea2025.txt
+1,2025,paper,"OPeRA: A Dataset of Observation, Persona, Rationale, and Action for Evaluating LLMs on Human Online Shopping Behavior Simulation",Ziyi Wang; Yuxuan Lu; Wenbo Li; Amirali Amini; Bo Sun; Yakov Bart; Weimin Lyu; Jiri Gesi; Tian Wang; Jing Huang; Yu Su; Upol Ehsan; Malihe Alikhani; Toby Li; Lydia Chilton; Dakuo Wang,,,sea2025.txt
+1,2025,paper,Towards Agents That Know When They Don't Know: Uncertainty as a Control Signal for Structured Reasoning,Josefa Stoisser; Marc Martell; Lawrence Phillips; Gianluca Mazzoni; Lea Harder; Philip Torr; Jesper Ferkinghoff-Borg; Kaspar Märtens; Julien Fauqueur,,,sea2025.txt
+1,2025,paper,A Multi-agent Reasoning Framework for Video Question Answering,Abhi Kamboj; Gaurav Kumar; Krista Holden; Madhumitha Saravanan; Pradyumna Narayana,,,sea2025.txt
+1,2025,paper,Natural Language Grounded Reinforcement Learning for Clinical Decision-Making in Virtual Patient Simulations,Niyel Hassan; Benjamin Liu; Chieh-Cheng Tsai; Jeffrey Jopling; Dana Lin; Edward Melcer; Cara Liebert,,,sea2025.txt
+1,2025,paper,MEMTRACK: Evaluating Long-Term Memory and State Tracking in Multi-Platform Dynamic Agent Environments,Darshan Deshpande; Varun Gangal; Hersh Mehta; Jędrzej Rosłaniec; Anand Kannappan; Rebecca Qian; Peng Wang,,,sea2025.txt
+1,2025,paper,"See, Think, Act: Online Shopper Behavior Simulation with VLM Agents",Yimeng Zhang; Ziyi Wang; Yuxuan Lu; Simon Zhan; Jing Huang; Dakuo Wang,,,sea2025.txt
+1,2025,paper,Exploring Personality Trait Change of LLM-Based AI Systems,Yuhan Ma; Junjie Wang,,,sea2025.txt
+1,2025,paper,When Developer Aid Becomes Security Debt: A Systematic Analysis of Insecure Behaviors in LLM Coding Agents,Matous Kozak; Roshanak Zilouchian Moghaddam; Kalpathy Sivaraman,,,sea2025.txt
+1,2025,paper,MCP-Universe: Benchmarking Large Language Models with Real-World Model Context Protocol Servers,Ziyang Luo; Zhiqi Shen; Wenzhuo Yang; Zirui Zhao; Prathyusha Jwalapuram; Amrita Saha; Doyen Sahoo; Silvio Savarese; Caiming Xiong; Junnan Li,,,sea2025.txt
+1,2025,paper,LLM Economist: Large Population Models and Mechanism Design in Multi-Agent Generative Simulacra,Seth Karten; Wenzhe Li; Zihan Ding; Samuel Kleiner; Yu Bai; Chi Jin,,,sea2025.txt
+1,2025,paper,UserBench: An Interactive Gym Environment for User-Centric Agents,Cheng Qian; Zuxin Liu; Akshara Prabhakar; Zhiwei Liu; Jianguo Zhang; Haolin Chen; Heng Ji; Weiran Yao; Shelby Heinecke; Silvio Savarese; Huan Wang,,,sea2025.txt
+1,2025,paper,Code2MCP: Transforming Code Repositories into MCP Services,Chaoqian Ouyang; Ling YUE; Shimin DI; Libin Zheng; Shaowu Pan; Min-Ling Zhang,,,sea2025.txt
+1,2025,paper,Examining the Vulnerability of Multi-Agent Medical Systems to Human Interventions for Clinical Reasoning,Benjamin Liu; Dillon Mehta; Rishi Malhotra; Adam Zobian; Yong Tan; Samir Chopra; Daniella Rand; Natalie Pang; Abhiram Gudimella; Raghav Thallapragada; Derek Jiu; Prisha Shah; Kevin Zhu,,,sea2025.txt
+1,2025,paper,Learning to Make Friends: Coaching LLM Agents toward Emergent Social Ties,Philipp Schneider; LIN TIAN; Marian-Andrei Rizoiu,,,sea2025.txt
+1,2025,paper,EVOLVE-MEM: A Self-Adaptive Hierarchical Memory Architecture for Next-Generation Agentic AI Systems,Rishi Ashish Shah; Ujjwal Kakar; Shashvat Singhal; Dinesh Vishwakarma,,,sea2025.txt
+1,2025,paper,ChinaTravel: An Open-Ended Benchmark for Language Agents in Chinese Travel Planning,Jie-Jing Shao; Bowen Zhang; Xiao-Wen Yang; Baizhi Chen; Siyu Han; Wen-Da Wei; Guohao Cai; Zhenhua Dong; Lan-Zhe Guo; Yu-Feng Li,,,sea2025.txt
+1,2025,paper,Fathom-Search-4B: Scaling DeepSearch Reasoning Capabilities via RL,Shreyas Singh; Pradeep Moturi; Kunal Singh,,,sea2025.txt
+1,2025,paper,"Similar: A Step-Wise, Multi-Dimensional Reward Model for Virtual Agent Learning and Reasoning",Bingchen Miao; Yang Wu; Minghe Gao; Qifan Yu; Wendong Bu; Wenqiao Zhang; Yunfei Li; Siliang Tang; Tat-Seng Chua; Juncheng Li,,,sea2025.txt
+1,2025,paper,Two Heads are Better Than One: Test-time Scaling of Multi-agent Collaborative Reasoning,Can Jin; Hongwu Peng; Qixin Zhang; Yujin Tang; Tong Che; Dimitris Metaxas,,,sea2025.txt
+1,2025,paper,MIRAI: Evaluating LLM Agents for International Event Forecasting,Chenchen Ye; Ziniu Hu; Yihe Deng; Zijie Huang; Mingyu Derek Ma; Yanqiao Zhu; Wei Wang,,,sea2025.txt
+1,2025,paper,Anemoi: An Agentic Framework for Weather Science,Sumanth Varambally; Marshall Fisher; Jas Thakker; Vivian Chen; Zhirui Xia; Ruijia Niu; Yasaman Jafari; Veeramakali Manivannan; Zachary Novack; Luyu Han; Srikar Eranky; Salva Rühling Cachay; Taylor Berg-Kirkpatrick; Duncan Watson-Parris; Yian Ma; Rose Yu,,,sea2025.txt
+1,2025,paper,SEA: Stateful Execution Environment for Conversational Big Data Analytics,Rohit Kumar; Ajay Anil Kumar,,,sea2025.txt
+1,2025,paper,BoxingGym: Benchmarking Progress in Automated Experimental Design and Model Discovery,Kanishk Gandhi; Michael Li; Lyle Goodyear; Agam Bhatia; Ying Li; Aditi Bhaskar; Mohammed Zaman; Noah Goodman,,,sea2025.txt
+1,2025,paper,SEDM: Scalable Self-Evolving Distributed Memory for Agents,Haoran Xu; Jiacong Hu; ZHANG Ke; Lei Yu; Yuxin Tang; Xinyuan Song; Yiqun Duan; Lynn Ai; TIANYU SHI,,,sea2025.txt
+1,2025,paper,CUBE: Collaborative Multi-Agent Block-Pushing Environment for Collective Planning with LLM Agents,Hanqing Yang; Narjes Nourzad; Shiyu Chen; Carlee Joe-Wong,,,sea2025.txt
+1,2025,paper,AgentyxCrypt: Advancing Privacy and (Secure) Computation in AI Agent Collaboration,Harish Karthikeyan; Yue Guo; Udari Sehwag; Leo de Castro; Antigoni Polychroniadou; Leo Ardon; Sumitra Ganesh,,,sea2025.txt
+1,2025,paper,Revisiting Uncertainty Estimation and Calibration of Large Language Models,Linwei Tao; Yi-Fan Yeh; Minjing Dong; Tao Huang; Jialin Yu; Philip Torr; Chang Xu,,,sea2025.txt
+1,2025,session,Talks and panels,,,,sea2025.txt
+1,2025,invited,Open Problems and Interesting Directions for Open-Ended Agents,Edward Grefenstette,Talks and panels,,sea2025.txt
+1,2025,invited,"A look back on Gaia, and what's next on evaluations for frontier agents",Grégoire Mialon,Talks and panels,,sea2025.txt
+1,2025,invited,SIMA 2: A Generalist Embodied Agent for Virtual Worlds,Joe Marino,Talks and panels,,sea2025.txt
+1,2025,invited,Automated Algorithmic Discovery for AI Research,Deepak Nathani,Talks and panels,,sea2025.txt
+1,2025,invited,Terminal Bench 2.0 and Harbor: Lessons from Writing and Running Agentic Evals,Mike Merrill,Talks and panels,,sea2025.txt
+1,2025,invited,Towards Future-proof Benchmarks for Digital Agents,Shuyan Zhou,Talks and panels,,sea2025.txt
+1,2025,talk,PrivacyMAS: A Privacy-Preserving Multi-Agent System Framework,Maryam Fatima,Talks and panels,,sea2025.txt
+1,2025,talk,Scaling Environments for Organoid Intelligence with LLM-Automated Design and Plasticity-Based Evaluation,Brennen Hill,Talks and panels,,sea2025.txt
+1,2025,talk,Scaling Environment Complexity for MARL Curricula via Learned Adversarial Procedural Generation,Brennen Hill,Talks and panels,,sea2025.txt
+1,2025,talk,Steering Diffusion Policies with Value-Guided Denoising,Hanming Ye,Talks and panels,,sea2025.txt
+1,2025,talk,VendiRL: A Framework for Self-Supervised Reinforcement Learning of Diversely Diverse Skills,Erik Lintunen,Talks and panels,,sea2025.txt
+1,2025,talk,Agentic Persona Control and Task State Tracking for Realistic User Simulation in Interactive Scenarios,Hareesh Karthik,Talks and panels,,sea2025.txt
+1,2025,talk,TutorTest: Evaluating Language Model-based Tutoring Policies Using Surrogate Tasks,Aishwarya Mandyam,Talks and panels,,sea2025.txt
+1,2025,panel,"DEBATE: A Large-Scale Benchmark for Role-Playing LLM Agents in Multi-Agent, Long-Form Debates",Yun-Shiuan Chuang; Ruixuan Tu; Chengtao Dai; Smit Vasani; Binwei Yao; Michael Tessler; Sijia Yang; Dhavan Shah; Robert Hawkins; Junjie Hu; Timothy T Rogers,Talks and panels,,sea2025.txt
+1,2025,session,Organizers,,,,sea2025.txt
+1,2025,talk,Organizing committee,Yuan He (organizer); Guohao Li (organizer); Yi R. (May) Fung (organizer); Qingyun Wang (organizer); Fangru Lin (organizer); Xingyue Huang (organizer); Alisia Lupidi (organizer); Yusheng Su (organizer); Ziyu Ye (organizer); Da Yin (organizer); Ziyi Yang (organizer); Jialin Yu (organizer); Sunando Sengupta (organizer); Rishabh Agarwal (organizer); Bernard Ghanem (organizer); Animashree Anandkumar (organizer); Philip Torr (organizer); yuqin xie (organizer),Organizers,,sea2025.txt

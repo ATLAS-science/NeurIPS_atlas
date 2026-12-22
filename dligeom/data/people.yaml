@@ -1,0 +1,29 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alexander-alemi-dblpbgaxibfi, dblp: "160/8158"}
+  - {id: name:alexander-rakhlin-dblpfjxeah, dblp: "59/407"}
+  - {id: name:dhagash-mehta-dblpbfbxggga, dblp: "151/6660"}
+  - {id: name:frank-nielsen-dblpnxfranknielsen, dblp: "n/FrankNielsen"}
+  - {id: name:gintare-karolina-dziugaite-dblpbgdxbhhe, dblp: "163/1774"}
+  - {id: name:greg-ver-steeg-dblpicxjafi, dblp: "82/9058"}
+  - {id: name:guido-montufar-dblpehxjehd, dblp: "47/9473"}
+  - {id: name:mahito-sugiyama-dblpafxiecb, dblp: "05/8421"}
+  - {id: name:marco-gori-dblpgxmarcogori, dblp: "g/MarcoGori"}
+  - {id: name:prasad-cheema-dblpbiixcibd, dblp: "188/2813"}
+  - {id: name:pratik-chaudhari-dblpcbxjdcc, dblp: "21/9322"}
+  - {id: name:rob-brekelmans-dblpcahxhifg, dblp: "207/7856"}
+  - {id: name:shun-ichi-amari-dblpbbxdcga, dblp: "11/3260"}
+  - {id: name:stefano-soatto-dblpaixbcgc, dblp: "08/1262"}
+  - {id: name:tian-han-dblpgfxeagfyb, dblp: "65/4065-1"}
+  - {id: name:varun-jog-dblpbbhxdfac, dblp: "117/3502"}
+  - {id: name:yansong-gao-dblpbdjxbbfcyb, dblp: "139/1152-1"}

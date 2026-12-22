@@ -1,0 +1,62 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,Towards Realistic Guarantees: A Probabilistic Certificate for SmoothLLM,Adarsh Kumarappan; Ayushi Mehrotra,,,lockllm2025.txt
+1,2025,paper,Differentially Private In-Context Learning with Nearest Neighbor Search,Antti Koskela; Tejas Kulkarni; Laith Zumot,,,lockllm2025.txt
+1,2025,paper,Reasoning Models Can be Easily Hacked by Fake Reasoning Bias,Qian Wang; Zhenheng Tang; Nuo Chen; Wenxuan Wang; Bingsheng He,,,lockllm2025.txt
+1,2025,paper,Fundamental Limits of Language Model Distillation under Stochastic Output Perturbations,Kalyan Cherukuri; Aarav Lala,,,lockllm2025.txt
+1,2025,paper,Collapse of Irrelevant Representations (CIR) Ensures Robust and Non-Disruptive LLM Unlearning,Filip Sondej; Yushi Yang,,,lockllm2025.txt
+1,2025,paper,LLMs can hide text in other text of the same length,Antonio Norelli; Michael Bronstein,,,lockllm2025.txt
+1,2025,paper,Text-to-Image Models Leave Identifiable Signatures: Implications for Leaderboard Security,Ali Naseh; Anshuman Suri; Yuefeng Peng; Harsh Chaudhari; Alina Oprea; Amir Houmansadr,,,lockllm2025.txt
+1,2025,paper,Breaking Distortion-free Watermarks in Large Language Models,Shayleen Reynolds; Hengzhi He; Dung Daniel Ngo; Saheed Obitayo; Niccolo Dalmasso; Guang Cheng; Vamsi Potluru; Manuela Veloso,,,lockllm2025.txt
+1,2025,paper,SafeKey: Amplifying Aha-Moment Insights for Safety Reasoning,Kaiwen Zhou; Xuandong Zhao; Gaowen Liu; Jayanth Srinivasa; Aosong Feng; Dawn Song; Xin Wang,,,lockllm2025.txt
+1,2025,paper,Does Machine Unlearning Truly Remove Knowledge?,Haokun Chen; Yueqi Zhang; Yuan Bi; Yao Zhang; Tong Liu; Jinhe Bi; Jian Lan; Claudia Grosser; Denis Krompaß; Jindong Gu; Nassir Navab; Volker Tresp,,,lockllm2025.txt
+1,2025,paper,Editing as Unlearning: Are Knowledge Editing Methods Strong Baselines for Large Language Model Unlearning?,Zexi Li; Xiangzhu Wang; William Shen; Meghdad Kurmanji; Xinchi Qiu; Dongqi Cai; Chao Wu; Nicholas Lane,,,lockllm2025.txt
+1,2025,paper,Sell Data to AI Algorithms Without Revealing It: Secure Data Valuation and Sharing via Homomorphic Encryption,Michael Yang; Ruijiang Gao; Zhiqiang Zheng,,,lockllm2025.txt
+1,2025,paper,DistilLock: Safeguarding LLMs from Unauthorized Knowledge Distillation on the Edge,Asmita Mohanty; Gezheng Kang; Lei Gao; Murali Annavaram,,,lockllm2025.txt
+1,2025,paper,Model Immunization by Trapping Harmful Finetuning,Najibul Haque Sarker; Zaber Ibn Abdul Hakim; Alvi Md Ishmam; Chia-Wei Tang; Christopher Thomas,,,lockllm2025.txt
+1,2025,paper,LSMAS (LLM Security Modeling via Activation Steering),Anthony Kuang; Ahmed Ismail; Ayo Akinkugbe; Kevin Zhu; Sean O'Brien,,,lockllm2025.txt
+1,2025,paper,Undistillable Open Language Models with Teacher Scrambling,Sebastian Dionicio; Aniq Elahi; Domenic Rosati; Hassan Sajjad,,,lockllm2025.txt
+1,2025,paper,Diverse and Efficient Red-Teaming for LLM Agents via Distilled Structured Reasoning,Kaiwen Zhou; Ahmed Elgohary Ghoneim; A S M Iftekhar,,,lockllm2025.txt
+1,2025,paper,Unlearners Can Lie: Evaluating “Honesty” in LLM Unlearning,Renjie Gu; Jiazhen Du; Yihua Zhang; Sijia Liu,,,lockllm2025.txt
+1,2025,paper,Zero-Shot Embedding Drift Detection: A Lightweight Defense Against Prompt Injections in LLMs,Arjun Damerla; Anirudh Sekar; Rachel Sharma; Mrinal Agarwal; Jasmine Zhang; Akitsugu Tanaka,,,lockllm2025.txt
+1,2025,paper,A Granular Study of Safety Pretraining under Model Abliteration,Shashank Agnihotri; Jonas Jakubassa; Priyam Dey; Sachin Goyal; Bernt Schiele; Venkatesh Babu Radhakrishnan; Margret Keuper,,,lockllm2025.txt
+1,2025,paper,Un-Distillable LLMs via Entropy-Perturbed Logits,Mithil Shah; Andrew Bae; Laksh Patel,,,lockllm2025.txt
+1,2025,paper,Scalable Fingerprinting of Large Language Models,Anshul Nasery; Jonathan Hayase; Creston Brooks; Peiyao Sheng; Himanshu Tyagi; Pramod Viswanath; Sewoong Oh,,,lockllm2025.txt
+1,2025,paper,AlignDP: Hybrid Differential Privacy with Rarity-Aware Protection for LLMs,Madhava Gaikwad,,,lockllm2025.txt
+1,2025,paper,"Indirect Prompt Injections: Are Firewalls All You Need, or Stronger Benchmarks?",Rishika Bhagwatkar; Kevin Kasa; Abhay Puri; Gabriel Huang; Irina Rish; Graham Taylor; Krishnamurthy Dvijotham; Alexandre Lacoste,,,lockllm2025.txt
+1,2025,paper,MGA-VQA: Secure and Interpretable Graph-Augmented Visual Question Answering with Memory-Guided Protection Against Unauthorized Knowledge Use,Ahmad Mohammadshirazi; Pinaki Prasad Guha Neogi; Dheeraj Kulshrestha; Rajiv Ramnath,,,lockllm2025.txt
+1,2025,paper,DOGe: Defensive Output Generation for LLM Protection Against Knowledge Distillation,Pingzhi Li; Zhen Tan; Morris Yu-Chao Huang; Huaizhi Qu; huan liu; Tianlong Chen,,,lockllm2025.txt
+1,2025,paper,Who’s Your Judge? On the Detectability of LLM-Generated Judgments,Dawei Li; Zhen Tan; Chengshuai Zhao; Bohan Jiang; Baixiang Huang; Pingchuan Ma; Abdullah Alnaibari; Kai Shu; huan liu,,,lockllm2025.txt
+1,2025,paper,"No Question, No Passage, No Problem: Investigating Artifact Exploitation and Reasoning in Multiple-Choice Reading Comprehension",Anthony Cui; Rohan R Butani; Theodore Oltean,,,lockllm2025.txt
+1,2025,paper,Permissioned LLMs: Enforcing Access Control in Large Language Models,Bargav Jayaraman; Virendra Marathe; Hamid Mozaffari; William Shen; Krishnaram Kenthapadi,,,lockllm2025.txt
+1,2025,paper,OML: A Primitive for Reconciling Open Access with Owner Control in AI Model Distribution,Zerui Cheng; Edoardo Contente; Benjamin Finch; Oleg Golev; Jonathan Hayase; Andrew Miller; Niusha Moshrefi; Anshul Nasery; Sewoong Oh; Himanshu Tyagi; Pramod Viswanath,,,lockllm2025.txt
+1,2025,paper,On the Relationship Between Neural Tangent Kernel Frobenius Distance and Distillation Sample Complexity,Arnav Sharma; Ahmed Wez; Karthik Srikumar,,,lockllm2025.txt
+1,2025,paper,PASTRAL: Privacy-aware AST and TRansformer-based Anomalous command-Line detection,Xiayan Ji; Ecenaz Erdemir; Kyuhong Park; Bhavna Soman; Yi Fan,,,lockllm2025.txt
+1,2025,paper,How to Make LLMs Safer? Detecting and Editing Key Heads in LLMs,Kuan Chu; Chung-En Sun; Lily Weng,,,lockllm2025.txt
+1,2025,paper,Evaluating and Mitigating Contextual Vulnerabilities in LLMs: An Architectural Approach to Resisting Multi-Turn Jailbreaks,Adarsh Kumarappan; Ananya Mujoo,,,lockllm2025.txt
+1,2025,paper,Compressed but Compromised? A Study of Jailbreaking in Compressed LLMs,Satya Sai Srinath Namburi; Alex Boyd; andrew warrington,,,lockllm2025.txt
+1,2025,paper,Can Editing LLMs Inject Harm?,Canyu Chen; Baixiang Huang; Zekun Li; Zhaorun Chen; Shiyang Lai; Xiongxiao Xu; Jia-Chen Gu; Jindong Gu; Huaxiu Yao; Chaowei Xiao; Xifeng Yan; William Yang Wang; Philip Torr; Dawn Song; Kai Shu,,,lockllm2025.txt
+1,2025,paper,AutoAdv: Automated Adversarial Prompting for Multi-Turn Jailbreaking of Large Language Models,Andrew Zagula; Aashray Reddy; Nicholas Saban,,,lockllm2025.txt
+1,2025,paper,Winter Soldier: Backdooring Language Models at Pre-Training with Indirect Data Poisoning,Wassim Bouaziz; Mathurin VIDEAU; Nicolas Usunier; El-Mahdi El-Mhamdi,,,lockllm2025.txt
+1,2025,paper,X-Teaming Evolutionary M2S: Automated Discovery of Multi-turn to Single-turn Jailbreak Templates,Hyunjun Kim; Junwoo Ha; Haon Park; Sangyoon Yu,,,lockllm2025.txt
+1,2025,paper,Cross-Modal Attention Guided Unlearning in Vision-Language Models,Karuna Bhaila; Aneesh Komanduri; Minh-Hao Van; Xintao Wu,,,lockllm2025.txt
+1,2025,paper,MarkTune: Advancing the Quality-Detectability Pareto Frontier of Open-Weight LM Watermarking,Yizhou Zhao; Steven Wu; Adam Block,,,lockllm2025.txt
+1,2025,paper,Evaluating Privacy Leakage From In-Context Learning,Hongyi Li; James Flemings; YoungJune Choi; Murali Annavaram,,,lockllm2025.txt
+1,2025,paper,Probe-Rewrite-Evaluate: A Workflow for Reliable Benchmarks and Quantifying Evaluation Awareness,Lang Xiong; Nishant Bhargava; Jeremy Chang; Jianhang Hong; Haihao Liu; Vasu Sharma; Kevin Zhu,,,lockllm2025.txt
+1,2025,paper,Key-Conditioned Orthonormal Transform Gating (K-OTG): Multi-Key Access Control with Hidden-State Scrambling for LoRA-Tuned Models,Muhammad Haris Khan,,,lockllm2025.txt
+1,2025,paper,Breaking Bad: Interpretability-Based Safety Audits of State-of-the-Art LLMs,Krishiv Agarwal; Ramneet Kaur; Colin Samplawski; Manoj Acharya; Anirban Roy; Daniel Elenius; Brian Matejek; Adam Cobb; Susmit Jha,,,lockllm2025.txt
+1,2025,paper,Exploiting the Experts: Unauthorized Compression in MoE-LLMs,Pinaki Prasad Guha Neogi; Ahmad Mohammadshirazi; Dheeraj Kulshrestha; Rajiv Ramnath,,,lockllm2025.txt
+1,2025,paper,MacroBench: A Novel Testbed for Web Automation Scripts via Large Language Models,Hyunjun Kim; Sejong Kim,,,lockllm2025.txt
+1,2025,paper,Jailbreak Distillation: Renewable Safety Benchmarking,Jingyu (Jack) Zhang; Ahmed Elgohary Ghoneim; Xiawei Wang; A S M Iftekhar; Ahmed Magooda; Ben Van Durme; Daniel Khashabi; Kyle Jackson,,,lockllm2025.txt
+1,2025,paper,Towards Controlled LLM Unlearning,William Shen; Xinchi Qiu; Meghdad Kurmanji; Alexandru-Andrei Iacob; Lorenzo Sani; Yihong Chen; Nicola Cancedda; Nicholas Lane,,,lockllm2025.txt
+1,2025,paper,ARIAL: An Agentic Framework for Document VQA with Precise Answer Localization,Ahmad Mohammadshirazi; Pinaki Prasad Guha Neogi; Dheeraj Kulshrestha; Rajiv Ramnath,,,lockllm2025.txt
+1,2025,paper,Safety Subspaces are Not Distinct: A Fine-Tuning Case Study,Kaustubh Ponkshe; Shaan Shah; Raghav Singhal; Praneeth Vepakomma,,,lockllm2025.txt
+1,2025,paper,Cryptographic Fingerprinting for Medical AI: A Proof-of-Concept Approach to Protecting Healthcare ML Models from API Extraction,Saaketh Bhojanam; Sohum Mehta,,,lockllm2025.txt
+1,2025,paper,SeedPrints: Fingerprints Can Even Tell Which Seed Your Large Language Model Was Trained From,Yao Tong; Haonan Wang; Siquan Li; Kenji Kawaguchi; Tianyang Hu,,,lockllm2025.txt
+1,2025,paper,User Confidence-Fueled Stereotypes: Investigating Sycophantic Amplification of Implicit Bias in Language Models,Hannah You; Daniel Wang; Victor Chan; Mirabel Wang; Aslihan Akalin; Kevin Zhu,,,lockllm2025.txt
+1,2025,paper,The Safety Gap Toolkit: Evaluating Hidden Dangers of Open-Source Models,Ann-Kathrin Dombrowski; Dillon Bowen; Adam Gleave; Chris Cundy,,,lockllm2025.txt
+1,2025,session,Talks and panels,,,,lockllm2025.txt
+1,2025,talk,Economic Confidentiality without Secrets: Making Intercepted LLM-Agent Communications Unusable,Bolaji Makinde,Talks and panels,,lockllm2025.txt
+1,2025,talk,Towards Quantization-Adversarial Reparameterizations,Raine (Qirun) Ma,Talks and panels,,lockllm2025.txt
+1,2025,talk,Context-Masked Meta-Prompting for Privacy-Preserving LLM Adaptation in Finance,Sayash Raaj Hiraou,Talks and panels,,lockllm2025.txt
+1,2025,session,Organizers,,,,lockllm2025.txt
+1,2025,talk,Organizing committee,Tianlong Chen (organizer); Ang Li (organizer); Furong Huang (organizer); Avi Schwarzschild (organizer); Neil Gong (organizer); Bo Li (organizer); Yuxiong He (organizer),Organizers,,lockllm2025.txt

@@ -1,0 +1,42 @@
+# DLDE 2021, held with NeurIPS 2021
+# source: https://neurips.cc/virtual/2021/workshop/21880 (read 2026-12-22)
+GRAND: Graph Neural Diffusion | Benjamin Chamberlain {Benjamin Chamberlain Dblpbhfxbgdh}; James Rowbottom {James Rowbottom Dblpcjfxihic}; Maria Gorinova {Maria Gorinova Dblpbhjxehff}; Stefan Webb {Stefan Webb Dblpbhdxejfb}; Emanuele Rossi {Emanuele Rossi Dblpddxihbhyb}; Michael Bronstein {Michael Bronstein Dblpahxcggi}
+Empirics on the expressiveness of Randomized Signature | Enea Monzio Compagnoni {Enea Monzio Compagnoni Dblpdbaxbifb}; Luca Biggio {Luca Biggio Dblpchjxcddd}; Antonio Orvieto {Antonio Orvieto Dblpccixjcha}
+Enhancing the trainability and expressivity of deep MLPs with globally orthogonal initialization | Hanwen Wang {Hanwen Wang Dblpgcxbbdbg}; Paris Perdikaris {Paris Perdikaris Dblpbiaxjbeb}
+Gotta Go Fast with Score-Based Generative Models | Alexia Jolicoeur-Martineau {Alexia Jolicoeur-Martineau Dblpccdxehfd}; Ke Li; Rémi Piché-Taillefer {Rémi Piché-Taillefer Dblpchexcedg}; Tal Kachman {Tal Kachman Dblpbeexhgei}; Ioannis Mitliagkas {Ioannis Mitliagkas Dblpidxihfh}
+Quantized convolutional neural networks through the lens of partial differential equations | Ido Ben-Yair {Ido Ben-Yair Dblpcebxficj}; Moshe Eliasof {Moshe Eliasof Dblpcdjxgaae}; Eran Treister {Eran Treister Dblpccxbadie}
+MGIC: Multigrid-in-Channels Neural Network Architectures | Moshe Eliasof {Moshe Eliasof Dblpcdjxgaae}; Jonathan Ephrath {Jonathan Ephrath Dblpcdjxfagd}; Lars Ruthotto {Lars Ruthotto Dblpjhxbbaab}; Eran Treister {Eran Treister Dblpccxbadie}
+HyperPINN: Learning parameterized differential equations with physics-informed hypernetworks | Filipe de Avila Belbute-Peres {Filipe de Avila Belbute-Peres Dblpcdbxhhag}; Yi-Fan Chen {Yi-Fan Chen Dblpfcxcjf}; Fei Sha {Fei Sha Dblpbdxdgab}
+Learning Dynamics from Noisy Measurements using Deep Learning with a Runge-Kutta Constraint | Pawan Goyal {Pawan Goyal Dblphhxcdahyd}; Peter Benner {Peter Benner Dblpgexgagb}
+Investigating the Role of Overparameterization While Solving the Pendulum with DeepONets | Pulkit Gopalani {Pulkit Gopalani Dblpdahxicjf}; Anirbit Mukherjee {Anirbit Mukherjee Dblpbjaxhdej}
+Non Vanishing Gradients for Arbitrarily Deep Neural Networks: a Hamiltonian System Approach | Clara Galimberti; Luca Furieri {Luca Furieri Dblpbigxhjci}
+Performance-Guaranteed ODE Solvers with Complexity-Informed Neural Networks | Feng Zhao; Xiang Chen {Xiang Chen Dblpgexdagcyde}; Jun Wang {Jun Wang Dblpwxjunwangbc}; Zuoqiang Shi {Zuoqiang Shi Dblpbixbjga}; Shao-Lun Huang {Shao-Lun Huang Dblpgexcced}
+Neural ODE Processes: A Short Summary | Alexander Norcliffe {Alexander Norcliffe Dblpcghxfcja}; Cristian Bodnar {Cristian Bodnar Dblpccaxdcde}; Ben Day {Ben Day Dblpccixicfd}; Jacob Moss {Jacob Moss Dblpcgbxcddc}; Pietro Lió {Pietro Lió Dblplxpietrolio}
+On Second Order Behaviour in Augmented Neural ODEs: A Short Summary | Alexander Norcliffe {Alexander Norcliffe Dblpcghxfcja}; Cristian Bodnar {Cristian Bodnar Dblpccaxdcde}; Ben Day {Ben Day Dblpccixicfd}; Nikola Simidjievski {Nikola Simidjievski Dblpbgixjbfb}; Pietro Lió {Pietro Lió Dblplxpietrolio}
+Layer-Parallel Training of Residual Networks with Auxiliary Variables | Qi Sun; Hexin Dong {Hexin Dong Dblpcggxhbji}; Zewei Chen {Zewei Chen Dblphdxbaceg}; WeiZhen Dian {WeiZhen Dian Dblpchexbgjc}; Jiacheng Sun {Jiacheng Sun Dblpbgfxfdfa}; Yitong Sun; Zhenguo Li {Zhenguo Li Dblpcdxgehj}; Bin Dong
+Statistical Numerical PDE : Fast Rate, Neural Scaling Law and When it’s Optimal | Yiping Lu {Yiping Lu Dblpjdxgidyb}; Haoxuan Chen {Haoxuan Chen Dblpcbcxhcab}; Jianfeng Lu; Lexing Ying {Lexing Ying Dblpgixdjef}; Jose Blanchet {Jose Blanchet Dblphfxfajd}
+Scaling physics-informed neural networks to large domains by using domain decomposition | Ben Moseley {Ben Moseley Dblpcjhxfffi}; Andrew Markham {Andrew Markham Dblpidxhbgj}
+Adversarial Sampling for Solving Differential Equations with Neural Networks | Kshitij Parwani {Kshitij Parwani Dblpcjfxaahd}; Pavlos Protopapas {Pavlos Protopapas Dblpgfxbaha}
+Spectral PINNs: Fast Uncertainty Propagation with Physics-Informed Neural Networks | Björn Lütjens {Björn Lütjens Dblpccixicda}; Mark Veillette {Mark Veillette Dblpcjcxebdf}; Dava Newman {Dava Newman Dblpbjixfjhb}
+Uncertainty Quantification in Neural Differential Equations | Olga Graf {Olga Graf Dblpccfxjfca}; Pablo Flores {Pablo Flores Dblpaexcdae}; Pavlos Protopapas {Pavlos Protopapas Dblpgfxbaha}
+Multigrid-augmented deep learning preconditioners for the Helmholtz equation | Yael Azulay {Yael Azulay Dblpdbhxbcei}; Eran Treister {Eran Treister Dblpccxbadie}
+Deep Reinforcement Learning for Online Control of Stochastic Partial Differential Equations | Erfan Pirmorad {Erfan Pirmorad Dblpcjixbcgj}; Farnam Mansouri {Farnam Mansouri Dblpbejxcfjg}; Amir-massoud Farahmand {Amir-massoud Farahmand Dblpbhxghb}
+Accelerated PDEs for Construction and Theoretical Analysis of an SGD Extension | Yuxin Sun {Yuxin Sun Dblpbfixhfej}; Dong Lao {Dong Lao Dblpbiaxffcc}; Ganesh Sundaramoorthi {Ganesh Sundaramoorthi Dblpbbxbdei}; Anthony Yezzi {Anthony Yezzi Dblpyxajyezzi}
+Shape-Tailored Deep Neural Networks With PDEs | Naeemullah Khan {Naeemullah Khan Dblpbgjxehjb}; Angira Sharma {Angira Sharma Dblpchhxfefb}; Philip Torr {Philip Torr Dblptxphiliphstorr}; Ganesh Sundaramoorthi {Ganesh Sundaramoorthi Dblpbbxbdei}
+Long-time prediction of nonlinear parametrized dynamical systems by deep learning-based ROMs | Stefania Fresca {Stefania Fresca Dblpcfgxfcie}; Federico Fatone {Federico Fatone Dblpdbcxfceb}; Andrea Manzoni {Andrea Manzoni Dblpbcgxaeej}
+NeurInt-Learning Interpolation by Neural ODEs | Avinandan Bose {Avinandan Bose Dblpdafxheja}; Aniket Das {Aniket Das Dblpceixicib}; Yatin Dandi {Yatin Dandi Dblpcffxgadc}; Piyush Rai {Piyush Rai Dblpacxfcf}
+Learning Implicit PDE Integration with Linear Implicit Layers | Marcel Nonnenmacher {Marcel Nonnenmacher Dblpcajxejbb}; David Greenberg {David Greenberg Dblpafxhj}
+Neural Solvers for Fast and Accurate Numerical Optimal Control | Federico Berto {Federico Berto Dblpdbhxbhbb}; Stefano Massaroli {Stefano Massaroli Dblpcefxfibc}; Michael Poli {Michael Poli Dblpceixhfdi}; Jinkyoo Park {Jinkyoo Park Dblpbfgxhfdf}
+Fitting Regularized Population Dynamics with Neural Differential Equations | David Calhas {David Calhas Dblpcecxiahi}; Rui Henriques {Rui Henriques Dblpffxjggb}
+A neural multilevel method for high-dimensional parametric PDEs | Cosmas Heiß {Cosmas Heiß Dblpcgbxjghi}; Ingo Gühring {Ingo Gühring Dblpcdgxfjfi}; Martin Eigel {Martin Eigel Dblpfexbej}
+Sparse Gaussian Processes for Stochastic Differential Equations | Prakhar Verma {Prakhar Verma Dblpchhxddgc}; Vincent ADAM {Vincent ADAM Dblpbffxdijd}; Arno Solin {Arno Solin Dblpjixbbccf}
+Expressive Power of Randomized Signature | Lukas Gonon {Lukas Gonon Dblpbbgxgehe}; Josef Teichmann {Josef Teichmann Dblpjjxjfab}
+@session Talks and panels |
+@talk Machine Learning and PDEs | Weinan E {Weinan E Dblpagxjdja}
+@talk Deep learning methods for solving differential equations | Neha Yadav {Neha Yadav Dblpbexbadff}
+@talk Actor-Critic Algorithm for High-dimensional PDEs | Xiaohan Zhang
+@talk The Theory-to-Practice Gap in Deep Learning | Philipp Grohs {Philipp Grohs Dblpbbxhidj}
+@talk Data-driven Taylor-Galerkin finite-element scheme for convection problems | Luciano DROZDA {Luciano DROZDA Dblpdgaxdeci}
+@talk Anima Anandkumar - Neural operator: A new paradigm for learning PDEs | Animashree Anandkumar {Animashree Anandkumar Dblpcfxbfcj}
+@session Organizers |
+@talk Organizing committee | Luca Celotti {Luca Celotti Dblpcbaxcgea} [organizer]; Kelly Buchanan {Kelly Buchanan Dblpdcexffdc} [organizer]; Jorge Ortiz {Jorge Ortiz Dblpfdxeggdyb} [organizer]; Patrick Kidger {Patrick Kidger Dblpcebxhcgc} [organizer]; Stefano Massaroli {Stefano Massaroli Dblpcefxfibc} [organizer]; Michael Poli {Michael Poli Dblpceixhfdi} [organizer]; Lily Hu {Lily Hu Dblpcadxijfc} [organizer]; Ermal Rrapaj {Ermal Rrapaj Dblpdaixcedc} [organizer]; Martin Magill {Martin Magill Dblpccdxfhia} [organizer]; Thorsteinn Jonsson {Thorsteinn Jonsson Dblpdfgxcdge} [organizer]; Animesh Garg {Animesh Garg Dblpbcdxfhci} [organizer]; Murtadha Aldeer {Murtadha Aldeer Dblpbjhxabef} [organizer]

@@ -1,0 +1,38 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,Characterizing Context Memorization and Hallucination of Language Models,James Flemings; Wanrong Zhang; Bo Jiang; Zafar Takhirov; Murali Annavaram,,,safeagents2024.txt
+1,2024,paper,Position: AI Agents & Liability -- Mapping Insights from ML and HCI Research to Policy,Weiwei Pan; Siddharth Swaroop; Julia Smakman; Connor Dunlop; Lisa Soder,,,safeagents2024.txt
+1,2024,paper,Towards Measuring Goal-Directedness in AI Systems,Dylan Xu; Juan-Pablo Rivera,,,safeagents2024.txt
+1,2024,paper,Levels of Autonomy: Liability in the age of AI Agents,Julia Smakman; Lisa Soder; Connor Dunlop; Weiwei Pan; Siddharth Swaroop,,,safeagents2024.txt
+1,2024,paper,Getting By Goal Misgeneralization With a Little Help From a Mentor,Tu Trinh; Mohamad Hosein Danesh; Khanh Nguyen; Benjamin Plaut,,,safeagents2024.txt
+1,2024,paper,AutoSafeCoder: A Multi-Agent Framework for Securing LLM Code Generation through Static Analysis and Fuzz Testing,Ana Nunez; Nafis Tanveer Islam; Sumit Jha; peyman najafirad,,,safeagents2024.txt
+1,2024,paper,Towards Deliberating Agents: Evaluating the Ability of Large Language Models to Deliberate,Arjun Karanam; Farnaz Jahanbakhsh; Sanmi Koyejo,,,safeagents2024.txt
+1,2024,paper,Cooperate or Collapse: Emergence of Sustainable Cooperation in a Society of LLM Agents,Giorgio Piatti; Zhijing Jin; Max Kleiman-Weiner; Bernhard Schölkopf; Mrinmaya Sachan; Rada Mihalcea,,,safeagents2024.txt
+1,2024,paper,Auto-Enhance: Towards a Meta-Benchmark to Evaluate AI Agents' Ability to Improve Other Agents,Samuel Brown; Basil Labib; Codruta Lugoj; Sai Sasank Y,,,safeagents2024.txt
+1,2024,paper,Semantically Safe Robot Manipulation: From Semantic Scene Understanding to Motion Safeguards,Lukas Brunke; Yanni Zhang; Ralf Römer; Jack Naimer; Nikola Staykov; SiQi Zhou; Angela Schoellig,,,safeagents2024.txt
+1,2024,paper,Sandbag Detection through Model Impairment,Cameron Tice; Philipp Kreer; Nathan Helm-Burger; Prithviraj Singh Shahani; Fedor Ryzhenkov; Teun van der Weij; Felix Hofstätter; Jacob Haimes,,,safeagents2024.txt
+1,2024,paper,Measuring Implicit Bias in Explicitly Unbiased Large Language Models,Xuechunzi Bai; Angelina Wang; Ilia Sucholutsky; Tom Griffiths,,,safeagents2024.txt
+1,2024,paper,Modelling the oversight of deceptive interpretability agents,Simon Lermen; Mateusz Dziemian,,,safeagents2024.txt
+1,2024,paper,AI-LieDar : Examine the Trade-off Between Utility and Truthfulness in LLM Agents,Zhe Su; Xuhui Zhou; Sanketh Rangreji; Anubha Kabra; Julia Mendelsohn; Faeze Brahman; Maarten Sap,,,safeagents2024.txt
+1,2024,paper,Trustworthy Conceptual Explanations for Neural Networks in Robot Decision-Making,Som Sagar; Aditya Taparia; Harsh Mankodiya; Pranav Bidare; Yifan Zhou; Ransalu Senanayake,,,safeagents2024.txt
+1,2024,paper,Failures to Find Transferable Image Jailbreaks Between Vision-Language Models,Rylan Schaeffer; Dan Valentine; Luke Bailey; James Chua; Zane Durante; Cristobal Eyzaguirre; Joe Benton; Brando Miranda; Henry Sleight; Tony Wang; John Hughes; Rajashree Agrawal; Mrinank Sharma; Scott Emmons; Sanmi Koyejo; Ethan Perez,,,safeagents2024.txt
+1,2024,paper,RED – Robust Environmental Design,Jinghan Yang,,,safeagents2024.txt
+1,2024,paper,Keep on Swimming: Real Attackers Only Need Partial Knowledge of a Multi-Model System,Julian Collado; Kevin Stangl,,,safeagents2024.txt
+1,2024,paper,Simulation System Towards Solving Societal-Scale Manipulation,Sneheel Sarangi; Maximilian Puelma Touzel; Austin Welch; Gayatri K; Dan Zhao; Zachary Yang; Hao Yu; Ethan Kosak-Hine; Tom Gibbs; Andreea Musulan; Camille Thibault; Reihaneh Rabbany; Jean-François Godbout; Kellin Pelrine,,,safeagents2024.txt
+1,2024,paper,Emergence of Steganography Between Large Language Models,Yohan Mathew; Joan Velja; Ollie Matthews; Robert McCarthy; Dylan Cope; Nandi Schoots,,,safeagents2024.txt
+1,2024,paper,Strategic Collusion of LLM Agents: Market Division in Multi-Commodity Competitions,Ryan Lin; Siddhartha Ojha; Kevin Cai; Maxwell Chen,,,safeagents2024.txt
+1,2024,paper,Targeted Manipulation and Deception Emerge in LLMs Trained on User* Feedback,Marcus Williams; Micah Carroll; Constantin Weisser; Adhyyan Narang; Brendan Murphy; Anca Dragan,,,safeagents2024.txt
+1,2024,paper,Improving LLM Reasoning with Multi-Agent Tree-of-Thought Validator Agent,Fatemeh Haji; Mazal Bethany; Maryam Tabar; Cho-Yu Chiang; Anthony Rios; peyman najafirad,,,safeagents2024.txt
+1,2024,paper,Logicbreaks: A Framework for Understanding Subversion of Rule-based Inference,Anton Xue; Avishree Khare; Rajeev Alur; Surbhi Goel; Eric Wong,,,safeagents2024.txt
+1,2024,paper,AI Sandbagging: Language Models can Selectively Underperform on Evaluations,Teun van der Weij; Felix Hofstätter; Oliver Jaffe; Samuel Brown; Francis Ward,,,safeagents2024.txt
+1,2024,paper,HAICOSYSTEM: An Ecosystem for Sandboxing Safety Risks in Human-AI Interactions,Xuhui Zhou; Hyunwoo Kim; Faeze Brahman; Liwei Jiang; Hao Zhu; Ximing Lu; Frank F. Xu; Bill Yuchen Lin; Niloofar Mireshghallah; Ronan Le Bras; Maarten Sap,,,safeagents2024.txt
+1,2024,paper,Neural Interactive Proofs,Lewis Hammond; Sam Adam-Day,,,safeagents2024.txt
+1,2024,paper,PolicyLR: An LLM compiler for Logic-based Representation for Privacy Policies,Ashish Hooda; Rishabh Khandelwal; Prasad Chalasani; Kassem Fawaz; Somesh Jha,,,safeagents2024.txt
+1,2024,paper,INDICT: Code Generation with Internal Dialogues of Critiques for Both Security and Helpfulness,Hung Le; Yingbo Zhou; Caiming Xiong; Silvio Savarese; Doyen Sahoo,,,safeagents2024.txt
+1,2024,paper,Algorithmic Oversight for Deceptive Reasoning,Ege Onur Taga; Mingchen Li; Yongqi Chen; Samet Oymak,,,safeagents2024.txt
+1,2024,paper,C-MCTS: Safe Planning with Monte Carlo Tree Search,Dinesh Parthasarathy; Georgios Kontes; Axel Plinge; Christopher Mutschler,,,safeagents2024.txt
+1,2024,paper,Windows Agent Arena: Evaluating Multi-Modal OS Agents at Scale,Rogerio Bonatti; Dan Zhao; Sara Abdali; Yinheng Li; Yadong Lu; Justin Wagle; Kazuhito Koishida; Arthur Bucker; Lawrence Jang; Dillon Dupont; Zheng Hui,,,safeagents2024.txt
+1,2024,paper,The Elicitation Game: Stress-Testing Capability Elicitation Techniques,Felix Hofstätter; Jayden Teoh; Teun van der Weij; Francis Ward,,,safeagents2024.txt
+1,2024,session,Talks and panels,,,,safeagents2024.txt
+1,2024,talk,Lost in Translation: Jail Breaking Gemini and Revealing Biases in Large Language Models via Translation,Ezgi Korkmaz,Talks and panels,,safeagents2024.txt
+1,2024,session,Organizers,,,,safeagents2024.txt
+1,2024,talk,Organizing committee,Alexander Pan (organizer); Kimin Lee (organizer); Bo Li (organizer); Karthik Narasimhan (organizer); Dawn Song (organizer); Isabelle Barrass (organizer),Organizers,,safeagents2024.txt

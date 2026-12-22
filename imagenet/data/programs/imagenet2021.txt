@@ -1,0 +1,21 @@
+# ImageNet PPF 2021, held with NeurIPS 2021
+# source: https://neurips.cc/virtual/2021/workshop/21879 (read 2026-12-22)
+Fairness and privacy aspects of ImageNet | Olga Russakovsky {Olga Russakovsky Dblpfcxgiid}; Kaiyu Yang {Kaiyu Yang Dblpbhhxjchgyb}
+Are we done with ImageNet? | Lucas Beyer {Lucas Beyer Dblpbcgxehca}; Olivier J. Hénaff {Olivier J. Hénaff Dblpbfgxaadf}; Alexander Kolesnikov {Alexander Kolesnikov Dblpbdhxgjgdyd}; Xiaohua Zhai {Xiaohua Zhai Dblpggxgdg}; Aäron van den Oord {Aäron van den Oord Dblpbbixdcaf}
+Using ImageNet to Measure Robustness and Uncertainty | Dawn Song {Dawn Song Dblpsxdxsong}; Dan Hendrycks {Dan Hendrycks Dblpbicxcfae}
+ImageNets of "x": ImageNet's Infrastructural Impact | Emily Denton {Emily Denton Dblpbbhxecce}; Alex Hanna {Alex Hanna Dblpcffxeiag}
+@session Talks and panels |
+@talk OpenImages: One Dataset for Many Computer Vision Tasks | Vittorio Ferrari {Vittorio Ferrari Dblpbgxdgai}
+@talk Object recognition in machines and brains | Matthias Bethge {Matthias Bethge Dblphhxdaaf}
+@talk ResNet strikes back: An improved training procedure in timm | Hugo Touvron {Hugo Touvron Dblpcedxdejc}
+@talk Is ImageNet Solved? Evaluating Machine Accuracy | Becca Roelofs {Becca Roelofs Dblpbefxccce}
+@talk From ImageNet to Image Classification | Shibani Santurkar {Shibani Santurkar Dblpbfdxcbeg}
+@talk Uncovering the Deep Unknowns of ImageNet Model: Challenges and Opportunties | Yixuan Li {Yixuan Li Dblpbeexgaihyb}
+@talk ImageNet models from the trenches | Ross Wightman {Ross Wightman Dblpcjfxijaf}
+@talk Learning Background Invariance Improves Generalization and Robustness in Self Supervised Learning on ImageNet and Beyond | Chaitanya Ryali {Chaitanya Ryali Dblpcdbxhghc}
+@panel The future of ImageNet | Matthias Bethge {Matthias Bethge Dblphhxdaaf}; Vittorio Ferrari {Vittorio Ferrari Dblpbgxdgai}; Olga Russakovsky {Olga Russakovsky Dblpfcxgiid}
+@panel Did we solve ImageNet? | Shibani Santurkar {Shibani Santurkar Dblpbfdxcbeg}; Alexander Kolesnikov {Alexander Kolesnikov Dblpbdhxgjgdyd}; Becca Roelofs {Becca Roelofs Dblpbefxccce}
+@panel Perspectives on ImageNet | Dawn Song {Dawn Song Dblpsxdxsong}; Ross Wightman {Ross Wightman Dblpcjfxijaf}; Dan Hendrycks {Dan Hendrycks Dblpbicxcfae}
+@panel ImageNets of "x": ImageNet's Infrastructural Impact | Emily Denton {Emily Denton Dblpbbhxecce}; Alex Hanna {Alex Hanna Dblpcffxeiag}
+@session Organizers |
+@talk Organizing committee | Zeynep Akata {Zeynep Akata Dblpbbhxeidi} [organizer]; Lucas Beyer {Lucas Beyer Dblpbcgxehca} [organizer]; Sanghyuk Chun {Sanghyuk Chun Dblpcbdxbajf} [organizer]; A. Sophia Koepke {A. Sophia Koepke Dblpccdxjifj} [organizer]; Diane Larlus {Diane Larlus Dblpeixeadd} [organizer]; Seong Joon Oh {Seong Joon Oh Dblpbgixiidf} [organizer]; Rafael Rezende {Rafael Rezende Dblpbdaxdgeh} [organizer]; Sangdoo Yun {Sangdoo Yun Dblpbcexdaaj} [organizer]; Xiaohua Zhai {Xiaohua Zhai Dblpggxgdg} [organizer]

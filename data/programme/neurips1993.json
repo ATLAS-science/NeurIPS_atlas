@@ -1,0 +1,339 @@
+{
+ "year": 1993,
+ "source": "https://mailman.srv.cs.cmu.edu/pipermail/connectionists/1993-October/015095.html",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Posner Memorial Lecture",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Posner Memorial Lecture",
+     "authors": [
+      "Rodney M. Goodman {Rodney M. Goodman Dblpgxrodneymgoodman}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Cognitive Science",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "From Weared to Wore: A Connectionist Account of the History of the Past Tense",
+     "authors": [
+      "Jeffrey L. Elman {Jeffrey L. Elman Dblpgjxgcde}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Connectionist Models for Auditory Scene Analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Computational Elements of the Adaptive Controller of the Human Arm",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Tonal Music as a Componential Code: Learning Temporal Relationships Between and Within Pitch and Timing Components",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Emergence of Global Structure from Local Associations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Estimating Structural Similarity by Vector Dot Products of Holographic Reduced Representations",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Speech Recognition",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Analysis of Short Term Neural Memory Structures for Nonlinear Prediction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Figure of Merit Training for Detection and Spotting",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Lipreading by Neural Networks: Visual Preprocessing, Learning and Sensory Integration",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Temporal Dependencies In Large-Scale Connectionist Speech Recognition",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Segmental Neural Net Optimization for Continuous Speech Recognition",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Temporal Prediction and Control",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Time Series Analysis of Nonlinear and Chaotic Time Series: State Space Reconstruction and the Curse of Dimensionality",
+     "authors": [
+      "J. Doyne Farmer {J. Doyne Farmer Dblpecxbah}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Transition Point Dynamic Programming",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exploiting Chaos to Control The Future",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Robust Reinforcement Learning in Motion Planning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Theoretical Analysis",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The Statistical Mechanics of K-Satisfaction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "When To Stop: On Optimal Stopping And Effective Machine Size In Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Agnostic PAC-Learning Functions on Analog Neural Nets",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "How To Choose An Activation Function",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Correlation Functions on a Large Stochastic Neural Network",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Asynchronous Dynamics of Continuous-Time Neural Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Use of Bad Training Data for Better Predictions",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Learning Algorithms",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Using the Minimum Description Length Principle to Discover Factorial Codes",
+     "authors": [
+      "Geoffrey Hinton {Geoffrey E. Hinton Dblpbaxdcei}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Developing Population Codes By Minimizing Description Length",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Hybrid Gradient-Descent/Clustering Technique for Finite State Machine Induction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Unsupervised Learning of Mixtures of Multiple Causes in Binary Data",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fast Pruning Using Principal Components",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Surface Learning with Applications to Lip Reading",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "When Will a Genetic Algorithm Outperform Hill Climbing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hoeffding Races: Accelerating Model Selection Search for Classification and Function Approximation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Supervised Learning from Incomplete Data via an EM Approach",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Unsupervised Parallel Feature Extraction from First Principles",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Two Iterative Algorithms for Computing the Singular Value Decomposition from Input/Output Samples",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient Computation of Complex Distance Metrics Using Hierarchical Filtering",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Neuroscience",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Dynamic Modulation of Neurons and Networks",
+     "authors": [
+      "Eve Marder {Eve Marder Dblpcgxgheb}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Amplifying and Linearizing Apical Synaptic Inputs to Cortical Pyramidal Cells",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Odor Processing in the Bee: a Preliminary Study of the Role of Central Input to the Antennal Lobe",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Lower Boundaries of Motoneuron Desynchronization Via Renshaw Interneurons",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Visual Processing",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Development of Orientation and Ocular Dominance Columns in Infant Macaques",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Globally Trained Handwritten Word Recognizer using Spatial Representation, Spatial Displacement Neural Networks and Hidden Markov Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Classification of Hand Gestures using a View-based Distributed Representation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Network Mechanism for the Determination of Shape-from-Texture",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Implementations and Applications",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "A Radial Basis Function Classifier with On-chip Learning",
+     "authors": [
+      "Dan Seligson"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Neural Network Applications in the Capital Markets",
+     "authors": [
+      "Paul Refenes {Apostolos-Paul Nicholas Refenes Dblpffxfgbj}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "A Massively-Parallel SIMD Processor for Neural Network and Machine Vision Application",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Hybrid Radial Basis Function Neurocomputer",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Learning Analog Neural Network Chip with Continuous-Time Recurrent Dynamics",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Signature Verification using a \"Siamese\" Time Delay Neural Network",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Postal Address Block Location Using a Convolutional Locator Network",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Non-Intrusive Gaze Tracking Using Artificial Neural Networks",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbaxdcei": "10/3248",
+  "Dblpcgxgheb": "26/6741",
+  "Dblpecxbah": "42/107",
+  "Dblpffxfgbj": "55/5619",
+  "Dblpgjxgcde": "69/6234",
+  "Dblpgxrodneymgoodman": "g/RodneyMGoodman"
+ }
+}

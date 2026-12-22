@@ -1,0 +1,67 @@
+# OPT 2021, held with NeurIPS 2021
+# source: https://neurips.cc/virtual/2021/workshop/21836 (read 2026-12-22)
+in Session 1 (Zoom) | Sebastian Stich {Sebastian Stich Dblpaexbafej}; Futong Liu {Futong Liu Dblpdajxgbag}; Abdurakhmon Sadiev {Abdurakhmon Sadiev Dblpcgexjeff}; Frederik Benzing {Frederik Benzing Dblpcdgxeijb}; Simon Roburin {Simon Roburin Dblpcgixfgia}
+in Session 2 (Zoom) | Courtney Paquette {Courtney Paquette Dblpcbhxedca}; Chris Junchi Li {Chris Junchi Li Dblpbjbxggjc}; Jeffery Kline {Jeffery Kline Dblpicxcbg}; Junhyung Lyle Kim {Junhyung Lyle Kim Dblpcjaxccci}; Pascal Esser {Pascal Esser Dblpeefxhdbc}
+in Session 3 (Zoom) | Oliver Hinder {Oliver Hinder Dblpbjaxhfjj}; Wenhao Zhan {Wenhao Zhan Dblpchfxdffi}; Akhilesh Soni {Akhilesh Soni Dblpeagxeibj}; Grigory Malinovsky {Grigory Malinovsky Dblpcgcxdchh}; Boyue Li {Boyue Li Dblpcajxejgj}
+in Session 4 (Zoom) | Quanquan Gu {Quanquan Gu Dblpfaxefjh}; Agnieszka Słowik {Agnieszka Słowik Dblpcdaxefhb}; Jacques Chen {Jacques Chen Dblpdaixbhdi}; Neha Wadia; Difan Zou {Difan Zou Dblpbgbxijcd}
+Integer Programming Approaches To Subspace Clustering With Missing Data | Akhilesh Soni {Akhilesh Soni Dblpeagxeibj}; Daniel Pimentel-Alarcón {Daniel Pimentel-Alarcón Dblpdhaxcigb}
+Farkas' Theorem of the Alternative for Prior Knowledge in Deep Networks | Jeffery Kline {Jeffery Kline Dblpicxcbg}; Joseph Bockhorst {Joseph Bockhorst Dblpeixhabi}
+Decentralized Personalized Federated Learning: Lower Bounds and Optimal Algorithm for All Personalization Modes | Abdurakhmon Sadiev {Abdurakhmon Sadiev Dblpcgexjeff}; Ekaterina Borodich {Ekaterina Borodich Dblpdcbxdgcd}; Darina Dvinskikh {Darina Dvinskikh Dblpcbhxdfgf}; Aleksandr Beznosikov {Aleksandr Beznosikov Dblpcgexcahe}; Alexander Gasnikov {Alexander Gasnikov Dblpbfdxbjda}
+Towards Modeling and Resolving Singular Parameter Spaces using Stratifolds | Pascal Esser {Pascal Esser Dblpchgxbbhg}; Frank Nielsen {Frank Nielsen Dblpnxfranknielsen}
+Spherical Perspective on Learning with Normalization Layers | Simon Roburin {Simon Roburin Dblpcgixfgia}; Yann de Mont-Marin {Yann de Mont-Marin Dblpcgixfhjb}; Andrei Bursuc {Andrei Bursuc Dblpeaxigjc}; Renaud Marlet {Renaud Marlet Dblpgbxfegc}; Patrick Pérez {Patrick Pérez Dblphbxbbgh}; Mathieu Aubry {Mathieu Aubry Dblpfhxbaagh}
+Optimization with Adaptive Step Size Selection from a Dynamical Systems Perspective | Neha Wadia; Michael Jordan {Michael Jordan Dblpjxmichaelijordan}; Michael Muehlebach {Michael Muehlebach Dblpbecxbbcj}
+Better Linear Rates for SGD with Data Shuffling | Grigory Malinovsky {Grigory Malinovsky Dblpcgcxdchh}; Alibek Sailanbayev {Alibek Sailanbayev Dblpbgdxacci}; Peter Richtarik {Peter Richtarik Dblpgcxiaab}
+Understanding the Generalization of Adam in Learning Neural Networks with Proper Regularization | Difan Zou {Difan Zou Dblpbgbxijcd}; Yuan Cao {Yuan Cao Dblpfcxeehcyg}; Yuanzhi Li {Yuanzhi Li Dblphdxdgci}; Quanquan Gu {Quanquan Gu Dblpfaxefjh}
+DESTRESS: Computation-Optimal and Communication-Efficient Decentralized Nonconvex Finite-Sum Optimization | Boyue Li {Boyue Li Dblpcajxejgj}; Zhize Li {Zhize Li Dblpbhixdcdiyb}; Yuejie Chi {Yuejie Chi Dblpicxihfj}
+Heavy-tailed noise does not explain the gap between SGD and Adam on Transformers | Jacques Chen {Jacques Chen Dblpdaixbhdi}; Frederik Kunstner {Frederik Kunstner Dblpcdaxdjcb}; Mark Schmidt {Mark Schmidt Dblpdfxcgdi}
+Acceleration and Stability of the Stochastic Proximal Point Algorithm | Junhyung Lyle Kim {Junhyung Lyle Kim Dblpcjaxccci}; Panos Toulis {Panos Toulis Dblpjgxdhf}; Anastasios Kyrillidis {Anastasios Kyrillidis Dblpfdxjihj}
+Gaussian Graphical Models as an Ensemble Method for Distributed Gaussian Processes | Hamed Jalali {Hamed Jalali Dblpbjixgfieyb}; Gjergji Kasneci {Gjergji Kasneci Dblpgjxdcbg}
+DAdaQuant: Doubly-adaptive quantization for communication-efficient Federated Learning | Robert Hönig {Robert Hönig Dblpdafxdgee}; Yiren Zhao {Yiren Zhao Dblpcaaxchfe}; Robert Mullins {Robert Mullins Dblpdbxhij}
+Barzilai and Borwein conjugate gradient method equipped with a non-monotone line search technique | Sajad Fathi Hafshejani {Sajad Fathi Hafshejani Dblpdabxjibi}; Daya Gaur; Shahadat Hossain {Shahadat Hossain Dblpfdxdjai}; Robert Benkoczi {Robert Benkoczi Dblpcbxehhg}
+Using a one dimensional parabolic model of the full-batch loss to estimate learning rates during training | Maximus Mutschler {Maximus Mutschler Dblpcdixajcc}; Andreas Zell {Andreas Zell Dblpafxebjc}
+Community-based Layerwise Distributed Training of Graph Convolutional Networks | Hongyi Li {Hongyi Li Dblpiixfhif}; Junxiang Wang {Junxiang Wang Dblpfdxiied}; Yongchao Wang {Yongchao Wang Dblpjhxbabiyc}; Yue Cheng {Yue Cheng Dblpcaxhhhyb}; Liang Zhao {Liang Zhao Dblpgdxfeccyc}
+Optimum-statistical Collaboration Towards Efficient Black-boxOptimization | Wenjie Li {Wenjie Li Dblpddxdjjj}; Chi-Hua Wang {Chi-Hua Wang Dblpiexbabbc}; Guang Cheng {Guang Cheng Dblpjjxeibcyd}
+COCO Denoiser: Using Co-Coercivity for Variance Reduction in Stochastic Convex Optimization | Manuel Madeira {Manuel Madeira Dblpdabxibei}; Renato Negrinho {Renato Negrinho Dblpbecxaabb}; Joao Xavier {Joao Xavier Dblpihxeach}; Pedro Aguiar {Pedro Aguiar Dblpfdxgafd}
+Stochastic Learning Equation using Monotone Increasing Resolution of Quantization | Jinwuk Seok {Jinwuk Seok Dblpiexbdgj}; Jeong-Si Kim {Jeong-Si Kim Dblpefxhfi}
+Sign-RIP: A Robust Restricted Isometry Property for Low-rank Matrix Recovery | Jianhao Ma {Jianhao Ma Dblpcbaxbdde}; Salar Fattahi {Salar Fattahi Dblpbhfxjdai}
+Practice-Consistent Analysis of Adam-Style Methods | Zhishuai Guo {Zhishuai Guo Dblpccbxcjah}; Yi Xu {Yi Xu Dblpbexffiayi}; Wotao Yin {Wotao Yin Dblphgxccgf}; Rong Jin {Rong Jin Dblpjxrongjin}; Tianbao Yang {Tianbao Yang Dblpfgxhaeh}
+Towards Robust and Automatic Hyper-Parameter Tunning | Mathieu Tuli {Mathieu Tuli Dblpcjjxhhfb}; Mahdi Hosseini {Mahdi Hosseini Dblpbbixiiii}; Konstantinos N Plataniotis {Konstantinos N Plataniotis Dblppxkonstantinosnplataniotis}
+Random-reshuffled SARAH does not need a full gradient computations | Aleksandr Beznosikov {Aleksandr Beznosikov Dblpcgexcahe}; Martin Takac {Martin Takac Dblpecxdhfjyb}
+Shifted Compression Framework: Generalizations and Improvements | Egor Shulgin {Egor Shulgin Dblpcdexigbc}; Peter Richtarik {Peter Richtarik Dblpgcxiaab}
+A New Scheme for Boosting with an Average Margin Distribution Oracle | Ryotaro Mitsuboshi {Ryotaro Mitsuboshi Dblpdcjxgahe}; Kohei Hatano {Kohei Hatano Dblpbbxfhei}; Eiji Takimoto {Eiji Takimoto Dblpdgxfagb}
+The Geometric Occam Razor Implicit in Deep Learning | Benoit Dherin {Benoit Dherin Dblpchfxdbcb}; Michael Munn {Michael Munn Dblpcghxfded}; David Barrett {David Barrett Dblpbcgxbgja}
+Escaping Local Minima With Stochastic Noise | Harshvardhan Harshvardhan; Sebastian Stich {Sebastian Stich Dblpaexbafej}
+Faking Interpolation Until You Make It | Alasdair Paren {Alasdair Paren Dblpdbcxgfje}; Rudra Poudel; Pawan K Mudigonda {Pawan K Mudigonda Dblpihxfcji}
+High Probability Step Size Lower Bound for Adaptive Stochastic Optimization | Katya Scheinberg {Katya Scheinberg Dblpjixdicd}; Miaolan Xie {Miaolan Xie Dblpcjgxedeb}
+Adaptive Optimization with Examplewise Gradients | Julius Kunze {Julius Kunze Dblpcacxcefa}; James Townsend {James Townsend Dblpbfjxcbhh}; David Barber {David Barber Dblpehxehga}
+Structured Low-Rank Tensor Learning | Jayadev Naram {Jayadev Naram Dblpdadxaiah}; Tanmay Sinha {Tanmay Sinha Dblpdadxbabb}; Pawan Kumar {Pawan Kumar Dblpfdxhhdyb}
+ANITA: An Optimal Loopless Accelerated Variance-Reduced Gradient Method | Zhize Li {Zhize Li Dblpbhixdcdiyb}
+EF21 with Bells & Whistles: Practical Algorithmic Extensions of Modern Error Feedback | Peter Richtarik {Peter Richtarik Dblpgcxiaab}; Igor Sokolov {Igor Sokolov Dblpcacxfghiyb}; Ilyas Fatkhullin {Ilyas Fatkhullin Dblpcjexihbb}; Eduard Gorbunov {Eduard Gorbunov Dblpcbfxffbc}; Zhize Li {Zhize Li Dblpbhixdcdiyb}
+Stochastic Polyak Stepsize with a Moving Target | Robert Gower {Robert Gower Dblpbedxaafg}; Aaron Defazio {Aaron Defazio Dblpbbgxcjgj}; Mike Rabbat {Mike Rabbat Dblpehxbhee}
+Last-Iterate Convergence of Saddle Point Optimizers via High-Resolution Differential Equations | Tatjana Chavdarova {Tatjana Chavdarova Dblpbgaxgadi}; Michael Jordan {Michael Jordan Dblpjxmichaelijordan}; Emmanouil Zampetakis {Emmanouil Zampetakis Dblpbdixiafj}
+Towards Noise-adaptive, Problem-adaptive Stochastic Gradient Descent | Sharan Vaswani {Sharan Vaswani Dblpbdgxfjbg}; Benjamin Dubois-Taine {Benjamin Dubois-Taine Dblpcigxbfbd}; Reza Babanezhad Harikandeh {Reza Babanezhad Harikandeh Dblpdhxijae}
+On Server-Side Stepsizes in Federated Optimization: Theory Explaining the Heuristics | Grigory Malinovsky {Grigory Malinovsky Dblpcgcxdchh}; Konstantin Mishchenko {Konstantin Mishchenko Dblpcccxjifd}; Peter Richtarik {Peter Richtarik Dblpgcxiaab}
+A Stochastic Momentum Method for Min-max Bilevel Optimization | Quanqi Hu {Quanqi Hu Dblpdbexgiac}; Bokun Wang {Bokun Wang Dblpcahxbjcc}; Tianbao Yang {Tianbao Yang Dblpfgxhaeh}
+Deep Neural Networks pruning via the Structured Perspective Regularization | Matteo Cacciola {Matteo Cacciola Dblpafxdihb}; Andrea Lodi {Andrea Lodi Dblpbjgxdhea}; Xinlin Li {Xinlin Li Dblpcejxibdiyb}
+Efficient Calibration of Multi-Agent Market Simulators from Time Series with Bayesian Optimization | Yuanlu Bai {Yuanlu Bai Dblpcgixffji}; Svitlana Vyetrenko {Svitlana Vyetrenko Dblpcgxidjg}; Henry Lam {Henry Lam Dblpdfxjfai}; Tucker Balch {Tucker Balch Dblpbxtuckerrbalch}
+Faster Perturbed Stochastic Gradient Methods for Finding Local Minima | Zixiang Chen {Zixiang Chen Dblpbdhxdgce}; Dongruo Zhou {Dongruo Zhou Dblpcbfxdeab}; Quanquan Gu {Quanquan Gu Dblpfaxefjh}
+Adam vs. SGD: Closing the generalization gap on image classification | Aman Gupta; Rohan Ramanath {Rohan Ramanath Dblpbdgxihbg}; Jun Shi; Sathiya Keerthi {Sathiya Keerthi Dblpcaxhbbf}
+Simulated Annealing for Neural Architecture Search | Shentong Mo {Shentong Mo Dblpcibxhbei}; Jingfei Xia {Jingfei Xia Dblpcibxgjji}; Pinxu Ren {Pinxu Ren Dblpcibxhaih}
+Faster Quasi-Newton Methods for Linear Composition Problems | Betty Shea {Betty Shea Dblpdibxahea}; Mark Schmidt {Mark Schmidt Dblpdfxcgdi}
+On the convergence of stochastic extragradient for bilinear games using restarted iteration averaging | Chris Junchi Li {Chris Junchi Li Dblpbjbxggjc}; Yaodong Yu {Yaodong Yu Dblpcaixebdd}; Nicolas Loizou {Nicolas Loizou Dblpbhdxejfi}; Gauthier Gidel {Gauthier Gidel Dblpbiixgdcg}; Yi Ma {Yi Ma Dblpgjxbbbcyb}; Nicolas Le Roux perso; Michael Jordan {Michael Jordan Dblpjxmichaelijordan}
+On the Relation between Distributionally Robust Optimization and Data Curation | Agnieszka Słowik {Agnieszka Słowik Dblpcdaxefhb}; Leon Bottou {Leon Bottou Dblpdaxbaeg}
+Policy Mirror Descent for Regularized RL: A Generalized Framework with Linear Convergence | Wenhao Zhan {Wenhao Zhan Dblpchfxdffi}; Shicong Cen {Shicong Cen Dblpcebxjfja}; Baihe Huang {Baihe Huang Dblpchjxebdb}; Yuxin Chen {Yuxin Chen Dblpbbxfbcdyc}; Jason Lee {Jason Lee Dblpiixdcgc}; Yuejie Chi {Yuejie Chi Dblpicxihfj}
+Understanding Memorization from the Perspective of Optimization via Efficient Influence Estimation | Futong Liu {Futong Liu Dblpdajxgbag}; Tao Lin {Tao Lin Dblpgexeejcye}; Martin Jaggi {Martin Jaggi Dblpbhxeeac}
+@session Talks and panels |
+@talk Deep Learning: Success, Failure, and the Border between them | Shai Shalev-Shwartz {Shai Shalev-Shwartz Dblpjfxchfa}
+@talk Learning with Strange Gradients | Martin Jaggi {Martin Jaggi Dblpbhxeeac}
+@talk The global optimization of functions with low effective dimension - better than worst-case? | Coralia Cartis {Coralia Cartis Dblphaxiadg}
+@talk Non-Euclidean Differentially Private Stochastic Convex Optimization | Cristóbal Guzmán {Cristóbal Guzmán Dblpcbxjiii}
+@talk Avoiding saddle points in nonsmooth optimization | Damek Davis {Damek Davis Dblpbdhxhhie}
+@talk Faster Empirical Risk Minimization | Jelena Diakonikolas {Jelena Diakonikolas Dblpbehxfbhi}
+@talk Online Learning via Linear Programming | Yinyu Ye {Yinyu Ye Dblpecxbdhcyb}
+@talk Putting Randomized Matrix Algorithms in LAPACK, and Connections with Second-order Stochastic Optimization | Michael Mahoney {Michael Mahoney Dblpbaxgjhi}
+@talk Fast, Exact Subsampled Natural Gradients and First-Order KFAC | Frederik Benzing {Frederik Benzing Dblpcdgxeijb}
+@talk Fast, Exact Subsampled Natural Gradients and First-Order KFAC | Frederik Benzing {Frederik Benzing Dblpcdgxeijb}
+@session Organizers |
+@talk Organizing committee | Courtney Paquette {Courtney Paquette Dblpcbhxedca} [organizer]; Quanquan Gu {Quanquan Gu Dblpfaxefjh} [organizer]; Oliver Hinder {Oliver Hinder Dblpbjaxhfjj} [organizer]; Katya Scheinberg {Katya Scheinberg Dblpjixdicd} [organizer]; Sebastian Stich {Sebastian Stich Dblpaexbafej} [organizer]; Martin Takac {Martin Takac Dblpecxdhfjyb} [organizer]

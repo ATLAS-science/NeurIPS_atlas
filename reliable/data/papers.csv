@@ -1,0 +1,154 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,Clean-Label Physical Backdoor Attacks with Data Distillation,Thinh Dao; Khoa D Doan; Kok-Seng Wong,,,reliable2025.txt
+1,2025,paper,Approximating Human Preferences Using a Multi-Judge Learned System,Fernando Avalos; Eitan Sprejer; Augusto Bernardi; José de Azevedo Faustino; Jacob Haimes; Narmeen Oozeer,,,reliable2025.txt
+1,2025,paper,Testing Noise Assumptions of Learning Algorithms,Surbhi Goel; Adam Klivans; Konstantinos Stavropoulos; Arsen Vasilyan,,,reliable2025.txt
+1,2025,paper,Reliable Active Learning from Unreliable Labels via Neural Collapse Geometry,Atharv Goel; Sharat Agarwal; Saket Anand; Chetan Arora,,,reliable2025.txt
+1,2025,paper,Locks Tested Without Burglars: Using Coding Assistants to Break Prompt Injection Defenses,Atharv Singh Patlan; Pramod Viswanath; Prateek Mittal,,,reliable2025.txt
+1,2025,paper,Unlocking Transfer Learning for Open-World Few-Shot Recognition,Byeonggeun Kim; Jun-Tae Lee; Kyuhong Shim; Simyung Chang,,,reliable2025.txt
+1,2025,paper,Positive-Unlabeled Learning for Control Group Construction in Observational Causal Inference,Ilias Tsoumas; Dimitrios Bormpoudakis; Vasileios Sitokonstantinou; Athanasios Askitopoulos; Andreas Kalogeras; Charalampos Kontoes; Ioannis Athanasiadis,,,reliable2025.txt
+1,2025,paper,Do Internal Layers of LLMs Reveal Patterns for Jailbreak Detection?,Sri Durga Sai Sowmya Kadali; Vagelis Papalexakis,,,reliable2025.txt
+1,2025,paper,From Search to Decision: A Framework for Adversarially Robust Approximate Nearest Neighbor Search,Alexandr Andoni; Themistoklis Haris; Esty Kelman; Krzysztof Onak,,,reliable2025.txt
+1,2025,paper,Near-Optimal Reinforcement Learning for Linear Distributionally Robust Markov Decision Processes,Zhishuai Liu; Weixin Wang; Pan Xu,,,reliable2025.txt
+1,2025,paper,WASP: A Weight-Space Approach to Detecting Learned Spuriousness,Cristian D Paduraru; Antonio Barbalau; Radu Filipescu; Andrei Nicolicioiu; Elena Burceanu,,,reliable2025.txt
+1,2025,paper,Evaluating robustness of tabular models under meta-features based shifts,Irina Deeva; Nargiza Amerkhanova; Alena Kropacheva,,,reliable2025.txt
+1,2025,paper,From Clutter to Clarity: Visual Recognition through Foveated Object-Centric Learning (FocL),Amitangshu Mukherjee; Deepak Ravikumar; Kaushik Roy,,,reliable2025.txt
+1,2025,paper,Selective Preference Aggregation,Shreyas Kadekodi; Hayden McTavish; Berk Ustun,,,reliable2025.txt
+1,2025,paper,Towards Context-Aware Domain Generalization: Understanding the Benefits and Limits of Marginal Transfer Learning,Jens Müller; Lars Kühmichel; Martin Rohbeck; Stefan Radev; Ullrich Köthe,,,reliable2025.txt
+1,2025,paper,"Trust, But Attribute: Tracing Impact of Data on Trustworthiness in Supervised LLM Fine-Tuning",Kumar Shubham; Nishant Sharma; Karn Tiwari; Prathosh AP,,,reliable2025.txt
+1,2025,paper,Check Yourself Before You Wreck Yourself: Selectively Quitting Improves LLM Agent Safety,Vamshi Krishna Bonagiri; Ponnurangam Kumaraguru; Khanh Nguyen; Benjamin Plaut,,,reliable2025.txt
+1,2025,paper,Temp-SCONE: A Novel Out-of-Distribution Detection and Domain Generalization Framework for Wild Data with Temporal Shift,Aditi Naiknaware; Sanchit Singh; Hajar Homayouni; Salimeh Sekeh,,,reliable2025.txt
+1,2025,paper,Generalizing Robustness from $\ell_p$ to Unforeseen Attack via Calibrated Adversarial Sampling,Rui Wang; Zeming Wei; Xiyue Zhang; Meng Sun,,,reliable2025.txt
+1,2025,paper,Extracting Latent Generalization from Models Trained with Noisy Labels,SIMRAN KETHA; Venkatakrishnan Ramaswamy,,,reliable2025.txt
+1,2025,paper,Uncovering Confident Failures: The Complementary Roles of Aleatoric and Epistemic Uncertainty in LLMs,Kimia Hamidieh; Veronika Thost; Walter Gerych; Mikhail Yurochkin; Marzyeh Ghassemi,,,reliable2025.txt
+1,2025,paper,Diffusion-supplemented Implicit Layers: Operator Smoothing for better Implicit Solvers,Dinislam Gabitov; Bader Rasheed; Anastasia Antsiferova; Dmitriy Vatolin,,,reliable2025.txt
+1,2025,paper,AsFT: Anchoring Safety During LLM Fine-Tuning Within Narrow Safety Basin,Shuo Yang; Qihui Zhang; Yuyang Liu; Yue Huang; Xiaojun Jia; Kun-Peng Ning; Jia-Yu Yao; jigang wang; Dai Hailiang; Yibing Song; Li Yuan,,,reliable2025.txt
+1,2025,paper,Robust Federated Learning under Heterogeneous Data with Generalized Heavy-Ball Momentum,Riccardo Zaccone; Sai Praneeth Karimireddy; Carlo Masone; Marco Ciccone,,,reliable2025.txt
+1,2025,paper,Double Machine Learning Evaluation Under Distribution Shift and Selection Bias,Annie Ulichney; Amanda Coston,,,reliable2025.txt
+1,2025,paper,Reliable Models via Responsiveness Verification,Meredith Stewart; Seung Hyun Cheon; Bogdan Kulynych; Lily Weng; Berk Ustun,,,reliable2025.txt
+1,2025,paper,Not All Samples Are Equal: Quantifying Instance-level Difficulty in Targeted Data Poisoning,William Xu; Yiwei Lu; Yihan Wang; Matthew Yang; Zuoqiu Liu; Gautam Kamath; Yaoliang Yu,,,reliable2025.txt
+1,2025,paper,Fine-Grained Uncertainty Decomposition in Large Language Models: A Spectral Approach,Nassim Walha; Sebastian Gruber; Thomas Decker; Yinchong Yang; Alireza Javanmardi; Eyke Hüllermeier; Florian Buettner,,,reliable2025.txt
+1,2025,paper,Why is Your Language Model a Poor Implicit Reward Model?,Noam Razin; Yong Lin; Jiarui Yao; Sanjeev Arora,,,reliable2025.txt
+1,2025,paper,"When ""Competency"" in Reasoning Opens the Door to Vulnerability: Jailbreaking LLMs via Novel Ciphers",Divij Handa; Zehua Zhang; Seyyedamirhossein Saeidi; Shrinidhi Kumbhar; Md Nayem Uddin; Aswin Ravikumar Rangasamy Veerasamy; Chitta Baral,,,reliable2025.txt
+1,2025,paper,Inducing Uncertainty for Test-Time Privacy,Muhammad Ashiq; Peter Triantafillou; Hung Tseng; Grigorios Chrysos,,,reliable2025.txt
+1,2025,paper,Towards Trustworthy Amortized Bayesian Model Comparison,Šimon Kucharský; Aayush Mishra; Daniel Habermann; Stefan Radev; Paul-Christian Bürkner,,,reliable2025.txt
+1,2025,paper,The Silent Judge: Unacknowledged Shortcut Bias in LLM-as-a-Judge,Arash Mari Oriyad; Mohammad Hossein Rohban; Mahdieh Soleymani,,,reliable2025.txt
+1,2025,paper,Fairness Implications of GNN-to-MLP Knowledge Distillation,Margaret Capetz; Yizhou Sun; Arjun Subramonian,,,reliable2025.txt
+1,2025,paper,Bayesian Decision Making Observing an Expert,Daniel Jarne Ornia; Joel Dyer; Nicholas Bishop; Anisoara Calinescu; Michael Wooldridge,,,reliable2025.txt
+1,2025,paper,"Wrong Model, Right Uncertainty: Spatial Associations for Discrete Data with Misspecification",David Burt; Renato Berlinghieri; Tamara Broderick,,,reliable2025.txt
+1,2025,paper,Concept-Based Masking: A Patch-Agnostic Defense Against Adversarial Patch Attacks,Ayushi Mehrotra; Derek Peng; Dipkamal Bhusal; Nidhi Rastogi,,,reliable2025.txt
+1,2025,paper,A Few Bad Neurons: Isolating and Surgically Correcting Sycophancy,Claire O'Brien; Jessica Seto; Dipankar Roy; Aditya Dwivedi; Sunishchal Dev; Kevin Zhu; Sean O'Brien; Ryan Lagasse,,,reliable2025.txt
+1,2025,paper,On the Interaction of Compressibility and Adversarial Robustness,Melih Barsbey; Antonio Ribeiro; Umut Simsekli; Tolga Birdal,,,reliable2025.txt
+1,2025,paper,Stress-Testing Byzantine Defenses under Data Heterogeneity,Latifa Errami; Hajar Hammouti; El Houcine Bergou,,,reliable2025.txt
+1,2025,paper,A Multi-Method Interpretability Framework for Probing Cognitive Processing in Deep Neural Networks across Vision and Biomedical Domains,Harshini Suresha; Kavitha H,,,reliable2025.txt
+1,2025,paper,Few-Shot Knowledge Distillation for Language Models via Counterfactual Explanations,Faisal Hamman; Pasan Dissanayake; Yanjun Fu; Sanghamitra Dutta,,,reliable2025.txt
+1,2025,paper,Cross-Lingual Multimodal Retrieval-Augmented Generation for Open Question Answering in Tamil and Yoruba,Kiran Raja; Mobareji Abejide; Arya Ram; Utkarsh Sharma; Benjamin Liu; Kevin Zhu,,,reliable2025.txt
+1,2025,paper,Disarming Strategic Text: Span-Aware Counterfactuals for Robust Content Moderation,Hardik Meisheri; Zaid Hassan; Karthik Sankaranarayanan,,,reliable2025.txt
+1,2025,paper,Tackling the Noisy Elephant in the Room: Label Noise-robust Out-of-Distribution Detection via Loss Correction and Low-rank Decomposition,Tarhib Al Azad; Shahana Ibrahim,,,reliable2025.txt
+1,2025,paper,From Evidence to Knowledge: A Hierarchical Probabilistic Model of the Scientific Knowledge Landscape at Web Scale,Yaniv Slor Futterman; Binyamin Perets; Mark Kozdoba; Shie Mannor,,,reliable2025.txt
+1,2025,paper,Teaming LLMs to Detect and Mitigate Hallucinations,Demian Till; John Smeaton; Peter Haubrick; Mohammed Saheb; Florian Graef; David Berman,,,reliable2025.txt
+1,2025,paper,Adversarially-robust probes for Deep Networks,SIMRAN KETHA; NUTHAN NAGA SAI MUMMANI; Niranjan Rajesh; Venkatakrishnan Ramaswamy,,,reliable2025.txt
+1,2025,paper,Responsible Imputation of User Behavior Surveys via Mask-Aware Transformers,Aman Shukla; Rishabh Kumar; Daniel Scantlebury,,,reliable2025.txt
+1,2025,paper,StealthEval: A Probe-Rewrite-Evaluate Workflow for Reliable Benchmarks,Lang Xiong; Nishant Bhargava; Jeremy Chang; Jianhang Hong; Haihao Liu; Kevin Zhu,,,reliable2025.txt
+1,2025,paper,Ambient Diffusion Omni,Giannis Daras; Adrian Rodriguez-Munoz; Adam Klivans; Antonio Torralba; Constantinos Daskalakis,,,reliable2025.txt
+1,2025,paper,Active Slice Discovery in Large Language Models,Minhui Zhang; Prahar Ijner; Yoav Wald; Elliot Creager,,,reliable2025.txt
+1,2025,paper,Certified Adversarial Robustness via Mixture-of-Gaussians Randomized Smoothing,Vaughn Rostermundt; Brendon G. Anderson,,,reliable2025.txt
+1,2025,paper,Text‑Guided Data Attribution: Attributing the Influence of Simplicity Bias to Dataset,Kumar Shubham; Pranav Sastry; Prathosh AP,,,reliable2025.txt
+1,2025,paper,Robust Fine-Tuning from Non-Robust Pretrained Models: Mitigating Suboptimal Transfer With Epsilon-Scheduling,JONAS NGNAWE; Maxime Heuillet; Sabyasachi Sahoo; Yann Pequignot; Frederic Precioso; Christian Gagné,,,reliable2025.txt
+1,2025,paper,RL-Guided Data Selection for Language Model Finetuning,Animesh Jha; Ananjan Nandi; Harshit Gupta,,,reliable2025.txt
+1,2025,paper,Watch the Weights: Unsupervised monitoring and control of fine-tuned LLMs,Ziqian Zhong; Aditi Raghunathan,,,reliable2025.txt
+1,2025,paper,Quantifying CBRN Risk in Frontier Models,Divyanshu Kumar; Nitin Aravind Birur; Tanay Baswa; Sahil Agarwal; Prashanth Harshangi,,,reliable2025.txt
+1,2025,paper,Credal Transformer: A Principled Approach for Quantifying and Mitigating Hallucinations in Large Language Models,Shihao Ji; Zihui Song; Jiajie Huang,,,reliable2025.txt
+1,2025,paper,Uncertainty as Feature Gaps: Epistemic Uncertainty Quantification of LLMs in Contextual Question-Answering,Yavuz Faruk Bakman; Zhiqi Huang; Chenyang Zhu; Anoop Kumar; Alfy Samuel; Daben Liu,,,reliable2025.txt
+1,2025,paper,Beyond Per-Question Privacy: Multi-Query Differential Privacy for RAG Systems,Ruihan Wu; Erchi Wang; Yu-Xiang Wang,,,reliable2025.txt
+1,2025,paper,The Statistical Fairness-Accuracy Frontier: Balancing Heterogeneous Group Distributions,Alireza Fallah; Michael Jordan; Annie Ulichney,,,reliable2025.txt
+1,2025,paper,False Sense of Security: Why Probing-based Malicious Input Detection Fails to Generalize,Cheng Wang; Zeming Wei; Qin Liu; Wenxuan Zhou; Muhao Chen,,,reliable2025.txt
+1,2025,paper,Persistent and Stealthy Backdoor Attacks in Federated Learning via Layerwise Model Poisoning,Nader Bouacida; Jayneel Vora; Prasant Mohapatra,,,reliable2025.txt
+1,2025,paper,The Impact of Training Data on Adversarial Robustness,Marco Zimmerli; Andreas Plesner; Till Aczel; Roger Wattenhofer,,,reliable2025.txt
+1,2025,paper,Aggregated Individual Reporting for Post-Deployment Evaluation: Mechanism Design & Modeling Considerations,Jessica Dai; Nika Haghtalab; Jamie Morgenstern,,,reliable2025.txt
+1,2025,paper,Breaking Bad: Exploring the Dangers of LLM-generated Misinformation from Fringe Social Media,Han Kyul Kim; Hansea Kim; Eunjeong Joo; Andy Skumanich,,,reliable2025.txt
+1,2025,paper,Uncertainty-Aware LLMs Fail to Flag Misleading Contexts,Tianyi Zhou; Johanne Medina; Sanjay Chawla,,,reliable2025.txt
+1,2025,paper,Unspoken Hints: Accuracy Without Acknowledgement in LLM Reasoning,Arash Mari Oriyad; Shaygan Adim; Nima Alighardashi; Mahdieh Soleymani; Mohammad Hossein Rohban,,,reliable2025.txt
+1,2025,paper,Return Augmented Decision Transformer for Off-Dynamics Reinforcement Learning,Ruhan Wang; Yu Yang; Zhishuai Liu; Dongruo Zhou; Pan Xu,,,reliable2025.txt
+1,2025,paper,Ditch the Denoiser: Emergence of Noise Robustness in Self-Supervised Learning from Data Curriculum,Wenquan Lu; Jiaqi Zhang; Hugues Van Assel; Randall Balestriero,,,reliable2025.txt
+1,2025,paper,"Learning reliably under adversarial attacks, distribution shifts and strategic agents",Maria-Florina Balcan; Dravyansh Sharma,,,reliable2025.txt
+1,2025,paper,"SAGE: Streaming, Agreement-driven Gradient Sketches for Representative Subset Selection",Ashish Jha; Salman Ahmadi-Asl,,,reliable2025.txt
+1,2025,paper,From Many Voices to One: A Statistically Principled Aggregation of LLM Judges,Jitian Zhao; Changho Shin; Tzu-Heng (Brian) Huang; Satya Sai Srinath Namburi; Frederic Sala,,,reliable2025.txt
+1,2025,paper,Batch-Adaptive Annotations for Causal Inference with Complex-Embedded Outcomes,Ezinne Nwankwo; Lauri Goldkind; Angela Zhou,,,reliable2025.txt
+1,2025,paper,Domain Generalization: A Tale of Two ERMs,Yilun Zhu; Naihao Deng; Naichen Shi; Aditya Gangrade; Clay Scott,,,reliable2025.txt
+1,2025,paper,Beyond Text: Multimodal Jailbreaking of Vision-Language and Audio Models through Perceptually-Aware Transformations,Divyanshu Kumar; Shreyas Jena; Nitin Aravind Birur; Tanay Baswa; Sahil Agarwal; Prashanth Harshangi,,,reliable2025.txt
+1,2025,paper,Deep Research Brings Deeper Harm,Shuo Chen; Zonggen Li; Zhen Han; Bailan He; Tong Liu; Haokun Chen; Georg Groh; Philip Torr; Volker Tresp; Jindong Gu,,,reliable2025.txt
+1,2025,paper,Data-Efficient and Robust Coreset Selection via Sparse Adversarial Perturbations,Tushar Shinde; Manasa Madabhushi,,,reliable2025.txt
+1,2025,paper,"Forget Less, Retain More: A Lightweight Regularizer for Rehearsal-Based Continual Learning",Lama Alssum; Hasan Hammoud; Motasem Alfarra; Juan Leon Alcazar; Bernard Ghanem,,,reliable2025.txt
+1,2025,paper,Better Data for Satellite Super Resolution,Miguel Castells; Salzinger Jules; Oliver Zendel,,,reliable2025.txt
+1,2025,paper,Obscurable Fishermen,Ekaterina Fedorova; Chara Podimata; Constantinos Daskalakis,,,reliable2025.txt
+1,2025,paper,Human Uncertainty-Aware Reliable Data Selection and Efficient Annotation for Visual Question Answering,Jian Lan; Zhicheng Liu; Thomas Seidl,,,reliable2025.txt
+1,2025,paper,COIR: Chain-of-Intention Reasoning Elicits Defense in Multimodal Large Language Models,Gyu-Won Choi; Donggon Jang; Dae-Shik Kim,,,reliable2025.txt
+1,2025,paper,Sparse Parameter Adaptation for Fair Model Transfer Across Domains,Sina Baharlouei; Minoo Ahmadi,,,reliable2025.txt
+1,2025,paper,Regression-Based Estimation of Causal Effects in the Presence of Selection Bias and Confounding,Marlies Hafer; Alexander Marx,,,reliable2025.txt
+1,2025,paper,Optimal Lower Bounds and New Upper Bounds for Sequential Prediction with Abstention,Ezra Edelman; Surbhi Goel,,,reliable2025.txt
+1,2025,paper,Data Decomposition beyond Splitting for Causal Estimation,Xuelin Yang; Dhruv Singal; Rina Friedberg; Niloy Biswas,,,reliable2025.txt
+1,2025,paper,MPSelectTune: Prompt-type Selection for Fine-tuning improves Concept Unlearning in LLMs,Shubhadip Nag; Srinjoy Das; Agniva Saha; Anushree Ghosh; Soumi Das; Tarun Kumar; Suparna Bhattacharya; Sourangshu Bhattacharya,,,reliable2025.txt
+1,2025,paper,Don’t Make It Up: Preserving Ignorance Awareness in LLM Fine-Tuning,William Shen; Xinchi Qiu; Nicola Cancedda; Nicholas Lane,,,reliable2025.txt
+1,2025,paper,Ambient Proteins: Training Diffusion Models on Low Quality Structures,Giannis Daras; Jeffrey Ouyang-Zhang; Krithika Ravishankar; William Daspit; Constantinos Daskalakis; Qiang Liu; Adam Klivans; Daniel Diaz,,,reliable2025.txt
+1,2025,paper,$\texttt{strategic-fl-sim}$: An Extensible Package for Simulating Strategic Behavior in Federated Learning,Dimitar Chakarov; Nikola Konstantinov,,,reliable2025.txt
+1,2025,paper,SIVA: Self-Improving Vulnerability Agent,Valentin Walischewski; Giulio Zizzo; Kevin Webster,,,reliable2025.txt
+1,2025,paper,Evaluating the Quality of AI-Generated Resolutions from Conversational vs Structured Sources: Implications for Enterprise Knowledge Automation,Archan Dutta; Hardik Airen; Phani Nivarthi; Vinay Sisodiya,,,reliable2025.txt
+1,2025,paper,Conformal Prediction for Molecular Properties under Label Shift,Hyeonsu Lee; Juyeon Kim; Erkhembayar Jadamba; Seungjin Choi; Hyunjin Shin,,,reliable2025.txt
+1,2025,paper,Improving Consistency in Retrieval-Augmented Systems with Group Similarity Reward,Faisal Hamman; Chenyang Zhu; Anoop Kumar; Xujun Peng; Sanghamitra Dutta; Daben Liu; Alfy Samuel,,,reliable2025.txt
+1,2025,paper,DPO-PRO: Direct Preference Optimization with Preference Robustness,Cheol Woo Kim; Shresth Verma; Mauricio Tec; Milind Tambe,,,reliable2025.txt
+1,2025,paper,Strategic Feature Selection,Jivat Neet Kaur; Divya Shanmugam; Emma Pierson; Michael Jordan; Nika Haghtalab; Ahmed Alaa; Serena Wang,,,reliable2025.txt
+1,2025,paper,Regularized Robustly Reliable Learners and Instance Targeted Attacks,Avrim Blum; Donya Saless,,,reliable2025.txt
+1,2025,paper,An Analysis of Causal Effect Estimation using Outcome Invariant Data Augmentation,Uzair Akbar; Niki Kilbertus; Hao Shen; Krikamol Muandet; Bo Dai,,,reliable2025.txt
+1,2025,paper,Keep It Real: Challenges in Attacking Compression-Based Adversarial Purification,Samuel Räber; Till Aczel; Andreas Plesner; Roger Wattenhofer,,,reliable2025.txt
+1,2025,paper,Automated Generation of Multilingual Jailbreak Prompts,Jonathan Ding; Will Cai; Khanak Jain; Dhruv Nair; Aditya Naha; Kevin Zhu; Vasu Sharma,,,reliable2025.txt
+1,2025,paper,Drawing Reliable Conclusions with Imperfect Synthetic Data,Yewon Byun; Shantanu Gupta; Zachary Lipton; Rachel Childers; Bryan Wilder,,,reliable2025.txt
+1,2025,paper,See No Evil: Adversarial Attacks Against Linguistic-Visual Association in Multi-Object Tracking,Halima Bouzidi; Haoyu Liu; Mohammad Al Faruque,,,reliable2025.txt
+1,2025,paper,Beyond Static Bias: Quantifying Fairness Variability in CheXpert,Ines Ayed; Gabriel Alcover; Fernando Alonso-Fernandez; Antoni Jaume-i-Capó,,,reliable2025.txt
+1,2025,paper,It is Hard to Unlearn Dogged Backdoor Samples in Diffusion Models,An Huang; Zuobin Xiong; Muchao Ye; Junggab Son,,,reliable2025.txt
+1,2025,paper,Is Safety Standard Same for Everyone? User-Specific Safety Evaluation of Large Language Models,Yeonjun In; Wonjoong Kim; Kanghoon Yoon; Sungchul Kim; Mehrab Tanjim; Sangwu Park; Kibum Kim; Chanyoung Park,,,reliable2025.txt
+1,2025,paper,Taming the Noisy Oracle: Robust Entity-Centric Question Answering via Learning from Imperfect Feedback,Binyamin Perets; Zohar Shnaider; Dvir Aran; Shie Mannor,,,reliable2025.txt
+1,2025,paper,Efficiently Robust In-Context Reinforcement Learning with Adversarial Generalization and Adaptation,Juncheng Dong; Hao-Lun Hsu; Miroslav Pajic; Vahid Tarokh,,,reliable2025.txt
+1,2025,paper,Cost Efficient Fairness Audit Under Partial Feedback,Nirjhar Das; mohit sharma; Praharsh Nanavati; Kirankumar Shiragur; Amit Deshpande,,,reliable2025.txt
+1,2025,paper,Probabilistic Framework for Robustness of Counterfactual Explanations Under Data Shifts,Xuan Zhao; Lena Krieger; Zhuo Cao; Arya Bangun; Hanno Scharr; Ira Assent,,,reliable2025.txt
+1,2025,paper,FairContrast: Enhancing Fairness through Contrastive learning and Customized Augmenting Methods on Tabular Data,Aida Tayebi; Ali Khodabandeh Yalabadi; Mehdi Yazdani-Jahromi; Ozlem Garibay,,,reliable2025.txt
+1,2025,paper,Reliable Unlearning Harmful Information in LLMs with Metamorphosis Representation Projection,Chengcan Wu; Zeming Wei; Huanran Chen; Yinpeng Dong; Meng Sun,,,reliable2025.txt
+1,2025,paper,Robust Adversarial Reinforcement Learning in Stochastic Games via Sequence Modeling,Xiaohang Tang; Zhuowen Cheng; Satyabrat Kumar,,,reliable2025.txt
+1,2025,paper,Breaking the Mirror: Activation-Based Mitigation of Self-Preference in LLM Evaluators,Dani Roytburg; Matthew Nguyen; Matthew Bozoukov; Hongyu Fu; Jou Barzdukas; Narmeen Oozeer,,,reliable2025.txt
+1,2025,paper,DynamiX: Dynamic Resource eXploration for Personalized Ad-Recommendations,Adam Holeman; Sohini Roychowdhury; Mohammad Amin; Feng Wei; Bhaskar Mehta; Sri Reddy,,,reliable2025.txt
+1,2025,paper,Energy-Shaped Manifold Projections Enable Adversarial Detection,Artem Matevosian; Bader Rasheed,,,reliable2025.txt
+1,2025,paper,Zero-Shot Robustness of Vision Language Models Via Confidence-Aware Weighting,Nikoo Naghavian; Mostafa Tavassolipour,,,reliable2025.txt
+1,2025,paper,On Fairness of Task Arithmetic: The Role of Task Vectors,Laura Gomezjurado; Hiroki Naganuma; Kotaro Yoshida; Takafumi Horie; Yuji Naraki; Ryotaro Shimizu,,,reliable2025.txt
+1,2025,paper,LoCaTE: A Local and Training Dynamics Perspective at Detecting Label Noise in Deep Classification,A. Anas Chentouf; Haoran Zhang; Marzyeh Ghassemi,,,reliable2025.txt
+1,2025,paper,BridgePure: Limited Protection Leakage Can Break Black-Box Data Protection,Yihan Wang; Yiwei Lu; Xiao-Shan Gao; Gautam Kamath; Yaoliang Yu,,,reliable2025.txt
+1,2025,paper,Information-Theoretic Conditions for Chain-of-Thought Monitorability and Methods for Improving It,Usman Anwar; Tim Bakker; Cristina Pinneri; Dana Kianfar; Christos Louizos,,,reliable2025.txt
+1,2025,paper,Influence Functions for Preference Dataset Pruning,Daniel Fein; Gabriela Dias,,,reliable2025.txt
+1,2025,paper,FAVAE-Effective Frequency Aware Latent Tokenizer,Tejaswini Medi; Hsien-Yi Wang; Arianna Rampini; Margret Keuper,,,reliable2025.txt
+1,2025,paper,KAIROS: Scalable Model-Agnostic Data Valuation,Jiongli Zhu; Parjanya Prashant; Alex Cloninger; Babak Salimi,,,reliable2025.txt
+1,2025,paper,Failure Prediction Is a Better Performance Proxy for Early-Exit Networks Than Calibration,Piotr Kubaty; Filip Szatkowski; Metod Jazbec; Bartosz Wójcik,,,reliable2025.txt
+1,2025,paper,Robust Multi-task Modeling for Bayesian Optimization via In-Context Learning,Yucen Li; Samuel Daulton; Samuel Müller; Andrew Wilson; Eytan Bakshy,,,reliable2025.txt
+1,2025,paper,Corruption-Tolerant Asynchronous Q-Learning with Near-Optimal Rates,Sreejeet Maity; Aritra Mitra,,,reliable2025.txt
+1,2025,paper,Adaptive Norm Selection Prevents Catastrophic Overfitting in Fast Adversarial Training,Fares Mehouachi; Saif Eddin Jabari,,,reliable2025.txt
+1,2025,paper,Stylistic Shifts in Human–LLM Conversations: Challenges and Adaptation,Fulei Zhang; Zhou Yu,,,reliable2025.txt
+1,2025,paper,Task Priors: Enhancing Model Evaluation by Considering the Entire Space of Downstream Tasks,Niket Patel; Randall Balestriero,,,reliable2025.txt
+1,2025,paper,Optimal Fair Learning Robust to Adversarial Distribution Shift,Sushant Agarwal; Amit Deshpande; Rajmohan Rajaraman; Ravi Sundaram,,,reliable2025.txt
+1,2025,paper,Safety by Design: High-Probability Constrained Contextual Bandits,Spyridon Konstantinos Dragazis; Aldo Pacchiano,,,reliable2025.txt
+1,2025,paper,Not All Splits Are Equal: Rethinking Attribute Generalization Across Unrelated Categories,Firca Nicolae; Elena Burceanu; Antonio Barbalau; Dan Oneata,,,reliable2025.txt
+1,2025,paper,Independence-based Fairness via CvM Regularization,Albert Gimó; Mariia Vladimirova; Federico Pavone; Reda CHHAIBI,,,reliable2025.txt
+1,2025,paper,GUARD: Guiding Unbiased Alignment through Reward Debiasing,Advay Samnerkar; Sagnik Bhattacharya; Kailash Ranganathan; Kevin Zhu; Ashwinee Panda,,,reliable2025.txt
+1,2025,paper,CroPA++: Exposing Vulnerabilities in Vision Language Models and Enhancing Adversarial Transferability of Cross-Prompt Attacks,Agam Pandey; Amritanshu Tiwari; Atharv Mittal; Sukrit Jindal; Swadesh Swain,,,reliable2025.txt
+1,2025,paper,Reliable Compositional Editing with Overlap-Aware Attention in Diffusion Models,Salamata Konate; Hassan Hamidi; Elham Dolatabadi; Frank Rudzicz; Laleh Seyyed-Kalantari,,,reliable2025.txt
+1,2025,paper,Reweighted Flow Matching via Unbalanced Optimal Transport for Long-tailed Generation,Hyunsoo Song; Minjung Gim; Jaewoong Choi,,,reliable2025.txt
+1,2025,paper,Reasoning as an Adaptive Defense for Safety,Taeyoun Kim; Fahim Tajwar; Aditi Raghunathan; Aviral Kumar,,,reliable2025.txt
+1,2025,paper,Curvature Tuning: Provable Training-free Model Steering From a Single Parameter,Leyang Hu; Matteo Gamba; Randall Balestriero,,,reliable2025.txt
+1,2025,paper,Minimal Repairs for Learning Over Incomplete Data,Cheng Zhen; Nischal Aryal; Arash Termehchy; Prayoga; Garrett Biwer,,,reliable2025.txt
+1,2025,paper,ERGO: Entropy-guided Resetting for Generation Optimization in Multi-turn Language Models,Haziq Khalid; Athikash Jeyaganthan; Timothy Do; Yicheng Fu; Vasu Sharma; Sean O'Brien; Kevin Zhu,,,reliable2025.txt
+1,2025,paper,"A Guide to Robust Generalization: The Impact of Architecture, Pre-training, and Optimization Strategy",Maxime Heuillet; Rishika Bhagwatkar; JONAS NGNAWE; Yann Pequignot; Alexandre Larouche; Christian Gagné; Irina Rish; Ola Ahmad; Audrey Durand,,,reliable2025.txt
+1,2025,paper,Sandbagging in a Simple Survival Bandit Problem,Joel Dyer; Daniel Jarne Ornia; Nicholas Bishop; Anisoara Calinescu; Michael Wooldridge,,,reliable2025.txt
+1,2025,paper,Rethinking Sparse Autoencoders: Select-and-Project for Fairness and Control from Encoder Features Alone,Antonio Barbalau; Cristian D Paduraru; Teodor Poncu; Alexandru Tifrea; Elena Burceanu,,,reliable2025.txt
+1,2025,session,Talks and panels,,,,reliable2025.txt
+1,2025,talk,SCORF: Selective Cost-Aware Oblique Random Forests for Unreliable Data,Sarwesh Rauniyar,Talks and panels,,reliable2025.txt
+1,2025,talk,From Semantics to Symbols: A Two-Stage Framework for Deconstructing LLM Reasoning into Concepts and Rules,Yanchen Yin,Talks and panels,,reliable2025.txt
+1,2025,talk,Spectral Regularization as a Safety-Critical Inductive Bias,Shivam Dubey,Talks and panels,,reliable2025.txt
+1,2025,talk,Approximate Leave-One-Out Cross Validation for Robust Scatter Matrix Estimation,Karim AbouMoustafa,Talks and panels,,reliable2025.txt
+1,2025,session,Organizers,,,,reliable2025.txt
+1,2025,talk,Organizing committee,Andrew Ilyas (organizer); Alkis Kalavasis (organizer); Anay Mehrotra (organizer); Manolis Zampetakis (organizer),Organizers,,reliable2025.txt

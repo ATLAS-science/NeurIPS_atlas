@@ -1,0 +1,273 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,"Discussion: Aleksander Mądry, Ernest Mwebaze",Aleksander Madry; Ernest Mwebaze; Suchi Saria,,,distshift2021.txt
+1,2021,paper,Discussion: Elizabeth Tipton,Elizabeth Tipton; Jonas Peters,,,distshift2021.txt
+1,2021,paper,Benchmarking Bayesian Deep Learning on Diabetic Retinopathy Detection Tasks,Neil Band; Tim G. J. Rudner; Qixuan Feng; Angelos Filos; Zachary Nado; Michael Dusenberry; Ghassen Jerfel; Dustin Tran; Yarin Gal,,,distshift2021.txt
+1,2021,paper,A Closer Look at Distribution Shifts and Out-of-Distribution Generalization on Graphs,Mucong Ding; Kezhi Kong; Jiuhai Chen; John Kirchenbauer; Micah Goldblum; David P Wipf; Furong Huang; Tom Goldstein,,,distshift2021.txt
+1,2021,paper,On Adaptivity and Confounding in Contextual Bandit Experiments,Chao Qin; Daniel Russo,,,distshift2021.txt
+1,2021,paper,Is Importance Weighting Incompatible with Interpolating Classifiers?,Ke Alexander Wang; Niladri S. Chatterji; Saminul Haque; Tatsunori Hashimoto,,,distshift2021.txt
+1,2021,paper,Discussion: Chelsea Finn,Chelsea Finn; Masashi Sugiyama,,,distshift2021.txt
+1,2021,paper,Exploring Covariate and Concept Shift for Out-of-Distribution Detection,Junjiao Tian; Yen-Chang Hsu; Yilin Shen; Hongxia Jin; Zsolt Kira,,,distshift2021.txt
+1,2021,paper,Just Mix Once: Mixing Samples with Implicit Group Distribution,Giorgio Giannone; Serhii Havrylov; Jordan Massiah; Emine Yilmaz; Yunlong Jiao,,,distshift2021.txt
+1,2021,paper,PCA Subspaces Are Not Always Optimal for Bayesian Learning,Alexandre Bense; Amir Joudaki; Tim G. J. Rudner; Vincent Fortuin,,,distshift2021.txt
+1,2021,paper,PixMix: Dreamlike Pictures Comprehensively Improve Safety Measures,Dan Hendrycks; Andy Zou; Mantas Mazeika; Leonard Tang; Dawn Song; Jacob Steinhardt,,,distshift2021.txt
+1,2021,paper,Quantifying and Alleviating Distribution Shifts in Foundation Models on Review Classification,Sehaj Chawla; Nikhil Singh; Iddo Drori,,,distshift2021.txt
+1,2021,paper,Mixture of Basis for Interpretable Continual Learning with Distribution Shifts,Mengda Xu; Sumitra Ganesh; Pranay Pasula,,,distshift2021.txt
+1,2021,paper,Ensembles and Cocktails: Robust Finetuning for Natural Language Generation,John Hewitt; Xiang Li; Sang Michael Xie; Benjamin Newman; Percy Liang,,,distshift2021.txt
+1,2021,paper,A benchmark with decomposed distribution shifts for 360 monocular depth estimation,Georgios Albanis; Nikolaos Zioulis; Petros Drakoulis; Dimitrios Zarpalas; Petros Daras,,,distshift2021.txt
+1,2021,paper,Leveraging Unlabeled Data to Predict Out-of-Distribution Performance,Saurabh Garg; Sivaraman Balakrishnan; Zachary Lipton; Behnam Neyshabur; Hanie Sedghi,,,distshift2021.txt
+1,2021,paper,Improving Baselines in the Wild,Kazuki Irie; Imanol Schlag; Róbert Csordás; Jürgen Schmidhuber,,,distshift2021.txt
+1,2021,paper,Boosting worst-group accuracy without group annotations,Vincent Bardenhagen; Alexandru Tifrea; Fanny Yang,,,distshift2021.txt
+1,2021,paper,Revisiting Visual Product for Compositional Zero-Shot Learning,Shyamgopal Karthik; Massimiliano Mancini; Zeynep Akata,,,distshift2021.txt
+1,2021,paper,Nonparametric Approach to Uncertainty Quantification for Deterministic Neural Networks,Nikita Kotelevskii; Alexander Fishkov; Kirill Fedyanin; Aleksandr Petiushko; Maxim Panov,,,distshift2021.txt
+1,2021,paper,Towards Robust and Adaptable Motion Forecasting: A Causal Representation Perspective,Yuejiang Liu; Alexandre Alahi,,,distshift2021.txt
+1,2021,paper,Shift and Scale is Detrimental To Few-Shot Transfer,Moslem Yazdanpanah; Christian Desrosiers; Mohammad Havaei; Eugene Belilovsky; Samira Ebrahimi Kahou,,,distshift2021.txt
+1,2021,paper,Calibrated Ensembles: A Simple Way to Mitigate ID-OOD Accuracy Tradeoffs,Ananya Kumar; Aditi Raghunathan; Tengyu Ma; Percy Liang,,,distshift2021.txt
+1,2021,paper,Correct-N-Contrast: A Contrastive Approach for Improving Robustness to Spurious Correlations,Michael Zhang; Nimit Sohoni; Hongyang Zhang; Chelsea Finn; Christopher Ré,,,distshift2021.txt
+1,2021,paper,Domain-agnostic Test-time Adaptation by Prototypical Training with Auxiliary Data,Qilong Wu; Xiangyu Yue; Alberto Sangiovanni-Vincentelli,,,distshift2021.txt
+1,2021,paper,"Select, Label, and Mix: Learning Discriminative Invariant Feature Representations for Partial Domain Adaptation",Aadarsh Sahoo; Rameswar Panda; Rogerio Feris; Kate Saenko; Abir Das,,,distshift2021.txt
+1,2021,paper,Spectrally Adaptive Common Spatial Patterns,Mahta Mousavi; Eric Lybrand; Shuangquan Feng; Shuai Tang; Rayan Saab; Virginia de Sa,,,distshift2021.txt
+1,2021,paper,How Does Contrastive Pre-training Connect Disparate Domains?,Kendrick Shen; Robert Jones; Ananya Kumar; Sang Michael Xie; Percy Liang,,,distshift2021.txt
+1,2021,paper,Handling Distribution Shift in Tire Design,Antoine De mathelin; François Deheeger; Mathilde MOUGEOT; Nicolas Vayatis,,,distshift2021.txt
+1,2021,paper,Learning Invariant Representations with Missing Data,Mark Goldstein; Adriel Saporta; Aahlad Puli; Rajesh Ranganath; Andrew Miller,,,distshift2021.txt
+1,2021,paper,Multi-Domain Ensembles for Domain Generalization,Kowshik Thopalli; Sameeksha Katoch; Jayaraman Thiagarajan; Pavan Turaga; Andreas Spanias,,,distshift2021.txt
+1,2021,paper,Benchmarking Robustness to Natural Distribution Shifts for Facial Analysis,Jessica Deuschel; Andreas Foltyn,,,distshift2021.txt
+1,2021,paper,Distribution Shift in Airline Customer Behavior during COVID-19,Abhinav Garg; naman shukla; Lavanya Marla; Sriram Somanchi,,,distshift2021.txt
+1,2021,paper,Extending the WILDS Benchmark for Unsupervised Adaptation,Shiori Sagawa; Pang Wei Koh; Tony Lee; Irena Gao; Sang Michael Xie; Kendrick Shen; Ananya Kumar; Weihua Hu; Michihiro Yasunaga; Henrik Marklund; Sara Beery; Ian Stavness; Jure Leskovec; Kate Saenko; Tatsunori Hashimoto; Sergey Levine; Chelsea Finn; Percy Liang,,,distshift2021.txt
+1,2021,paper,Tackling Online One-Class Incremental Learning by Removing Negative Contrasts,Nader Asadi; Sudhir Mudur; Eugene Belilovsky,,,distshift2021.txt
+1,2021,paper,Avoiding Spurious Correlations: Bridging Theory and Practice,Thao Nguyen; Hanie Sedghi; Behnam Neyshabur,,,distshift2021.txt
+1,2021,paper,Model Zoo: A Growing Brain That Learns Continually,Rahul Ramesh; Pratik Chaudhari,,,distshift2021.txt
+1,2021,paper,The impact of domain shift on the calibration of fine-tuned models,Jay Mohta; Colin Raffel,,,distshift2021.txt
+1,2021,paper,Probing Representation Forgetting in Continual Learning,MohammadReza Davari; Eugene Belilovsky,,,distshift2021.txt
+1,2021,paper,Kernel Landmarks: An Empirical Statistical Approach to Detect Covariate Shift,Yuksel Karahan; Bilal Riaz; Austin J Brockmeier,,,distshift2021.txt
+1,2021,paper,A Unified DRO View of Multi-class Loss Functions with top-N Consistency,Dixian Zhu; Tianbao Yang,,,distshift2021.txt
+1,2021,paper,Re-labeling Domains Improves Multi-Domain Generalization,Kowshik Thopalli; Pavan Turaga; Jayaraman Thiagarajan,,,distshift2021.txt
+1,2021,paper,Thinking Beyond Distributions in Testing Machine Learned Models,Negar Rostamzadeh; Ben Hutchinson; Vinodkumar Prabhakaran,,,distshift2021.txt
+1,2021,paper,Exploiting Causal Chains for Domain Generalization,Olawale Salaudeen; Sanmi Koyejo,,,distshift2021.txt
+1,2021,paper,KitchenShift: Evaluating Zero-Shot Generalization of Imitation-Based Policy Learning Under Domain Shifts,Eliot Xing; Abhinav Gupta; Samantha Powers; Victoria Dean,,,distshift2021.txt
+1,2021,paper,Distributionally Robust Group Backwards Compatibility,Martin Bertran; Natalia Martinez; Guillermo Sapiro,,,distshift2021.txt
+1,2021,paper,Understanding and Improving Robustness of VisionTransformers through patch-based NegativeAugmentation,Yao Qin; Chiyuan Zhang; Ting Chen; Balaji Lakshminarayanan; Alex Beutel; Xuezhi Wang,,,distshift2021.txt
+1,2021,paper,Unsupervised Attribute Alignment for Characterizing Distribution Shift,Matthew Olson; Rushil Anirudh; Jayaraman Thiagarajan; Timo Bremer; Weng-Keen Wong; Shusen Liu,,,distshift2021.txt
+1,2021,paper,Identifying the Instances Associated with Distribution Shifts using the Max-Sliced Bures Divergence,Austin J Brockmeier; Claudio Claros-Olivares; Luis G Sanchez Giraldo,,,distshift2021.txt
+1,2021,paper,BEDS-Bench: Behavior of EHR-models under Distributional Shift - A Benchmark,Anand Avati; Martin Seneviratne; Yuan Xue; Zhen Xu; Balaji Lakshminarayanan; Andrew Dai,,,distshift2021.txt
+1,2021,paper,Test Time Robustification of Deep Models via Adaptation and Augmentation,Marvin Zhang; Sergey Levine; Chelsea Finn,,,distshift2021.txt
+1,2021,paper,Catastrophic Failures of Neural Active Learning on Heteroskedastic Distributions,Savya Khosla; Alex Lamb; Jordan Ash; Cyril Zhang; Kenji Kawaguchi,,,distshift2021.txt
+1,2021,paper,Jointly Learning from Decentralized (Federated) and Centralized Data to Mitigate Distribution Shift,Sean Augenstein; Andrew S Hard; Rajiv Mathews,,,distshift2021.txt
+1,2021,paper,Reliable Graph Neural Networks for Drug Discovery Under Distributional Shift,Kehang Han; Balaji Lakshminarayanan; Jeremiah Liu,,,distshift2021.txt
+1,2021,paper,Distribution Preserving Bayesian Coresets using Set Constraints,Shovik Guha; Rajiv Khanna; Sanmi Koyejo,,,distshift2021.txt
+1,2021,paper,Causal-based Time Series Domain Generalization for Vehicle Intention Prediction,Yeping Hu; Xiaogang Jia; Masayoshi TOMIZUKA; Wei Zhan,,,distshift2021.txt
+1,2021,paper,Robust fine-tuning of zero-shot models,Mitchell Wortsman; Gabriel Ilharco; Jong Wook Kim; Mike Li; Hannaneh Hajishirzi; Ali Farhadi; Hongseok Namkoong; Ludwig Schmidt,,,distshift2021.txt
+1,2021,paper,Are Vision Transformers Always More Robust Than Convolutional Neural Networks?,Francesco Pinto; Philip Torr; Puneet Dokania,,,distshift2021.txt
+1,2021,paper,"Newer is not always better: Rethinking transferability metrics, their peculiarities, stability and performance",Shibal Ibrahim; Natalia Ponomareva; Rahul Mazumder,,,distshift2021.txt
+1,2021,paper,Mix-MaxEnt: Improving Accuracy and Uncertainty Estimates of Deterministic Neural Networks,Francesco Pinto; Harry Yang; Ser Nam Lim; Philip Torr; Puneet Dokania,,,distshift2021.txt
+1,2021,paper,On The Reliability Of Machine Learning Applications In Manufacturing Environments,Nicolas Jourdan; Sagar Sen; Erik Johannes Husom; Enrique Garcia-Ceja; Tobias Biegel; Joachim Metternich,,,distshift2021.txt
+1,2021,paper,Igeood: An Information Geometry Approach to Out-of-Distribution Detection,Eduardo Dadalto; Florence Alberge; Pierre Duhamel; Pablo Piantanida,,,distshift2021.txt
+1,2021,paper,Towards Data-Free Domain Generalization,Ahmed Frikha; Haokun Chen; Denis Krompaß; Thomas Runkler; Volker Tresp,,,distshift2021.txt
+1,2021,paper,Continual Density Ratio Estimation,Yu Chen; Song Liu; Tom Diethe; Peter Flach,,,distshift2021.txt
+1,2021,paper,Gradient-matching coresets for continual learning,Lukas Balles; Giovanni Zappella; Cedric Archambeau,,,distshift2021.txt
+1,2021,paper,Distribution Mismatch Correction for Improved Robustness in Deep Neural Networks,Alexander Fuchs; Christian Knoll; Franz Pernkopf,,,distshift2021.txt
+1,2021,paper,Augmented Self-Labeling for Source-Free Unsupervised Domain Adaptation,Hao Yan; Chunsheng Yang,,,distshift2021.txt
+1,2021,paper,An Empirical Study of Pre-trained Models on Out-of-distribution Generalization,Yaodong Yu; Heinrich Jiang; Dara Bahri; Hossein Mobahi; Seungyeon Kim; Ankit Rawat; Andreas Veit; Yi Ma,,,distshift2021.txt
+1,2021,paper,Randomly projecting out distribution shifts for improved robustness,Isabela Albuquerque; Joao Monteiro; Tiago H Falk,,,distshift2021.txt
+1,2021,paper,Semi-Supervised Domain Generalization with Stochastic StyleMatch,Kaiyang Zhou; Chen Change Loy; Ziwei Liu,,,distshift2021.txt
+1,2021,paper,Understanding Post-hoc Adaptation for Improving Subgroup Robustness,David Madras; Richard Zemel,,,distshift2021.txt
+1,2021,paper,Optimal Representations for Covariate Shifts,Yann Dubois; Yangjun Ruan; Chris Maddison,,,distshift2021.txt
+1,2021,paper,Fourier-Based Augmentations for Improved Robustness and Uncertainty Calibration,Ryan Soklaski; Michael Yee; Theodoros Tsiligkaridis,,,distshift2021.txt
+1,2021,paper,Test time Adaptation through Perturbation Robustness,Prabhu Teja Sivaprasad; François Fleuret,,,distshift2021.txt
+1,2021,paper,Diurnal or Nocturnal? Federated Learning from Periodically Shifting Distributions,Chen Zhu; Zheng Xu; Mingqing Chen; Jakub Konečný; Andrew S Hard; Tom Goldstein,,,distshift2021.txt
+1,2021,paper,Maximum Mean Discrepancy for Generalization in the Presence of Distribution and Missingness Shift,Liwen Ouyang; Aaron Key,,,distshift2021.txt
+1,2021,paper,A fine-grained analysis of robustness to distribution shifts,Olivia Wiles; Sven Gowal; Florian Stimberg; Sylvestre-Alvise Rebuffi; Ira Ktena; Krishnamurthy Dvijotham; Taylan Cemgil,,,distshift2021.txt
+1,2021,paper,Surprisingly Simple Semi-Supervised Domain Adaptation with Pretraining and Consistency,Samarth Mishra; Kate Saenko; Venkatesh Saligrama,,,distshift2021.txt
+1,2021,paper,Self-supervised Learning is More Robust to Dataset Imbalance,Hong Liu; Jeff Z. HaoChen; Adrien Gaidon; Tengyu Ma,,,distshift2021.txt
+1,2021,paper,Effect of Model Size on Worst-group Generalization,Alan Pham; Eunice Chan; Vikranth Srivatsa; Dhruba Ghosh; Yaoqing Yang; Yaodong Yu; Ruiqi Zhong; Joseph Gonzalez; Jacob Steinhardt,,,distshift2021.txt
+1,2021,paper,Smooth Transfer Learning for Source-to-Target Generalization,Keita Takayama; Teppei Suzuki; Ikuro Sato; Rei Kawakami; Koichi Shinoda,,,distshift2021.txt
+1,2021,paper,An Empirical Investigation of Model-to-Model Distribution Shifts in Trained Convolutional Filters,Paul Gavrikov; Janis Keuper,,,distshift2021.txt
+1,2021,paper,DANNTe: a case study of a turbo-machinery sensor virtualization under domain shift,Valentina Gori; Luca Strazzera,,,distshift2021.txt
+1,2021,paper,Internalized Biases in Fréchet Inception Distance,Steffen Jung; Margret Keuper,,,distshift2021.txt
+1,2021,paper,Investigating Shifts in GAN Output-Distributions,Ricard Durall; Janis Keuper,,,distshift2021.txt
+1,2021,paper,Con$^{2}$DA: Simplifying Semi-supervised Domain Adaptation by Learning Consistent and Contrastive Feature Representations,Manuel Perez; Guillermo Cabrera-Vives; Pavlos Protopapas,,,distshift2021.txt
+1,2021,session,Talks and panels,,,,distshift2021.txt
+1,2021,talk,Distribution Shifts in AI for Social Good,Ernest Mwebaze,Talks and panels,,distshift2021.txt
+1,2021,talk,Dataset Shifts: 8 Years of Going from Practice to Theory to Policy and Future Directions,Suchi Saria,Talks and panels,,distshift2021.txt
+1,2021,talk,ML Model Debugging: A Data Perspective,Aleksander Madry,Talks and panels,,distshift2021.txt
+1,2021,talk,Increasing Robustness to Distribution Shifts by Improving Design,Elizabeth Tipton,Talks and panels,,distshift2021.txt
+1,2021,talk,Statistical Testing under Distribution Shifts,Jonas Peters,Talks and panels,,distshift2021.txt
+1,2021,talk,Importance Weighting for Transfer Learning,Masashi Sugiyama,Talks and panels,,distshift2021.txt
+1,2021,talk,Robustness through the Lens of Invariance,Chelsea Finn,Talks and panels,,distshift2021.txt
+1,2021,talk,Adversarial Training Blocks Generalization in Neural Policies,Ezgi Korkmaz,Talks and panels,,distshift2021.txt
+1,2021,talk,Using Distributionally Robust Optimization to improve robustness in cancer pathology,Surya Narayanan Hari,Talks and panels,,distshift2021.txt
+1,2021,panel,Future directions for tackling distribution shifts,Tatsunori Hashimoto; Jamie Morgenstern; Judy Hoffman; Andrew Beck,Talks and panels,,distshift2021.txt
+1,2021,session,Organizers,,,,distshift2021.txt
+1,2021,talk,Organizing committee,Shiori Sagawa (organizer); Pang Wei Koh (organizer); Fanny Yang (organizer); Hongseok Namkoong (organizer); Jiashi Feng (organizer); Kate Saenko (organizer); Percy Liang (organizer); Sarah Bird (organizer); Sergey Levine (organizer),Organizers,,distshift2021.txt
+2,2022,paper,First Steps Toward Understanding the Extrapolation of Nonlinear Models to Unseen Domains,Kefan Dong; Tengyu Ma,,,distshift2022.txt
+2,2022,paper,Learning Invariant Representations under General Interventions on the Response,Kang Du; Yu Xiang,,,distshift2022.txt
+2,2022,paper,CAREER: Economic Prediction of Labor Sequence Data Under Distribution Shift,Keyon Vafa; Emil Palikot; Tianyu Du; Ayush Kanodia; Susan Athey; David Blei,,,distshift2022.txt
+2,2022,paper,Tackling Distribution Shifts in Federated Learning with Superquantile Aggregation,Krishna Pillutla; Yassine Laguel; Jérôme Malick; Zaid Harchaoui,,,distshift2022.txt
+2,2022,paper,Domain-Adjusted Regression or: ERM May Already Learn Features Sufficient for Out-of-Distribution Generalization,Elan Rosenfeld; Pradeep Ravikumar; Andrej Risteski,,,distshift2022.txt
+2,2022,paper,Data Feedback Loops: Model-driven Amplification of Dataset Biases,Rohan Taori; Tatsunori Hashimoto,,,distshift2022.txt
+2,2022,paper,Performative Prediction with Neural Networks,Mehrnaz Mofakhami; Ioannis Mitliagkas; Gauthier Gidel,,,distshift2022.txt
+2,2022,paper,Improving Domain Generalization with Interpolation Robustness,Ragja Palakkadavath; Thanh Nguyen-Tang; Sunil Gupta; Svetha Venkatesh,,,distshift2022.txt
+2,2022,paper,Deconstructing Distributions: A Pointwise Framework of Learning,Gal Kaplun; Nikhil Ghosh; Saurabh Garg; Boaz Barak; Preetum Nakkiran,,,distshift2022.txt
+2,2022,paper,Bitrate-Constrained DRO: Beyond Worst Case Robustness To Unknown Group Shifts,Amrith Setlur; Don Dennis; Benjamin Eysenbach; Aditi Raghunathan; Chelsea Finn; Virginia Smith; Sergey Levine,,,distshift2022.txt
+2,2022,paper,Impact of realistic properties of the point spread function on classification tasks to reveal a possible distribution shift,Patrick Müller; Alexander Braun; Margret Keuper,,,distshift2022.txt
+2,2022,paper,A Simple Baseline that Questions the Use of Pretrained-Models in Continual Learning,Paul Janson; Wenxuan Zhang; Rahaf Aljundi; Mohamed Elhoseiny,,,distshift2022.txt
+2,2022,paper,RLSBench: A Large-Scale Empirical Study of Domain Adaptation Under Relaxed Label Shift,Saurabh Garg; Nick Erickson; James Sharpnack; Alexander Smola; Sivaraman Balakrishnan; Zachary Lipton,,,distshift2022.txt
+2,2022,paper,Mitigating Dataset Bias by Using Per-sample Gradient,Sumyeong Ahn; SeongYoon Kim; Se-Young Yun,,,distshift2022.txt
+2,2022,paper,"Train Offline, Test Online: A Real Robot Learning Benchmark",Gaoyue Zhou; Victoria Dean; Mohan Kumar Srirama; Aravind Rajeswaran; Jyothish Pari; Kyle Hatch; Aryan Jain; Tianhe Yu; Pieter Abbeel; Lerrel Pinto; Chelsea Finn; Abhinav Gupta,,,distshift2022.txt
+2,2022,paper,The Value of Out-of-distribution Data,Ashwin De Silva; Rahul Ramesh; Carey E Priebe; Pratik Chaudhari; Joshua T Vogelstein,,,distshift2022.txt
+2,2022,paper,Reliability benchmarks for image segmentation,Estefany Kelly Buchanan; Michael Dusenberry; Jie Ren; Kevin Murphy; Balaji Lakshminarayanan; Dustin Tran,,,distshift2022.txt
+2,2022,paper,Adaptive Pre-training of Language Models for Better Logical Reasoning,Soumya Sanyal; Yichong Xu; Shuohang Wang; Ziyi Yang; Reid Pryzant; Wenhao Yu; Chenguang Zhu; Xiang Ren,,,distshift2022.txt
+2,2022,paper,Using Interventions to Improve Out-of-Distribution Generalization of Text-Matching Systems,Parikshit Bansal; Yashoteja Prabhu; Emre Kiciman; Amit Sharma,,,distshift2022.txt
+2,2022,paper,Dropout Disagreement: A Recipe for Group Robustness with Fewer Annotations,Tyler LaBonte; Abhishek Kumar; Vidya Muthukumar,,,distshift2022.txt
+2,2022,paper,Domain Generalization for Robust Model-Based Offline Reinforcement Learning,Alan Clark; Shoaib Siddiqui; Robert Kirk; Usman Anwar; Stephen Chung; David Krueger,,,distshift2022.txt
+2,2022,paper,Multi-Domain Long-Tailed Learning by Augmenting Disentangled Representations,Huaxiu Yao; Xinyu Yang; Allan Zhou; Chelsea Finn,,,distshift2022.txt
+2,2022,paper,Meta-Adaptive Stock Movement Prediction with Two-Stage Representation Learning,Donglin Zhan; Yusheng Dai; Yiwei Dong; Jinghai He; Zhenyi Wang; James Anderson,,,distshift2022.txt
+2,2022,paper,Scale-conditioned Adaptation for Large Scale Combinatorial Optimization,Minsu Kim; Jiwoo SON; Hyeonah Kim; Jinkyoo Park,,,distshift2022.txt
+2,2022,paper,Malign Overfitting: Interpolation and Invariance are Fundamentally at Odds,Yoav Wald; Gal Yona; Uri Shalit; Yair Carmon,,,distshift2022.txt
+2,2022,paper,On the Abilities of Mathematical Extrapolation with Implicit Models,Juliette Decugis; Max Emerling; Ashwin Ganesh; Alicia Tsai; Laurent El Ghaoui,,,distshift2022.txt
+2,2022,paper,Estimation of prediction error with known covariate shift,Hui Xu; Robert Tibshirani,,,distshift2022.txt
+2,2022,paper,A Synthetic Limit Order Book Dataset for Benchmarking Forecasting Algorithms under Distributional Shift,Defu Cao; Yousef El-Laham; Loc Trinh; Svitlana Vyetrenko; Yan Liu,,,distshift2022.txt
+2,2022,paper,A Closer Look at Model Adaptation using Feature Distortion and Simplicity Bias,Puja Trivedi; Danai Koutra; Jayaraman Thiagarajan,,,distshift2022.txt
+2,2022,paper,Task Modeling: Approximating Multitask Predictions for Cross-Task Transfer,Dongyue Li; Huy Nguyen; Hongyang Zhang,,,distshift2022.txt
+2,2022,paper,Generative Posterior Networks for Approximately Bayesian Epistemic Uncertainty Estimation,Melrose Roderick; Felix Berkenkamp; Fatemeh Sheikholeslami; J. Zico Kolter,,,distshift2022.txt
+2,2022,paper,Graph-Relational Distributionally Robust Optimization,Fengchun Qiao; Xi Peng,,,distshift2022.txt
+2,2022,paper,A Unified Framework for Comparing Learning Algorithms,Harshay Shah; Sung Min Park; Andrew Ilyas; Aleksander Madry,,,distshift2022.txt
+2,2022,paper,Domain Generalization with Nuclear Norm Regularization,Zhenmei Shi; Yifei Ming; Ying Fan; Frederic Sala; Yingyu Liang,,,distshift2022.txt
+2,2022,paper,Invariant Feature Subspace Recovery for Multi-Class Classification,Gargi Balasubramaniam; Haoxiang Wang; Han Zhao,,,distshift2022.txt
+2,2022,paper,Out-of-Distribution Robustness via Targeted Augmentations,Irena Gao; Shiori Sagawa; Pang Wei Koh; Tatsunori Hashimoto; Percy Liang,,,distshift2022.txt
+2,2022,paper,Pushing the Accuracy-Fairness Tradeoff Frontier with Introspective Self-play,Jeremiah Liu; Krishnamurthy Dvijotham; Jihyeon Lee; Quan Yuan; Martin Strobel; Balaji Lakshminarayanan; Deepak Ramachandran,,,distshift2022.txt
+2,2022,paper,Reducing Forgetting in Federated Learning with Truncated Cross-Entropy,Gwen Legate; Lucas Page-Caccia; Eugene Belilovsky,,,distshift2022.txt
+2,2022,paper,Learning to Extrapolate: A Transductive Approach,Aviv Netanyahu; Abhishek Gupta; Max Simchowitz; Kaiqing Zhang; Pulkit Agrawal,,,distshift2022.txt
+2,2022,paper,Surgical Fine-Tuning Improves Adaptation to Distribution Shifts,Yoonho Lee; Annie Chen; Fahim Tajwar; Ananya Kumar; Huaxiu Yao; Percy Liang; Chelsea Finn,,,distshift2022.txt
+2,2022,paper,Characterising the Robustness of Reinforcement Learning for Continuous Control using Disturbance Injection,Catherine Glossop; Jacopo Panerati; Amrit Krishnan; Zhaocong Yuan; Angela Schoellig,,,distshift2022.txt
+2,2022,paper,Class-wise Domain Generalization: A Novel Framework for Evaluating Distributional Shift,Sarath Sivaprasad; Akshay Goindani; Mario Fritz; Vineet Gandhi,,,distshift2022.txt
+2,2022,paper,Memory bounds for continual learning,Binghui Peng; Xi Chen; Christos Papadimitriou,,,distshift2022.txt
+2,2022,paper,Tailored Overlap for Learning Under Distribution Shift,David Bruns-Smith; Alexander D'Amour; Avi Feller; Steve Yadlowsky,,,distshift2022.txt
+2,2022,paper,Few-Shot Learnable Augmentation for Financial Time Series Prediction under Distribution Shifts,Dat Huynh; Elizabeth Fons; Svitlana Vyetrenko,,,distshift2022.txt
+2,2022,paper,Mechanistic Lens on Mode Connectivity,Ekdeep S Lubana; Eric Bigelow; Robert Dick; David Krueger; Hidenori Tanaka,,,distshift2022.txt
+2,2022,paper,Is Unsupervised Performance Estimation Impossible When Both Covariates and Labels shift?,Lingjiao Chen; Matei Zaharia; James Zou,,,distshift2022.txt
+2,2022,paper,DrML: Diagnosing and Rectifying Vision Models using Language,Yuhui Zhang; Jeff Z. HaoChen; Shih-Cheng Huang; Kuan-Chieh Wang; James Zou; Serena Yeung,,,distshift2022.txt
+2,2022,paper,Empirical Study on Optimizer Selection for Out-of-Distribution Generalization,Hiroki Naganuma; Kartik Ahuja; Ioannis Mitliagkas; Shiro Takagi; Tetsuya Motokawa; Rio Yokota; Kohta Ishikawa; Ikuro Sato,,,distshift2022.txt
+2,2022,paper,Choosing Public Datasets for Private Machine Learning via Gradient Subspace Distance,Xin Gu; Gautam Kamath; Steven Wu,,,distshift2022.txt
+2,2022,paper,Theory and Algorithm for Batch Distribution Drift Problems,Pranjal Awasthi; Corinna Cortes; Christopher Mohri,,,distshift2022.txt
+2,2022,paper,Enabling the Visualization of Distributional Shift using Shapley Values,Bin Li; Chiara Balestra; Emmanuel Müller,,,distshift2022.txt
+2,2022,paper,Frequency Shortcut Learning in Neural Networks,Shunxin Wang; Raymond Veldhuis; Christoph Brune; Nicola Strisciuglio,,,distshift2022.txt
+2,2022,paper,Preserving privacy with PATE for heterogeneous data,Akshay Dodwadmath; Sebastian Stich,,,distshift2022.txt
+2,2022,paper,Robustmix: Improving Robustness by Regularizing the Frequency Bias of Deep Nets,JONAS NGNAWE; Marianne ABEMGNIGNI NJIFON; Jonathan Heek; Yann Dauphin,,,distshift2022.txt
+2,2022,paper,Visual response inhibition for increased robustness of convolutional networks to distribution shifts,Nicola Strisciuglio; George Azzopardi,,,distshift2022.txt
+2,2022,paper,AdaME: Adaptive learning of multisource adaptationensembles,Scott Yak; Javier Gonzalvo; Mehryar Mohri; Corinna Cortes,,,distshift2022.txt
+2,2022,paper,Transferability Between Regression Tasks,Cuong Ngoc Nguyen; Phong Tran The; Lam Ho; Vu Dinh; Anh Tran; Tal Hassner; Cuong V. Nguyen,,,distshift2022.txt
+2,2022,paper,Out-of-Distribution Generalization Challenge in Dialog State Tracking,Jiasheng Ye; Yawen Ouyang; Zhen Wu; Xinyu Dai,,,distshift2022.txt
+2,2022,paper,Diversity Boosted Learning for Domain Generalization with A Large Number of Domains,XI LENG; Yatao Bian; Xiaoying Tang,,,distshift2022.txt
+2,2022,paper,Learning with noisy labels using low-dimensional model trajectory,Vasu Singla; Shuchin Aeron; Toshiaki Koike-Akino; Kieran Parsons; Matthew Brand; Ye Wang,,,distshift2022.txt
+2,2022,paper,Evaluating the Impact of Geometric and Statistical Skews on Out-Of-Distribution Generalization Performance,Aengus Lynch; Jean Kaddour; Ricardo Silva,,,distshift2022.txt
+2,2022,paper,Strategy-Aware Contextual Bandits,Keegan Harris; Chara Podimata; Steven Wu,,,distshift2022.txt
+2,2022,paper,Learning an Invertible Output Mapping Can Mitigate Simplicity Bias in Neural Networks,Sravanti Addepalli; Anshul Nasery; Venkatesh Babu R; Praneeth Netrapalli; Prateek Jain,,,distshift2022.txt
+2,2022,paper,Useful Confidence Measures: Beyond the Max Score,Gal Yona; Amir Feder; Itay Laish,,,distshift2022.txt
+2,2022,paper,Federated Learning under Distributed Concept Drift,Ellango Jothimurugesan; Kevin Hsieh; Jianyu Wang; Gauri Joshi; Phillip Gibbons,,,distshift2022.txt
+2,2022,paper,An Invariant Learning Characterization of Controlled Text Generation,Claudia Shi; Carolina Zheng; Keyon Vafa; Amir Feder; David Blei,,,distshift2022.txt
+2,2022,paper,Few Shot Generative Domain Adaptation Via Inference-Stage Latent Learning in GANs,Arnab Kumar Mondal; Piyush Tiwary; Parag Singla; Prathosh AP,,,distshift2022.txt
+2,2022,paper,Relational Out-of-Distribution Generalization,Xinyu Yang; Xinyi Pan; Shengchao Liu; Huaxiu Yao,,,distshift2022.txt
+2,2022,paper,Test-time adaptation with slot-centric models,Mihir Prabhudesai; Sujoy Paul; Sjoerd van Steenkiste; Mehdi S. M. Sajjadi; Anirudh Goyal; Deepak Pathak; Katerina Fragkiadaki; Gaurav Aggarwal; Thomas Kipf,,,distshift2022.txt
+2,2022,paper,Diversity through Disagreement for Better Transferability,Matteo Pagliardini; Martin Jaggi; François Fleuret; Sai Praneeth Karimireddy,,,distshift2022.txt
+2,2022,paper,"Env-Aware Anomaly Detection: Ignore Style Changes, Stay True to Content!",Stefan Smeu; Elena Burceanu; Andrei L Nicolicioiu; Emanuela Haller,,,distshift2022.txt
+2,2022,paper,Toward domain generalized pruning by scoring out-of-distribution importance,RIZHAO CAI; Haoliang Li; Alex Kot,,,distshift2022.txt
+2,2022,paper,Active Learning Over Multiple Domains in Natural Language Tasks,Shayne Longpre; Julia Reisler; Edward Huang; Yi Lu; Andrew Frank; Nikhil Ramesh; Chris DuBois,,,distshift2022.txt
+2,2022,paper,Adaptive Sampling for Probabilistic Forecasting under Distribution Shift,Luca Masserano; Syama Sundar Rangapuram; Shubham Kapoor; Rajbir Nirwan; Youngsuk Park; Michael Bohlke-Schneider,,,distshift2022.txt
+2,2022,paper,A Learning Based Hypothesis Test for Harmful Covariate Shift,Tom Ginsberg; Zhongyuan Liang; Rahul Krishnan,,,distshift2022.txt
+2,2022,paper,Engineering Uncertainty Representations to Monitor Distribution Shifts,Thomas Bonnier; Benjamin Bosch,,,distshift2022.txt
+2,2022,paper,"Why did the Model Fail?"": Attributing Model Performance Changes to Distribution Shifts",Haoran Zhang; Harvineet Singh; Marzyeh Ghassemi; Shalmali Joshi,,,distshift2022.txt
+2,2022,paper,A Reproducible and Realistic Evaluation of Partial Domain Adaptation Methods,Tiago Salvador; Kilian FATRAS; Ioannis Mitliagkas; Adam Oberman,,,distshift2022.txt
+2,2022,paper,Sparse Mixture-of-Experts are Domain Generalizable Learners,Bo Li; Yifei Shen; Jingkang Yang; Yezhen Wang; Jiawei Ren; Tong Che; Jun Zhang; Ziwei Liu,,,distshift2022.txt
+2,2022,paper,Deep Class-Conditional Gaussians for Continual Learning,Thomas Lee; Amos Storkey,,,distshift2022.txt
+2,2022,paper,A Closer Look at Novel Class Discovery from the Labeled Set,ZIYUN LI; Jona Otholt; Ben Dai; Di Hu; Christoph Meinel; Haojin Yang,,,distshift2022.txt
+2,2022,paper,A new benchmark for group distribution shifts in hand grasp regression for object manipulation. Can meta-learning raise the bar?,Théo Morales; Gerard Lacey,,,distshift2022.txt
+2,2022,paper,Instance norm improves meta-learning in class-imbalanced land cover classification,Marc Russwurm; Devis Tuia,,,distshift2022.txt
+2,2022,paper,CUDA: Curriculum of Data Augmentation for Long-tailed Recognition,Sumyeong Ahn; Jongwoo Ko; Se-Young Yun,,,distshift2022.txt
+2,2022,paper,Benchmarking Robustness under Distribution Shift of Multimodal Image-Text Models,Jielin Qiu; Yi Zhu; Xingjian Shi; Zhiqiang Tang; DING ZHAO; Bo Li; Mu Li,,,distshift2022.txt
+2,2022,paper,Sorted eigenvalue comparison $d_{\mathsf{Eig}}$: A simple alternative to $d_{\mathsf{FID}}$,Jiqing Wu; Viktor H Koelzer,,,distshift2022.txt
+2,2022,paper,HICO-DET-SG and V-COCO-SG: New Data Splits to Evaluate Systematic Generalization in Human-Object Interaction Detection,Kentaro Takemoto; Moyuru Yamada; Tomotake Sasaki; Hisanao Akima,,,distshift2022.txt
+2,2022,paper,Undersampling is a Minimax Optimal Robustness Intervention in Nonparametric Classification,Niladri S. Chatterji; Saminul Haque; Tatsunori Hashimoto,,,distshift2022.txt
+2,2022,paper,Cross-Dataset Propensity Estimation for Debiasing Recommender Systems,Fengyu Li; Sarah Dean,,,distshift2022.txt
+2,2022,paper,Multiple Modes for Continual Learning,Siddhartha Datta; Nigel Shadbolt,,,distshift2022.txt
+2,2022,paper,An Empirical Study on Distribution Shift Robustness From the Perspective of Pre-Training and Data Augmentation,Ziquan Liu; Yi Xu; Yuanhong Xu; Qi Qian; Hao Li; Rong Jin; Xiangyang Ji; Antoni Chan,,,distshift2022.txt
+2,2022,paper,Characterizing Anomalies with Explainable Classifiers,Naveen Durvasula; Valentine d Hauteville; Keegan Hines; John Dickerson,,,distshift2022.txt
+2,2022,paper,Momentum-based Weight Interpolation of Strong Zero-Shot Models for Continual Learning,Zafir Stojanovski; Karsten Roth; Zeynep Akata,,,distshift2022.txt
+2,2022,paper,Explanation Shift: Detecting distribution shifts on tabular data via the explanation space,Carlos Mougan; Klaus Broelemann; Gjergji Kasneci; Thanassis Tiropanis; Steffen Staab,,,distshift2022.txt
+2,2022,paper,Augmentation Consistency-guided Self-training for Source-free Domain Adaptive Semantic Segmentation,Viraj Prabhu; Shivam Khare; Deeksha Kartik; Judy Hoffman,,,distshift2022.txt
+2,2022,session,Talks and panels,,,,distshift2022.txt
+2,2022,talk,"Domain Adaptation: Theory, Algorithms, and Open Library",Mingsheng Long,Talks and panels,,distshift2022.txt
+2,2022,talk,"Machine-learning, distribution shifts and extrapolation in the Earth System",Markus Reichstein,Talks and panels,,distshift2022.txt
+2,2022,talk,The promises and pitfalls of CVAR,Pradeep Ravikumar,Talks and panels,,distshift2022.txt
+2,2022,talk,"External Validity: Framework, Design, and Analysis",Erin Hartman,Talks and panels,,distshift2022.txt
+2,2022,talk,Bringing real-world data to bear in addressing distribution shifts: a sociolinguistically-informed analysis of ASR errors,Alicia Beckford Wassink,Talks and panels,,distshift2022.txt
+2,2022,talk,Geospatial Distribution Shifts in Ecology: Mapping the Urban Forest,Sara Beery,Talks and panels,,distshift2022.txt
+2,2022,panel,Panel Discussion,Behnam Neyshabur; David Sontag; Pradeep Ravikumar; Erin Hartman,Talks and panels,,distshift2022.txt
+2,2022,session,Organizers,,,,distshift2022.txt
+2,2022,talk,Organizing committee,Chelsea Finn (organizer); Fanny Yang (organizer); Hongseok Namkoong (organizer); Masashi Sugiyama (organizer); Jacob Eisenstein (organizer); Jonas Peters (organizer); Rebecca Roelofs (organizer); Shiori Sagawa (organizer); Pang Wei Koh (organizer); Yoonho Lee (organizer),Organizers,,distshift2022.txt
+3,2023,paper,TiC-CLIP: Continual Training of CLIP Models,Saurabh Garg; Mehrdad Farajtabar; Hadi Pouransari; Raviteja Vemulapalli; Sachin Mehta; Oncel Tuzel; Vaishaal Shankar; Fartash Faghri,,,distshift2023.txt
+3,2023,paper,LLM Routing with Benchmark Datasets,Tal Shnitzer; Anthony Ou; Mírian Silva; Kate Soule; Yuekai Sun; Justin Solomon; Neil Thompson; Mikhail Yurochkin,,,distshift2023.txt
+3,2023,paper,Does CLIP’s generalization performance mainly stem from high train-test similarity?,Prasanna Mayilvahanan; Thaddäus Wiedemer; Evgenia Rusak; Matthias Bethge; Wieland Brendel,,,distshift2023.txt
+3,2023,paper,Domain constraints improve risk prediction when outcome data is missing,Sidhika Balachandar; Nikhil Garg; Emma Pierson,,,distshift2023.txt
+3,2023,paper,OpenOOD v1.5: Enhanced Benchmark for Out-of-Distribution Detection,Jingyang Zhang; Jingkang Yang; Pengyun Wang; Haoqi Wang; Yueqian Lin; Haoran Zhang; Yiyou Sun; Xuefeng Du; Kaiyang Zhou; Wayne Zhang; Yixuan Li; Ziwei Liu; Yiran Chen; Hai Li,,,distshift2023.txt
+3,2023,paper,SILO Language Models: Isolating Legal Risk In a Nonparametric Datastore,Sewon Min; Suchin Gururangan; Eric Wallace; Weijia Shi; Hannaneh Hajishirzi; Noah Smith; Luke Zettlemoyer,,,distshift2023.txt
+3,2023,paper,The SVHN Dataset Is Deceptive for Probabilistic Generative Models Due to a Distribution Mismatch,Tim Xiao; Johannes Zenn; Robert Bamler,,,distshift2023.txt
+3,2023,paper,Understanding Catastrophic Forgetting in Language Models via Implicit Inference,Suhas Kotha; Jacob Springer; Aditi Raghunathan,,,distshift2023.txt
+3,2023,paper,Predicting the Performance of Foundation Models via Agreement-on-the-Line,Rahul Saxena; Aman Mehra; Taeyoun Kim; Christina Baek; J. Zico Kolter; Aditi Raghunathan,,,distshift2023.txt
+3,2023,paper,Can Transformer Models Generalize Via In-Context Learning Beyond Pretraining Data?,Steve Yadlowsky; Lyric Doshi; Nilesh Tripuraneni,,,distshift2023.txt
+3,2023,paper,Iteratively Refined Behavior Regularization for Offline Reinforcement Learning,Xiaohan Hu; Yi Ma; Chenjun Xiao; YAN ZHENG; Jianye Hao,,,distshift2023.txt
+3,2023,paper,Probing the Equivariance of Image Embeddings,Cyrus Rashtchian; Charles Herrmann; Chun-Sung Ferng; Ayan Chakrabarti; Dilip Krishnan; Deqing Sun; Da-Cheng Juan; Andrew Tomkins,,,distshift2023.txt
+3,2023,paper,Exploring Generalisability of Self-Distillation with No Labels for SAR-Based Vegetation Prediction,Laura Martínez-Ferrer; Anna Jungbluth; Joseph Alejandro Gallego Mejia; Matthew Allen; Francisco Dorr; Freddie Kalaitzis; Raul Ramos-Pollán,,,distshift2023.txt
+3,2023,paper,AutoFT: Robust Fine-Tuning by Optimizing Hyperparameters on OOD Data,Caroline Choi; Yoonho Lee; Annie Chen; Allan Zhou; Aditi Raghunathan; Chelsea Finn,,,distshift2023.txt
+3,2023,paper,Turn Down the Noise: Leveraging Diffusion Models for Test-time Adaptation via Pseudo-label Ensembling,Mrigank Raman; Rohan Shah; Akash Kannan; Pranit Chawla,,,distshift2023.txt
+3,2023,paper,Revisiting Dynamic Evaluation: Online Adaptation for Large Language Models,Amal Rannen-Triki; Jorg Bornschein; Razvan Pascanu; Alexandre Galashov; Michalis Titsias; Marcus Hutter; András György; Yee Whye Teh,,,distshift2023.txt
+3,2023,paper,Tackling Concept Shift in Text Classification using Entailment-style modeling,Sumegh Roychowdhury; Siva Rajesh Kasa; Karan Gupta; Prasanna Srinivasa Murthy; Alok Chandra,,,distshift2023.txt
+3,2023,paper,Reliable Test-Time Adaptation via Agreement-on-the-Line,Eungyeup Kim; Mingjie Sun; Aditi Raghunathan; J. Zico Kolter,,,distshift2023.txt
+3,2023,paper,Reward Model Underspecification in Language Model Alignment,Jacob Eisenstein; Jonathan Berant; Chirag Nagpal; Alekh Agarwal; Ahmad Beirami; Alexander D'Amour; Krishnamurthy Dvijotham; Katherine Heller; Stephen Pfohl; Deepak Ramachandran,,,distshift2023.txt
+3,2023,paper,Learning Causally-Aware Representations of Multi-Agent Interactions,Yuejiang Liu; Ahmad Rahimi; Po-Chien Luan; Frano Rajič; Alexandre Alahi,,,distshift2023.txt
+3,2023,paper,Fusing Models with Complementary Expertise,Hongyi Wang; Felipe Maia Polo; Yuekai Sun; Souvik Kundu; Eric Xing; Mikhail Yurochkin,,,distshift2023.txt
+3,2023,paper,On Mitigating Shortcut Learning for Fair Chest X-ray Classification under Distribution Shift,Yuzhe Yang; Haoran Zhang; Dina Katabi; Marzyeh Ghassemi,,,distshift2023.txt
+3,2023,paper,Are all classes created equal? Domain Generalization for Domain-Linked Classes,Kimathi Kaai; Saad Hossain; Sirisha Rambhatla,,,distshift2023.txt
+3,2023,paper,Discovering environments with XRM,Mohammad Pezeshki; Diane Bouchacourt; Mark Ibrahim; Nicolas Ballas; Pascal Vincent; David Lopez-Paz,,,distshift2023.txt
+3,2023,paper,Data Filtering Networks,Alex Fang; Albin Madappally Jose; Amit Jain; Ludwig Schmidt; Alexander Toshev; Vaishaal Shankar,,,distshift2023.txt
+3,2023,paper,Skill-Mix: A Flexible and Expandable Family of Evaluations for AI Models,Dingli Yu; Simran Kaur; Arushi Gupta; Jonah Brown-Cohen; Anirudh Goyal; Sanjeev Arora,,,distshift2023.txt
+3,2023,paper,Pseudo-Calibration: Improving Predictive Uncertainty Estimation in Domain Adaptation,Dapeng Hu; Jian Liang; Xinchao Wang; Chuan Sheng Foo,,,distshift2023.txt
+3,2023,paper,Ask Your Shift if Pre-Training is Right for You,Benjamin Cohen-Wang; Joshua Vendrow; Aleksander Madry,,,distshift2023.txt
+3,2023,paper,Maximum Likelihood Estimation is All You Need for Well-Specified Covariate Shift,Jiawei Ge; Shange Tang; Jianqing Fan; Cong Ma; Chi Jin,,,distshift2023.txt
+3,2023,paper,Simplifying and Stabilizing Model Selection in Unsupervised Domain Adaptation,Dapeng Hu; Romy Luo; Jian Liang; Chuan Sheng Foo,,,distshift2023.txt
+3,2023,paper,Context-Aware Meta-Learning,Christopher Fifty; Dennis Duan; Ronald Junkins; Ehsan Amid; Jure Leskovec; Christopher Ré; Sebastian Thrun,,,distshift2023.txt
+3,2023,paper,"Transfer Learning, Reinforcement Learning for Adaptive Control Optimization under Distribution Shift",Pankaj Rajak; Wojciech Kowalinski; Fei Wang,,,distshift2023.txt
+3,2023,paper,Context is Environment,Sharut Gupta; David Lopez-Paz; Stefanie Jegelka; Kartik Ahuja,,,distshift2023.txt
+3,2023,paper,HePCo: Data-Free Heterogeneous Prompt Consolidation for Continual Federated Learning,Shaunak Halbe; James S Smith; Junjiao Tian; Zsolt Kira,,,distshift2023.txt
+3,2023,paper,Improving Domain Generalization in Contrastive Learning via Domain-Aware Temperature Control,Robert Lewis; Katie Matton; Rosalind Picard; John Guttag,,,distshift2023.txt
+3,2023,paper,Stochastic linear dynamics in parameters to deal with Neural Networks plasticity loss,Alexandre Galashov; Michalis Titsias; Razvan Pascanu; Yee Whye Teh; Maneesh Sahani,,,distshift2023.txt
+3,2023,paper,Can Transformers In-Context Learn Task Mixtures?,Nilesh Tripuraneni; Lyric Doshi; Steve Yadlowsky,,,distshift2023.txt
+3,2023,paper,Evolving Domain Adaptation of Pretrained Language Models for Text Classification,Yun-Shiuan Chuang; Rheeya Uppaal; Yi Wu; Luhang Sun; Makesh Narsimhan Sreedhar; Sijia Yang; Timothy T Rogers; Junjie Hu,,,distshift2023.txt
+3,2023,paper,Robustness May be More Brittle than We Think under Different Degrees of Distribution Shifts,Kaican Li; Yifan Zhang; Lanqing Hong; Zhenguo Li; Nevin L. Zhang,,,distshift2023.txt
+3,2023,paper,On selective classification under distribution shift,Luís Felipe Cattelan; Danilo Silva,,,distshift2023.txt
+3,2023,paper,Understanding subgroup performance differences of fair predictors using causal models,Stephen Pfohl; Natalie Harris; Chirag Nagpal; David Madras; Vishwali Mhasawade; Olawale Salaudeen; Katherine Heller; Sanmi Koyejo; Alexander D'Amour,,,distshift2023.txt
+3,2023,paper,AutoVP: An Automated Visual Prompting Framework and Benchmark,Hsi-Ai Tsao; Lei Hsiung; Pin-Yu Chen; Sijia Liu; Tsung-Yi Ho,,,distshift2023.txt
+3,2023,paper,Beyond Top-Class Agreement: Using Divergences to Forecast Performance under Distribution Shift,Mona Schirmer; Dan Zhang; Eric Nalisnick,,,distshift2023.txt
+3,2023,paper,Continual Learning with Low Rank Adaptation,Martin Wistuba; Prabhu Teja Sivaprasad; Lukas Balles; Giovanni Zappella,,,distshift2023.txt
+3,2023,paper,Adaptive Sharpness-Aware Pruning for Robust Sparse Networks,Anna Bair; Hongxu Yin; Maying Shen; Pavlo Molchanov; Jose M. Alvarez,,,distshift2023.txt
+3,2023,paper,Bilevel Optimization to Learn Training Distributions for Language Modeling under Domain Shift,David Grangier; Pierre Ablin; Awni Hannun,,,distshift2023.txt
+3,2023,paper,Geometry-Calibrated DRO: Combating Over-Pessimism with Free Energy Implications,Jiashuo Liu; Jiayun Wu; Tianyu Wang; Hao Zou; Peng Cui,,,distshift2023.txt
+3,2023,paper,Channel Selection for Test-Time Adaptation Under Distribution Shift,Pedro Vianna; Muawiz Chaudhary; An Tang; Guy Cloutier; Guy Wolf; Michael Eickenberg; Eugene Belilovsky,,,distshift2023.txt
+3,2023,paper,Better than Balancing: Debiasing through Data Attribution,Saachi Jain; Kimia Hamidieh; Kristian Georgiev; Marzyeh Ghassemi; Aleksander Madry,,,distshift2023.txt
+3,2023,paper,Enhancing Robustness of Foundation Model Representations under Provenance-related Distribution Shifts,Xiruo Ding; Zhecheng Sheng; Brian Hur; Feng Chen; Serguei Pakhomov; Trevor Cohen,,,distshift2023.txt
+3,2023,paper,"Towards Global, General-Purpose Pretrained Geographic Location Encoders",Konstantin Klemmer; Esther Rolf; Caleb Robinson; Lester Mackey; Marc Russwurm,,,distshift2023.txt
+3,2023,paper,HyperNetwork Approximating Future Parameters for Time Series Forecasting under Temporal Drifts,Jaehoon Lee; Chan Kim; Gyumin Lee; Haksoo Lim; Jeongwhan Choi; Kookjin Lee; Dongeun Lee; Sanghyun Hong; Noseong Park,,,distshift2023.txt
+3,2023,paper,LCA-on-the-Line: Benchmarking Out of Distribution Generalization with Class Taxonomies,Jia Shi; Gautam Rajendrakumar Gare; Jinjin Tian; Siqi Chai; Zhiqiu Lin; Arun Balajee Vasudevan; Di Feng; Francesco Ferroni; Shu Kong; Deva Ramanan,,,distshift2023.txt
+3,2023,paper,Towards General-Purpose In-Context Learning Agents,Louis Kirsch; James Harrison; Daniel Freeman; Jascha Sohl-Dickstein; Jürgen Schmidhuber,,,distshift2023.txt
+3,2023,paper,Do Transformers Parse while Predicting the Masked Word?,Haoyu Zhao; Abhishek Panigrahi; Rong Ge; Sanjeev Arora,,,distshift2023.txt
+3,2023,paper,Retrieval-based Language Models Using a Multi-domain Datastore,Rulin Shao; Sewon Min; Luke Zettlemoyer; Pang Wei Koh,,,distshift2023.txt
+3,2023,paper,Continually Adapting Optimizers Improve Meta-Generalization,Wenyi Wang; Louis Kirsch; Francesco Faccio; Mingchen Zhuge; Jürgen Schmidhuber,,,distshift2023.txt
+3,2023,paper,Connect Later: Improving Fine-tuning for Robustness with Targeted Augmentations,Helen Qu; Sang Michael Xie,,,distshift2023.txt
+3,2023,paper,Confidence-Based Model Selection: When to Take Shortcuts in Spurious Settings,Annie Chen; Yoonho Lee; Amrith Setlur; Sergey Levine; Chelsea Finn,,,distshift2023.txt
+3,2023,paper,Two-stage LLM Fine-tuning with Less Specialization and More Generalization,Yihan Wang; Si Si; Daliang Li; MICHAL LUKASIK; Felix Yu; Cho-Jui Hsieh; Inderjit Dhillon; Sanjiv Kumar,,,distshift2023.txt
+3,2023,paper,An Empirical Study of Uncertainty Estimation Techniques for Detecting Drift in Data Streams,Anton Winter; Nicolas Jourdan; Tristan Wirth; Volker Knauthe; Arjan Kuijper,,,distshift2023.txt
+3,2023,paper,Outlier-Robust Group Inference via Gradient Space Clustering,Yuchen Zeng; Kristjan Greenewald; Luann Jung; Kangwook Lee; Justin Solomon; Mikhail Yurochkin,,,distshift2023.txt
+3,2023,paper,Towards Calibrated Robust Fine-Tuning of Vision-Language Models,Changdae Oh; Mijoo Kim; Hyesu Lim; Junhyeok Park; Euiseog Jeong; Zhi-Qi Cheng; Kyungwoo Song,,,distshift2023.txt
+3,2023,session,Talks and panels,,,,distshift2023.txt
+3,2023,talk,A Nearest Neighbor-Based Concept Drift Detection Strategy for Reliable Condition Monitoring,Nicolas Jourdan,Talks and panels,,distshift2023.txt
+3,2023,session,Organizers,,,,distshift2023.txt
+3,2023,talk,Organizing committee,Rebecca Roelofs (organizer); Fanny Yang (organizer); Hongseok Namkoong (organizer); Masashi Sugiyama (organizer); Jacob Eisenstein (organizer); Pang Wei Koh (organizer); Shiori Sagawa (organizer); Tatsunori Hashimoto (organizer); Yoonho Lee (organizer),Organizers,,distshift2023.txt

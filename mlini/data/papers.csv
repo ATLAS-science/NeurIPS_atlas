@@ -1,0 +1,56 @@
+edition,year,kind,title,people,session,track,programme
+1,2011,paper,Predicting Clinically Definite Multiple Sclerosis from Onset Using SVM,Philip P. Kwok; Olga Ciccarelli; Declan T. Chard; David H. Miller; Daniel C. Alexander,,,mlini2011.txt
+1,2011,paper,How Does the Brain Represent Visual Scenes? A Neuromagnetic Scene Categorization Study,Pavan Ramkumar; Sebastian Pannasch; Bruce C. Hansen; Adam M. Larson; Lester C. Loschky,,,mlini2011.txt
+1,2011,paper,Covert Attention as a Paradigm for Subject-Independent Brain-Computer Interfacing,Hans J. P. Wouters; Marcel A. J. van Gerven; Matthias Sebastian Treder; Tom Heskes; Ali Bahramisharif,,,mlini2011.txt
+1,2011,paper,Non-separable Spatiotemporal Brain Hemodynamics Contain Neural Information,Felix Bießmann; Yusuke Murayama; Nikos K. Logothetis; Klaus-Robert Müller; Frank C. Meinecke,,,mlini2011.txt
+1,2011,paper,A New Feature Selection Method Based on Stability Theory - Exploring Parameters Space to Evaluate Classification Accuracy in Neuroimaging Data,Jane M. Rondina; John Shawe-Taylor; Janaina Mourão Miranda,,,mlini2011.txt
+1,2011,paper,Statistical Learning for Resting-State fMRI: Successes and Challenges,Gaël Varoquaux; Bertrand Thirion,,,mlini2011.txt
+1,2011,paper,Categorized EEG Neurofeedback Performance Unveils Simultaneous fMRI Deep Brain Activation,Sivan Kinreich; Ilana Podlipsky; Nathan Intrator; Talma Hendler,,,mlini2011.txt
+1,2011,paper,A Latent Feature Analysis of the Neural Representation of Conceptual Knowledge,Kai-min Kevin Chang; Brian Murphy; Marcel Adam Just,,,mlini2011.txt
+1,2011,paper,Population Codes Representing Musical Timbre for High-Level fMRI Categorization of Music Genres,Michael A. Casey; Jessica Thompson; Olivia Kang; Rajeev D. S. Raizada; Thalia Wheatley,,,mlini2011.txt
+1,2011,paper,Identification of OCD-Relevant Brain Areas through Multivariate Feature Selection,Emilio Parrado-Hernández; Vanessa Gómez-Verdejo; Manel Martínez-Ramón; Pino Alonso; Jesús Pujol; José Manuel Menchón; Narcís Cardoner; Carles Soriano-Mas,,,mlini2011.txt
+1,2011,paper,MKL-Based Sample Enrichment and Customized Outcomes Enable Smaller AD Clinical Trials,Chris Hinrichs; N. Maritza Dowling; Sterling C. Johnson; Vikas Singh,,,mlini2011.txt
+1,2011,paper,Modality Neutral Techniques for Brain Image Understanding,David B. Keator,,,mlini2011.txt
+1,2011,paper,Finding Consistencies in MEG Responses to Repeated Natural Speech,Miika Koskinen,,,mlini2011.txt
+1,2011,paper,Pairwise Analysis for Longitudinal fMRI Studies,Diego Sona; Paolo Avesani; Stefano Magon; Gianpaolo Basso; Gabriele Miceli,,,mlini2011.txt
+1,2011,paper,Real-Time Functional MRI Classification of Brain States Using Markov-SVM Hybrid Models: Peering Inside the rt-fMRI Black Box,Ariana E. Anderson; Dianna Han; Pamela K. Douglas; Jennifer E. Bramen; Mark S. Cohen,,,mlini2011.txt
+1,2011,paper,Decoding Complex Cognitive States Online by Manifold Regularization in Real-Time fMRI,Toke Jansen Hansen; Lars Kai Hansen; Kristoffer Hougaard Madsen,,,mlini2011.txt
+1,2011,paper,Relating Brain Functional Connectivity to Anatomical Connections: Model Selection,Fani Deligianni; Gaël Varoquaux; Bertrand Thirion; Emma C. Robinson; David J. Sharp; A. David Edwards; Daniel Rueckert,,,mlini2011.txt
+1,2011,paper,Inferring Brain Networks through Graphical Models with Hidden Variables,Justin Dauwels; Hang Yu; Xueou Wang; François B. Vialatte; Charles-François Vincent Latchoumane; Jaeseung Jeong; Andrzej Cichocki,,,mlini2011.txt
+1,2011,paper,The Dynamic Beamformer,Ali Bahramisharif; Marcel A. J. van Gerven; Jan-Mathijs Schoffelen; Zoubin Ghahramani; Tom Heskes,,,mlini2011.txt
+1,2011,paper,Identification of Functional Clusters in the Striatum Using Infinite Relational Modeling,Kasper Winther Andersen; Kristoffer Hougaard Madsen; Hartwig R. Siebner; Lars Kai Hansen; Morten Mørup,,,mlini2011.txt
+1,2011,paper,The Neural Dynamics of Visual Processing in Monkey Extrastriate Cortex: A Comparison between Univariate and Multivariate Techniques,Maxime Cauchoix; Ali Bilgin Arslan; Denis Fize; Thomas Serre,,,mlini2011.txt
+1,2011,paper,Pitfalls in EEG-Based Brain Effective Connectivity Analysis,Stefan Haufe; Vadim V. Nikulin; Guido Nolte; Klaus-Robert Müller,,,mlini2011.txt
+1,2011,paper,Variational Bayesian Learning of Sparse Representations and Its Application in Functional Neuroimaging,Evangelos Roussos; Steven Roberts; Ingrid Daubechies,,,mlini2011.txt
+1,2011,paper,A Comparative Study of Algorithms for Intra- and Inter-subjects fMRI Decoding,Vincent Michel; Alexandre Gramfort; Evelyn Eger; Gaël Varoquaux; Bertrand Thirion,,,mlini2011.txt
+1,2011,paper,Induction in Neuroscience with Classification: Issues and Solutions,Emanuele Olivetti; Susanne Greiner; Paolo Avesani,,,mlini2011.txt
+1,2011,paper,Information-Theoretic Connectivity-Based Cortex Parcellation,Nico S. Gorbach; Silvan Siep; Jenia Jitsev; Corina Melzer; Marc Tittgemeyer,,,mlini2011.txt
+1,2011,paper,Looking Outside the Searchlight,Joset A. Etzel; Michael W. Cole; Todd S. Braver,,,mlini2011.txt
+1,2011,paper,Restoring the Generalizability of SVM Based Decoding in High Dimensional Neuroimage Data,Trine Julie Abrahamsen; Lars Kai Hansen,,,mlini2011.txt
+1,2011,paper,Data-Driven Modeling of BOLD Drug Response Curves Using Gaussian Process Learning,Orla M. Doyle; Mitul A. Mehta; Michael J. Brammer; Adam J. Schwarz; Sara De Simoni; Andre F. Marquand,,,mlini2011.txt
+1,2011,paper,Searchlight Based Feature Extraction,Shahar Jamshy; Omri Perez; Yehezkel Yeshurun; Talma Hendler; Nathan Intrator,,,mlini2011.txt
+1,2011,paper,Deformation-Invariant Sparse Coding for Modeling Spatial Variability of Functional Patterns in the Brain,George H. Chen; Evelina Fedorenko; Nancy Kanwisher; Polina Golland,,,mlini2011.txt
+1,2011,paper,Beyond Brain Reading: Randomized Sparsity and Clustering to Simultaneously Predict and Identify,Alexandre Gramfort; Gaël Varoquaux; Bertrand Thirion,,,mlini2011.txt
+1,2011,session,Organizers,,,,mlini2011.txt
+1,2011,talk,Organizing committee,Melissa K Carroll (organizer); Guillermo Cecchi (organizer); Kai-min K Chang (organizer); Moritz Grosse-Wentrup (organizer); James Haxby (organizer); Georg Langs (organizer); Anna Korhonen (organizer); Bjoern Menze (organizer); Brian Murphy (organizer); Janaina Mourão Miranda (organizer); Vittorio Murino (organizer); Francisco Pereira (organizer); Irina Rish (organizer); Mert Sabuncu (organizer); Irina Simanova (organizer); Bertrand Thirion (organizer),Organizers,,mlini2011.txt
+2,2012,session,Organizers,,,,mlini2012.txt
+2,2012,talk,Organizing committee,Georg Langs (organizer); Irina Rish (organizer); Guillermo Cecchi (organizer); Brian Murphy (organizer); Bjoern Menze (organizer); Kai-min K Chang (organizer); Moritz Grosse-Wentrup (organizer),Organizers,,mlini2012.txt
+3,2013,session,Organizers,,,,mlini2013.txt
+3,2013,talk,Organizing committee,Georg Langs (organizer); Brian Murphy (organizer); Kai-min K Chang (organizer); Paolo Avesani (organizer); James Haxby (organizer); Nikolaus Kriegeskorte (organizer); Susan Whitfield-Gabrieli (organizer); Irina Rish (organizer); Guillermo Cecchi (organizer); Raif M. Rustamov (organizer); Marius Kloft (organizer); Jonathan Young (organizer); Sina Ghiassian (organizer); Michael Coen (organizer),Organizers,,mlini2013.txt
+4,2014,paper,Fast and Improved SLEX Analysis of High-Dimensional Time Series,Ahmed Hefny; Robert E. Kass; Sanjeev Khanna; Matthew A. Smith; Geoffrey J. Gordon,,,mlini2014.txt
+4,2014,paper,Label-Alignment-Based Multi-Task Feature Selection for Multimodal Classification of Brain Disease,Chen Zu; Biao Jie; Songcan Chen; Daoqiang Zhang,,,mlini2014.txt
+4,2014,paper,Automated Speech Analysis for Psychosis Evaluation,Facundo Carrillo; Natalia Mota; Mauro Copelli; Sidarta Ribeiro; Mariano Sigman; Guillermo Cecchi; Diego Fernández Slezak,,,mlini2014.txt
+4,2014,paper,An Oblique Approach to Prediction of Conversion to Alzheimer's Disease with Multikernel Gaussian Processes,Jonathan Young; Marc Modat; Manuel Jorge Cardoso; John Ashburner; Sébastien Ourselin,,,mlini2014.txt
+4,2014,paper,Leveraging Clinical Data to Enhance Localization of Brain Atrophy,João M. Monteiro; Anil Rao; John Ashburner; John Shawe-Taylor; Janaina Mourão Miranda,,,mlini2014.txt
+4,2014,paper,Multi-Task Learning for Interpretation of Brain Decoding Models,Seyed Mostafa Kia; Sandro Vega-Pons; Emanuele Olivetti; Paolo Avesani,,,mlini2014.txt
+4,2014,paper,Classification-Based Causality Detection in Time Series,Danilo Benozzo; Emanuele Olivetti; Paolo Avesani,,,mlini2014.txt
+4,2014,paper,Predicting Short-Term Cognitive Change from Longitudinal Neuroimaging Analysis,Michael H. Coen; M. Hidayath Ansari; Barbara B. Bendlin,,,mlini2014.txt
+4,2014,paper,The New Graph Kernels on Connectivity Networks for Identification of MCI,Biao Jie; Xi Jiang; Chen Zu; Daoqiang Zhang,,,mlini2014.txt
+4,2014,paper,Combining Different Modalities in Classifying Phonological Categories,Shunan Zhao; Frank Rudzicz,,,mlini2014.txt
+4,2014,paper,Hyperalignment of Multi-subject fMRI Data by Synchronized Projections,Raif M. Rustamov; Leonidas J. Guibas,,,mlini2014.txt
+4,2014,paper,Estimating Learning Effects: A Short-Time Fourier Transform Regression Model for MEG Source Localization,Ying Yang; Michael J. Tarr; Robert E. Kass,,,mlini2014.txt
+4,2014,paper,Mapping Tractography Across Subjects,Bao Nguyen Thien; Emanuele Olivetti; Paolo Avesani,,,mlini2014.txt
+4,2014,session,Organizers,,,,mlini2014.txt
+4,2014,talk,Organizing committee,Irina Rish (organizer); Georg Langs (organizer); Brian Murphy (organizer); Guillermo Cecchi (organizer); Kai-min K Chang (organizer); Leila Wehbe (organizer),Organizers,,mlini2014.txt
+5,2015,session,Organizers,,,,mlini2015.txt
+5,2015,talk,Organizing committee,Irina Rish (organizer); Leila Wehbe (organizer); Brian Murphy (organizer); Georg Langs (organizer); Guillermo Cecchi (organizer); Moritz Grosse-Wentrup (organizer),Organizers,,mlini2015.txt

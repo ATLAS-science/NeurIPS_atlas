@@ -1,0 +1,33 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,Backward Learning for Goal-Conditioned Policies,Marc Höftmann; Jan Robine; Stefan Harmeling,,,gcrl2023.txt
+1,2023,paper,Numerical Goal-based Transformers for Practical Conditions,Seonghyun Kim; Samyeul Noh; Ingook Jang,,,gcrl2023.txt
+1,2023,paper,Goal-Conditioned Recommendations of AI Explanations,Saptarashmi Bandyopadhyay; Vibhu Agrawal; John Dickerson,,,gcrl2023.txt
+1,2023,paper,Contrastive Difference Predictive Coding,Chongyi Zheng; Russ Salakhutdinov; Benjamin Eysenbach,,,gcrl2023.txt
+1,2023,paper,GOPlan: Goal-conditioned Offline Reinforcement Learning by Planning with Learned Models,Mianchu Wang; Rui Yang; Xi Chen; Meng Fang,,,gcrl2023.txt
+1,2023,paper,Middle-Mile Logistics Through the Lens of Goal-Conditioned Reinforcement Learning,Onno Eberhard; Thibaut Cuvelier; Michal Valko; Bruno De Backer,,,gcrl2023.txt
+1,2023,paper,Automata Conditioned Reinforcement Learning with Experience Replay,Niklas Lauffer; Beyazit Yalcinkaya; Marcell Vazquez-Chanlatte; Sanjit Seshia,,,gcrl2023.txt
+1,2023,paper,Empowering Clinicians with MeDT: A Framework for Sepsis Treatment,Aamer Abdul Rahman; Pranav Agarwal; Vincent Michalski; Rita Noumeir; Samira Ebrahimi Kahou,,,gcrl2023.txt
+1,2023,paper,Is feedback all you need? Leveraging natural language feedback in goal-conditioned RL,Sabrina McCallum; Max Taylor-Davies; Stefano Albrecht; Alessandro Suglia,,,gcrl2023.txt
+1,2023,paper,Universal Visual Decomposer: Long-Horizon Manipulation Made Easy,"Zichen ""Charles"" Zhang; Yunshuang Li; Osbert Bastani; Abhishek Gupta; Dinesh Jayaraman; Jason Ma; Luca Weihs",,,gcrl2023.txt
+1,2023,paper,Score-Models for Offline Goal-Conditioned Reinforcement Learning,Harshit Sushil Sikchi; Rohan Chitnis; Ahmed Touati; Alborz Geramifard; Amy Zhang; Scott Niekum,,,gcrl2023.txt
+1,2023,paper,Entity-Centric Reinforcement Learning for Object Manipulation from Pixels,Dan Haramati; Tal Daniel; Aviv Tamar,,,gcrl2023.txt
+1,2023,paper,Waypoint Transformer: Reinforcement Learning via Supervised Learning with Intermediate Targets,Anirudhan Badrinath; Allen Nie; Yannis Flet-Berliac; Emma Brunskill,,,gcrl2023.txt
+1,2023,paper,METRA: Scalable Unsupervised RL with Metric-Aware Abstraction,Seohong Park; Oleh Rybkin; Sergey Levine,,,gcrl2023.txt
+1,2023,paper,Efficient Value Propagation with the Compositional Optimality Equation,Piotr Piękos; Aditya Ramesh; Francesco Faccio; Jürgen Schmidhuber,,,gcrl2023.txt
+1,2023,paper,STEVE-1: A Generative Model for Text-to-Behavior in Minecraft,Shalev Lifshitz; Keiran Paster; Harris Chan; Jimmy Ba; Sheila McIlraith,,,gcrl2023.txt
+1,2023,paper,Goal Misgeneralization as Implicit Goal Conditioning,Diego Dorn; Neel Alex; David Krueger,,,gcrl2023.txt
+1,2023,paper,Bi-Directional Goal-Conditioning on Single Value Function for State Space Search Problems,Vihaan Akshaay Rajendiran; Yu-Xiang Wang; Lei Li,,,gcrl2023.txt
+1,2023,paper,Causality of GCRL: Return to No Future?,Ivana Malenica; Susan Murphy,,,gcrl2023.txt
+1,2023,paper,Hierarchical Empowerment: Toward Tractable Empowerment-Based Skill Learning,Andrew Levy; Sreehari Rammohan; Alessandro Allievi; Scott Niekum; George Konidaris,,,gcrl2023.txt
+1,2023,paper,Goal-Conditioned Predictive Coding for Offline Reinforcement Learning,Zilai Zeng; Ce Zhang; Shijie Wang; Chen Sun,,,gcrl2023.txt
+1,2023,paper,Does Hierarchical Reinforcement Learning Outperform Standard Reinforcement Learning in Goal-Oriented Environments?,Ziyan Luo; Yijie Zhang; Zhaoyue(Rebecca) Wang,,,gcrl2023.txt
+1,2023,paper,Zero-Shot Robotic Manipulation with Pre-Trained Image-Editing Diffusion Models,Kevin Black; Mitsuhiko Nakamoto; Pranav Atreya; Homer Walke; Chelsea Finn; Aviral Kumar; Sergey Levine,,,gcrl2023.txt
+1,2023,paper,Using Proto-Value Functions for Curriculum Generation in Goal-Conditioned RL,Henrik Metternich; Ahmed Hendway; Pascal Klink; Jan Peters; Carlo DEramo,,,gcrl2023.txt
+1,2023,paper,Asymmetric Norms to Approximate the Minimum Action Distance,Lorenzo Steccanella; Anders Jonsson,,,gcrl2023.txt
+1,2023,paper,Simple Data Sharing for Multi-Tasked Goal-Oriented Problems,Ying Fan; Jingling Li; Adith Swaminathan; Aditya Modi; Ching-An Cheng,,,gcrl2023.txt
+1,2023,paper,Stabilizing Contrastive RL: Techniques for Robotic Goal Reaching from Offline Data,Chongyi Zheng; Benjamin Eysenbach; Homer Walke; Patrick Yin; Kuan Fang; Russ Salakhutdinov; Sergey Levine,,,gcrl2023.txt
+1,2023,paper,GROOT: Learning to Follow Instructions by Watching Gameplay Videos,Shaofei Cai; Bowei Zhang; Zihao Wang; Xiaojian (Shawn) Ma; Anji Liu; Yitao Liang,,,gcrl2023.txt
+1,2023,paper,Multi-Resolution Skill Discovery for Hierarchical Reinforcement Learning,Shashank Sharma; Vinay Namboodiri; Janina A. Hoffmann,,,gcrl2023.txt
+1,2023,paper,"An Investigation into Value-Implicit Pre-training for Task-Agnostic, Sample-Efficient Reinforcement Learning",Samyeul Noh; Seonghyun Kim; Ingook Jang,,,gcrl2023.txt
+1,2023,session,Organizers,,,,gcrl2023.txt
+1,2023,talk,Organizing committee,Benjamin Eysenbach (organizer); Ishan Durugkar (organizer); Jason Ma (organizer); Andi Peng (organizer); Tongzhou Wang (organizer); Amy Zhang (organizer),Organizers,,gcrl2023.txt

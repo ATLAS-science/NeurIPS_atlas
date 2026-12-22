@@ -1,0 +1,32 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,Causal Inference out of Control: Identifying the Steerability of Consumption,Gary Cheng; Moritz Hardt; Celestine Mendler-Dünner,,,causdyn2022.txt
+1,2022,paper,A Balanced Design of Time Series Experiments,Tu Ni; Iavor Bojinov; Jinglong Zhao,,,causdyn2022.txt
+1,2022,paper,GRACE-C: Generalized Rate Agnostic Causal Estimation via Constraints,Mohammadsajad Abavisani; David Danks; Vince Calhoun; Sergey Plis,,,causdyn2022.txt
+1,2022,paper,Learning Heterogeneous Interaction Strengths by Trajectory Prediction with Graph Neural Network,Seungwoong Ha; Hawoong Jeong,,,causdyn2022.txt
+1,2022,paper,Latent GP-ODEs with Informative Priors,Ilze Amanda Auzina; Çağatay Yıldız; Efstratios Gavves,,,causdyn2022.txt
+1,2022,paper,Estimating the mechanisms underlying transient dynamics based on peri-event data,Kaidi Shao; Nikos K Logothetis; Michel Besserve,,,causdyn2022.txt
+1,2022,paper,Reducing Causal Illusions through Deliberate Undersampling,Kseniya Solovyeva; David Danks; Mohammadsajad Abavisani; Sergey Plis,,,causdyn2022.txt
+1,2022,paper,Bayesian Dynamic Causal Discovery,Alexander Tong; Lazar Atanackovic; Jason Hartford; Yoshua Bengio,,,causdyn2022.txt
+1,2022,paper,Spatiotemporal Information Flows,Felix Zhou; Roshan Ravishankar,,,causdyn2022.txt
+1,2022,paper,Causal Bandits: Online Decision-Making in Endogenous Settings,Jingwen Zhang; Yifang Chen; Amandeep Singh,,,causdyn2022.txt
+1,2022,paper,Learning Mixture Structure on Multi-Source Time Series for Probabilistic Forecasting,Tian Guo,,,causdyn2022.txt
+1,2022,paper,Towards Reverse Causal Inference on Panel Data: Precise Formulation and Challenges,Jiayao Zhang; Youngsuk Park; Danielle Maddix; Dan Roth; Yuyang (Bernie) Wang,,,causdyn2022.txt
+1,2022,paper,Approximate Uncertainty Propagation for Continuous Gaussian Process Dynamical Systems,Steffen Ridderbusch; Sina Ober-Blöbaum; Paul Goulart,,,causdyn2022.txt
+1,2022,paper,Time Series Causal Link Estimation under Hidden Confounding using Knockoff Interventions,Violeta-Teodora Trifunov; Maha Shadaydeh; Joachim Denzler,,,causdyn2022.txt
+1,2022,paper,On the Complexity of Counterfactual Reasoning,Yunqiu Han; Yizuo Chen; Adnan Darwiche,,,causdyn2022.txt
+1,2022,paper,Petri Nets Enable Causal Reasoning in Dynamical Systems,Ritwik Anand; Jeremy Zucker; Vartika Tewari; Karen Sachs; Olga Vitek,,,causdyn2022.txt
+1,2022,paper,Learning Dynamics and Structure of Complex Systems Using Graph Neural Networks,Zhe Li; Andreas Tolias; Xaq Pitkow,,,causdyn2022.txt
+1,2022,paper,Quantifying Causal Contribution in Rare Event Data,Caner Turkmen; Dominik Janzing; Oleksandr Shchur; Lenon Minorics; Laurent Callot,,,causdyn2022.txt
+1,2022,paper,Evaluating vaccine allocation strategies using simulation-assisted causal modelling,Armin Kekić; Jonas Dehning; Luigi Gresele; Julius von Kügelgen; Viola Priesemann; Bernhard Schölkopf,,,causdyn2022.txt
+1,2022,paper,Provably Efficient Causal Model-Based Reinforcement Learning for Environment-Agnostic Generalization,Mirco Mutti; Riccardo De Santi; Emanuele Rossi; Juan Calderon; Michael Bronstein; Marcello Restelli,,,causdyn2022.txt
+1,2022,session,Talks and panels,,,,causdyn2022.txt
+1,2022,talk,Towards Markov Properties for Continuous-Time Dynamical Systems,Joris Mooij,Talks and panels,,causdyn2022.txt
+1,2022,talk,Causal and graphical models for continuous-time event data,Vanessa Didelez,Talks and panels,,causdyn2022.txt
+1,2022,talk,Dynamic Causal Modelling,Karl Friston,Talks and panels,,causdyn2022.txt
+1,2022,talk,Causal feature selection in time series data,Atalanti Mastakouri,Talks and panels,,causdyn2022.txt
+1,2022,talk,Signature kernel methods,Cristopher Salvi,Talks and panels,,causdyn2022.txt
+1,2022,talk,Causal Discovery from Nonstationary Time Series,Biwei Huang,Talks and panels,,causdyn2022.txt
+1,2022,talk,Causal Discovery in Time Series Data Using Causally Invariant Locally Linear Models,Alexander Mey,Talks and panels,,causdyn2022.txt
+1,2022,talk,Online Learning of Optimal Control Signals in Stochastic Linear Dynamical Systems,Mohamad Kazem Shirani Faradonbeh,Talks and panels,,causdyn2022.txt
+1,2022,session,Organizers,,,,causdyn2022.txt
+1,2022,talk,Organizing committee,Sören Becker (organizer); Alexis Bellot (organizer); Cecilia Casolo (organizer); Niki Kilbertus (organizer); Sara Magliacane (organizer); Yuyang (Bernie) Wang (organizer),Organizers,,causdyn2022.txt

@@ -1,0 +1,103 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,Learning Object Motion and Appearance Dynamics with Object-Centric Representations,Yeon-Ji Song; Hyunseo Kim; Suhyung Choi; Jin-Hwa Kim; Byoung-Tak Zhang,,,crl2023.txt
+1,2023,paper,Attention for Causal Relationship Discovery from Biological Neural Dynamics,Ziyu Lu; Anika Tabassum; Shruti Kulkarni; Lu Mi; Nathan Kutz; Eric Shea-Brown; Seung-Hwan Lim,,,crl2023.txt
+1,2023,paper,Leveraging Low-Rank and Sparse Recurrent Connectivity for Robust Closed-Loop Control,Neehal Tumma; Mathias Lechner; Noel Loo; Ramin Hasani; Daniela Rus,,,crl2023.txt
+1,2023,paper,What's your Use Case? A Taxonomy of Causal Evaluations of Post-hoc Interpretability,David Reber; Victor Veitch,,,crl2023.txt
+1,2023,paper,Learning Unknown Intervention Targets in Structural Causal Models from Heterogeneous Data,Yuqin Yang; Saber Salehkaleybar; Negar Kiyavash,,,crl2023.txt
+1,2023,paper,Learning Causally Disentangled Representations via the Principle of Independent Causal Mechanisms,Aneesh Komanduri; Yongkai Wu; Feng Chen; Xintao Wu,,,crl2023.txt
+1,2023,paper,Towards Characterizing Domain Counterfactuals for Invertible Latent Causal Models,Sean Kulinski; Zeyu Zhou; Ruqi Bai; Murat Kocaoglu; David Inouye,,,crl2023.txt
+1,2023,paper,SCADI: Self-supervised Causal Disentanglement in Latent Variable Models,Heejeong Nam,,,crl2023.txt
+1,2023,paper,Inverted-Attention Transformers can Learn Object Representations: Insights from Slot Attention,Yi-Fu Wu; Klaus Greff; Gamaleldin Elsayed; Michael Mozer; Thomas Kipf; Sjoerd van Steenkiste,,,crl2023.txt
+1,2023,paper,Triangular Monotonic Generative Models Can Perform Causal Discovery,Quanhan (Johnny) Xi; Sebastian Gonzalez; Benjamin Bloem-Reddy,,,crl2023.txt
+1,2023,paper,Local Discovery by Partitioning: Polynomial-Time Causal Discovery Around Exposure-Outcome Pairs,Jacqueline Maasch; Weishen Pan; Shantanu Gupta; Volodymyr Kuleshov; Kyra Gan; Fei Wang,,,crl2023.txt
+1,2023,paper,Towards representation learning for general weighting problems in causal inference,Oscar Clivio; Avi Feller; Chris C Holmes,,,crl2023.txt
+1,2023,paper,Exploiting Causal Representations in Reinforcement Learning: A Posterior Sampling Approach,Mirco Mutti; Riccardo De Santi; Marcello Restelli; Alexander Marx; Giorgia Ramponi,,,crl2023.txt
+1,2023,paper,Identifying Effects of Disease on Single-Cells with Domain-Invariant Generative Modeling,Abdul Moeed; Martin Rohbeck; Pavlo Lutsik; Kai Ueltzhoeffer; Marc Jan Bonder; Oliver Stegle,,,crl2023.txt
+1,2023,paper,Learning Endogenous Representation in Reinforcement Learning via Advantage Estimation,Hsiao-Ru Pan; Bernhard Schölkopf,,,crl2023.txt
+1,2023,paper,Causal Regressions For Unstructured Data,Amandeep Singh; Bolong Zheng,,,crl2023.txt
+1,2023,paper,Expediting Reinforcement Learning by Incorporating Temporal Causal Information,Jan Corazza; Daniel Neider; Zhe Xu; Hadi Partovi Aria,,,crl2023.txt
+1,2023,paper,DISK: Domain Inference for Discovering Spurious Correlation with KL-Divergence,Yujin Han; Difan Zou,,,crl2023.txt
+1,2023,paper,A Sparsity Principle for Partially Observable Causal Representation Learning,Danru Xu; Dingling Yao; Sébastien Lachapelle; Perouz Taslakian; Julius von Kügelgen; Francesco Locatello; Sara Magliacane,,,crl2023.txt
+1,2023,paper,Mixup-Based Knowledge Distillation with Causal Intervention for Multi-Task Speech Classification,Kwangje Baeg; Hyeopwoo Lee; Yeomin Yoon; Jongmo Kim,,,crl2023.txt
+1,2023,paper,Hierarchical Causal Representation Learning,Angelos Nalmpantis; Phillip Lippe; Sara Magliacane,,,crl2023.txt
+1,2023,paper,The Linear Representation Hypothesis in Language Models,Kiho Park; Yo Joong Choe; Victor Veitch,,,crl2023.txt
+1,2023,paper,Debiasing Multimodal Models via Causal Information Minimization,Vaidehi Patil; Adyasha Maharana; Mohit Bansal,,,crl2023.txt
+1,2023,paper,Unfairness Detection within Power Systems through Transfer Counterfactual Learning,Song Wei; Xiangrui Kong; Sarah Huestis-Mitchell; Yao Xie; Shixiang Zhu; Alinson Xavier; Feng Qiu,,,crl2023.txt
+1,2023,paper,Choice Models and Permutation Invariance: Demand Estimation in Differentiated Products Markets,Amandeep Singh; Ye Liu; Hema Yoganarasimhan,,,crl2023.txt
+1,2023,paper,Independent Mechanism Analysis and the Manifold Hypothesis: Identifiability and Genericity,Shubhangi Ghosh; Luigi Gresele; Julius von Kügelgen; Michel Besserve; Bernhard Schölkopf,,,crl2023.txt
+1,2023,paper,Cells2Vec: Bridging the gap between experiments and simulations using causal representation learning,Dhruva Rajwade; Atiyeh Ahmadi; Brian Ingalls,,,crl2023.txt
+1,2023,paper,Score-based Causal Representation Learning from Interventions: Nonparametric Identifiability,Burak Varıcı; Emre Acartürk; Karthikeyan Shanmugam; Ali Tajer,,,crl2023.txt
+1,2023,paper,Multi-Domain Causal Representation Learning via Weak Distributional Invariances,Kartik Ahuja; Amin Mansouri; Yixin Wang,,,crl2023.txt
+1,2023,paper,Counterfactual Generative Models for Time-Varying Treatments,Shenghao Wu; Wenbin Zhou; Minshuo Chen; Shixiang Zhu,,,crl2023.txt
+1,2023,paper,Self-Supervised Disentanglement by Leveraging Structure in Data Augmentations,Cian Eastwood; Julius von Kügelgen; Linus Ericsson; Diane Bouchacourt; Pascal Vincent; Mark Ibrahim; Bernhard Schölkopf,,,crl2023.txt
+1,2023,paper,Object-Centric Semantic Vector Quantization,Yi-Fu Wu; Minseung Lee; Sungjin Ahn,,,crl2023.txt
+1,2023,paper,Towards the Reusability and Compositionality of Causal Representations,Davide Talon; Phillip Lippe; Stuart James; Alessio Del Bue; Sara Magliacane,,,crl2023.txt
+1,2023,paper,Object-centric architectures enable efficient causal representation learning,Amin Mansouri; Jason Hartford; Yan Zhang; Yoshua Bengio,,,crl2023.txt
+1,2023,paper,Reward-Relevance-Filtered Linear Offline Reinforcement Learning,Angela Zhou,,,crl2023.txt
+1,2023,paper,Putting Causal Identification to the Test: Falsification using Multi-Environment Data,Rickard Karlsson; Ștefan Creastă; Jesse Krijthe,,,crl2023.txt
+1,2023,paper,Multi-View Causal Representation Learning with Partial Observability,Dingling Yao; Danru Xu; Sébastien Lachapelle; Sara Magliacane; Perouz Taslakian; Georg Martius; Julius von Kügelgen; Francesco Locatello,,,crl2023.txt
+1,2023,paper,Invariance & Causal Representation Learning: Prospects and Limitations,Simon Bing; Jonas Wahl; Urmi Ninad; Jakob Runge,,,crl2023.txt
+1,2023,paper,Curvature and Causal Inference in Network Data,Amirhossein Farzam; Allen Tannenbaum; Guillermo Sapiro,,,crl2023.txt
+1,2023,paper,Causal Modeling with Stationary Diffusions,Lars Lorch; Andreas Krause; Bernhard Schölkopf,,,crl2023.txt
+1,2023,paper,Learning to ignore: Single Source Domain Generalization via Oracle Regularization,Dong Kyu Cho; Sanghack Lee,,,crl2023.txt
+1,2023,paper,Instance-Dependent Partial Label Learning with Identifiable Causal Representations,Yizhi Wang; Weijia Zhang; Min-Ling Zhang,,,crl2023.txt
+1,2023,paper,Causal Markov Blanket Representations for Domain Generalization Prediction,Naiyu Yin; Hanjing Wang; Tian Gao; Amit Dhurandhar; Qiang Ji,,,crl2023.txt
+1,2023,paper,Identifying Representations for Intervention Extrapolation,Sorawit Saengkyongam; Elan Rosenfeld; Pradeep Ravikumar; Niklas Pfister; Jonas Peters,,,crl2023.txt
+1,2023,paper,Learning Causally-Aware Representations of Multi-Agent Interactions,Yuejiang Liu; Ahmad Rahimi; Po-Chien Luan; Frano Rajič; Alexandre Alahi,,,crl2023.txt
+1,2023,paper,A Causal Ordering Prior for Unsupervised Representation Learning,Avinash Kori; Pedro Sanchez; Konstantinos Vilouras; Ben Glocker; Sotirios Tsaftaris,,,crl2023.txt
+1,2023,paper,Learning Macro Variables with Auto-encoders,Dhanya Sridhar; Eric Elmoznino; Maitreyi Swaroop,,,crl2023.txt
+1,2023,session,Talks and panels,,,,crl2023.txt
+1,2023,invited,Identifiable representation learning via sparse decoding,Gemma Moran,Talks and panels,,crl2023.txt
+1,2023,invited,Extrapolation in Regression and Representation Learning,Xinwei Shen,Talks and panels,,crl2023.txt
+1,2023,invited,Causal Imputation and Causal Disentanglement,Chandler Squires,Talks and panels,,crl2023.txt
+1,2023,invited,Properties of Representations for Causal Inference,Dhanya Sridhar,Talks and panels,,crl2023.txt
+1,2023,invited,Identifiability lessons learned scaling up causal discovery and causal representation learning,Francesco Locatello,Talks and panels,,crl2023.txt
+1,2023,invited,Nonparametric Causal Representation Learning from Multiple Environments,Julius von Kügelgen,Talks and panels,,crl2023.txt
+1,2023,session,Organizers,,,,crl2023.txt
+1,2023,talk,Organizing committee,Sara Magliacane (organizer); Atalanti Mastakouri (organizer); Yuki Asano (organizer); Claudia Shi (organizer); Cian Eastwood (organizer); Sébastien Lachapelle (organizer); Bernhard Schölkopf (organizer); Caroline Uhler (organizer),Organizers,,crl2023.txt
+2,2024,paper,On Domain Generalization Datasets as Proxy Benchmarks for Causal Representation Learning,Olawale Salaudeen; Nicole Chiou; Sanmi Koyejo,,,crl2024.txt
+2,2024,paper,A Novel Application of SCMs to Time Series Counterfactual Estimation in the Pharmaceutical Industry,Tomas Garriga; Gerard Sanz; Eduard Serrahima de Cambra; Axel Brando,,,crl2024.txt
+2,2024,paper,CSRec: Rethinking Sequential Recommendation from A Causal Perspective,Xiaoyu Liu; Jiaxin Yuan; Yuhang Zhou; Jingling Li; Furong Huang; Wei Ai,,,crl2024.txt
+2,2024,paper,Differentiable Causal Discovery for Latent Hierarchical Causal Models,Parjanya Prashant; Ignavier Ng; Kun Zhang; Biwei Huang,,,crl2024.txt
+2,2024,paper,From Text to Treatment Effects: A Meta-Learning Approach to Handling Text-Based Confounding,Henri Arno; Paloma Rabaey; Thomas Demeester,,,crl2024.txt
+2,2024,paper,Deep Learning Methods for the Noniterative Conditional Expectation G-Formula for Causal Inference from Complex Observational Data,Sophia Rein; Jing Li; Miguel Hernan; Andrew Beam,,,crl2024.txt
+2,2024,paper,Leveraging a Simulator for Learning Causal Representations for CATE from Post-Treatment Covariates,Lokesh N; Pranava Singhal; Avishek Ghosh; Sunita Sarawagi,,,crl2024.txt
+2,2024,paper,Learning Joint Interventional Effects from Single-Variable Interventions in Additive Models,Armin Kekić; Sergio Garrido Mejia; Bernhard Schölkopf,,,crl2024.txt
+2,2024,paper,A Causality-Inspired Spatial-Temporal Return Decomposition Approach for Multi-Agent Reinforcement Learning,Yudi Zhang; Yali Du; Biwei Huang; Meng Fang; Mykola Pechenizkiy,,,crl2024.txt
+2,2024,paper,Interaction Asymmetry: A General Principle for Learning Composable Abstractions,Jack Brady; Julius von Kügelgen; Sébastien Lachapelle; Simon Buchholz; Wieland Brendel,,,crl2024.txt
+2,2024,paper,DAG-aware Transformer for Causal Effect Estimation,Manqing Liu; David Bellamy; Andrew Beam,,,crl2024.txt
+2,2024,paper,Spectral Representation for Causal Estimation with Hidden Confounders,Tongzheng Ren; Haotian Sun; Antoine Moulin; Arthur Gretton; Bo Dai,,,crl2024.txt
+2,2024,paper,Since Faithfulness Fails: The Performance Limits of Neural Causal Discovery,Mateusz Olko; Mateusz Gajewski; Joanna Wojciechowska; Łukasz Kuciński; Mikołaj Morzy; Piotr Sankowski; Piotr Miłoś,,,crl2024.txt
+2,2024,paper,MACCA: Offline Multi-agent Reinforcement Learning with Causal Credit Assignment,Ziyan Wang; Yali Du; Yudi Zhang; Meng Fang; Biwei Huang,,,crl2024.txt
+2,2024,paper,Robust Multi-view Co-expression Network Inference,Teodora Pandeva; Martijs Jonker; Leendert Hamoen; Joris Mooij; Patrick Forré,,,crl2024.txt
+2,2024,paper,LLMs as Emotion Analyzers for Causal Models: Partial Identification with Fuzzy Interval Data,Huidi Ma; Wendao Xue; Yifan Yu,,,crl2024.txt
+2,2024,paper,General Causal Imputation via Synthetic Interventions,Marco Jiralerspong; Thomas Jiralerspong; Vedant Shah; Dhanya Sridhar; Gauthier Gidel,,,crl2024.txt
+2,2024,paper,Score-Based Interaction Testing in Pairwise Experiments,Jana Osea; Zuheng Xu; Cian Eastwood; Jason Hartford,,,crl2024.txt
+2,2024,paper,Causal Inference under Differential Privacy: Challenges and Mitigation Strategies,Amirhossein Farzam; Guillermo Sapiro,,,crl2024.txt
+2,2024,paper,Systems with Switching Causal Relations: A Meta-Causal Perspective,Moritz Willig; Tim Nelson Tobiasch; Florian Peter Busch; Jonas Seng; Devendra S Dhami; Kristian Kersting,,,crl2024.txt
+2,2024,paper,Zero-Shot Learning of Causal Models,Divyat Mahajan; Jannes Gladrow; Agrin Hilmkil; Cheng Zhang; Meyer Scetbon,,,crl2024.txt
+2,2024,paper,Improving Causal Transplant Outcomes through Dynamic Organ Offer Estimation,Alessandro Marchese; Hans de Ferrante; Jeroen Berrevoets; Sam Verboven,,,crl2024.txt
+2,2024,paper,Causal Representation Learning for Cross-Patient Seizure Classification,Chunyuan Zheng; Taojun Hu; Yan Lyu; Chuan Zhou; Haoxuan Li; Xiao-Hua Zhou,,,crl2024.txt
+2,2024,paper,Minimally orthogonal causal effect estimation,Yiman Ren; Daniel Clauw; Michael Burns; Maggie Makar,,,crl2024.txt
+2,2024,paper,Robust Domain Generalisation with Causal Invariant Bayesian Neural Networks,Gaël Gendron; Michael Witbrock; Gillian Dobbie,,,crl2024.txt
+2,2024,paper,Uncertainty-Aware Optimal Treatment Selection for Clinical Time Series,Thomas Schwarz; Cecilia Casolo; Niki Kilbertus,,,crl2024.txt
+2,2024,paper,Unifying Causal Representation Learning with the Invariance Principle,Dingling Yao; Dario Rancati; Riccardo Cadei; Marco Fumero; Francesco Locatello,,,crl2024.txt
+2,2024,paper,Estimating Treatment Effect across Heterogeneous Data Sources: An Instrumental Variable Approach,Haotian Wang; Haoxuan Li; Wenjing Yang; Hao Zou; Wanrong Huang; Kun Kuang,,,crl2024.txt
+2,2024,paper,Teaching Invariance Using Privileged Mediation Information,Dylan Zapzalka; Maggie Makar,,,crl2024.txt
+2,2024,paper,Causal Discovery in Linear Models with Unobserved Variables and Measurement Error,Yuqin Yang; Mohamed Nafea; Negar Kiyavash; Kun Zhang; AmirEmad Ghassami,,,crl2024.txt
+2,2024,paper,Causal Retrieval with Semantic Consideration,Hyunseo Shin; Wonseok Hwang,,,crl2024.txt
+2,2024,paper,A Shadow Variable Approach to Causal Decision Making with One-sided Feedback,Jianing Chu; Shu Yang; Wenbin Lu; PULAK GHOSH,,,crl2024.txt
+2,2024,paper,Pilot Analysis for: Learning to Encode Multi-level Dynamics in Effect Heterogeneity Estimation,Fucheng Warren Zhu; Connor Jerzak; Adel Daoud,,,crl2024.txt
+2,2024,paper,Causal Order Discovery based on Monotonic SCMs,Ali Izadi; Martin Ester,,,crl2024.txt
+2,2024,paper,Beyond Causal Discovery for Astronomy: Learning Meaningful Representations with Independent Component Analysis,Zehao Jin; Mario Pasquato; Benjamin Davis; Andrea Maccio; Yashar Hezaveh,,,crl2024.txt
+2,2024,paper,Unsupervised Causal Abstraction,Yuchen Zhu; Sergio Garrido Mejia; Bernhard Schölkopf; Michel Besserve,,,crl2024.txt
+2,2024,paper,Uncovering Latent Causal Structures from Spatiotemporal Data,Kun Wang; Sumanth Varambally; Duncan Watson-Parris; Yian Ma; Rose Yu,,,crl2024.txt
+2,2024,session,Talks and panels,,,,crl2024.txt
+2,2024,invited,Learning to Act in Noisy Contexts Using Deep Proxy Learning,Arthur Gretton,Talks and panels,,crl2024.txt
+2,2024,invited,What Is a Causal Representation?,Bernhard Schölkopf,Talks and panels,,crl2024.txt
+2,2024,invited,Towards Causal Foundation Model,Cheng Zhang,Talks and panels,,crl2024.txt
+2,2024,invited,Frontiers of Counterfactual Outcome Estimation in Time Series,Yan Liu,Talks and panels,,crl2024.txt
+2,2024,talk,On the role of prognostic factors and effect modifiers in structural causal models,Rianne M. Schouten,Talks and panels,,crl2024.txt
+2,2024,panel,Panel Discussion,Mingming Gong; Francesco Locatello; Jing Ma; Ricardo Silva,Talks and panels,,crl2024.txt
+2,2024,session,Organizers,,,,crl2024.txt
+2,2024,talk,Organizing committee,Guangyi Chen (organizer); Haoxuan Li (organizer); Sara Magliacane (organizer); Zhijing Jin (organizer); Biwei Huang (organizer); Francesco Locatello (organizer); Peter Spirtes (organizer); Kun Zhang (organizer),Organizers,,crl2024.txt

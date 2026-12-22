@@ -1,0 +1,60 @@
+# Meta-Learning 2020, held with NeurIPS 2020
+# source: https://neurips.cc/virtual/2020/workshop/16141 (read 2026-12-22)
+On episodes, Prototypical Networks, and few-shot learning | Steinar Laenen {Steinar Laenen Dblpchixdacd}; Luca Bertinetto {Luca Bertinetto Dblpbfexbdfb}
+Reverse engineering learned optimizers reveals known and novel mechanisms | Niru Maheswaranathan {Niru Maheswaranathan Dblpbffxheah}; David Sussillo {David Sussillo Dblpfgxjdbe}; Luke Metz {Luke Metz Dblpbhcxbddc}; Ruoxi Sun {Ruoxi Sun Dblphcxhgidyc}; Jascha Sohl-Dickstein {Jascha Sohl-Dickstein Dblpfbxhbbh}
+Bayesian optimization by density ratio estimation | Louis Tiao {Louis Tiao Dblpcccxdcdb}; Aaron Klein {Aaron Klein Dblpbhixdcib}; Cedric Archambeau {Cedric Archambeau Dblpfjxbihi}; Edwin Bonilla {Edwin Bonilla Dblpcdxbhfe}; Matthias W Seeger {Matthias W Seeger Dblpedxfidc}; Fabio Ramos {Fabio Ramos Dblpccxceii}
+A Meta-Learning Approach for Graph Representation Learning in Multi-Task Settings | Davide Buffelli {Davide Buffelli Dblpcghxbgfb}; Fabio Vandin {Fabio Vandin Dblpgcxfbhc}
+Adaptive Risk Minimization: A Meta-Learning Approach for Tackling Group Shift | Marvin Zhang {Marvin Zhang Dblpbggxbeac}; Henrik Marklund {Henrik Marklund Dblpcdexhfdf}; Abhishek Gupta {Abhishek Gupta Dblpbixgeaeye}; Sergey Levine {Sergey Levine Dblpiaxhfje}; Chelsea Finn {Chelsea Finn Dblpbdbxbhid}
+Contextual HyperNetworks for Novel Feature Adaptation | Angus Lamb {Angus Lamb Dblpchaxjjch}; Evgeny Saveliev {Evgeny Saveliev Dblpchbxabhh}; Yingzhen Li {Yingzhen Li Dblpbbhxjcda}; Sebastian Tschiatschek {Sebastian Tschiatschek Dblpddxbaiba}; Camilla Longden {Camilla Longden Dblpcjaxbjdh}; Simon Woodhead {Simon Woodhead Dblpfcxbaifeyc}; José Miguel Hernández-Lobato {José Miguel Hernández-Lobato Dblpeaxgafi}; Richard E. Turner {Richard E. Turner Dblpeaxfdfc}; Pashmina Cameron {Pashmina Cameron Dblpjexijdi}; Cheng Zhang {Cheng Zhang Dblpicxgdieyf}
+Continual learning with direction-constrained optimization | Yunfei Teng {Yunfei Teng Dblpcbfxfbjc}; Anna Choromanska {Anna Choromanska Dblpffxbbdfc}; Murray Campbell {Murray Campbell Dblphcxdddj}
+Continual Model-Based Reinforcement Learning with Hypernetworks | Yizhou Huang {Yizhou Huang Dblpjgxjhbd}; Kevin Xie {Kevin Xie Dblpbgcxbjfd}; Homanga Bharadhwaj {Homanga Bharadhwaj Dblpccdxfiec}; Florian Shkurti {Florian Shkurti Dblpcbxbaddd}
+Data Augmentation for Meta-Learning | Renkun Ni {Renkun Ni Dblpbidxhagh}; Micah Goldblum {Micah Goldblum Dblpcebxhcdb}; Amr Sharaf {Amr Sharaf Dblpbfjxbbfg}; Kezhi Kong {Kezhi Kong Dblpccixiigg}; Tom Goldstein {Tom Goldstein Dblpcfxibie}
+Defining Benchmarks for Continual Few-Shot Learning | Antreas Antoniou {Antreas Antoniou Dblpbijxeeab}; Massimiliano Patacchiola {Massimiliano Patacchiola Dblpbhhxigda}; Mateusz Ochal {Mateusz Ochal Dblpcgdxhacb}; Amos J. Storkey {Amos J. Storkey Dblpbdxeeeg}
+Few-shot Sequence Learning with Transformers | Lajanugen Logeswaran {Lajanugen Logeswaran Dblpbfhxdgad}; Ann Lee {Ann Lee Dblphhxhjhjyb}; Myle Ott {Myle Ott Dblpjcxjhgh}; Honglak Lee {Honglak Lee Dblpfixcfgc}; Marc'Aurelio Ranzato {Marc'Aurelio Ranzato Dblpcixbhdc}; Arthur Szlam {Arthur Szlam Dblpccxghdd}
+Few-Shot Unsupervised Continual Learning through Meta-Examples | Alessia Bertugli {Alessia Bertugli Dblpcehxbchf}; Stefano Vincenzi {Stefano Vincenzi Dblpcfexbiff}; Simone Calderara {Simone Calderara Dblpbdxecc}; Andrea Passerini {Andrea Passerini Dblpaaxgbig}
+Flexible Dataset Distillation: Learn Labels Instead of Images | Ondrej Bohdal {Ondrej Bohdal Dblpcghxfhbe}; Yongxin Yang {Yongxin Yang Dblpbfaxecfi}; Timothy M. Hospedales {Timothy Hospedales Dblpdcxdfef}
+How Important is the Train-Validation Split in Meta-Learning? | Yu Bai {Yu Bai Dblpadxgdcfybh}; Minshuo Chen {Minshuo Chen Dblpcbhxbfaj}; Pan Zhou {Pan Zhou Dblpiexggbeyc}; Tuo Zhao {Tuo Zhao Dblpicxbjj}; Jason D. Lee {Jason D. Lee Dblpiixdcgc}; Sham M. Kakade {Sham M. Kakade Dblpsxsmkakade}; Huan Wang {Huan Wang Dblphaxgbffybg}; Caiming Xiong {Caiming Xiong Dblpiaxhcic}
+Hyperparameter Transfer Across Developer Adjustments | Danny Stoll {Danny Stoll Dblpcdcxdcjh}; Jörg K. H. Franke {Jörg K. H. Franke Dblpcfbxifea}; Diane Wagner {Diane Wagner Dblpchhxfbac}; Simon Selg {Simon Selg Dblpchhxfdee}; Frank Hutter {Frank Hutter Dblpijxfdid}
+Is Support Set Diversity Necessary for Meta-Learning? | Amrith Setlur {Amrith Setlur Dblpcfbxfehg}; Oscar Li {Oscar Li Dblpbgaxieib}; Virginia Smith {Virginia Smith Dblpbcaxajcb}
+Learning to Generate Noise for Multi-Attack Robustness | Divyam Madaan {Divyam Madaan Dblpcdjxeijj}; Jinwoo Shin {Jinwoo Shin Dblpdbxhagc}; Sung Ju Hwang {Sung Ju Hwang Dblpfcxigfd}
+Meta-Learning Backpropagation And Improving It | Louis Kirsch {Louis Kirsch Dblpcacxcdhj}; Jürgen Schmidhuber {Jürgen Schmidhuber Dblpsxjurgenschmidhuber}
+Meta-Learning of Compositional Task Distributions in Humans and Machines | Sreejan Kumar {Sreejan Kumar Dblpchgxaaid}; Ishita Dasgupta {Ishita Dasgupta Dblpbgjxgcbiyb}; Jonathan D. Cohen {Jonathan D. Cohen Dblpdbxffajyd}; Nathaniel D. Daw {Nathaniel D. Daw Dblpdixjcj}; Thomas L. Griffiths {Thomas L. Griffiths Dblpdexeehc}
+Model-Agnostic Graph Regularization for Few-Shot Learning | Ethan Shen {Ethan Shen Dblpcifxfbgb}; Maria Brbic {Maria Brbic Dblpbdaxdcdd}; Nicholas Monath {Nicholas Monath Dblpbdbxedaj}; Jiaqi Zhai {Jiaqi Zhai Dblpjfxjhcg}; Manzil Zaheer {Manzil Zaheer Dblpeaxbahab}; Jure Leskovec {Jure Leskovec Dblplxjureleskovec}
+Model-Based Meta-Reinforcement Learning for Flight with Suspended Payloads | Suneel Belkhale {Suneel Belkhale Dblpcdgxfagj}; Rachel Li {Rachel Li Dblpcgdxhdij}; Gregory Kahn {Gregory Kahn Dblpbfbxjchb}; Rowan McAllister {Rowan McAllister Dblpbcdxgebg}; Roberto Calandra {Roberto Calandra Dblpbbixicdj}; Sergey Levine {Sergey Levine Dblpiaxhfje}
+MPLP: Learning a Message Passing Learning Protocol | Ettore Randazzo {Ettore Randazzo Dblpcgixibde}; Eyvind Niklasson {Eyvind Niklasson Dblpcchxciaf}; Alexander Mordvintsev {Alexander Mordvintsev Dblpcacxccbg}
+NAS-Bench-301 and the Case for Surrogate Benchmarks for Neural Architecture Search | Julien Siems {Julien Siems Dblpcfhxdahf}; Lucas Zimmer {Lucas Zimmer Dblpcgixffeh}; Arber Zela {Arber Zela Dblpccdxfhhi}; Jovita Lukasik {Jovita Lukasik Dblpcffxeidd}; Margret Keuper {Margret Keuper Dblpjfxhfij}; Frank Hutter {Frank Hutter Dblpijxfdid}
+Pareto-efficient Acquisition Functions for Cost-Aware Bayesian Optimization | Gauthier Guinet {Gauthier Guinet Dblpchjxdjfi}; Valerio Perrone {Valerio Perrone Dblpcacxbcjh}; Cédric Archambeau {Cedric Archambeau Dblpfjxbihi}
+Prototypical Region Proposal Networks for Few-shot Localization and Classification | Elliott Skomski {Elliott Skomski Dblpcbdxbfji}; Aaron Tuor {Aaron Tuor Dblpbjfxibgb}; Andrew Avila {Andrew Avila Dblpchfxdahf}; Lauren A. Phillips {Lauren A. Phillips Dblpchfxdcjc}; Zachary New {Zachary New Dblpchfxdfhj}; Henry Kvinge {Henry Kvinge Dblpccdxedfg}; Courtney D. Corley {Courtney D. Corley Dblpchxbcgc}; Nathan O. Hodas {Nathan O. Hodas Dblphexbbehb}
+Putting Theory to Work: From Learning Bounds to Meta-Learning Algorithms | Quentin Bouniot {Quentin Bouniot Dblpchbxhagj}; Ievgen Redko {Ievgen Redko Dblpbfaxdjia}; Romaric Audigier {Romaric Audigier Dblpacxcgef}; Angélique Loesch {Angélique Loesch Dblpbhdxfjgj}; Amaury Habrard {Amaury Habrard Dblpccxccjh}
+Synthetic Petri Dish: A Novel Surrogate Model for Rapid Architecture Search | Aditya Rawal {Aditya Rawal Dblpecxicie}; Joel Lehman {Joel Lehman Dblpehxicif}; Felipe Petroski Such {Felipe Petroski Such Dblpbjixagii}; Jeff Clune {Jeff Clune Dblpejxchjj}; Kenneth O. Stanley {Kenneth O. Stanley Dblpsxkennethostanley}
+Tailoring: encoding inductive biases by optimizing unsupervised objectives at prediction time | Ferran Alet {Ferran Alet Dblpcahxhgcg}; Maria Bauzá {Maria Bauzá Dblpbhjxcdec}; Kenji Kawaguchi {Kenji Kawaguchi Dblpbchxhebb}; Nurullah Giray Kuru {Nurullah Giray Kuru Dblpdbjxecej}; Tomás Lozano-Pérez {Tomás Lozano-Pérez Dblpjaxhfc}; Leslie Pack Kaelbling {Leslie Pack Kaelbling Dblpkxlesliepackkaelbling}
+Task Similarity Aware Meta Learning: Theory-inspired Improvement on MAML | Pan Zhou {Pan Zhou Dblpiexggbeyc}; Yingtian Zou {Yingtian Zou Dblpccdxeaeh}; Xiao-Tong Yuan {Xiao-Tong Yuan Dblpgexfjcg}; Jiashi Feng {Jiashi Feng Dblpfgxichi}; Caiming Xiong {Caiming Xiong Dblpiaxhcic}; Steven C. H. Hoi {Steven C. H. Hoi Dblphxstevenchhoi}
+@session Talks and panels |
+@talk Meta-learning neural architectures, initial weights, hyperparameters, and algorithm components | Frank Hutter {Frank Hutter Dblpijxfdid}
+@talk Exploration in meta-reinforcement learning | Luisa Zintgraf {Luisa Zintgraf Dblpbhhxjdga}
+@talk Meta-Learning: Representations and Objectives | Timothy Hospedales {Timothy Hospedales Dblpdcxdfef}
+@talk General meta-learning | Louis Kirsch {Louis Kirsch Dblpcacxcdhj}
+@talk Creating diverse tasks to catalyze robot learning | Li Fei-Fei {Li Fei-Fei Dblphjxcfci}
+@talk An inference perspective on meta-reinforcement learning | Kate Rakelly {Kate Rakelly Dblpbhcxbdfd}
+@talk Decoupling Exploration and Exploitation in Meta-Reinforcement Learning without Sacrifices | Evan Liu {Evan Liu Dblpbjbxjghd}
+@talk Exploring Representation Learning for Flexible Few-Shot Tasks | Mengye Ren {Mengye Ren Dblpbgdxbjfc}
+@talk HyperVAE: Variational Hyper-Encoding Network | Phuoc Nguyen {Phuoc Nguyen Dblpgbxhjec}
+@talk Learning Flexible Classifiers with Shot-CONditional Episodic (SCONE) Training | Eleni Triantafillou {Eleni Triantafillou Dblpbidxieda}
+@talk Learning in Low Resource Modalities via Cross-Modal Generalization | Paul Pu Liang {Paul Pu Liang Dblpcahxjhej}
+@talk Learning not to learn: Nature versus nurture in silico | Robert Lange {Robert Lange Dblpbgfxggeh}
+@talk MAster of PuPpets: Model-Agnostic Meta-Learning via Pre-trained Parameters for Natural Language Generation | ChienFu Lin
+@talk Measuring few-shot extrapolation with program induction | Ferran Alet {Ferran Alet Dblpcahxhgcg}
+@talk Meta-Learning Bayesian Neural Network Priors Based on PAC-Bayesian Theory | Jonas Rothfuss {Jonas Rothfuss Dblpcbdxhdbj}
+@talk Meta-Learning Initializations for Image Segmentation | Sean Hendryx {Sean Hendryx Dblpcffxejhi}
+@talk Meta-Learning via Hypernetworks | Dominic Zhao {Dominic Zhao Dblpcijxgefg}
+@talk MobileDets: Searching for Object Detection Architecture for Mobile Accelerators | Yunyang Xiong {Yunyang Xiong Dblpbeaxhgef}
+@talk Multi-Objective Multi-Fidelity Hyperparameter Optimization with Application to Fairness | Robin Schmucker {Robin Schmucker Dblpccdxabhh}
+@talk Open-Set Incremental Learning via Bayesian Prototypical Embeddings | John Willes {John Willes Dblpbggxgdgd}
+@talk Prior-guided Bayesian Optimization | Artur Souza
+@talk Similarity of classification tasks | Cuong C Nguyen {Cuong C Nguyen Dblpaaxgggbyg}
+@talk Task Meta-Transfer from Limited Parallel Labels | Yiren Jian {Yiren Jian Dblpccgxidih}
+@talk Training more effective learned optimizers | Luke Metz {Luke Metz Dblpbhcxbddc}
+@talk Towards Meta-Algorithm Selection | Alexander Tornede {Alexander Tornede Dblpcfcxiifj}
+@talk Uniform Priors for Meta-Learning | Samarth Sinha {Samarth Sinha Dblpcdcxcbga}
+@session Organizers |
+@talk Organizing committee | Jane Wang {Jane Wang Dblpiixbahfh} [organizer]; Joaquin Vanschoren {Joaquin Vanschoren Dblpifxfaef} [organizer]; Erin Grant {Erin Grant Dblpbgjxdbhf} [organizer]; Jonathan Richard Schwarz {Jonathan Richard Schwarz Dblpcbbxhghd} [organizer]; Francesco Visin {Francesco Visin Dblpbgdxbjhj} [organizer]; Jeff Clune {Jeff Clune Dblpejxchjj} [organizer]; Roberto Calandra {Roberto Calandra Dblpbbixicdj} [organizer]

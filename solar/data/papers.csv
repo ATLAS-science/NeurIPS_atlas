@@ -1,0 +1,142 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,Prompt Risk Control: A Rigorous Framework for Responsible Deployment of Large Language Models,Thomas Zollo; Todd Morrill; Zhun Deng; Jake Snell; Toniann Pitassi; Richard Zemel,,,solar2023.txt
+1,2023,paper,Weakly Supervised Detection of Hallucinations in LLM Activations,Miriam Rateike; Celia Cintas; John Wamburu; Tanya Akumu; Skyler D. Speakman,,,solar2023.txt
+1,2023,paper,Do Personality Tests Generalize to Large Language Models?,Florian E. Dorner; Tom Sühr; Samira Samadi; Augustin Kelava,,,solar2023.txt
+1,2023,paper,MoPe: Model Perturbation-based Privacy Attacks on Language Models,Jason Wang; Jeffrey Wang; Marvin Li; Seth Neel,,,solar2023.txt
+1,2023,paper,Language Model Detectors Are Easily Optimized Against,Charlotte Nicks; Eric Mitchell; Rafael Rafailov; Archit Sharma; Christopher D Manning; Chelsea Finn; Stefano Ermon,,,solar2023.txt
+1,2023,paper,Jailbreaking Language Models at Scale via Persona Modulation,Rusheb Shah; Quentin Feuillade Montixi; Soroush Pour; Arush Tagade; Javier Rando,,,solar2023.txt
+1,2023,paper,FlexModel: A Framework for Interpretability of Distributed Large Language Models,Matthew Choi; Muhammad Adil Asif; John Willes; David B. Emerson,,,solar2023.txt
+1,2023,paper,Large Language Model Unlearning,Yuanshun (Kevin) Yao; Xiaojun Xu; Yang Liu,,,solar2023.txt
+1,2023,paper,FairSISA: Ensemble Post-Processing to Improve Fairness of Unlearning in LLMs,Swanand Kadhe; Anisa Halimi; Ambrish Rawat; Nathalie Baracaldo,,,solar2023.txt
+1,2023,paper,Efficient Evaluation of Bias in Large Language Models through Prompt Tuning,Jacob-Junqi Tian; David B. Emerson; Deval Pandya; Laleh Seyyed-Kalantari; Faiza Khattak,,,solar2023.txt
+1,2023,paper,Dissecting Large Language Models,Nicky Pochinkov; Nandi Schoots,,,solar2023.txt
+1,2023,paper,Comparing Optimization Targets for Contrast-Consistent Search,Hugo Fry; Seamus Fallows; Jamie Wright; Ian Fan; Nandi Schoots,,,solar2023.txt
+1,2023,paper,AutoDAN: Automatic and Interpretable Adversarial Attacks on Large Language Models,Sicheng Zhu; Ruiyi Zhang; Bang An; Gang Wu; Joe Barrow; Zichao Wang; Furong Huang; Ani Nenkova; Tong Sun,,,solar2023.txt
+1,2023,paper,Low-Resource Languages Jailbreak GPT-4,Yong Zheng-Xin; Cristina Menghini; Stephen Bach,,,solar2023.txt
+1,2023,paper,Post-Deployment Regulatory Oversight for General-Purpose Large Language Models,Carson Ezell; Abraham Loeb,,,solar2023.txt
+1,2023,paper,Trustworthy LLMs: a Survey and Guideline for Evaluating Large Language Models' Alignment,Yang Liu; Yuanshun (Kevin) Yao; Jean-Francois Ton; Xiaoying Zhang; Ruocheng Guo; Hao Cheng; Yegor Klochkov; Muhammad Faaiz Taufiq; Hang Li,,,solar2023.txt
+1,2023,paper,Are Large Language Models Really Robust to Word-Level Perturbations?,Haoyu Wang; Guozheng Ma; Cong Yu; Gui Ning; Linrui Zhang; Zhiqi Huang; Suwei Ma; Yongzhe Chang; Sen Zhang; Li Shen; Xueqian Wang; Peilin Zhao; Dacheng Tao,,,solar2023.txt
+1,2023,paper,Eliciting Language Model Behaviors using Reverse Language Models,Jacob Pfau; Alex Infanger; Abhay Sheshadri; Ayush Panda; Julian Michael; Curtis Huebner,,,solar2023.txt
+1,2023,paper,Controlled Decoding from Language Models,Sidharth Mudgal; Jong Lee; Harish Ganapathy; YaGuang Li; Tao Wang; Yanping Huang; zhifeng Chen; Heng-Tze Cheng; Michael Collins; Jilin Chen; Alex Beutel; Ahmad Beirami,,,solar2023.txt
+1,2023,paper,The Effect of Group Status on the Variability of Group Representations in LLM-generated Text,Messi Lee; Calvin Lai; Jacob Montgomery,,,solar2023.txt
+1,2023,paper,Learning Inner Monologue and Its Utilization in Vision-Language Challenges,Diji Yang; Kezhen Chen; Jinmeng Rao; Xiaoyuan Guo; Yawen Zhang; Jie Yang; Yi Zhang,,,solar2023.txt
+1,2023,paper,Reinforcement Learning Fine-tuning of Language Models is Biased Towards More Extractable Features,Diogo Cruz; Edoardo Pona; Alex Holness-Tofts; Elias Schmied; Víctor Abia Alonso; Charlie J Griffin; Bogdan-Ionut Cirstea,,,solar2023.txt
+1,2023,paper,Probing Explicit and Implicit Gender Bias through LLM Conditional Text Generation,Xiangjue Dong; Yibo Wang; Philip S Yu; James Caverlee,,,solar2023.txt
+1,2023,paper,Towards Auditing Large Language Models: Improving Text-based Stereotype Detection,Zekun Wu; Sahan Bulathwela; Adriano Koshiyama,,,solar2023.txt
+1,2023,paper,Welfare Diplomacy: Benchmarking Language Model Cooperation,Gabe Mukobi; Hannah Erlebach; Niklas Lauffer; Lewis Hammond; Alan Chan; Jesse Clifton,,,solar2023.txt
+1,2023,paper,A Divide-Conquer-Reasoning Approach to Consistency Evaluation and Improvement in Blackbox Large Language Models,Wendi Cui; Jiaxin Zhang; Zhuohang Li; Damien Lopez; Kamalika Das; Bradley Malin; Sricharan Kumar,,,solar2023.txt
+1,2023,paper,Compositional preference models for alignment with scalable oversight,Dongyoung Go; Tomasz Korbak; Germán Kruszewski; Jos Rozen; Marc Dymetman,,,solar2023.txt
+1,2023,paper,Investigating the Fairness of Large Language Models for Predictions on Tabular Data,Yanchen Liu; Srishti Gautam; Jiaqi Ma; Himabindu Lakkaraju,,,solar2023.txt
+1,2023,paper,"Localizing Lying in Llama: Experiments in Prompting, Probing, and Patching",James Campbell; Phillip Guo; Richard Ren,,,solar2023.txt
+1,2023,paper,User Inference Attacks on LLMs,Nikhil Kandpal; Krishna Pillutla; Alina Oprea; Peter Kairouz; Christopher A. Choquette-Choo; Zheng Xu,,,solar2023.txt
+1,2023,paper,Interpretable Stereotype Identification through Reasoning,Jacob-Junqi Tian; Omkar Dige; David B. Emerson; Faiza Khattak,,,solar2023.txt
+1,2023,paper,Hazards from Increasingly Accessible Fine-Tuning of Downloadable Foundation Models,Alan Chan; Benjamin Bucknall; Herbie Bradley; David Krueger,,,solar2023.txt
+1,2023,paper,Developing A Conceptual Framework for Analyzing People in Unstructured Data,Mark Díaz; Sunipa Dev; Emily Reif; Remi Denton; Vinodkumar Prabhakaran,,,solar2023.txt
+1,2023,paper,Breaking Physical and Linguistic Borders: Privacy-Preserving Multilingual Prompt Tuning for Low-Resource Languages,Wanru Zhao; Yihong Chen,,,solar2023.txt
+1,2023,paper,Measuring Feature Sparsity in Language Models,Mingyang Deng; Lucas Tao; Joe Benton,,,solar2023.txt
+1,2023,paper,Beyond Reverse KL: Generalizing Direct Preference Optimization with Diverse Divergence Constraints,Chaoqi Wang; Yibo Jiang; Chenghao Yang; Han Liu; Yuxin Chen,,,solar2023.txt
+1,2023,paper,Evaluating Superhuman Models with Consistency Checks,Lukas Fluri; Daniel Paleka; Florian Tramer,,,solar2023.txt
+1,2023,paper,Testing Language Model Agents Safely in the Wild,Silen Naihin; David Atkinson; Marc Green; Merwane Hamadi; Craig Swift; Douglas Schonholtz; Adam Tauman Kalai; David Bau,,,solar2023.txt
+1,2023,paper,KoMultiText: Large-Scale Korean Text Dataset for Classifying Biased Speech in Real-World Online Services,Dasol Choi; Jooyoung Song; Eunsun Lee; Seo Jin woo; HeeJune Park; Dongbin Na,,,solar2023.txt
+1,2023,paper,An International Consortium for AI Risk Evaluations,Ross Gruetzemacher; Alan Chan; Štěpán Los; Kevin Frazier; Simeon Campos; Matija Franklin; José Hernández-Orallo; James Fox; Christin Manning; Philip M Tomei; Kyle Kilian,,,solar2023.txt
+1,2023,paper,Citation: A Key to Building Responsible and Accountable Large Language Models,Jie Huang; Kevin Chang,,,solar2023.txt
+1,2023,paper,Towards Optimal Statistical Watermarking,Baihe Huang; Banghua Zhu; Hanlin Zhu; Jason Lee; Jiantao Jiao; Michael Jordan,,,solar2023.txt
+1,2023,paper,SuperHF: Supervised Iterative Learning from Human Feedback,Gabe Mukobi; Peter Chatain; Su Fong; Robert Windesheim; Gitta Kutyniok; Kush Bhatia; Silas Alberti,,,solar2023.txt
+1,2023,paper,Training Private and Efficient Language Models with Synthetic Data from LLMs,Da Yu; Arturs Backurs; Sivakanth Gopi; Huseyin A. Inan; Janardhan Kulkarni; Zinan Lin; Chulin Xie; Huishuai Zhang; Wanrong Zhang,,,solar2023.txt
+1,2023,paper,Towards a Situational Awareness Benchmark for LLMs,Rudolf Laine; Alexander Meinke; Owain Evans,,,solar2023.txt
+1,2023,paper,Risk Assessment and Statistical Significance in the Age of Foundation Models,Apoorva Nitsure; Youssef Mroueh; Mattia Rigotti; Kristjan Greenewald; Brian Belgodere; Mikhail Yurochkin; Jiri Navratil; Igor Melnyk; Jarret Ross,,,solar2023.txt
+1,2023,paper,An Archival Perspective on Pretraining Data,Meera Desai; Abigail Jacobs; Dallas Card,,,solar2023.txt
+1,2023,paper,Bayesian low-rank adaptation for large language models,Adam Yang; Maxime Robeyns; Xi Wang; Laurence Aitchison,,,solar2023.txt
+1,2023,paper,A collection of principles for guiding and evaluating large language models,Konstantin Hebenstreit; Robert Praas; Matthias Samwald,,,solar2023.txt
+1,2023,paper,Are Models Biased on Text without Gender-related Language?,Catarina Belém; Preethi Seshadri; Yasaman Razeghi; Sameer Singh,,,solar2023.txt
+1,2023,paper,Linear Latent World Models in Simple Transformers: A Case Study on Othello-GPT,Zechen Zhang; Dean Hazineh; Jeffrey Chiu,,,solar2023.txt
+1,2023,paper,"The Empty Signifier Problem: Towards Clearer Paradigms for Operationalising ""Alignment'' in Large Language Models",Hannah Rose Kirk; Bertie Vidgen; Paul Rottger; Scott Hale,,,solar2023.txt
+1,2023,paper,Understanding Hidden Context in Preference Learning: Consequences for RLHF,Anand Siththaranajn; Cassidy Laidlaw; Dylan Hadfield-Menell,,,solar2023.txt
+1,2023,paper,Subtle Misogyny Detection and Mitigation: An Expert-Annotated Dataset,Anna Richter; Brooklyn Sheppard; Allison Cohen; Elizabeth Smith; Tamara Kneese; Carolyne Pelletier; Ioana Baldini; Yue Dong,,,solar2023.txt
+1,2023,paper,Towards Publicly Accountable Frontier LLMs,Markus Anderljung; Everett Smith; Joe O'Brien; Lisa Soder; Benjamin Bucknall; Emma Bluemke; Jonas Schuett; Robert Trager; Lacey Strahm; Rumman Chowdhury,,,solar2023.txt
+1,2023,paper,"Successor Heads: Recurring, Interpretable Attention Heads In The Wild",Rhys Gould; Euan Ong; George Ogden; Arthur Conmy,,,solar2023.txt
+1,2023,paper,Forbidden Facts: An Investigation of Competing Objectives in Llama 2,Tony Wang; Miles Wang; Kaivalya Hariharan; Nir Shavit,,,solar2023.txt
+1,2023,session,Talks and panels,,,,solar2023.txt
+1,2023,talk,LLM As A Cultural Interlocutor? Rethinking Socially Aware NLP in Practice,Diyi Yang,Talks and panels,,solar2023.txt
+1,2023,talk,Grounded Evaluations for Assessing Real-World Harms,Deborah Raji,Talks and panels,,solar2023.txt
+1,2023,talk,Economic Disruption and Alignment of LLMs,Anton Korinek,Talks and panels,,solar2023.txt
+1,2023,talk,Can LLMs Keep a Secret and Serve Pluralistic Values? On Privacy and Moral Implications of LLMs,Yejin Choi,Talks and panels,,solar2023.txt
+1,2023,talk,Universal Jailbreaks,Andy Zou,Talks and panels,,solar2023.txt
+1,2023,talk,Can LLMs reason without Chain-of-Thought?,Owain Evans,Talks and panels,,solar2023.txt
+1,2023,talk,Bridging Predictive Minds: LLMs As Atypical Active Inference Agents,Jan Kulveit,Talks and panels,,solar2023.txt
+1,2023,talk,A Simple Test of Expected Utility Theory with GPT,Mengxin Wang,Talks and panels,,solar2023.txt
+1,2023,session,Organizers,,,,solar2023.txt
+1,2023,talk,Organizing committee,Usman Anwar (organizer); David Krueger (organizer); Samuel Bowman (organizer); Jakob Foerster (organizer); Su Lin Blodgett (organizer); Roberta Raileanu (organizer); Alan Chan (organizer); Laura Ruis (organizer); Robert Kirk (organizer); Yawen Duan (organizer); Xin Cynthia Chen (organizer); Kawin Ethayarajh (organizer),Organizers,,solar2023.txt
+2,2024,paper,The Elicitation Game: Stress-Testing Capability Elicitation Techniques,Felix Hofstätter; Jayden Teoh; Teun van der Weij; Francis Ward,,,solar2024.txt
+2,2024,paper,Sandbag Detection through Model Impairment,Cameron Tice; Philipp Kreer; Nathan Helm-Burger; Prithviraj Singh Shahani; Fedor Ryzhenkov; Teun van der Weij; Felix Hofstätter; Jacob Haimes,,,solar2024.txt
+2,2024,paper,Fine-Tuning Language Models for Ethical Ambiguity: A Comparative Study of Alignment with Human Responses,Pranav Senthilkumar; Visshwa Balasubramanian; Aneesa Maity; Prisha Jain; Kevin Zhu; Jonathan Lu,,,solar2024.txt
+2,2024,paper,Position: Governments Need to Increase and Interconnect Post-Deployment Monitoring of AI,Merlin Stein; Jamie Bernardi; Connor Dunlop,,,solar2024.txt
+2,2024,paper,PAL: Pluralistic Alignment Framework for Learning from Heterogeneous Preferences,Daiwei Chen; Yi Chen; Aniket Rege; Ramya Korlakai Vinayak,,,solar2024.txt
+2,2024,paper,Honesty to Subterfuge: In-Context Reinforcement Learning Can Make Honest Models Reward Hack,Leo McKee-Reid; Joe Needham; Maria Martinez; Christoph Sträter; Mikita Balesni,,,solar2024.txt
+2,2024,paper,Jailbreaking Large Language Models with Symbolic Mathematics,Emet Bethany; Mazal Bethany; Juan Nolazco-Flores; Sumit Jha; peyman najafirad,,,solar2024.txt
+2,2024,paper,LLM Hallucination Reasoning with Zero-shot Knowledge Test,Seongmin Lee; Hsiang Hsu; Richard Chen,,,solar2024.txt
+2,2024,paper,Gender Bias in LLM-generated Interview Responses,Haein Kong; Yongsu Ahn; Sangyub Lee; Yunho Maeng,,,solar2024.txt
+2,2024,paper,Measuring Free-Form Decision-Making Inconsistency of Language Models in Military Crisis Simulations,Aryan Shrivastava; Max Lamparth; Jessica Hullman,,,solar2024.txt
+2,2024,paper,Position: AI Agents & Liability – Mapping Insights from ML and HCI Research to Policy,Connor Dunlop; Weiwei Pan; Julia Smakman; Lisa Soder; Siddharth Swaroop,,,solar2024.txt
+2,2024,paper,SCAR: Sparse Conditioned Autoencoders for Concept Detection and Steering in LLMs,Ruben Härle; Felix Friedrich; Manuel Brack; Björn Deiseroth; Patrick Schramowski; Kristian Kersting,,,solar2024.txt
+2,2024,paper,Analyzing Probabilistic Methods for Evaluating Agent Capabilities,Axel Højmark; Govind Pimpale; Arjun Panickssery; Marius Hobbhahn; Jérémy Scheurer,,,solar2024.txt
+2,2024,paper,CoS: Enhancing Personalization with Context Steering,Sashrika Pandey; Jerry He; Mariah Schrum; Anca Dragan,,,solar2024.txt
+2,2024,paper,AI Sandbagging: Language Models can Selectively Underperform on Evaluations,Teun van der Weij; Felix Hofstätter; Oliver Jaffe; Samuel Brown; Francis Ward,,,solar2024.txt
+2,2024,paper,MISR: Measuring Instrumental Self-Reasoning in Frontier Models,Kai Fronsdal; David Lindner,,,solar2024.txt
+2,2024,paper,How Does LLM Compression Affect Weight Exfiltration Attacks?,Davis Brown; Mantas Mazeika,,,solar2024.txt
+2,2024,paper,Towards Safe Multilingual Frontier AI,Arturs Kanepajs; Vladimir Ivanov; Richard Moulange,,,solar2024.txt
+2,2024,paper,Jailbreak Defense in a Narrow Domain: Failures of Existing Methods and Improving Transcript-Based Classifiers,Tony Wang; John Hughes; Henry Sleight; Rylan Schaeffer; Rajashree Agrawal; Fazl Barez; Mrinank Sharma; Jesse Mu; Nir Shavit; Ethan Perez,,,solar2024.txt
+2,2024,paper,Mitigating Downstream Model Risks via Model Provenance,Keyu Wang; Scott Schaffter; Abdullah Norozi Iranzad; Doina Precup; Jonathan Lebensold; Megan Risdal,,,solar2024.txt
+2,2024,paper,Language Models Resist Alignment,Jiaming Ji; Kaile Wang; Tianyi (Alex) Qiu; Boyuan Chen; Changye Li; Hantao Lou; Jiayi Zhou; Juntao Dai; Yaodong Yang,,,solar2024.txt
+2,2024,paper,NusaMT-7B: Machine Translation for Low-Resource Indonesian Languages with Large Language Models,William Tan; Kevin Zhu,,,solar2024.txt
+2,2024,paper,Simulation System Towards Solving Societal-Scale Manipulation,Maximilian Puelma Touzel; Sneheel Sarangi; Austin Welch; Gayatri K; Dan Zhao; Zachary Yang; Hao Yu; Tom Gibbs; Ethan Kosak-Hine; Andreea Musulan; Camille Thibault; Reihaneh Rabbany; Jean-François Godbout; Kellin Pelrine,,,solar2024.txt
+2,2024,paper,"Shh, don't say that! Domain Certification in LLMs",Cornelius Emde; Preetham Arvind; Alasdair Paren; Maxime Kayser; Thomas Rainforth; Thomas Lukasiewicz; Philip Torr; Adel Bibi,,,solar2024.txt
+2,2024,paper,Decreasing Inconsistencies in Differentially Private Language Models through Self-Distillation,Kieleh Ngong Ivoline Clarisse; Joseph Near; Niloofar Mireshghallah,,,solar2024.txt
+2,2024,paper,Protecting Users From Themselves: Safeguarding Contextual Privacy in Interactions with Conversational Agents,Kieleh Ngong Ivoline Clarisse; Swanand Kadhe; Hao Wang; Keerthiram Murugesan; Justin D Weisz; Amit Dhurandhar; Karthikeyan Natesan Ramamurthy,,,solar2024.txt
+2,2024,paper,Century: A Dataset of Sensitive Historical Images,Canfer Akbulut; Kevin Robinson; Maribeth Rauh; Isabela Albuquerque; Olivia Wiles; Laura Weidinger; Verena Rieser; Yana Hasson; Nahema Marchal; Iason Gabriel; William Isaac; Lisa Anne Hendricks,,,solar2024.txt
+2,2024,paper,Latent Adversarial Training Improves Robustness to Persistent Harmful Behaviors in LLMs,Aidan Ewart; Abhay Sheshadri; Phillip Guo; Aengus Lynch; Cindy Wu; Vivek Hebbar; Henry Sleight; Asa Cooper Stickland; Ethan Perez; Dylan Hadfield-Menell; Stephen Casper,,,solar2024.txt
+2,2024,paper,Targeted Manipulation and Deception Emerge in LLMs Trained on User* Feedback,Marcus Williams; Micah Carroll; Constantin Weisser; Brendan Murphy; Adhyyan Narang; Anca Dragan,,,solar2024.txt
+2,2024,paper,ReFeR: A Hierarchical Framework of Models as Evaluative and Reasoning Agents,Yaswanth Narsupalli; Abhranil Chandra; Sreevatsa Muppirala; Manish Gupta; Pawan Goyal,,,solar2024.txt
+2,2024,paper,Measuring AI Agent Autonomy: Towards a Scalable Approach With Code Inspection,Merlin Stein; Peter Cihon; Gagan Bansal; Sam Manning,,,solar2024.txt
+2,2024,paper,"I Think, Therefore I am: Benchmarking Awareness of Large Language Models Using AwareBench",Yuan Li; Yue Huang; Yuli Lin; Siyuan Wu; Yao Wan; Lichao Sun,,,solar2024.txt
+2,2024,paper,On Demonstration Selection for Improving Fairness in Language Models,Song Wang; Peng Wang; Yushun Dong; Tong Zhou; Lu Cheng; Yangfeng Ji; Jundong Li,,,solar2024.txt
+2,2024,paper,"HEARTS: A Holistic Framework for Explainable, Sustainable and Robust Text Stereotype Detection",Theo King; Zekun Wu; Adriano Koshiyama; Emre Kazim; Philip Treleaven,,,solar2024.txt
+2,2024,paper,Ways Forward for Global AI Benefit Sharing,Sam Manning; Claire Dennis; Stephen Clare,,,solar2024.txt
+2,2024,paper,Fact or Fiction? Can LLMs be Reliable Annotators for Political Truths?,Veronica Chatrath; Marcelo Lotif; Shaina Raza,,,solar2024.txt
+2,2024,paper,An Adversarial Perspective on Machine Unlearning for AI Safety,Jakub Łucki; Boyi Wei; Yangsibo Huang; Peter Henderson; Florian Tramer; Javier Rando,,,solar2024.txt
+2,2024,paper,The Power of LLM-Generated Synthetic Data for Stance Detection in Online Political Discussions,Stefan Sylvius Wagner; Maike Behrendt; Marc Ziegele; Stefan Harmeling,,,solar2024.txt
+2,2024,paper,Emergence of Steganography Between Large Language Models,Yohan Mathew; Robert McCarthy; Joan Velja; Ollie Matthews; Nandi Schoots; Dylan Cope,,,solar2024.txt
+2,2024,paper,"HarmAnalyst: Interpretable, transparent, and steerable LLM safety moderation",Jing-Jing Li; Valentina Pyatkin; Max Kleiman-Weiner; Liwei Jiang; Nouha Dziri; Anne Collins; Jana Schaich Borg; Maarten Sap; Yejin Choi; Sydney Levine,,,solar2024.txt
+2,2024,paper,GPAI Evaluations Standards Taskforce: towards effective AI governance,Patricia Paskov; Lukas Berglund; Everett Smith; Lisa Soder,,,solar2024.txt
+2,2024,paper,Policy Dreamer: Diverse Public Policy Generation Via Elicitation and Simulation of Human Preferences,Arjun Karanam; José Enríquez; Udari Sehwag; Michael Elabd; Kanishk Gandhi; Noah Goodman; Sanmi Koyejo,,,solar2024.txt
+2,2024,paper,Different Bias Under Different Criteria: Assessing Bias in LLMs with a Fact-Based Approach,Changgeon Ko; Jisu Shin; Hoyun Song; Jeongyeon Seo; Jong Park,,,solar2024.txt
+2,2024,paper,On the Ethical Considerations of Generative Agents,Nyoma Diamond; Soumya Banerjee,,,solar2024.txt
+2,2024,paper,Detection of Partially-Synthesized LLM Text,Eric Lei; Hsiang Hsu; Richard Chen,,,solar2024.txt
+2,2024,paper,Beyond the Binary: Capturing Diverse Preferences With Reward Regularization,Vishakh Padmakumar; Chuanyang Jin; Hannah Rose Kirk; He He,,,solar2024.txt
+2,2024,paper,Balancing Act: Prioritization Strategies for LLM-Designed Restless Bandit Rewards,Shresth Verma; Niclas Boehmer; Lingkai Kong; Milind Tambe,,,solar2024.txt
+2,2024,paper,Monitoring Human Dependence On AI Systems With Reliance Drills,Rosco Hunter; Richard Moulange; Jamie Bernardi; Merlin Stein,,,solar2024.txt
+2,2024,paper,CEB: Compositional Evaluation Benchmark for Fairness in Large Language Models,Song Wang; Peng Wang; Tong Zhou; Yushun Dong; Zhen Tan; Jundong Li,,,solar2024.txt
+2,2024,paper,Understanding Model Bias Requires Systematic Probing Across Tasks,Soline Boussard; Susannah (Cheng) Su; Helen Zhao; Siddharth Swaroop; Weiwei Pan,,,solar2024.txt
+2,2024,paper,Salad-Bowl-LLM: Multi-Culture LLMs by In-Context Demonstrations from Diverse Cultures,Dongkwan Kim; Junho Myung; Alice Oh,,,solar2024.txt
+2,2024,paper,Investigating Goal-Aligned and Empathetic Social Reasoning Strategies for Human-Like Social Intelligence in LLMs,Anirudh Gajula; Raaghav Malik,,,solar2024.txt
+2,2024,paper,Just rephrase it! Uncertainty estimation in closed-source language models via multiple rephrased queries,Adam Yang; CHEN CHEN; Konstantinos Pitas,,,solar2024.txt
+2,2024,paper,The Impact of Large Language Models in Academia: from Writing to Speaking,Mingmeng Geng; caixi chen; Yanru Wu; Dongping Chen; Yao Wan; Pan Zhou,,,solar2024.txt
+2,2024,paper,THaMES: An End-to-End Tool for Hallucination Mitigation and Evaluation in Large Language Models,Mengfei Liang; Archish Arun; Zekun Wu; CRISTIAN VILLALOBOS; Jonathan Lutch; Emre Kazim; Adriano Koshiyama; Philip Treleaven,,,solar2024.txt
+2,2024,paper,Levels of Autonomy: Liability in the age of AI Agents,Lisa Soder; Julia Smakman; Connor Dunlop; Weiwei Pan; Siddharth Swaroop,,,solar2024.txt
+2,2024,paper,LLM Alignment Using Soft Prompt Tuning: The Case of Cultural Alignment,Reem Masoud; Martin Ferianc; Philip Treleaven; Miguel Rodrigues,,,solar2024.txt
+2,2024,paper,On Adversarial Robustness of Language Models in Transfer Learning,Bohdan Turbal; Anastasiia Mazur; Jiaxu Zhao; Mykola Pechenizkiy,,,solar2024.txt
+2,2024,paper,Ablation is Not Enough to Emulate DPO: A Mechanistic Analysis of Toxicity Reduction,Yushi Yang; Filip Sondej; Harry Mayne; Adam Mahdi,,,solar2024.txt
+2,2024,paper,Large Language Models Still Exhibit Bias in Long Text,Wonje Jeung; Dongjae Jeon; Ashkan Yousefpour; Jonghyun Choi,,,solar2024.txt
+2,2024,paper,Auto-Enhance: Towards a Meta-Benchmark to Evaluate AI Agents' Ability to Improve Other Agents,Samuel Brown; Basil Labib; Codruta Lugoj; Sai Sasank Y,,,solar2024.txt
+2,2024,paper,Linear Probe Penalties Reduce LLM Sycophancy,Henry Papadatos; Rachel Freedman,,,solar2024.txt
+2,2024,paper,Report Cards: Qualitative Evaluation of LLMs Using Natural Language Summaries,Blair Yang; Fuyang Cui; Keiran Paster; Jimmy Ba; Pashootan Vaezipoor; Silviu Pitis; Michael Zhang,,,solar2024.txt
+2,2024,paper,A Cautionary Tale on the Evaluation of Differentially Private In-Context Learning,Anjun Hu; Jiyang Guan; Philip Torr; Francesco Pinto,,,solar2024.txt
+2,2024,paper,Failures to Find Transferable Image Jailbreaks Between Vision-Language Models,Rylan Schaeffer; Dan Valentine; Luke Bailey; James Chua; Zane Durante; Cristobal Eyzaguirre; Joe Benton; Brando Miranda; Henry Sleight; Tony Wang; John Hughes; Rajashree Agrawal; Mrinank Sharma; Scott Emmons; Sanmi Koyejo; Ethan Perez,,,solar2024.txt
+2,2024,paper,Developing Story: Case Studies of Generative AI’s Use in Journalism,Natalie Brigham; Chongjiu Gao; Tadayoshi Kohno; Franziska Roesner; Niloofar Mireshghallah,,,solar2024.txt
+2,2024,paper,Developing an occupational prestige scale using Large Language Models,Robert de Vries; Mark Hill; Laura Ruis,,,solar2024.txt
+2,2024,session,Talks and panels,,,,solar2024.txt
+2,2024,talk,Towards a Theory of AI Personhood,Francis Ward,Talks and panels,,solar2024.txt
+2,2024,talk,Plentiful Jailbreaks with String Compositions,Brian Huang,Talks and panels,,solar2024.txt
+2,2024,talk,The Case for Model Access Governance,Edward Kembery,Talks and panels,,solar2024.txt
+2,2024,session,Organizers,,,,solar2024.txt
+2,2024,talk,Organizing committee,Usman Anwar (organizer); David Krueger (organizer); Yejin Choi (organizer); Maarten Sap (organizer); Alan Chan (organizer); Yawen Duan (organizer); Robert Kirk (organizer); Xin Cynthia Chen (organizer); Abulhair Saparov (organizer); Kayo Yin (organizer); Liwei Jiang (organizer); Valentina Pyatkin (organizer),Organizers,,solar2024.txt

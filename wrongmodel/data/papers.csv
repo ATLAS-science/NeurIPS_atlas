@@ -1,0 +1,34 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,Bayesian Calibration of imperfect computer models using Physics-informed priors,Michail Spitieris; Ingelin Steinsland,,,wrongmodel2021.txt
+1,2021,paper,Bayesian Data Selection,Eli N Weinstein; Jeffrey Miller,,,wrongmodel2021.txt
+1,2021,paper,Uncertainty estimation under model misspecification in neural network regression,Maria Cervera; Rafael Dätwyler; Francesco D'Angelo; Hamza Keurti; Benjamin F. Grewe; Christian Henning,,,wrongmodel2021.txt
+1,2021,paper,Fast approximate BayesBag model selection via Taylor expansions,Neil Spencer; Jeffrey Miller,,,wrongmodel2021.txt
+1,2021,paper,Diversity and Generalization in Neural Network Ensembles,Luis Antonio Ortega Andrés; Andres Masegosa; Rafael Cabañas,,,wrongmodel2021.txt
+1,2021,paper,Invariant Priors for Bayesian Quadrature,Masha Naslidnyk; Javier González; Maren Mahsereci,,,wrongmodel2021.txt
+1,2021,paper,Composite Goodness-of-fit Tests with Kernels,Oscar Key; Tamara Fernandez; Arthur Gretton; Francois-Xavier Briol,,,wrongmodel2021.txt
+1,2021,paper,Inferior Clusterings in Misspecified Gaussian Mixture Models,Siva Rajesh Kasa; Vaibhav Rajan,,,wrongmodel2021.txt
+1,2021,paper,Blindness of score-based methods to isolated components and mixing proportions,Li Kevin Wenliang; Heishiro Kanagawa,,,wrongmodel2021.txt
+1,2021,paper,Bounding Wasserstein distance with couplings,Niloy Biswas; Lester Mackey,,,wrongmodel2021.txt
+1,2021,paper,Relaxing the I.I.D. Assumption: Adaptively Minimax Optimal Regret via Root-Entropic Regularization,Blair Bilodeau; Jeffrey Negrea; Dan Roy,,,wrongmodel2021.txt
+1,2021,paper,Measuring the sensitivity of Gaussian processes to kernel choice,Will Stephenson; Soumya Ghosh; Tin Nguyen; Mikhail Yurochkin; Sameer Deshpande; Tamara Broderick,,,wrongmodel2021.txt
+1,2021,paper,Robust Bayesian Inference for Simulator-based Models via the MMD Posterior Bootstrap,Harita Dellaporta; Jeremias Knoblauch; Theodoros Damoulas; Francois-Xavier Briol,,,wrongmodel2021.txt
+1,2021,paper,Your Bandit Model is Not Perfect: Introducing Robustness to Restless Bandits Enabled by Deep Reinforcement Learning,Jackson Killian; Lily Xu; Arpita Biswas; Milind Tambe,,,wrongmodel2021.txt
+1,2021,paper,Forcing a model to be correct for classification,Jiae Kim; Steven MacEachern,,,wrongmodel2021.txt
+1,2021,paper,Make cross-validation Bayes again,Yuling Yao; Aki Vehtari,,,wrongmodel2021.txt
+1,2021,paper,Robust Generalised Bayesian Inference for Intractable Likelihoods,Takuo Matsubara; Jeremias Knoblauch; Francois-Xavier Briol; Chris Oates,,,wrongmodel2021.txt
+1,2021,paper,Boosting heterogeneous VAEs via multi-objective optimization,Adrián Javaloy; Maryam Meghdadi; Isabel Valera,,,wrongmodel2021.txt
+1,2021,paper,PAC^m-Bayes: Narrowing the Empirical Risk Gap in the Misspecified Bayesian Regime,Joshua Dillon; Warren Morningstar; Alexander Alemi,,,wrongmodel2021.txt
+1,2021,session,Talks and panels,,,,wrongmodel2021.txt
+1,2021,talk,How to train your model when it's wrong: Bayesian nonparametric learning in M-open,Chris C Holmes,Talks and panels,,wrongmodel2021.txt
+1,2021,talk,BayesCG: A probabilistic numeric linear solver,Ilse Ipsen,Talks and panels,,wrongmodel2021.txt
+1,2021,talk,Bayesian Model Averaging is not Model Combination: A PAC-Bayesian Analysis of Deep Ensembles,Andres Masegosa,Talks and panels,,wrongmodel2021.txt
+1,2021,talk,Statistically Robust Inference with Stochastic Gradient Algorithms,Jonathan Huggins,Talks and panels,,wrongmodel2021.txt
+1,2021,talk,Your Model is Wrong (but Might Still Be Useful),Lester Mackey,Talks and panels,,wrongmodel2021.txt
+1,2021,talk,Statistical and Computational Tradeoffs in Variational Bayes,Yixin Wang,Talks and panels,,wrongmodel2021.txt
+1,2021,talk,A shared parameter model accounting for drop-out not at random in a predictive model for systolic bloodpressure using the HUNT study,Aurora Christine Hofman,Talks and panels,,wrongmodel2021.txt
+1,2021,talk,Influential Observations in Bayesian Regression Tree Models,Matthew Pratola,Talks and panels,,wrongmodel2021.txt
+1,2021,talk,Evaluating Bayesian Hierarchical Models for sc-RNA seq Data,Sijia Li,Talks and panels,,wrongmodel2021.txt
+1,2021,talk,On Robustness of Counterfactuals in Structural Models,Yaroslav Mukhin,Talks and panels,,wrongmodel2021.txt
+1,2021,panel,Research panel,David Dunson; Marta Kwiatkowska; Steven MacEachern; Jeffrey Miller; Briana Joy Stephenson; Anirban Bhattacharya,Talks and panels,,wrongmodel2021.txt
+1,2021,session,Organizers,,,,wrongmodel2021.txt
+1,2021,talk,Organizing committee,Diana Cai (organizer); Sameer Deshpande (organizer); Michael Hughes (organizer); Tamara Broderick (organizer); Trevor Campbell (organizer); Nick Foti (organizer); Barbara Engelhardt (organizer); Sinead Williamson (organizer),Organizers,,wrongmodel2021.txt
