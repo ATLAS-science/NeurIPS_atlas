@@ -1,0 +1,80 @@
+{
+ "year": 1996,
+ "source": "https://mailman.srv.cs.cmu.edu/pipermail/connectionists/1996-September/017375.html",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Invited Talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "The CONDENSATION algorithm: conditional density propagation and applications to visual tracking",
+     "authors": [
+      "Andrew Blake {Andrew Blake Dblpbxandrewblakeyb}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Compositionality, MDL priors, and object recognition",
+     "authors": [
+      "Stuart Geman {Stuart Geman Dblphhxgijf}",
+      "Elie Bienenstock {Elie Bienenstock Dblpbxeliebienenstock}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Plasticity of dynamics as opposed to absolute strength of synapse",
+     "authors": [
+      "Henry Markram {Henry Markram Dblpfbxgee}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Transition between rate and temporal coding in neocortex as determined by synaptic depression",
+     "authors": [
+      "Misha Tsodyks {Misha Tsodyks Dblptxmishatsodyks}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Wavelets, wavelet packets, and beyond: Applications of new adaptive signal representations",
+     "authors": [
+      "David L. Donoho {David L. Donoho Dblpdxdavidldonoho}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Computer graphics for film: Automatic versus manual techniques (banquet talk)",
+     "authors": [
+      "Eric Enderton {Eric Enderton Dblpfcxdfei}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: Mostly statistical methods for language processing",
+     "authors": [
+      "Dan Jurafsky {Dan Jurafsky Dblpdbxjif}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbxandrewblakeyb": "b/AndrewBlake-1",
+  "Dblpbxeliebienenstock": "b/ElieBienenstock",
+  "Dblpdbxjif": "31/985",
+  "Dblpdxdavidldonoho": "d/DavidLDonoho",
+  "Dblpfbxgee": "51/644",
+  "Dblpfcxdfei": "52/3548",
+  "Dblphhxgijf": "77/6895",
+  "Dblptxmishatsodyks": "t/MishaTsodyks"
+ }
+}

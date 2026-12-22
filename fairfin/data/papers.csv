@@ -1,0 +1,29 @@
+edition,year,kind,title,people,session,track,programme
+1,2018,session,Organizers,,,,fairfin2018.txt
+1,2018,talk,Organizing committee,Manuela Veloso (organizer); Nathan Kallus (organizer); Sameena Shah (organizer); Senthil Kumar (organizer); Isabelle Moulinier (organizer); Jiahao Chen (organizer); John Paisley (organizer),Organizers,,fairfin2018.txt
+2,2019,session,Organizers,,,,fairfin2019.txt
+2,2019,talk,Organizing committee,Alina Oprea (organizer); Avigdor Gal (organizer); Eren K (organizer); Isabelle Moulinier (organizer); Jiahao Chen (organizer); Manuela Veloso (organizer); Senthil Kumar (organizer); Tanveer Faruquie (organizer),Organizers,,fairfin2019.txt
+3,2020,paper,Quantifying risk-fairness trade-off in regression,Nicolas Schreuder; Evgenii Chzhen,,,fairfin2020.txt
+3,2020,paper,An Experiment on Leveraging SHAP Values to Investigate Racial Bias,Ramon Vilarino; Renato Vicente,,,fairfin2020.txt
+3,2020,paper,"Fairness, Welfare, and Equity in Personalized Pricing",Nathan Kallus; Angela Zhou,,,fairfin2020.txt
+3,2020,paper,Robust Welfare Guarantees for Decentralized Credit Organizations,Rediet Abebe; Christian Ikeokwu; Samuel Taggart,,,fairfin2020.txt
+3,2020,paper,Hidden Technical Debts for Fair Machine Learning in Financial Services,Chong Huang; Arash Nourian; Kevin Griest,,,fairfin2020.txt
+3,2020,paper,Insights into Fairness through Trust: Multi-scale Trust Quantification for Financial Deep Learning,Alexander Wong; Andrew Hryniowski; Xiao Yu Wang,,,fairfin2020.txt
+3,2020,paper,Pareto Robustness for Fairness Beyond Demographics,Natalia Martinez; Martin Bertran; Afroditi Papadaki; Miguel Rodrigues; Guillermo Sapiro,,,fairfin2020.txt
+3,2020,paper,Latent-CF: A Simple Baseline for Reverse Counterfactual Explanations,C. Bayan Bruss; Rachana Balasubramanian; Brian Barr; Samuel Sharpe; Jason Wittenbach,,,fairfin2020.txt
+3,2020,session,Talks and panels,,,,fairfin2020.txt
+3,2020,invited,Modeling the Dynamics of Poverty,Rediet Abebe,Talks and panels,,fairfin2020.txt
+3,2020,invited,Unavoidable Tensions in Explaining Algorithmic Decisions,Solon Barocas,Talks and panels,,fairfin2020.txt
+3,2020,invited,Stories of Invisibility: Re-thinking Human in the Loop Design,Madeleine Elish,Talks and panels,,fairfin2020.txt
+3,2020,invited,Actionable Recourse in Machine Learning,Berk Ustun,Talks and panels,,fairfin2020.txt
+3,2020,invited,Navigating Value Trade-offs in ML for Consumer Finance - A Legal and Regulatory Perspective,Nikita Aggarwal,Talks and panels,,fairfin2020.txt
+3,2020,invited,Reconciling Legal and Technical Approaches to Algorithmic Bias,Alice Xiang,Talks and panels,,fairfin2020.txt
+3,2020,invited,Fair Portfolio Design,Michael Kearns,Talks and panels,,fairfin2020.txt
+3,2020,invited,"Fair AI in the securities industry, a review of methods and metrics",Jonathan Bryant,Talks and panels,,fairfin2020.txt
+3,2020,invited,Building Compliant Models: Fair Feature Selection with Multiobjective Monte Carlo Tree Search,Jiahao Chen,Talks and panels,,fairfin2020.txt
+3,2020,talk,Black Loans Matter: Distributionally Robust Fairness for Fighting Subgroup Discrimination,Mark Weber,Talks and panels,,fairfin2020.txt
+3,2020,talk,Partially Aware: Some Challenges Around Uncertainty and Ambiguity in Fairness,Francois Buet-Golfouse,Talks and panels,,fairfin2020.txt
+3,2020,talk,Developing a Philosophical Framework for Fair Machine Learning: The Case of Algorithmic Collusion and Market Fairness,James Michelson,Talks and panels,,fairfin2020.txt
+3,2020,panel,Panel Discussion: Building a Fair Future in Finance,Madeleine Elish; Alice Xiang; Ana-Andreea Stoica; Cat Posey,Talks and panels,,fairfin2020.txt
+3,2020,session,Organizers,,,,fairfin2020.txt
+3,2020,talk,Organizing committee,Senthil Kumar (organizer); Cynthia Rudin (organizer); John Paisley (organizer); Isabelle Moulinier (organizer); C. Bayan Bruss (organizer); Eren K (organizer); Susan Tibbs (organizer); Oluwatobi Olabiyi (organizer); Simona Gandrabur (organizer); Svitlana Vyetrenko (organizer); Kevin Compher (organizer),Organizers,,fairfin2020.txt

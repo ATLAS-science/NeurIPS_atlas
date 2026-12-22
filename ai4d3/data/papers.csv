@@ -1,0 +1,67 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,Removing Biases from Molecular Representations via Information Maximization,Chenyu Wang; Sharut Gupta; Caroline Uhler; Tommi Jaakkola,,,ai4d32023.txt
+1,2023,paper,Multitask-Guided Self-Supervised Tabular Learning for Patient-Specific Survival Prediction,You Wu; Omid Bazgir; Yongju Lee; Tommaso Biancalani; James Lu; Ehsan Hajiramezanali,,,ai4d32023.txt
+1,2023,paper,Do chemical language models provide a better compound representation?,Mirko Torrisi; Saeid Asadollahi; Antonio De la Vega de Leon; Kai Wang; Wilbert Copeland,,,ai4d32023.txt
+1,2023,paper,Generalist Equivariant Transformer Towards 3D Molecular Interaction Learning,Xiangzhe Kong; Wenbing Huang; Yang Liu,,,ai4d32023.txt
+1,2023,paper,Inpainting Protein Sequence and Structure with ProtFill,Elizaveta Kozlova; Arthur Valentin; Daniel Nakhaee-Zadeh Gutierrez,,,ai4d32023.txt
+1,2023,paper,TopoPool: An Adaptive Graph Pooling Layer for Extracting Molecular and Protein Substructures,Mattson Thieme; Majdi Hassan; Chetan Rupakheti; Kedar Thiagarajan; Abhishek Pandey; Han Liu,,,ai4d32023.txt
+1,2023,paper,Offline RL for generative design of protein binders,Denis Tarasov; Ulrich Armel Mbou Sob; Miguel Arbesú; Nima Siboni; Sebastien Boyer; Andries Smit; Oliver Bent; Arnu Pretorius; Marcin Skwark,,,ai4d32023.txt
+1,2023,paper,Online Learning of Optimal Prescriptions under Bandit Feedback with Unknown Contexts,Hongju Park; Mohamad Kazem Shirani Faradonbeh,,,ai4d32023.txt
+1,2023,paper,Hit Expansion Driven By Machine Learning,Jin Xu; Steven Kearnes; JW Feng,,,ai4d32023.txt
+1,2023,paper,A framework for conditional diffusion modelling with applications in motif scaffolding for protein design,Kieran Didi; Francisco Vargas; Simon Mathis; Vincent Dutordoir; Emile Mathieu; Urszula Julia Komorowska; Pietro Lió,,,ai4d32023.txt
+1,2023,paper,Automating reward function configuration for drug design,Temitope Ajileye; Paul Gainer; Marius Urbonas; Douglas Pires,,,ai4d32023.txt
+1,2023,paper,DGFN: Double Generative Flow Networks,Elaine Lau; Nikhil Murali Vemgal; Doina Precup; Emmanuel Bengio,,,ai4d32023.txt
+1,2023,paper,Target Conditioned GFlowNet for Drug Design,Tony Shen; Mohit Pandey; Martin Ester,,,ai4d32023.txt
+1,2023,paper,Towards a more inductive world for drug repurposing approaches,Jesus de la Fuente Cedeño; Guillermo Serrano; Uxia Veleiro; Mikel Casals; Laura Vera; Marija Pizurica; Antonio Pineda-Lucena; Idoia Ochoa; Silve Vicent; Olivier Gevaert; Mikel Hernaez,,,ai4d32023.txt
+1,2023,paper,Sample-efficient Antibody Design through Protein Language Model for Risk-aware Batch Bayesian Optimization,Yanzheng Wang; Tianyu Shi,,,ai4d32023.txt
+1,2023,paper,De novo design of antibody heavy chains with SE(3) diffusion,Frédéric Dreyer; Daniel Cutting; David Errington; Charlotte Deane,,,ai4d32023.txt
+1,2023,paper,Identifying regularization schemes that make the feature attributions faithful,Julius Adebayo; Samuel Stanton; Simon Kelow; Michael Maser; Richard Bonneau; Vladimir Gligorijevic; Kyunghyun Cho; Stephen Ra; Nathan Frey,,,ai4d32023.txt
+1,2023,paper,ChatPathway: Conversational Large Language Models for Biology Pathway Detection,Yanjing Li; Hannan Xu; Haiteng Zhao; Hongyu Guo; Shengchao Liu,,,ai4d32023.txt
+1,2023,paper,Leap: molecular synthesisability scoring with intermediates,Antonia Calvi; Théophile Gaudin; Dominik Miketa; Dominique Sydow; Liam Wilbraham,,,ai4d32023.txt
+1,2023,paper,PharmacoNet: Accelerating Large-Scale Virtual Screening by Deep Pharmacophore Modeling,Seonghwan Seo; Woo Youn Kim,,,ai4d32023.txt
+1,2023,paper,Model-free selective inference and its applications to drug discovery,Ying Jin; Emmanuel Candes,,,ai4d32023.txt
+1,2023,paper,AlphaFold Meets Flow Matching for Generating Protein Ensembles,Bowen Jing; Bonnie Berger; Tommi Jaakkola,,,ai4d32023.txt
+1,2023,paper,RetroBridge: Modeling Retrosynthesis with Markov Bridges,Ilia Igashov; Arne Schneuing; Marwin Segler; Michael Bronstein; Bruno Correia,,,ai4d32023.txt
+1,2023,paper,Ab-DeepGA: A generative modeling framework leveraging deep learning for antibody affinity tuning,BoRam Lee; Yara Seif; Kevin Teng; Xiao Xiao; Isha Verma; Ming-Tang Chen; Alan Cheng,,,ai4d32023.txt
+1,2023,paper,ExPT: Scaling Foundation Models for Experimental Design via Synthetic Pretraining,Tung Nguyen; Sudhanshu Agrawal; Aditya Grover,,,ai4d32023.txt
+1,2023,paper,Machine Learning Guided AQFEP: A Fast & Efficient Absolute Free Energy Perturbation Solution for Virtual Screening,Jordan Crivelli-Decker; Zane Beckwith; Gary Tom; Ly Le; Sheenam Khuttan; Romelia Salomon-Ferrer; Jackson Beall; Andrea Bortolato,,,ai4d32023.txt
+1,2023,paper,Data-Efficient Molecular Generation with Hierarchical Textual Inversion,Seojin Kim; Jaehyun Nam; Sihyun Yu; Younghoon Shin; Jinwoo Shin,,,ai4d32023.txt
+1,2023,paper,PiNUI: A Dataset of Protein-Protein Interactions for Machine Learning,Geoffroy Dubourg-Felonneau; Eyal Akiva; Daniel Wesego; Ranjani Varadan,,,ai4d32023.txt
+1,2023,paper,Protein Language Model-Powered 3-Dimensional Ligand Binding Site Prediction from Protein Sequence,Shuo Zhang; Lei Xie,,,ai4d32023.txt
+1,2023,paper,All You Need is LOVE: Large Optimized Vector Embeddings Network for Drug Repurposing,Sina Akbarian; Sepehr Asgarian; Jouhyun Jeon,,,ai4d32023.txt
+1,2023,paper,PoseCheck: Generative Models for 3D Structure-based Drug Design Produce Unrealistic Poses,Charles Harris; Kieran Didi; Arian Jamasb; Chaitanya K. Joshi; Simon Mathis; Pietro Lió; Tom Blundell,,,ai4d32023.txt
+1,2023,paper,Neurosymbolic AI Reveals Biases and Limitations in ML-Driven Drug Discovery,Lauren Nicole DeLong; Yojana Gadiya; Jacques Fleuriot; Daniel Domingo-Fernández,,,ai4d32023.txt
+1,2023,paper,Leveraging expert feedback to align proxy and ground truth rewards in goal-oriented molecular generation,Julien Martinelli; Yasmine Nahal; Duong Lê; Ola Engkvist; Samuel Kaski,,,ai4d32023.txt
+1,2023,paper,CryoSTAR: Cryo-EM Heterogeneous Reconstruction of Atomic Models with Structural Regularization,Yi Zhou; Yilai Li; Jing Yuan; Fei YE; Quanquan Gu,,,ai4d32023.txt
+1,2023,paper,"TrustAffinity: accurate, reliable and scalable out-of-distribution protein-ligand binding affinity prediction using trustworthy deep learning",Amitesh Badkul; Li Xie; Shuo Zhang; Lei Xie,,,ai4d32023.txt
+1,2023,paper,Scalable Normalizing Flows Enable Boltzmann Generators for Macromolecules,Joseph Kim; David Bloore; Karan Kapoor; Jun Feng; Ming-Hong Hao; Mengdi Wang,,,ai4d32023.txt
+1,2023,paper,Evaluating Zero-Shot Scoring for In Vitro Antibody Binding Prediction with Experimental Validation,Divya Nori; Simon Mathis; Amir Shanehsazzadeh,,,ai4d32023.txt
+1,2023,paper,CongFu: Conditional Graph Fusion for Drug Synergy Prediction,Oleksii Tsepa; Bohdan Naida; Anna Goldenberg; Bo Wang,,,ai4d32023.txt
+1,2023,paper,The neural scaling laws for phenotypic drug discovery,Drew Linsley; John Griffin; Jason Brown; Adam Roose; Steven Finkbeiner; Peter Linsley; Jeremy Linsley,,,ai4d32023.txt
+1,2023,paper,VN-EGNN: Equivariant Graph Neural Networks with Virtual Nodes Enhance Protein Binding Site Identification,Florian Sestak; Lisa Schneckenreiter; Sepp Hochreiter; Andreas Mayr; Günter Klambauer,,,ai4d32023.txt
+1,2023,paper,SALSA: Semantically-Aware Latent Space Autoencoder,Kathryn E. Kirchoff; Travis Maxfield; Alexander Tropsha; Shawn Gomez,,,ai4d32023.txt
+1,2023,paper,Gotta be SAFE: A New Framework for Molecular Design,Emmanuel Noutahi; Cristian Gabellini; Michael Craig; Jonathan Siu Chi Lim; Prudencio Tossou,,,ai4d32023.txt
+1,2023,paper,MoleculeGPT: Instruction Following Large Language Models for Molecular Property Prediction,Weitong ZHANG; Xiaoyun Wang; Weili Nie; Joe Eaton; Brad Rees; Quanquan Gu,,,ai4d32023.txt
+1,2023,paper,Embracing assay heterogeneity with neural processes for markedly improved bioactivity predictions,Lucian Chan; Marcel Verdonk; Carl Poelking,,,ai4d32023.txt
+1,2023,paper,FragXsiteDTI: an interpretable transformer-based model for drug-target interaction prediction,Ali Khodabandeh Yalabadi; Mehdi Yazdani-Jahromi; Niloofar Yousefi; Aida Tayebi; Sina Abdidizaji; OZLEM GARIBAY,,,ai4d32023.txt
+1,2023,paper,Tree Search-Based Evolutionary Bandits for Protein Sequence Optimization,Jiahao Qiu; Hui Yuan; Jinghong Zhang; Wentao Chen; Huazheng Wang; Mengdi Wang,,,ai4d32023.txt
+1,2023,paper,GraphPrint: Extracting Features from 3D Protein Structure for Drug Target Affinity Prediction,Amritpal Singh,,,ai4d32023.txt
+1,2023,paper,Large-scale Pretraining Improves Sample Efficiency of Active Learning based Molecule Virtual Screening,Zhonglin Cao; Simone Sciabola; Ye Wang,,,ai4d32023.txt
+1,2023,paper,Role of Structural and Conformational Diversity for Machine Learning Potentials,Nikhil Shenoy; Prudencio Tossou; Emmanuel Noutahi; Hadrien Mary; Dominique Beaini; Jiarui Ding,,,ai4d32023.txt
+1,2023,paper,DrugImprover: Utilizing Reinforcement Learning for Multi-Objective Alignment in Drug Optimization,Xuefeng Liu; Songhao Jiang; Archit Vasan; Alexander Brace; Ozan Gokdemir; Thomas Brettin; Fangfang Xia; Ian Foster; Rick Stevens,,,ai4d32023.txt
+1,2023,paper,AbLEF: Antibody Language Ensemble Fusion for thermodynamically empowered property predictions,Zachary Rollins; Talal Widatalla; Andrew Waight; Alan Cheng; Essam Metwally,,,ai4d32023.txt
+1,2023,paper,DiffDock-Pocket: Diffusion for Pocket-Level Docking with Sidechain Flexibility,Michael Plainer; Marcella Toth; Simon Dobers; Hannes Stärk; Gabriele Corso; Céline Marquet; Regina Barzilay,,,ai4d32023.txt
+1,2023,paper,PDB-Struct: A Comprehensive Benchmark for Structure-based Protein Design,Chuanrui Wang; Bozitao Zhong; Zuobai Zhang; Narendra Chaudhary; Sanchit Misra; Jian Tang,,,ai4d32023.txt
+1,2023,paper,Protein Language Models Enable Accurate Cryptic Ligand Binding Pocket Prediction,David Bloore; Joseph Kim; Karan Kapoor; Eric Chen; Kaifu Gao; Mengdi Wang; Ming-Hong Hao,,,ai4d32023.txt
+1,2023,paper,Graph Neural Bayesian Optimization for Virtual Screening,Miles Wang-Henderson; Bartu Soyuer; Parnian Kassraie; Andreas Krause; Ilija Bogunovic,,,ai4d32023.txt
+1,2023,paper,Synthon Embeddings for Modeling DNA Encoded Libraries,Benson Chen; Mohammad Sultan; Theofanis Karaletsos,,,ai4d32023.txt
+1,2023,paper,Learning Scalar Fields for Molecular Docking with Fast Fourier Transforms,Bowen Jing; Tommi Jaakkola; Bonnie Berger,,,ai4d32023.txt
+1,2023,session,Talks and panels,,,,ai4d32023.txt
+1,2023,invited,Harnessing geometry for molecular design,Michael Bronstein,Talks and panels,,ai4d32023.txt
+1,2023,talk,MolSiam: Simple Siamese Self-supervised Representation Learning for Small Molecules,Joshua Yao-Yu Lin,Talks and panels,,ai4d32023.txt
+1,2023,talk,$\textit{In vitro}$ validated antibody design against multiple therapeutic antigens using generative inverse folding,Amir Shanehsazzadeh,Talks and panels,,ai4d32023.txt
+1,2023,talk,On Modelability and Generalizability: Are Machine Learning Models for Drug Synergy Exploiting Artefacts and Biases in Available Data?,Arushi Gandhi,Talks and panels,,ai4d32023.txt
+1,2023,talk,Explaining Drug Repositioning: A Case-Based Reasoning Graph Neural Network Approach,Adriana Carolina Gonzalez Cavazos,Talks and panels,,ai4d32023.txt
+1,2023,talk,$\textit{In vitro}$ validated antibody design against multiple therapeutic antigens using generative inverse folding,Amir Shanehsazzadeh,Talks and panels,,ai4d32023.txt
+1,2023,session,Organizers,,,,ai4d32023.txt
+1,2023,talk,Organizing committee,Animashree Anandkumar (organizer); Ilija Bogunovic (organizer); Ti-chiun Chang (organizer); Quanquan Gu (organizer); Jure Leskovec (organizer); Michelle Li (organizer); Chong Liu (organizer); Nataša Tagasovska (organizer); Mengdi Wang (organizer); Wei Wang (organizer),Organizers,,ai4d32023.txt

@@ -1,0 +1,39 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:abeba-birhane-dblpbjbxeaaj, dblp: "191/4009"}
+  - {id: name:agata-foryciarz-dblpcgbxfjeg, dblp: "261/5946"}
+  - {id: name:ashley-cordes-dblpbjfxajbe, dblp: "195/0914"}
+  - {id: name:biju-mathew-dblpdbfxjjja, dblp: "315/9990"}
+  - {id: name:deborah-raji-dblpceaxedbj, dblp: "240/4319"}
+  - {id: name:elliot-creager-dblpbicxcaff, dblp: "182/2055"}
+  - {id: name:hamid-khan-dblpbhbxbigi, dblp: "171/1868"}
+  - {id: name:jamelle-watson-daniels-dblpdccxafbg, dblp: "322/0516"}
+  - {id: name:jason-edward-lewis-dblpbgxdjej, dblp: "16/3949"}
+  - {id: name:manuel-sabin-dblpbjgxciga, dblp: "196/2860"}
+  - {id: name:maria-skoularidou-dblpbggxbfgb, dblp: "166/1561"}
+  - {id: name:marie-therese-png-dblpchaxacbj, dblp: "270/0219"}
+  - {id: name:mattie-tesfaldet-dblpcejxcihd, dblp: "249/2873"}
+  - {id: name:micah-carroll-dblpcfaxjaia, dblp: "250/9080"}
+  - {id: name:noopur-raval-dblpbhgxebce, dblp: "176/4124"}
+  - {id: name:oiwi-parker-jones-dblpcaexcdig, dblp: "204/2386"}
+  - {id: name:pratyusha-kalluri-dblpbjjxjebi, dblp: "199/9418"}
+  - {id: name:ramon-vilarino-dblpchjxcjbe, dblp: "279/2914"}
+  - {id: name:raphael-gontijo-lopes-dblpcahxhhba, dblp: "207/7710"}
+  - {id: name:rose-wang-dblpebjxidjj, dblp: "419/8399"}
+  - {id: name:saadia-gabriel-dblpcdaxefcd, dblp: "230/4523"}
+  - {id: name:salomon-kabongo-kabenamualu-dblpcgbxjchd, dblp: "261/9273"}
+  - {id: name:sayash-kapoor-dblpcbfxffgd, dblp: "215/5563"}
+  - {id: name:suzanne-kite-dblpcdhxhggi, dblp: "237/7668"}
+  - {id: name:timnit-gebru-dblpbffxdbbj, dblp: "155/3119"}
+  - {id: name:vidushi-marda-dblpcefxabaf, dblp: "245/0105"}
+  - {id: name:william-agnew-dblpbhixdcah, dblp: "178/3207"}

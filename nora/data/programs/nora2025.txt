@@ -1,0 +1,29 @@
+# NORA 2025, held with NeurIPS 2025
+# source: https://neurips.cc/virtual/2025/workshop/127827 (read 2026-12-22)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+MFCL Vision: Benchmarking Tool Use in Multimodal Large Language Models for Visual Reasoning Tasks | Huanzhi Mao {Huanzhi Mao Dblpdjjxhahj}; Jad Bendarkawi {Jad Bendarkawi Dblpeadxaaih}; Evan Turner {Evan Turner Dblpiixbaijb}; Ritesh Chavan; Kevin Zhu {Kevin Zhu Dblpchxghbg}
+Warehouse Planning Assistant: Integrating Simulation, Knowledge Graphs and LLMs | Himabindu Thogaru {Himabindu Thogaru Dblpdgjxedhf}; Saisubramaniam Gopalakrishnan {Saisubramaniam Gopalakrishnan Dblpcgdxbiab}; Zishan Ahmad {Zishan Ahmad Dblpcbixhdgb}; Anirudh Deodhar {Anirudh Deodhar Dblpdbjxghdi}
+Self-Prompting LLM Agents for Dynamic Knowledge Graph Construction and Reasoning | Jongwon Ryu {Jongwon Ryu Dblpdhaxajjj}; Mingyu Jeon {Mingyu Jeon Dblpdicxjiid}; Soomin Chung {Soomin Chung Dblpdjaxjbfd}; Junyeong Kim {Junyeong Kim Dblpcixjhbg}
+Diagnose, Localize, Align: A Full-Stack Framework for Reliable LLM Multi-Agent Systems under Instruction Conflicts | Guancheng Wan {Guancheng Wan Dblpdfexbcfc}; Leixin Sun {Leixin Sun Dblpebixccjd}; Mengting Li {Mengting Li Dblpbfcxcfeh}
+ATLAS: Benchmarking and Adapting Large Language Models for Global Trade via Harmonized Tariff Code Classification | Pritish Yuvraj {Pritish Yuvraj Dblpcbixfife}; Sivanvitha Devarakonda {Sivanvitha Devarakonda Dblpjhxdffa}
+Are Hypervectors Enough? Single-Call LLM Reasoning over Knowledge Graphs | Yezi Liu {Yezi Liu Dblpbjhxfeai}; William Chung {William Chung Dblpdgjxecgi}; Hanning Chen {Hanning Chen Dblpjgxjij}; Calvin Yeung {Calvin Yeung Dblpcjxjdciyc}; Mohsen Imani {Mohsen Imani Dblpbdjxijge}
+GAP: Graph-based Agent Planning with Parallel Tool Use and Reinforcement Learning | Jiaqi Wu {Jiaqi Wu Dblpcbexiadj}; Qinlao Zhao {Qinlao Zhao Dblpeadxhaeg}; Zefeng Chen {Zefeng Chen Dblpcfxhhh}; Kai Qin {Kai Qin Dblpjhxijc}; Yifei Zhao {Yifei Zhao Dblpgdxgdia}; Xueqian Wang {Xueqian Wang Dblpedxdfgdyb}; Yuhang Yao {Yuhang Yao Dblpcadxabfj}
+Beyond Magic Words: Sharpness-Aware Prompt Evolving for Robust Large Language Models with TARE | Guancheng Wan {Guancheng Wan Dblpdfexbcfc}; Lucheng Fu {Lucheng Fu Dblpebixbijc}; Mengting Li {Mengting Li Dblpbfcxcfeh}
+On the Knowledge Graph and LLM Agents Symbiosis | Sebastián Ferrada {Sebastián Ferrada Dblpbidxcdfg}; Mustafa Jarrar {Mustafa Jarrar Dblpjxmustafajarrar}; Tiffany Callahan {Tiffany Callahan Dblpbhaxiiif}; Btissam Er-Rahmadi {Btissam Er-Rahmadi Dblpbgfxbjhi}
+Validation-Gated Hebbian Learning for Adaptive Agent Memory | Pragya Singh {Pragya Singh Dblpdbbxaaad}; Stanley Yu {Stanley Yu Dblpcfaxjeeh}
+AgentTravel: Knowledge-Augmented LLM Agent Framework for Urban Travel Planning | Jie Zhao {Jie Zhao Dblpcdxdbgi}; Jie Feng {Jie Feng Dblpcexhaad}; Yong Li {Yong Li Dblpjdxcdde}
+Measuring What Matters: Probing Transit Reasoning Consistency in Large Language Models | Hariram Veeramani {Hariram Veeramani Dblpdgcxeeig}; Surendrabikram Thapa {Surendrabikram Thapa Dblpchfxhfeg}; Usman Naseem {Usman Naseem Dblpcfdxgjhc}
+ATLAS: Benchmarking and Adapting LLMs for Global Trade via Harmonized Tariff Code Classification | Pritish Yuvraj {Pritish Yuvraj Dblpcbixfife}; Siva Devarakonda {Siva Devarakonda Dblpebhxigdh}
+Agentic Knowledge Computing for Automated Biomarker Validation: Triangulated Causal Graph Construction in ALS Research | Krishna Nidamarthi {Krishna Nidamarthi Dblpedexiigd}; Kevin Zhu {Kevin Zhu Dblpchxghbg}
+RAPTOR: Reasoned Agentic Portfolio Trading with Orchestrated Rebalancing | Blake Almon {Blake Almon Dblpedexifag}; Matthew Caliboso {Matthew Caliboso Dblpedexjfgi}; Alex Kim {Alex Kim Dblpbeixjeec}; Rohan Dutta {Rohan Dutta Dblpbcxbbbbi}; Rohan Raman {Rohan Raman Dblpedexjihh}; Mithil Srungarapu {Mithil Srungarapu Dblpedexibhh}; Vasu Sharma {Vasu Sharma Dblpbgfxahgc}; Kevin Zhu {Kevin Zhu Dblpchxghbg}; Sunishchal Dev {Sunishchal Dev Dblpebaxdehj}
+Graph Distance as Surprise: Free Energy Minimization in Knowledge Graph Reasoning | Gaganpreet Jhajj {Gaganpreet Jhajj Dblpdggxefac}; Fuhua Lin {Fuhua Lin Dblpecxfdf}
+RuleSum: Injecting Rulesets into Knowledge Graphs for Accurate and Accessible Legal Summarization | Saumya Chauhan {Saumya Chauhan Dblpdhhxeihf}; Aditi Chandrashekar {Aditi Chandrashekar Dblpeajxbajh}
+Biomedical Evidence Retrieval with Agentic RAG and Dual Text Encoders | Dhruv Goyal {Dhruv Goyal Dblpedexjbaf}; Ema Seibert {Ema Seibert Dblpedexjifg}; Ryan Ding {Ryan Ding Dblpdjaxjjaf}; Matteo Migliarini {Matteo Migliarini Dblpdjhxhfcc}; Kevin Zhu {Kevin Zhu Dblpchxghbg}
+Elastic Weight Consolidation for Knowledge Graph Continual Learning: An Empirical Evaluation | Gaganpreet Jhajj {Gaganpreet Jhajj Dblpdggxefac}; Fuhua Lin {Fuhua Lin Dblpecxfdf}
+@session Talks and panels |
+@talk Memory, Meaning, and Machines: Building the Knowledge Scaffolds of Agentic AI | Sebastián Ferrada {Sebastián Ferrada Dblpbidxcdfg}
+@talk KnoBuilder: An LLM-Agent for Autonomous and Personalized Knowledge Graph Construction from Unstructured Text | Bayron Mena
+@talk Advances in Information Extraction and Knowledge Graphs | Mustafa Jarrar {Mustafa Jarrar Dblpjxmustafajarrar}
+@talk Simulators for the Unmeasured World | Tiffany Callahan {Tiffany Callahan Dblpbhaxiiif}
+@session Organizers |
+@talk Organizing committee | Btissam Er-Rahmadi {Btissam Er-Rahmadi Dblpbgfxbjhi} [organizer]; Sebastien Montella {Sebastien Montella Dblpccaxjbfe} [organizer]; Damien Graux {Damien Graux Dblpbgjxcgjh} [organizer]; Hajira Jabeen {Hajira Jabeen Dblpjdxhbie} [organizer]

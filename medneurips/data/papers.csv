@@ -1,0 +1,293 @@
+edition,year,kind,title,people,session,track,programme
+1,2017,session,Organizers,,,,medneurips2017.txt
+1,2017,talk,Organizing committee,Ben Glocker (organizer); Ender Konukoglu (organizer); Hervé Lombaert (organizer); Kanwal Bhatia (organizer),Organizers,,medneurips2017.txt
+2,2018,session,Organizers,,,,medneurips2018.txt
+2,2018,talk,Organizing committee,Ender Konukoglu (organizer); Ben Glocker (organizer); Hervé Lombaert (organizer); Marleen de Bruijne (organizer),Organizers,,medneurips2018.txt
+3,2019,session,Organizers,,,,medneurips2019.txt
+3,2019,talk,Organizing committee,Hervé Lombaert (organizer); Ben Glocker (organizer); Ender Konukoglu (organizer); Marleen de Bruijne (organizer); Aasa Feragen (organizer); Ipek Oguz (organizer); Jonas Teuwen (organizer),Organizers,,medneurips2019.txt
+4,2020,paper,Representing Ambiguity in Registration Problems with Conditional Invertible Neural Networks,Darya Trofimova; Tim Adler; Lisa Kausch; Lynton Ardizzone; Klaus H. Maier-Hein; Ullrich Köthe; Carsten Rother; Lena Maier-Hein,,,medneurips2020.txt
+4,2020,paper,Using StyleGAN for Visual Interpretability of Deep Learning Models on Medical Images,Kathryn Schutte; Olivier Moindrot; Paul Hérent; Jean-Baptiste Schiratti; Simon Jégou,,,medneurips2020.txt
+4,2020,paper,Context-aware Self-supervised Learning for Medical Images Using Graph Neural Network,Li Sun; Ke Yu; Kayhan Batmanghelich,,,medneurips2020.txt
+4,2020,paper,Privacy-preserving medical image analysis,Alexander Ziller; Jonathan Passerat-Palmbach; Théo Ryffel; Dmitrii Usynin; Andrew Trask; Ionésio Da Lima Costa Junior; Jason Mancuso; Marcus R. Makowski; Daniel Rueckert; Rickmer Braren; Georgios Kaissis,,,medneurips2020.txt
+4,2020,paper,RATCHET: Medical Transformer for Chest X-ray Diagnosis and Reporting,Benjamin Hou; Georgios Kaissis; Ronald Summers; Bernhard Kainz,,,medneurips2020.txt
+4,2020,paper,Encoding Clinical Priori in 3D Convolutional Neural Networks for Prostate Cancer Detection in bpMRI,Anindo Saha; Matin Hosseinzadeh; Henkjan J. Huisman,,,medneurips2020.txt
+4,2020,paper,Adversarial cycle-consistent synthesis of cerebral microbleeds for data augmentation,Khrystyna Faryna; Kevin Koschmieder; Marcella M. Paul; Thomas L. A. van den Heuvel; Anke W. van der Eerden; Rashindra Manniesing; Bram van Ginneken,,,medneurips2020.txt
+4,2020,paper,Hierarchical Amortized Training for Memory-efficient High Resolution 3D GAN,Li Sun; Junxiang Chen; Yanwu Xu; Mingming Gong; Ke Yu; Kayhan Batmanghelich,,,medneurips2020.txt
+4,2020,paper,Learning to estimate a surrogate respiratory signal from cardiac motion by signal-to-signal translation,Akshay Iyer; Clifford Lindsay; P. Hendrik Pretorius; Michael A. King,,,medneurips2020.txt
+4,2020,paper,Embracing the Disharmony in Heterogeneous Medical Data,Rongguang Wang; Pratik Chaudhari; Christos Davatzikos,,,medneurips2020.txt
+4,2020,paper,Biomechanical modelling of brain atrophy through deep learning,Mariana da Silva; Kara Garcia; Carole H. Sudre; Cher Bass; M. Jorge Cardoso; Emma C. Robinson,,,medneurips2020.txt
+4,2020,paper,Ultrasound Diagnosis of COVID-19: Robustness and Explainability,Jay Roberts; Theodoros Tsiligkaridis,,,medneurips2020.txt
+4,2020,paper,RANDGAN: Randomized Generative Adversarial Network for Detection of COVID-19 in Chest X-ray,Saman Motamed; Patrik Rogalla; Farzad Khalvati,,,medneurips2020.txt
+4,2020,paper,Self-supervised out-of-distribution detection in brain CT scans,Abinav Ravi Venkatakrishnan; Seong Tae Kim; Rami Eisawy; Franz Pfister; Nassir Navab,,,medneurips2020.txt
+4,2020,paper,Improving Interpretability in Medical Imaging Diagnosis using Adversarial Training,Andrei Margeloiu; Nikola Simidjievski; Mateja Jamnik; Adrian Weller,,,medneurips2020.txt
+4,2020,paper,Harmonization and the Worst Scanner Syndrome,Daniel Moyer; Polina Golland,,,medneurips2020.txt
+4,2020,paper,LVHNet: Detecting Cardiac Structural Abnormalities with Chest X-Rays,Shreyas Bhave; Pierre A. Elias; Victor Alfonso Rodriguez; Timothy Poterucha; Simi Mutasa; Jay Leb; Nir Uriel; Adler J. Perotte,,,medneurips2020.txt
+4,2020,paper,Retrospective Motion Correction of MR Images using Prior-Assisted Deep Learning,Soumick Chatterjee; Alessandro Sciarra; Max Dünnwald; Steffen Oeltze-Jafra; Andreas Nürnberger; Oliver Speck,,,medneurips2020.txt
+4,2020,paper,Towards disease-aware image editing of chest X-rays,Aakash Saboo; Sai Niranjan Ramachandran; Kai Dierkes; Hacer Yalim Keles,,,medneurips2020.txt
+4,2020,session,Talks and panels,,,,medneurips2020.txt
+4,2020,invited,Keynote by Lena Maier-Hein: Addressing the Data Bottleneck in Biomedical Image Analysis,Lena Maier-Hein,Talks and panels,,medneurips2020.txt
+4,2020,invited,Keynote by Nathan Silberman: Real-world Insights from Patient-facing Machine Learning Models,Nathan Silberman,Talks and panels,,medneurips2020.txt
+4,2020,invited,Keynote by Spyridon Bakas: The Federated Tumor Segmentation (FeTS) Initiative: Towards a paradigm-shift in multi-institutional collaborations,Spyridon Bakas,Talks and panels,,medneurips2020.txt
+4,2020,invited,Keynote by Jerry Prince: New Approaches for Magnetic Resonance Image Harmonization,Jerry L Prince,Talks and panels,,medneurips2020.txt
+4,2020,invited,FastMRI keynote Yvonne Lui: Fast(er) MRI: a radiologist's perspective,Yvonne Lui,Talks and panels,,medneurips2020.txt
+4,2020,talk,Deep learning to assist radiologists in breast cancer diagnosis with ultrasound imaging,Yiqiu Shen,Talks and panels,,medneurips2020.txt
+4,2020,talk,Brain2Word: Improving Brain Decoding Methods and Evaluation,Damian Pascual Ortiz,Talks and panels,,medneurips2020.txt
+4,2020,talk,3D Infant Pose Estimation Using Transfer Learning,Simon Ellershaw,Talks and panels,,medneurips2020.txt
+4,2020,talk,FastMRI Introduction,Matthew J Muckley,Talks and panels,,medneurips2020.txt
+4,2020,talk,FastMRI Talk 1,Mahmoud Mostapha,Talks and panels,,medneurips2020.txt
+4,2020,talk,FastMRI Talk 2,Zaccharie Ramzi,Talks and panels,,medneurips2020.txt
+4,2020,talk,FastMRI Talk 3,Sunwoo Kim,Talks and panels,,medneurips2020.txt
+4,2020,talk,COVIDNet-S: SARS-CoV-2 lung disease severity grading of chest X-rays using deep convolutional neural networks,Alexander Wong,Talks and panels,,medneurips2020.txt
+4,2020,talk,A Critic Evaluation Of Covid-19 Automatic Detection From X-Ray Images,Gianluca Maguolo,Talks and panels,,medneurips2020.txt
+4,2020,talk,Decoding Brain States: Clustering fMRI Dynamic Functional Connectivity Timeseries with Deep Autoencoders,Arthur Spencer,Talks and panels,,medneurips2020.txt
+4,2020,talk,Community Detection in Medical Image Datasets: Using Wavelets and Spectral Clustering,Roozbeh Yousefzadeh,Talks and panels,,medneurips2020.txt
+4,2020,talk,"Diffusion MRI-based structural connectivity robustly predicts ""brain-age''",Guruprasath Gurusamy,Talks and panels,,medneurips2020.txt
+4,2020,talk,A Deep Learning Model to Detect Anemia from Echocardiography,John Hughes,Talks and panels,,medneurips2020.txt
+4,2020,talk,Semi-Supervised Learning of MR Image Synthesis without Fully-Sampled Ground-Truth Acquisitions,Mahmut Yurt,Talks and panels,,medneurips2020.txt
+4,2020,talk,Zero-dose PET Reconstruction with Missing Input by U-Net with Attention Modules,Jiahong Ouyang,Talks and panels,,medneurips2020.txt
+4,2020,talk,Unsupervised detection of Hypoplastic Left Heart Syndrome in fetal screening,Elisa Chotzoglou,Talks and panels,,medneurips2020.txt
+4,2020,talk,Comparing Sparse and Deep Neural Network(NN)s: Using AI to Detect Cancer,Charles Strauss,Talks and panels,,medneurips2020.txt
+4,2020,talk,Autoencoder Image Compression Algorithm for Reduction of Resource Requirements,Young Joon Kwon,Talks and panels,,medneurips2020.txt
+4,2020,talk,Clinical Validation of Machine Learning Algorithm Generated Images,Young Joon Kwon,Talks and panels,,medneurips2020.txt
+4,2020,talk,Can We Learn to Explain Chest X-Rays?: A Cardiomegaly Use Case,Neil Jethani,Talks and panels,,medneurips2020.txt
+4,2020,talk,MVD-Fuse: Detection of White Matter Degeneration via Multi-View Learning of Diffusion Microstructure,Shreyas Fadnavis,Talks and panels,,medneurips2020.txt
+4,2020,talk,Joint Hierarchical Bayesian Learning of Full-structure Noise for Brain Source Imaging,Ali Hashemi,Talks and panels,,medneurips2020.txt
+4,2020,talk,Semantic Video Segmentation for Intracytoplasmic Sperm Injection Procedures,Peter He,Talks and panels,,medneurips2020.txt
+4,2020,talk,Annotation-Efficient Deep Semi-Supervised Learning for Automatic Knee Osteoarthritis Severity Diagnosis from Plain Radiographs,Huy Hoang Nguyen,Talks and panels,,medneurips2020.txt
+4,2020,talk,AI system for predicting the deterioration of COVID-19 patients in the emergency department,Farah Shamout,Talks and panels,,medneurips2020.txt
+4,2020,talk,3D UNet with GAN discriminator for robust localisation of the fetal brain and trunk in MRI with partial coverage of the fetal body,Alena Uus,Talks and panels,,medneurips2020.txt
+4,2020,talk,Scalable solutions for MR image classification of Alzheimer's disease,Sarah Brueningk,Talks and panels,,medneurips2020.txt
+4,2020,talk,Quantification of task similarity for efficient knowledge transfer in biomedical image analysis,Patrick Scholz,Talks and panels,,medneurips2020.txt
+4,2020,talk,Deep Learning extracts novel MRI biomarkers for Alzheimer’s disease progression,Yi Li,Talks and panels,,medneurips2020.txt
+4,2020,talk,Multi-Label Incremental Few-Shot Learning for Medical Image Pathology classifiers,Laleh Seyyed-Kalantari,Talks and panels,,medneurips2020.txt
+4,2020,talk,Attention Transfer Outperforms Transfer Learning in Medical Image Disease Classifiers,Sina Akbarian,Talks and panels,,medneurips2020.txt
+4,2020,talk,Modified VGG16 Network for Medical Image Analysis,Amulya Vatsavai,Talks and panels,,medneurips2020.txt
+4,2020,talk,Hip Fracture Risk Modeling Using DXA and Deep Learning,Peter Sadowski,Talks and panels,,medneurips2020.txt
+4,2020,talk,Predicting the Need for Intensive Care for COVID-19 Patients using Deep Learning on Chest Radiography,Qiyuan Hu,Talks and panels,,medneurips2020.txt
+4,2020,talk,Probabilistic Recovery of Missing Phase Images in Contrast-Enhanced CT,Dhruv Patel,Talks and panels,,medneurips2020.txt
+4,2020,talk,Classification with a domain shift in medical imaging,Alessandro Fontanella,Talks and panels,,medneurips2020.txt
+4,2020,session,Organizers,,,,medneurips2020.txt
+4,2020,talk,Organizing committee,Jonas Teuwen (organizer); Qi Dou (organizer); Ben Glocker (organizer); Ipek Oguz (organizer); Aasa Feragen (organizer); Hervé Lombaert (organizer); Ender Konukoglu (organizer); Marleen de Bruijne (organizer),Organizers,,medneurips2020.txt
+5,2021,paper,Improving the Fairness of Deep Chest X-ray Classifiers,Haoran Zhang; Natalie Dullerud; Karsten Roth; Stephen Pfohl; Marzyeh Ghassemi,,,medneurips2021.txt
+5,2021,paper,Deep AUC Maximization for Medical Image Classification: Challenges and Opportunities,Tianbao Yang,,,medneurips2021.txt
+5,2021,paper,Complexity in Facial dynamics using Computer Vision as Behavioral Assessment for Autism Spectrum Disorder,Pradeep Raj Krishnappa Babu; J. Matias Di Martino; Kimberley Carpenter; Steven Espinosa; geraldine Dawson; Guillermo Sapiro,,,medneurips2021.txt
+5,2021,paper,Cross Modality 3D Navigation Using Reinforcement Learning and Neural Style Transfer,Cesare Magnetti; Hadrien Reynaud; Bernhard Kainz,,,medneurips2021.txt
+5,2021,paper,Predicting future myocardial infarction from angiographies with deep learning,Ortal Senouf; Omar Raita; Farhang Aminfar; Denise Auberson; Nicolas Dayer; David Meier; Mattia Pagnoni; Olivier Muller; Stephane Fournier; Thabodhan Mahendiran,,,medneurips2021.txt
+5,2021,paper,Automatic Distinction Between Normal and Abnormal Lung Tissue on Ultrasound Examination,Blake VanBerlo; Derek Wu; Bennett VanBerlo,,,medneurips2021.txt
+5,2021,paper,Pseudo-domains in imaging data improve prediction of future disease status in multi-center studies,Matthias Perkonigg; Ahmed Ba-Ssalamah; Georg Langs,,,medneurips2021.txt
+5,2021,paper,Effect of pre-training scale on intra- and inter-domain transfer for natural and X-Ray chest images,Mehdi Cherti; Jenia Jitsev,,,medneurips2021.txt
+5,2021,paper,Diversified Multi-prototype Representation for Semi-supervised Segmentation,Jizong Peng; Christian Desrosiers; Marco Pedersoli,,,medneurips2021.txt
+5,2021,paper,Uncertainty Quantification in Meningioma Segmentation using Bayesian Deep Learning,Aakanksha Rana; Patrick McClure; Omar Arnaout; Satra Ghosh,,,medneurips2021.txt
+5,2021,paper,Electromagnetic neural source imaging under sparsity constraints with SURE-based hyperparameter tuning,Pierre-Antoine Bannier; Quentin Bertrand; Joseph Salmon; Alexandre Gramfort,,,medneurips2021.txt
+5,2021,paper,Evaluating saliency methods on artificial data with different background types,Céline Budding; Fabian Eitel; Kerstin Ritter,,,medneurips2021.txt
+5,2021,paper,Deep Active Learning for Robust Biomedical Segmentation,Mustafa Arikan; Adam Dubis; Watjana Lilaonitkul,,,medneurips2021.txt
+5,2021,paper,Gradient Clustering for Subtyping of Prediction Failures,Thomas Henn; Yasukazu Sakamoto; Clément Jacquet; Shunsuke Yoshizawa; Masamichi Andou; Stephen Tchen; Ryosuke Saga; Hiroyuki Ishihara; Katsuhiko Shimizu; Yingzhen Li; Ryutaro Tanno,,,medneurips2021.txt
+5,2021,paper,Computer Vision Analysis of Caregiver-Child Interactions in Children with Neurodevelopmental Disorders,Dmitry Isaev; J. Matias Di Martino; Kimberley Carpenter; Guillermo Sapiro; geraldine Dawson,,,medneurips2021.txt
+5,2021,paper,Explainability of Self-Supervised RepresentationLearning for Medical Ultrasound Video,Kangning Zhang; Jianbo Jiao; Alison Noble,,,medneurips2021.txt
+5,2021,paper,Self-Supervised Contrastive Learning for Electrocardiograms to Detect Left Ventricular Systolic Dysfunction,Mitsuhiko Nakamoto; Hirotoshi Takeuchi,,,medneurips2021.txt
+5,2021,paper,Attention Shift: Interpretability Study of Texture-based Data Augmentation in Training U-Net Models for Brain Image Segmentation,Suhang You; Mauricio Reyes,,,medneurips2021.txt
+5,2021,paper,Self-Supervised Learning from Unlabeled Fundus Photographs Improves Segmentation of the Retina,Jan Kukacka; Anja Zenz; Marcel Kollovieh; Dominik Jüstel; Vasilis Ntziachristos,,,medneurips2021.txt
+5,2021,paper,Deep Learning-based Opportunistic Osteoporosis Screening using Plain Film Radiography,Kang Zheng; Shun Miao; Fakai Wang; Yirui Wang; Le Lu,,,medneurips2021.txt
+5,2021,paper,Label Cleaning Multiple Instance Learning: Refining Coarse Annotations on Single Whole-Slide Images,Zhenzhen Wang; Carla Saoud; Sintawat Wangsiricharoen; Aaron W. James; Aleksander S. Popel; Jeremias Sulam,,,medneurips2021.txt
+5,2021,paper,Medical Image Synthesis with Residual Vision Transformers,Onat Dalmaz; Tolga Cukur; Mahmut Yurt,,,medneurips2021.txt
+5,2021,paper,Learning from Radiomics on Chest X-rays: Challenge and Application,Yan Han; Ying Ding,,,medneurips2021.txt
+5,2021,paper,Localized Perturbations For Weakly-Supervised Segmentation of Glioma Brain Tumours,Sajith Rajapaksa; Farzad Khalvati,,,medneurips2021.txt
+5,2021,paper,Anatomical and Diagnostic Bayesian Segmentation in Prostate MRI —Should Different Clinical Objectives Mandate Different Loss Functions?,Anindo Saha; Joran Bosma; Jasper Linmans; Matin Hosseinzadeh; Henkjan J. Huisman,,,medneurips2021.txt
+5,2021,paper,Towards dynamic ground glass opacity and consolidation voxel classification in COVID-19 CT using Gaussian Mixture Model,Constanza Vásquez-Venegas; Guillermo Cabrera-Vives; Steffen Hartel; Víctor Castañeda,,,medneurips2021.txt
+5,2021,paper,Using Temporal Similarity in Contrastive Learning for Multi-class Kidney Ultrasound Segmentation,Rohit Singla; Christopher Nguan; Robert Rohling,,,medneurips2021.txt
+5,2021,paper,Weakly Supervised Multimodal 30-day all-cause Mortality Prediction for Pulmonary Embolism Patients,Noa Cahan; Edith M. Marom; Shelly Soffer; Yiftach Barash; Eli Konen; Eyal Klang; Hayit Greenspan,,,medneurips2021.txt
+5,2021,paper,Streaming Convolutional Attention Models,Stephan Dooper; Geert Litjens; Johannes Pinckaers,,,medneurips2021.txt
+5,2021,paper,Uncertainty Quantification in End-to-End Implicit Neural Representations for Medical Imaging,Bobby He; Francisca Vasconcelos; Yee Whye Teh,,,medneurips2021.txt
+5,2021,paper,Improving the Segmentation of Pediatric Low-Grade Gliomas through Multitask Learning,Partoo Vafaeikia; Matt Wagner; Brigit Ertl-Wagner; Farzad Khalvati,,,medneurips2021.txt
+5,2021,paper,Severity Assessment of COVID-19 Pneumonia from Chest X-rays using Interpretable Machine Learning and a Multi-reader Dataset,Mohammadreza Zandehshahvar; Yashar Kiarashinejad; Ali Adibi,,,medneurips2021.txt
+5,2021,paper,PISTACHIO: Patch Importance Sampling To Accelerate CNNs via a Hash Index Optimizer,Zhaozhuo Xu; Anshumali Shrivastava,,,medneurips2021.txt
+5,2021,paper,Ensemble Learning for Robust Subtype Classification of COVID-19 and Semi-supervised Opacity Detection,Aidyn Ubingazhibov; Zhanseri Ikram; Aslan Ubingazhibov; Miras Amir; David Gomez-Cabrero; Narsis Aftab Kiani; Jesper Tegner,,,medneurips2021.txt
+5,2021,paper,Unsupervised Approaches for Out-Of-Distribution Dermoscopic Lesion Detection,Max Torop; Sandesh Ghimire; Dana H Brooks; Octavia Camps; Milind Rajadhyaksha; Kivanc Kose; Jennifer Dy,,,medneurips2021.txt
+5,2021,paper,Fusing simultaneously acquired EEG and fMRI via hierarchical deep transcoding,Xueqing Liu; Paul Sajda,,,medneurips2021.txt
+5,2021,paper,Ranking Loss based Weakly Supervised Model for Prediction of HPV Infection Status from Multi-Gigapixel Histology Images,Ruoyu Wang; Amina Asif; Raja Muhammad Saad Bashir; Ali Khurram; Nasir Rajpoot,,,medneurips2021.txt
+5,2021,paper,Variable Importance on Medical Images and Socio-Demographic Data,Ahmad CHAMMA; Denis A. Engemann; Bertrand Thirion,,,medneurips2021.txt
+5,2021,paper,An Optimal Architecture for Semantic Segmentation in Multi-Gigapixel Images of Oral Dysplasia,Neda Azarmehr; Adam Shephard; Nasir Rajpoot; Ali Khurram,,,medneurips2021.txt
+5,2021,paper,Classification of histopathology images using ConvNets to detect Lupus Nephritis,Akash Gupta; Anirudh Reddy; C.V. Jawahar; PK Vinod,,,medneurips2021.txt
+5,2021,paper,Synthesis of Colon Cancer Tissue Images from Glandular Structure Layout,Srijay Deshpande; Fayyaz Minhas; Nasir Rajpoot,,,medneurips2021.txt
+5,2021,paper,3D Spinal Column Segmentation with Single Plane 2D-Projected Annotations,Rhydian Windsor; Amir Jamaludin; Timor Kadir; Andrew Zisserman,,,medneurips2021.txt
+5,2021,paper,Conditional Alignment and Uniformity for Contrastive Learning with Continuous Proxy Labels,Benoit Dufumier; Pietro Gori; Edouard Duchesnay; Julie Victor; Antoine Grigis,,,medneurips2021.txt
+5,2021,paper,Aiding Medical Diagnosis Through the Application of Graph Neural Networks to Functional MRI Scans,Katharina Zuhlsdorff; Clayton Rabideau,,,medneurips2021.txt
+5,2021,paper,Ensembles of temporal models and forward-backward smoothing for surgical phase recognition,Kiran Bhattacharyya; Anthony Jarc; Aneeq Zia,,,medneurips2021.txt
+5,2021,paper,Targeted Active Learning using Submodular Mutual Information for Imbalanced Medical Image Classification,Suraj Kothawade; Lakshman Tamil; Rishabh Iyer,,,medneurips2021.txt
+5,2021,paper,Towards dynamic multi-modal phenotyping using chest radiographs and physiological data,Nasir Hayat; Krzysztof Geras; Farah Shamout,,,medneurips2021.txt
+5,2021,paper,Explainable medical image analysis by leveraging human-interpretable features through mutual information minimization,Erick M Cobos; Thomas Kuestner; Bernhard Schölkopf; Sergios Gatidis,,,medneurips2021.txt
+5,2021,paper,Learning to Accelerate MR Screenings,Raghav Singhal; Mukund Sudarshan; Angela Tong; Daniel Sodickson; Rajesh Ranganath,,,medneurips2021.txt
+5,2021,paper,ECG for high-throughput screening of multiple diseases: Proof-of-concept using multi-diagnosis deep learning from population-based datasets,Weijie Sun; Sunil Vasu Kalmady; Amir Salimi; Russell Greiner; Padma Kaul,,,medneurips2021.txt
+5,2021,paper,MELoDee – Multi-Exponential model Learning based on Deep Neural Networks for Quantitative MRI Bio-Markers Estimation,Shira Rotman; Onur Afacan; Sila Kurugol; Simon Warfield; Moti Freiman,,,medneurips2021.txt
+5,2021,paper,Diagnosis of Dyslexia by Mobile Gaze Tracking,Sangwon Yoon; Subeen Park; kiyoung kim,,,medneurips2021.txt
+5,2021,paper,ChestFed: Model-Contrastive Federated Learning for Cardiopulmonary Disease Classification in Chest X-rays using Multiple Datasets,Tianhao Li; Ajay Jaiswal; Justin Rousseau; Ying Ding,,,medneurips2021.txt
+5,2021,paper,Multi-Domain Balanced Sampling Improves Out-of-Distribution Generalization of Chest X-ray Pathology Prediction Models,Enoch Tetteh; David Krueger; Joseph Paul Cohen; Yoshua Bengio,,,medneurips2021.txt
+5,2021,session,Talks and panels,,,,medneurips2021.txt
+5,2021,invited,Session 1 Keynote 1,Bram van Ginneken,Talks and panels,,medneurips2021.txt
+5,2021,invited,Session 1 Keynote 2,Mohammad Yaqub,Talks and panels,,medneurips2021.txt
+5,2021,invited,Session 2 Keynote 1,Regina Barzilay,Talks and panels,,medneurips2021.txt
+5,2021,invited,Session 2 Keynote 2,Melissa McCradden,Talks and panels,,medneurips2021.txt
+5,2021,invited,Session 3 Keynote 1,Quanzheng Li,Talks and panels,,medneurips2021.txt
+5,2021,invited,Session 3 Keynote 2,Archana Venkataraman,Talks and panels,,medneurips2021.txt
+5,2021,talk,Session 1 Oral 1,Francisca Vasconcelos,Talks and panels,,medneurips2021.txt
+5,2021,talk,Session 1 Oral 2,Cesare Magnetti,Talks and panels,,medneurips2021.txt
+5,2021,talk,Session 2 Oral 1,Zhenzhen Wang,Talks and panels,,medneurips2021.txt
+5,2021,talk,Session 2 Oral 2,Benoit Dufumier,Talks and panels,,medneurips2021.txt
+5,2021,talk,Session 3 Oral 1,Onat Dalmaz,Talks and panels,,medneurips2021.txt
+5,2021,talk,Session 3 Oral 2,Ahmad CHAMMA,Talks and panels,,medneurips2021.txt
+5,2021,talk,3-D PET Image Generation with Tumour Masks using TGAN,Robert Bergen,Talks and panels,,medneurips2021.txt
+5,2021,session,Organizers,,,,medneurips2021.txt
+5,2021,talk,Organizing committee,DOU QI (organizer); Marleen de Bruijne (organizer); Ben Glocker (organizer); Aasa Feragen (organizer); Hervé Lombaert (organizer); Ipek Oguz (organizer); Jonas Teuwen (organizer); Islem Rekik (organizer); Darko Stern (organizer); Xiaoxiao Li (organizer),Organizers,,medneurips2021.txt
+6,2022,paper,Synthetic Tumors Make AI Segment Tumors Better,Qixin Hu; Junfei Xiao; Alan Yuille; Zongwei Zhou,,,medneurips2022.txt
+6,2022,paper,Optimized Global Perturbation Attacks For Brain Tumour ROI Extraction From Binary Classification Models,Sajith Rajapaksa; Farzad Khalvati,,,medneurips2022.txt
+6,2022,paper,Learn Complementary Pseudo-label for Source-free Domain Adaptive Medical Segmentation,Wanqing Xie; Mingzhen Li; Jinzhou Wu; Yongsong HUANG; Yuanyuan Bu; Jane You; Xiaofeng Liu,,,medneurips2022.txt
+6,2022,paper,Does Medical Imaging learn different Convolution Filters?,Paul Gavrikov; Janis Keuper,,,medneurips2022.txt
+6,2022,paper,Normative Modeling on Multimodal Neuroimaging Data using Variational Autoencoders,Sayantan Kumar; Philip Payne,,,medneurips2022.txt
+6,2022,paper,Semi-supervised Learning Using Robust Loss,Wenhui Cui; Haleh Akrami; Richard Leahy,,,medneurips2022.txt
+6,2022,paper,UniverSeg: Universal Medical Image Segmentation,Victor Butoi; Jose Javier Gonzalez Ortiz; Tianyu Ma; John Guttag; Mert Sabuncu; Adrian Dalca,,,medneurips2022.txt
+6,2022,paper,HyperFed: A Novel Hypernetwork-based Personalized Federated Learning Framework for Multi-source CT Reconstruction,Ziyuan Yang; Wenjun Xia; Yi Zhang,,,medneurips2022.txt
+6,2022,paper,Clinically-guided Prototype Learning and Its Use for Explanation in Alzheimer's Disease Identification,Ahmad Wisnu Mulyadi; Wonsik Jung; Kwanseok Oh; Jee Seok Yoon; Heung-Il Suk,,,medneurips2022.txt
+6,2022,paper,Multiscale Metamorphic VAE for 3D Brain MRI Synthesis,Jaivardhan Kapoor; Jakob Macke; Christian Baumgartner,,,medneurips2022.txt
+6,2022,paper,Uncertainty in Neural Networks vs. Dermatologists for Skin Lesion Classification,Pieter Van Molle; Sofie Mylle; Tim Verbelen; Cedric De Boom; Bert Vankeirsbilck; Evelien Verhaeghe; Bart Dhoedt; Lieve Brochez,,,medneurips2022.txt
+6,2022,paper,A Framework for Generating 3D Shape Counterfactuals,Rajat Rasal; Daniel C. Castro; Nick Pawlowski; Ben Glocker,,,medneurips2022.txt
+6,2022,paper,Assembling Existing Labels from Public Datasets to\\Diagnose Novel Diseases: COVID-19 in Late 2019,Zengle Zhu; Mintong Kang; Alan Yuille; Zongwei Zhou,,,medneurips2022.txt
+6,2022,paper,Labeling instructions matter in biomedical image analysis,Tim Rädsch; Annika Reinke; Vivienn Weru; Minu D. Tizabi; Nicholas Schreck; A. Kavur; Bünyamin Pekdemir; Tobias Roß; Annette Kopp-Schneider; Lena Maier-Hein,,,medneurips2022.txt
+6,2022,paper,Simulating k-space artifacts for robust CNNs,Yaniel Cabrera; Ahmed Fetit,,,medneurips2022.txt
+6,2022,paper,M(otion)-mode Based Prediction of Cardiac Function on Echocardiograms,Thomas Sutter; Sebastian Balzer; Ece Ozkan; Julia Vogt,,,medneurips2022.txt
+6,2022,paper,The Need for Medically Aware Video Compression in Gastroenterology,Joel Shor; Nick Johnston,,,medneurips2022.txt
+6,2022,paper,Deep Learning for Model Correction in Cardiac Electrophysiological Imaging,Victoriya Kashtanova; Patrick Gallinari; Maxime Sermesant,,,medneurips2022.txt
+6,2022,paper,Automatic Identification of the Lung Sliding Artefact on Lung Ultrasound Examination,Blake VanBerlo; Derek Wu; Brian Li; Marwan A Rahman; Jason Deglint; Bennett VanBerlo; Jared Tschirhart; Alex Ford; Jordan Ho; Joseph McCauley; Benjamin Wu; Jaswin Hargun; Rushil Chaudhary; Chintan Dave; Ashritha Durvasula; Robert Arntfield,,,medneurips2022.txt
+6,2022,paper,Enhancing Annotator Efficiency: Automated Partitioning of a Lung Ultrasound Dataset by View,Bennett VanBerlo; Delaney Smith; Jared Tschirhart; Blake VanBerlo; Derek Wu; Alex Ford; Joseph McCauley; Benjamin Wu; Rushil Chaudhary; Chintan Dave; Jordan Ho; Jason Deglint; Brian Li; Robert Arntfield,,,medneurips2022.txt
+6,2022,paper,Physically-primed deep-neural-networks for generalized undersampled MRI reconstruction,Nitzan Avidan; Moti Freiman,,,medneurips2022.txt
+6,2022,paper,Region of Interest Detection in Melanocytic Skin Tumor Whole Slide Images,Yi Cui; Yao Li; Jayson Miedema; Sherif Farag; J. S. Marron; Nancy Thomas,,,medneurips2022.txt
+6,2022,paper,Metrics Reloaded,Annika Reinke; Lena Maier-Hein; Patrick Scholz; Minu D. Tizabi; Evangelia Christodoulou; Ben Glocker; Fabian Isensee; Jens Kleesiek; Michal Kozubek; Mauricio Reyes; Michael A. Riegler; Manuel Wiesenfarth; Michael Baumgartner; Matthias Eisenmann; Doreen Heckmann-Nötzel; A. Kavur; Tim Rädsch; Laura Acion; Michela Antonelli; Tal Arbel; Spyridon Bakas; Pete Bankhead; Arriel Benis; Florian Buettner; M. Jorge Cardoso; Veronika Cheplygina; Beth Cimini; Gary Collins; Keyvan Farahani; Luciana Ferrer; Adrian Galdran; Bram van Ginneken; Robert Haase; Daniel Hashimoto; Michael Hoffman; Merel Huisman; Pierre Jannin; Charles Kahn; Dagmar Kainmueller; Alexandros Karargyris; Bernhard Kainz; Alan Karthikesalingam; Hannes Kenngott; Florian Kofler; Annette Kopp-Schneider; Anna Kreshuk; Tahsin Kurc; Bennett Landman; Geert Litjens; Amin Madani; Klaus H. Maier-Hein; Anne Martel; Peter Mattson; Erik Meijering; Bjoern Menze; David Moher; Karel G.M. Moons; Henning Mueller; Brennan Nichyporuk; Felix Nickel; Jens Petersen; Nasir Rajpoot; Nicola Rieke; Julio Saez-Rodriguez; Clarisa Sanchez; Shravya Shetty; Maarten van Smeden; Carole H. Sudre; Ronald Summers; Abdel Aziz Taha; Sotirios Tsaftaris; Ben Ben Van Calster; Gaël Varoquaux; Paul Jäger,,,medneurips2022.txt
+6,2022,paper,Topological Classification in a Wasserstein Distance Based Vector Space,Tananun Songdechakraiwut; Bryan Krause; Matthew Banks; Kirill Nourski; Barry Van Veen,,,medneurips2022.txt
+6,2022,paper,Learning SimCLR Representations for Improving Melanoma Whole Slide Images Classification Model Generalization,Yang Jiang; Sean Grullon; Corey Chivers; Vaughn Spurrier; Jiayi Zhao; Julianna Ianni,,,medneurips2022.txt
+6,2022,paper,Disentangled Uncertainty and Out of Distribution Detection in Medical Generative Models,Kumud Lakara; Matias Valdenegro-Toro,,,medneurips2022.txt
+6,2022,paper,Structured Priors for Disentangling Pathology and Anatomy in Patient Brain MRI,Anjun Hu; Jean-Pierre Falet; Changjian Shui; Brennan Nichyporuk; Sotirios Tsaftaris; Tal Arbel,,,medneurips2022.txt
+6,2022,paper,Segmentation of Multiple Sclerosis Lesions across Hospitals: Learn Continually or Train from Scratch?,Naga Karthik Enamundram; Anne Kerbrat; Pierre Labauge; Tobias Granberg; Virginie Callot,,,medneurips2022.txt
+6,2022,paper,Two-stage Conditional Chest X-ray Radiology Report Generation,Pablo Messina; José Cañete; Denis Parra; Alvaro Soto; Cecilia Besa; Jocelyn Dunstan,,,medneurips2022.txt
+6,2022,paper,MRI segmentation of the developing neonatal brain: Pipeline and training strategies for label scarcity,Leonie Richter; Ahmed Fetit,,,medneurips2022.txt
+6,2022,paper,Detecting COVID-19 infection from ultrasound imaging with only five shots: A high-performing explainable deep few-shot learning network,Jessy Song; Ashkan Ebadi; Adrian Florea; PENGCHENG XI; Alexander Wong,,,medneurips2022.txt
+6,2022,paper,How do 3D image segmentation networks behave across the context versus foreground ratio trade-off?,Amith Kamath; Yannick Suter; Suhang You; Michael Mueller; Jonas Willmann; Nicolaus Andratschke; Mauricio Reyes,,,medneurips2022.txt
+6,2022,paper,Towards Geometry-Aware Cell Segmentation in Microscopy Images,Zhexu Jin; Gaoyang Li; Huansheng Cao; Dongmian Zou,,,medneurips2022.txt
+6,2022,paper,Improving Instrument Detection for a Robotic Scrub Nurse Using a Multi-Frame Voting Scheme,Jorge Badilla-Solórzano; Sontje Ihler,,,medneurips2022.txt
+6,2022,paper,StyleReg - Style Transfer as a Preprocess Step for Myocardial T1 Mapping,Eyal Hanania; Lilach Barkat; Israel Cohen; Haim Azhari; Moti Freiman,,,medneurips2022.txt
+6,2022,paper,Breast Cancer Pathologic Complete Response Prediction using Volumetric Deep Radiomic Features from Synthetic Correlated Diffusion Imaging,Chi-en Tai; Nedim Hodzic; Nic Flanagan; Hayden Gunraj; Alexander Wong,,,medneurips2022.txt
+6,2022,paper,"COVIDx CT-3: A Large-scale, Multinational, Open-Source Benchmark Dataset for Computer-aided COVID-19 Screening from Chest CT Images",Hayden Gunraj; Tia Tuinstra; Alexander Wong,,,medneurips2022.txt
+6,2022,paper,Subject-specific quantitative susceptibility mapping using patch based deep image priors,Arvind Balachandrasekaran; Davood Karimi; CAMILO JAIMES COBOS; Ali Gholipour,,,medneurips2022.txt
+6,2022,paper,Quantifying Explainability of Counterfactual-Guided MRI Feature for Alzheimer's Disease Prediction,Kwanseok Oh; Da-Woon Heo; Ahmad Wisnu Mulyadi; Wonsik Jung; Eunsong Kang; Heung-Il Suk,,,medneurips2022.txt
+6,2022,paper,Detecting Adversarial Attacks On Breast Cancer Diagnostic Systems Using Attribution-based Confidence Metric,Steven Fernandes; Poonam Sharma; Colleen Westerhaus,,,medneurips2022.txt
+6,2022,paper,Unpaired Image-to-Image Translation with Limited Data to Reveal Subtle Phenotypes,Anis Bourou; Auguste Genovesio,,,medneurips2022.txt
+6,2022,paper,Denoising Enhances Visualization of Optical Coherence Tomography Images,Harishwar Reddy K; Anshul Shivhare; Hemanth Kongara; Jayesh Saita; Raghu Prasad; Chandra Seelamantula,,,medneurips2022.txt
+6,2022,paper,Deployment of deep models for intra-operative margin assessment using mass spectrometry,Amoon Jamzad; Laura Connolly; Fahimeh Fooladgar; Martin Kaufmann; Kevin Yi Mi Ren; Shaila Merchant; Jay Engel; Sonal Varma; Purang Abolmaesumi; Gabor Fichtinger; John Rudan; Parvin Mousavi,,,medneurips2022.txt
+6,2022,paper,Precise Augmentation and Counting of Helicobacter Pylori in Histology Image,Yixin Chen; Zhifeng Shuai; Fang Peng; Yanbo Lv; Luoning Zheng; Xue (Steve) Liu; Antoni Chan; Tei-Wei Kuo; Chun Jason XUE,,,medneurips2022.txt
+6,2022,paper,Anatomy-informed multimodal learning for myocardial infarction prediction,Ivan-Daniel Sievering; Ortal Senouf; Thabo Mahendiran; David Nanchen; Stephane Fournier; Olivier Muller; Pascal Frossard; Emmanuel Abbe; Dorina Thanou,,,medneurips2022.txt
+6,2022,paper,Effect of Denoising on Retrospective Harmonization of Diffusion Magnetic Resonance Images,Shreyas Fadnavis; Suheyla Cetin-Karayumak; Kang Ik Cho; Sylvain Bouix; Martha Shenton; Yogesh Rathi; Ofer Pasternak,,,medneurips2022.txt
+6,2022,paper,UATTA-ENS: Uncertainty Aware Test Time Augmented Ensemble for PIRC Diabetic Retinopathy Detection,Pratinav Seth; Adil Khan; Ananya Gupta; Saurabh Mishra; Akshat Bhandari,,,medneurips2022.txt
+6,2022,paper,Attention-based learning of views fusion applied to myocardial infarction diagnosis from x-ray CT,Jakub Gwizdala; Ortal Senouf; Denise Auberson; David Meier; David Rotzinger; Stephane Fournier; Salah Qanadli; Olivier Muller; Pascal Frossard; Emmanuel Abbe; Dorina Thanou,,,medneurips2022.txt
+6,2022,paper,Segmentation of Ascites on Abdominal CT Scans for the Assessment of Ovarian Cancer,Benjamin Hou; Manas Nag; Jung-Min Lee; Christopher Koh; Ronald Summers,,,medneurips2022.txt
+6,2022,paper,Predicting structural brain trajectories with discrete optimal transport normalizing flows,Mireia Masias Bruns; Miguel A. González Ballester; Gemma Piella,,,medneurips2022.txt
+6,2022,paper,DeepSTI: Towards Tensor Reconstruction using Fewer Orientations in Susceptibility Tensor Imaging,Zhenghan Fang; Kuo-Wei Lai; Peter van Zijl; Xu Li; Jeremias Sulam,,,medneurips2022.txt
+6,2022,paper,pFLSynth: Personalized Federated Learning of Image Synthesis in Multi-Contrast MRI,Onat Dalmaz; Muhammad U Mirza; Gökberk Elmas; Muzaffer Özbey; Salman Ul Hassan Dar; Emir Ceyani; Salman Avestimehr; Tolga Cukur,,,medneurips2022.txt
+6,2022,paper,Probabilistic Interactive Segmentation for Medical Images,Hallee Wong; John Guttag; Adrian Dalca,,,medneurips2022.txt
+6,2022,paper,Adversarial Diffusion Models for Unsupervised Medical Image Synthesis,Muzaffer Özbey; Onat Dalmaz; Atakan Bedel; Salman Ul Hassan Dar; Şaban Öztürk; Alper Güngör; Tolga Cukur,,,medneurips2022.txt
+6,2022,paper,Semi-supervised Learning from Uncurated Echocardiogram Images with Fix-A-Step,Zhe Huang; Mary-Joy Sidhom; Benjamin Wessler; Michael Hughes,,,medneurips2022.txt
+6,2022,paper,Unsupervised feature correlation network for localizing breast cancer using history of mammograms,Jun Bai; Annie Jin; Madison Adams; Shanglin Zhou; Caiwen Ding; Clifford Yang; Sheida Nabavi,,,medneurips2022.txt
+6,2022,paper,Grade-Adjusted Image Analysis Of Breast Cancer To Predict Subtype,Dong Neuck Lee; J. S. Marron; Yao Li,,,medneurips2022.txt
+6,2022,paper,"COVIDx CXR-3: A Large-Scale, Open-Source Benchmark Dataset of Chest X-ray Images for Computer-Aided COVID-19 Diagnostics",Maya Pavlova; Tia Tuinstra; Hossein Aboutalebi; Andy Zhao; Hayden Gunraj; Alexander Wong,,,medneurips2022.txt
+6,2022,paper,Exploring the Relationship Between Model Prediction Uncertainty and Gradient Inversion Attack Vulnerability for Federated Learning-Based Diabetic Retinopathy Grade Classification,Christopher Nielsen; Nils Daniel Forkert,,,medneurips2022.txt
+6,2022,paper,Contrast Invariant Feature Representations for Medical Image Analysis,Yue Zhi Russ Chua; Adrian Dalca,,,medneurips2022.txt
+6,2022,paper,Learning Probabilistic Topological Representations Using Discrete Morse Theory,Xiaoling Hu; Dimitris Samaras; Chao Chen,,,medneurips2022.txt
+6,2022,paper,Region-of-Interest Adaptive Acquisition for Accelerated MRI,Zihui Wu; Tianwei Yin; Adrian Dalca; Katherine Bouman,,,medneurips2022.txt
+6,2022,paper,CommsVAE: Learning the brain's macroscale communication dynamics using coupled sequential VAEs,Eloy Geenjaar; Noah Lewis; Amrit Kashyap; Robyn Miller; Vince Calhoun,,,medneurips2022.txt
+6,2022,paper,StyleGAN2-based Out-of-Distribution Detection for Medical Imaging,McKell Woodland; John Wood; Caleb O'Connor; Ankit Patel; Kristy Brock,,,medneurips2022.txt
+6,2022,paper,Unsupervised Anomaly Detection in Medical Images Using Hierarchical Variational Autoencoders,Derek Huynh; Tanya Schmah,,,medneurips2022.txt
+6,2022,paper,A Radiogenomics-based Coordinate System to Quantify the Heterogeneity of Glioblastoma,Fanyang Yu; Anahita Fathi Kazerooni; Pratik Chaudhari; Christos Davatzikos,,,medneurips2022.txt
+6,2022,paper,Imbalanced Classification in Medical Imaging via Regrouping,Le Peng; Yash Travadi; Rui Zhang; Ju Sun,,,medneurips2022.txt
+6,2022,paper,Semi-Supervised Cross-Consistency Contrastive Learning for Nuclei Segmentation in Histology Images,Raja Muhammad Saad Bashir; Talha Qaiser; Shan Raza; Nasir Rajpoot,,,medneurips2022.txt
+6,2022,paper,Semi-Supervision for Clinical Contrast Synthesis from Magnetic Resonance Fingerprinting,Mahmut Yurt; Cagan Alkan; Sophie Schauman; Xiaozhi Cao; Siddharth Iyer; Congyu Liao; Tolga Cukur; Shreyas Vasanawala; John Pauly; Kawin Setsompop,,,medneurips2022.txt
+6,2022,paper,Transformer Utilization in Medical Image Segmentation Networks,Saikat Roy; Gregor Köhler; Michael Baumgartner; Constantin Ulrich; Jens Petersen; Fabian Isensee; Klaus H. Maier-Hein,,,medneurips2022.txt
+6,2022,paper,Tracking the Dynamics of the Tear Film Lipid Layer,Tejasvi Kothapalli; Charlie Shou; Jennifer Ding; Andrew Graham; Tatyana Svitova; Meng Lin,,,medneurips2022.txt
+6,2022,paper,From Competition to Collaboration: Making Toy Datasets on Kaggle Clinically Useful for Chest X-Ray Diagnosis Using Federated Learning,Pranav Kulkarni; Adway Kanhere; Paul Yi; Vishwa Parekh,,,medneurips2022.txt
+6,2022,session,Talks and panels,,,,medneurips2022.txt
+6,2022,invited,Session 1 Keynote 1,Stefanie Speidel,Talks and panels,,medneurips2022.txt
+6,2022,invited,Session 1 Keynote 2,Karim Lekadir,Talks and panels,,medneurips2022.txt
+6,2022,invited,Session 2 Keynote 1,Purang Abolmaesumi,Talks and panels,,medneurips2022.txt
+6,2022,invited,Session 2 Keynote 2,James Duncan,Talks and panels,,medneurips2022.txt
+6,2022,invited,Session 3 Keynote 1,Le Lu,Talks and panels,,medneurips2022.txt
+6,2022,invited,Session 3 Keynote 2,Ruogu Fang,Talks and panels,,medneurips2022.txt
+6,2022,invited,Session 4 Keynote 1,Lauren Oakden-Rayner,Talks and panels,,medneurips2022.txt
+6,2022,talk,Session 1 Oral 1,Eloy Geenjaar,Talks and panels,,medneurips2022.txt
+6,2022,talk,Session 2 Oral 1,Arvind Balachandrasekaran,Talks and panels,,medneurips2022.txt
+6,2022,talk,Session 3 Oral 1,Onat Dalmaz,Talks and panels,,medneurips2022.txt
+6,2022,talk,Session 3 Oral 2,Ahmad Wisnu Mulyadi,Talks and panels,,medneurips2022.txt
+6,2022,talk,Session 4 Oral 1,Xiaoling Hu,Talks and panels,,medneurips2022.txt
+6,2022,talk,Session 4 Oral 2,Christopher Nielsen,Talks and panels,,medneurips2022.txt
+6,2022,talk,A Deep Spiking Convolutional Conversion Scheme for Robust Vertebrae Segmentation & Identification,Elon Litman,Talks and panels,,medneurips2022.txt
+6,2022,talk,A Hybrid Classifier with Diverse Features Selected from Feature Sets Extracted by Machine Learning Models for Image Classification,Luna Zhang,Talks and panels,,medneurips2022.txt
+6,2022,session,Organizers,,,,medneurips2022.txt
+6,2022,talk,Organizing committee,DOU QI (organizer); Konstantinos Kamnitsas (organizer); Yuankai Huo (organizer); Xiaoxiao Li (organizer); Daniel Moyer (organizer); Danielle Pace (organizer); Jonas Teuwen (organizer); Islem Rekik (organizer),Organizers,,medneurips2022.txt
+7,2023,paper,UTAR: Source-free Unsupervised Test-time Adaptation for MRI Super-Resolution,Weitong Zhang; Jonathan Stelter; Cheng Ouyang; Dimitrios Karampinos; Bernhard Kainz,,,medneurips2023.txt
+7,2023,paper,Unveiling the Interplay Between Interpretability and Generative Performance in Medical Diffusion Models,Mischa Dombrowski; Hadrien Reynaud; Johanna Paula Müller; Matthew Baugh; Bernhard Kainz,,,medneurips2023.txt
+7,2023,paper,Robust semi-supervised segmentation with timestep ensembling diffusion models,Margherita Rosnati; Mélanie Roschewitz; Ben Glocker,,,medneurips2023.txt
+7,2023,paper,Adapting Machine Learning Diagnostic Models to New Populations Using a Small Amount of Data: Results from Clinical Neuroscience,Rongguang Wang; Pratik Chaudhari; Christos Davatzikos,,,medneurips2023.txt
+7,2023,paper,Generative AI for Medical Video De-Identification,George Leifman; Idan Kligvasser; Itay Ravia; Michael Elad; Ehud Rivlin,,,medneurips2023.txt
+7,2023,paper,Exploring General Intelligence via Gated Graph Transformer in Functional Connectivity Studies,Gang Qu; Anton Orlichenko; Junqi Wang; Gemeng Zhang; Li Xiao; Aiying Zhang; Zhengming Ding; Yu-Ping Wang,,,medneurips2023.txt
+7,2023,paper,Low Rank Mixup Augmentations for Contrastive Learning of Phenotypes from Functional Connectivity,Anton Orlichenko; Gang Qu; Ziyu Zhou; Anqi Liu; Hui Shen; Hong-Wen Deng; Zhengming Ding; Yu-Ping Wang,,,medneurips2023.txt
+7,2023,paper,Exploring the Hyperparameter Space of Image Diffusion Models for Echocardiogram Generation,Hadrien Reynaud; Bernhard Kainz,,,medneurips2023.txt
+7,2023,paper,AUC-mixup: Deep AUC Maximization with Mixup,JIANZHI XU; Gang Li; Tianbao Yang,,,medneurips2023.txt
+7,2023,paper,Assessing Self-Supervised Pretraining for Multiple Lung Ultrasound Interpretation Tasks,Blake VanBerlo; Brian Li; Jesse Hoey; Alexander Wong,,,medneurips2023.txt
+7,2023,paper,HEALNet – Improving Medical Image Analysis using Multi-Omic Context via Hybrid Early Fusion,Konstantin Hemker; Nikola Simidjievski; Mateja Jamnik,,,medneurips2023.txt
+7,2023,paper,Double-Condensing Attention Condenser: Leveraging Attention in Deep Learning to Detect Skin Cancer from Skin Lesion Images,Chi-en Tai; Elizabeth Janes; Chris Czarnecki; Alexander Wong,,,medneurips2023.txt
+7,2023,paper,Label Augmentation Method for Medical Landmark Detection in Hip Radiograph Images,Yehyun Suh; Peter Chan; Ryan Martin; Daniel Moyer,,,medneurips2023.txt
+7,2023,paper,Spectral Image-Based Diagnosis of Voice Disorders: Leveraging Spectrograms for Non-Invasive Assessment,Sangjae LEE; Kwangsuk Lee; Hansu Cho; Seungmo Cho; Young Min Park; Seung Jin Lee; Hye Rim Chae,,,medneurips2023.txt
+7,2023,paper,Synthetic Tumor Manipulation: With Radiomics Features,Inye Na; Hyunjin Park,,,medneurips2023.txt
+7,2023,paper,Dynamic Neural Fields for Learning Atlases of 4D Fetal MRI Time-series,Zeen Chi; Zhongxiao Cong; Clinton Wang; Yingcheng Liu; Esra Abaci Turk; Ellen Grant; Mazdak Abulnaga; Polina Golland; Neel Dey,,,medneurips2023.txt
+7,2023,paper,RE-tune: Incremental Fine Tuning of Biomedical Vision-Language Models for Multi-label Chest X-ray Classification,Marco Mistretta; Andrew Bagdanov,,,medneurips2023.txt
+7,2023,paper,Cancer-Net PCa-Data: An Open-Source Benchmark Dataset for Prostate Cancer Clinical Decision Support using Synthetic Correlated Diffusion Imaging Data,Hayden Gunraj; Chi-en Tai; Alexander Wong,,,medneurips2023.txt
+7,2023,paper,Self-Supervised Cross-Encoder for Diagnosis of Alzheimer's Disease,Fangqi Cheng; Xiaochen Yang,,,medneurips2023.txt
+7,2023,paper,Convolve and Conquer: Data Comparison with Wiener Filter,Deborah Pelacani Cruz; George Strong; Oscar Bates; Carlos Cueto; Jiashun Yao; Lluis Guasch,,,medneurips2023.txt
+7,2023,paper,LKA: Large-kernel Attention for Efficient and Robust Brain Lesion Segmentation,Liam Chalcroft; Ruben Lourenço Pereira; Mikael Brudfors; Andrew Kayser; Mark D'Esposito; Cathy Price; Ioannis Pappas; John Ashburner,,,medneurips2023.txt
+7,2023,paper,Ultra-Resolution Cascaded Diffusion Model for Gigapixel Image Synthesis in Histopathology,Sarah Cechnicka; Hadrien Reynaud; James Ball; Naomi Simmonds; Catherine Horsfield; Andrew Smith; Candice Roufosse; Bernhard Kainz,,,medneurips2023.txt
+7,2023,paper,Sculpting Efficiency: Pruning Medical Imaging Models for On-Device Inference,Sudarshan Sreeram; Bernhard Kainz,,,medneurips2023.txt
+7,2023,paper,A Recall On Thin Structures,Yannick Kirchhoff; Maximilian R. Rokuss; Saikat Roy; Balint Kovacs; Constantin Ulrich; Tassilo Wald; Maximilian Zenk; Fabian Isensee; Klaus H. Maier-Hein,,,medneurips2023.txt
+7,2023,paper,M3-X: Multimodal Generative Model for Screening Mammogram Reading and Explanation,Man Luo; Amara Tariq; Bhavik Patel; Imon Banerjee,,,medneurips2023.txt
+7,2023,paper,Towards Generalist Models for Multimodal Clinical Diagnostics,Yunxiang Fu; Hong-Yu Zhou; Yizhou Yu,,,medneurips2023.txt
+7,2023,paper,Rethinking Knee Osteoarthritis Severity Grading: A Few Shot Self-Supervised Contrastive Learning Approach,Niamh Belton; Misgina Tsighe Hagos; Aonghus Lawlor; Kathleen Curran,,,medneurips2023.txt
+7,2023,paper,Universal Noise Annotation: Unveiling the Impact of Noisy annotation on Object Detection,Kwangrok Ryoo; Yeonsik Jo; Seungjun Lee; Mira Kim; Ji Ye Kim; Ahra Jo; Seung Hwan Kim; Seungryong Kim; Soonyoung Lee,,,medneurips2023.txt
+7,2023,paper,On the notion of Hallucinations from the lens of Bias and Validity in Synthetic CXR Images,Gauri Bhardwaj; Yuvaraj Govindarajulu; Sundaraparipurnan Narayanan; Manojkumar Parmar,,,medneurips2023.txt
+7,2023,paper,Temporal Fine-tuning of Medical Vision-Language Representation,Haoxu Huang; Kyunghyun Cho; Sumit Chopra; Divyam Madaan,,,medneurips2023.txt
+7,2023,paper,ProsDectNet: Bridging the Gap in Prostate Cancer Detection via Transrectal B-mode Ultrasound Imaging,Sulaiman Vesal; Indrani Bhattacharya; Hassan Jahanandish; Cynthia Li; Moonhyung Choi; Steve Ran Zhou; Zachary Kornberg; Elijah Richard Sommer; Richard Fan; Geoffrey Sonn; Mirabela Rusu,,,medneurips2023.txt
+7,2023,paper,Mapping and Diagnosing Augmented Whole Slide Image Datasets with Training Dynamics,Wenqi Shi; Benoit Marteau; Felipe Giuste; May Dongmei Wang,,,medneurips2023.txt
+7,2023,paper,On Mitigating Shortcut Learning for Fair Chest X-ray Classification,Yuzhe Yang; Haoran Zhang; Dina Katabi; Marzyeh Ghassemi,,,medneurips2023.txt
+7,2023,paper,Mitigating Spurious Correlations for Medical Image Classification via Natural Language Concepts,An Yan; Yu Wang; Petros Karypis; Zexue He; Amilcare Gentili; Chun-Nan Hsu; Julian McAuley,,,medneurips2023.txt
+7,2023,paper,MRI Reconstruction with Fourier-Constrained Diffusion Bridges,Muhammad Usama Mirza; Tolga Cukur,,,medneurips2023.txt
+7,2023,paper,Automated Neuroimaging Pipeline to Identify Structural Biomarkers using Deep Learning Segmentation Applied to Adolescent Mental Disorders,Margot Wagner; Brandon Liu; Alessandra Camassa; Gert Cauwenberghs; Terrence Sejnowski,,,medneurips2023.txt
+7,2023,paper,Hierarchical Vision Transformers for Context-Aware Prostate Cancer Grading in Whole Slide Images,Clément Grisi; Geert Litjens; Jeroen van der Laak,,,medneurips2023.txt
+7,2023,paper,"A multi-modal image pipeline for automated generation of large, labeled H&E image data-sets",Matthew Lee; Victoria Fang; Rami Vanguri; Abigail Zellmer; Amy Baxter; Dokyoon Kim; Derek Oldridge; John Wherry,,,medneurips2023.txt
+7,2023,paper,Thinking Outside the Box: Orthogonal Approach to Equalizing Protected Attributes,Jiahui Liu; Xiaohao Cai; Mahesan Niranjan,,,medneurips2023.txt
+7,2023,paper,Assessment of Explainable AI Approaches in the Context of Digital Histopathology,Alexander Claman; Alicia Bilbao Martinez; Nicolas Echevarrieta-Catalan; Daniel Bilbao-Cortes; Vanessa Aguiar-Pulido,,,medneurips2023.txt
+7,2023,paper,Performance-based Wisdom of the Crowd Algorithms for Medical Image Dataset Labeling,Eeshan Hasan; Erik Duhaime; Jennifer Trueblood,,,medneurips2023.txt
+7,2023,paper,Enhancing Instance-Level Image Classification with Set-Level Labels,Renyu Zhang; Aly Khan; Yuxin Chen; Robert Grossman,,,medneurips2023.txt
+7,2023,paper,CellMixer: Annotation-free Semantic Cell Segmentation of Heterogeneous Cell Populations,Mehdi Naouar; Gabriel Kalweit; Anusha Klett; Yannick Vogt; paula silvestrini; Diana Laura Infante Ramirez; Roland Mertelsmann; Joschka Boedecker; Maria Kalweit,,,medneurips2023.txt
+7,2023,paper,ProtoEEGNet: An Interpretable Approach for Detecting Interictal Epileptiform Discharges,Dennis Tang; Frank Willard; Ronan Tegerdine; Luke Triplett; Jon Donnelly; Luke Moffett; Lesia Semenova; Alina Barnett; Jin Jing; Cynthia Rudin; Brandon Westover,,,medneurips2023.txt
+7,2023,paper,MoCo-Transfer: Investigating out-of-distribution contrastive learning for limited-data domains,Yuwen Chen; Helen Zhou; Zachary Lipton,,,medneurips2023.txt
+7,2023,paper,Improved Decoding of Audio-Evoked fMRI Sequences with Sequential Transfer Learning,Sean Paulsen; Mike Casey,,,medneurips2023.txt
+7,2023,paper,Patient-adaptive and Learned MRI Data Undersampling Using Neighborhood Clustering,Siddhant Gautam; Angqi Li; Saiprasad Ravishankar,,,medneurips2023.txt
+7,2023,paper,SAM vs BET: A Comparative Study for Brain Extraction and Segmentation of Magnetic Resonance Images using Deep Learning,Sovesh Mohapatra; Advait Gosai; Gottfried Schlaug,,,medneurips2023.txt
+7,2023,paper,Class-Incremental Continual Learning for General Purpose Healthcare Models,Amritpal Singh; Mustafa Gurbuz; Prahlad Jasti; Shiva Souhith Gantha,,,medneurips2023.txt
+7,2023,paper,Uncovering the latent dynamics of whole-brain fMRI tasks with a sequential variational autoencoder,Eloy Geenjaar; Donghyun Kim; Riyasat Ohib; Marlena Duda; Amrit Kashyap; Sergey Plis; Vince Calhoun,,,medneurips2023.txt
+7,2023,paper,Decentralized Sparse Federated Learning for Efficient Training on Distributed NeuroImaging Data,Bishal Thapaliya; Riyasat Ohib; Eloy Geenjaar; Jingyu Liu; Vince Calhoun; Sergey Plis,,,medneurips2023.txt
+7,2023,paper,Multi-task Learning for Optical Coherence Tomography Angiography (OCTA) Vessel Segmentation,Can Koz; Onat Dalmaz; Mertay Dayanc,,,medneurips2023.txt
+7,2023,paper,Face-GPS: A Comprehensive Technique for Quantifying Facial Muscle Dynamics in Videos,Juni Kim; Zhikang Dong; Pawel Polak,,,medneurips2023.txt
+7,2023,paper,Calibrating Where It Matters: Constrained Temperature Scaling,Stephen J. McKenna; Jacob Carse,,,medneurips2023.txt
+7,2023,paper,Deep Structural Causal Model for Investigating Causality between Genotype and Clinical Phenotype in Neurological Disorders,Fanyang Yu; Rongguang Wang; Pratik Chaudhari; Christos Davatzikos,,,medneurips2023.txt
+7,2023,paper,MIMIC-NLE-v2: Can Large Language Models Reason about Chest X-rays?,Maxime Kayser; Oana-Maria Camburu; Thomas Lukasiewicz,,,medneurips2023.txt
+7,2023,paper,LC-SD: Realistic Endoscopic Image Generation with Stable Diffusion and ControlNet,Joanna Kaleta; Diego Dall'Alba; Szymon Płotka; Przemyslaw Korzeniowski,,,medneurips2023.txt
+7,2023,paper,Semi-Supervised Diffusion Model for Brain Age Prediction,Ayodeji Ijishakin; Sophie Martin; Florence Townend; Federica Agosta; James Cole; Andrea Malaspina,,,medneurips2023.txt
+7,2023,paper,Overcoming Challenges of Small Data and Over-parameterized DNN in fMRI-based Diagnosis,Kimia Alavi; Saeed Masoudnia; Ahmad Kalhor; Mohammadreza Nazemzadeh,,,medneurips2023.txt
+7,2023,paper,Multi-Task Learning for Segmentation of Breast Arterial Calcifications in Mammograms,Aisha Urooj; William Charles O'Neill; Hari Trivedi; Imon Banerjee,,,medneurips2023.txt
+7,2023,paper,Dual-Channel Reliable Breast Ultrasound Image Classification Based on Explainable Attribution and Uncertainty Quantification,Haonan Hu; Shuge Lei; Desheng Sun; Huabin Zhang; Kehong Yuan; Jian Dai; Jijun Tang; Yan Tong; Qiongyu Ye,,,medneurips2023.txt
+7,2023,session,Organizers,,,,medneurips2023.txt
+7,2023,talk,Organizing committee,Daniel Moyer (organizer); DOU QI (organizer); Yuankai Huo (organizer); Konstantinos Kamnitsas (organizer); Andrea Lara (organizer); Xiaoxiao Li (organizer); Islem Rekik (organizer),Organizers,,medneurips2023.txt

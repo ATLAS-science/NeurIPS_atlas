@@ -1,0 +1,155 @@
+edition,year,kind,title,people,session,track,programme
+1,2017,paper,Learning to Model the Tail,Yu-Xiong Wang; Deva Ramanan; Martial Hebert,,,metalearn2017.txt
+1,2017,session,Organizers,,,,metalearn2017.txt
+1,2017,talk,Organizing committee,Risto Miikkulainen (organizer); Quoc V Le (organizer); Kenneth O. Stanley (organizer); Chrisantha Fernando (organizer); Roberto Calandra (organizer); Frank Hutter (organizer); Hugo Larochelle (organizer); Sergey Levine (organizer),Organizers,,metalearn2017.txt
+2,2018,session,Organizers,,,,metalearn2018.txt
+2,2018,talk,Organizing committee,Joaquin Vanschoren (organizer); Frank Hutter (organizer); Sachin Ravi (organizer); Jane Wang (organizer); Erin Grant (organizer),Organizers,,metalearn2018.txt
+3,2019,session,Organizers,,,,metalearn2019.txt
+3,2019,talk,Organizing committee,Roberto Calandra (organizer); Ignasi Clavera Gilaberte (organizer); Frank Hutter (organizer); Joaquin Vanschoren (organizer); Jane Wang (organizer),Organizers,,metalearn2019.txt
+4,2020,paper,"On episodes, Prototypical Networks, and few-shot learning",Steinar Laenen; Luca Bertinetto,,,metalearn2020.txt
+4,2020,paper,Reverse engineering learned optimizers reveals known and novel mechanisms,Niru Maheswaranathan; David Sussillo; Luke Metz; Ruoxi Sun; Jascha Sohl-Dickstein,,,metalearn2020.txt
+4,2020,paper,Bayesian optimization by density ratio estimation,Louis Tiao; Aaron Klein; Cedric Archambeau; Edwin Bonilla; Matthias W Seeger; Fabio Ramos,,,metalearn2020.txt
+4,2020,paper,A Meta-Learning Approach for Graph Representation Learning in Multi-Task Settings,Davide Buffelli; Fabio Vandin,,,metalearn2020.txt
+4,2020,paper,Adaptive Risk Minimization: A Meta-Learning Approach for Tackling Group Shift,Marvin Zhang; Henrik Marklund; Abhishek Gupta; Sergey Levine; Chelsea Finn,,,metalearn2020.txt
+4,2020,paper,Contextual HyperNetworks for Novel Feature Adaptation,Angus Lamb; Evgeny Saveliev; Yingzhen Li; Sebastian Tschiatschek; Camilla Longden; Simon Woodhead; José Miguel Hernández-Lobato; Richard E. Turner; Pashmina Cameron; Cheng Zhang,,,metalearn2020.txt
+4,2020,paper,Continual learning with direction-constrained optimization,Yunfei Teng; Anna Choromanska; Murray Campbell,,,metalearn2020.txt
+4,2020,paper,Continual Model-Based Reinforcement Learning with Hypernetworks,Yizhou Huang; Kevin Xie; Homanga Bharadhwaj; Florian Shkurti,,,metalearn2020.txt
+4,2020,paper,Data Augmentation for Meta-Learning,Renkun Ni; Micah Goldblum; Amr Sharaf; Kezhi Kong; Tom Goldstein,,,metalearn2020.txt
+4,2020,paper,Defining Benchmarks for Continual Few-Shot Learning,Antreas Antoniou; Massimiliano Patacchiola; Mateusz Ochal; Amos J. Storkey,,,metalearn2020.txt
+4,2020,paper,Few-shot Sequence Learning with Transformers,Lajanugen Logeswaran; Ann Lee; Myle Ott; Honglak Lee; Marc'Aurelio Ranzato; Arthur Szlam,,,metalearn2020.txt
+4,2020,paper,Few-Shot Unsupervised Continual Learning through Meta-Examples,Alessia Bertugli; Stefano Vincenzi; Simone Calderara; Andrea Passerini,,,metalearn2020.txt
+4,2020,paper,Flexible Dataset Distillation: Learn Labels Instead of Images,Ondrej Bohdal; Yongxin Yang; Timothy M. Hospedales,,,metalearn2020.txt
+4,2020,paper,How Important is the Train-Validation Split in Meta-Learning?,Yu Bai; Minshuo Chen; Pan Zhou; Tuo Zhao; Jason D. Lee; Sham M. Kakade; Huan Wang; Caiming Xiong,,,metalearn2020.txt
+4,2020,paper,Hyperparameter Transfer Across Developer Adjustments,Danny Stoll; Jörg K. H. Franke; Diane Wagner; Simon Selg; Frank Hutter,,,metalearn2020.txt
+4,2020,paper,Is Support Set Diversity Necessary for Meta-Learning?,Amrith Setlur; Oscar Li; Virginia Smith,,,metalearn2020.txt
+4,2020,paper,Learning to Generate Noise for Multi-Attack Robustness,Divyam Madaan; Jinwoo Shin; Sung Ju Hwang,,,metalearn2020.txt
+4,2020,paper,Meta-Learning Backpropagation And Improving It,Louis Kirsch; Jürgen Schmidhuber,,,metalearn2020.txt
+4,2020,paper,Meta-Learning of Compositional Task Distributions in Humans and Machines,Sreejan Kumar; Ishita Dasgupta; Jonathan D. Cohen; Nathaniel D. Daw; Thomas L. Griffiths,,,metalearn2020.txt
+4,2020,paper,Model-Agnostic Graph Regularization for Few-Shot Learning,Ethan Shen; Maria Brbic; Nicholas Monath; Jiaqi Zhai; Manzil Zaheer; Jure Leskovec,,,metalearn2020.txt
+4,2020,paper,Model-Based Meta-Reinforcement Learning for Flight with Suspended Payloads,Suneel Belkhale; Rachel Li; Gregory Kahn; Rowan McAllister; Roberto Calandra; Sergey Levine,,,metalearn2020.txt
+4,2020,paper,MPLP: Learning a Message Passing Learning Protocol,Ettore Randazzo; Eyvind Niklasson; Alexander Mordvintsev,,,metalearn2020.txt
+4,2020,paper,NAS-Bench-301 and the Case for Surrogate Benchmarks for Neural Architecture Search,Julien Siems; Lucas Zimmer; Arber Zela; Jovita Lukasik; Margret Keuper; Frank Hutter,,,metalearn2020.txt
+4,2020,paper,Pareto-efficient Acquisition Functions for Cost-Aware Bayesian Optimization,Gauthier Guinet; Valerio Perrone; Cedric Archambeau,,,metalearn2020.txt
+4,2020,paper,Prototypical Region Proposal Networks for Few-shot Localization and Classification,Elliott Skomski; Aaron Tuor; Andrew Avila; Lauren A. Phillips; Zachary New; Henry Kvinge; Courtney D. Corley; Nathan O. Hodas,,,metalearn2020.txt
+4,2020,paper,Putting Theory to Work: From Learning Bounds to Meta-Learning Algorithms,Quentin Bouniot; Ievgen Redko; Romaric Audigier; Angélique Loesch; Amaury Habrard,,,metalearn2020.txt
+4,2020,paper,Synthetic Petri Dish: A Novel Surrogate Model for Rapid Architecture Search,Aditya Rawal; Joel Lehman; Felipe Petroski Such; Jeff Clune; Kenneth O. Stanley,,,metalearn2020.txt
+4,2020,paper,Tailoring: encoding inductive biases by optimizing unsupervised objectives at prediction time,Ferran Alet; Maria Bauzá; Kenji Kawaguchi; Nurullah Giray Kuru; Tomás Lozano-Pérez; Leslie Pack Kaelbling,,,metalearn2020.txt
+4,2020,paper,Task Similarity Aware Meta Learning: Theory-inspired Improvement on MAML,Pan Zhou; Yingtian Zou; Xiao-Tong Yuan; Jiashi Feng; Caiming Xiong; Steven C. H. Hoi,,,metalearn2020.txt
+4,2020,session,Talks and panels,,,,metalearn2020.txt
+4,2020,talk,"Meta-learning neural architectures, initial weights, hyperparameters, and algorithm components",Frank Hutter,Talks and panels,,metalearn2020.txt
+4,2020,talk,Exploration in meta-reinforcement learning,Luisa Zintgraf,Talks and panels,,metalearn2020.txt
+4,2020,talk,Meta-Learning: Representations and Objectives,Timothy M. Hospedales,Talks and panels,,metalearn2020.txt
+4,2020,talk,General meta-learning,Louis Kirsch,Talks and panels,,metalearn2020.txt
+4,2020,talk,Creating diverse tasks to catalyze robot learning,Li Fei-Fei,Talks and panels,,metalearn2020.txt
+4,2020,talk,An inference perspective on meta-reinforcement learning,Kate Rakelly,Talks and panels,,metalearn2020.txt
+4,2020,talk,Decoupling Exploration and Exploitation in Meta-Reinforcement Learning without Sacrifices,Evan Liu,Talks and panels,,metalearn2020.txt
+4,2020,talk,Exploring Representation Learning for Flexible Few-Shot Tasks,Mengye Ren,Talks and panels,,metalearn2020.txt
+4,2020,talk,HyperVAE: Variational Hyper-Encoding Network,Phuoc Nguyen,Talks and panels,,metalearn2020.txt
+4,2020,talk,Learning Flexible Classifiers with Shot-CONditional Episodic (SCONE) Training,Eleni Triantafillou,Talks and panels,,metalearn2020.txt
+4,2020,talk,Learning in Low Resource Modalities via Cross-Modal Generalization,Paul Pu Liang,Talks and panels,,metalearn2020.txt
+4,2020,talk,Learning not to learn: Nature versus nurture in silico,Robert Lange,Talks and panels,,metalearn2020.txt
+4,2020,talk,MAster of PuPpets: Model-Agnostic Meta-Learning via Pre-trained Parameters for Natural Language Generation,ChienFu Lin,Talks and panels,,metalearn2020.txt
+4,2020,talk,Measuring few-shot extrapolation with program induction,Ferran Alet,Talks and panels,,metalearn2020.txt
+4,2020,talk,Meta-Learning Bayesian Neural Network Priors Based on PAC-Bayesian Theory,Jonas Rothfuss,Talks and panels,,metalearn2020.txt
+4,2020,talk,Meta-Learning Initializations for Image Segmentation,Sean Hendryx,Talks and panels,,metalearn2020.txt
+4,2020,talk,Meta-Learning via Hypernetworks,Dominic Zhao,Talks and panels,,metalearn2020.txt
+4,2020,talk,MobileDets: Searching for Object Detection Architecture for Mobile Accelerators,Yunyang Xiong,Talks and panels,,metalearn2020.txt
+4,2020,talk,Multi-Objective Multi-Fidelity Hyperparameter Optimization with Application to Fairness,Robin Schmucker,Talks and panels,,metalearn2020.txt
+4,2020,talk,Open-Set Incremental Learning via Bayesian Prototypical Embeddings,John Willes,Talks and panels,,metalearn2020.txt
+4,2020,talk,Prior-guided Bayesian Optimization,Artur Souza,Talks and panels,,metalearn2020.txt
+4,2020,talk,Similarity of classification tasks,Cuong C Nguyen,Talks and panels,,metalearn2020.txt
+4,2020,talk,Task Meta-Transfer from Limited Parallel Labels,Yiren Jian,Talks and panels,,metalearn2020.txt
+4,2020,talk,Training more effective learned optimizers,Luke Metz,Talks and panels,,metalearn2020.txt
+4,2020,talk,Towards Meta-Algorithm Selection,Alexander Tornede,Talks and panels,,metalearn2020.txt
+4,2020,talk,Uniform Priors for Meta-Learning,Samarth Sinha,Talks and panels,,metalearn2020.txt
+4,2020,session,Organizers,,,,metalearn2020.txt
+4,2020,talk,Organizing committee,Jane Wang (organizer); Joaquin Vanschoren (organizer); Erin Grant (organizer); Jonathan Richard Schwarz (organizer); Francesco Visin (organizer); Jeff Clune (organizer); Roberto Calandra (organizer),Organizers,,metalearn2020.txt
+5,2021,paper,Meta-Learning Reliable Priors in the Function Space,Jonas Rothfuss; Dominique Heyn; jinfan Chen; Andreas Krause,,,metalearn2021.txt
+5,2021,paper,Bootstrapped Meta-Learning,Sebastian Flennerhag; Yannick Schroecker; Tom Zahavy; Hado van Hasselt; David Silver; Satinder Singh,,,metalearn2021.txt
+5,2021,paper,Offline Meta-Reinforcement Learning with Online Self-Supervision,Vitchyr Pong; Ashvin Nair; Laura Smith; Catherine Huang; Sergey Levine,,,metalearn2021.txt
+5,2021,paper,Meta-learning from sparse recovery,Beicheng Lou; Nathan Zhao; Jiahui Wang,,,metalearn2021.txt
+5,2021,paper,Open-Ended Learning Strategies for Learning Complex Locomotion Skills,Fangqin Zhou; Joaquin Vanschoren,,,metalearn2021.txt
+5,2021,paper,Neural Processes with Stochastic Attention: Paying more attention to the context dataset,Mingyu Kim; KyeongRyeol Go; Se-Young Yun,,,metalearn2021.txt
+5,2021,paper,Transformers Can Do Bayesian-Inference By Meta-Learning on Prior-Data,Samuel Müller; Noah Hollmann; Sebastian Pineda Arango; Josif Grabocka; Frank Hutter,,,metalearn2021.txt
+5,2021,paper,On the Practical Consistency of Meta-Reinforcement Learning Algorithms,Zheng Xiong; Luisa Zintgraf; Jacob Beck; Risto Vuorio; Shimon Whiteson,,,metalearn2021.txt
+5,2021,paper,Understanding Catastrophic Forgetting and Remembering in Continual Learning with Optimal Relevance Mapping,prakhar kaushik; Adam Kortylewski; Alex Gain; Alan Yuille,,,metalearn2021.txt
+5,2021,paper,Few Shot Image Generation via Implicit Autoencoding of Support Sets,Shenyang Huang; Kuan-Chieh Wang; Guillaume Rabusseau; Alireza Makhzani,,,metalearn2021.txt
+5,2021,paper,Meta-learning inductive biases of learning systems with Gaussian processes,Michael Li; Erin Grant; Thomas L. Griffiths,,,metalearn2021.txt
+5,2021,paper,DARTS without a Validation Set: Optimizing the Marginal Likelihood,Miroslav Fil; Robin Ru; Clare Lyle; Yarin Gal,,,metalearn2021.txt
+5,2021,paper,Curriculum Meta-Learning for Few-shot Classification,Emmanouil Stergiadis; Priyanka Agrawal; Oliver Squire,,,metalearn2021.txt
+5,2021,paper,Transfer Learning for Bayesian HPO with End-to-End Landmark Meta-Features,Hadi Jomaa; Sebastian Pineda Arango; Lars Schmidt-Thieme; Josif Grabocka,,,metalearn2021.txt
+5,2021,paper,Successor Feature Neural Episodic Control,David Emukpere; Xavier Alameda-Pineda; Chris Reinke,,,metalearn2021.txt
+5,2021,paper,FedMix: A Simple and Communication-Efficient Alternative to Local Methods in Federated Learning,Elnur Gasanov; Ahmed Khaled Ragab Bayoumi; Samuel Horváth; Peter Richtarik,,,metalearn2021.txt
+5,2021,paper,Studying BatchNorm Learning Rate Decay on Meta-Learning Inner-Loop Adaptation,Alexander Wang; Sasha (Alexandre) Doubov; Gary Leung,,,metalearn2021.txt
+5,2021,paper,Effect of diversity in Meta-Learning,Ramnath Kumar; Tristan Deleu; Yoshua Bengio,,,metalearn2021.txt
+5,2021,paper,How to distribute data across tasks for meta-learning?,Alexandru Cioba; Michael Bromberg; Qian Wang; RITWIK NIYOGI; Georgios Batzolis; Jezabel Garcia; Da-shan Shiu; Alberto Bernacchia,,,metalearn2021.txt
+5,2021,paper,Unsupervised Meta-Learning via Latent Space Energy-based Model of Symbol Vector Coupling,Bo Pang; Deqian Kong; Ying Nian Wu,,,metalearn2021.txt
+5,2021,paper,A Nested Bi-level Optimization Framework for Robust Few Shot Learning,Krishnateja Killamsetty; Changbin Li; Chen Zhao; Rishabh Iyer; Feng Chen,,,metalearn2021.txt
+5,2021,paper,Introducing Symmetries to Black Box Meta Reinforcement Learning,Louis Kirsch; Sebastian Flennerhag; Hado van Hasselt; Abram Friesen; Junhyuk Oh; Yutian Chen,,,metalearn2021.txt
+5,2021,paper,A Meta-Gradient Approach to Learning Cooperative Multi-Agent Communication Topology,Qi Zhang; Dingyang Chen,,,metalearn2021.txt
+5,2021,paper,Task Attended Meta-Learning for Few-Shot Learning,AROOF AIMEN; Bharat Ladrecha; Narayanan C Krishnan,,,metalearn2021.txt
+5,2021,paper,One Step at a Time: Pros and Cons of Multi-Step Meta-Gradient Reinforcement Learning,Clément Bonnet; Paul Caron; Thomas D Barrett; Ian Davies; Alexandre Laterre,,,metalearn2021.txt
+5,2021,paper,Skill-based Meta-Reinforcement Learning,Taewook Nam; Shao-Hua Sun; Karl Pertsch; Sung Ju Hwang; Joseph Lim,,,metalearn2021.txt
+5,2021,paper,Efficient Automated Online Experimentation with Multi-Fidelity,Steven Kleinegesse; Zhenwen Dai; Andreas Damianou; Kamil Ciosek; Federico Tomasi,,,metalearn2021.txt
+5,2021,paper,Sign-MAML: Efficient Model-Agnostic Meta-Learning by SignSGD,Chen Fan; Parikshit Ram; Sijia Liu,,,metalearn2021.txt
+5,2021,paper,A Preliminary Study on the Feature Representations of Transfer Learning and Gradient-Based Meta-Learning Techniques,Mike Huisman; Jan van Rijn; Aske Plaat,,,metalearn2021.txt
+5,2021,paper,On the Role of Pre-training for Meta Few-Shot Learning,Chia-You Chen; Hsuan-Tien Lin; Masashi Sugiyama; Gang Niu,,,metalearn2021.txt
+5,2021,paper,Contrastive Embedding of Structured Space for Bayesian Optimization,Josh Tingey; Ciarán Lee; Zhenwen Dai,,,metalearn2021.txt
+5,2021,paper,Hierarchical Few-Shot Generative Models,Giorgio Giannone; Ole Winther,,,metalearn2021.txt
+5,2021,session,Talks and panels,,,,metalearn2021.txt
+5,2021,talk,Talk,Ying Wei,Talks and panels,,metalearn2021.txt
+5,2021,talk,Talk,Carlo Ciliberto,Talks and panels,,metalearn2021.txt
+5,2021,talk,Talk,Mihaela van der Schaar,Talks and panels,,metalearn2021.txt
+5,2021,talk,Talk,Nan Rosemary Ke,Talks and panels,,metalearn2021.txt
+5,2021,talk,Talk,Luke Metz,Talks and panels,,metalearn2021.txt
+5,2021,talk,Talk,Eleni Triantafillou,Talks and panels,,metalearn2021.txt
+5,2021,talk,Variational Task Encoders for Model-Agnostic Meta-Learning,Joaquin Vanschoren,Talks and panels,,metalearn2021.txt
+5,2021,session,Organizers,,,,metalearn2021.txt
+5,2021,talk,Organizing committee,Erin Grant (organizer); Fabio Ferreira (organizer); Frank Hutter (organizer); Jonathan Richard Schwarz (organizer); Joaquin Vanschoren (organizer); Huaxiu Yao (organizer),Organizers,,metalearn2021.txt
+6,2022,paper,LOTUS: Learning to learn with Optimal Transport in Unsupervised Scenarios,prabhant singh; Joaquin Vanschoren,,,metalearn2022.txt
+6,2022,paper,Test-time adaptation with slot-centric models,Mihir Prabhudesai; Sujoy Paul; Sjoerd van Steenkiste; Mehdi S. M. Sajjadi; Anirudh Goyal; Deepak Pathak; Katerina Fragkiadaki; Gaurav Aggarwal; Thomas Kipf,,,metalearn2022.txt
+6,2022,paper,Meta-Learning Makes a Better Multimodal Few-shot Learner,Ivona Najdenkoska; Xiantong Zhen; Marcel Worring,,,metalearn2022.txt
+6,2022,paper,Efficient Bayesian Learning Curve Extrapolation using Prior-Data Fitted Networks,Steven Adriaensen; Herilalaina Rakotoarison; Samuel Müller; Frank Hutter,,,metalearn2022.txt
+6,2022,paper,Adversarial Cheap Talk,Chris Lu; Timon Willi; Alistair Letcher; Jakob Foerster,,,metalearn2022.txt
+6,2022,paper,Achieving a Better Stability-Plasticity Trade-off via Auxiliary Networks in Continual Learning,Sanghwan Kim; Lorenzo Noci; Antonio Orvieto; Thomas Hofmann,,,metalearn2022.txt
+6,2022,paper,Optimistic Meta-Gradients,Sebastian Flennerhag; Tom Zahavy; Brendan O'Donoghue; Hado van Hasselt; András György; Satinder Singh,,,metalearn2022.txt
+6,2022,paper,Transfer NAS with Meta-learned Bayesian Surrogates,Gresa Shala; Thomas Elsken; Frank Hutter; Josif Grabocka,,,metalearn2022.txt
+6,2022,paper,Gray-Box Gaussian Processes for Automated Reinforcement Learning,Gresa Shala; André Biedenkapp; Frank Hutter; Josif Grabocka,,,metalearn2022.txt
+6,2022,paper,AutoRL-Bench 1.0,Gresa Shala; Sebastian Pineda Arango; André Biedenkapp; Frank Hutter; Josif Grabocka,,,metalearn2022.txt
+6,2022,paper,PersA-FL: Personalized Asynchronous Federated Learning,M. Taha Toghani; Soomin Lee; Cesar Uribe,,,metalearn2022.txt
+6,2022,paper,Bayesian Optimization with a Neural Network Meta-learned on Synthetic Data Only,Samuel Müller; Sebastian Pineda Arango; Matthias Feurer; Josif Grabocka; Frank Hutter,,,metalearn2022.txt
+6,2022,paper,Recommendation for New Drugs with Limited Prescription Data,Zhenbang Wu; Huaxiu Yao; Zhe Su; David Liebovitz; Lucas Glass; James Zou; Chelsea Finn; Jimeng Sun,,,metalearn2022.txt
+6,2022,paper,Towards Automated Design of Bayesian Optimization via Exploratory Landscape Analysis,Carolin Benjamins; Anja Jankovic; Elena Raponi; Koen van der Blom; Marius Lindauer; Carola Doerr,,,metalearn2022.txt
+6,2022,paper,One-Shot Optimal Design for Gaussian Process Analysis of Randomized Experiments,Jelena Markovic; Qing Feng; Eytan Bakshy,,,metalearn2022.txt
+6,2022,paper,Learning to Prioritize Planning Updates in Model-based Reinforcement Learning,Brad Burega; John Martin; Michael Bowling,,,metalearn2022.txt
+6,2022,paper,GraViT-E: Gradient-based Vision Transformer Search with Entangled Weights,Rhea Sukthanker; Arjun Krishnakumar; sharat patil; Frank Hutter,,,metalearn2022.txt
+6,2022,paper,Expanding the Deployment Envelope of Behavior Prediction via Adaptive Meta-Learning,Boris Ivanovic; James Harrison; Marco Pavone,,,metalearn2022.txt
+6,2022,paper,PriorBand: HyperBand + Human Expert Knowledge,Neeratyoy Mallik; Carl Hvarfner; Danny Stoll; Maciej Janowski; Edward Bergman; Marius Lindauer; Luigi Nardi; Frank Hutter,,,metalearn2022.txt
+6,2022,paper,The Curse of Low Task Diversity: On the Failure of Transfer Learning to Outperform MAML and Their Empirical Equivalence,Brando Miranda; Patrick Yu; Yu-Xiong Wang; Sanmi Koyejo,,,metalearn2022.txt
+6,2022,paper,Towards Discovering Neural Architectures from Scratch,Simon Schrodi; Danny Stoll; Robin Ru; Rhea Sukthanker; Thomas Brox; Frank Hutter,,,metalearn2022.txt
+6,2022,paper,HyperSound: Generating Implicit Neural Representations of Audio Signals with Hypernetworks,Filip Szatkowski; Karol J. Piczak; Przemysław Spurek; Jacek Tabor; Tomasz Trzcinski,,,metalearn2022.txt
+6,2022,paper,On the Importance of Architectures and Hyperparameters for Fairness in Face Recognition,Samuel Dooley; Rhea Sukthanker; John Dickerson; Colin White; Frank Hutter; Micah Goldblum,,,metalearn2022.txt
+6,2022,paper,Few-Shot Calibration of Set Predictors via Meta-Learned Cross-Validation-Based Conformal Prediction,Sangwoo Park; Kfir M. Cohen; Osvaldo Simeone,,,metalearn2022.txt
+6,2022,paper,Multi-objective Tree-structured Parzen Estimator Meets Meta-learning,Shuhei Watanabe; Noor Awad; Masaki Onishi; Frank Hutter,,,metalearn2022.txt
+6,2022,paper,Unsupervised Meta-learning via Few-shot Pseudo-supervised Contrastive Learning,Huiwon Jang; Hankook Lee; Jinwoo Shin,,,metalearn2022.txt
+6,2022,paper,Uncertainty-Aware Meta-Learning for Multimodal Task Distributions,Cesar Almecija; Apoorva Sharma; Young-Jin Park; Navid Azizan,,,metalearn2022.txt
+6,2022,paper,Lightweight Prompt Learning with General Representation for Rehearsal-free Continual Learning,Hyunhee Chung; Kyung Ho Park,,,metalearn2022.txt
+6,2022,paper,Meta-RL for Multi-Agent RL: Learning to Adapt to Evolving Agents,Matthias Gerstgrasser; David Parkes,,,metalearn2022.txt
+6,2022,paper,Neural Architecture for Online Ensemble Continual Learning,Mateusz Wójcik; Witold Kościukiewicz; Adam Gonczarek; Tomasz Kajdanowicz,,,metalearn2022.txt
+6,2022,paper,Meta-Learning via Classifier(-free) Guidance,Elvis Nava; Seijin Kobayashi; Yifei Yin; Robert Katzschmann; Benjamin F. Grewe,,,metalearn2022.txt
+6,2022,paper,MARS: Meta-learning as score matching in the function space,Kruno Lehman; Jonas Rothfuss; Andreas Krause,,,metalearn2022.txt
+6,2022,paper,Debiasing Meta-Gradient Reinforcement Learning by Learning the Outer Value Function,Clément Bonnet; Laurence Midgley; Alexandre Laterre,,,metalearn2022.txt
+6,2022,paper,GramML: Exploring Context-Free Grammars with Model-Free Reinforcement Learning,Hernan C. Vazquez; Jorge Sanchez; Rafael Carrascosa,,,metalearn2022.txt
+6,2022,paper,Efficient Queries Transformer Neural Processes,Leo Feng; Hossein Hajimirsadeghi; Yoshua Bengio; Mohamed Osama Ahmed,,,metalearn2022.txt
+6,2022,paper,Meta-learning of Black-box Solvers Using Deep Reinforcement Learning,Cedric Malherbe; Aladin Virmaux; Ludovic Dos Santos; Sofian Chaybouti,,,metalearn2022.txt
+6,2022,paper,Contextual Squeeze-and-Excitation,Massimiliano Patacchiola; John Bronskill; Aliaksandra Shysheya; Katja Hofmann; Sebastian Nowozin; Richard Turner,,,metalearn2022.txt
+6,2022,paper,Conditional Neural Processes for Molecules,Miguel Garcia-Ortegon; Andreas Bender; Sergio Bacallado,,,metalearn2022.txt
+6,2022,paper,Meta-Learning General-Purpose Learning Algorithms with Transformers,Louis Kirsch; Luke Metz; James Harrison; Jascha Sohl-Dickstein,,,metalearn2022.txt
+6,2022,paper,Betty: An Automatic Differentiation Library for Multilevel Optimization,Sang Keun Choe; Willie Neiswanger; Pengtao Xie; Eric Xing,,,metalearn2022.txt
+6,2022,paper,FiT: Parameter Efficient Few-shot Transfer Learning,Aliaksandra Shysheya; John Bronskill; Massimiliano Patacchiola; Sebastian Nowozin; Richard Turner,,,metalearn2022.txt
+6,2022,paper,Topological Continual Learning with Wasserstein Distance and Barycenter,Tananun Songdechakraiwut; Xiaoshuang Yin; Barry Van Veen,,,metalearn2022.txt
+6,2022,paper,Multiple Modes for Continual Learning,Siddhartha Datta; Nigel Shadbolt,,,metalearn2022.txt
+6,2022,paper,Interpolating Compressed Parameter Subspaces,Siddhartha Datta; Nigel Shadbolt,,,metalearn2022.txt
+6,2022,paper,HARRIS: Hybrid Ranking and Regression Forests for Algorithm Selection,Lukas Fehring; Jonas Hanselle; Alexander Tornede,,,metalearn2022.txt
+6,2022,session,Organizers,,,,metalearn2022.txt
+6,2022,talk,Organizing committee,Huaxiu Yao (organizer); Eleni Triantafillou (organizer); Fabio Ferreira (organizer); Joaquin Vanschoren (organizer); Qi Lei (organizer),Organizers,,metalearn2022.txt

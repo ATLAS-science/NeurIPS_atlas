@@ -1,0 +1,43 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,Specialization after Generalization: Towards Understanding Test-Time Training in Foundation Models,Jonas Hübotter; Patrik Wolf; Aleksandr Shevchenko; Dennis Jüni; Andreas Krause; Gil Kur,,,ccfm2025.txt
+1,2025,paper,Do Language Models Robustly Acquire New Knowledge?,Harshay Shah; Badih Ghazi; Yangsibo Huang; Ravi Kumar; Da Yu; Chiyuan Zhang,,,ccfm2025.txt
+1,2025,paper,CurLL: Curriculum Learning of Language Models,Pavan Kalyan Tankala; Shubhra Mishra; Satya Lokam; Navin Goyal,,,ccfm2025.txt
+1,2025,paper,Per-Axis Weight Deltas for Frequent Model Updates,Stefan Kuyumdzhiev; Radostin Cholakov,,,ccfm2025.txt
+1,2025,paper,IPA: An Information-Preserving Input Projection Framework for Model Adaptation,Yuan Yin; Shashanka Venkataramanan; Tuan-Hung VU; Andrei Bursuc; Matthieu Cord,,,ccfm2025.txt
+1,2025,paper,Pre-training Limited Memory Language Models with Internal and External Knowledge,Linxi Zhao; Sofian Zalouk; Christian Belardi; Justin Lovelace; Jin Zhou; Kilian Weinberger; Yoav Artzi; Jennifer Sun,,,ccfm2025.txt
+1,2025,paper,RL's Razor: Why On-Policy Reinforcement Learning Forgets Less,Idan Shenfeld; Jyo Pari; Pulkit Agrawal,,,ccfm2025.txt
+1,2025,paper,HyperAdapt: Simple High-Rank Adaptation,Abel Gurung; Joseph Campbell,,,ccfm2025.txt
+1,2025,paper,Balancing Synthetic Data and Replay for Enhancing Task-Specific Capabilities,Urs Spiegelhalter; Jörg Franke; Frank Hutter,,,ccfm2025.txt
+1,2025,paper,Revisiting Warm-Start Training: No Generalization Loss under Standard Training Schemes,Hongjoon Ahn; Jinu Hyeon; Hyeonseop Shin; Taesup Moon,,,ccfm2025.txt
+1,2025,paper,PTPP-Aware Adaptation Scaling Laws: Predicting Domain-Adaptation Performance at Unseen Pre-Training Budgets,Etienne Goffinet; Shane Bergsma; Avraham Sheinin; Natalia Vassilieva; Preslav Nakov; Gurpreet Gosal,,,ccfm2025.txt
+1,2025,paper,Retrieval Capabilities of Large Language Models Scale with Pretraining FLOPs,Jacob Portes; Connor Jennings; Erica Yuen; Sasha Doubov; Michael Carbin,,,ccfm2025.txt
+1,2025,paper,Continuous Self-Improvement of Large Language Models by Test-time Training with Verifier-Driven Sample Selection,Mohammad Mahdi Moradi; Hossam Amer; Sudhir Mudur; Weiwei Zhang; Yang Liu; Walid Ahmed,,,ccfm2025.txt
+1,2025,paper,ELLA: Efficient Lifelong Learning for Adapters in Large Language Models,Shristi Das Biswas; Yue Zhang; Anwesan Pal; Radhika Bhargava; Kaushik Roy,,,ccfm2025.txt
+1,2025,paper,Robust LLM Unlearning with MUDMAN: Meta-Unlearning with Disruption Masking And Normalization,Filip Sondej; Yushi Yang; Mikolaj Kniejski; Marcel Windys,,,ccfm2025.txt
+1,2025,paper,TEMPiRL: Foundational Compounding Temporal Drift Theory for Temporal-Graph Adaptation in Large Language Models,Arnav Sharma; Karthik Srikumar,,,ccfm2025.txt
+1,2025,paper,Exploring Continual Distillation of Teachers from Different Domains,Nicolas MICHEL; Maorong Wang; Jiangpeng He; Toshihiko Yamasaki,,,ccfm2025.txt
+1,2025,paper,Exploring The Effectiveness of Test Time Learning In LLMs for Long Contexts,Nizar Islah; Irina Rish; Eilif B. Muller,,,ccfm2025.txt
+1,2025,paper,EWC-Guided Diffusion Replay for Exemplar-Free Continual Learning in Medical Imaging,Anoushka Harit; William Prew; Zhongtian Sun; Florian Markowetz,,,ccfm2025.txt
+1,2025,paper,Continual Pre-training of MoEs: How robust is your router?,Benjamin Thérien; Charles-Étienne Joseph; Zain Sarwar; Ashwinee Panda; Anirban Das; Shi-Xiong Zhang; Stephen Rawls; Sambit Sahu; Eugene Belilovsky; Irina Rish,,,ccfm2025.txt
+1,2025,paper,Sample-Efficient Parametric Learning from Natural Language,Parth Asawa; Alex Dimakis; Matei A Zaharia,,,ccfm2025.txt
+1,2025,paper,"Unlearning That Lasts: Utility-Preserving, Robust, and almost Irreversible Forgetting in LLMs",Naman Deep Singh; Maximilian Mueller; Francesco Croce; Matthias Hein,,,ccfm2025.txt
+1,2025,paper,Continual Learning of Domain Knowledge from Human Feedback in Text-to-SQL,Thomas Cook; Kelly Patel; Sivapriya Vellaichamy; Saba Rahimi; Zhen Zeng; Sumitra Ganesh,,,ccfm2025.txt
+1,2025,paper,Information-Geometric Perspectives on Merging Variational Foundation Models,Nour Jamoussi; Giuseppe Serra; Photios Stavrou; Marios Kountouris,,,ccfm2025.txt
+1,2025,paper,Embedding‑to‑Prefix: Continual Personalization with Large Language Models,Bernd Huber; Ghazal Fazelnia; Andreas Damianou; Sebastian Peleato; Maksym Lefarov; Praveen Chandar; Marco Nadai; Mounia Lalmas; Paul Bennett,,,ccfm2025.txt
+1,2025,paper,Harnessing Quantum Principles for Parameter-Efficient Continual Learning,Xiaobing Yu; Weiwei Ma; Jin Yang; Peijie Qiu; Xiao Wu; Pan Xiao; Xiaofeng Liu,,,ccfm2025.txt
+1,2025,paper,When Less is More: 8-bit Quantization Improves Continual Learning in Large Language Models,Michael Zhang; Rishi Ruia; Arnav Kewalram; Saathvik Dharmapuram; Utkarsh Sharma; Kevin Zhu,,,ccfm2025.txt
+1,2025,paper,Vocabulary Customization for Efficient Domain‑Specific LLM Deployment,Christian Herold; Michael Kozielski; Nicholas Santavas; Yannick Versley; Shahram Khadivi,,,ccfm2025.txt
+1,2025,paper,Curriculum Learning as Transport: Training Along Wasserstein Geodesics,Changho Shin; David Alvarez-Melis,,,ccfm2025.txt
+1,2025,paper,Sculpting [CLS] Features for Foundation Model-Based Class-Incremental Learning,Murat Onur Yildirim; Elif Yildirim; Joaquin Vanschoren,,,ccfm2025.txt
+1,2025,paper,Slim Adaptation Modules: A Simple yet Strong Baseline for Continual Foundation Models,Elif Yildirim; Murat Onur Yildirim; Joaquin Vanschoren,,,ccfm2025.txt
+1,2025,paper,Probe-Rewrite-Evaluate: A Workflow for Reliable Benchmarks and Quantifying Evaluation Awareness,Lang Xiong; Nishant Bhargava; Jeremy Chang; Jianhang Hong; Haihao Liu; Vasu Sharma; Kevin Zhu,,,ccfm2025.txt
+1,2025,paper,When Data Falls Short: Grokking Below the Critical Threshold,Vaibhav Singh; Eugene Belilovsky; RAHAF ALJUNDI,,,ccfm2025.txt
+1,2025,paper,Mapping Post-Training Forgetting in Language Models at Scale,Jackson Harmon; Andreas Hochlehnert; Matthias Bethge; Ameya Prabhu,,,ccfm2025.txt
+1,2025,session,Talks and panels,,,,ccfm2025.txt
+1,2025,invited,Yiran Huang & Zeynep Akata (Technical University of Munich) -- Title: The Asymmetry of Adaptation: Reverse-Engineering Multimodal In-Context Learning,Zeynep Akata,Talks and panels,,ccfm2025.txt
+1,2025,invited,From Continual Pretraining to Cross-Modal Transfer,Irina Rish,Talks and panels,,ccfm2025.txt
+1,2025,invited,Towards Open Datasets for Training AI Agents,Ludwig Schmidt,Talks and panels,,ccfm2025.txt
+1,2025,invited,Continual Learning Beyond Forgetting: Updating Foundation Models Efficiently,Christopher Kanan,Talks and panels,,ccfm2025.txt
+1,2025,invited,Vaggelis Dorovatas and Rahaf Aljundi (Toyoto Motor Europe) -- Title: Memory as the Missing Piece in Continual Learning,RAHAF ALJUNDI,Talks and panels,,ccfm2025.txt
+1,2025,session,Organizers,,,,ccfm2025.txt
+1,2025,talk,Organizing committee,Fartash Faghri (organizer); Jessica Echterhoff (organizer); Jeffrey Li (organizer); Saurabh Garg (organizer); Amal Rannen-Triki (organizer); Sayna Ebrahimi (organizer),Organizers,,ccfm2025.txt

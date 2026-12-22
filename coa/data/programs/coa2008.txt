@@ -1,0 +1,26 @@
+# Causality 2008 2008, held with NeurIPS 2008
+# source: https://neurips.cc/Conferences/2008/Schedule?showEvent=1040 (read 2026-12-22)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+Causal Inference | Judea Pearl {Judea Pearl Dblppxjudeapearl}
+Learning Causal Models That Make Correct Manipulation Predictions | Mark Voortman {Mark Voortman Dblpgixfga}; Denver Dash {Denver Dash Dblpbjxbbgh}; Marek J. Druzdzel {Marek J. Druzdzel Dblpdxmarekjdruzdzel}
+When causality matters for prediction | Robert E. Tillman {Robert E. Tillman Dblpdixgdff}; Peter Spirtes {Peter Spirtes Dblpihxdffa}
+Distinguishing between cause and effect | Joris M. Mooij {Joris M. Mooij Dblpaixfgji}; Dominik Janzing {Dominik Janzing Dblpbhxgcia}
+Bayesian Algorithms for Causal Data Mining | Subramani Mani {Subramani Mani Dblpbcxdbcf}; Constantin F. Aliferis {Constantin F. Aliferis Dblpigxchhb}; Alexander R. Statnikov {Alexander R. Statnikov Dblpfhxedeg}
+Fast Committee-Based Structure Learning | Ernest Mwebaze {Ernest Mwebaze Dblpcdxicjh}; John A. Quinn {John A. Quinn Dblpbexcijf}
+Causality Challenge: Benchmarking relevant signal components for effective monitoring and process control | Michael McCann {Michael McCann Dblphfxeaeb}; Yuhua Li {Yuhua Li Dblphjxfhjgyb}; Liam P. Maguire {Liam P. Maguire Dblpaixfeif}; Adrian Johnston {Adrian Johnston Dblpafxjdib}
+Nonlinear acyclic causal models | Kun Zhang {Kun Zhang Dblpjgxdbbfyb}; Aapo Hyvärinen {Aapo Hyvärinen Dblpfgxdgcd}
+Recovering Cyclic Causal Structure | Sleiman Itani {Sleiman Itani Dblphexhbeb}; Mesrob I. Ohannessian {Mesrob I. Ohannessian Dblphhxhicd}; Karen Sachs {Karen Sachs Dblpcaxgehd}; Garry P. Nolan {Garry P. Nolan Dblpdbxffdc}; Munther A. Dahleh {Munther A. Dahleh Dblpcexcfec}
+Sparse Causal Discovery in Multivariate Time Series | Stefan Haufe {Stefan Haufe Dblphjxdhah}; Klaus-Robert Müller {Klaus-Robert Müller Dblpmxkrmuller}; Guido Nolte {Guido Nolte Dblpbbxcaai}; Nicole Krämer {Nicole Krämer Dblpjfxfgge}
+Discover Local Causal Network around a Target to a Given Depth | You Zhou {You Zhou Dblpcaxcbgfyb}; Changzhang Wang {Changzhang Wang Dblpifxjdia}; Jianxin Yin {Jianxin Yin Dblpgbxjdibyb}; Zhi Geng {Zhi Geng Dblpbexdhbd}
+Causal Discovery as a Game | Frederick Eberhardt {Frederick Eberhardt Dblphjxdfdh}
+Causal learning without DAGs | David Duvenaud {David Duvenaud Dblpigxjdia}; Daniel Eaton {Daniel Eaton Dblpdhxcfjc}; Kevin P. Murphy {Kevin P. Murphy Dblpcgxcfjj}; Mark Schmidt {Mark Schmidt Dblpdfxcgdi}
+The Use of Bernoulli Mixture Models for Identifying Corners of a Hypercube and Extracting Boolean Rules From Data | Mehreen Saeed {Mehreen Saeed Dblpijxedcj}
+Inference of Graphical Causal Models: Representing the Meaningful Information of Probability Distributions | Jan Lemeire {Jan Lemeire Dblpigxdhbi}; Kris Steenhaut {Kris Steenhaut Dblpijxbjdf}
+Beware of the DAG! | A. Philip Dawid {A. Philip Dawid Dblpgfxffie}
+TIED: An Artificially Simulated Dataset with Multiple Markov Boundaries | Alexander R. Statnikov {Alexander R. Statnikov Dblpfhxedeg}; Constantin F. Aliferis {Constantin F. Aliferis Dblpigxchhb}
+Causality: Objectives and Assessment | Isabelle Guyon {Isabelle Guyon Dblpdbxgbhg}; Dominik Janzing {Dominik Janzing Dblpbhxgcia}; Bernhard Schölkopf {Bernhard Schölkopf Dblpjhxbbj}
+SIGNET: Boolean Rile Deetermination for Abscisic Acid Signaling | Jerry Jenkins {Jerry Jenkins Dblphaxebhb}
+Comparison of Granger Causality and Phase Slope Index | Guido Nolte {Guido Nolte Dblpbbxcaai}; Andreas Ziehe {Andreas Ziehe Dblpcjxghac}; Nicole Krämer {Nicole Krämer Dblpjfxfgge}; Florin Popescu {Florin Popescu Dblpcbxchba}; Klaus-Robert Müller {Klaus-Robert Müller Dblpmxkrmuller}
+Reverse Engineering of Asynchronous Boolean Networks | Cheng Zheng {Cheng Zheng Dblpdhxbha}; Zhi Geng {Zhi Geng Dblpbexdhbd}
+@session Organizers |
+@talk Organizing committee | Isabelle Guyon {Isabelle Guyon Dblpdbxgbhg} [organizer]; Dominik Janzing {Dominik Janzing Dblpbhxgcia} [organizer]; Bernhard Schölkopf {Bernhard Schölkopf Dblpjhxbbj} [organizer]

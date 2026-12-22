@@ -1,0 +1,136 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,Irreducible Curriculum for Language Model Pretraining,Simin Fan; Martin Jaggi,,,attrib2023.txt
+1,2023,paper,Evaluating the Utility of Model Explanations for Model Development,Shawn Im; Jacob Andreas; Yilun Zhou,,,attrib2023.txt
+1,2023,paper,Why do landscape diagnostics matter? Pinpointing the failure mode of generalization,Yefan Zhou; Jianlong Chen; Qinxue Cao; Konstantin Schürholt; Yaoqing Yang,,,attrib2023.txt
+1,2023,paper,The Importance of Prompt Tuning for Automated Neuron Explanations,Justin Lee; Tuomas Oikarinen; Arjun Chatha; Keng-Chi Chang; Yilan Chen; Lily Weng,,,attrib2023.txt
+1,2023,paper,Copy Suppression: Comprehensively Understanding an Attention Head,Callum McDougall; Arthur Conmy; Cody Rushing; Tom McGrath; Neel Nanda,,,attrib2023.txt
+1,2023,paper,Does It Know?: Probing and Benchmarking Uncertainty in Language Model Latent Beliefs,Brian Huang; Joe Kwon,,,attrib2023.txt
+1,2023,paper,Attribution Patching Outperforms Automated Circuit Discovery,Aaquib Syed; Can Rager; Arthur Conmy,,,attrib2023.txt
+1,2023,paper,On the Support Vector Effect in DNNs: Rethinking Last Layer Sensitivity-based Instance Attribution,Syed Hasan Amin Mahmood; Rajiv Khanna,,,attrib2023.txt
+1,2023,paper,Training Dynamics of Contextual N-Grams in Language Models,Lucia Quirke; Lovis Heindrich; Wes Gurnee; Neel Nanda,,,attrib2023.txt
+1,2023,paper,SPADE: Sparsity-Guided Debugging for Deep Neural Networks,Arshia Soltani Moakhar; Eugenia Iofinova; Dan Alistarh,,,attrib2023.txt
+1,2023,paper,In Search of a Data Transformation that Accelerates Neural Field Training,Junwon Seo; Sangyoon Lee; Jaeho Lee,,,attrib2023.txt
+1,2023,paper,Automatic Discovery of Visual Circuits,Achyuta Rajaram; Neil Chowdhury; Antonio Torralba; Jacob Andreas; Sarah Schwettmann,,,attrib2023.txt
+1,2023,paper,Mining the Diamond Miner: Mechanistic Interpretability on the Video PreTraining Agent,Sonia Joseph; Artem Zholus; Mohammad Reza Samsami; Blake Richards,,,attrib2023.txt
+1,2023,paper,Threshold KNN-Shapley: A Linear-Time and Privacy-Friendly Approach to Data Valuation (Workshop Version),Jiachen (Tianhao) Wang; Yuqing Zhu; Yu-Xiang Wang; Ruoxi Jia; Prateek Mittal,,,attrib2023.txt
+1,2023,paper,Colour versus Shape Goal Misgeneralization in Reinforcement Learning: A Case Study,Karolis Ramanauskas; Özgür Şimşek,,,attrib2023.txt
+1,2023,paper,Adversarial Attacks on Neuron Interpretation via Activation Maximization,Alex Fulleringer; Geraldin Nanfack; Jonathan Marty; Michael Eickenberg; Eugene Belilovsky,,,attrib2023.txt
+1,2023,paper,"Divergence at the Interpolation Threshold: Identifying, Interpreting & Ablating the Sources of a Deep Learning Puzzle",Rylan Schaeffer; Zachary Robertson; Akhilan Boopathy; Mikail Khona; Ila Fiete; Andrey Gromov; Sanmi Koyejo,,,attrib2023.txt
+1,2023,paper,"The Reversal Curse: LLMs trained on ""A is B"" fail to learn ""B is A",Lukas Berglund; Meg Tong; Maximilian Kaufmann; Mikita Balesni; Asa Cooper Stickland; Tomasz Korbak; Owain Evans,,,attrib2023.txt
+1,2023,paper,The Geometry of Truth: Emergent Linear Structure in Large Language Model Representations of True/False Datasets,Samuel Marks; Max Tegmark,,,attrib2023.txt
+1,2023,paper,Language Models Linearly Represent Sentiment,Curt Tigges; Oskar John Hollinsworth; Atticus Geiger; Neel Nanda,,,attrib2023.txt
+1,2023,paper,Efficient Data Valuation for Weighted Nearest Neighbor Algorithms,Jiachen (Tianhao) Wang; Ruoxi Jia,,,attrib2023.txt
+1,2023,paper,How do language models bind entities in context?,Jiahai Feng; Jacob Steinhardt,,,attrib2023.txt
+1,2023,paper,Is This the Subspace You Are Looking for? An Interpretability Illusion for Subspace Activation Patching,Aleksandar Makelov; Georg Lange; Atticus Geiger; Neel Nanda,,,attrib2023.txt
+1,2023,paper,Object Detection in Deep Neural Networks Differs from Humans in the Periphery,Anne Harrington; Vasha DuTell; Mark Hamilton; Ayush Tewari; Simon Stent; Bill Freeman; Ruth Rosenholtz,,,attrib2023.txt
+1,2023,paper,Risk Aversion of Online Learning Algorithms,Andreas Haupt; Aroon Narayanan,,,attrib2023.txt
+1,2023,paper,"Tell, Don't Show: Internalized Reasoning influences how LLMs generalize",Alexander Meinke; Owain Evans,,,attrib2023.txt
+1,2023,paper,Formal Definition of Fingerprints Improves Attribution of Generative Models,Hae Jin Song; Mahyar Khayatkhoei; Wael Abd-Almageed,,,attrib2023.txt
+1,2023,paper,Attributing Learned Concepts in Neural Networks to Training Data,Nicholas Konz; Charles Godfrey; Madelyn Shapiro; Jonathan Tu; Henry Kvinge; Davis Brown,,,attrib2023.txt
+1,2023,paper,When Less is More: Investigating Data Pruning for Pretraining LLMs at Scale,Max Marion; Ahmet Üstün; Luiza A Pozzobon; Alex Wang; Marzieh Fadaee; Sara Hooker,,,attrib2023.txt
+1,2023,paper,A Simple and Efficient Baseline for Data Attribution on Images,Vasu Singla; Pedro Sandoval-Segura; Micah Goldblum; Jonas Geiping; Tom Goldstein,,,attrib2023.txt
+1,2023,paper,Shapley Interactions for Complex Feature Attribution,Divyansh Singhvi; Andrej Erkelens; Raghav Jain; Diganta Misra; Naomi Saphra,,,attrib2023.txt
+1,2023,paper,Sparse Autoencoders Find Highly Interpretable Features in Language Models,Hoagy Cunningham; Aidan Ewart; Logan Smith; Robert Huben; Lee Sharkey,,,attrib2023.txt
+1,2023,paper,"Successor Heads: Recurring, Interpretable Attention Heads In The Wild",Rhys Gould; Euan Ong; George Ogden; Arthur Conmy,,,attrib2023.txt
+1,2023,paper,Exploring Dataset-Scale Indicators of Data Quality,Benjamin Feuer; Chinmay Hegde,,,attrib2023.txt
+1,2023,paper,Self-Select: Optimizing Instruction Selection for Large Language Models,Alexander Kyimpopkin; Keshav Ramji,,,attrib2023.txt
+1,2023,paper,Speculative Behavior: An Approach to Large Language Model Evaluation and Optimization,Hernan C. Vazquez; Jorge Sánchez; Rafael Carrascosa,,,attrib2023.txt
+1,2023,paper,Unifying Corroborative and Contributive Attributions in Large Language Models,Theodora Worledge; Judy Hanwen Shen; Nicole Meister; Caleb Winston; Carlos Guestrin,,,attrib2023.txt
+1,2023,paper,Algorithm Selection with Priority Order for Instances,Zhamilya Saparova; Martin Lukac,,,attrib2023.txt
+1,2023,paper,Better than Balancing: Debiasing through Data Attribution,Saachi Jain; Kimia Hamidieh; Kristian Georgiev; Marzyeh Ghassemi; Aleksander Madry,,,attrib2023.txt
+1,2023,paper,Prototype Generation: Robust Feature Visualisation for Data Independent Interpretability,Arush Tagade; Jessica Rumbelow,,,attrib2023.txt
+1,2023,paper,Backtracking Mathematical Reasoning of Language Models to the Pretraining Data,Yasaman Razeghi; Hamish Ivison; Sameer Singh; Yanai Elazar,,,attrib2023.txt
+1,2023,paper,Intriguing Properties of Data Attribution on Diffusion Models,Xiaosen Zheng; Tianyu Pang; Chao Du; Jing Jiang; Min Lin,,,attrib2023.txt
+1,2023,paper,Forbidden Facts: An Investigation of Competing Objectives in Llama 2,Tony Wang; Miles Wang; Kaivalya Hariharan; Nir Shavit,,,attrib2023.txt
+1,2023,paper,Towards Best Practices of Activation Patching in Language Models: Metrics and Methods,Fred Zhang; Neel Nanda,,,attrib2023.txt
+1,2023,paper,Meta- (out-of-context) learning in neural networks,Dmitrii Krasheninnikov; Egor Krasheninnikov; Bruno Mlodozeniec; David Krueger,,,attrib2023.txt
+1,2023,paper,Transformer-based Causal Language Models from a Meta-Learning Perspective,Xinbo Wu; Lav Varshney,,,attrib2023.txt
+1,2023,paper,Outliers with Opposing Signals Have an Outsized Effect on Neural Network Optimization,Elan Rosenfeld; Andrej Risteski,,,attrib2023.txt
+1,2023,paper,Attention Lens: A Tool for Mechanistically Interpreting the Attention Head Information Retrieval Mechanism,Mansi Sakarvadia; Arham Khan; Aswathy Ajith; Daniel Grzenda; Nathaniel Hudson; André Bauer; Kyle Chard; Ian Foster,,,attrib2023.txt
+1,2023,paper,Estimating the Generalization in Deep Neural Networks via Sparsity,Yang Zhao; Hao Zhang; Xiuyuan Hu,,,attrib2023.txt
+1,2023,paper,Data Attribution for Segmentation Models,Albert Tam; Joshua Vendrow; Aleksander Madry,,,attrib2023.txt
+1,2023,paper,Summing Up the Facts: Additive Mechanisms behind Factual Recall in LLMs,Bilal Chughtai; Alan Cooney; Neel Nanda,,,attrib2023.txt
+1,2023,session,Organizers,,,,attrib2023.txt
+1,2023,talk,Organizing committee,Tolga Bolukbasi (organizer); Logan Engstrom (organizer); Kelvin Guu (organizer); Andrew Ilyas (organizer); Sam Park (organizer); Ellie Pavlick (organizer); Anders Søgaard (organizer),Organizers,,attrib2023.txt
+2,2024,paper,Loss-to-Loss Prediction: Language model scaling laws across datasets,David Brandfonbrener; Nikhil Anand; Nikhil Vyas; Eran Malach; Sham Kakade,,,attrib2024.txt
+2,2024,paper,You can remove GPT2's LayerNorm by fine-tuning,Stefan Heimersheim,,,attrib2024.txt
+2,2024,paper,Training on the Test Task Confounds Evaluation and Emergence,Ricardo Dominguez-Olmedo; Florian E. Dorner; Moritz Hardt,,,attrib2024.txt
+2,2024,paper,Toward Optimal Search and Retrieval for RAG,Alexandria Leto; Cecilia Aguerrebere; Ishwar Bhati; Theodore Willke; Mariano Tepper; Vy Vo,,,attrib2024.txt
+2,2024,paper,The Association Between Training Data and Text-to-Image Generation Capabilities,Preethi Seshadri; Yasaman Razeghi; Sameer Singh; Yanai Elazar,,,attrib2024.txt
+2,2024,paper,A Versatile Influence Function for Data Attribution with Non-Decomposable Loss,Junwei Deng; Weijing Tang; Jiaqi Ma,,,attrib2024.txt
+2,2024,paper,Adversarial Attacks on Data Attribution,Xinhe Wang; Pingbang Hu; Junwei Deng; Jiaqi Ma,,,attrib2024.txt
+2,2024,paper,U-shaped and Inverted-U Scaling behind Emergent Abilities of Large Language Models,Tung-Yu Wu; Melody Lo,,,attrib2024.txt
+2,2024,paper,BAKU: An Efficient Transformer for Multi-Task Policy Learning,Siddhant Haldar; Zhuoran Peng; Lerrel Pinto,,,attrib2024.txt
+2,2024,paper,Investigating Sensitive Directions in GPT-2: An Improved Baseline and Comparative Analysis of SAEs,Daniel Lee; Stefan Heimersheim,,,attrib2024.txt
+2,2024,paper,Data Attribution for Multitask Learning,Yiwen Tu; Ziqi Liu; Jiaqi Ma; Weijing Tang,,,attrib2024.txt
+2,2024,paper,Hessian Sets: Uncovering Feature Interactions in Image Classification,Ayushi Mehrotra; Dipkamal Bhusal; Nidhi Rastogi,,,attrib2024.txt
+2,2024,paper,Activation Monitoring: Advantages of Using Internal Representations for LLM Oversight,Oam Patel; Rowan Wang,,,attrib2024.txt
+2,2024,paper,Better Counterfactual Model Reasoning with Submodular Quadratic Component Models,Ari Karchmer; Seth Neel; Harshay Shah; Andrew Ilyas,,,attrib2024.txt
+2,2024,paper,Decoding Dark Matter: Specialized Sparse Autoencoders for Interpreting Rare Concepts in LLMs,Aashiq Muhamed; Jake Mendel; Lucius Bushnaq; Mona Diab; Virginia Smith,,,attrib2024.txt
+2,2024,paper,Investigating Language Model Dynamics using Meta-Tokens,Alok Shah; Khush Gupta; Keshav Ramji; Vedant Gaur,,,attrib2024.txt
+2,2024,paper,How Many Van Goghs Does It Take to Van Gogh? Finding the Imitation Threshold,Sahil Verma; Royi Rassin; Arnav Das; Gantavya Bhatt; Preethi Seshadri; Chirag Shah; Jeff A Bilmes; Hannaneh Hajishirzi; Yanai Elazar,,,attrib2024.txt
+2,2024,paper,Inconsistencies In Consistency Models: Better ODE Solving Does Not Imply Better Samples,Noël Vouitsis; Rasa Hosseinzadeh; Brendan Ross; Valentin Villecroze; Satya Krishna Gorti; Jesse Cresswell; Gabriel Loaiza-Ganem,,,attrib2024.txt
+2,2024,paper,Understanding Compute-Parameter Trade-offs in Sparse Mixture-of-Expert Language Models,Harshay Shah; Vimal Thilak; Dan Busbridge; Alaaeldin El-Nouby; Joshua Susskind; Samira Abnar,,,attrib2024.txt
+2,2024,paper,Attributing Mistakes to Individuals under Label Noise,Sujay Nagaraj; Yang Liu; Flavio Calmon; Berk Ustun,,,attrib2024.txt
+2,2024,paper,Pruning-based Data Selection and Network Fusion for Efficient Deep Learning,Humaira Kousar; Hasnain Irshad Bhatti; Jaekyun Moon,,,attrib2024.txt
+2,2024,paper,Algorithmic Phase Transitions in Large Language Models: A Mechanistic Case Study of Arithmetic,Alan Sun; Ethan Sun; Warren Shepard,,,attrib2024.txt
+2,2024,paper,Secret Seeds in Text-to-Image Diffusion Models,Katherine Xu; Lingzhi Zhang; Jianbo Shi,,,attrib2024.txt
+2,2024,paper,Influence-based Attributions can be Manipulated,Chhavi Yadav; Ruihan Wu; Kamalika Chaudhuri,,,attrib2024.txt
+2,2024,paper,Just Select Twice: Leveraging Low Quality Data to Improve Data Selection,Yifei Zhang; Yusen Jiao; Jiayi Chen; Jieyu Zhang; Frederic Sala,,,attrib2024.txt
+2,2024,paper,Generalization v.s. Memorization: Tracing Language Models’ Capabilities Back to Pretraining Data,Xinyi Wang; Antonis Antoniades; Yanai Elazar; Alfonso Amayuelas; Alon Albalak; Kexun Zhang; William Yang Wang,,,attrib2024.txt
+2,2024,paper,$\texttt{dattri}$: A Library for Efficient Data Attribution,Junwei Deng; Ting-Wei Li; Shiyuan Zhang; Shixuan Liu; Yijun Pan; Hao Huang; Xinhe Wang; Pingbang Hu; Xingjian Zhang; Jiaqi Ma,,,attrib2024.txt
+2,2024,paper,Latent Concept-based Explanation of NLP Models,Xuemin Yu; Fahim Dalvi; Nadir Durrani; Marzia Nouri; Hassan Sajjad,,,attrib2024.txt
+2,2024,paper,Using Influence Functions to Unlearn Poisons,Wenjie Li; Jiawei Li; Christian Schroeder de Witt; Ameya Prabhu; Amartya Sanyal,,,attrib2024.txt
+2,2024,paper,Efficient Ensembles Improve Training Data Attribution,Junwei Deng; Ting-Wei Li; Shichang (Ray) Zhang; Jiaqi Ma,,,attrib2024.txt
+2,2024,paper,Fast Training Dataset Attribution via In-Context Learning,Milad Fotouhi; Taha Bahadori; Oluwaseyi Feyisetan; Payman Arabshahi; David Heckerman,,,attrib2024.txt
+2,2024,paper,Between the Bars: Gradient-based Jailbreaks are Bugs that induce Features,Kaivalya Hariharan; Uzay Girit,,,attrib2024.txt
+2,2024,paper,Visual Reasoning Requires Rethinking Vision-Language Beyond Scaling,Haider Al-Tahan; Quentin Garrido; Randall Balestriero; Diane Bouchacourt; Caner Hazirbas; Mark Ibrahim,,,attrib2024.txt
+2,2024,paper,Interactive Semantic Interventions for VLMs: A Human-in-the-Loop Approach to Interpretability,Lukas Klein; Kenza Amara; Carsten Lüth; Hendrik Strobelt; Mennatallah El-Assady; Paul Jaeger,,,attrib2024.txt
+2,2024,paper,GPT-2 Through the Lens of Vector Symbolic Architectures,Johannes Knittel; Tushaar Gangavarapu; Hendrik Strobelt; Hanspeter Pfister,,,attrib2024.txt
+2,2024,paper,Understanding the Sources of Performance in Deep Drug Response Models,Nikhil Branson; Pedro Cutillas; Conrad Bessant,,,attrib2024.txt
+2,2024,paper,What's In My Big Data?,Yanai Elazar; Akshita Bhagia; Ian Magnusson; Abhilasha Ravichander; Dustin Schwenk; Alane Suhr; Evan Walsh; Dirk Groeneveld; Luca Soldaini; Sameer Singh; Hannaneh Hajishirzi; Noah Smith; Jesse Dodge,,,attrib2024.txt
+2,2024,paper,In Search of Forgotten Domain Generalization,Prasanna Mayilvahanan; Roland S. Zimmermann; Thaddäus Wiedemer; Evgenia Rusak; Attila Juhos; Matthias Bethge; Wieland Brendel,,,attrib2024.txt
+2,2024,paper,Quantifying Positional Biases in Text Embedding Models,Samarth Goel; Reagan Lee; Kannan Ramchandran,,,attrib2024.txt
+2,2024,paper,SCIURus: Shared Circuits for Interpretable Uncertainty Representations in Language Models,Carter Teplica; Yixin Liu; Arman Cohan; Tim G. J. Rudner,,,attrib2024.txt
+2,2024,paper,Attributing Statistics to Synthesis Quality in Correlation-Based Texture Models,Vasha DuTell; Anne Harrington; Zeyu Yun; Mark Hamilton; Christian Koevesdi; Edward Adelson; Bill Freeman; Ruth Rosenholtz,,,attrib2024.txt
+2,2024,paper,Weak-to-Strong Confidence Prediction,Yukai Yang; Tracy Zhu; Marco Morucci; Tim G. J. Rudner,,,attrib2024.txt
+2,2024,paper,Feature Responsiveness Scores: Model-Agnostic Explanations for Agency,Seung Hyun Cheon; Anneke Wernerfelt; Sorelle Friedler; Berk Ustun,,,attrib2024.txt
+2,2024,paper,Ablation is Not Enough to Emulate DPO: Attributing Toxicity Reduction to Neurons,Yushi Yang; Filip Sondej; Harry Mayne; Adam Mahdi,,,attrib2024.txt
+2,2024,paper,From Loops to Oops: Fallback Behaviors of Language Models Under Uncertainty,Maor Ivgi; Ori Yoran; Jonathan Berant; Mor Geva,,,attrib2024.txt
+2,2024,paper,Final-Model-Only Data Attribution with a Unifying View of Gradient-Based Methods,Dennis Wei; Inkit Padhi; Soumya Ghosh; Amit Dhurandhar; Karthikeyan Natesan Ramamurthy; Maria Chang,,,attrib2024.txt
+2,2024,paper,Data Valuation for Graphs,Simone Antonelli; Aleksandar Bojchevski,,,attrib2024.txt
+2,2024,paper,Unintentional Unalignment: Likelihood Displacement in Direct Preference Optimization,Noam Razin; Sadhika Malladi; Adithya Bhaskar; Danqi Chen; Sanjeev Arora; Boris Hanin,,,attrib2024.txt
+2,2024,paper,How much can we forget about Data Contamination?,Sebastian Bordt; Suraj Srinivas; Valentyn Boreiko; Ulrike Luxburg,,,attrib2024.txt
+2,2024,paper,A Comparative Study of Translation Bias and Accuracy in Multilingual Large Language Models for Cross-Language Claim Verification,Aryan Singhal; Veronica Shao; Gary Sun; Ryan Ding,,,attrib2024.txt
+2,2024,paper,Accumulated Local Effects for Link Prediction with Graph Neural Networks,Paulina Kaczyńska; Julian Sienkiewicz; Dominik Slezak,,,attrib2024.txt
+2,2024,paper,Generalized Group Data Attribution,Dan Ley; Suraj Srinivas; Shichang (Ray) Zhang; Himabindu Lakkaraju,,,attrib2024.txt
+2,2024,paper,Influence Functions for Scalable Data Attribution in Diffusion Models,Bruno Mlodozeniec; Runa Eschenhagen; Juhan Bae; Alexander Immer; David Krueger; Richard Turner,,,attrib2024.txt
+2,2024,paper,Approximations to worst-case data dropping: unmasking failure modes,Jenny Huang; David Burt; Tin Nguyen; Yunyi Shen; Tamara Broderick,,,attrib2024.txt
+2,2024,paper,What do Learning Dynamics Reveal about Generalization in LLM Reasoning?,Yijun Kang; Amrith Setlur; Dibya Ghosh; Jacob Steinhardt; Claire Tomlin; Sergey Levine; Aviral Kumar,,,attrib2024.txt
+2,2024,paper,GRADE: A Fine-grained Approach to Measure Sample Diversity in Text-to-Image Models,Royi Rassin; Aviv Slobodkin; Shauli Ravfogel; Yanai Elazar; Yoav Goldberg,,,attrib2024.txt
+2,2024,paper,Peter Parker or Spiderman? Disambiguating Multiple Class Labels,NUTHAN NAGA SAI MUMMANI; SIMRAN KETHA; Venkatakrishnan Ramaswamy,,,attrib2024.txt
+2,2024,paper,Detecting Origin Attribution for Text-to-Image Diffusion Models in RGB and Beyond,Katherine Xu; Lingzhi Zhang; Jianbo Shi,,,attrib2024.txt
+2,2024,paper,Quanda: An Interpretability Toolkit for Training Data Attribution Evaluation and Beyond,Dilyara Bareeva; Galip Ümit Yolcu; Anna Hedström; Niklas Schmolenski; Thomas Wiegand; Wojciech Samek; Sebastian Lapuschkin,,,attrib2024.txt
+2,2024,paper,Evaluating Sparse Autoencoders on Targeted Concept Removal Tasks,Adam Karvonen; Can Rager; Samuel Marks; Neel Nanda,,,attrib2024.txt
+2,2024,paper,Small-to-Large Generalization: Training Data Influences Models Consistently Across Scale,Alaa Khaddaj; Logan Engstrom; Aleksander Madry,,,attrib2024.txt
+2,2024,paper,When Attention Sink Emerges in Language Models: An Empirical View,Xiangming Gu; Tianyu Pang; Chao Du; Qian Liu; Fengzhuo Zhang; Cunxiao Du; Ye Wang; Min Lin,,,attrib2024.txt
+2,2024,paper,Weak-to-Strong In-Context Optimization of Language Model Reasoning,Keshav Ramji; Alok Shah; Vedant Gaur; Khush Gupta,,,attrib2024.txt
+2,2024,paper,Towards a Mechanistic Explanation of Diffusion Model Generalization,Matthew Niedoba; Berend Zwartsenberg; Kevin Murphy; Frank Wood,,,attrib2024.txt
+2,2024,paper,"Most Influential Subset Selection: Challenges, Promises, and Beyond",Yuzheng Hu; Pingbang Hu; Han Zhao; Jiaqi Ma,,,attrib2024.txt
+2,2024,paper,Towards Data-Centric RLHF: Simple Metrics for Preference Dataset Comparison,Judy Hanwen Shen; Archit Sharma; Jun Qin,,,attrib2024.txt
+2,2024,paper,Evaluating Synthetic Activations composed of SAE Latents in GPT-2,Nora Petrova; Giorgi Giglemiani; Chatrik Mangat; Jett Janiak; Stefan Heimersheim,,,attrib2024.txt
+2,2024,paper,Evolution of SAE Features Across Layers in LLMs,Benjamin Lerner; Daniel Balcells; Michael Oesterle; Ediz Ucar; Stefan Heimersheim,,,attrib2024.txt
+2,2024,paper,Accumulating Data Avoids Model Collapse,Joshua Kazdan; Apratim Dey; Rylan Schaeffer; Matthias Gerstgrasser; Rafael Rafailov; David Donoho; Sanmi Koyejo,,,attrib2024.txt
+2,2024,paper,The Mutual Relationship between Corpus Frequency and Linear Representations in Language Models,Jack Merullo; Sarah Wiegreffe; Yanai Elazar,,,attrib2024.txt
+2,2024,paper,Common Functional Decompositions Can Mis-attribute Differences in Outcomes Between Populations,Manuel Quintero; William Stephenson; Advik Shreekumar; Tamara Broderick,,,attrib2024.txt
+2,2024,paper,Evaluating Sparse Autoencoders for Controlling Open-Ended Text Generation,Aleksandar Makelov; Nathaniel Monson; Julius Adebayo,,,attrib2024.txt
+2,2024,paper,A hierarchical decomposition for explaining ML performance discrepancies,Harvineet Singh; Fan Xia; Adarsh Subbaswamy; Alexej Gossmann; Jean Feng,,,attrib2024.txt
+2,2024,paper,Converging to a Lingua Franca: Evolution of Linguistic Regions and Semantics Alignment in Multilingual Large Language Models,Hongchuan Zeng; Senyu Han; Lu Chen; Kai Yu,,,attrib2024.txt
+2,2024,paper,Do I Know This Entity? Knowledge Awareness in Language Models,Javier Ferrando; Oscar Obeso; Neel Nanda; Senthooran Rajamanoharan,,,attrib2024.txt
+2,2024,paper,Bias Analysis for Unconditional Image Generative Models,Xiaofeng Zhang; Simon Lacoste-Julien; Aaron Courville; Yash Goyal,,,attrib2024.txt
+2,2024,paper,Inductive Linguistic Reasoning with Large Language Models,Raghav Ramji; Keshav Ramji,,,attrib2024.txt
+2,2024,paper,ReLU's Revival: On the Entropic Overload in Normalization-Free Large Language Models,Nandan Kumar Jha; Brandon Reagen,,,attrib2024.txt
+2,2024,session,Organizers,,,,attrib2024.txt
+2,2024,talk,Organizing committee,Elisa Nguyen (organizer); Sadhika Malladi (organizer); Andrew Ilyas (organizer); Logan Engstrom (organizer); Sam Park (organizer); Tolga Bolukbasi (organizer),Organizers,,attrib2024.txt
+3,2026,session,Organizers,,,,attrib2026.txt
+3,2026,talk,Organizing committee,Sarah Cen (organizer); Andrew Ilyas (organizer); Bálint Mucsányi (organizer); Elisa Nguyen (organizer); Sam Park (organizer); Theodora Worledge (organizer); Theodoraworledge (organizer),Organizers,,attrib2026.txt

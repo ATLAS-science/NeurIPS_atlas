@@ -1,0 +1,44 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alan-aspuru-guzik-dblpabxfdcj, dblp: "01/5329"}
+  - {id: name:alexandre-tkatchenko-dblpbcgxbgjc, dblp: "126/1692"}
+  - {id: name:ava-p-soleimany-dblpccaxdaef, dblp: "220/3045"}
+  - {id: name:benedek-fabian-dblpchjxghhj, dblp: "279/6779"}
+  - {id: name:benjamin-sanchez-lengeling-dblpcaaxigji, dblp: "200/8698"}
+  - {id: name:bharath-ramsundar-dblpbdaxeabf, dblp: "130/4015"}
+  - {id: name:brooks-paige-dblpbedxhdee, dblp: "143/7344"}
+  - {id: name:danilo-numeroso-dblpchixdcce, dblp: "278/3224"}
+  - {id: name:frank-noe-dblpegxgaah, dblp: "46/6007"}
+  - {id: name:george-lamb-dblpbcgxhegg, dblp: "126/7466"}
+  - {id: name:gowoon-cheon-dblpciaxdafe, dblp: "280/3054"}
+  - {id: name:gunter-klambauer-dblpbbjxeejj, dblp: "119/4499"}
+  - {id: name:jennifer-listgarten-dblplxjenniferlistgarten, dblp: "l/JenniferListgarten"}
+  - {id: name:jennifer-wei-dblpeejxgjgf, dblp: "449/6965"}
+  - {id: name:jose-miguel-hernandez-lobato-dblpeaxgafi, dblp: "40/6058"}
+  - {id: name:klaus-robert-muller-dblpmxkrmuller, dblp: "m/KRMuller"}
+  - {id: name:koji-tsuda-dblpbcxbbbf, dblp: "12/1115"}
+  - {id: name:kristof-schutt-dblpbcbxcifb, dblp: "121/2851"}
+  - {id: name:lagnajit-pattanaik-dblpciaxaehf, dblp: "280/0475"}
+  - {id: name:marwin-segler-dblpbifxajjd, dblp: "185/0993"}
+  - {id: name:matt-kusner-dblpbcaxhhaa, dblp: "120/7700"}
+  - {id: name:nadine-schneider-dblpbbhxchda, dblp: "117/2730"}
+  - {id: name:ola-engkvist-dblpeaxbdha, dblp: "40/1370"}
+  - {id: name:patrick-walters-dblpbcjxbchg, dblp: "129/1276"}
+  - {id: name:philippe-schwaller-dblpcajxjgdc, dblp: "209/9632"}
+  - {id: name:rocio-mercado-dblpchfxjbbi, dblp: "275/9118"}
+  - {id: name:ruby-sedgwick-dblpchjxdicb, dblp: "279/3821"}
+  - {id: name:sohvi-luukkonen-dblpcibxiige, dblp: "281/8864"}
+  - {id: name:stefan-chmiela-dblpcajxeigf, dblp: "209/4865"}
+  - {id: name:stephan-eismann-dblpbhexihcj, dblp: "174/8729"}
+  - {id: name:tomasz-danel-dblpceixiaib, dblp: "248/8081"}
+  - {id: name:yannick-djoumbou-feunang-dblpcdxjeca, dblp: "23/9420"}

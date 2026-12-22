@@ -1,0 +1,46 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,[O1] Visualizing the Sim2Real Gap in Robot Ego-Pose Estimation,Théo Jaunet; Guillaume Bono; Romain Vuillemot; Christian Wolf,,,xai4debug2021.txt
+1,2021,paper,[O2] Not too close and not too far: enforcing monotonicity requires penalizing the right points,Joao Monteiro; Hossein Hajimirsadeghi; Greg Mori,,,xai4debug2021.txt
+1,2021,paper,[O3] Reinforcement Explanation Learning,Siddhant Agarwal; OWAIS IQBAL; Sree Aditya Buridi; Madda Manjusha; Abir Das,,,xai4debug2021.txt
+1,2021,paper,[S2] XC: Exploring Quantitative Use Cases for Explanations in 3D Object Detection,Sunsheng Gu; Vahdat Abdelzad; Krzysztof Czarnecki,,,xai4debug2021.txt
+1,2021,paper,[S3] Interpretability in Gated Modular Neural Networks,Yamuna Krishnamurthy; Chris Watkins,,,xai4debug2021.txt
+1,2021,paper,[S4] A Robust Unsupervised Ensemble of Feature-Based Explanations using Restricted Boltzmann Machines,Vadim Borisov; Johannes Meier; Johan Van den Heuvel; Hamed Jalali; Gjergji Kasneci,,,xai4debug2021.txt
+1,2021,paper,[S5] Debugging the Internals of Convolutional Networks,Bilal Alsallakh; Narine Kokhlikyan; Vivek Miglani; Shubham Muttepawar; Edward Wang; Sara Zhang; Orion Reblitz-Richardson,,,xai4debug2021.txt
+1,2021,paper,[S6] Defuse: Training More Robust Models through Creation and Correction of Novel Model Errors,Dylan Slack; Krishnaram Kenthapadi,,,xai4debug2021.txt
+1,2021,paper,[S7] DeDUCE: Generating Counterfactual Explanations At Scale,Benedikt Höltgen; Lisa Schut; Jan Brauner; Yarin Gal,,,xai4debug2021.txt
+1,2021,paper,[O4] Are All Neurons Created Equal? Interpreting and Controlling BERT through Individual Neurons,Omer Antverg; Yonatan Belinkov,,,xai4debug2021.txt
+1,2021,paper,[O5] Do Feature Attribution Methods Correctly Attribute Features?,Yilun Zhou; Serena Booth; Marco Tulio Ribeiro; Julie A Shah,,,xai4debug2021.txt
+1,2021,paper,[O6] Explaining Information Flow Inside Vision Transformers Using Markov Chain,Tingyi Yuan; Xuhong Li; Haoyi Xiong; Dejing Dou,,,xai4debug2021.txt
+1,2021,paper,[S9] Simulated User Studies for Explanation Evaluation,Valerie Chen; Gregory Plumb; Nicholay Topin; Ameet S Talwalkar,,,xai4debug2021.txt
+1,2021,paper,[S10] Exploring XAI for the Arts: Explaining Latent Space in Generative Music,Nick Bryan-Kinns; Berker Banar; Corey Ford; Simon Colton,,,xai4debug2021.txt
+1,2021,paper,[S11] Interpreting Language Models Through Knowledge Graph Extraction,Vinitra Swamy; Angelika Romanou; Martin Jaggi,,,xai4debug2021.txt
+1,2021,paper,[S12] Efficient Decompositional Rule Extraction for Deep Neural Networks,Mateo Espinosa Zarlenga; Mateja Jamnik,,,xai4debug2021.txt
+1,2021,paper,[S14] Towards Better Visual Explanations for Deep ImageClassifiers,Agnieszka Grabska-Barwinska; Amal Rannen-Triki; Omar Rivasplata; András György,,,xai4debug2021.txt
+1,2021,paper,XC: Exploring Quantitative Use Cases for Explanations in 3D Object Detection,Sunsheng Gu; Vahdat Abdelzad; Krzysztof Czarnecki,,,xai4debug2021.txt
+1,2021,paper,Towards Better Visual Explanations for Deep ImageClassifiers,Agnieszka Grabska-Barwinska; Amal Rannen-Triki; Omar Rivasplata; András György,,,xai4debug2021.txt
+1,2021,paper,Interpreting Language Models Through Knowledge Graph Extraction,Vinitra Swamy; Angelika Romanou; Martin Jaggi,,,xai4debug2021.txt
+1,2021,paper,Exploring XAI for the Arts: Explaining Latent Space in Generative Music,Nick Bryan-Kinns; Berker Banar; Corey Ford; Simon Colton,,,xai4debug2021.txt
+1,2021,paper,Interpretability in Gated Modular Neural Networks,Yamuna Krishnamurthy; Chris Watkins,,,xai4debug2021.txt
+1,2021,paper,Defuse: Training More Robust Models through Creation and Correction of Novel Model Errors,Dylan Slack; Krishnaram Kenthapadi,,,xai4debug2021.txt
+1,2021,paper,A Robust Unsupervised Ensemble of Feature-Based Explanations using Restricted Boltzmann Machines,Vadim Borisov; Johannes Meier; Johan Van den Heuvel; Hamed Jalali; Gjergji Kasneci,,,xai4debug2021.txt
+1,2021,paper,Simulated User Studies for Explanation Evaluation,Valerie Chen; Gregory Plumb; Nicholay Topin; Ameet S Talwalkar,,,xai4debug2021.txt
+1,2021,paper,Efficient Decompositional Rule Extraction for Deep Neural Networks,Mateo Espinosa Zarlenga; Mateja Jamnik,,,xai4debug2021.txt
+1,2021,paper,Fast TreeSHAP: Accelerating SHAP Value Computation for Trees,Jilei Yang,,,xai4debug2021.txt
+1,2021,paper,Revisiting Sanity Checks for Saliency Maps,Gal Yona; Daniel Greenfeld,,,xai4debug2021.txt
+1,2021,paper,DeDUCE: Generating Counterfactual Explanations At Scale,Benedikt Höltgen; Lisa Schut; Jan Brauner; Yarin Gal,,,xai4debug2021.txt
+1,2021,paper,Debugging the Internals of Convolutional Networks,Bilal Alsallakh; Narine Kokhlikyan; Vivek Miglani; Shubham Muttepawar; Edward Wang; Sara Zhang; Orion Reblitz-Richardson,,,xai4debug2021.txt
+1,2021,session,Talks and panels,,,,xai4debug2021.txt
+1,2021,talk,[IT1] Visual Analytics for Explainable Machine Learning,Shixia Liu,Talks and panels,,xai4debug2021.txt
+1,2021,talk,[IT2] Explainability and robustness: Towards trustworthy AI,Andreas Holzinger,Talks and panels,,xai4debug2021.txt
+1,2021,talk,[G] Empowering Human Translators via Interpretable Interactive Neural Machine Translation,Gabriele Sarti,Talks and panels,,xai4debug2021.txt
+1,2021,talk,Spotlight Introduction,Biagio La Rosa,Talks and panels,,xai4debug2021.txt
+1,2021,talk,[S1] Interpreting BERT architecture predictions for peptide presentation by MHC class I proteins,Hans-Christof Gasser,Talks and panels,,xai4debug2021.txt
+1,2021,talk,[IT3] Towards Reliable and Robust Model Explanations,Himabindu Lakkaraju,Talks and panels,,xai4debug2021.txt
+1,2021,talk,[IT4] Detecting model reliance on spurious signals is challenging for post hoc explanation approaches,Julius Adebayo,Talks and panels,,xai4debug2021.txt
+1,2021,talk,[IT5] Natural language descriptions of deep features,Jacob Andreas,Talks and panels,,xai4debug2021.txt
+1,2021,talk,Spotlight Introduction,Biagio La Rosa,Talks and panels,,xai4debug2021.txt
+1,2021,talk,[S8] Fast TreeSHAP: Accelerating SHAP Value Computation for Trees,Jilei Yang,Talks and panels,,xai4debug2021.txt
+1,2021,talk,[S13] Revisiting Sanity Checks for Saliency Maps,Gal Yona,Talks and panels,,xai4debug2021.txt
+1,2021,talk,Interpreting BERT architecture predictions for peptide presentation by MHC class I proteins,Hans-Christof Gasser,Talks and panels,,xai4debug2021.txt
+1,2021,session,Organizers,,,,xai4debug2021.txt
+1,2021,talk,Organizing committee,Roberto Capobianco (organizer); Biagio La Rosa (organizer); Leilani Gilpin (organizer); Wen Sun (organizer); Alice Xiang (organizer); Alexander Feldman (organizer),Organizers,,xai4debug2021.txt

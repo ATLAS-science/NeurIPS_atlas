@@ -1,0 +1,20 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,HyperDQN: A Randomized Exploration Method for Deep Reinforcement Learning,Ziniu Li; Yingru Li; Yushun Zhang; Tong Zhang; Zhiquan Luo,,,ecorl2021.txt
+1,2021,paper,Grounding an Ecological Theory of Artificial Intelligence in Human Evolution,Eleni Nisioti; Clément Moulin-Frier,,,ecorl2021.txt
+1,2021,paper,Habitat 2.0: Training Home Assistants to Rearrange their Habitat,Andrew Szot; Alexander Clegg; Eric Undersander; Erik Wijmans; Yili Zhao; Noah Maestre; Mustafa Mukadam; Oleksandr Maksymets; Aaron Gokaslan; Sameer Dharur; Franziska Meier; Wojciech Galuba; Angel Chang; Zsolt Kira; Vladlen Koltun; Jitendra Malik; Manolis Savva; Dhruv Batra,,,ecorl2021.txt
+1,2021,paper,Embodied Intelligence via Learning and Evolution,Agrim Gupta; Silvio Savarese; Surya Ganguli; Li Fei-Fei,,,ecorl2021.txt
+1,2021,paper,Representation Learning for Online and Offline RL in Low-rank MDPs,Masatoshi Uehara; Xuezhou Zhang; Wen Sun,,,ecorl2021.txt
+1,2021,paper,Understanding the Effects of Dataset Composition on Offline Reinforcement Learning,Kajetan Schweighofer; Markus Hofmarcher; Marius-Constantin Dinu; Angela Bitto; Philipp Renz; Vihang Patil; Sepp Hochreiter,,,ecorl2021.txt
+1,2021,session,Talks and panels,,,,ecorl2021.txt
+1,2021,talk,Artificial what?,Shane Legg,Talks and panels,,ecorl2021.txt
+1,2021,talk,What makes for an interesting RL problem?,Joelle Pineau,Talks and panels,,ecorl2021.txt
+1,2021,talk,Sculpting (human-like) AI systems by sculpting their (social) environments,Pierre-Yves Oudeyer,Talks and panels,,ecorl2021.txt
+1,2021,talk,Towards RL applications in video games and with human users,Katja Hofmann,Talks and panels,,ecorl2021.txt
+1,2021,talk,A Methodology for RL Environment Research,Daniel Tanis,Talks and panels,,ecorl2021.txt
+1,2021,talk,Environment Capacity,Benjamin Van Roy,Talks and panels,,ecorl2021.txt
+1,2021,talk,A Universal Framework for Reinforcement Learning,Warren Powell,Talks and panels,,ecorl2021.txt
+1,2021,talk,Structural Assumptions for Better Generalization in Reinforcement Learning,Amy Zhang,Talks and panels,,ecorl2021.txt
+1,2021,talk,Reinforcement learning: It's all in the mind,Tom Griffiths,Talks and panels,,ecorl2021.txt
+1,2021,talk,Curriculum-based Learning: An Effective Approach for Acquiring Dynamic Skills,Michiel van de Panne,Talks and panels,,ecorl2021.txt
+1,2021,session,Organizers,,,,ecorl2021.txt
+1,2021,talk,Organizing committee,Manfred Díaz (organizer); Hiroki Furuta (organizer); Elise van der Pol (organizer); Lisa Lee (organizer); Shixiang (Shane) Gu (organizer); Pablo Samuel Castro (organizer); Simon Du (organizer); Marc Bellemare (organizer); Sergey Levine (organizer),Organizers,,ecorl2021.txt

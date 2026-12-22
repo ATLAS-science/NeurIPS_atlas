@@ -1,0 +1,39 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:amir-hossein-karimi-dblpbicxcdadyf, dblp: "182/2303-5"}
+  - {id: name:angela-zhou-dblpbjexcfed, dblp: "194/2543"}
+  - {id: name:ashia-wilson-dblpcfaxjbfd, dblp: "250/9153"}
+  - {id: name:benjamin-recht-dblprxbenrecht, dblp: "r/BenRecht"}
+  - {id: name:bernhard-scholkopf-dblpjhxbbj, dblp: "97/119"}
+  - {id: name:hamsa-bastani-dblpbjjxbhhh, dblp: "199/1777"}
+  - {id: name:isabel-valera-dblpbcgxbhgi, dblp: "126/1768"}
+  - {id: name:jessica-dai-dblpchixdddd, dblp: "278/3333"}
+  - {id: name:john-miller-dblpibxghba, dblp: "81/6710"}
+  - {id: name:karl-krauth-dblpcaixebcg, dblp: "208/4126"}
+  - {id: name:kate-donahue-dblpcedxddfi, dblp: "243/3358"}
+  - {id: name:lily-hu-dblpcadxijfc, dblp: "203/8952"}
+  - {id: name:lydia-t-liu-dblpcbhxbgfb, dblp: "217/1651"}
+  - {id: name:maximilian-kasy-dblpcgaxafce, dblp: "260/0524"}
+  - {id: name:michael-jordan-dblpjxmichaelijordan, dblp: "j/MichaelIJordan"}
+  - {id: name:moritz-hardt-dblpcgxegid, dblp: "26/4683"}
+  - {id: name:nathan-kallus-dblpbecxcjaa, dblp: "142/2900"}
+  - {id: name:niki-kilbertus-dblpcacxbjgg, dblp: "202/1966"}
+  - {id: name:rediet-abebe-dblpbjaxhffc, dblp: "190/7552"}
+  - {id: name:sarah-dean-dblpcahxicjc, dblp: "207/8292"}
+  - {id: name:shira-mitchell-dblpcixjcei, dblp: "28/9248"}
+  - {id: name:shlomi-hod-dblpcgaxgdji, dblp: "260/6398"}
+  - {id: name:solon-barocas-dblpjixbaadg, dblp: "98/10036"}
+  - {id: name:wenshuo-guo-dblpbjixbfji, dblp: "198/1598"}
+  - {id: name:yang-liu-dblpfbxdhbaybi, dblp: "51/3710-18"}
+  - {id: name:yatong-chen-dblpcacxiegg, dblp: "202/8466"}
+  - {id: name:zachary-lipton-dblpbecxcidj, dblp: "142/2839"}

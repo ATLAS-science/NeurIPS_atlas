@@ -1,0 +1,24 @@
+name: checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  atlas:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml
+      - name: Check the data files
+        run: python3 tools/check_atlas.py
+      - name: Build the atlas again
+        run: python3 tools/build_atlas.py
+      - name: Check and build the workshops held together with the conference (one folder each, see tools/import_workshops.py)
+        run: sh tools/build_workshops.sh
+      - name: The committed atlas must be up to date
+        run: git diff --exit-code

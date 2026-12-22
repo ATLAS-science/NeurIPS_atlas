@@ -1,0 +1,44 @@
+# ENLSP 2021, held with NeurIPS 2021
+# source: https://neurips.cc/virtual/2021/workshop/21839 (read 2026-12-22)
+A versatile and efficient approach to summarize speech into utterance-level representations | Joao Monteiro; JAHANGIR ALAM; Tiago H Falk {Tiago H Falk Dblpchxbgbb}
+Towards Zero and Few-shot Knowledge-seeking Turn Detection in Task-orientated Dialogue Systems | Di Jin {Di Jin Dblpghxbigbyf}; Shuyang Gao {Shuyang Gao Dblpdixifhf}; Seokhwan Kim {Seokhwan Kim Dblpacxcjia}; Yang Liu {Yang Liu Dblpfbxdhbaye}; Dilek Hakkani-Tur {Dilek Hakkani-Tur Dblphxdilekzhakkanitur}
+Consistent Accelerated Inference via Confident Adaptive Transformers | Tal Schuster {Tal Schuster Dblpbjaxhejb}; Adam Fisch {Adam Fisch Dblpbicxccbb}; Tommi Jaakkola {Tommi Jaakkola Dblpjxtommijaakkola}; Regina Barzilay {Regina Barzilay Dblpbxreginabarzilay}
+CTR-BERT: Cost-effective knowledge distillation for billion-parameter teacher models | Aashiq Muhamed {Aashiq Muhamed Dblpcjexabah}; Iman Keivanloo {Iman Keivanloo Dblpcfxehb}; Sujan Perera {Sujan Perera Dblpbcdxhijj}; James Mracek {James Mracek Dblpdcgxhbae}; Yi Xu {Yi Xu Dblpbexffiaybb}; Qingjun Cui {Qingjun Cui Dblpdafxjhde}; Santosh Rajagopalan {Santosh Rajagopalan Dblpdafxecfi}; Belinda Zeng {Belinda Zeng Dblpchhxdjfg}; Trishul Chilimbi {Trishul Chilimbi Dblpcgfxgaif}
+Communication-Efficient Federated Learning for Neural Machine Translation | Tanya Roosta {Tanya Roosta Dblpdbdxcica}; Peyman Passban {Peyman Passban Dblpbjbxgbah}; Ankit Chadha {Ankit Chadha Dblpccixdhhc}
+Dynamic-TinyBERT: Further Enhance the Inference Efficiency of TinyBERT by Dynamic Sequence Length | Shira Guskin {Shira Guskin Dblpccdxjidi}; Ke Ding; Gyuwan Kim {Gyuwan Kim Dblpbhcxaiij}
+Cutting Down on Prompts and Parameters:Simple Few-Shot Learning with Language Models | Robert Logan {Robert Logan Dblpbixjcfb}; Ivana Balazevic {Ivana Balazevic Dblpbifxaidh}; Eric Wallace {Eric Wallace Dblpcbixgbgf}; Fabio Petroni {Fabio Petroni Dblpbbixfdej}; Sameer Singh {Sameer Singh Dblpbdxdfgiyb}; Sebastian Riedel {Sebastian Riedel Dblpbixddeiyb}
+Weight, Block or Unit? Exploring Sparsity Tradeoffs for Speech Enhancement on Tiny Neural Accelerators | Marko Stamenovic {Marko Stamenovic Dblpcacxhebg}; Nils L. Westhausen {Nils L. Westhausen Dblpcgfxgeha}; Li-Chia Yang {Li-Chia Yang Dblpbjixbdij}; Carl Jensen {Carl Jensen Dblpcbixjbid}; Alex Pawlicki {Alex Pawlicki Dblpdafxeehb}
+Best Papers and Closing Remarks | Ali Ghodsi {Ali Ghodsi Dblphbxeccgyb}; Pascal Poupart {Pascal Poupart Dblpcgxcbcc}
+Towards Textual Out-of-Domain Detection without any In-Domain Labels | Di Jin {Di Jin Dblpghxbigbyf}; Shuyang Gao {Shuyang Gao Dblpdixifhf}; Seokhwan Kim {Seokhwan Kim Dblpacxcjia}; Yang Liu {Yang Liu Dblpfbxdhbaye}; Dilek Hakkani-Tur {Dilek Hakkani-Tur Dblphxdilekzhakkanitur}
+Efficient Variational Graph Autoencoders for Unsupervised Cross-domain Prerequisite Chains | Irene Li {Irene Li Dblpeexijhg}; Vanessa Yan {Vanessa Yan Dblpcibxefci}; Dragomir R. Radev {Dragomir R. Radev Dblprxdragomirrradev}
+Unsupervised Domain Adaptation with Adapter | Rongsheng Zhang {Rongsheng Zhang Dblpbiaxfhia}; Yinhe Zheng {Yinhe Zheng Dblpccixffde}; Xiaoxi Mao {Xiaoxi Mao Dblpcaixiaed}; Minlie Huang {Minlie Huang Dblpehxgggi}
+Efficient Strategies of Few-Shot On-Device Voice Cloning | Tasnima Sadekova {Tasnima Sadekova Dblpchaxegjh}; Vladimir Gogoryan {Vladimir Gogoryan Dblpcjcxiafc}; Ivan Vovk {Ivan Vovk Dblpcjcxiadd}; Mikhail Kudinov {Mikhail Kudinov Dblpecdxehfa}
+Adversarial Conversational Shaping for Intelligent Agents | Piotr Tarasiewicz {Piotr Tarasiewicz Dblpchjxceai}; Sultan Kenjeyev {Sultan Kenjeyev Dblpdejxhjii}; Ilana Sebag {Ilana Sebag Dblpdfcxfigc}; Shehab Alshehabi {Shehab Alshehabi Dblpdfdxafbi}
+Adaptive Fine-tuning for Vision and Language Pre-trained Models | Shentong Mo {Shentong Mo Dblpcibxhbei}; Jingfei Xia {Jingfei Xia Dblpcibxgjji}; Ihor Markevych {Ihor Markevych Dblpdbjxdfhb}
+Towards Continual Entity Learning in LanguageModels for Conversational Agents | Ravi Teja Gadde {Ravi Teja Gadde Dblpcdaxdgad}; Ivan Bulyko {Ivan Bulyko Dblphixfiba}
+Magic Pyramid: Accelerating Inference with Early Exiting and Token Pruning | Xuanli He {Xuanli He Dblpbicxbifj}; Iman Keivanloo {Iman Keivanloo Dblpcfxehb}; Yi Xu {Yi Xu Dblpbexffiaybb}; Xiang He {Xiang He Dblpdaxfege}; Belinda Zeng {Belinda Zeng Dblpchhxdjfg}; Santosh Rajagopalan {Santosh Rajagopalan Dblpdafxecfi}; Trishul Chilimbi {Trishul Chilimbi Dblpcgfxgaif}
+A Short Study on Compressing Decoder-Based Language Models | Tianda Li {Tianda Li Dblpcdjxighi}; Yassir El Mesbahi {Yassir El Mesbahi Dblpdaexdcfg}; Ivan Kobyzev {Ivan Kobyzev Dblpcdexbifd}; Ahmad Rashid {Ahmad Rashid Dblpcdjxfbef}; Atif Mahmud {Atif Mahmud Dblpdaexdbbh}; Nithin Anchuri {Nithin Anchuri Dblpdacxeejg}; Habib Hajimolahoseini {Habib Hajimolahoseini Dblpbhjxjddh}; Yang Liu {Yang Liu Dblpfbxdhba}; Mehdi Rezagholizadeh {Mehdi Rezagholizadeh Dblpbdexagcf}
+Towards efficient end-to-end speech recognition with biologically-inspired neural networks | Thomas Bohnstingl {Thomas Bohnstingl Dblpcdixaech}; Ayush Garg {Ayush Garg Dblpdaexfbea}; Stanisław Woźniak {Stanisław Woźniak Dblpbhdxcjjh}; George Saon {George Saon Dblpfcxghih}; Evangelos Eleftheriou {Evangelos Eleftheriou Dblpadxdhja}; Angeliki Pantazi {Angeliki Pantazi Dblpidxbced}
+Compressing Pre-trained Language Models using Progressive Low Rank Decomposition | Habib Hajimolahoseini {Habib Hajimolahoseini Dblpbhjxjddh}; Mehdi Rezaghoizadeh; Vahid Partovi Nia {Vahid Partovi Nia Dblpbhixajbc}; Marzieh Tahaei {Marzieh Tahaei Dblpcgaxaihc}; Omar Mohamed Awad {Omar Mohamed Awad Dblpcehxidgb}; Yang Liu {Yang Liu Dblpfbxdhba}
+User-in-the-Loop Named Entity Recognition via Counterfactual Learning | Tong Yu {Tong Yu Dblpdcxbfjdyb}; Junda Wu {Junda Wu Dblpcjfxicej}; Ruiyi Zhang {Ruiyi Zhang Dblpaixhjhfyc}; Handong Zhao {Handong Zhao Dblphjxifcc}; Shuai Li {Shuai Li Dblpfhxccibyba}
+Pruning Encoders with a Multitask Objective | Patrick Xia; Richard Shin {Richard Shin Dblpbdxihdf}
+Undivided Attention: Are Intermediate Layers Necessary for BERT? | Sharath Nittur Sridhar {Sharath Nittur Sridhar Dblpbiixgbdi}; Anthony Sarah {Anthony Sarah Dblphgxbaeie}
+Prune Once for All: Sparse Pre-Trained Language Models | Ofir Zafrir {Ofir Zafrir Dblpcfaxjcdg}; Haihao Shen {Haihao Shen Dblpidxedfi}
+Kronecker Decomposition for GPT Compression | Ali Edalati {Ali Edalati Dblpdaexcifc}; Marzieh Tahaei {Marzieh Tahaei Dblpbcexdafj}; Ahmad Rashid {Ahmad Rashid Dblpcdjxfbef}; Vahid Partovi Nia {Vahid Partovi Nia Dblpbhixajbc}; James J. Clark {James J. Clark Dblpgaxeecf}; Mehdi Rezaghoizadeh
+Evaluating robustness of You Only Hear Once(YOHO) Algorithm on noisy audios in the VOICe Dataset | Soham Tiwari {Soham Tiwari Dblpchhxbjgf}; Manjunath Mulimani {Manjunath Mulimani Dblpbijxbcga}
+@session Talks and panels |
+@talk Continual Learning in Large-Scale Pre-Training | Xu Sun
+@talk Efficient Multi-lingual Neural Machine Translation | Boxing Chen {Boxing Chen Dblpbcxbaib}
+@talk Compression and Acceleration of Pre-trained Language Models | Lu Hou
+@talk Summarization in Quantized Transformer Spaces | Mirella Lapata {Mirella Lapata Dblpfjxghab}
+@talk Data-Efficient Cross-Lingual Natural Language Processing | Barbara Plank {Barbara Plank Dblpegxfcb}
+@talk From model compression to self-distillation: a review | Samira Ebrahimi Kahou {Samira Ebrahimi Kahou Dblpcaxbbagj}
+@talk How to Win LMs and Influence Predictions: Using Short Phrases to Control NLP Models | Sameer Singh {Sameer Singh Dblpbdxdfgiyb}
+@talk Benchmarks for Multi-objective Hyperparameter Optimization | Kevin Duh {Kevin Duh Dblpfixdcbh}
+@talk NLP with Synthetic Text | Mohammad Norouzi {Mohammad Norouzi Dblpbcxhgfjyc}
+@talk Toward Efficient Training of Large Language Models with Balanced Conditional Compute | Luke Zettlemoyer {Luke Zettlemoyer Dblpcbxghjd}
+@talk Why We Want Contrastive Learning in Language Models | Danqi Chen {Danqi Chen Dblpihxhjej}
+@talk Battling with Larger Models through Grounding and Searching | Yejin Choi {Yejin Choi Dblpijxfhjyb}
+@panel Panel Discussion | Pascal Poupart {Pascal Poupart Dblpcgxcbcc}; Ali Ghodsi {Ali Ghodsi Dblphbxeccgyb}; Luke Zettlemoyer {Luke Zettlemoyer Dblpcbxghjd}; Sameer Singh {Sameer Singh Dblpbdxdfgiyb}; Kevin Duh {Kevin Duh Dblpfixdcbh}; Yejin Choi {Yejin Choi Dblpijxfhjyb}; Lu Hou
+@session Organizers |
+@talk Organizing committee | Mehdi Rezaghoizadeh [organizer]; Lili Mou {Lili Mou Dblpbchxahhj} [organizer]; Yue Dong [organizer]; Pascal Poupart {Pascal Poupart Dblpcgxcbcc} [organizer]; Ali Ghodsi {Ali Ghodsi Dblphbxeccgyb} [organizer]; Qun Liu [organizer]

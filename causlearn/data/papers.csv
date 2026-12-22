@@ -1,0 +1,15 @@
+edition,year,kind,title,people,session,track,programme
+1,2018,paper,"Woulda, Coulda, Shoulda: Counterfactually-Guided Policy Search",Lars Buesing; Theophane Weber; Yori Zwols; Sébastien Racanière; Arthur Guez; Jean-Baptiste Lespiau; Nicolas Heess,,,causlearn2018.txt
+1,2018,paper,The Case for Evaluating Causal Models Using Interventional Measures and Empirical Data,Amanda Gentzel; Dan Garant; David D. Jensen,,,causlearn2018.txt
+1,2018,paper,Domain Adaptation by Using Causal Inference to Predict Invariant Conditional Distributions,Sara Magliacane; Thijs van Ommen; Tom Claassen; Stephan Bongers; Philip Versteeg; Joris M. Mooij,,,causlearn2018.txt
+1,2018,paper,Learning Predictive Models That Transport,Adarsh Subbaswamy; Peter Schulam; Suchi Saria,,,causlearn2018.txt
+1,2018,paper,Causal Confusion in Imitation Learning,Pim de Haan; Dinesh Jayaraman; Sergey Levine,,,causlearn2018.txt
+1,2018,paper,Modularization of End-to-End Learning: Case Study in Arcade Games,Andrew Melnik; Sascha Fleer; Malte Schilling; Helge J. Ritter,,,causlearn2018.txt
+1,2018,paper,Weighted Tensor Completion for Time-Series Causal Inference,Debmalya Mandal; David C. Parkes,,,causlearn2018.txt
+1,2018,paper,Intervention Harvesting for Context-Dependent Examination-Bias Estimation,Zhichong Fang; Aman Agarwal; Thorsten Joachims,,,causlearn2018.txt
+1,2018,paper,Entropic Latent Variable Discovery,Murat Kocaoglu; Sanjay Shakkottai; Alexandros G. Dimakis; Constantine Caramanis; Sriram Vishwanath,,,causlearn2018.txt
+1,2018,paper,A Bayesian Solution to the M-Bias Problem,David Rohde,,,causlearn2018.txt
+1,2018,paper,CAB: Continuous Adaptive Blending Estimator for Policy Evaluation and Learning,Yi Su; Lequn Wang; Michele Santacatterina; Thorsten Joachims,,,causlearn2018.txt
+1,2018,paper,Learning Robotic Manipulation through Visual Planning and Acting,Angelina Wang; Thanard Kurutach; Kara Liu; Pieter Abbeel; Aviv Tamar,,,causlearn2018.txt
+1,2018,session,Organizers,,,,causlearn2018.txt
+1,2018,talk,Organizing committee,Martin Arjovsky (organizer); Christina Heinze-Deml (organizer); Anna Klimovskaia (organizer); Maxime Oquab (organizer); Leon Bottou (organizer); David Lopez-Paz (organizer),Organizers,,causlearn2018.txt

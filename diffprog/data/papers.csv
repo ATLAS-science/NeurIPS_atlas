@@ -1,0 +1,36 @@
+edition,year,kind,title,people,session,track,programme
+1,2016,session,Organizers,,,,diffprog2016.txt
+1,2016,talk,Organizing committee,Alex Wiltschko (organizer); Zachary DeVito (organizer); Frederic Bastien (organizer); Pascal Lamblin (organizer),Organizers,,diffprog2016.txt
+2,2017,session,Organizers,,,,diffprog2017.txt
+2,2017,talk,Organizing committee,Alex Wiltschko (organizer); Bart van Merriënboer (organizer); Pascal Lamblin (organizer),Organizers,,diffprog2017.txt
+3,2019,session,Organizers,,,,diffprog2019.txt
+3,2019,talk,Organizing committee,Pascal Lamblin (organizer); Atilim Gunes Baydin (organizer); Alexander Wiltschko (organizer); Bart van Merriënboer (organizer); Emily Fertig (organizer); Barak Pearlmutter (organizer); David Duvenaud (organizer); Laurent Hascoet (organizer),Organizers,,diffprog2019.txt
+4,2021,paper,SYMPAIS: SYMbolic Parallel Adaptive Importance Sampling for Probabilistic Program Analysis,Yicheng Luo; Antonio Filieri; Yuan Zhou,,,diffprog2021.txt
+4,2021,paper,A research framework for writing differentiable PDE discretizations in JAX,Antonio Stanziola; Simon Arridge,,,diffprog2021.txt
+4,2021,paper,Equinox: neural networks in JAX via callable PyTrees and filtered transformations,Patrick Kidger; Cristian Garcia,,,diffprog2021.txt
+4,2021,paper,GPU Accelerated Automatic Differentiation with Clad,Vassil Vassilev; David Lange,,,diffprog2021.txt
+4,2021,paper,Unbiased Reparametrisation Gradient via Smoothing and Diagonalisation,Dominik Wagner; Luke Ong,,,diffprog2021.txt
+4,2021,paper,Differentiable Parametric Optimization Approach to Power System Load Modeling,Jan Drgona; Andrew August; Elliott Skomski,,,diffprog2021.txt
+4,2021,paper,On automatic differentiation for the Matern covariance,Oana Marin; Paul Hovland,,,diffprog2021.txt
+4,2021,paper,Neural Differentiable Predictive Control,Jan Drgona; Aaron Tuor; Draguna Vrabie,,,diffprog2021.txt
+4,2021,paper,AbstractDifferentiation.jl: Backend-Agnostic Differentiable Programming in Julia,Frank Schäfer; Mohamed Tarek; Lyndon White; Christopher Rackauckas,,,diffprog2021.txt
+4,2021,paper,Backpropagation through Back substitution with a Backslash,Ekin Akyürek; Alan Edelman; Bernie Wang,,,diffprog2021.txt
+4,2021,paper,Escaping the abstraction: a foreign function interface for the Unified Form Language [UFL],Nacime Bouziani; David A. Ham,,,diffprog2021.txt
+4,2021,paper,"Towards Denotational Semantics of AD for Higher-Order, Recursive, Probabilistic Languages",Alexander Lew; Mathieu Huot; Vikash Mansinghka,,,diffprog2021.txt
+4,2021,paper,Generalizability of density functionals learned from differentiable programming on weakly correlated spin-polarized systems,Bhupalee Kalita; Ryan Pederson; Li Li; kieron burke,,,diffprog2021.txt
+4,2021,session,Talks and panels,,,,diffprog2021.txt
+4,2021,talk,Parallel-Friendly Automatic Differentiation in Dex and JAX,Adam Paszke,Talks and panels,,diffprog2021.txt
+4,2021,talk,Differentiable Scripting,Uwe Naumann,Talks and panels,,diffprog2021.txt
+4,2021,talk,Differentiable Programming in Molecular Physics,Frank Noe,Talks and panels,,diffprog2021.txt
+4,2021,talk,"Diffractor.jl: High Level, High Performance AD for Julia",Keno Fischer,Talks and panels,,diffprog2021.txt
+4,2021,talk,A fully-differentiable compressible high-order computational fluid dynamics solver,Deniz Bezgin,Talks and panels,,diffprog2021.txt
+4,2021,talk,Extended Abstract – Enzyme.jl: Low levelauto-differentiation meets high-level language,Valentin Churavy,Talks and panels,,diffprog2021.txt
+4,2021,talk,Gradients of the Big Bang: Solving the Einstein-Boltzmann Equations with Automatic Differentiation,James Sullivan,Talks and panels,,diffprog2021.txt
+4,2021,talk,Aggregated type handling in AD tape implementations,Max Sagebaum,Talks and panels,,diffprog2021.txt
+4,2021,talk,"Learning from Data through the Lens of Ocean Models, Surrogates, and their Derivatives",Patrick Heimbach,Talks and panels,,diffprog2021.txt
+4,2021,talk,Learnable Physics Models,Karen Liu,Talks and panels,,diffprog2021.txt
+4,2021,talk,Differentiable Programming for Protein Sequences and Structure,Sergey Ovchinnikov,Talks and panels,,diffprog2021.txt
+4,2021,talk,Approximate High Performance Computing Guided by Automatic Differentiation,Harshitha Menon Menon,Talks and panels,,diffprog2021.txt
+4,2021,talk,A Complete Axiomatization of Forward Differentiation,Gordon Plotkin,Talks and panels,,diffprog2021.txt
+4,2021,session,Organizers,,,,diffprog2021.txt
+4,2021,talk,Organizing committee,Ludger Paehler (organizer); William Moses (organizer); Maria I Gorinova (organizer); Assefaw H. Gebremedhin (organizer); Jan Hueckelheim (organizer); Sri Hari Krishna Narayanan (organizer),Organizers,,diffprog2021.txt

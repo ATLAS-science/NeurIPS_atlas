@@ -1,0 +1,49 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:allan-dafoe-dblpbgxgibh,Allan Dafoe,,1,0,0,0,0,2,0,2020,2021,2020 2021,1,4,high,one spelling of the name
+name:thore-graepel-dblpgxthoregraepel,Thore Graepel,,1,0,0,0,0,1,0,2020,2020,2020,1,4,high,one spelling of the name
+name:anne-marie-george-dblpbgfxcjhe,Anne-Marie George,,1,0,0,0,0,0,0,2021,2021,2021,2,3,high,one spelling of the name
+name:christos-dimitrakakis-dblpbhxcfdf,Christos Dimitrakakis,,1,0,0,0,0,0,0,2021,2021,2021,2,3,high,one spelling of the name
+name:federico-cacciamani-dblpcifxfffc,Federico Cacciamani,,1,0,0,0,0,0,0,2021,2021,2021,3,0,high,one spelling of the name
+name:jason-madeano-dblpcjixbfij,Jason Madeano,,1,0,0,0,0,0,0,2021,2021,2021,3,1,high,one spelling of the name
+name:josh-tenenbaum-dblptxjoshuabtenenbaum,Josh Tenenbaum,,1,0,0,0,0,0,0,2021,2021,2021,3,1,high,one spelling of the name
+name:luca-carminati-dblpdahxhegh,Luca Carminati,,1,0,0,0,0,0,0,2021,2021,2021,3,0,high,one spelling of the name
+name:marco-ciccone-dblpbjbxjdhf,Marco Ciccone,,1,0,0,0,0,0,0,2021,2021,2021,3,0,high,one spelling of the name
+name:michael-tessler-dblpbhfxjiff,Michael Tessler,,1,0,0,0,0,0,0,2021,2021,2021,3,1,high,one spelling of the name
+name:mridul-agarwal-dblphexdjbb,Mridul Agarwal,,1,0,0,0,0,0,0,2021,2021,2021,3,2,high,one spelling of the name
+name:nicola-gatti-dblpgxnicolagatti,Nicola Gatti,,1,0,0,0,0,0,0,2021,2021,2021,3,0,high,one spelling of the name
+name:noah-goodman-dblpjgxbcbg,Noah Goodman,,1,0,0,0,0,0,0,2021,2021,2021,3,1,high,one spelling of the name
+name:satish-ukkusuri-dblpedbxcgjf,Satish Ukkusuri,,1,0,0,0,0,0,0,2021,2021,2021,3,2,high,one spelling of the name
+name:thomas-kleine-buning-dblpcigxfcha,Thomas Kleine Büning,,1,0,0,0,0,0,0,2021,2021,2021,2,3,high,one spelling of the name
+name:vaneet-aggarwal-dblpjbxgfga,Vaneet Aggarwal,,1,0,0,0,0,0,0,2021,2021,2021,3,2,high,one spelling of the name
+name:washim-mondal-dblpcabxjfbh,Washim Mondal,,1,0,0,0,0,0,0,2021,2021,2021,3,2,high,one spelling of the name
+name:gillian-hadfield,Gillian Hadfield,,0,0,0,0,0,2,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:kalesha-bullard-dblpbfdxheai,Kalesha Bullard,,0,0,0,0,0,2,0,2021,2021,2021,0,-1,medium,"speaker or session chair only, known by name"
+name:kate-larson-dblpchxdfjb,Kate Larson,,0,0,0,0,0,2,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:natasha-jaques-dblpbefxhhdc,Natasha Jaques,,0,0,0,0,0,2,0,2020,2021,2020 2021,0,-1,medium,"speaker or session chair only, known by name"
+name:sarit-kraus-dblpkxsaritkraus,Sarit Kraus,,0,0,0,0,0,2,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:ariel-procaccia-dblppxarieldprocaccia,Ariel Procaccia,,0,0,0,0,0,1,0,2021,2021,2021,0,-1,medium,"speaker or session chair only, known by name"
+name:bo-an-dblpecxgbhiyb,Bo An,,0,0,0,0,0,1,0,2021,2021,2021,0,-1,medium,"speaker or session chair only, known by name"
+name:charlotte-smith,Charlotte Smith,,0,0,0,0,0,1,0,2021,2021,2021,0,-1,medium,"speaker or session chair only, known by name"
+name:chris-amato-dblpbaxdcfe,Chris Amato,,0,0,0,0,0,1,0,2021,2021,2021,0,-1,medium,"speaker or session chair only, known by name"
+name:dario-amodei-dblpbffxddci,Dario Amodei,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:dorsa-sadigh-dblpbbhxdbhe,Dorsa Sadigh,,0,0,0,0,0,1,0,2021,2021,2021,0,-1,medium,"speaker or session chair only, known by name"
+name:edward-hughes-dblpcbhxcaad,Edward Hughes,,0,0,0,0,0,1,0,2021,2021,2021,0,-1,medium,"speaker or session chair only, known by name"
+name:elizabeth-m-adams,Elizabeth M. Adams,,0,0,0,0,0,1,0,2021,2021,2021,0,-1,medium,"speaker or session chair only, known by name"
+name:eric-horvitz-dblphxerichorvitz,Eric Horvitz,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:fei-fang-dblpfhxcihiyb,Fei Fang,,0,0,0,0,0,1,0,2021,2021,2021,0,-1,medium,"speaker or session chair only, known by name"
+name:jakob-foerster-dblpbhgxfajf,Jakob Foerster,,0,0,0,0,0,1,0,2021,2021,2021,0,-1,medium,"speaker or session chair only, known by name"
+name:james-fearon,James Fearon,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:jeffrey-s-rosenschein-dblprxjeffreysrosenschein,Jeffrey S Rosenschein,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:kamal-ndousse-dblpchfxjjjb,Kamal Ndousse,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:michael-muthukrishna-dblpbeixajhe,Michael Muthukrishna,,0,0,0,0,0,1,0,2021,2021,2021,0,-1,medium,"speaker or session chair only, known by name"
+name:michael-wooldridge-dblpeefxihhg,Michael Wooldridge,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:nika-haghtalab-dblpbejxbcgf,Nika Haghtalab,,0,0,0,0,0,1,0,2021,2021,2021,0,-1,medium,"speaker or session chair only, known by name"
+name:noam-brown-dblpbejxbdcj,Noam Brown,,0,0,0,0,0,1,0,2021,2021,2021,0,-1,medium,"speaker or session chair only, known by name"
+name:pablo-samuel-castro-dblpafxfeff,Pablo Samuel Castro,,0,0,0,0,0,1,0,2021,2021,2021,0,-1,medium,"speaker or session chair only, known by name"
+name:peter-stone-dblpsxpeterstone,Peter Stone,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:rohin-shah-dblpbefxbaaj,Rohin Shah,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:rose-wang-dblpebjxidjj,Rose Wang,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:vincent-conitzer-dblpcxvincentconitzer,Vincent Conitzer,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:william-isaac-dblpcdjxddeh,William Isaac,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:xavier-puig-dblpfaxiecj,Xavier Puig,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:yoram-bachrach-dblphaxcghb,Yoram Bachrach,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"

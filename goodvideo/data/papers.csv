@@ -1,0 +1,28 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,Diffusion Transformers with Representation Autoencoders,Boyang Zheng; Nanye Ma; Shengbang Tong; Saining Xie,,,goodvideo2025.txt
+1,2025,paper,The Unwinnable Arms Race of AI Image Detection,Till Aczel; Lorenzo Vettor; Andreas Plesner; Roger Wattenhofer,,,goodvideo2025.txt
+1,2025,paper,MUG-V 10B: High-efficiency Training Pipeline for Large Video Generation Models,Chaoyue Wang; Zhongyi Fan; Yongshun Zhang; Yonghang Zhang; Zhangzikang Li; Weifeng Chen; Zhongwei Feng; Peng Hou; Anxiang Zeng,,,goodvideo2025.txt
+1,2025,paper,Reinforcement Learning Tuning for VideoLLMs: Reward Design and Data Efficiency,Hongyu Li; Songhao Han; Yue Liao; Junfeng Luo; Jialin Gao; Shuicheng Yan; Si Liu,,,goodvideo2025.txt
+1,2025,paper,VideoGen-of-Thought: Step-by-step generating multi-shot video with minimal manual intervention,Mingzhe Zheng; Yongqi Xu; Haojian Huang; Xuran Ma; Yexin Liu; Wen-Jie Shu; Yatian Pang; feilong tang; Qifeng Chen; Harry Yang; Ser Nam Lim,,,goodvideo2025.txt
+1,2025,paper,Confidence Scores for Temporal Properties over Sequences of Predictions,Avishree Khare; Hideki Okamoto; Bardh Hoxha; Georgios Fainekos; Rajeev Alur,,,goodvideo2025.txt
+1,2025,paper,VIBE: Annotation-Free Video-to-Text Information Bottleneck Evaluation for TL;DR,Shenghui Chen; Po-han Li; Sandeep Chinchali; Ufuk Topcu,,,goodvideo2025.txt
+1,2025,paper,Geometry Forcing: Marrying Video Diffusion and 3D Representation for Consistent World Modeling,Haoyu Wu; Diankun Wu; Tianyu He; Junliang Guo; Yang Ye; Yueqi Duan; Jiang Bian,,,goodvideo2025.txt
+1,2025,paper,Petri Net Structure-Driven Video Generation,Aleksandar Gavric; Dominik Bork; Henderik Proper,,,goodvideo2025.txt
+1,2025,paper,DriveGen3D: Boosting Feed-Forward Driving Scene Generation with Efficient Video Diffusion,Weijie Wang; Jiagang Zhu; Zeyu Zhang; Xiaofeng Wang; Zheng Zhu; Guosheng Zhao; Chaojun Ni; Haoxiao Wang; Guan Huang; xinze chen; YuKun Zhou; Wenkang Qin; Duochao Shi; Haoyun Li; Guanghong Jia; Jiwen Lu,,,goodvideo2025.txt
+1,2025,paper,Reframe Anything: LLM Agent for Open World Video Reframing,Jiawang Cao; Weiheng Chi; Wenbo Zhu; Lirian Su; Jay Wu; Yuyang Sun,,,goodvideo2025.txt
+1,2025,paper,Scaling Image and Video Generation via Test-Time Evolutionary Search,Haoran He; Jiajun Liang; Xintao Wang; Pengfei Wan; Di ZHANG; Kun Gai; Ling Pan,,,goodvideo2025.txt
+1,2025,paper,ZeroTrail: Zero-Shot Trajectory Control Framework for Video Diffusion Models,Yi Lu; Minyi Lei; Bozheng Li; Jiawang Cao; Wenbo Zhu,,,goodvideo2025.txt
+1,2025,paper,Video Killed the Energy Budget: \\ Characterizing the Latency and Power Regimes of Open Text-to-Video Models,Julien Delavande; Sasha Luccioni; Régis Pierrard,,,goodvideo2025.txt
+1,2025,paper,Seeing Beyond the Scene: Analyzing and Mitigating Background Bias in Action Recognition,Ellie Zhou; Jihoon Chung; Olga Russakovsky,,,goodvideo2025.txt
+1,2025,paper,Learning Human-Perceived Fakeness in AI-Generated Videos via Multimodal LLMs,Xingyu Fu; Siyi Liu; Yinuo Xu; Pan Lu; Yejin Choi; James Zou; Dan Roth; Chris Callison-Burch,,,goodvideo2025.txt
+1,2025,paper,Interaction-Aware Video Narrative Generation for Short-Form Gaming Content,Ari Yu; Sung-Yun Park; Sang-Kwang Lee,,,goodvideo2025.txt
+1,2025,session,Talks and panels,,,,goodvideo2025.txt
+1,2025,talk,Cosmos World Foundation Model Platform,Ming-Yu Liu,Talks and panels,,goodvideo2025.txt
+1,2025,talk,Video Understanding Out of the Frame - an Egocentric Perspective,Dima Damen,Talks and panels,,goodvideo2025.txt
+1,2025,talk,Action-Conditioned Video Generation,Jiajun Wu,Talks and panels,,goodvideo2025.txt
+1,2025,talk,Interactive World Simulation,Hengshuang Zhao,Talks and panels,,goodvideo2025.txt
+1,2025,talk,From Video Generation to Video World Models,Xun Huang,Talks and panels,,goodvideo2025.txt
+1,2025,talk,Towards Autoregressive Modeling for Scalable and Versatile Visual Generation,Yi Jiang,Talks and panels,,goodvideo2025.txt
+1,2025,panel,Panel Discussion,Xun Huang; Hengshuang Zhao; Saining Xie; Ming-Yu Liu; Yi Jiang; Jiajun Wu,Talks and panels,,goodvideo2025.txt
+1,2025,session,Organizers,,,,goodvideo2025.txt
+1,2025,talk,Organizing committee,Xinting Hu (organizer); Yongliang Wu (organizer); Anna Kukleva (organizer); Zhicai Wang (organizer); Chenyang Si (organizer); Li Jiang (organizer); Gang Yu (organizer); Xu Yang (organizer); Ziwei Liu (organizer); Bernt Schiele (organizer),Organizers,,goodvideo2025.txt

@@ -1,0 +1,106 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,SpiNNaker2: A Large-Scale Neuromorphic System for Event-Based and Asynchronous Machine Learning,Hector Gonzalez; Jiaxin Huang; Florian Kelber; Khaleelulla Khan Nazeer; Tim Hauke Langer; Chen Liu; Matthias Lohrmann; Amirhossein Rostami; Mark Schoene; Bernhard Vogginger; Timo Wunderlich; Yexin Yan; Mahmoud Akl; Christian Mayr,,,mlncp2023.txt
+1,2023,paper,Scaling-up Memristor Monte Carlo with magnetic domain-wall physics,Thomas Dalgaty; Shogo Yamada; Anca Molnos; Eiji Kawasaki; Thomas Mesquida; Rummens François; TATSUO SHIBATA; Yukihiro Urakawa; Yukio Terasaki; Tomoyuki Sasaki; Marc Duranton,,,mlncp2023.txt
+1,2023,paper,Bayesian Metaplasticity from Synaptic Uncertainty,Djohan Bonnet; Tifenn HIRTZLIN; Tarcisius Januel; Thomas Dalgaty; Damien Querlioz; Elisa Vianello,,,mlncp2023.txt
+1,2023,paper,Inference analysis of optical transformers,Xianxin Guo; Chenchen Wang; Djamshid Damry,,,mlncp2023.txt
+1,2023,paper,Diffractive Optical Neural Networks with Arbitrary Spatial Coherence,Matthew Filipovich; Aleksei Malyshev; Alexander Lvovsky,,,mlncp2023.txt
+1,2023,paper,The Data Movement Bottleneck in Analog Computing Accelerators: An Analog Optical Fourier Transform and Convolution Accelerator Case Study,James Meech; Vasileios Tsoutsouras; Phillip Stanley-Marbell,,,mlncp2023.txt
+1,2023,paper,Hierarchy of the echo state property in quantum reservoir computing,Shumpei Kobayashi; Hoan Tran Quoc; Kohei Nakajima,,,mlncp2023.txt
+1,2023,paper,Contrastive power-efficient physical learning in resistor networks,Menachem Stern; Sam Dillavou; Dinesh Jayaraman; Douglas Durian; Andrea Liu,,,mlncp2023.txt
+1,2023,paper,Energy-Based Learning Algorithms for Analog Computing: A Comparative Study,Benjamin Scellier; Maxence Ernoult; Jack Kendall; Suhas Kumar,,,mlncp2023.txt
+1,2023,paper,Expanding Spiking Neural Networks With Dendrites for Deep Learning,Mark Plagge; Suma Cardwell; Frances Chance,,,mlncp2023.txt
+1,2023,paper,Activity Sparsity Complements Weight Sparsity for Efficient RNN Inference,Rishav Mukherji; Mark Schoene; Khaleelulla Khan Nazeer; Christian Mayr; Anand Subramoney,,,mlncp2023.txt
+1,2023,paper,Algebraic Design of Physical Computing System for Time-Series Generation,Mizuka Komatsu; Takaharu Yaguchi; Kohei Nakajima,,,mlncp2023.txt
+1,2023,paper,PhyFF: Physical forward forward algorithm for in-hardware training and inference,Ali Momeni; Babak Rahmani; Matthieu Malléjac; Philipp del Hougne; Romain Fleury,,,mlncp2023.txt
+1,2023,paper,A Green Granular Convolutional Neural Network with Software-FPGA Co-designed Learning,Yanqing Zhang; Huaiyuan Chu,,,mlncp2023.txt
+1,2023,paper,"Real-Time FJ/MAC PDE Solvers via Tensorized, Back-Propagation-Free Optical PINN Training",Yequan Zhao; Xian Xiao; Xinling Yu; Ziyue Liu; Zhixiong Chen; Geza Kurczveil; Raymond Beausoleil; Zheng Zhang,,,mlncp2023.txt
+1,2023,paper,Enhancing Low-Precision Sampling via Stochastic Gradient Hamiltonian Monte Carlo,Ziyi Wang; Yujie Chen; Ruqi Zhang; Qifan Song,,,mlncp2023.txt
+1,2023,paper,Squeezed Edge YOLO: Onboard Object Detection on Edge Devices,Edward Humes; Mozhgan Navardi; Tinoosh Mohsenin,,,mlncp2023.txt
+1,2023,paper,Virtual reservoir acceleration for CPU and GPU: Case study for coupled spin-torque oscillator reservoir,Thomas de Jong; Nozomi Akashi; Tomohiro Taniguchi; Hirofumi Notsu; Kohei Nakajima,,,mlncp2023.txt
+1,2023,paper,Adjoint Method: The Connection between Analog-based Equilibrium Propagation Architectures and Neural ODEs,Mohamed Watfa; Alberto Garcia-Ortiz,,,mlncp2023.txt
+1,2023,paper,Beyond Digital: Harnessing Analog Hardware for Machine Learning,Marvin Syed; Kirill Kalinin; Natalia Berloff,,,mlncp2023.txt
+1,2023,paper,Biologically-plausible hierarchical chunking on mixed-signal neuromorphic hardware,Atilla Schreiber; Shuchen Wu; Chenxi Wu; Giacomo Indiveri; Eric Schulz,,,mlncp2023.txt
+1,2023,paper,Frequency propagation: Multi-mechanism learning in nonlinear physical networks,Vidyesh Anisetti; Ananth Kandala; Benjamin Scellier; J. M. Schwarz,,,mlncp2023.txt
+1,2023,paper,The Benefits of Self-Supervised Learning for Training Physical Neural Networks,Jeremie Laydevant; Peter McMahon; Davide Venturelli; Paul Lott,,,mlncp2023.txt
+1,2023,paper,Towards low power cognitive load analysis using EEG signal: A neuromorphic computing approach,Dighanchal Banerjee; Sounak Dey; Debatri Chatterjee; Arpan Pal,,,mlncp2023.txt
+1,2023,paper,Neuromorphic Co-Design as a Game,Craig M Vineyard; William Severa; Brad Aimone,,,mlncp2023.txt
+1,2023,paper,Device Codesign using Reinforcement Learning and Evolutionary Optimization,Catherine Schuman; Suma Cardwell; Karan Patel; J. Smith; Jared Arzate; Andrew Maicke; Samuel Liu; Jaesuk Kwon; Jean Anne Incorvia,,,mlncp2023.txt
+1,2023,paper,Mean-Field Assisted Deep Boltzmann Learning with Probabilistic Computers,Shuvro Chowdhury; Shaila Niazi; Kerem Camsari,,,mlncp2023.txt
+1,2023,paper,Emergent learning in physical systems as feedback-based aging in a glassy landscape,Vidyesh Anisetti; Ananth Kandala; Jennifer Schwarz,,,mlncp2023.txt
+1,2023,paper,Unleashing Hyperdimensional Computing with Nyström Method based Data Adaptive Encoding,Quanling Zhao; Anthony Thomas; Xiaofan Yu; Tajana S Rosing,,,mlncp2023.txt
+1,2023,paper,Thermodynamic AI and Thermodynamic Linear Algebra,Patrick Coles; Maxwell Aifer; Kaelan Donatella; Denis Melanson; Max Hunter Gordon; Thomas Ahle; Daniel Simpson; Gavin Crooks; Antonio Martinez; Faris Sbahi,,,mlncp2023.txt
+1,2023,paper,Nonlinear Classification Without a Processor,Sam Dillavou; Benjamin Beyer; Menachem Stern; Marc Miskin; Andrea Liu; Douglas Durian,,,mlncp2023.txt
+1,2023,paper,Neural Deep Operator Networks representation of Coherent Ising Machine Dynamics,Arsalan Taassob; Davide Venturelli; Paul Lott,,,mlncp2023.txt
+1,2023,paper,Exploiting Symmetric Temporally Sparse BPTT for Efficient RNN Training,Xi Chen; Chang Gao; Zuowen Wang; Longbiao Cheng; Sheng Zhou; Shih-Chii Liu; Tobi Delbruck,,,mlncp2023.txt
+1,2023,paper,A Lagrangian Perspective on Dual Propagation,Rasmus Høier; Christopher Zach,,,mlncp2023.txt
+1,2023,paper,Scaling of Optical Transformers,Maxwell Anderson; Shi-Yuan Ma; Tianyu Wang; Logan Wright; Peter McMahon,,,mlncp2023.txt
+1,2023,session,Talks and panels,,,,mlncp2023.txt
+1,2023,talk,Computing with physical systems: reimagining special-purpose computers from the bottom up,Peter McMahon,Talks and panels,,mlncp2023.txt
+1,2023,talk,Analog AI Accelerators,Jesus del Alamo,Talks and panels,,mlncp2023.txt
+1,2023,talk,Analog-Optical Computation for optimization and machine-learning inference,Jannes Gladrow,Talks and panels,,mlncp2023.txt
+1,2023,talk,Training physical systems with Equilibrium Propagation,Julie Grollier,Talks and panels,,mlncp2023.txt
+1,2023,talk,Low-precision Sampling for Probabilistic Deep Learning,Ruqi Zhang,Talks and panels,,mlncp2023.txt
+1,2023,talk,"The Optimization Conundrum: Balancing Data, Speed, and Accuracy in Real-Time Machine Learning",Mihaela van der Schaar,Talks and panels,,mlncp2023.txt
+1,2023,talk,Low-Precision & Analog Computational Techniques for Sustainable & Accurate AI Inference & Training,Kailash Gopalakrishnan,Talks and panels,,mlncp2023.txt
+1,2023,session,Organizers,,,,mlncp2023.txt
+1,2023,talk,Organizing committee,Jannes Gladrow (organizer); Benjamin Scellier (organizer); Eric Xing (organizer); Babak Rahmani (organizer); Francesca Parmigiani (organizer); Paul Prucnal (organizer); Cheng Zhang (organizer),Organizers,,mlncp2023.txt
+2,2024,paper,Casting hybrid digital-analog training into hierarchical energy-based learning,Timothy Nest; Maxence Ernoult,,,mlncp2024.txt
+2,2024,paper,Training Machine Learning Models with Ising Machines,Sayantan Pramanik; Kaumudibikash Goswami; Sourav Chatterjee; M Chandra,,,mlncp2024.txt
+2,2024,paper,Quantum Equilibrium Propagation: gradient-descent training of quantum systems,Benjamin Scellier,,,mlncp2024.txt
+2,2024,paper,Annealing Machine-assisted Learning of Graph Neural Network for Combinatorial Optimization,Pablo Loyola; Kento Hasegawa; Andrés Hoyos-Idrobo; Kazuo Ono; Toyotaro Suzumura; Yu Hirate; Masanao Yamaoka,,,mlncp2024.txt
+2,2024,paper,Gaussian Process Predictions with Uncertain Inputs Enabled by Uncertainty-Tracking Microprocessors,Janith Petangoda; Chatura Samarakoon; Phillip Stanley-Marbell,,,mlncp2024.txt
+2,2024,paper,Photonic KAN: a Kolmogorov-Arnold Network Inspired Efficient Photonic Neuromorphic Architecture,Yiwei Peng; Sean Hooten; Thomas Van Vaerenbergh; Xian Xiao; Marco Fiorentino; Raymond Beausoleil,,,mlncp2024.txt
+2,2024,paper,Accelerating AI Performance using Anderson Extrapolation on GPUs,Saleem Al Dajani; David Keyes,,,mlncp2024.txt
+2,2024,paper,Legendre-SNN on Loihi-2: Evaluation and Insights,Ramashish Gaurav; Terrence Stewart; Yang Yi,,,mlncp2024.txt
+2,2024,paper,Quantum Diffusion Model for Quark and Gluon Jet Generation,Mariia Baidachna; Sergei Gleyzer; Konstantin Matchev; Katia Matcheva; Kyoungchul Kong; Gopal Ramesh Dahale; Isabel Pedraza; Tom Magorsch; Rey Guadarrama,,,mlncp2024.txt
+2,2024,paper,Universal approximation capabilities of coherent diffractive systems,Lennart Schlieder; Valentin Volchkov; Alexander Song; Peer Fischer; Bernhard Schölkopf,,,mlncp2024.txt
+2,2024,paper,Quantum Generative Adversarial Networks for High Energy Physics Simulations,Rey Guadarrama; Sergei Gleyzer; Konstantin Matchev; Katia Matcheva; Kyoungchul Kong; Gopal Ramesh Dahale; Mariia Baidachna; Haydee Hernández-Arellano; Isabel Pedraza,,,mlncp2024.txt
+2,2024,paper,Analog Bayesian neural networks are insensitive to the shape of the weight distribution,Ravi G Patel; Tianyao Xiao; Sapan Agarwal; Christopher H Bennett,,,mlncp2024.txt
+2,2024,paper,Hardware-Algorithm Co-Design for Hyperdimensional Computing Based on Memristive System-on-Chip,Yi Huang; Alireza Jaberi Rad; Qiangfei Xia,,,mlncp2024.txt
+2,2024,paper,Lie-Equivariant Quantum Graph Neural Networks,Jogi Suda Neto; Roy Forestano; Sergei Gleyzer; Kyoungchul Kong; Konstantin Matchev; Katia Matcheva,,,mlncp2024.txt
+2,2024,paper,A Fully Analog Pipeline for Portfolio Optimization,James Cummins; Natalia Berloff,,,mlncp2024.txt
+2,2024,paper,SLaNC: Static LayerNorm Calibration,Mahsa Salmani; Nikita Trukhanov; Ilya Soloveychik,,,mlncp2024.txt
+2,2024,paper,Integrated Photonic Lattice Filter for Accelerating Deep Convolutional Networks,Matthew Filipovich; Folkert Horst; Bert Offrein,,,mlncp2024.txt
+2,2024,paper,Noise Aware Finetuning for Analog Non-Linear Dot Product Engine,Lei Zhao; Luca Buonanno; Aishwarya Natarajan; Jim Ignowski; Giacomo Pedretti,,,mlncp2024.txt
+2,2024,paper,Event-based backpropagation on the neuromorphic platform SpiNNaker2,Gabriel Béna; Timo Wunderlich; Mahmoud Akl; Bernhard Vogginger; Christian Mayr; Hector Gonzalez,,,mlncp2024.txt
+2,2024,paper,Improving Deep Learning Speed and Performance through Synaptic Neural Balance,Antonios Alexos; ian domingo; Pierre Baldi,,,mlncp2024.txt
+2,2024,paper,DQA: An Efficient Method for Deep Quantization of Deep Neural Network Activations,Wenhao Hu; Paul Henderson; José Cano,,,mlncp2024.txt
+2,2024,paper,A cookbook for hardware-friendly implicit learning on static data,Maxence Ernoult; Rasmus Høier; Jack Kendall,,,mlncp2024.txt
+2,2024,paper,Training Spiking Neural Networks via Augmented Direct Feedback Alignment,Yongbo Zhang; Katsuma Inoue; Mitsumasa Nakajima; Toshikazu Hashimoto; Yasuo Kuniyoshi; Kohei Nakajima,,,mlncp2024.txt
+2,2024,paper,A Diagonal State Space Model on Loihi 2 for Efficient Streaming Sequence Processing,Svea Marie Meyer; Philipp Weidel; Philipp Plank; Leobardo Campos-Macias; Sumit Bam Shrestha; Philipp Stratmann; Mathis Richter,,,mlncp2024.txt
+2,2024,paper,Thermodynamic Bayesian Inference,Maxwell Aifer; Kaelan Donatella; Samuel Duffield; Denis Melanson; Phoebe Klett; Gavin Crooks; Antonio Martinez; Patrick Coles,,,mlncp2024.txt
+2,2024,paper,On the role of noise in factorizers for disentangling distributed representations,Geethan Karunaratne; Michael Hersche; Abu Sebastian; Abbas Rahimi,,,mlncp2024.txt
+2,2024,paper,Regularizing the Infinite: Improved Generalization Performance with Deep Equilibrium Models,Babak Rahmani; Jannes Gladrow; Kirill Kalinin; Heiner Kremer; Christos Gkantsidis; Hitesh Ballani,,,mlncp2024.txt
+2,2024,paper,Nanowire Neural Networks for time-series processing,Veronica Pistolesi; Andrea Ceni; Claudio Gallicchio; Gianluca Milano; Carlo Ricciardi,,,mlncp2024.txt
+2,2024,paper,A primer on in vitro biological neural networks,Frithjof Gressmann; Ashley Chen; Lily Xie; Sarah Dowden; Nancy Amato; Lawrence Rauchwerger,,,mlncp2024.txt
+2,2024,paper,Energy-Efficient Random Number Generation Using Stochastic Magnetic Tunnel Junctions,Nicolas Alder; Shivam Kajale; Milin Tunsiricharoengul; Deblina Sarkar; Ralf Herbrich,,,mlncp2024.txt
+2,2024,paper,AIHWKIT-Lightning: A Scalable HW-Aware Training Toolkit for Analog In-Memory Computing,Julian Büchel; William Simon; Corey Lammie; Giovanni Acampa; Kaoutar El Maghraoui; Manuel Le Gallo; Abu Sebastian,,,mlncp2024.txt
+2,2024,paper,A fast algorithm to simulate nonlinear resistive networks,Benjamin Scellier,,,mlncp2024.txt
+2,2024,paper,Enabling On-Device Large Language Models with 3D-Stacked Memory,Lita Yang; Kavya Sreedhar; Huichu Liu; Edith Beigne,,,mlncp2024.txt
+2,2024,paper,Analog Gradient Calculation of Optical Activation Function Material,Jakub Kostial; Filipe Ferreira,,,mlncp2024.txt
+2,2024,paper,Deep activity propagation via weight initialization in spiking neural networks,Aurora Micheli; Olaf Booij; Jan van Gemert; Nergis Tomen,,,mlncp2024.txt
+2,2024,paper,MoQ: Mixture-of-format Activation Quantization for Communication-efficient AI Inference System,Haonan Wang; Zeli Liu; Chao Fang; John Walters; Stephen Crago,,,mlncp2024.txt
+2,2024,paper,Improving Analog Neural Network Robustness: A Noise-Agnostic Approach with Explainable Regularizations,Alice Duque; Pedro Freire; Egor Manuylovich; Sergei K. Turitsyn; Jaroslaw Prilepsky; Dmitrii Stoliarov,,,mlncp2024.txt
+2,2024,paper,Dyadic Learning in Recurrent and Feedforward Models,Rasmus Høier; Kirill Kalinin; Maxence Ernoult; Christopher Zach,,,mlncp2024.txt
+2,2024,paper,Multi-Task Neural Network Mapping onto Analog-Digital Heterogeneous Accelerators,Hadjer Benmeziane; Corey Lammie; Athanasios Vasilopoulos; Irem Boybat; Manuel Le Gallo; Hsinyu Tsai; Kaoutar El Maghraoui; Abu Sebastian,,,mlncp2024.txt
+2,2024,paper,Federated Learning with Quantum Computing and Fully Homomorphic Encryption: A Novel Computing Paradigm Shift in Privacy-Preserving ML,Siddhant Dutta; Pavana Karanth; Pedro Maciel Xavier; Iago de Freitas; Nouhaila Innan; Sadok Ben Yahia; Muhammad Shafique; David Bernal Neira,,,mlncp2024.txt
+2,2024,paper,Information Bottleneck of Quantum Neural Networks,Juexiao Wang; Myeongsu Kim; Sabre Kais,,,mlncp2024.txt
+2,2024,paper,Analog Computing for AI Sometimes Needs Correction by Digital Computing: Why and When,Changdae Kim; Daegun Yoon; Taehoon Kim; Yeonjeong Jeong; Kangho Kim; Kwangwon Koh; Eunji Pak,,,mlncp2024.txt
+2,2024,paper,N Multipliers for N Bits: Learning Bit Multipliers for Non-Uniform Quantization,Raghav Singhal; Anmol Biswas; Sivakumar Elangovan; Shreyas Sabnis; Udayan Ganguly,,,mlncp2024.txt
+2,2024,paper,Designing Polaritonic Integrated Circuits for Quantum Processing,Mathias Van Regemortel; Wolfger Peelaers; Thomas Van Vaerenbergh,,,mlncp2024.txt
+2,2024,paper,Bulk Bitwise Accumulation in Commercial DRAM,Tatsuya Kubo; Masayuki Usui; Tomoya Nagatani; Daichi Tokuda; Lei Qu; Ting Cao; Shinya Takamaeda-Yamazaki,,,mlncp2024.txt
+2,2024,session,Talks and panels,,,,mlncp2024.txt
+2,2024,talk,Zico Kolter,J. Zico Kolter,Talks and panels,,mlncp2024.txt
+2,2024,talk,Dimitry Krotov,Dmitry Krotov,Talks and panels,,mlncp2024.txt
+2,2024,talk,Azalia Misoheini,Azalia Mirhoseini,Talks and panels,,mlncp2024.txt
+2,2024,talk,Advancing Neuromorphic Computing Algorithms and Systems with NeuroBench,Jason Yik,Talks and panels,,mlncp2024.txt
+2,2024,talk,Hyperspectral Compute-In-Memory: An Opto-Electronic Computing Architecture Enabling Compute Density Beyond PetaOPS/mm$^2$,Myoung-Gyun Suh,Talks and panels,,mlncp2024.txt
+2,2024,talk,High-speed random number generator co-processors for machine learning and AI acceleration,Shannon Egan,Talks and panels,,mlncp2024.txt
+2,2024,talk,Talk,Mike Davies,Talks and panels,,mlncp2024.txt
+2,2024,talk,Talk,Clara Wanjura,Talks and panels,,mlncp2024.txt
+2,2024,talk,Talk,Jannes Gladrow,Talks and panels,,mlncp2024.txt
+2,2024,talk,Talk,Patrick Coles,Talks and panels,,mlncp2024.txt
+2,2024,panel,ML Panel,J. Zico Kolter; Dmitry Krotov; Azalia Mirhoseini; Jannes Gladrow,Talks and panels,,mlncp2024.txt
+2,2024,panel,Hardware Panel,Phillip Stanley-Marbell; Patrick Coles; Jannes Gladrow; Mike Davies; Jack Kendall; Clara Wanjura,Talks and panels,,mlncp2024.txt
+2,2024,session,Organizers,,,,mlncp2024.txt
+2,2024,talk,Organizing committee,Jannes Gladrow (organizer); Babak Rahmani (organizer); Julie Grollier (organizer); Peter McMahon (organizer); Ruqi Zhang (organizer); Jack Kendall (organizer),Organizers,,mlncp2024.txt

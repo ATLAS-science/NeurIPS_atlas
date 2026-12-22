@@ -1,0 +1,42 @@
+# HITY 2022, held with NeurIPS 2022
+# source: https://neurips.cc/virtual/2022/workshop/50010 (read 2026-12-22)
+Can Calibration Improve Sample Prioritization? | Ganesh Tata {Ganesh Tata Dblpdbcxhcjf}; Gautham Krishna Gudur {Gautham Krishna Gudur Dblpcchxdaif}; Gopinath Chennupati {Gopinath Chennupati Dblpbeixaigg}; Mohammad Emtiyaz Khan {Mohammad Emtiyaz Khan Dblpfixbaedc}
+Unmasking the Lottery Ticket Hypothesis: Efficient Adaptive Pruning for Finding Winning Tickets | Mansheej Paul {Mansheej Paul Dblpchhxggcc}; Feng Chen {Feng Chen Dblpcbxdaehyeg}; Brett Larsen {Brett Larsen Dblpcgixggie}; Jonathan Frankle {Jonathan Frankle Dblpbgjxjhhg}; Surya Ganguli {Surya Ganguli Dblpfgxbaefd}; Gintare Karolina Dziugaite {Gintare Karolina Dziugaite Dblpbgdxbhhe}
+Layover Intermediate Layer for Multi-Label Classification in Efficient Transfer Learning | Seongha Eom {Seongha Eom Dblpddfxbcfi}; Taehyeon Kim {Taehyeon Kim Dblpcdhxaacayb}; Se-Young Yun {Se-Young Yun Dblpcdxiigc}
+A Scalable Technique for Weak-Supervised Learning with Domain Constraints | Sudhir Agarwal {Sudhir Agarwal Dblpdcxddag}; Anu Sreepathy {Anu Sreepathy Dblpdbixheah}; Lalla M
+IMPON: Efficient IMPortance sampling with ONline regression for rapid neural network training | Vignesh Ganapathiraman {Vignesh Ganapathiraman Dblpbjbxghcb}; Francisco Calderon {Francisco Calderon Dblpgfxbafea}; Anila Joshi {Anila Joshi Dblpdfbxiafb}
+Relating Regularization and Generalization through the Intrinsic Dimension of Activations | Bradley Brown {Bradley Brown Dblpdcexcgjj}; Jordan Juravsky {Jordan Juravsky Dblpddexehae}; Anthony Caterini {Anthony Caterini Dblpbghxedid}; Gabriel Loaiza-Ganem {Gabriel Loaiza-Ganem Dblpcdixbgbh}
+The Slingshot Mechanism: An Empirical Study of Adaptive Optimizers and the \emph{Grokking Phenomenon} | Vimal Thilak {Vimal Thilak Dblpbexeicb}; Etai Littwin {Etai Littwin Dblpbgjxeijb}; Shuangfei Zhai {Shuangfei Zhai Dblpbhcxbdig}; Omid Saremi {Omid Saremi Dblpbhaxfjcc}; Roni Paiss {Roni Paiss Dblpdaexhibe}; Joshua Susskind {Joshua Susskind Dblpbdcxhhjh}
+Fishy: Layerwise Fisher Approximation for Higher-order Neural Network Optimization | Abel Peirson; Ehsan Amid {Ehsan Amid Dblpbecxfhfe}; Yatong Chen {Yatong Chen Dblpcacxiegg}; Vladimir Feinberg {Vladimir Feinberg Dblpcbhxbggd}; Manfred Warmuth {Manfred Warmuth Dblpwxmanfredkwarmuth}; Rohan Anil {Rohan Anil Dblpbicxbidd}
+Fast Implicit Constrained Optimization of Non-decomposable Objectives for Deep Networks | Yatong Chen {Yatong Chen Dblpcacxiegg}; Abhishek Kumar {Abhishek Kumar Dblpghxgbiiyb}; Yang Liu {Yang Liu Dblpfbxdhbaybi}; Ehsan Amid {Ehsan Amid Dblpbecxfhfe}
+Efficient regression with deep neural networks: how many datapoints do we need? | Daniel Lengyel {Daniel Lengyel Dblpcfjxcfab}; Anastasia Borovykh {Anastasia Borovykh Dblpcbjxhjch}
+Perturbing BatchNorm and Only BatchNorm Benefits Sharpness-Aware Minimization | Maximilian Mueller; Matthias Hein {Matthias Hein Dblpjhxbcbdyb}
+Stop Wasting My Time! Saving Days of ImageNet and BERT Training with Latest Weight Averaging | Jean Kaddour {Jean Kaddour Dblpcdcxjfjc}
+Batch size selection by stochastic optimal contro | Jim Zhao {Jim Zhao Dblpbaxcgbh}; Aurelien Lucchi {Aurelien Lucchi Dblpbexfhia}; Frank Proske {Frank Proske Dblpbdbxjgdi}; Antonio Orvieto {Antonio Orvieto Dblpccixjcha}; Hans Kersting {Hans Kersting Dblpbiaxffjg}
+MC-DARTS : Model Size Constrained Differentiable Architecture Search | Kazuki Hemmi {Kazuki Hemmi Dblpdigxdiab}; Yuki Tanigaki {Yuki Tanigaki Dblpbdexajff}; Masaki Onishi {Masaki Onishi Dblpedxghbf}
+Adan: Adaptive Nesterov Momentum Algorithm for Faster Optimizing Deep Models | Xingyu Xie {Xingyu Xie Dblpbhexjgdd}; Pan Zhou {Pan Zhou Dblpiexggbeyc}; Huan Li {Huan Li Dblpffxcijdyh}; Zhouchen Lin {Zhouchen Lin Dblplxzhouchenlin}; Shuicheng Yan {Shuicheng Yan Dblpyxshuichengyan}
+Win: Weight-Decay-Integrated Nesterov Acceleration for Adaptive Gradient Algorithms | Pan Zhou {Pan Zhou Dblpiexggbeyc}; Xingyu Xie {Xingyu Xie Dblpbhexjgdd}; Shuicheng Yan {Shuicheng Yan Dblpyxshuichengyan}
+Active Learning is a Strong Baseline for Data Subset Selection | Dongmin Park {Dongmin Park Dblpicxcgfb}; Dimitris Papailiopoulos {Dimitris Papailiopoulos Dblphhxdee}; Kangwook Lee {Kangwook Lee Dblpiixjicgyb}
+APE: Aligning Pretrained Encoders to Quickly Learn Aligned Multimodal Representations | Elan Rosenfeld {Elan Rosenfeld Dblpcdgxefai}; Preetum Nakkiran {Preetum Nakkiran Dblpbfbxgded}; Hadi Pouransari {Hadi Pouransari Dblpbgcxfbih}; Oncel Tuzel {Oncel Tuzel Dblphdxcjed}; Fartash Faghri {Fartash Faghri Dblpbbfxhjcc}
+LOFT: Finding Lottery Tickets through Filter-wise Training | Qihan Wang {Qihan Wang Dblpcjgxeafh}; Chen Dun {Chen Dun Dblpccixiefa}; Fangshuo Liao {Fangshuo Liao Dblpdaixcidh}; Christopher Jermaine {Christopher Jermaine Dblpjxchrisjermaine}; Anastasios Kyrillidis {Anastasios Kyrillidis Dblpfdxjihj}
+Trajectory ensembling for fine tuning - performance gains without modifying training | Louise Anderson-Conway; Vighnesh Birodkar {Vighnesh Birodkar Dblpbigxiaed}; Saurabh Singh {Saurabh Singh Dblphfxfedgyf}; Hossein Mobahi {Hossein Mobahi Dblpjexbeja}; Alexander Alemi {Alexander Alemi Dblpbgaxibfi}
+Training a Vision Transformer from scratch in less than 24 hours with 1 GPU | Saghar Irandoust {Saghar Irandoust Dblpcjdxhcdd}; Thibaut Durand {Thibaut Durand Dblpbebxjiei}; Yunduz Rakhmangulova {Yunduz Rakhmangulova Dblpdddxagca}; Wenjie Zi {Wenjie Zi Dblpbiexihii}; Hossein Hajimirsadeghi {Hossein Hajimirsadeghi Dblpgexibdb}
+PyHopper - A Plug-and-Play Hyperparameter Optimization Engine | Mathias Lechner {Mathias Lechner Dblpcajxjigc}; Ramin Hasani {Ramin Hasani Dblpbjaxdbgi}; Sophie Neubauer {Sophie Neubauer Dblpdcdxebgc}; Philipp Neubauer {Philipp Neubauer Dblpbdgxcaai}; Daniela Rus {Daniela Rus Dblprxdanielarus}
+Faster and Cheaper Energy Demand Forecasting at Scale | Fabien Bernier {Fabien Bernier Dblpcjjxbehd}; Matthieu Jimenez {Matthieu Jimenez Dblpbfbxfbic}; Maxime Cordy {Maxime Cordy Dblphdxbaidj}; YVES LE TRAON {YVES LE TRAON Dblpjfxfcag}
+Late-Phase Second-Order Training | Lukas Tatzel {Lukas Tatzel Dblpcjexfebf}; Philipp Hennig {Philipp Hennig Dblpaixjahh}; Frank Schneider {Frank Schneider Dblpebxdciyb}
+SADT: Combining Sharpness-Aware Minimization with Self-Distillation for Improved Model Generalization | MASUD AN NUR ISLAM FAHIM {MASUD AN NUR ISLAM FAHIM Dblpcadxdjci}; Jani Boutellier {Jani Boutellier Dblphixgcba}
+Learnable Graph Convolutional Attention Networks | Adrián Javaloy {Adrián Javaloy Dblpcfjxcabb}; Pablo Sanchez-Martin {Pablo Sanchez-Martin Dblpcdexihdf}; Amit Levi {Amit Levi Dblpbgbxeabeyb}; Isabel Valera {Isabel Valera Dblpbcgxbhgi}
+When & How to Transfer with Transfer Learning | Adrián Tormos {Adrián Tormos Dblpdafxgibb}; Dario Garcia-Gasulla {Dario Garcia-Gasulla Dblpbgxjfbf}; Victor Gimenez-Abalos {Victor Gimenez-Abalos Dblpcfcxeecg}; Sergio Alvarez-Napagao {Sergio Alvarez-Napagao Dblpbhxcdig}
+FastCPH: Efficient Survival Analysis for Neural Networks | Xuelin Yang {Xuelin Yang Dblpbibxiehc}; Louis F Abraham {Louis F Abraham Dblpcbfxeddb}; Sejin Kim {Sejin Kim Dblpbgdxabhb}; Petr Smirnov {Petr Smirnov Dblpbhixheib}; Feng Ruan {Feng Ruan Dblpgbxhdfd}; Benjamin Haibe-Kains {Benjamin Haibe-Kains Dblpbixdjjc}; Robert Tibshirani {Robert Tibshirani Dblptxroberttibshirani}
+Fast Benchmarking of Accuracy vs. Training Time with Cyclic Learning Rates | Jacob Portes {Jacob Portes Dblpdcdxehef}; Davis Blalock {Davis Blalock Dblpbggxifec}; Cory Stephenson {Cory Stephenson Dblpfixjfjf}; Jonathan Frankle {Jonathan Frankle Dblpbgjxjhhg}
+@session Talks and panels |
+@invited Talk | Aakanksha Chowdhery {Aakanksha Chowdhery Dblpebxhfdc}
+@invited Talk | Jimmy Ba {Jimmy Ba Dblphixjbbh}
+@invited Talk | Susan Zhang {Susan Zhang Dblpbfbxddcb}
+@invited Talk | Boris Dayma
+@invited Talk | Stanislav Fort {Stanislav Fort Dblpcafxdahc}
+@talk Benchmarking Trainng Algorithms | Zachary Nado {Zachary Nado Dblpccixhhif}
+@talk Breadth-first pipeline parallelism | Joel Lamy-Poirier {Joel Lamy-Poirier Dblpcdcxbicd}
+@talk Feature Encodings for Gradient Boosting with Automunge | Nicholas Teague
+@session Organizers |
+@talk Organizing committee | Frank Schneider {Frank Schneider Dblpebxdciyb} [organizer]; Zachary Nado {Zachary Nado Dblpccixhhif} [organizer]; Philipp Hennig {Philipp Hennig Dblpaixjahh} [organizer]; George Dahl {George Dahl Dblpbihxajfh} [organizer]; Naman Agarwal {Naman Agarwal Dblphcxdjba} [organizer]

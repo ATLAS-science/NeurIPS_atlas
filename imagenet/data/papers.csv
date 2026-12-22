@@ -1,0 +1,20 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,Fairness and privacy aspects of ImageNet,Olga Russakovsky; Kaiyu Yang,,,imagenet2021.txt
+1,2021,paper,Are we done with ImageNet?,Lucas Beyer; Olivier J. Hénaff; Alexander Kolesnikov; Xiaohua Zhai; Aäron van den Oord,,,imagenet2021.txt
+1,2021,paper,Using ImageNet to Measure Robustness and Uncertainty,Dawn Song; Dan Hendrycks,,,imagenet2021.txt
+1,2021,paper,"ImageNets of ""x"": ImageNet's Infrastructural Impact",Emily Denton; Alex Hanna,,,imagenet2021.txt
+1,2021,session,Talks and panels,,,,imagenet2021.txt
+1,2021,talk,OpenImages: One Dataset for Many Computer Vision Tasks,Vittorio Ferrari,Talks and panels,,imagenet2021.txt
+1,2021,talk,Object recognition in machines and brains,Matthias Bethge,Talks and panels,,imagenet2021.txt
+1,2021,talk,ResNet strikes back: An improved training procedure in timm,Hugo Touvron,Talks and panels,,imagenet2021.txt
+1,2021,talk,Is ImageNet Solved? Evaluating Machine Accuracy,Becca Roelofs,Talks and panels,,imagenet2021.txt
+1,2021,talk,From ImageNet to Image Classification,Shibani Santurkar,Talks and panels,,imagenet2021.txt
+1,2021,talk,Uncovering the Deep Unknowns of ImageNet Model: Challenges and Opportunties,Yixuan Li,Talks and panels,,imagenet2021.txt
+1,2021,talk,ImageNet models from the trenches,Ross Wightman,Talks and panels,,imagenet2021.txt
+1,2021,talk,Learning Background Invariance Improves Generalization and Robustness in Self Supervised Learning on ImageNet and Beyond,Chaitanya Ryali,Talks and panels,,imagenet2021.txt
+1,2021,panel,The future of ImageNet,Matthias Bethge; Vittorio Ferrari; Olga Russakovsky,Talks and panels,,imagenet2021.txt
+1,2021,panel,Did we solve ImageNet?,Shibani Santurkar; Alexander Kolesnikov; Becca Roelofs,Talks and panels,,imagenet2021.txt
+1,2021,panel,Perspectives on ImageNet,Dawn Song; Ross Wightman; Dan Hendrycks,Talks and panels,,imagenet2021.txt
+1,2021,panel,"ImageNets of ""x"": ImageNet's Infrastructural Impact",Emily Denton; Alex Hanna,Talks and panels,,imagenet2021.txt
+1,2021,session,Organizers,,,,imagenet2021.txt
+1,2021,talk,Organizing committee,Zeynep Akata (organizer); Lucas Beyer (organizer); Sanghyuk Chun (organizer); A. Sophia Koepke (organizer); Diane Larlus (organizer); Seong Joon Oh (organizer); Rafael Rezende (organizer); Sangdoo Yun (organizer); Xiaohua Zhai (organizer),Organizers,,imagenet2021.txt

@@ -1,0 +1,93 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,Metacognitive Sensitivity for Test-Time Dynamic Model Selection,Le Tuan Minh Trinh; Le Pham; Thi Pham; Duc An Nguyen,,,coginterp2025.txt
+1,2025,paper,Mechanisms of Symbol Processing in Transformers,Paul Smolensky; Roland Fernandez; Zhenghao Herbert Zhou; Mattia Opper; Adam Davies; Jianfeng Gao,,,coginterp2025.txt
+1,2025,paper,Do Large Language Models Show Biases in Causal Learning? Insights from Contingency Judgment,Maria Victoria Carro; Denise Alejandra Mester; Francisca Selasco; Giovanni Franco Gabriel Marraffini; Mario Leiva; Gerardo Simari; Maria Vanina Martinez,,,coginterp2025.txt
+1,2025,paper,Predicting the Formation of Induction Heads,Tatsuya Aoyama; Ethan Wilcox; Nathan Schneider,,,coginterp2025.txt
+1,2025,paper,A Few Bad Neurons: Isolating and Surgically Correcting Sycophancy,Claire O'Brien; Jessica Seto; Dipankar Roy; Aditya Dwivedi; Ryan Lagasse; Sunishchal Dev; Kevin Zhu; Sean O'Brien,,,coginterp2025.txt
+1,2025,paper,CurLL: Curriculum Learning of Language Models,Pavan Kalyan Tankala; Shubhra Mishra; Satya Lokam; Navin Goyal,,,coginterp2025.txt
+1,2025,paper,Minimization of Boolean Complexity in In-Context Concept Learning,Leroy Wang; R. Thomas McCoy; Shane Steinert-Threlkeld,,,coginterp2025.txt
+1,2025,paper,"Causality $\neq$ Decodability, and Vice Versa: Lessons from Interpreting Counting ViTs",Huang; Yingshan CHANG,,,coginterp2025.txt
+1,2025,paper,Assessing Behavioral Effects of Reasoning (or the lack of) in LLMs,ARTHUR BUZELIN; Samira Malaquias; Victoria Estanislau; Yan Aquino; Pedro Bento; Lucas Dayrell; Arthur Chagas; Gisele Pappa; Wagner Meira Jr,,,coginterp2025.txt
+1,2025,paper,Strategy and structure in Codenames: Comparing human and GPT-4 gameplay,Noah Prescott; Tracey Mills; Jonathan Phillips,,,coginterp2025.txt
+1,2025,paper,RNNs reveal a new optimal stopping rule in sequential sampling for decision-making,Jialin Li; Kenway Louie; Paul Glimcher; Bo Shen,,,coginterp2025.txt
+1,2025,paper,"When Researchers Say Mental Model/Theory of Mind of AI, What Are They Really Talking About?",Xiaoyun Yin; Elmira Zahmat Doost; Shiwen Zhou; Garima Yadav; Jamie Gorman,,,coginterp2025.txt
+1,2025,paper,Interpreting style–content parsing in vision–language models,Fan Cheng; Xin Jing,,,coginterp2025.txt
+1,2025,paper,"I Am Large, I Contain Multitudes: Persona Transmission via Contextual Inference in LLMs",Puria Radmard; Shi Feng,,,coginterp2025.txt
+1,2025,paper,NiceWebRL: a Python library for human subject experiments with reinforcement learning environments,Wilka Carvalho; Vikram Goddla; Ishaan Sinha; Hoon Shin; Kunal Jha,,,coginterp2025.txt
+1,2025,paper,Cognitive Maps in Language Models: A Mechanistic Analysis of Spatial Planning,Caroline Baumgartner; Eleanor Spens; Neil Burgess; Petru Manescu,,,coginterp2025.txt
+1,2025,paper,Culturally transmitted color categories in LLMs reflect a learning bias toward efficient compression,Nathaniel Imel; Noga Zaslavsky,,,coginterp2025.txt
+1,2025,paper,Signatures of human-like processing in Transformer forward passes,Jennifer Hu; Michael Lepori; Michael Franke,,,coginterp2025.txt
+1,2025,paper,Inside you are many wolves: Using cognitive models to interpret value trade-offs in LLMs,Sonia Murthy; Rosie Zhao; Jennifer Hu; Sham Kakade; Markus Wulfmeier; Peng Qian; Tomer Ullman,,,coginterp2025.txt
+1,2025,paper,(How) Do LLMs Plan in One Forward Pass?,Michael Hanna; Emmanuel Ameisen,,,coginterp2025.txt
+1,2025,paper,Visual symbolic mechanisms: Emergent symbol processing in vision language models,Rim Assouel; Declan Campbell; Taylor Webb,,,coginterp2025.txt
+1,2025,paper,From Comparison to Composition: Towards Understanding Machine Cognition of Unseen Categories,Minghao Fu; Sheng Zhang; Guangyi Chen; Zijian Li; Fan Feng; Yifan Shen; Shaoan Xie; Kun Zhang,,,coginterp2025.txt
+1,2025,paper,Language Models use Lookbacks to Track Beliefs,Nikhil Prakash; Natalie Shapira; Arnab Sen Sharma; Christoph Riedl; Yonatan Belinkov; Tamar Rott Shaham; David Bau; Atticus Geiger,,,coginterp2025.txt
+1,2025,paper,Unraveling the cognitive patterns of Large Language Models through module communities,Kushal Bhandari; Pin-Yu Chen; Jianxi Gao,,,coginterp2025.txt
+1,2025,paper,Actual or counterfactual? Asymmetric responsibility attributions in language models,Eric Bigelow; Yang Xiang; Tobias Gerstenberg; Tomer Ullman; Samuel J Gershman,,,coginterp2025.txt
+1,2025,paper,The Mechanistic Emergence of Symbol Grounding in Language Models,Ziqiao Ma; Shuyu Wu; Xiaoxi Luo; Yidong Huang; Josue Torres-Fonseca; Freda Shi; Joyce Chai,,,coginterp2025.txt
+1,2025,paper,Do Cognitively Interpretable Reasoning Traces Improve LLM Performance?,Siddhant Bhambri; Upasana Biswas; Subbarao Kambhampati,,,coginterp2025.txt
+1,2025,paper,Learning to Look: Cognitive Attention Alignment with Vision-Language Models,Ryan Yang; Dipkamal Bhusal; Nidhi Rastogi,,,coginterp2025.txt
+1,2025,paper,Demystifying Emergent Exploration in Goal-conditioned RL,Mahsa Bastankhah; Grace Liu; Dilip Arumugam; Tom Griffiths; Benjamin Eysenbach,,,coginterp2025.txt
+1,2025,paper,Tracing the Development of Syntax and Semantics in a Model trained on Child-Directed Speech and Visual Input,Nina Schoener; Mahesh Srinivasan; Colin Conwell,,,coginterp2025.txt
+1,2025,paper,Let's Think 一步一步: A Cognitive Framework for Characterizing Code-Switching in LLM Reasoning,Eleanor M Lin; David Jurgens,,,coginterp2025.txt
+1,2025,paper,Deconstructing the Reasoning Process of a Neuro-Fuzzy Agent: From Learned Concepts to Natural Language Narratives,Yumin Zhou; Whye Tung; Hiok Quek,,,coginterp2025.txt
+1,2025,paper,Video Finetuning Improves Reasoning Between Frames,Ruiqi Yang; Tian Yun; Zihan Wang; Ellie Pavlick,,,coginterp2025.txt
+1,2025,paper,Unifying Gestalt Principles Through Inference-Time Prior Integration,Tahereh Toosi; Kenneth Miller,,,coginterp2025.txt
+1,2025,paper,Priors in Time: A Generative View of Sparse Autoencoders for Sequential Representations,Ekdeep S Lubana; Sai Sumedh R. Hindupur; Can Rager; Valérie Costa; Oam Patel; Sonia Murthy; Thomas Fel; Greta Tuckute; Daniel Wurgaft; Demba Ba; Melanie Weber; Aaron Mueller,,,coginterp2025.txt
+1,2025,paper,Understanding the Thinking Process of Reasoning Models: A Perspective from Schoenfeld's Episode Theory,Ming Li; Nan Zhang; Chenrui Fan; Hong Jiao; Tianyi Zhou,,,coginterp2025.txt
+1,2025,paper,Misalignment Between Vision-Language Representations in Vision-Language Models,Yonatan Gideoni; Yoav Gelberg; Tim G. J. Rudner; Yarin Gal,,,coginterp2025.txt
+1,2025,paper,"Fuzzy, Symbolic, and Contextual: Enhancing LLM Instruction via Cognitive Scaffolding",Vanessa Figueiredo,,,coginterp2025.txt
+1,2025,paper,Mechanistic Interpretability of GPT-2: Lexical and Contextual Layers in Sentiment Analysis,Amartya Hatua,,,coginterp2025.txt
+1,2025,paper,Disaggregation Reveals Hidden Training Dynamics: The Case of Agreement Attraction,James Michaelov; Catherine Arnett,,,coginterp2025.txt
+1,2025,paper,"Do Sparse Subnetworks Exhibit Cognitively Aligned Attention? Effects of Pruning on Saliency Map Fidelity, Sparsity, and Concept Coherence",Sanish Suwal; Dipkamal Bhusal; Michael Clifford; Nidhi Rastogi,,,coginterp2025.txt
+1,2025,paper,Acoustic Degradation Reweights Cortical and ASR Processing: A Brain-Model Alignment Study,Francis Pingfan Chien; Chia-Chun Hsu; Po-Jang Hsieh; Yu Tsao,,,coginterp2025.txt
+1,2025,paper,Causal Interventions on Continuous Features in LLMs: A Case Study in Verb Bias,Zhenghao Herbert Zhou; R. Thomas McCoy; Robert Frank,,,coginterp2025.txt
+1,2025,paper,PluriHarms: Benchmarking the Full Spectrum of Human Judgments on AI Harm,Jing-Jing Li; Joel Mire; Eve Fleisig; Valentina Pyatkin; Maarten Sap; Sydney Levine,,,coginterp2025.txt
+1,2025,paper,Measuring LLM Generation Spaces with EigenScore,Sunny Yu; Myra Cheng; Ahmad Jabbar; Robert Hawkins; Dan Jurafsky,,,coginterp2025.txt
+1,2025,paper,A Neuroscience-Inspired Dual-Process Model of Compositional Generalization,Alexander Noviello; Claas Beger; Jacob Groner; Kevin Ellis; Weinan Sun,,,coginterp2025.txt
+1,2025,paper,Gradual Forgetting: Logarithmic Compression for Extending Transformer Context Windows,Billy Dickson; Zoran Tiganj,,,coginterp2025.txt
+1,2025,paper,DecepBench: Benchmarking Multimodal Deception Detection,Lokesh Maganti; Nysa Lalye; Ethan Braverman; Kevin Zhu; Vasu Sharma; Sean O'Brien,,,coginterp2025.txt
+1,2025,paper,Neural Correlates of Language Models Are Specific to Human Language,Iñigo Parra,,,coginterp2025.txt
+1,2025,paper,Are Humans Evolved Instruction Followers? An Underlying Inductive Bias Enables Rapid Instructed Task Learning,Anjishnu Kumar,,,coginterp2025.txt
+1,2025,paper,Does FLUX Know What It’s Writing?,Adrian Chang; Sheridan Feucht; Byron Wallace; David Bau,,,coginterp2025.txt
+1,2025,paper,Value Entanglement: Conflation Between Moral and Grammatical Good In (Some) Large Language Models,Seong Hah Cho; Junyi Li; Anna Leshinskaya,,,coginterp2025.txt
+1,2025,paper,Sarc7: Evaluating Sarcasm Detection and Generation with Seven Types and Emotion-Informed Techniques,Lang Xiong; Raina Gao; Alyssa Jeong; Yicheng Fu; Kevin Zhu; Sean O'Brien; Vasu Sharma,,,coginterp2025.txt
+1,2025,paper,Cognitive Behavior Modeling via Activation Steering,Anthony Kuang; Ahmed Ismail; Ayo Akinkugbe; Kevin Zhu; Sean O'Brien,,,coginterp2025.txt
+1,2025,paper,Reverse-Engineering Memory in DreamerV3: From Sparse Representations to Functional Circuits,Jan Sobotka; Auke Ijspeert; Guillaume Bellegarda,,,coginterp2025.txt
+1,2025,paper,Language models can associate objects with their features without forming integrated representations,Jerome Han; James McClelland,,,coginterp2025.txt
+1,2025,paper,Disentangling Interpretable Cognitive Variables That Support Human Generalization,Xinyue Zhu; Daniel Kimmel,,,coginterp2025.txt
+1,2025,paper,STAT: Skill-Targeted Adaptive Training,Yinghui He; Abhishek Panigrahi; Yong Lin; Sanjeev Arora,,,coginterp2025.txt
+1,2025,paper,How Intrinsic Motivation Shapes Learned Representations in Decision Transformers: A Cognitive Interpretability Analysis,Leonardo Guiducci; ANTONIO RIZZO; Giovanna Maria Dimitri,,,coginterp2025.txt
+1,2025,paper,Personality Manipulation as a Cognitive Probe in Large Language Models,Gunmay Handa; Zekun Wu; Adriano Koshiyama; Philip Treleaven,,,coginterp2025.txt
+1,2025,paper,Modulation of temporal decision-making in a deep reinforcement learning agent under the dual-task paradigm,Amrapali Pednekar; Álvaro Garrido-Pérez; Yara Khaluf; Pieter Simoens,,,coginterp2025.txt
+1,2025,paper,"What is a Number, That a Large Language Model May Know It?",Raja Marjieh; Veniamin Veselovsky; Tom Griffiths; Ilia Sucholutsky,,,coginterp2025.txt
+1,2025,paper,Kindness or Sycophancy? Understanding and Shaping Model Personality via Synthetic Games,Maya Okawa; Ekdeep S Lubana; Mai Uchida; Hidenori Tanaka,,,coginterp2025.txt
+1,2025,paper,Interpretable Hybrid Neural-Cognitive Models Discover Cognitive Strategies Underlying Flexible Reversal Learning,Chonghao Cai; Liyuan Li; Yifei Cao; Maria Eckstein,,,coginterp2025.txt
+1,2025,paper,Sparse Feature Coactivation Reveals Composable Semantic Modules in Large Language Models,Ruixuan Deng; Nick Hu; Miles Gilberti; Shane Storks; Aman Taxali; Mike Angstadt; Chandra Sripada; Joyce Chai,,,coginterp2025.txt
+1,2025,paper,LLM Agents Beyond Utility: An Open-Ended Perspective,Asen Nachkov; Xi Wang; Luc V Gool,,,coginterp2025.txt
+1,2025,paper,Decoding and Reconstructing Visual Experience from Brain Activity with Generative Latent Representations,Motokazu Umehara; Yoshihiro Nagano; Misato Tanaka; Yukiyasu Kamitani,,,coginterp2025.txt
+1,2025,paper,On the Role of Pretraining in Domain Adaptation in an Infant-Inspired Distribution Shift Task,Deepayan Sanyal; Joel Michelson; Maithilee Kunda,,,coginterp2025.txt
+1,2025,paper,Stop Anthropomorphizing Intermediate Tokens as Reasoning/Thinking Traces!,Subbarao Kambhampati; Kaya Stechly; Karthik Valmeekam; Lucas Saldyt; Siddhant Bhambri; Vardhan Palod; Atharva Gundawar; Soumya Rani Samineni; Durgesh Kalwar; Upasana Biswas,,,coginterp2025.txt
+1,2025,paper,How Do LLMs Ask Questions? A Pragmatic Comparison with Human Question-Asking,Chani Jung; Jimin Mun; Xuhui Zhou; Alice Oh; Maarten Sap; Hyunwoo Kim,,,coginterp2025.txt
+1,2025,paper,Scratchpad Thinking: Alternation Between Storage and Computation in Latent Reasoning Models,Sayam Goyal; Brad Peters; Maria Emilia Granda; Akshath Narmadha; Dharunish Yugeswardeenoo; Callum McDougall; Sean O'Brien; Ashwinee Panda; Kevin Zhu; Cole Blondin,,,coginterp2025.txt
+1,2025,paper,Context informs pragmatic interpretation in vision–language models,Alvin Tan; Ben Prystawski; Veronica Boyce; Michael C Frank,,,coginterp2025.txt
+1,2025,paper,The One Where They Brain-Tune for Social Cognition: Multi-Modal Brain-Tuning on Friends,Nico Policzer; Cameron Braunstein; Mariya Toneva,,,coginterp2025.txt
+1,2025,paper,From Black Box to Bedside: Distilling Reinforcement Learning for Interpretable Sepsis Treatment,Ella Lan; Andrea Yu; Sergio Charles,,,coginterp2025.txt
+1,2025,paper,Theoretical Linguistics Constrains Hypothesis-Driven Causal Abstraction in Mechanistic Interpretability,Suchir Salhan; Konstantinos Voudouris,,,coginterp2025.txt
+1,2025,paper,Don’t Think of the White Bear: Ironic Negation in Transformer Models under Cognitive Load,Logan Mann; Nayan Saxena; Sarah Tandon; Chenhao Sun; Savar Toteja; Kevin Zhu,,,coginterp2025.txt
+1,2025,paper,A Cognitive Architecture for Probing Hierarchical Processing and Predictive Coding in Deep Vision Models,Brennen Hill; Zhang Xinyu; Timothy Prasetio,,,coginterp2025.txt
+1,2025,paper,"Interpretable Traces, Unexpected Outcomes: Investigating the Disconnect in Trace-Based Knowledge Distillation",Siddhant Bhambri; Upasana Biswas; Subbarao Kambhampati,,,coginterp2025.txt
+1,2025,paper,Cognitive Load Traces as Symbolic and Visual Accounts of Deep Model Cognition,Dong Liu; Yanxuan Yu,,,coginterp2025.txt
+1,2025,paper,Detecting Motivated Reasoning in the Internal Representations of Language Models,Parsa Mirtaheri; Misha Belkin,,,coginterp2025.txt
+1,2025,paper,Pedagogical Alignment of LLMs requires Diverse Cognitively-Inspired Student Proxies,Suchir Salhan; Andrew Caines; Paula Buttery,,,coginterp2025.txt
+1,2025,paper,Shared Parameter Subspaces and Cross-Task Linearity in Emergently Misaligned Behaviour,Eric Zhang; Daniel Arturi; Andrew Ansah; Kevin Zhu; Ashwinee Panda; Aishwarya Balwani,,,coginterp2025.txt
+1,2025,paper,MetaCD: A Meta Learning Framework for Cognitive Diagnosis based on Continual Learning,Jin Wu; Chanjin Zheng,,,coginterp2025.txt
+1,2025,session,Talks and panels,,,,coginterp2025.txt
+1,2025,talk,Conflict Adaptation in Vision-Language Models,Nick Hu,Talks and panels,,coginterp2025.txt
+1,2025,talk,A Control-Theoretic Account of Cognitive Effort in Language Models,Pranjal Garg,Talks and panels,,coginterp2025.txt
+1,2025,talk,Towards Visual Simulation in Multimodal Language Models,Catherine Finegan-Dollak,Talks and panels,,coginterp2025.txt
+1,2025,talk,Towards Cognitively Plausible Concept Learning: Spatially Grounding Concepts with Anatomical Priors,Yuyu Zhou,Talks and panels,,coginterp2025.txt
+1,2025,talk,Perceived vs. True Emergence: A Cognitive Account of Generalization in Clinical Time Series Models,Shashank Yadav,Talks and panels,,coginterp2025.txt
+1,2025,talk,Discovering Functionally Sufficient Projections with Functional Component Analysis,Satchel Grant,Talks and panels,,coginterp2025.txt
+1,2025,session,Organizers,,,,coginterp2025.txt
+1,2025,talk,Organizing committee,Eric Bigelow (organizer); Jennifer Hu (organizer); Ekdeep S Lubana (organizer); Kanishk Gandhi (organizer); Laura Ruis (organizer); Thomas Fel (organizer); Ellie Pavlick (organizer); Noah Goodman (organizer),Organizers,,coginterp2025.txt

@@ -1,0 +1,344 @@
+edition,year,kind,title,people,session,track,programme
+1,2020,paper,Cryo-ZSSR: multiple-image super-resolution based on deep internal learning,Qinwen Huang; Reed Chen; Cynthia Rudin,,,mlsb2020.txt
+1,2020,paper,Wasserstein K-Means for Clustering Tomographic Projections,Rohan Rao; Amit Moscovich,,,mlsb2020.txt
+1,2020,paper,ProGen: Language Modeling for Protein Generation,Ali Madani; Bryan McCann; Nikhil Naik; Possu Huang; Richard Socher,,,mlsb2020.txt
+1,2020,paper,Biological structure and function emerge from scaling unsupervised learning to 250 million protein sequences,Alexander Rives; Siddharth Goyal; Joshua Meier; Zeming Lin; Demi Guo; Myle Ott; Larry Zitnick; Rob Fergus,,,mlsb2020.txt
+1,2020,paper,SidechainNet: An All-Atom Protein Structure Dataset for Machine Learning,Jonathan King; David Koes,,,mlsb2020.txt
+1,2020,paper,Generating 3D Molecular Structures Conditional on a Receptor Binding Site with Deep Generative Models,Tomohide Masuda; Matthew Ragoza; David Koes,,,mlsb2020.txt
+1,2020,paper,Learning from Protein Structure with Geometric Vector Perceptrons,Bowen Jing; Stephan Eismann; Patricia Suriana; Raphael Townshend; Ron Dror,,,mlsb2020.txt
+1,2020,paper,GEFA: Early Fusion Approach in Drug-Target Affinity Prediction,Tri Nguyen Minh; Thin Nguyen; Thao M Le; Truyen Tran,,,mlsb2020.txt
+1,2020,paper,Designing a Prospective COVID-19 Therapeutic with Reinforcement Learning,Nicolas Lopez Carranza; Thomas PIERROT; Joe Phillips; Alexandre Laterre; Amine Kerkeni; Karim Beguir,,,mlsb2020.txt
+1,2020,paper,MXMNet: A Molecular Mechanics-Driven Neural Network Based on Multiplex Graph for Molecules,Shuo Zhang; Yang Liu,,,mlsb2020.txt
+1,2020,paper,"Protein model quality assessment using rotation-equivariant, hierarchical neural networks",Stephan Eismann; Patricia Suriana; Bowen Jing; Raphael Townshend; Ron Dror,,,mlsb2020.txt
+1,2020,paper,Is Transfer Learning Necessary for Protein Landscape Prediction?,David Belanger; David Dohan,,,mlsb2020.txt
+1,2020,paper,Fast and adaptive protein structure representations for machine learning,Janani Durairaj; Aalt van Dijk,,,mlsb2020.txt
+1,2020,paper,Cross-Modality Protein Embedding for Compound-Protein Affinity and Contact Prediction,Yuning You; Yang Shen,,,mlsb2020.txt
+1,2020,paper,Learning a Continuous Representation of 3D Molecular Structures with Deep Generative Models,Matthew Ragoza; Tomohide Masuda; David Koes,,,mlsb2020.txt
+1,2020,paper,Profile Prediction: An Alignment-Based Pre-Training Task for Protein Sequence Models,Jesse Vig; Ali Madani,,,mlsb2020.txt
+1,2020,paper,Exploring generative atomic models in cryo-EM reconstruction,Ellen Zhong; Adam Lerer; Bonnie Berger,,,mlsb2020.txt
+1,2020,paper,Pre-training Protein Language Models with Label-Agnostic Binding Pairs Enhances Performance in Downstream Tasks,Modestas Filipavicius; Matteo Manica; Joris Cadow; María Rodríguez Martínez,,,mlsb2020.txt
+1,2020,paper,Sequence and stucture based deep learning models for the identification of peptide binding sites,Osama Abdin; Han Wen,,,mlsb2020.txt
+1,2020,paper,ESM-1b: Optimizing Evolutionary Scale Modeling,Joshua Meier; Jason Liu; Zeming Lin; Naman Goyal; Myle Ott; Alexander Rives,,,mlsb2020.txt
+1,2020,paper,Design-Bench: Benchmarks for Data-Driven Offline Model-Based Optimization,Brandon Trabucco; Aviral Kumar; XINYANG GENG; Sergey Levine,,,mlsb2020.txt
+1,2020,paper,Conservative Objective Models: A Simple Approach to Effective Model-Based Optimization,Brandon Trabucco; Aviral Kumar; XINYANG GENG; Sergey Levine,,,mlsb2020.txt
+1,2020,paper,Learning Super-Resolution Electron Density Map of Proteins using 3D U-Net,BAISHALI MULLICK; Yuyang Wang; Amir Barati Farimani,,,mlsb2020.txt
+1,2020,paper,The structure-fitness landscape of pairwise relations in generative sequence models,dylan marshall; Peter Koo; Sergey Ovchinnikov,,,mlsb2020.txt
+1,2020,paper,Combining variational autoencoder representations with structural descriptors improves prediction of docking scores,Miguel Garcia-Ortegon; Carl Edward Rasmussen; Hiroshi Kajino,,,mlsb2020.txt
+1,2020,session,Talks and panels,,,,mlsb2020.txt
+1,2020,invited,Talk,Michael Levitt,Talks and panels,,mlsb2020.txt
+1,2020,invited,Predicting the conformational ensembles of proteins,Charlotte Deane,Talks and panels,,mlsb2020.txt
+1,2020,invited,Deep Markov State Models versus Covid-19,Frank Noe,Talks and panels,,mlsb2020.txt
+1,2020,invited,Finding Secondary Structure in Cryo-EM maps: HARUSPEX,Andrea Thorn,Talks and panels,,mlsb2020.txt
+1,2020,invited,Rosetta design of COVID antivirals and diagnostics,David Baker,Talks and panels,,mlsb2020.txt
+1,2020,invited,Talk,Possu Huang,Talks and panels,,mlsb2020.txt
+1,2020,invited,(Nearly) end-to-end differentiable learning of protein structure,Mohammed AlQuraishi,Talks and panels,,mlsb2020.txt
+1,2020,invited,Ab initio protein structure prediction by global optimization of neural network energy: Can AI learn physics?,Chaok Seok,Talks and panels,,mlsb2020.txt
+1,2020,talk,Predicting Chemical Shifts with Graph Neural Networks,Ziyue Yang,Talks and panels,,mlsb2020.txt
+1,2020,talk,Contributed talks intro,Roshan Rao,Talks and panels,,mlsb2020.txt
+1,2020,talk,DHS-Crystallize: Deep-Hybrid-Sequence based method for predicting protein Crystallization,Azadeh Alavi,Talks and panels,,mlsb2020.txt
+1,2020,session,Organizers,,,,mlsb2020.txt
+1,2020,talk,Organizing committee,Raphael Townshend (organizer); Stephan Eismann (organizer); Ron Dror (organizer); Ellen Zhong (organizer); Namrata Anand (organizer); John Ingraham (organizer); Wouter Boomsma (organizer); Sergey Ovchinnikov (organizer); Roshan Rao (organizer); Per Greisen (organizer); Rachel Kolodny (organizer); Bonnie Berger (organizer),Organizers,,mlsb2020.txt
+2,2021,paper,Structure-aware generation of drug-like molecules,Pavol Drotar; Arian Jamasb; Ben Day; Catalina Cangea; Pietro Lió,,,mlsb2021.txt
+2,2021,paper,Learning physics confers pose-sensitivity in structure-based virtual screening,Pawel Gniewek; Bradley Worley; Kate Stafford; Brandon Anderson; Henry van den Bedem,,,mlsb2021.txt
+2,2021,paper,Inferring a Continuous Distribution of Atom Coordinates from Cryo-EM Images using VAEs,Dan Rosenbaum; Marta Garnelo; Michal Zielinski; Charles Beattie; Ellen Clancy; Andrea Huber; Pushmeet Kohli; Andrew Senior; John Jumper; Carl Doersch; S. M. Ali Eslami; Olaf Ronneberger; Jonas Adler,,,mlsb2021.txt
+2,2021,paper,Weakly Supervised Learning for Joint Image Denoising and Protein Localization in Cryo-EM,Qinwen Huang; Alberto Bartesaghi; Ye Zhou; Hsuan-fu Liu,,,mlsb2021.txt
+2,2021,paper,Predicting cryptic pocket opening from protein structures using graph neural networks,Artur Meller; Michael Ward; Meghana Kshirsagar; Felipe Oviedo; Jonathan Borowsky; Juan Lavista Ferres; Greg Bowman,,,mlsb2021.txt
+2,2021,paper,End-to-end learning of multiple sequence alignmentswith differentiable Smith-Waterman,Samantha Petti; Nicholas Bhattacharya; Roshan Rao; Justas Dauparas; Neil Thomas; Juannan Zhou; Alexander Rush; Peter Koo; Sergey Ovchinnikov,,,mlsb2021.txt
+2,2021,paper,Function-guided protein design by deep manifold sampling,Vladimir Gligorijevic; Stephen Ra; Dan Berenberg; Richard Bonneau; Kyunghyun Cho,,,mlsb2021.txt
+2,2021,paper,Deciphering antibody affinity maturation with language models and weakly supervised learning,Jeffrey Ruffolo; Jeffrey Gray; Jeremias Sulam,,,mlsb2021.txt
+2,2021,paper,Deep generative models create new and diverse protein structures,Zeming Lin; Tom Sercu; yann lecun; Alex Rives,,,mlsb2021.txt
+2,2021,paper,Simple End-to-end Deep Learning Model for CDR-H3 Loop Structure Prediction,Natalia Zenkova; Ekaterina Sedykh; Timofei Ermak; Tatiana Shugaeva; Vladislav Strashko; Aleksei Shpilman,,,mlsb2021.txt
+2,2021,paper,MOLUCINATE: A Generative Model for Molecules in 3D Space,Michael Brocidiacono; David Koes,,,mlsb2021.txt
+2,2021,paper,Active site sequence representation of human kinases outperforms full sequence for affinity prediction,Jannis Born; Tien Huynh; Astrid Stroobants; Wendy Cornell; Matteo Manica,,,mlsb2021.txt
+2,2021,paper,Interpretable Pairwise Distillations for Generative Protein Sequence Models,Christoph Feinauer; Barthélémy Meynard; Carlo Lucibello,,,mlsb2021.txt
+2,2021,paper,Dock2D: Toy datasets for the molecular recognition problem,Georgy Derevyanko; Sid Bhadra-Lobo; Guillaume Lamoureux,,,mlsb2021.txt
+2,2021,paper,Studying signal peptides with attention neural networks informs cleavage site predictions,Patrick Bryant; Arne Elofsson,,,mlsb2021.txt
+2,2021,paper,Protein sequence sampling and prediction from structural data,Gabriel Orellana; Javier Caceres-Delpiano; Roberto Ibanez; Michael P Dunne; Leonardo Alvarez,,,mlsb2021.txt
+2,2021,paper,Turning high-throughput structural biology into predictive drug design,Kadi Saar; Daren Fearon; John Chodera; Frank von Delft; Alpha Lee,,,mlsb2021.txt
+2,2021,paper,DLA-Ranker: Evaluating protein docking conformations with many locally oriented cubes,Yasser Mohseni Behbahani; Elodie Laine; Alessandra Carbone,,,mlsb2021.txt
+2,2021,paper,Predicting single-point mutational effect on protein stability,Simon Chu; Justin Siegel,,,mlsb2021.txt
+2,2021,paper,Exploring ∆∆G prediction with Siamese Networks,Andrew McNutt; David Koes,,,mlsb2021.txt
+2,2021,paper,"A kernel for continuously relaxed, discrete Bayesian optimization of protein sequences",Yevgen Zainchkovskyy; Simon Bartels; Søren Hauberg; Jes Frellsen; Wouter Boomsma,,,mlsb2021.txt
+2,2021,paper,HelixGAN: A bidirectional Generative Adversarial Network with search in latent space for generation under constraints,Xuezhi Xie; Philip Kim,,,mlsb2021.txt
+2,2021,paper,Adapting protein language models for rapid DTI prediction,Samuel Sledzieski; Rohit Singh; Lenore J Cowen; Bonnie Berger,,,mlsb2021.txt
+2,2021,paper,Generative Language Modeling for Antibody Design,Richard Shuai; Jeffrey Ruffolo; Jeffrey Gray,,,mlsb2021.txt
+2,2021,paper,TERMinator: A Neural Framework for Structure-Based Protein Design using Tertiary Repeating Motifs,Alex Li; Vikram Sundar; Gevorg Grigoryan; Amy Keating,,,mlsb2021.txt
+2,2021,paper,MSA-Conditioned Generative Protein Language Models for Fitness Landscape Modelling and Design,Alex Hawkins-Hooker; David Jones; Brooks Paige,,,mlsb2021.txt
+2,2021,paper,Real-valued Sidechain Dihedrals Prediction Using Relation-Shape Convolution,Xiyao Long; Roland Dunbrack; Maxim Shapovalov,,,mlsb2021.txt
+2,2021,paper,AutoFoldFinder: An Automated Adaptive Optimization Toolkit for De Novo Protein Fold Design,Shuhao Zhang; Youjun Xu; Jianfeng Pei; Luhua Lai,,,mlsb2021.txt
+2,2021,session,Talks and panels,,,,mlsb2021.txt
+2,2021,invited,Geometric deep learning for functional protein design,Michael Bronstein,Talks and panels,,mlsb2021.txt
+2,2021,invited,Designing molecular models by machine learning and experimental data,Cecilia Clementi,Talks and panels,,mlsb2021.txt
+2,2021,invited,Using deep learning to annotate the protein universe,Lucy Colwell,Talks and panels,,mlsb2021.txt
+2,2021,invited,Highly accurate protein structure prediction with AlphaFold,John Jumper,Talks and panels,,mlsb2021.txt
+2,2021,invited,Jane Richardson: The Very Early Days of Structural Biology before ML,Jane S Richardson,Talks and panels,,mlsb2021.txt
+2,2021,invited,"AI and ML in Drug Discovery, a Chemist’s perspective",Derek Lowe,Talks and panels,,mlsb2021.txt
+2,2021,invited,Infusing biology into molecular models for property prediction,Regina Barzilay,Talks and panels,,mlsb2021.txt
+2,2021,invited,Navigating landscapes of protein interaction specificity using data-driven models,Amy Keating,Talks and panels,,mlsb2021.txt
+2,2021,talk,Residue characterization on AlphaFold2 protein structures using graph neural networks,Nasim Abdollahi,Talks and panels,,mlsb2021.txt
+2,2021,session,Organizers,,,,mlsb2021.txt
+2,2021,talk,Organizing committee,Ellen Zhong (organizer); Raphael Townshend (organizer); Stephan Eismann (organizer); Namrata Anand (organizer); Roshan Rao (organizer); John Ingraham (organizer); Wouter Boomsma (organizer); Sergey Ovchinnikov (organizer); Bonnie Berger (organizer),Organizers,,mlsb2021.txt
+3,2022,paper,Latent Space Diffusion Models of Cryo-EM Structures,Karsten Kreis; Tim Dockhorn; Zihao Li; Ellen Zhong,,,mlsb2022.txt
+3,2022,paper,Protein Structure and Sequence Generation with Equivariant Denoising Diffusion Probabilistic Models,Namrata Anand; Tudor Achim,,,mlsb2022.txt
+3,2022,paper,Predicting conformational landscapes of known and putative fold-switching proteins using AlphaFold2,Hannah Wayment-Steele; Sergey Ovchinnikov; Lucy Colwell; Dorothee Kern,,,mlsb2022.txt
+3,2022,paper,SWAMPNN: End-to-end protein structures alignment,Jeanne Trinquier; Samantha Petti; Shihao Feng; Johannes Soeding; Martin Steinegger; Sergey Ovchinnikov,,,mlsb2022.txt
+3,2022,paper,"DiffDock: Diffusion Steps, Twists, and Turns for Molecular Docking",Gabriele Corso; Hannes Stärk; Bowen Jing; Regina Barzilay; Tommi Jaakkola,,,mlsb2022.txt
+3,2022,paper,Dynamic-backbone protein-ligand structure prediction with multiscale generative diffusion models,Zhuoran Qiao; Weili Nie; Arash Vahdat; Thomas Miller; Anima Anandkumar,,,mlsb2022.txt
+3,2022,paper,EquiFold: Protein Structure Prediction with a Novel Coarse-Grained Structure Representation,Jae Hyeon Lee; Payman Yadollahpour; Andrew Watkins; Nathan Frey; Andrew Leaver-Fay; Stephen Ra; Vladimir Gligorijevic; Kyunghyun Cho; Aviv Regev; Richard Bonneau,,,mlsb2022.txt
+3,2022,paper,Predicting Ligand – RNA Binding Using E3-Equivariant Network and Pretraining,Zhenfeng Deng; Ruichu Gu; Hangrui Bi; Xinyan Wang; Zhaolei Zhang; Han Wen,,,mlsb2022.txt
+3,2022,paper,Seq2MSA: A Language Model for Protein Sequence Diversification,Pascal Sturmfels; Roshan Rao; Robert Verkuil; Zeming Lin; Tom Sercu; Adam Lerer; Alex Rives,,,mlsb2022.txt
+3,2022,paper,Identifying endogenous peptide receptors by combining structure and transmembrane topology prediction,Felix Teufel; Jan Christian Refsgaard; Christian Toft Madsen; Carsten Stahlhut; Mads Grønborg; Dennis Madsen; Ole Winther,,,mlsb2022.txt
+3,2022,paper,Designing Biological Sequences via Meta-Reinforcement Learning and Bayesian Optimization,Leo Feng; Padideh Nouri; Aneri Muni; Yoshua Bengio; Pierre-Luc Bacon,,,mlsb2022.txt
+3,2022,paper,Agile Language Transformers for Recombinant Protein Expression Optimization,Jeliazko Jeliazkov; Maxim Shapovalov; Diego del Alamo; Matt Sternke; Joel Karpiak,,,mlsb2022.txt
+3,2022,paper,ModelAngelo: Automated Model Building in Cryo-EM Maps,Kiarash Jamali; Dari Kimanius; Sjors Scheres,,,mlsb2022.txt
+3,2022,paper,Unsupervised language models for disease variant prediction,Allan Zhou; Nicholas C. Landolfi; Daniel ONeill,,,mlsb2022.txt
+3,2022,paper,Diffusion probabilistic modeling of protein backbones in 3D for the motif-scaffolding problem,Jason Yim; Brian L Trippe; Doug Tischer; David Baker; Tamara Broderick; Regina Barzilay; Tommi Jaakkola,,,mlsb2022.txt
+3,2022,paper,Online Inference of Structure Factor Amplitudes for Serial X-ray Crystallography,Kevin Dalton; Doeke Hekstra,,,mlsb2022.txt
+3,2022,paper,Antibody optimization enabled by artificial intelligence predictions of binding affinity and naturalness,Sharrol Bachas; Goran Rakocevic; David Spencer; Anand Sastry; Robel Haile; John Sutton; George Kasun; Andrew Stachyra; Jahir Gutierrez; Edriss Yassine; Borka Medjo; Vincent Blay; Christa Kohnert; Jennifer Stanton; Alexander Brown; Nebojsa Tijanic; Cailen McCloskey; Rebecca Viazzo; Rebecca Consbruck; Hayley Carter; Simon Gottreich-Levine; Shaheed Abdulhaqq; Jacob Shaul; Abigail Ventura; Randal Olson; Engin Yapici; Joshua Meier; Sean McClain; Matthew Weinstock; Gregory Hannum; Ariel Schwartz; Miles Gander; Roberto Spreafico,,,mlsb2022.txt
+3,2022,paper,Fast and Accurate Antibody Structure Prediction without Sequence Homologs,Jiaxiang Wu; Fandi Wu; Biaobin Jiang; Wei Liu; Peilin Zhao,,,mlsb2022.txt
+3,2022,paper,ExpressUrself: A spatial model for predicting recombinant expression from mRNA sequence,Michael P Dunne; Javier Caceres-Delpiano,,,mlsb2022.txt
+3,2022,paper,Adversarial Attacks on Protein Language Models,Ginevra Carbone; Francesca Cuturello; Luca Bortolussi; Alberto Cazzaniga,,,mlsb2022.txt
+3,2022,paper,The geometry of hidden representations of protein language models,Lucrezia Valeriani; Francesca Cuturello; Alessio Ansuini; Alberto Cazzaniga,,,mlsb2022.txt
+3,2022,paper,Physics-aware Graph Neural Network for Accurate RNA 3D Structure Prediction,Shuo Zhang; Lei Xie; Yang Liu,,,mlsb2022.txt
+3,2022,paper,Improving Molecule Properties Through 2-Stage VAE,Chenghui Zhou; Barnabas Poczos,,,mlsb2022.txt
+3,2022,paper,Investigating the conformational landscape of AlphaFold2-predicted protein kinase structures,Carmen Al Masri; Francesco Trozzi; Marcel Patek; Anna Cichonska; Balaguru Ravikumar; Rayees Rahman,,,mlsb2022.txt
+3,2022,paper,Heterogeneous reconstruction of deformable atomic models in Cryo-EM,Youssef Nashed; Ariana Peck; Julien Martel; Axel Levy; Bongjin Koo; Gordon Wetzstein; Nina Miolane; Daniel Ratner; Frederic Poitevin,,,mlsb2022.txt
+3,2022,paper,Improving Protein Subcellular Localization Prediction with Structural Prediction & Graph Neural Networks,Geoffroy Dubourg-Felonneau; Arash Abbasi; Eyal Akiva; Lawrence Lee,,,mlsb2022.txt
+3,2022,paper,"EvoOpt: an MSA-guided, fully unsupervised sequence optimization pipeline for protein design",Hideki Yamaguchi; Yutaka Saito,,,mlsb2022.txt
+3,2022,paper,ChemSpacE: Interpretable and Interactive Chemical Space Exploration,Yuanqi Du; Xian Liu; Nilay Shah; Shengchao Liu; Jieyu Zhang; Bolei Zhou,,,mlsb2022.txt
+3,2022,paper,Representation Learning on Biomolecular Structures using Equivariant Graph Attention,Tuan Le; Frank Noe; Djork-Arné Clevert,,,mlsb2022.txt
+3,2022,paper,What is hidden in the darkness? Characterization of AlphaFold structural space,Janani Durairaj; Joana Maria Soa Pereira; Mehmet Akdel; Torsten Schwede,,,mlsb2022.txt
+3,2022,paper,"So ManyFolds, So Little Time: Efficient Protein Structure Prediction With pLMs and MSAs",Thomas Barrett; Amelia Villegas-Morcillo; Louis Robinson; Benoit Gaujac; Karim Beguir; Arthur Flajolet,,,mlsb2022.txt
+3,2022,paper,Peptide-MHC Structure Prediction With Mixed Residue and Atom Graph Neural Network,Antoine Delaunay; Yunguan Fu; Alberto Bégué; Robert McHardy; Bachir Djermani; Liviu Copoiu; Michael Rooney; Andrey Tovchigrechko; Marcin Skwark; Nicolas Lopez Carranza; Maren Lang; Karim Beguir; Ugur Sahin,,,mlsb2022.txt
+3,2022,paper,ContactNet: Geometric-Based Deep Learning Model for Predicting Protein-Protein Interactions,Matan Halfon; Dina Schneidman; Tomer Cohen; raanan fattal,,,mlsb2022.txt
+3,2022,paper,End-to-end accurate and high-throughput modeling of antibody-antigen complexes,Tomer Cohen; Dina Schneidman,,,mlsb2022.txt
+3,2022,paper,Deep Local Analysis estimates effects of mutations on protein-protein interactions,Yasser Mohseni Behbahani; Elodie Laine; Alessandra Carbone,,,mlsb2022.txt
+3,2022,paper,Membrane and microtubule rapid instance segmentation with dimensionless instance segmentation by learning graph representations of point clouds,Robert Kiewisz; Tristan Bepler,,,mlsb2022.txt
+3,2022,paper,Masked inverse folding with sequence transfer for protein representation learning,Kevin Yang; Niccoló Zanichelli; Hugh Yeh,,,mlsb2022.txt
+3,2022,paper,3D Reconstruction of Protein Complex Structures Using Synthesized Multi-View AFM Images,Jaydeep Rade; Soumik Sarkar; Anwesha Sarkar; Adarsh Krishnamurthy,,,mlsb2022.txt
+3,2022,paper,Protein structure generation via folding diffusion,Kevin Wu; Kevin Yang; Rianne van den Berg; James Zou; Alex X Lu; Ava Soleimany,,,mlsb2022.txt
+3,2022,paper,Learning Free Energy Pathways through Reinforcement Learning of Adaptive Steered Molecular Dynamics,Nicholas Ho; John Kevin Cava; John Vant; Ankita Shukla; Jacob Miratsky; Pavan Turaga; Ross Maciejewski; Abhishek Singharoy,,,mlsb2022.txt
+3,2022,paper,Representation of missense variants for predicting modes of action,Guojie Zhong; Yufeng Shen,,,mlsb2022.txt
+3,2022,paper,Pretrained protein language model transfer learning: is the final layer representation what we want?,Francesca-Zhoufan Li; Ava Soleimany; Kevin Yang; Alex X Lu,,,mlsb2022.txt
+3,2022,paper,Does Inter-Protein Contact Prediction Benefit from Multi-Modal Data and Auxiliary Tasks?,Arghamitra Talukder; Rujie Yin; Yang Shen; Yuning You,,,mlsb2022.txt
+3,2022,paper,Conditional Invariances for Conformer Invariant Protein Representations,Balasubramaniam Srinivasan; Vassilis Ioannidis; Soji Adeshina; Mayank Kakodkar; George Karypis; Bruno Ribeiro,,,mlsb2022.txt
+3,2022,paper,Investigating graph neural network for RNA structural embedding,vaitea opuu; Helene Bret,,,mlsb2022.txt
+3,2022,paper,"Explainable Deep Generative Models, Ancestral Fragments, and Murky Regions of the Protein Structure Universe",Eli Draizen; Cameron Mura; Philip Bourne,,,mlsb2022.txt
+3,2022,paper,"APPRAISE: ranking engineered proteins by target binding propensity using pair-wise, competitive structure modeling and physics-informed analysis",Xiaozhe Ding; Xinhong Chen; Erin Sullivan; Tim Miles; Viviana Gradinaru,,,mlsb2022.txt
+3,2022,paper,Plug & Play Directed Evolution of Proteins with Gradient-based Discrete MCMC,Patrick Emami; Aidan Perreault; Jeffrey Law; David Biagioni; Peter St. John,,,mlsb2022.txt
+3,2022,paper,Training self-supervised peptide sequence models on artificially chopped proteins,Gil Sadeh; Zichen Wang; Jasleen Grewal; Huzefa Rangwala; Layne Price,,,mlsb2022.txt
+3,2022,paper,Protein Sequence Design in a Latent Space via Model-based Reinforcement Learning,Minji Lee; Luiz Felipe Vecchietti; Hyunkyu Jung; Hyunjoo Ro; Ho Min Kim; Meeyoung Cha,,,mlsb2022.txt
+3,2022,paper,Holographic-(V)AE: an end-to-end SO(3)-Equivariant (Variational) Autoencoder in Fourier Space,Gian Marco Visani; Michael Pun; Armita Nourmohammad,,,mlsb2022.txt
+3,2022,paper,Protein-Protein Docking with Iterative Transformer,Lee-Shin Chu; Jeffrey Ruffolo; Jeffrey Gray,,,mlsb2022.txt
+3,2022,paper,Structure-based Drug Design with Equivariant Diffusion Models,Arne Schneuing; Yuanqi Du; Charles Harris; Arian Jamasb; Ilia Igashov; weitao Du; Tom Blundell; Pietro Lió; Carla Gomes; Max Welling; Michael Bronstein; Bruno Correia,,,mlsb2022.txt
+3,2022,paper,Contrasting drugs from decoys,Samuel Sledzieski; Rohit Singh; Lenore J Cowen; Bonnie Berger,,,mlsb2022.txt
+3,2022,paper,Learning from physics-based features improves protein property prediction,Amy Wang; Ava Soleimany; Alex X Lu; Kevin Yang,,,mlsb2022.txt
+3,2022,paper,RL Boltzmann Generators for Conformer Generation in Data-Sparse Environments,Yash Patel; Ambuj Tewari,,,mlsb2022.txt
+3,2022,paper,3D alignment of cryogenic electron microscopy density maps by minimizing their Wasserstein distance,Aryan Tajmir Riahi; Geoffrey Woollard; Frederic Poitevin; Anne Condon; Khanh Dao Duc,,,mlsb2022.txt
+3,2022,paper,A Benchmark Framework for Evaluating Structure-to-Sequence Models for Protein Design,Jeffrey Chan; Seyone Chithrananda; David Brookes; Sam Sinai,,,mlsb2022.txt
+3,2022,paper,Predicting Immune Escape with Pretrained Protein Language Model Embeddings,Kyle Swanson; Howard Chang; James Zou,,,mlsb2022.txt
+3,2022,paper,Visualizing DNA reaction trajectories with deep graph embedding approaches,Chenwei Zhang; Anne Condon; Khanh Dao Duc,,,mlsb2022.txt
+3,2022,paper,Predicting interaction partners using masked language modeling,Damiano Sgarbossa; Umberto Lupo; Anne-Florence Bitbol,,,mlsb2022.txt
+3,2022,paper,Fast protein structure searching using structure graph embeddings,Joe Greener; Kiarash Jamali,,,mlsb2022.txt
+3,2022,paper,A Federated Learning benchmark for Drug-Target Interaction,Filip Svoboda; Gianluca Mittone; Nicholas Lane; Pietro Lió,,,mlsb2022.txt
+3,2022,paper,"Physics aware inference for the cryo-EM inverse problem: anisotropic network model heterogeneity, global 3D pose and microscope defocus",Geoffrey Woollard; Shayan Shekarforoush; Frank Wood; Marcus Brubaker; Khanh Dao Duc,,,mlsb2022.txt
+3,2022,paper,Allele-conditional attention mechanism for HLA-peptide complex binding affinity prediction,Rodrigo Hormazabal; Doyeong Hwang; Kiyoung Kim; Sehui Han; Kyunghoon Bae; Honglak Lee,,,mlsb2022.txt
+3,2022,paper,Conditional neural processes for molecules,Miguel Garcia-Ortegon; Andreas Bender; Sergio Bacallado,,,mlsb2022.txt
+3,2022,paper,Towards automated crystallographic structure refinement with a differentiable pipeline,Minhuan Li; Doeke Hekstra,,,mlsb2022.txt
+3,2022,paper,Ligand-aware protein sequence design using protein self contacts,Jody Mou; Benjamin Fry; Chun-Chen Yao; Nicholas Polizzi,,,mlsb2022.txt
+3,2022,paper,Lightweight Equivariant Graph Representation Learning for Protein Engineering,Bingxin Zhou; Kai Yi; Xinye Xiong; Pan Tan; Liang Hong; Yuguang Wang,,,mlsb2022.txt
+3,2022,paper,Improving Molecular Pretraining with Complementary Featurizations,Yanqiao Zhu; Dingshuo Chen; Yuanqi Du; Yingze Wang; Qiang Liu; Shu Wu,,,mlsb2022.txt
+3,2022,paper,Using domain-domain interactions to probe the limitations of MSA pairing strategies,Alex Hawkins-Hooker; David Jones; Brooks Paige,,,mlsb2022.txt
+3,2022,session,Talks and panels,,,,mlsb2022.txt
+3,2022,talk,Metal3D: Accurate prediction of transition metal ion location via deep learning,Simon Dürr,Talks and panels,,mlsb2022.txt
+3,2022,talk,T-cell receptor specific protein language model for prediction and interpretation of epitope binding (ProtLM.TCR),Ahmed Essaghir,Talks and panels,,mlsb2022.txt
+3,2022,talk,Reconstruction of polymer structures from contact maps with Deep Learning,Atreya Dey,Talks and panels,,mlsb2022.txt
+3,2022,talk,MLPfold: Identification of transition state ensembles in molecular dynamics simulations using machine learning,Preetham Venkatesh,Talks and panels,,mlsb2022.txt
+3,2022,talk,ZymCTRL: a conditional language model for the controllable generation of artificial enzymes,Noelia Ferruz,Talks and panels,,mlsb2022.txt
+3,2022,talk,Large-scale self-supervised pre-training on protein three-dimensional structures,Ilya Senatorov,Talks and panels,,mlsb2022.txt
+3,2022,talk,Metal3D: Accurate prediction of transition metal ion location via deep learning,Simon Dürr,Talks and panels,,mlsb2022.txt
+3,2022,session,Organizers,,,,mlsb2022.txt
+3,2022,talk,Organizing committee,Roshan Rao (organizer); Jonas Adler (organizer); Namrata Anand (organizer); John Ingraham (organizer); Sergey Ovchinnikov (organizer); Ellen Zhong (organizer),Organizers,,mlsb2022.txt
+4,2023,paper,De novo design of protein structure and function with RFdiffusion,Jason Yim; Brian L Trippe,,,mlsb2023.txt
+4,2023,paper,ESMFold Hallucinates Native-Like Protein Sequences,Jeliazko Jeliazkov; Diego del Alamo; Joel Karpiak,,,mlsb2023.txt
+4,2023,paper,Conditioned Protein Structure Prediction,Tengyu Xie; Zilin Song; Jing Huang,,,mlsb2023.txt
+4,2023,paper,Stable Online and Offline Reinforcement Learning for Antibody CDRH3 Design,Yannick Vogt; Mehdi Naouar; Maria Kalweit; Christoph Cornelius Miething; Justus Duyster; Roland Mertelsmann; Gabriel Kalweit; Joschka Boedecker,,,mlsb2023.txt
+4,2023,paper,Guiding diffusion models for antibody sequence and structure co-design with developability properties,Amelia Villegas-Morcillo; Jana M. Weber; Marcel Reinders,,,mlsb2023.txt
+4,2023,paper,AlphaFold Distillation for Protein Design,Igor Melnyk; Aurelie Lozano; Payel Das; Vijil Chenthamarakshan,,,mlsb2023.txt
+4,2023,paper,Binding Oracle: Fine-Tuning From Stability to Binding Free Energy,Chengyue Gong; Adam Klivans; Jordan Wells; James Loy; Qiang Liu; Alex Dimakis; Daniel Diaz,,,mlsb2023.txt
+4,2023,paper,Scalable Multimer Structure Prediction using Diffusion Models,Peter Pao-Huang; Bowen Jing; Dr. Bonnie Berger,,,mlsb2023.txt
+4,2023,paper,Implicit Geometry and Interaction Embeddings Improve Few-Shot Molecular Property Prediction,Christopher Fifty; Joseph M Paggi; Ehsan Amid; Jure Leskovec; Ron Dror,,,mlsb2023.txt
+4,2023,paper,Molecular Diffusion Models with Virtual Receptors,Matan Halfon; Eyal Rozenberg; Ehud Rivlin; Daniel Freedman,,,mlsb2023.txt
+4,2023,paper,CESPED: a new benchmark for supervised particle pose estimation in Cryo-EM,Ruben Sanchez Garcia; Michael Saur; Javier Vargas; Carl Poelking; Charlotte Deane,,,mlsb2023.txt
+4,2023,paper,Learning Scalar Fields for Molecular Docking with Fast Fourier Transforms,Bowen Jing; Tommi Jaakkola; Dr. Bonnie Berger,,,mlsb2023.txt
+4,2023,paper,VN-EGNN: Equivariant Graph Neural Networks with Virtual Nodes Enhance Protein Binding Site Identification,Florian Sestak; Lisa Schneckenreiter; Sepp Hochreiter; Andreas Mayr; Günter Klambauer,,,mlsb2023.txt
+4,2023,paper,Enhancing Ligand Pose Sampling for Machine Learning–Based Docking,Patricia Suriana; Ron Dror,,,mlsb2023.txt
+4,2023,paper,Improved encoding of ensembles in PDBx/mmCIF,Stephanie Wankowicz; James Fraser,,,mlsb2023.txt
+4,2023,paper,AlphaFold Meets Flow Matching for Generating Protein Ensembles,Bowen Jing; Dr. Bonnie Berger; Tommi Jaakkola,,,mlsb2023.txt
+4,2023,paper,The Discovery of Binding Modes Requires Rethinking Docking Generalization,Gabriele Corso; Arthur Deng; Nicholas Polizzi; Regina Barzilay; Tommi Jaakkola,,,mlsb2023.txt
+4,2023,paper,Conformational sampling and interpolation using language-based protein folding neural networks,Diego del Alamo; Jeliazko Jeliazkov; Daphne Truan; Joel Karpiak,,,mlsb2023.txt
+4,2023,paper,FLIGHTED: Inferring Fitness Landscapes from Noisy High-Throughput Experimental Data,Vikram Sundar; Boqiang Tu; Lindsey Guan; Kevin Esvelt,,,mlsb2023.txt
+4,2023,paper,Contrasting Sequence with Structure: \\Pre-training Graph Representations with PLMs,Louis Robinson; Timothy Atkinson; Liviu Copoiu; Patrick Bordes; Thomas PIERROT; Thomas Barrett,,,mlsb2023.txt
+4,2023,paper,Target-Aware Variational Auto-Encoders for Ligand Generation with Multi-Modal Protein Modeling,Khang Ngo; Truong Son Hy,,,mlsb2023.txt
+4,2023,paper,DSMBind: an unsupervised generative modeling framework for binding energy prediction,Wengong Jin; Caroline Uhler; Nir HaCohen,,,mlsb2023.txt
+4,2023,paper,Fast non-autoregressive inverse folding with discrete diffusion,John Yang; Jason Yim; Tommi Jaakkola; Regina Barzilay,,,mlsb2023.txt
+4,2023,paper,TopoDiff: Improve Protein Backbone Generation with Topology-aware Latent Encoding,Yuyang Zhang; Zinnia Ma; Haipeng Gong,,,mlsb2023.txt
+4,2023,paper,Harmonic Prior Self-conditioned Flow Matching for Multi-Ligand Docking and Binding Site Design,Hannes Stärk; Bowen Jing; Regina Barzilay; Tommi Jaakkola,,,mlsb2023.txt
+4,2023,paper,CrysFormer: Protein Crystallography Prediction via 3d Patterson Maps and Partial Structure Attention,Chen Dun; Tom Pan; Shikai Jin; Ria Stevens; Mitchell D. Miller; George Phillips; Anastasios Kyrillidis,,,mlsb2023.txt
+4,2023,paper,PoseCheck: Generative Models for 3D Structure-based Drug Design Produce Unrealistic Poses,Charles Harris; Kieran Didi; Arian Jamasb; Chaitanya Joshi; Simon Mathis; Pietro Lió; Tom Blundell,,,mlsb2023.txt
+4,2023,paper,Sampling Protein Language Models for Functional Protein Design,Jeremie Theddy Darmawan; Yarin Gal; Pascal Notin,,,mlsb2023.txt
+4,2023,paper,A framework for conditional diffusion modelling with applications in protein design,Kieran Didi; Francisco Vargas; Simon Mathis; Vincent Dutordoir; Emile Mathieu; Urszula Julia Komorowska; Pietro Lió,,,mlsb2023.txt
+4,2023,paper,DiffRNAFold: Generating RNA Tertiary Structures with Latent Space Diffusion,Mihir Bafna; Vikranth Keerthipati; Subhash Kanaparthi; Ruochi Zhang,,,mlsb2023.txt
+4,2023,paper,Pair-EGRET: Enhancing the prediction of protein-protein interaction sites through graph attention networks and protein language models,Ramisa Alam; Sazan Mahbub; Md. Shamsuzzoha Bayzid,,,mlsb2023.txt
+4,2023,paper,FlexiDock: Compositional diffusion models for flexible molecular docking,Zichen Wang; Balasubramaniam Srinivasan; Zhengyuan Shen; George Karypis; Huzefa Rangwala,,,mlsb2023.txt
+4,2023,paper,Evaluating Zero-Shot Scoring for In Vitro Antibody Binding Prediction with Experimental Validation,Divya Nori; Simon Mathis; Amir Shanehsazzadeh,,,mlsb2023.txt
+4,2023,paper,PDB-Struct: A Comprehensive Benchmark for Structure-based Protein Design,Chuanrui WANG; Bozitao Zhong; Zuobai Zhang; Narendra Chaudhary; Sanchit Misra; Jian Tang,,,mlsb2023.txt
+4,2023,paper,DiffDock-Pocket: Diffusion for Pocket-Level Docking with Sidechain Flexibility,Michael Plainer; Marcella Toth; Simon Dobers; Hannes Stärk; Gabriele Corso; Céline Marquet; Regina Barzilay,,,mlsb2023.txt
+4,2023,paper,Transition Path Sampling with Boltzmann Generator-based MCMC Moves,Michael Plainer; Hannes Stärk; Charlotte Bunne; Stephan Günnemann,,,mlsb2023.txt
+4,2023,paper,"Pre-training Sequence, Structure, and Surface Features for Comprehensive Protein Representation Learning",Youhan Lee; Hasun Yu; Jaemyung Lee; Jaehoon Kim,,,mlsb2023.txt
+4,2023,paper,Inpainting Protein Sequence and Structure with ProtFill,Elizaveta Kozlova; Daniel Nakhaee-Zadeh Gutierrez; Arthur Valentin,,,mlsb2023.txt
+4,2023,paper,Investigating Protein-DNA Binding Energetic of Mismatched DNA,Ruben Solozabal; Tamir Avioz; Yunxiang LI; Le Song; Martin Takac; Ariel Afek,,,mlsb2023.txt
+4,2023,paper,AntiFold: Improved antibody structure design using inverse folding,Alissa M Hummer; Magnus H Høie; Tobias Olsen; Morten Nielsen; Charlotte Deane,,,mlsb2023.txt
+4,2023,paper,Combining Structure and Sequence for Superior Fitness Prediction,Steffanie Paul; Pascal Notin; Aaron Kollasch; Debora Marks,,,mlsb2023.txt
+4,2023,paper,Epitope-specific antibody design using diffusion models on the latent space of ESM embeddings,Tomer Cohen; Dina Schneidman,,,mlsb2023.txt
+4,2023,paper,Protein language models learn evolutionary statistics of interacting sequence motifs,Zhidian Zhang; Hannah Wayment-Steele; Garyk Brixi; Matteo Dal Peraro; Dorothee Kern; Sergey Ovchinnikov,,,mlsb2023.txt
+4,2023,paper,Using artificial sequence coevolution to predict disulfide-rich peptide structures with experimental connectivity in AlphaFold,Gabriella Gerlach; John Nicoludis,,,mlsb2023.txt
+4,2023,paper,Preferential Bayesian Optimisation for Protein Design with Ranking-Based Fitness Predictors,Alex Hawkins-Hooker; Paul Duckworth; Oliver Bent,,,mlsb2023.txt
+4,2023,paper,FAFormer: Frame Averaging Transformer for Predicting Nucleic Acid-Protein Interactions,Tinglin Huang; Zhenqiao Song; Rex Ying; Wengong Jin,,,mlsb2023.txt
+4,2023,paper,LightMHC: A Light Model for pMHC Structure Prediction with Graph Neural Networks,Antoine Delaunay; Yunguan Fu; Nikolai Gorbushin; Robert McHardy; Bachir Djermani; Liviu Copoiu; Michael Rooney; Maren Lang; Andrey Tovchigrechko; Ugur Sahin; Karim Beguir; Nicolas Lopez Carranza,,,mlsb2023.txt
+4,2023,paper,FrameDiPT: SE(3) Diffusion Model for Protein Structure Inpainting,Cheng ZHANG; Adam Leach; Thomas Makkink; Miguel Arbesú; Ibtissem Kadri; Daniel Luo; Liron Mizrahi; Sabrine Krichen; Maren Lang; Andrey Tovchigrechko; Nicolas Lopez Carranza; Ugur Sahin; Karim Beguir; Michael Rooney; Yunguan Fu,,,mlsb2023.txt
+4,2023,paper,An Active Learning Framework for ML-Assisted Labeling of Cryo-EM Micrographs,Robert Kiewisz; Tristan Bepler,,,mlsb2023.txt
+4,2023,paper,Validation of de novo designed water-soluble and membrane proteins by in silico folding and melting,Alvaro Martin; Carolin Berner; Sergey Ovchinnikov; Anastassia Vorobieva,,,mlsb2023.txt
+4,2023,paper,De Novo Short Linear Motif (SLiM) Discovery With AlphaFold-Multimer,Theo Sternlieb; Davian Ho; Jeffrey Chan,,,mlsb2023.txt
+4,2023,paper,AF2BIND: Predicting ligand-binding sites using the pair representation of AlphaFold2,Artem Gazizov; Anna Lian; Casper Goverde; Sergey Ovchinnikov; Nicholas Polizzi,,,mlsb2023.txt
+4,2023,paper,Protein generation with evolutionary diffusion: sequence is all you need,Sarah Alamdari; Nitya Thakkar; Rianne van den Berg; Alex X Lu; Nicolo Fusi; Ava Soleimany; Kevin Yang,,,mlsb2023.txt
+4,2023,paper,Protein-Protein Docking with Latent Diffusion,Matt McPartlon; Céline Marquet; Tomas Geffner; Daniel Kovtun; Alexander Goncearenco; Zachary Carpenter; Luca Naef; Michael Bronstein; Jinbo Xu,,,mlsb2023.txt
+4,2023,paper,Towards Joint Sequence-Structure Generation of Nucleic Acid and Protein Complexes with SE(3)-Discrete Diffusion,Alex Morehead; Jeffrey Ruffolo; Aadyot Bhatnagar; Ali Madani,,,mlsb2023.txt
+4,2023,paper,SO(3)-Equivariant Representation Learning in 2D Images,Darnell Granberry; Alireza Nasiri; Jiayi Shou; Alex J. Noble; Tristan Bepler,,,mlsb2023.txt
+4,2023,paper,HelixDiff: Conditional Full-atom Design of Peptides With Diffusion Models,Xuezhi Xie; Pedro A Valiente; Jisun Kim; Philip Kim,,,mlsb2023.txt
+4,2023,paper,DIFFMASIF: Score-Based Diffusion Models for Protein Surfaces,Mehmet Akdel; Freyr Sverrisson; Dylan Abramson; Jean Feydy; Alexander Goncearenco; Yusuf Adeshina; Daniel Kovtun; Céline Marquet; Xuejin Zhang; David Baugher; Zachary Carpenter; Luca Naef; Michael Bronstein; Bruno Correia,,,mlsb2023.txt
+4,2023,paper,FLAb: Benchmarking deep learning methods for antibody fitness prediction,Michael F Chungyoun; Jeffrey Ruffolo; Jeffrey Gray,,,mlsb2023.txt
+4,2023,paper,Parameter-Efficient Fine Tuning of Protein Language Models Improves Prediction of Protein-Protein Interactions,Samuel Sledzieski; Meghana Kshirsagar; Rahul Dodhia; Bonnie Berger; Juan Lavista Ferres,,,mlsb2023.txt
+4,2023,paper,TriFold: A New Architecture for Predicting Protein Sequences from Structural Data,Harish Srinivasan; Jian Zhou,,,mlsb2023.txt
+4,2023,paper,End-to-End Sidechain Modeling in AlphaFold2: Attention May or May Not Be All That You Need,Jonathan King; David Koes,,,mlsb2023.txt
+4,2023,paper,Coarse-graining via reparametrization avoids force-matching and back-mapping,Nima Dehmamy; Csaba Both; Subhro Das; Tommi Jaakkola,,,mlsb2023.txt
+4,2023,paper,SE3Lig: SE(3)-equivariant CNNs for the reconstruction of cofactors and ligands in protein structures,Guillaume Lamoureux; Sid Bhadra-Lobo; Anushriya Subedy; Sagar Khare,,,mlsb2023.txt
+4,2023,paper,Cramming Protein Language Model Training in 24 GPU Hours,Nathan Frey; Taylor Joren; Aya Ismail; Allen Goodman; Stephen Ra; Kyunghyun Cho; Richard Bonneau; Vladimir Gligorijevic,,,mlsb2023.txt
+4,2023,paper,Preparation Of Labeled Cryo-ET Datasets For Training And Evaluation Of Machine Learning Models,Aygul Ishemgulova; Alex J. Noble; Tristan Bepler; Alex De Marco,,,mlsb2023.txt
+4,2023,paper,EMPOT: partial alignment of density maps and rigid body fitting using unbalanced Gromov-Wasserstein divergence,Aryan Tajmir Riahi; Chenwei Zhang; James Chen; Anne Condon; Khanh Dao Duc,,,mlsb2023.txt
+4,2023,paper,Fast protein backbone generation with SE(3) flow matching,Jason Yim; Andrew Campbell; Yue Kwang Foong; Sarah Lewis; Victor Satorras; Michael Gastegger; Bas Veeling; Jose Jimenez-Luna; Regina Barzilay; Tommi Jaakkola; Frank Noe,,,mlsb2023.txt
+4,2023,paper,Frame2seq: structure-conditioned masked language modeling for protein sequence design,Deniz Akpinaroglu; Kosuke Seki; Eleanor Zhu; Tanja Kortemme,,,mlsb2023.txt
+4,2023,paper,Structure-Conditioned Generative Models for De Novo Ligand Generation: A Pharmacophore Assessment,Shannon Smith; Leo Gendelev; Kangway Chuang; Seth Harris,,,mlsb2023.txt
+4,2023,paper,Jointly Embedding Protein Structures and Sequences through Residue Level Alignment,Foster Birnbaum; Saachi Jain; Amy Keating; Aleksander Madry,,,mlsb2023.txt
+4,2023,paper,Evaluating Representation Learning on the Protein Structure Universe,Arian Jamasb; Alex Morehead; Zuobai Zhang; Chaitanya K. Joshi; Kieran Didi; Simon Mathis; Charles Harris; Jian Tang; Jianlin Cheng; Pietro Lió; Tom Blundell,,,mlsb2023.txt
+4,2023,paper,Enhancing Antibody Language Models with Structural Information,Justin Barton; Jacob Galson; Jinwoo Leem,,,mlsb2023.txt
+4,2023,paper,Amortized Pose Estimation for X-Ray Single Particle Imaging,Jay Shenoy; Axel Levy; Frederic Poitevin; Gordon Wetzstein,,,mlsb2023.txt
+4,2023,paper,Rethinking Performance Measures of RNA Secondary Structure Problems,Frederic Runge; Jörg Franke; Daniel Fertmann; Frank Hutter,,,mlsb2023.txt
+4,2023,paper,Structure-based and leakage-free data splits for rigorous protein function evaluation,Charlotte Rochereau; Mohammed AlQuraishi; Arthur Valentin; Gergo Nikolenyi,,,mlsb2023.txt
+4,2023,paper,Uncovering sequence diversity from a known protein structure,Luca Alessandro Silva; Barthélémy Meynard; Carlo Lucibello; Christoph Feinauer,,,mlsb2023.txt
+4,2023,paper,Exploiting language models for protein discovery with latent walk-jump sampling,Sai Pooja Mahajan; Nathan Frey; Dan Berenberg; Joseph Kleinhenz; Richard Bonneau; Vladimir Gligorijevic; Andrew Watkins; Saeed Saremi,,,mlsb2023.txt
+4,2023,session,Talks and panels,,,,mlsb2023.txt
+4,2023,talk,Health system scale language models for clinical and operational decision making,Kyunghyun Cho,Talks and panels,,mlsb2023.txt
+4,2023,talk,Accurate and tunable de novo protein shapes for new functions,Tanja Kortemme,Talks and panels,,mlsb2023.txt
+4,2023,talk,A CryoET Data Portal to Foster a Collaboration between the Machine Learning and CryoET Communities,Bridget Carragher,Talks and panels,,mlsb2023.txt
+4,2023,talk,Leveraging microfluidics for high-throughput and quantitative biochemistry and biophysics,Polly Fordyce,Talks and panels,,mlsb2023.txt
+4,2023,talk,Illuminating protein space with a programmable generative model,Gevorg Grigoryan,Talks and panels,,mlsb2023.txt
+4,2023,talk,World-wide competitions and the RNA folding problem,Rhiju Das,Talks and panels,,mlsb2023.txt
+4,2023,talk,In vitro validated antibody design against multiple therapeutic antigens using generative inverse folding,Amir Shanehsazzadeh,Talks and panels,,mlsb2023.txt
+4,2023,talk,Optimizing protein language models with Sentence Transformers,Istvan Redl,Talks and panels,,mlsb2023.txt
+4,2023,talk,Improved B-cell epitope prediction using AlphaFold2 modeling and inverse folding latent representations,Paolo Marcatili,Talks and panels,,mlsb2023.txt
+4,2023,talk,"Structure, Surface and Interface Informed Protein Language Model",Ioan Ieremie,Talks and panels,,mlsb2023.txt
+4,2023,talk,HiFi-NN annotates the microbial dark matter with Enzyme Commission numbers,Gavin Ayres,Talks and panels,,mlsb2023.txt
+4,2023,session,Organizers,,,,mlsb2023.txt
+4,2023,talk,Organizing committee,Hannah Wayment-Steele (organizer); Roshan Rao (organizer); Ellen Zhong (organizer); Sergey Ovchinnikov (organizer); Gabriele Corso (organizer); Gina El Nesr (organizer),Organizers,,mlsb2023.txt
+5,2024,paper,The OMG dataset: An Open MetaGenomic corpus for mixed-modality genomic language modeling,Yunha Hwang; Andre Cornman; Jacob West-Roberts; Martin Beracochea; Sergey Ovchinnikov; Simon Roux; Antonio Camargo; Milot Mirdita,,,mlsb2024.txt
+5,2024,paper,Controllable All-Atom Generation of Protein Sequence and Structure from Sequence-Only Inputs,Amy Lu; Wilson Yan; Kevin Yang; Vladimir Gligorijevic; Kyunghyun Cho; Richard Bonneau; Pieter Abbeel; Nathan Frey,,,mlsb2024.txt
+5,2024,paper,Protein Language Model Fitness is a Matter of Preference,Cade Gordon; Amy Lu; Pieter Abbeel,,,mlsb2024.txt
+5,2024,paper,Generative modeling of protein ensembles guided by crystallographic electron densities,Sai Advaith Maddipatla; Nadav Sellam; Sanketh Vedula; Ailie Marx; Alex Bronstein,,,mlsb2024.txt
+5,2024,paper,Improving Ab-Initio Cryo-EM Reconstruction with Semi-Amortized Pose Inference,Shayan Shekarforoush; David Lindell; Marcus Brubaker; David Fleet,,,mlsb2024.txt
+5,2024,paper,FlowPacker: protein side-chain packing with torsional flow matching,Jin Sub Lee; Philip Kim,,,mlsb2024.txt
+5,2024,paper,"HelixFlow, SE(3)–equivariant Full-atom Design of Peptides With Flow-matching Models",Xuezhi Xie; Pedro A Valiente; Jisun Kim; Jin Sub Lee; Philip Kim,,,mlsb2024.txt
+5,2024,paper,LatentDE: Latent-based Directed Evolution accelerated by Gradient Ascent for Protein Sequence Design,Thanh Tran; Nhat Khang Ngo; Viet Thanh Duy Nguyen; Truong Son Hy,,,mlsb2024.txt
+5,2024,paper,Assessing interaction recovery of predicted protein-ligand poses,Frédéric Dreyer; David Errington; Cédric Bouysset; Constantin Schneider,,,mlsb2024.txt
+5,2024,paper,Improving Inverse Folding models at Protein Stability Prediction without additional Training or Data,Oliver Dutton; Sandro Bottaro; Michele Invernizzi; Istvan Redl; Albert Chung; Hoffmann; Louie Henderson; Stefano Ruschetta; Fabio Airoldi; Benjamin M J Owens; Patrik Foerch; Carlo Fisicaro; Kamil Tamiola,,,mlsb2024.txt
+5,2024,paper,Improving Antibody Design with Force-Guided Sampling in Diffusion Models,Paulina Kulyte; Francisco Vargas; Simon Mathis; Yuguang Wang; José Miguel Hernández-Lobato; Pietro Lió,,,mlsb2024.txt
+5,2024,paper,Equivariant Blurring Diffusion for Multiscale Generation of Molecular Conformer,Jiwoong Park; Yang Shen,,,mlsb2024.txt
+5,2024,paper,Active Learning for Affinity Prediction of Antibodies,Alexandra Gessner; Sebastian Ober; Owen Vickery; Dino Oglic; Talip Ucar,,,mlsb2024.txt
+5,2024,paper,IgBlend: Unifying 3D Structure and Sequence for Antibody LLMs,Cedric Malherbe; Talip Ucar,,,mlsb2024.txt
+5,2024,paper,Learning the Language of Protein Structures,Jeremie DONA; Benoit Gaujac; Thomas Barrett; Timothy Atkinson; Liviu Copoiu; Thomas PIERROT,,,mlsb2024.txt
+5,2024,paper,moPPIt: De Novo Generation of Motif-Specific Binders with Protein Language Models,Tong Chen; Yinuo Zhang; Zachary Quinn; Pranam Chatterjee,,,mlsb2024.txt
+5,2024,paper,Improving generalisability of 3D binding affinity models in low data regimes,Julia Milena Buhmann; Ward Haddadin; Alan Bilsland; Lukáš Pravda; Hagen Triendl,,,mlsb2024.txt
+5,2024,paper,Active Learning for Energy-Based Antibody Optimization and Enhanced Screening,Kairi Furui; Masahito Ohue,,,mlsb2024.txt
+5,2024,paper,Conditional Enzyme Generation Using Protein Language Models with Adapters,Jason Yang; Aadyot Bhatnagar; Jeffrey Ruffolo; Ali Madani,,,mlsb2024.txt
+5,2024,paper,Improving Structural Plausibility in 3D Molecule Generation via Property-Conditioned Training with Distorted Molecules,Lucy Vost; Vijil Chenthamarakshan; Payel Das; Charlotte Deane,,,mlsb2024.txt
+5,2024,paper,Understanding Protein-DNA Interactions by Paying Attention to Protein and Genomics Foundation Models,Dhruva Rajwade; Erica Wang; Aryan Satpathy; Alexander Brace; Hongyu Guo; Arvind Ramanathan; Shengchao Liu; Anima Anandkumar,,,mlsb2024.txt
+5,2024,paper,Similarity-Aware Relative Difference Learning for Improved Molecular Activity Prediction,Karina Zadorozhny; Kangway Chuang; Bharath Sathappan; Ewan Wallace; Vishnu Sresht; Colin Grambow,,,mlsb2024.txt
+5,2024,paper,HERMES: Holographic Equivariant neuRal network model for Mutational Effect and Stability prediction,Gian Marco Visani; Michael Pun; William Galvin; Eric Daniel; Kevin Borisiak; Utheri Wagura; Armita Nourmohammad,,,mlsb2024.txt
+5,2024,paper,Adapting protein language models for structure-conditioned design,Jeffrey Ruffolo; Aadyot Bhatnagar; Joel Beazer; Stephen Nayfach; Jordan Russ; Emily Hill; Riffat Hussain; Joseph Gallagher; Ali Madani,,,mlsb2024.txt
+5,2024,paper,Allo-Allo: Data-efficient prediction of allosteric sites,Tianze Dong; Christopher Kan; Kapil Devkota; Rohit Singh,,,mlsb2024.txt
+5,2024,paper,GFlowNet Pretraining with Inexpensive Rewards,Mohit Pandey; Gopeshh Subbaraj; Emmanuel Bengio,,,mlsb2024.txt
+5,2024,paper,Functional Alignment of Protein Language Models via Reinforcement Learning with Experimental Feedback,Nathaniel Blalock; Srinath Seshadri; Philip Romero,,,mlsb2024.txt
+5,2024,paper,Antibody Library Design by Seeding Linear Programming with Inverse Folding and Protein Language Models,Conor Hayes; Andre Goncalves; Steven Magana-Zook; Ahmet Solak; Daniel faissol; Mikel Landajuela,,,mlsb2024.txt
+5,2024,paper,EpiGraph: Recommender-Style Graph Neural Networks for Highly Accurate Prediction of Conformational B-Cell Epitopes,June Shin; Yen-Lin Chen; Nathan Rollins; Thomas Hopf; Jordan Anderson; Michael Cianci; Daniela Cipolletta; Jyothsna Visweswaraiah; Yi Xing; Colin Lipper; Kevin Otipoby; Nathan Higginson-Scott; Ryan Peckner,,,mlsb2024.txt
+5,2024,paper,MF-LAL: Drug Compound Generation Using Multi-Fidelity Latent Space Active Learning,Peter Eckmann; Dongxia Wu; Germano Heinzelmann; Michael Gilson; Rose Yu,,,mlsb2024.txt
+5,2024,paper,Higher-Order Message Passing for Glycan Representation Learning,Roman Joeres; Daniel Bojar,,,mlsb2024.txt
+5,2024,paper,LOCAS: Multi-label mRNA Localization with Supervised Contrastive Learning,Abrar Rahman Abir; Toki Tahmid; M Saifur Rahman,,,mlsb2024.txt
+5,2024,paper,Does Structural Information Improve ESM3 for Protein Binding Affinity Prediction?,Thomas Loux; Dianzhuo Wang,,,mlsb2024.txt
+5,2024,paper,Unified Sampling and Ranking for Protein Docking with DFMDock,Lee-Shin Chu; Sudeep Sarma; Jeffrey Gray,,,mlsb2024.txt
+5,2024,paper,Protein Sequence Domain Annotation using Language Models,Arpan Sarkar; Kumaresh Krishnan; Sean Eddy,,,mlsb2024.txt
+5,2024,paper,ProtComposer: Compositional Protein Structure Generation with 3D Ellipsoids,Hannes Stärk; Bowen Jing; Tomas Geffner; Jason Yim; Tommi Jaakkola; Arash Vahdat; Karsten Kreis,,,mlsb2024.txt
+5,2024,paper,Rapid protein structure assessment via a forward model for NMR spectra,Benjamin Harding; Chad Rienstra; Hannah Wayment-Steele; Ziling Hu; Frank Delaglio; Rajat Garg; Katherine Henzler-Wildman; Timothy Grant,,,mlsb2024.txt
+5,2024,paper,PropEn: Optimizing Proteins with Implicit Guidance,Nataša Tagasovska; Vladimir Gligorijevic; Kyunghyun Cho; Andreas Loukas,,,mlsb2024.txt
+5,2024,paper,Bayesian Optimisation for Protein Sequence Design: Gaussian Processes with Zero-Shot Protein Language Model Prior Mean,Carolin Benjamins; Shikha Surana; Oliver Bent; Marius Lindauer; Paul Duckworth,,,mlsb2024.txt
+5,2024,paper,"Bio-xLSTM: Generative modeling, representation and in-context learning of biological and chemical sequences",Niklas Schmidinger; Lisa Schneckenreiter; Philipp Seidl; Johannes Schimunek; Sohvi Luukkonen; Pieter-Jan Hoedt; Johannes Brandstetter; Andreas Mayr; Sepp Hochreiter; Günter Klambauer,,,mlsb2024.txt
+5,2024,paper,Retrieval Augmented Protein Language Models for Protein Structure Prediction,Peter Lee; Xingyi Cheng; Eric Xing; lee song,,,mlsb2024.txt
+5,2024,paper,CompassDock: A Comprehensive Accurate Assessment Approach for Deep Learning-Based Molecular Docking in Inference and Fine-Tuning,Ahmet Sarigun; Vedran Franke; Bora Uyar; Altuna Akalin,,,mlsb2024.txt
+5,2024,paper,BoostMD: Accelerating Molecular Sampling using ML Force Field Feature,Lars L Schaaf; Ilyes Batatia; Jules Tilly; Thomas Barrett,,,mlsb2024.txt
+5,2024,paper,DockFormer: Efficient Multi-Modal Receptor-Ligand Interaction Prediction using Pair Transformer,Ben Shor; Dina Schneidman,,,mlsb2024.txt
+5,2024,paper,Cryo-EM images are intrinsically low dimensional,Octavian-Vlad Murad; Luke Evans; Lars Dingeldein; Pilar Cossio; Roberto Covino; Marina Meila,,,mlsb2024.txt
+5,2024,paper,Open-source Tools for CryoET Particle Picking Machine Learning Competitions,Kyle Harrington; Zhuowen Zhao; Jonathan Schwartz; Saugat Kandel; Utz H. Ermel; Mohammadreza Paraan; Clinton Potter; Bridget Carragher,,,mlsb2024.txt
+5,2024,paper,AptaBLE: An Enhanced Deep Learning Platform for Aptamer Protein Interaction Prediction and Design,Sawan Patel; Sherwood Yao; Zhangzhi Peng; Keith Fraser; Pranam Chatterjee; Adam Friedman; Owen Yao,,,mlsb2024.txt
+5,2024,paper,Balancing Locality and Reconstruction in Protein Structure Tokenizer,Jiayou Zhang; Barthélémy Meynard; Jing Gong; Xingyi Cheng; Eric Xing; Le Song,,,mlsb2024.txt
+5,2024,paper,"What has AlphaFold3 learned about antibody and nanobody docking, and what remains unsolved?",Fatima Hitawala; Jeffrey Gray,,,mlsb2024.txt
+5,2024,paper,MolMix: A Simple Yet Effective Baseline for Multimodal Molecular Representation Learning,Andrei-Marian Manolache; Dragos-Constantin Tantaru; Mathias Niepert,,,mlsb2024.txt
+5,2024,paper,Integrating Macromolecular X-ray Diffraction Data with Variational Inference,Luis Aldama; Kevin Dalton; Doeke Hekstra,,,mlsb2024.txt
+5,2024,paper,Fine-Tuning Discrete Diffusion Models via Reward Optimization: Applications to DNA and Protein Design,Chenyu Wang; Masatoshi Uehara; Yichun He; Amy Wang; Tommaso Biancalani; Avantika Lal; Tommi Jaakkola; Sergey Levine; Hanchen Wang; Aviv Regev,,,mlsb2024.txt
+5,2024,paper,Low-N OpenFold fine-tuning improves peptide design without additional structures,Theo Sternlieb; Jakub Otwinowski; Sam Sinai; Jeffrey Chan,,,mlsb2024.txt
+5,2024,paper,SPRINT Enables Interpretable and Ultra-Fast Virtual Screening against Thousands of Proteomes,Andrew McNutt; Abhinav Adduri; Caleb Ellington; Monica Dayao; Eric Xing; Hosein Mohimani; David Koes,,,mlsb2024.txt
+5,2024,paper,Ranking protein binding affinities with protein language models,Charles Charbel CHALAS; Michael P Dunne; Michael Dunne; Charles Charbel CHALAS,,,mlsb2024.txt
+5,2024,paper,Generating and scoring stable proteins using joint structure and sequence modeling,Yehlin Cho; Justas Dauparas; Kotaro Tsuboyama; Gabriel Rocklin; Sergey Ovchinnikov,,,mlsb2024.txt
+5,2024,paper,FusOn-pLM: A Fusion Oncoprotein-Specific Language Model via Focused Probabilistic Masking,Sophia Vincoff; Shrey Goel; Kseniia Kholina; Rishab Pulugurta; Pranay Vure; Pranam Chatterjee,,,mlsb2024.txt
+5,2024,paper,Systems-Structure-Based Drug Design,Vincent Zaballa; Elliot Hui,,,mlsb2024.txt
+5,2024,paper,Learning the language of protein-protein interactions with ESM-Multimer,Varun Ullanat; Bowen Jing; Samuel Sledzieski; Dr. Bonnie Berger,,,mlsb2024.txt
+5,2024,paper,Guided Multi-objective Generative AI for Structure-based Drug Design,Amit Kadan; Kevin Ryczko; Erika Lloyd; Adrian Roitberg; Takeshi Yamazaki,,,mlsb2024.txt
+5,2024,paper,Tradeoffs of alignment-based and protein language models for predicting viral mutation effects,Noor Youssef; Sarah Gurev; Debora Marks,,,mlsb2024.txt
+5,2024,paper,IgFlow: Flow Matching for De Novo Antibody Design,Sanjay Nagaraj; Amir Shanehsazzadeh; Hyun Park; Jonathan King; Simon Levine-Gottreich,,,mlsb2024.txt
+5,2024,paper,Generating and evaluating diverse sequences for protein backbones,Yo Akiyama; Sergey Ovchinnikov,,,mlsb2024.txt
+5,2024,paper,SuperMetal: A Generative AI Framework for Rapid and Precise Metal Ion Location Prediction in Proteins,Xiaobo Lin; Zhaoqian Su; Yunchao Liu; Jingxian Liu; Xiaohan Kuang; Jesse Spencer-Smith,,,mlsb2024.txt
+5,2024,paper,Antibody DomainBed: Out-of-Distribution Generalization in Therapeutic Protein Design,Nataša Tagasovska; Ji Won Park; Matthieu Kirchmeyer; Nathan Frey; Andrew Watkins; Aya Ismail; Arian Jamasb; Edith Lee; Tyler Bryson; Stephen Ra; Kyunghyun Cho,,,mlsb2024.txt
+5,2024,paper,Loop-Diffusion: an equivariant diffusion model for designing and scoring protein loops,Kevin Borisiak; Gian Marco Visani; Armita Nourmohammad,,,mlsb2024.txt
+5,2024,paper,ProteinZen: combining latent and SE(3) flow matching for all-atom protein generation,Alex Li; Tanja Kortemme,,,mlsb2024.txt
+5,2024,paper,TomoPicker: Annotation-Efficient Particle Picking in Cellular cryo-electron Tomograms,Mostofa Rafid Uddin; Ajmain Yasar Ahmed; Toki Tahmid; Alam; Min Xu,,,mlsb2024.txt
+5,2024,paper,Exploring Categorical Flow Matching for 3D De Novo Molecule Generation,Ian Dunn; David Koes,,,mlsb2024.txt
+5,2024,paper,SynFlowNet: Towards Molecule Design with Guaranteed Synthesis Pathways,Miruna Cretu; Charles Harris; Ilia Igashov; Arne Schneuing; Marwin Segler; Bruno Correia; Julien Roy; Emmanuel Bengio; Pietro Lió,,,mlsb2024.txt
+5,2024,paper,RNA-DCGen: Dual Constrained RNA Sequence Generation with LLM-Attack,Haz Sameen Shahgir; Md. Rownok Zahan Ratul; Toki Tahmid; Khondker Salman Sayeed; Atif Rahman,,,mlsb2024.txt
+5,2024,paper,RNA-GPT: Multimodal Generative System for RNA Sequence Understanding,Yijia Xiao; Edward Sun; Yiqiao Jin; Wei Wang,,,mlsb2024.txt
+5,2024,paper,Capturing Protein Dynamics: Encoding Temporal and Spatial Dynamics from Molecular Dynamics Simulations,Vignesh Bhethanabotla; Amin Tavakoli; Anima Anandkumar; William Goddard,,,mlsb2024.txt
+5,2024,paper,ProPicker: Promptable Segmentation for Particle Picking in Cryogenic Electron Tomography,Simon Wiedemann; Zalan Fabian; Mahdi Soltanolkotabi; Reinhard Heckel,,,mlsb2024.txt
+5,2024,paper,Estimating protein flexibility via uncertainty quantification of structure prediction models,Charlotte Sweeney; Nele Quast; Fabian Spoendlin; Yee Whye Teh,,,mlsb2024.txt
+5,2024,paper,Energy-Based Flow Matching for Molecular Docking,Wenyin Zhou; Christopher Sprague; Hossein Azizpour,,,mlsb2024.txt
+5,2024,paper,Controlling multi-state conformational equilibria of dynamic proteins with Frame2seq,Deniz Akpinaroglu; Dominic Grisingher; Stephanie Crilly; Tanja Kortemme,,,mlsb2024.txt
+5,2024,session,Talks and panels,,,,mlsb2024.txt
+5,2024,talk,Noeliz Ferruz: Tailored protein design with Conditional Language models,Noelia Ferruz,Talks and panels,,mlsb2024.txt
+5,2024,talk,Erika Alden DeBenedictis: How do we make the next PDB? Introducing Align’s Data Platform,Erika DeBenedictis,Talks and panels,,mlsb2024.txt
+5,2024,talk,Gabe Rocklin: Learning the determinants of protein folding energy landscapes from large-scale experiments,Gabriel Rocklin,Talks and panels,,mlsb2024.txt
+5,2024,talk,Protein-Protein Interactions in Synthetic Co-Evolution & Other Stories,Jennifer Listgarten,Talks and panels,,mlsb2024.txt
+5,2024,talk,Challenges to metagenomic annotation with Foldseek and protein language models,Milot Mirdita,Talks and panels,,mlsb2024.txt
+5,2024,talk,Boltz-1: Democratizing Biomolecular Interaction Modeling,Jeremy Wohlwend,Talks and panels,,mlsb2024.txt
+5,2024,talk,Word from PINDER/PLINDER Competition,Simon Duerr,Talks and panels,,mlsb2024.txt
+5,2024,talk,SPECTRE: A Spectral Transformer for Molecule Identification,Wangdong Xu,Talks and panels,,mlsb2024.txt
+5,2024,talk,Benchmarking text-integrated protein language model embeddings and embedding fusion on diverse downstream tasks,Young Su Ko,Talks and panels,,mlsb2024.txt
+5,2024,talk,RNAgrail: graph neural network and diffusion model for RNA 3D structure prediction,Marek Justyna,Talks and panels,,mlsb2024.txt
+5,2024,talk,Expanding Automated Multiconformer Ligand Modeling to Macrocycles and Fragments,Jessica Flowers,Talks and panels,,mlsb2024.txt
+5,2024,session,Organizers,,,,mlsb2024.txt
+5,2024,talk,Organizing committee,Gabriele Corso (organizer); Simon Duerr (organizer); Gina El Nesr (organizer); Zeming Lin (organizer); Sergey Ovchinnikov (organizer); Vignesh Ram Somnath (organizer); Hannah Wayment-Steele (organizer),Organizers,,mlsb2024.txt

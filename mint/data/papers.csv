@@ -1,0 +1,42 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,LoFiT: Localized Fine-tuning on LLM Representations,Fangcong Yin; Xi Ye; Greg Durrett,,,mint2024.txt
+1,2024,paper,Decomposing and Editing Predictions by Modeling Model Computation,Harshay Shah; Andrew Ilyas; Aleksander Madry,,,mint2024.txt
+1,2024,paper,Analyzing (In)Abilities of SAEs via Formal Languages,Abhinav Menon; Manish Shrivastava; David Krueger; Ekdeep S Lubana,,,mint2024.txt
+1,2024,paper,Towards Reliable Evaluation of Behavior Steering Interventions in LLMs,Itamar Pres; Laura Ruis; Ekdeep S Lubana; David Krueger,,,mint2024.txt
+1,2024,paper,Overcoming Limitations of Steering Vectors with Low-Rank Representation Steering,Dmitrii Krasheninnikov; David Krueger,,,mint2024.txt
+1,2024,paper,Do LLMs internally ``know'' when they follow instructions?,Juyeon Heo; Christina Heinze-Deml; Shirley Ren; Oussama Elachqar; Udhyakumar Nallasamy; Andy Miller; Jaya Narain,,,mint2024.txt
+1,2024,paper,Ablation is Not Enough to Emulate DPO: A Mechanistic Analysis of Toxicity Reduction,Yushi Yang; Filip Sondej; Harry Mayne; Adam Mahdi,,,mint2024.txt
+1,2024,paper,Is Free Self-Alignment Possible?,Dyah Adila; Changho Shin; Yijing Zhang; Frederic Sala,,,mint2024.txt
+1,2024,paper,Steering semantic search with interpretable features from sparse autoencoders,Christine Ye; Charles O& x27 Neill; John Wu; Kartheik Iyer,,,mint2024.txt
+1,2024,paper,Zero-to-Hero: Enhancing Zero-Shot Novel View Synthesis via Attention Map Filtering,Ido Sobol; Chenfeng Xu; Or Litany,,,mint2024.txt
+1,2024,paper,Steering Large Language Models using Conceptors: Improving Addition-Based Activation Engineering,Joris Postmus; Steven Abreu,,,mint2024.txt
+1,2024,paper,"Measuring the Reliability of Causal Probing Methods: Tradeoffs, Limitations, and the Plight of Nullifying Interventions",Marc Canby; Adam Davies; Chirag Rastogi; Julia C Hockenmaier,,,mint2024.txt
+1,2024,paper,Uncovering Uncertainty in Transformer Inference,Greyson Brothers; Willa Mannering; John Winder; Amber Tien,,,mint2024.txt
+1,2024,paper,Algorithmic Oversight for Deceptive Reasoning,Ege Onur Taga; Mingchen Li; Yongqi Chen; Samet Oymak,,,mint2024.txt
+1,2024,paper,Probing the Decision Boundaries of In-context Learning in Large Language Models,Siyan Zhao; Tung Nguyen; Aditya Grover,,,mint2024.txt
+1,2024,paper,Comparing Bottom-Up and Top-Down Steering Approaches on In-Context Learning Tasks,Madeline Brumley; Joe Kwon; David Krueger; Dmitrii Krasheninnikov; Usman Anwar,,,mint2024.txt
+1,2024,paper,Linearly Controlled Language Generation with Performative Guarantees,Emily Cheng; Marco Baroni; Carmen Amo Alonso,,,mint2024.txt
+1,2024,paper,Entropy-Based Decoding for Retrieval-Augmented Large Language Models,Zexuan Qiu; Zijing Ou; Bin Wu; Jingjing Li; Aiwei Liu; Irwin King,,,mint2024.txt
+1,2024,paper,Toward Explanation Bottleneck Models,Shin& x27 ya Yamaguchi; Kosuke Nishida,,,mint2024.txt
+1,2024,paper,Can sparse autoencoders be used to decompose and interpret steering vectors?,Harry Mayne; Yushi Yang; Adam Mahdi,,,mint2024.txt
+1,2024,paper,WISE: Rethinking the Knowledge Memory for Lifelong Model Editing of Large Language Models,Peng Wang; Zexi Li; Ningyu Zhang; Ziwen Xu; Yunzhi Yao; Yong Jiang; Pengjun Xie; Fei Huang; Huajun Chen,,,mint2024.txt
+1,2024,paper,SCIURus: Shared Circuits for Interpretable Uncertainty Representations in Language Models,Carter Teplica; Yixin Liu; Arman Cohan; Tim G. J. Rudner,,,mint2024.txt
+1,2024,paper,Understanding Visual Concepts Across Models,Brandon Trabucco; Max Gurinas; Kyle Doherty; Ruslan Salakhutdinov,,,mint2024.txt
+1,2024,paper,Secret Seeds in Text-to-Image Diffusion Models,Katherine Xu; Lingzhi Zhang; Jianbo Shi,,,mint2024.txt
+1,2024,paper,Pay Attention to What Matters,Pedro Silva; Fadhel Ayed; Antonio De Domenico; Ali Maatouk,,,mint2024.txt
+1,2024,paper,Linguistic Minimal Pairs Elicit Linguistic Similarity in Large Language Models,Xinyu Zhou; Delong Chen; Samuel Cahyawijaya; Xufeng Duan; Zhenguang Cai,,,mint2024.txt
+1,2024,paper,Semantic Entropy Neurons: Encoding Semantic Uncertainty in the Latent Space of LLMs,Jiatong Han; Jannik Kossen; Muhammed Razzak; Yarin Gal,,,mint2024.txt
+1,2024,paper,Unveiling and Manipulating Concepts in Time Series Foundation Models,Michal Wilinski; Mononito Goswami; Nina Żukowska; Willa Potosnak; Artur Dubrawski,,,mint2024.txt
+1,2024,paper,GPT-2 Small Fine-Tuned on Logical Reasoning Summarizes Information on Punctuation Tokens,Sonakshi Chauhan; Atticus Geiger,,,mint2024.txt
+1,2024,paper,Extracting Paragraphs from LLM Token Activations,Nicky Pochinkov; Angelo Benoit; Lovkush Agarwal; Zainab Ali Majid; Lucile Ter-Minassian,,,mint2024.txt
+1,2024,paper,Analysing the Residual Stream of Language Models Under Knowledge Conflicts,Yu Zhao; Xiaotang Du; Giwon Hong; Aryo Gema; Alessio Devoto; Hongru WANG; Xuanli He; Kam-Fai Wong; Pasquale Minervini,,,mint2024.txt
+1,2024,paper,Dipper: Diversity in Prompts for Producing Large Language Model Ensembles in Reasoning tasks,Gregory Kang Ruey Lau; Wenyang Hu; Liu Diwen; Chen Jizhuo; See-Kiong Ng; Bryan Kian Hsiang Low,,,mint2024.txt
+1,2024,session,Talks and panels,,,,mint2024.txt
+1,2024,talk,The Current State of Interpretability and Ideas for Scaling Up,Atticus Geiger,Talks and panels,,mint2024.txt
+1,2024,talk,AI Dashboard Design: A User-Centered Approach to Interpretability,Fernanda Viégas,Talks and panels,,mint2024.txt
+1,2024,talk,The Future of Collective Intelligence and Meta Evolution for Foundation Models,David Ha,Talks and panels,,mint2024.txt
+1,2024,talk,Scalably Understanding AI with AI,Jacob Steinhardt,Talks and panels,,mint2024.txt
+1,2024,talk,Representation Tuning,Christopher Ackerman,Talks and panels,,mint2024.txt
+1,2024,panel,Panel Discussion,Fernanda Viégas; Neel Nanda; Atticus Geiger; Jacob Steinhardt,Talks and panels,,mint2024.txt
+1,2024,session,Organizers,,,,mint2024.txt
+1,2024,talk,Organizing committee,Pau Rodriguez (organizer); Arno Blaas (organizer); Desi R Ivanova (organizer); Sahra Ghalebikesabi (organizer); Yuki M Asano (organizer); Katherine Metcalf (organizer); Xavier Suau (organizer),Organizers,,mint2024.txt

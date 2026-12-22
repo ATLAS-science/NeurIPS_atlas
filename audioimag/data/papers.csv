@@ -1,0 +1,56 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,Improving Musical Accompaniment Co-creation via Diffusion Transformers,Javier Nistal; Marco Pasini; Stefan Lattner,,,audioimag2024.txt
+1,2024,paper,AV-DiT: Efficient Audio-Visual Diffusion Transformer for Joint Audio and Video Generation,Kai Wang; Shijian Deng; Jing Shi; Dimitrios Hatzinakos; Yapeng Tian,,,audioimag2024.txt
+1,2024,paper,AudioSetCaps: Enriched Audio Captioning Dataset Generation Using Large Audio Language Models,Jisheng Bai; Haohe Liu; Mou Wang; Dongyuan Shi; Wenwu Wang; Mark Plumbley; Woon-Seng Gan; Jianfeng Chen,,,audioimag2024.txt
+1,2024,paper,VALL-E R: Robust and Efficient Zero-Shot Text-to-Speech Synthesis via Monotonic Alignment,Bing Han; Long Zhou; Shujie LIU; Sanyuan Chen; Lingwei Meng; Yanmin Qian; Eric Liu; sheng zhao; Jinyu Li; Furu Wei,,,audioimag2024.txt
+1,2024,paper,Decoding Musical Perception: Music Stimuli Reconstruction from Brain Activity,Matteo Ciferri; Matteo Ferrante; Nicola Toschi,,,audioimag2024.txt
+1,2024,paper,Neural Audio Codec for Latent Music Representations,Luca Lanzendörfer; Florian Grötschla; Amir Dellali; Roger Wattenhofer,,,audioimag2024.txt
+1,2024,paper,Do music LLMs learn symbolic concepts? A pilot study using probing and intervention,Wenye Ma; Xinyue Li; Gus Xia,,,audioimag2024.txt
+1,2024,paper,Improving Voice Quality in Speech Anonymization With Just Perception-Informed Losses,Suhita Ghosh; Frank Dreyer; Tim Thiele; Frederic Lorbeer; Sebastian Stober,,,audioimag2024.txt
+1,2024,paper,Contextual Speech Emotion Recognition with Large Language Models and ASR-Based Transcriptions,Enshi Zhang; Christian Poellabauer,,,audioimag2024.txt
+1,2024,paper,What do MLLMs hear? Examining the interaction between LLM and audio encoder components in Multimodal Large Language Models,Enis Çoban; Michael Mandel; Johanna Devaney,,,audioimag2024.txt
+1,2024,paper,Articulatory Synthesis of Speech and Diverse Vocal Sounds via Optimization,Luke Mo; Manuel Cherep; Nikhil Singh; Quinn Langford; Patricia Maes,,,audioimag2024.txt
+1,2024,paper,Internalizing ASR with Implicit Chain of Thought for Efficient Speech-to-Speech Conversational LLM,Robin Shing-Hei Yuen; Timothy Tse; Jian Zhu,,,audioimag2024.txt
+1,2024,paper,A Closer Look at Neural Codec Resynthesis: Bridging the Gap between Codec and Waveform Generation,Alexander Liu; Qirui Wang; Yuan Gong; Jim Glass,,,audioimag2024.txt
+1,2024,paper,Continuous Autoregressive Models with Noise Augmentation Avoid Error Accumulation,Marco Pasini; Javier Nistal; Stefan Lattner; George Fazekas,,,audioimag2024.txt
+1,2024,paper,One-shot Text-aligned Virtual Instrument Generation Utilizing Diffusion Transformer,Qihui Yang; Jiahe Lei; Qiuqiang Kong,,,audioimag2024.txt
+1,2024,paper,"Three-modal guidance for symbolic music generation: melody, structure, texture",Daniel Lucht; David Leins; Dimitri von Rütte; Alexandra Moringen,,,audioimag2024.txt
+1,2024,paper,Parrot: Autoregressive Spoken Dialogue Language Modeling with Decoder-only Transformers,Ziqiao Meng; Qichao Wang; Wenqian Cui; Yifei Zhang; Bingzhe Wu; Irwin King; Liang Chen; Peilin Zhao,,,audioimag2024.txt
+1,2024,paper,Challenge on Sound Scene Synthesis: Evaluating Text-to-Audio Generation,Junwon Lee; Modan Tailleur; Laurie Heller; Keunwoo Choi; Mathieu Lagrange; Brian McFee; Keisuke Imoto; Yuki Okamoto,,,audioimag2024.txt
+1,2024,paper,High Fidelity Text-Guided Music Editing via Single-Stage Flow Matching,Gael Le Lan; Bowen Shi; Zhaoheng Ni; Sidd Srinivasan; Anurag Kumar; Brian Ellis; David Kant; Varun Nagaraja; Ernie Chang; Wei-Ning Hsu; Yangyang Shi; Vikas Chandra,,,audioimag2024.txt
+1,2024,paper,SNAC: Multi-Scale Neural Audio Codec,Hubert Siuzdak; Florian Grötschla; Luca Lanzendörfer,,,audioimag2024.txt
+1,2024,paper,Text Prompt is Not Enough: Sound Event Enhanced Prompt Adapter for Target Style Audio Generation,Chenxu Xiong; Ruibo Fu; Shuchen Shi; Zhengqi Wen; Tao Wang; Chenxing Li; Chunyu Qiang; Yuankun Xie; XinQi; Guanjun Li; Zizheng Yang,,,audioimag2024.txt
+1,2024,paper,"Latent Diffusion Model for Audio: Generation, Quality Enhancement, and Neural Audio Codec",Haohe Liu; Wenwu Wang; Mark Plumbley,,,audioimag2024.txt
+1,2024,paper,3D Audio-Visual Segmentation,Artem Sokolov; Swapnil Bhosale; Xiatian Zhu,,,audioimag2024.txt
+1,2024,paper,Decoding Strategy with Perceptual Rating Prediction for Language Model-Based Text-to-Speech Synthesis,Kazuki Yamauchi; Wataru Nakata; Yuki Saito; Hiroshi Saruwatari,,,audioimag2024.txt
+1,2024,paper,Efficient Generative Multimodal Integration (EGMI): Enabling Audio Generation from Text-Image Pairs through Alignment with Large Language Models,Taemin Kim; Wooyeol Baek; Heeseok Oh,,,audioimag2024.txt
+1,2024,paper,MusicScore: A Dataset for Music Score Modeling and Generation,Yuheng Lin; Zheqi DAI; Qiuqiang Kong,,,audioimag2024.txt
+1,2024,paper,LOCKEY: A Novel Approach to Model Authentication and Deepfake Tracking,Mayank Kumar Singh; Naoya Takahashi; Wei-Hsiang Liao; Yuki Mitsufuji,,,audioimag2024.txt
+1,2024,paper,BLAP: Bootstrapping Language-Audio Pre-training for Music Captioning,Luca Lanzendörfer; Constantin Pinkl; Nathanael Perraudin; Roger Wattenhofer,,,audioimag2024.txt
+1,2024,paper,Improving Source Extraction with Diffusion and Consistency Models,Tornike Karchkhadze; Mohammad Rasool Izadi; Shuo Zhang,,,audioimag2024.txt
+1,2024,paper,Text-to-Audio Generation via Bridging Audio Language Model and Latent Diffusion,ZHENYU WANG; Chenxing Li; YONG XU; Chunlei Zhang; John H. L. Hansen; Dong Yu,,,audioimag2024.txt
+1,2024,paper,Diffusion-based Speech Enhancement: Demonstration of Performance and Generalization,Julius Richter; Timo Gerkmann,,,audioimag2024.txt
+1,2024,paper,Contrastive Lyrics Alignment with a Timestamp-Informed Loss,Timon Kick; Florian Grötschla; Luca Lanzendörfer; Roger Wattenhofer,,,audioimag2024.txt
+1,2024,paper,Generating Vocals from Lyrics and Musical Accompaniment,Georg Streich; Luca Lanzendörfer; Florian Grötschla; Roger Wattenhofer,,,audioimag2024.txt
+1,2024,paper,Sound-VECaps: Improving Audio Generation With Visual Enhanced Captions,Yi Yuan; Dongya Jia; Xiaobin Zhuang; Yuanzhe Chen; Zhengxi Liu; Zhuo Chen; Wang Yuping; Yuxuan Wang; Xubo Liu; Xiyuan Kang; Mark Plumbley; Wenwu Wang,,,audioimag2024.txt
+1,2024,paper,DGFM: Full Body Dance Generation Driven by Music Foundation Models,Xinran Liu; Zhenhua Feng; Diptesh Kanojia; Wenwu Wang,,,audioimag2024.txt
+1,2024,paper,MLADDC: Multi-Lingual Audio Deepfake Detection Corpus,ARTH SHAH; Ravindrakumar M. Purohit; Dharmendra Vaghera; Hemant Patil,,,audioimag2024.txt
+1,2024,paper,Multi-Source Music Generation with Latent Diffusion,Zhongweiyang Xu; Debottam Dutta; Yu-Lin Wei; Romit Roy Choudhury,,,audioimag2024.txt
+1,2024,paper,Disentangling Multi-instrument Music Audio for Source-level Pitch and Timbre Manipulation,Yin-Jyun Luo; Kin Wai Cheuk; Woosung Choi; Wei-Hsiang Liao; Keisuke Toyama; Toshimitsu Uesaka; Koichi Saito; Chieh-Hsin Lai; Yuhta Takida; Simon Dixon; Yuki Mitsufuji,,,audioimag2024.txt
+1,2024,paper,Spatially-Aware Losses for Enhanced Neural Acoustic Fields,Christopher Ick; Gordon Wichern; Yoshiki Masuyama; François Germain; Jonathan Le Roux,,,audioimag2024.txt
+1,2024,paper,DART: Disentanglement of Accent and Speaker Representation in Multispeaker Text-to-Speech,Jan Melechovsky; Ambuj Mehrish; Berrak Sisman; Dorien Herremans,,,audioimag2024.txt
+1,2024,paper,Style Mixture of Experts for Expressive Text-To-Speech Synthesis,Ahad Jawaid; Shreeram Suresh Chandra; Junchen Lu; Berrak Sisman,,,audioimag2024.txt
+1,2024,paper,Vision Language Models Are Few-Shot Audio Spectrogram Classifiers,Satvik Dixit; Laurie Heller; Chris Donahue,,,audioimag2024.txt
+1,2024,paper,SoundCTM: Uniting Score-based and Consistency Models for Text-to-Sound Generation,Koichi Saito; Dongjun Kim; Takashi Shibuya; Chieh-Hsin Lai; Zhi Zhong; Yuhta Takida; Yuki Mitsufuji,,,audioimag2024.txt
+1,2024,paper,FSD: Acoustic Echo Cancellation with Fewer Step Diffusion,Yang Liu; Li Wan; Yiteng Huang; Ming Sun; Changsheng Zhao; Zhaoheng Ni; Xinhao Mei; Yangyang Shi; Florian Metze,,,audioimag2024.txt
+1,2024,paper,Towards Temporally Synchronized Visually Indicated Sounds Through Scale-Adapted Positional Embeddings,Xinhao Mei; Gael Le Lan; Haohe Liu; Zhaoheng Ni; Varun Nagaraja; Anurag Kumar; Yangyang Shi; Vikas Chandra,,,audioimag2024.txt
+1,2024,paper,LoVA: Long-form Video-to-Audio Generation,Xin Cheng; Xihua Wang; Yihan Wu; Yuyue Wang; Ruihua Song,,,audioimag2024.txt
+1,2024,paper,Coarse-to-Fine Text-to-Music Latent Diffusion,Luca Lanzendörfer; Tongyu Lu; Nathanael Perraudin; Dorien Herremans; Roger Wattenhofer,,,audioimag2024.txt
+1,2024,paper,Benchmarking Music Generation Models and Metrics via Human Preference Studies,Ahmet Solak; Florian Grötschla; Luca Lanzendörfer; Roger Wattenhofer,,,audioimag2024.txt
+1,2024,session,Talks and panels,,,,audioimag2024.txt
+1,2024,talk,Talk,Alexis CONNEAU,Talks and panels,,audioimag2024.txt
+1,2024,talk,Joon Soon Chung,Joon Son Chung,Talks and panels,,audioimag2024.txt
+1,2024,talk,Talk,Yao Xie,Talks and panels,,audioimag2024.txt
+1,2024,talk,Talk,Vikas Chandra,Talks and panels,,audioimag2024.txt
+1,2024,session,Organizers,,,,audioimag2024.txt
+1,2024,talk,Organizing committee,Anurag Kumar (organizer); Zhaoheng Ni (organizer); Shinji Watanabe (organizer); Wenwu Wang (organizer); Yapeng Tian (organizer); Berrak Sisman (organizer),Organizers,,audioimag2024.txt

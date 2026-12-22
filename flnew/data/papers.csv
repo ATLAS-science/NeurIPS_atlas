@@ -1,0 +1,82 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,Conditional Moment Alignment for Improved Generalization in Federated Learning,Jayanth Reddy Regatti; Songtao Lu; Abhishek Gupta; Ness Shroff,,,flnew2022.txt
+1,2022,paper,Mechanisms that Incentivize Data Sharing in Federated Learning,Sai Praneeth Karimireddy; Wenshuo Guo; Michael Jordan,,,flnew2022.txt
+1,2022,paper,Federated Learning with Online Adaptive Heterogeneous Local Models,Hanhan Zhou; Tian Lan; Guru Prasadh Venkataramani; Wenbo Ding,,,flnew2022.txt
+1,2022,paper,LightVeriFL: Lightweight and Verifiable Secure Federated Learning,Baturalp Buyukates; Jinhyun So; Hessam Mahdavifar; Salman Avestimehr,,,flnew2022.txt
+1,2022,paper,Efficient Federated Random Subnetwork Training,Francesco Pase; Berivan Isik; Deniz Gunduz; Tsachy Weissman; Michele Zorzi,,,flnew2022.txt
+1,2022,paper,Group privacy for personalized federated learning,Filippo Galli; Sayan Biswas; Gangsoo Zeong; Tommaso Cucinotta; Catuscia Palamidessi,,,flnew2022.txt
+1,2022,paper,To Federate or Not To Federate: Incentivizing Client Participation in Federated Learning,Yae Jee Cho; Divyansh Jhunjhunwala; Tian Li; Virginia Smith; Gauri Joshi,,,flnew2022.txt
+1,2022,paper,SWIFT: Rapid Decentralized Federated Learning via Wait-Free Model Communication,Marco Bornstein; Tahseen Rabbani; Evan Wang; Amrit Bedi; Furong Huang,,,flnew2022.txt
+1,2022,paper,FL Games: A Federated Learning Framework for Distribution Shifts,Sharut Gupta; Kartik Ahuja; Mohammad Havaei; Niladri Chatterjee; Yoshua Bengio,,,flnew2022.txt
+1,2022,paper,Verifiable Federated Machine Learning,Simone Bottoni; Giulio Zizzo; Stefano Braghin; Alberto Trombetta,,,flnew2022.txt
+1,2022,paper,Accelerated Federated Optimization with Quantization,Yeojoon Youn; Bhuvesh Kumar; Jacob Abernethy,,,flnew2022.txt
+1,2022,paper,Tackling Personalized Federated Learning with Label Concept Drift via Hierarchical Bayesian Modeling,Xingchen Ma; Junyi Zhu; Matthew Blaschko,,,flnew2022.txt
+1,2022,paper,FedTH : Tree-based Hierarchical Image Classification in Federated Learning,Jaeheon Kim; Bong Jun Choi,,,flnew2022.txt
+1,2022,paper,Unbounded Gradients in Federated Leaning with Buffered Asynchronous Aggregation,M. Taha Toghani; Cesar Uribe,,,flnew2022.txt
+1,2022,paper,Early Detection of Sexual Predators with Federated Learning,Khaoula Chehbouni; Gilles Caporossi; Reihaneh Rabbany; Martine De Cock; Golnoosh Farnadi,,,flnew2022.txt
+1,2022,paper,Self-Supervised Vertical Federated Learning,Timothy Castiglia; Shiqiang Wang; Stacy Patterson,,,flnew2022.txt
+1,2022,paper,On the Vulnerability of Backdoor Defenses for Federated Learning,Pei Fang; Jinghui Chen,,,flnew2022.txt
+1,2022,paper,Towards Provably Personalized Federated Learning via Threshold-Clustering of Similar Clients,Mariel A Werner; Lie He; Sai Praneeth Karimireddy; Michael Jordan; Martin Jaggi,,,flnew2022.txt
+1,2022,paper,Building Large Machine Learning Models from Small Distributed Models: A Layer Matching Approach,xinwei zhang; Bingqing Song; Mehrdad Honarkhah; Jie Ding; Mingyi Hong,,,flnew2022.txt
+1,2022,paper,VOTING-BASED APPROACHES FOR DIFFERENTIALLY PRIVATE FEDERATED LEARNING,Yuqing Zhu; Xiang Yu; Yi-Hsuan Tsai; Francesco Pittaluga; Masoud Faraki; Manmohan Chandraker; Yu-Xiang Wang,,,flnew2022.txt
+1,2022,paper,DASH: Decentralized CASH for Federated Learning,Md Ibrahim Ibne Alam; Koushik Kar; Theodoros Salonidis; Horst Samulowitz,,,flnew2022.txt
+1,2022,paper,Accelerating Adaptive Federated Optimization with Local Gossip Communications,Yujia Wang; Pei Fang; Jinghui Chen,,,flnew2022.txt
+1,2022,paper,Federated Progressive Sparsification (Purge-Merge-Tune)+,Dimitris Stripelis; Umang Gupta; Greg Ver Steeg; Jose-Luis Ambite,,,flnew2022.txt
+1,2022,paper,A Multi-Token Coordinate Descent Method for Vertical Federated Learning,Pedro Valdeira; Yuejie Chi; Claudia Soares; Joao Xavier,,,flnew2022.txt
+1,2022,paper,ColRel: Collaborative Relaying for Federated Learning over Intermittently Connected Networks,Rajarshi Saha; Michal Yemini; Emre Ozfatura; Deniz Gunduz; Andrea Goldsmith,,,flnew2022.txt
+1,2022,paper,Understanding Federated Learning through Loss Landscape Visualizations: A Pilot Study,Ziwei Li; Hong-You Chen; Han Wei Shen; Wei-Lun Chao,,,flnew2022.txt
+1,2022,paper,Differentially Private Federated Quantiles with the Distributed Discrete Gaussian Mechanism,Krishna Pillutla; Yassine Laguel; Jérôme Malick; Zaid Harchaoui,,,flnew2022.txt
+1,2022,paper,Efficient and Light-Weight Federated Learning via Asynchronous Distributed Dropout,Chen Dun; Mirian Hipolito Garcia; Dimitrios Dimitriadis; Christopher Jermaine; Anastasios Kyrillidis,,,flnew2022.txt
+1,2022,paper,FedGRec: Federated Graph Recommender System with Lazy Update of Latent Embeddings,Junyi Li; Heng Huang,,,flnew2022.txt
+1,2022,paper,Privacy-Preserving Data Filtering in Federated Learning Using Influence Approximation,Ljubomir Rokvic; Panayiotis Danassis; Boi Faltings,,,flnew2022.txt
+1,2022,paper,Where to Begin? On the Impact of Pre-Training and Initialization in Federated Learning,John Nguyen; Jianyu Wang; Kshitiz Malik; Maziar Sanjabi; Mike Rabbat,,,flnew2022.txt
+1,2022,paper,Trusted Aggregation (TAG): Model Filtering Backdoor Defense In Federated Learning,Joseph Lavond; Minhao Cheng; Yao Li,,,flnew2022.txt
+1,2022,paper,Cross-device Federated Architecture Search,Stefanos Laskaridis; Javier Fernandez-Marques; Łukasz Dudziak,,,flnew2022.txt
+1,2022,paper,Client-Private Secure Aggregation for Privacy-Preserving Federated Learning,Parker Newton; Olivia Choudhury; Bill Horne; Vidya Ravipati; Divya Bhargavi; Ujjwal Ratan,,,flnew2022.txt
+1,2022,paper,Motley: Benchmarking Heterogeneity and Personalization in Federated Learning,Shanshan Wu; Tian Li; Zachary Charles; Yu Xiao; Ken Liu; Zheng Xu; Virginia Smith,,,flnew2022.txt
+1,2022,paper,Federated Learning for Predicting the Next Node in Action Flows,Daniel Lopes; João Nadkarni; Filipe Assunção; Miguel Lopes; Luís Rodrigues,,,flnew2022.txt
+1,2022,paper,The Interpolated MVU Mechanism For Communication-efficient Private Federated Learning,Chuan Guo; Kamalika Chaudhuri; Pierre STOCK; Mike Rabbat,,,flnew2022.txt
+1,2022,paper,Find Your Friends: Personalized Federated Learning with the Right Collaborators,Yi Sui; Junfeng Wen; Yenson Lau; Brendan Ross; Jesse Cresswell,,,flnew2022.txt
+1,2022,paper,Rethinking Data Heterogeneity in Federated Learning: Introducing a New Notion and Standard Benchmarks,Saeed Vahidian; Mahdi Morafah; Chen Chen; Mubarak Shah; Bill Lin,,,flnew2022.txt
+1,2022,paper,Federated Fairness without Access to Demographics,Afroditi Papadaki; Natalia Martinez; Martin Bertran; Guillermo Sapiro; Miguel Rodrigues,,,flnew2022.txt
+1,2022,paper,"FLUTE: A Scalable, Extensible Framework for High-Performance Federated Learning Simulations",Mirian Hipolito Garcia; Andre Manoel; Daniel Madrigal; Robert Sim; Dimitrios Dimitriadis,,,flnew2022.txt
+1,2022,paper,Decentralized Learning with Random Walks and Communication-Efficient Adaptive Optimization,Aleksei Triastcyn; Matthias Reisser; Christos Louizos,,,flnew2022.txt
+1,2022,paper,Accelerating Federated Learning Through Attention on Local Model Updates,Parsa Assadi; Byung Hoon Ahn; Hadi Esmaeilzadeh,,,flnew2022.txt
+1,2022,paper,Federated Frank-Wolfe Algorithm,Ali Dadras; Karthik Prakhya; Alp Yurtsever,,,flnew2022.txt
+1,2022,paper,How to Combine Variational Bayesian Networks in Federated Learning,Atahan Özer; Kadir Burak Buldu; Abdullah Akgül; Gozde Unal,,,flnew2022.txt
+1,2022,paper,Stochastic Gradient Methods with Compressed Communication for Decentralized Saddle Point Problems,Chhavi Sharma; Vishnu Narayanan; Balamurugan Palaniappan,,,flnew2022.txt
+1,2022,paper,Refined Convergence and Topology Learning for Decentralized Optimization with Heterogeneous Data,Batiste Le bars; Aurélien Bellet; Marc Tommasi; Erick Lavoie; Anne-marie Kermarrec,,,flnew2022.txt
+1,2022,paper,AIMHI: Protecting Sensitive Data through Federated Co-Training,Amr Abourayya; Michael Kamp; Erman Ayday; Jens Kleesiek; Kanishka Rao; Geoffrey Webb; Bharat Rao,,,flnew2022.txt
+1,2022,paper,A Novel Model-Based Attribute Inference Attack in Federated Learning,ilias driouich; CHUAN XU; Giovanni Neglia; Frederic Giroire; Eoin Thomas,,,flnew2022.txt
+1,2022,paper,FedSHIBU: Federated Similarity-based Head Independent Body Update,Athul Sreemathy Raj; Irene Tenison; Kacem Khaled; Felipe de Magalhães,,,flnew2022.txt
+1,2022,paper,Revisiting the Activation Function for Federated Image Classification,Jaewoo Shin; Taehyeon Kim; Se-Young Yun,,,flnew2022.txt
+1,2022,paper,Adaptive Sparse Federated Learning in Large Output Spaces via Hashing,Zhaozhuo Xu; Luyang Liu; Zheng Xu; Anshumali Shrivastava,,,flnew2022.txt
+1,2022,paper,FLARE: Federated Learning from Simulation to Real-World,Holger Roth; Yan Cheng; Yuhong Wen; Te-Chung (Isaac) Yang; Ziyue Xu; Yuan-Ting Hsieh; Kristopher Kersten; Ahmed Harouni; Can Zhao; Kevin Lu; Zhihong Zhang; Wenqi Li; Andriy Myronenko; Dong Yang; Sean Yang; Nicola Rieke; Abood Quraini; Chester Chen; Daguang Xu; Nic Ma; Prerna Dogra; Mona Flores; Andrew Feng,,,flnew2022.txt
+1,2022,paper,PerFedSI: A Framework for Personalized Federated Learning with Side Information,Liam Collins; Enmao Diao; Tanya Roosta; Jie Ding; Tao Zhang,,,flnew2022.txt
+1,2022,paper,FedSynth: Gradient Compression via Synthetic Data in Federated Learning,Shengyuan Hu; Jack Goetz; Kshitiz Malik; Hongyuan Zhan; Zhe Liu; Yue Liu,,,flnew2022.txt
+1,2022,paper,Personalized Multi-tier Federated Learning,Sourasekhar Banerjee; Alp Yurtsever; Monowar Bhuyan,,,flnew2022.txt
+1,2022,paper,FLIS: Clustered Federated Learning via Inference Similarity for Non-IID Data Distribution,Saeed Vahidian; Mahdi Morafah; Weijia Wang; Bill Lin,,,flnew2022.txt
+1,2022,paper,Private and Robust Federated Learning using Private Information Retrieval and Norm Bounding,Hamid Mozaffari; Virendra Marathe; Dave Dice,,,flnew2022.txt
+1,2022,paper,Reconciling Security and Communication Efficiency in Federated Learning,Karthik Prasad; Sayan Ghosh; Graham Cormode; Ilya Mironov; Ashkan Yousefpour; Pierre STOCK,,,flnew2022.txt
+1,2022,paper,FedToken: Tokenized Incentives for Data Contribution in Federated Learning,Shashi Raj Pandey; Lam Nguyen; Petar Popovski,,,flnew2022.txt
+1,2022,paper,Federated Continual Learning with Differentially Private Data Sharing,Giulio Zizzo; Ambrish Rawat; Naoise Holohan; Seshu Tirupathi,,,flnew2022.txt
+1,2022,paper,$z$-SignFedAvg: A unified sign-based stochastic compression for federated learning,Zhiwei Tang; Yanmeng Wang; Tsung-Hui Chang,,,flnew2022.txt
+1,2022,paper,Measuring and Controlling Split Layer Privacy Leakage Using Fisher Information,Kiwan Maeng; Chuan Guo; Sanjay Kariyappa; G. Edward Suh,,,flnew2022.txt
+1,2022,paper,FedDM: Iterative Distribution Matching for Communication-Efficient Federated Learning,Yuanhao Xiong; Ruochen Wang; Minhao Cheng; Felix Yu; Cho-Jui Hsieh,,,flnew2022.txt
+1,2022,paper,With a Little Help from My Friend: Server-Aided Federated Learning with Partial Client Participation,Haibo Yang; Peiwen Qiu; Prashant Khanduri; Jia Liu,,,flnew2022.txt
+1,2022,paper,Federated Learning of Large Models at the Edge via Principal Sub-Model Training,Yue Niu; Saurav Prakash; Souvik Kundu; Sunwoo Lee; Salman Avestimehr,,,flnew2022.txt
+1,2022,paper,FedRule: Federated Rule Recommendation System with Graph Neural Networks,Yuhang Yao; Mohammad Mahdi Kamani; Zhongwei Cheng; Lin Chen; Carlee Joe-Wong; Tianqiang Liu,,,flnew2022.txt
+1,2022,paper,Improving Vertical Federated Learning by Efficient Communication with ADMM,Chulin Xie; Pin-Yu Chen; Ce Zhang; Bo Li,,,flnew2022.txt
+1,2022,paper,Subject Level Differential Privacy with Hierarchical Gradient Averaging,Virendra Marathe; Pallika Kanani; Daniel Peterson,,,flnew2022.txt
+1,2022,paper,MocoSFL: enabling cross-client collaborative self-supervised learning,Jingtao Li; Lingjuan Lyu; Daisuke Iso; Chaitali Chakrabarti; Michael Spranger,,,flnew2022.txt
+1,2022,paper,Federated Continual Learning to Detect Accounting Anomalies in Financial Auditing,Marco Schreyer; Hamed Hemati; Damian Borth; Miklos Vasarhelyi,,,flnew2022.txt
+1,2022,paper,Certified Robustness in Federated Learning,Motasem Alfarra; Juan Perez; Egor Shulgin; Peter Richtarik; Bernard Ghanem,,,flnew2022.txt
+1,2022,paper,Federated Sparse Training: Lottery Aware Model Compression for Resource Constrained Edge,Sara Babakniya; Souvik Kundu; Saurav Prakash; Yue Niu; Salman Avestimehr,,,flnew2022.txt
+1,2022,paper,Asynchronous speedup in decentralized optimization,Mathieu Even; Hadrien Hendrikx; Laurent Massoulié,,,flnew2022.txt
+1,2022,session,Talks and panels,,,,flnew2022.txt
+1,2022,talk,Trustworthy Federated Learning,Bo Li,Talks and panels,,flnew2022.txt
+1,2022,talk,"Asynchronous Optimization: Delays, Stability, and the Impact of Data Heterogeneity",Konstantin Mishchenko,Talks and panels,,flnew2022.txt
+1,2022,talk,On the Unreasonable Effectiveness of Federated Averaging with Heterogenous Data,Jianyu Wang,Talks and panels,,flnew2022.txt
+1,2022,talk,Scalable and Communication-Efficient Vertical Federated Learning,Stacy Patterson,Talks and panels,,flnew2022.txt
+1,2022,session,Organizers,,,,flnew2022.txt
+1,2022,talk,Organizing committee,Shiqiang Wang (organizer); Nathalie Baracaldo (organizer); Olivia Choudhury (organizer); Gauri Joshi (organizer); Peter Richtarik (organizer); Praneeth Vepakomma (organizer); Han Yu (organizer),Organizers,,flnew2022.txt

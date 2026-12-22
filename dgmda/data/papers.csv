@@ -1,0 +1,57 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,Particle Dynamics for Learning EBMs,Kirill Neklyudov; Priyank Jaini; Max Welling,,,dgmda2021.txt
+1,2021,paper,VAEs meet Diffusion Models: Efficient and High-Fidelity Generation,Kushagra Pandey; Avideep Mukherjee; Piyush Rai; Abhishek Kumar,,,dgmda2021.txt
+1,2021,paper,Your Dataset is a Multiset and You Should Compress it Like One,Daniel Severo; James Townsend; Ashish Khisti; Alireza Makhzani; Karen Ullrich,,,dgmda2021.txt
+1,2021,paper,AGE: Enhancing the Convergence on GANs using Alternating extra-gradient with Gradient Extrapolation,Huan He; Shifan Zhao; Yuanzhe Xi; Joyce Ho,,,dgmda2021.txt
+1,2021,paper,Sample-Efficient Generation of Novel Photo-acid Generator Molecules using a Deep Generative Model,Samuel Hoffman; Vijil Chenthamarakshan; Dmitry Zubarev; Daniel Sanders; Payel Das,,,dgmda2021.txt
+1,2021,paper,Bayesian Image Reconstruction using Deep Generative Models,Razvan Marinescu; Daniel Moyer; Polina Golland,,,dgmda2021.txt
+1,2021,paper,Grapher: Multi-Stage Knowledge Graph Construction using Pretrained Language Models,Igor Melnyk; Pierre Dognin; Payel Das,,,dgmda2021.txt
+1,2021,paper,Transparent Liquid Segmentation for Robotic Pouring,Gautham Narayan Narasimhan; Kai Zhang; Benjamin Eisner; Xingyu Lin; David Held,,,dgmda2021.txt
+1,2021,paper,Uncertainty-aware Labelled Augmentations for High Dimensional Latent Space Bayesian Optimization,Ekansh Verma; Souradip Chakraborty,,,dgmda2021.txt
+1,2021,paper,How to Reward Your Drug Agent?,Andrea Karlova; Wim Dehaen; Andrei Penciu,,,dgmda2021.txt
+1,2021,paper,Searching for the Weirdest Stars: A Convolutional Autoencoder-Based Pipeline For Detecting Anomalous Periodic Variable Stars,Ho-Sang Chan; Siu Hei Cheung; Victoria Villar; Shirley Ho,,,dgmda2021.txt
+1,2021,paper,XCI-Sketch: Extraction of Color Information from Images for Generation of Colored Outlines and Sketches,V Manushree; Sameer Saxena; Parna Chowdhury; Manisimha Varma Manthena; Harsh Rathod; Ankita Ghosh; Sahil Khose,,,dgmda2021.txt
+1,2021,paper,Conditional Generation of Periodic Signals with Fourier-Based Decoder,Jiyoung Lee; Wonjae Kim; DAEHOON GWAK; Edward Choi,,,dgmda2021.txt
+1,2021,paper,Palette: Image-to-Image Diffusion Models,Chitwan Saharia; William Chan; Huiwen Chang; Chris Lee; Jonathan Ho; Tim Salimans; David Fleet; Mohammad Norouzi,,,dgmda2021.txt
+1,2021,paper,Semi-supervised Multiple Instance Learning using Variational Auto-Encoders,Ali Nihat Uzunalioglu; Tameem Adel; Jakub M. Tomczak,,,dgmda2021.txt
+1,2021,paper,Variational Autoencoder with Differentiable Physics Engine for Human Gait Analysis and Synthesis,Naoya Takeishi; Alexandros Kalousis,,,dgmda2021.txt
+1,2021,paper,A Binded VAE for Inorganic Material Generation,Fouad OUBARI; Antoine De mathelin; Rodrigue Décatoire; Mathilde MOUGEOT,,,dgmda2021.txt
+1,2021,paper,Certifiably Robust Variational Autoencoders,Ben Barrett; Alexander Camuto; Matthew Willetts; Thomas Rainforth,,,dgmda2021.txt
+1,2021,paper,Improving Model Compatibility of Generative Adversarial Networks by Boundary Calibration,Si-An Chen; Chun-Liang Li; Hsuan-Tien Lin,,,dgmda2021.txt
+1,2021,paper,Instance Semantic Segmentation Benefits from Generative Adversarial Networks,Quang Le; KAMAL YOUCEF-TOUMI; Dzmitry Tsetserukou; Ali Jahanian,,,dgmda2021.txt
+1,2021,paper,Classifier-Free Diffusion Guidance,Jonathan Ho; Tim Salimans,,,dgmda2021.txt
+1,2021,paper,Accurate Imputation and Efficient Data Acquisitionwith Transformer-based VAEs,Sarah Lewis; Tatiana Matejovicova; Yingzhen Li; Angus Lamb; Yordan Zaykov; Miltiadis Allamanis; Cheng Zhang,,,dgmda2021.txt
+1,2021,paper,Probabilistic Hierarchical Forecasting with Deep Poisson Mixtures,Kin Olivares; Oinam Nganba Meetei; Ruijun Ma; Rohan Reddy; Mengfei Cao,,,dgmda2021.txt
+1,2021,paper,Deep Generative model with Hierarchical Latent Factors for Timeseries Anomaly Detection,Cristian Challu; Peihong Jiang; Ying Nian Wu; Laurent Callot,,,dgmda2021.txt
+1,2021,paper,Entropic Issues in Likelihood-Based OOD Detection,Anthony Caterini; Gabriel Loaiza-Ganem,,,dgmda2021.txt
+1,2021,paper,Single Image Super-Resolution with Uncertainty Estimation for Lunar Satellite Images,Jose Delgado-Centeno; Paula Harder; Ben Moseley; Valentin Bickel; Siddha Ganju; Miguel Olivares; Alfredo Kalaitzis,,,dgmda2021.txt
+1,2021,paper,Self-Supervised Anomaly Detection via Neural Autoregressive Flows with Active Learning,Jiaxin Zhang; Kyle Saleeby; Thomas Feldhausen; Sirui Bi; Alex Plotkowski; David Womble,,,dgmda2021.txt
+1,2021,paper,Content-Based Image Retrieval from Weakly-Supervised Disentangled Representations,Luis Armando Pérez Rey; Dmitri Jarnikov; Mike Holenderski,,,dgmda2021.txt
+1,2021,paper,Deep Variational Semi-Supervised Novelty Detection,Tal Daniel; Thanard Kurutach; Aviv Tamar,,,dgmda2021.txt
+1,2021,paper,Controllable Network Data Balancing With GANs,Fares Meghdouri; Thomas Schmied; Thomas Gaertner; Tanja Zseby,,,dgmda2021.txt
+1,2021,paper,A Generalized and Distributable Generative Model for Private Representation Learning,Sheikh Shams Azam; Taejin Kim; Seyyedali Hosseinalipour; Carlee Joe-Wong; Saurabh Bagchi; Christopher Brinton,,,dgmda2021.txt
+1,2021,paper,Score-Based Generative Classifiers,Roland S. Zimmermann; Lukas Schott; Yang Song; Benjamin Dunn; David Klindt,,,dgmda2021.txt
+1,2021,paper,An Interpretability-augmented Genetic Expert for Deep Molecular Optimization,Pierre Wüthrich; Jun Jin Choong; Shinya Yuki,,,dgmda2021.txt
+1,2021,paper,Normality-Calibrated Autoencoder for Unsupervised Anomaly Detection on Data Contamination,Jongmin Yu; Hyeontaek Oh; Minkyung Kim; Junsik Kim,,,dgmda2021.txt
+1,2021,paper,Preventing posterior collapse in variational autoencoders for text generation via decoder regularization,Alban Petit; Caio Corro,,,dgmda2021.txt
+1,2021,paper,Latent Space Refinement for Deep Generative Models,Ramon Winterhalder; Marco Bellagente; Benjamin Nachman,,,dgmda2021.txt
+1,2021,paper,Stochastic Video Prediction with Perceptual Loss,Donghun Lee; Ingook Jang; Seonghyun Kim; Chanwon Park; JUN HEE PARK,,,dgmda2021.txt
+1,2021,paper,Few-Shot Out-of-Domain Transfer of Natural Language Explanations,Yordan Yordanov; Vid Kocijan; Thomas Lukasiewicz; Oana M Camburu,,,dgmda2021.txt
+1,2021,paper,Learning Disentangled Representation for Spatiotemporal Graph Generation,Yuanqi Du; Xiaojie Guo; Hengning Cao; Yanfang (Fa Ye; Liang Zhao,,,dgmda2021.txt
+1,2021,paper,Gaussian Mixture Variational Autoencoder with Contrastive Learning for Multi-Label Classification,Junwen Bai; Shufeng Kong; Carla Gomes,,,dgmda2021.txt
+1,2021,paper,Towards modelling hazard factors in unstructured data spaces using gradient-based latent interpolation,Tobias Weber; Michael Ingrisch; Bernd Bischl; David Rügamer,,,dgmda2021.txt
+1,2021,paper,Finding Maximally Informative Patches in Images,Howard Zhong; Guha Balakrishnan; Richard Bowen; Ramin Zabih; Bill Freeman,,,dgmda2021.txt
+1,2021,paper,Towards Lightweight Controllable Audio Synthesis with Conditional Implicit Neural Representations,Jan Zuiderveld; Marco Federici; Erik Bekkers,,,dgmda2021.txt
+1,2021,session,Talks and panels,,,,dgmda2021.txt
+1,2021,invited,Aapo Hyvärinen,Aapo Hyvarinen,Talks and panels,,dgmda2021.txt
+1,2021,invited,Talk,Finale Doshi-Velez,Talks and panels,,dgmda2021.txt
+1,2021,invited,Talk,Rianne van den Berg,Talks and panels,,dgmda2021.txt
+1,2021,invited,Talk,Chris Williams,Talks and panels,,dgmda2021.txt
+1,2021,invited,Talk,Mihaela van der Schaar,Talks and panels,,dgmda2021.txt
+1,2021,invited,Talk,Luisa Zintgraf,Talks and panels,,dgmda2021.txt
+1,2021,invited,Talk,Romain Lopez,Talks and panels,,dgmda2021.txt
+1,2021,invited,Talk,Alex Anderson,Talks and panels,,dgmda2021.txt
+1,2021,invited,Talk,Zhifeng Kong,Talks and panels,,dgmda2021.txt
+1,2021,invited,Talk,Johannes Ballé,Talks and panels,,dgmda2021.txt
+1,2021,session,Organizers,,,,dgmda2021.txt
+1,2021,talk,Organizing committee,José Miguel Hernández-Lobato (organizer); Yingzhen Li (organizer); Yichuan Zhang (organizer); Cheng Zhang (organizer); Austin Tripp (organizer); Weiwei Pan (organizer); Oren Rippel (organizer),Organizers,,dgmda2021.txt

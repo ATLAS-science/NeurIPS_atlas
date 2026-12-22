@@ -1,0 +1,32 @@
+# All Things Attention 2022, held with NeurIPS 2022
+# source: https://neurips.cc/virtual/2022/workshop/49996 (read 2026-12-22)
+Foundations of Attention Mechanisms in Deep Neural Network Architectures | Pierre Baldi {Pierre Baldi Dblpfexbfge}; Roman Vershynin {Roman Vershynin Dblpghxgagb}
+Is Attention Interpretation? A Quantitative Assessment On Sets | Jonathan D. Haab {Jonathan D. Haab Dblpdcfxeffa}; Nicolas Deutschmann {Nicolas Deutschmann Dblpdcfxeiec}; Maria Rodriguez Martinez {Maria Rodriguez Martinez Dblpbhixigif}
+Wide Attention Is The Way Forward For Transformers | Jason Brown; Yiren Zhao {Yiren Zhao Dblpcaaxchfe}; I Shumailov; Robert Mullins {Robert Mullins Dblpdbxhij}
+Fine-tuning hierarchical circuits through learned stochastic co-modulation | Caroline Haimerl {Caroline Haimerl Dblpcffxhaae}; Eero Simoncelli {Eero Simoncelli Dblpdaxfgae}; Cristina Savin {Cristina Savin Dblpcdxbaicj}
+Hierarchical Abstraction for Combinatorial Generalization in Object Rearrangement | Michael Chang {Michael Chang Dblpbjcxbfgh}; Alyssa L Dayan {Alyssa L Dayan Dblpdecxjdga}; Franziska Meier {Franziska Meier Dblpidxbidg}; Tom Griffiths {Tom Griffiths Dblpdexeehc}; Sergey Levine {Sergey Levine Dblpiaxhfje}; Amy Zhang {Amy Zhang Dblpedxchfeyb}
+Bounded logit attention: Learning to explain image classifiers | Thomas Baumhauer {Thomas Baumhauer Dblpbegxeghe}; Djordje Slijepcevic {Djordje Slijepcevic Dblpcadxjbic}; Matthias Zeppelzauer {Matthias Zeppelzauer Dblpibxeeaf}
+TDLR: Top Semantic-Down Syntactic Language Representation | Vipula Rawte {Vipula Rawte Dblpcadxaccc}; Megha Chakraborty {Megha Chakraborty Dblpdecxiajd}; Kaushik Roy {Kaushik Roy Dblprxkaushikroy}; Manas Gaur {Manas Gaur Dblpbbhxjefc}; Keyur Faldu {Keyur Faldu Dblpchgxacdh}; Prashant Kikani {Prashant Kikani Dblpcjaxcafc}; Amit Sheth
+Attention for Compositional Modularity | Oleksiy Ostapenko {Oleksiy Ostapenko Dblpcdaxiafg}; Pau Rodriguez {Pau Rodriguez Dblpbjaxhhdf}; Alexandre Lacoste {Alexandre Lacoste Dblpfjxgcdj}; Laurent Charlin {Laurent Charlin Dblpeixfhbh}
+Systematic Generalization and Emergent Structures in Transformers Trained on Structured Tasks | Yuxuan Li {Yuxuan Li Dblpbhxhgce}; James McClelland {James McClelland Dblpejxfidb}
+The Paradox of Choice: On the Role of Attention in Hierarchical Reinforcement Learning | Andrei Nica {Andrei Nica Dblpcdaxahag}; Khimya Khetarpal {Khimya Khetarpal Dblpbigxdaei}; Doina Precup {Doina Precup Dblppxdoinaprecup}
+FuzzyNet: A Fuzzy Attention Module for Polyp Segmentation | Krushi Patel {Krushi Patel Dblpchaxabia}; Guanghui Wang; Fengjun Li
+Attention as inference with third-order interactions | Yicheng Fei {Yicheng Fei Dblpcjhxddfg}; Xaq Pitkow {Xaq Pitkow Dblpbbgxcief}
+Improving cross-modal attention via object detection | Yongil Kim {Yongil Kim Dblpjgxehbc}; Yerin Hwang {Yerin Hwang Dblpdecxhcci}; Seunghyun Yoon {Seunghyun Yoon Dblpgixdaca}; HyeonGu Yun {HyeonGu Yun Dblpbjexcghb}; Kyomin Jung {Kyomin Jung Dblpeixdigh}
+Graph Attention for Spatial Prediction | Corban Rivera {Corban Rivera Dblpcbjxhicd}; Ryan Gardner {Ryan Gardner Dblpjdxhjdh}
+Faster Attention Is What You Need: A Fast Self-Attention Neural Network Backbone Architecture for the Edge via Double-Condensing Attention Condensers | Alexander Wong {Alexander Wong Dblpfcxeeab}; Mohammad Javad Shafiee {Mohammad Javad Shafiee Dblpdbxiiec}; Saad Abbasi {Saad Abbasi Dblpcfjxbcji}; Saeejith Nair {Saeejith Nair Dblpdbjxdidh}; Mahmoud Famouri {Mahmoud Famouri Dblpbhdxcjag}
+First De-Trend then Attend: Rethinking Attention for Time-Series Forecasting | Xiyuan Zhang {Xiyuan Zhang Dblpbdhxjfidyb}; Xiaoyong Jin {Xiaoyong Jin Dblpcdjxiebe}; Karthick Gopalswamy {Karthick Gopalswamy Dblpcbcxfgch}; Gaurav Gupta {Gaurav Gupta Dblpbcxddca}; Youngsuk Park {Youngsuk Park Dblpiixbbajf}; Xingjian Shi {Xingjian Shi Dblpbefxjjih}; Hao Wang {Hao Wang Dblpwxhaowangybe}; Danielle Maddix {Danielle Maddix Dblpcbgxiiae}; Yuyang (Bernie) Wang {Yuyang (Bernie) Wang Dblpedxidffyb}
+Quantifying attention via dwell time and engagement in a social media browsing environment | Ziv Epstein {Ziv Epstein Dblpbibxegdf}; Hause Lin {Hause Lin Dblpcbhxijgb}; Gordon Pennycook {Gordon Pennycook Dblpbgbxehda}; David Rand {David Rand Dblpfhxiadg}
+Revisiting Attention Weights as Explanations from an Information Theoretic Perspective | Bingyang Wen {Bingyang Wen Dblpcejxjcgi}; Koduvayur (Suba) Subbalakshmi {Koduvayur (Suba) Subbalakshmi Dblpsxkpsubbalakshmi}; Fan Yang {Fan Yang Dblpcjxdaibybca}
+Unlocking Slot Attention by Changing Optimal Transport Costs | Yan Zhang {Yan Zhang Dblpaexddei}; David Zhang {David Zhang Dblpbbjxajga}; Simon Lacoste-Julien {Simon Lacoste-Julien Dblpjexeeg}; Gertjan Burghouts {Gertjan Burghouts Dblpiexcagb}; Cees Snoek {Cees Snoek Dblpsxceessnoek}
+@session Talks and panels |
+@talk Attention in Task-sets, Planning, and the Prefrontal Cortex | Ida Momennejad {Ida Momennejad Dblpcgxbbcdc}
+@talk Relating transformers to models and neural representations of the hippocampal formation | James Whittington {James Whittington Dblpcbaxaadh}
+@talk Eye Gaze in Human-Robot Collaboration | Henny Admoni {Henny Admoni Dblpeexhahf}
+@talk Attending to What's Not There | Tobias Gerstenberg {Tobias Gerstenberg Dblpbddxafgb}
+@talk Exploiting Human Interactions to Learn Human Attention | Shalini De Mello {Shalini De Mello Dblpcagxhdge}
+@talk BrainProp: How Attentional Processes in the Brain Solve the Credit Assignment Problem | Pieter Roelfsema {Pieter Roelfsema Dblpajxbcig}
+@talk Attention as Interpretable Information Processing in Machine Learning Systems | Erin Grant {Erin Grant Dblpbgjxdbhf}
+@talk Accelerating human attention research via ML applied to smartphones | Vidhya Navalpakkam {Vidhya Navalpakkam Dblphixehda}
+@session Organizers |
+@talk Organizing committee | Abhijat Biswas {Abhijat Biswas Dblpcagxhcfb} [organizer]; Akanksha Saran {Akanksha Saran Dblpbhdxgcaj} [organizer]; Khimya Khetarpal {Khimya Khetarpal Dblpbigxdaei} [organizer]; Reuben Aronson [organizer]; Ruohan Zhang {Ruohan Zhang Dblpbgaxjjcj} [organizer]; Grace Lindsay {Grace Lindsay Dblpdffxagdb} [organizer]; Scott Niekum {Scott Niekum Dblpgcxidjj} [organizer]

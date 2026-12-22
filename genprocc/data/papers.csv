@@ -1,0 +1,65 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,Guiding Audio Editing with Audio Language Model,Zitong Lan; Yiduo Hao; Mingmin Zhao,,,genprocc2025.txt
+1,2025,paper,FreeBlend: Advancing Concept Blending with Staged Feedback-Driven Interpolation Diffusion,Yufan Zhou; Haoyu Shen; Huan Wang,,,genprocc2025.txt
+1,2025,paper,EnTruth: Tracing the Unauthorized Dataset Usage in Diffusion Models,Jie Ren; Yingqian Cui; Chen Chen; Yue XING; Hui Liu; Lingjuan Lyu,,,genprocc2025.txt
+1,2025,paper,On Forging Semantic Watermarks in Diffusion Models: A Theoretical Perspective,Cheng-Yi Lee; Yu-Feng Chen; Chun-Shien Lu; Jun-Cheng Chen,,,genprocc2025.txt
+1,2025,paper,TokenSwap: A Lightweight Method to Disrupt Memorized Sequences in LLMs,Kaustubh Ponkshe; Parjanya Prashant; Babak Salimi,,,genprocc2025.txt
+1,2025,paper,Perturb your Data: Paraphrase-Guided Training Data Watermarking,Pranav Shetty; Mirazul Haque; Petr Babkin; Zhiqiang Ma; Xiaomo Liu; Manuela Veloso,,,genprocc2025.txt
+1,2025,paper,Prefilled responses enhance zero-shot detection of AI-generated images,Zoher Kachwala; Danishjeet Singh; Danielle Yang; Filippo Menczer,,,genprocc2025.txt
+1,2025,paper,Multimodal Robustness Benchmark for Concept Erasure in Diffusion Models,Ju Weng; Jia-Wei Liao; Cheng-Fu Chou; Jun-Cheng Chen,,,genprocc2025.txt
+1,2025,paper,Localized-Attention-Guided Concept Erasure for Text-to-Image Diffusion Models,Zhuan Shi; Alireza Farashah; Rik de Vries; Golnoosh Farnadi,,,genprocc2025.txt
+1,2025,paper,"VSF: Simple, Efficient, and Effective Negative Guidance in Few-Step Image Generation Models By Value Sign Flip",Wenqi Guo; Shan Du,,,genprocc2025.txt
+1,2025,paper,Bridging Reading Accessibility Gaps: Responsible Multimodal Simplification with Generative AI,Sharv Murgai; Shivatmica Murgai,,,genprocc2025.txt
+1,2025,paper,Dynamic VLM-Guided Negative Prompting for Diffusion Models,Hoyeon Chang; Seungjin Kim; Yoonseok Choi,,,genprocc2025.txt
+1,2025,paper,My Art My Choice: Adversarial Protection Against Image Generation,Ilke Demir; Anthony Rhodes; Ram Bhagat; Nese Alyuz; Sinem Aslan; Umur Ciftci,,,genprocc2025.txt
+1,2025,paper,Emotional Framing as a Control Channel: Effects of Prompt Valence on LLM Performance,Enmanuel Felix-Pena; Tiki Li; Ayo Akinkugbe; Kevin Zhu; Shu Ze (Wayne) Chen; Ethan Hin,,,genprocc2025.txt
+1,2025,paper,Evolve to Inspire: Novelty Search for Diverse Image Generation,Passawis Chaiyapattanaporn; Alex Inch; Yuan Lu; Yuchen Zhu; Ting-Wen Ko; Davide Paglieri,,,genprocc2025.txt
+1,2025,paper,Membership and Dataset Inference Attacks on Large Audio Generative Models,Jakub Proboszcz; Paweł Kochański; Karol Korszun; Katarzyna Stankiewicz; Giorgio Strano; Donato Crisostomi; Emanuele Rodolà; Kamil Deja; Jan Dubiński,,,genprocc2025.txt
+1,2025,paper,SHIELD: A Benchmark Study on Zero-Shot Detection of AI-Edited Images with Vision Language Models,Siyuan Cheng; Hanxi Guo; Zhenting Wang; Xiangyu Zhang; Lingjuan Lyu,,,genprocc2025.txt
+1,2025,paper,Explainable AI-Generated Image Detection RewardBench,Michael Yang; Shijian Deng; William Doan; Kai Wang; Tianyu Yang; Harsh Singh; Yapeng Tian,,,genprocc2025.txt
+1,2025,paper,Not All That’s Colorful Is Real: Rethinking Metrics for Image Colorization,Swarnim Maheshwari; Syed Ali; Arkaprava Majumdar; Panshul Jindal; Vineeth N Balasubramanian,,,genprocc2025.txt
+1,2025,paper,GenAIM: A Multimodal Artificial Intelligence Music Generation Web Tool Using Lyrics or Images,Callie Liao; Ellie Zhang; Duoduo Liao,,,genprocc2025.txt
+1,2025,paper,CPT: Controllable & Editable Design Variations with Language Models,Karthik Suresh; Amine Ben Khalifa; Li Zhang; Wei-ting Hsu; Fangzheng Wu; Vinay More; Asim Kadav,,,genprocc2025.txt
+1,2025,paper,Hallucination as an Upper Bound: A New Perspective on Text-to-Image Evaluation,Seyed Amir Kasaei; Mohammad Hossein Rohban,,,genprocc2025.txt
+1,2025,paper,SpotEdit: Evaluating Visually-Guided Image Editing Methods,Sara Ghazanfari; Wei-An Lin; Haitong Tian; Ersin Yumer,,,genprocc2025.txt
+1,2025,paper,DuoLens: A Framework for Robust Detection of Machine-Generated Multilingual Text and Code,Shriyansh Agrawal; Aidan Lau; Sanyam Shah; Ahan M R,,,genprocc2025.txt
+1,2025,paper,Prompt-Based Safety Guidance Is Ineffective for Unlearned Text-to-Image Diffusion Models,Jiwoo Shin; Byeonghu Na; Mina Kang; Wonhyeok Choi; Il-chul Moon,,,genprocc2025.txt
+1,2025,paper,EgoAnimate: Generating Human Animations from Egocentric top-down Views via Controllable Latent Diffusion Models,Gurbuz Turkoglu; Julian Tanke; Iheb Belgacem; Lev Markhasin,,,genprocc2025.txt
+1,2025,paper,Accelerate Creation of Product Claims Using Generative AI,PO-YU LIANG; Yong Zhang; Tatiana Hwa; Aaron Byers,,,genprocc2025.txt
+1,2025,paper,"Node-Based Editing for Multimodal Generation of Text, Audio, Image, and Video",Alexander Htet Kyaw; Lenin Sivalingam,,,genprocc2025.txt
+1,2025,paper,First-Place Solution to NeurIPS 2024 Invisible Watermark Removal Challenge,Fahad Shamshad; Tameem Bakr; Yahia Salaheldin Shaaban; Noor Hussein; Karthik Nandakumar; Nils Lukas,,,genprocc2025.txt
+1,2025,paper,Do Not Mimic My Voice: Speaker Identity Unlearning for Zero-Shot Text-to-Speech,Jinju Kim; Taesoo Kim; Dong Kim; Jong Hwan Ko; Gyeong-Moon Park,,,genprocc2025.txt
+1,2025,paper,Decomate: Leveraging Generative Models for Co-Creative SVG Animation,Jihyeon Park; Jiyoon Myung; Seoni Shin; JUNGKI SON; Joohyung Han,,,genprocc2025.txt
+1,2025,paper,Learning Human-Perceived Fakeness in AI-Generated Videos via Multimodal LLMs,Xingyu Fu; Siyi Liu; Yinuo Xu; Pan Lu; Yejin Choi; James Zou; Dan Roth; Chris Callison-Burch,,,genprocc2025.txt
+1,2025,paper,Generative AI Agents for Controllable and Protected Content Creation,Haris Khan; Sadia Asif,,,genprocc2025.txt
+1,2025,paper,Comparing Occupational Gender Bias in AI-Generated Anime-style and Realistic Illustrations,Ayano Ito; Shoma Mizuno; Keiichi Namikoshi; Yuko Sakurai; Satoshi Oyama,,,genprocc2025.txt
+1,2025,paper,Watermarking Diffusion Language Models,Thibaud Gloaguen; Robin Staab; Nikola Jovanović; Martin Vechev,,,genprocc2025.txt
+1,2025,paper,The Mind's Eye: A Multi-Faceted Reward Framework for Guiding Visual Metaphor Generation,Girish Koushik; Fatemeh Nazarieh; Katherine Birch; Shenbin Qian; Diptesh Kanojia,,,genprocc2025.txt
+1,2025,paper,FlashFoley: Fast Interactive Sketch2Audio Generation,Zachary Novack; Koichi Saito; Zhi Zhong; Takashi Shibuya; Shuyang Cui; Julian McAuley; Taylor Berg-Kirkpatrick; christian simon; Shusuke Takahashi; Yuki Mitsufuji,,,genprocc2025.txt
+1,2025,paper,LegalWiz: A Multi-Agent Generation Framework for Contradiction Detection in Legal Documents,Ananya Mantravadi; Shivali Dalmia; Abhishek Mukherji; Nand Dave; Anudha Mittal,,,genprocc2025.txt
+1,2025,paper,GAN-based Transfer of Interpretable Directions for Disentangled Image Editing in Text-to-Image Diffusion Models,Yusuf Dalva; Hidir Yesiltepe; Pinar Yanardag,,,genprocc2025.txt
+1,2025,paper,MITHRIL: A Multi-modal and Immersive Generative AI Approach for Roleplaying Tabletop Games,Michael Atkins; William Denman; Tuna Han Salih Meral; Mustafa Doga Dogan; Pinar Yanardag,,,genprocc2025.txt
+1,2025,paper,Side Effects of Erasing Concepts from Diffusion Models,Shaswati Saha; Sourajit Saha; Manas Gaur; Tejas Gokhale,,,genprocc2025.txt
+1,2025,paper,Prompting Away Stereotypes? Evaluating Bias in Text-to-Image Models for Occupations,Shaina Raza; Maximus Powers; PARTHA PRATIM SAHA; Mahveen Raza; Rizwan Qureshi,,,genprocc2025.txt
+1,2025,paper,Patch’n Play: Zero-Shot Video Editing by Fusing Local and Global Patches,Hidir Yesiltepe; Yusuf Dalva; Ritika Allada; Pinar Yanardag,,,genprocc2025.txt
+1,2025,paper,Adaptive Originality Filtering: Rejection‑Based Prompting and RiddleScore for Culturally Grounded Multilingual Riddle Generation,Duy Le; Kent Ziti; Evan Girard-Sun; Vasu Sharma; Sean O'Brien; Kevin Zhu,,,genprocc2025.txt
+1,2025,paper,Carbon Literacy for Generative AI: Visualizing Training Emissions Through Human-Scale Equivalents,Mahveen Raza; Maximus Powers,,,genprocc2025.txt
+1,2025,paper,Evaluating the Evaluators: Metrics for Compositional Text-to-Image Generation,Seyed Amir Kasaei; Ali Aghayari; Arash Mari Oriyad; Niki Sepasian; MohammadAmin Fazli; Mahdieh Soleymani; Mohammad Hossein Rohban,,,genprocc2025.txt
+1,2025,paper,Setting the DC: Tool-Grounded D&D Simulations to Test LLM Agents,Shengqi Li; Ziyi Zeng; Jiajun Xi; Andrew Zhu; Prithviraj Ammanabrolu,,,genprocc2025.txt
+1,2025,paper,"SPICE: A Synergistic, Precise, Iterative, and Customizable Image Editing Workflow",Kenan Tang; Yanhong Li; Yao Qin,,,genprocc2025.txt
+1,2025,paper,Differentially Private Adaptation of Diffusion Models via Noisy Aggregated Embeddings,Pura Peetathawatchai; Wei-Ning Chen; Berivan Isik; Sanmi Koyejo; Albert No,,,genprocc2025.txt
+1,2025,paper,Not All Deepfakes Are Created Equal: Triaging Audio Forgeries for Robust Deepfake Singer Identification,Davide Salvi; Hendrik Vincent Koops; Elio Quinton,,,genprocc2025.txt
+1,2025,paper,The Name-Free Gap: Policy-Aware Stylistic Control in Music Generation,Ashwin Nagarajan; Hao-Wen Dong,,,genprocc2025.txt
+1,2025,paper,Instance-Specific Test-Time Training for Speech Editing in the Wild,Taewoo Kim; Uijong Lee; Hayoung Park; Choongsang Cho; Nam Park; Young Lee,,,genprocc2025.txt
+1,2025,paper,ShrutiSense: Microtonal Modeling and Correction in Indian Classical Music,Rajarshi Ghosh; Jayanth Athipatla,,,genprocc2025.txt
+1,2025,session,Talks and panels,,,,genprocc2025.txt
+1,2025,talk,Audio Generative AI: Technologies and Implications,Mark D. Plumbley,Talks and panels,,genprocc2025.txt
+1,2025,talk,The Search for Originality in the Age of Mainstream AI,Luba Elliott,Talks and panels,,genprocc2025.txt
+1,2025,talk,Collaborative and Controllable AI for Creative Co-Creation,Nanyun Peng,Talks and panels,,genprocc2025.txt
+1,2025,talk,The expanding horizons of music AI research,Chris Donahue,Talks and panels,,genprocc2025.txt
+1,2025,talk,The Perfect Use Of An Imperfect Medium: Towards A Morality of AI Art,Adam Cole,Talks and panels,,genprocc2025.txt
+1,2025,talk,"Teaching Vision Language Models to See, Forget, and Imagine",Frank Wang,Talks and panels,,genprocc2025.txt
+1,2025,talk,Context-Masked Meta-Prompting for Privacy-Preserving LLM Adaptation in Finance,Sayash Raaj Hiraou,Talks and panels,,genprocc2025.txt
+1,2025,talk,Dynamic Guardrail Generation (DGG): A Framework for Prompt-Time Mitigation of LLM Harms,Anh Dao Minh Nguyen,Talks and panels,,genprocc2025.txt
+1,2025,session,Organizers,,,,genprocc2025.txt
+1,2025,talk,Organizing committee,Wei-Yao Wang (organizer); Takashi Shibuya (organizer); vali lalioti (organizer); Qiyu Wu (organizer); Wei Wang (organizer); Shusuke Takahashi (organizer); Yuki Mitsufuji (organizer),Organizers,,genprocc2025.txt

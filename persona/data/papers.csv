@@ -1,0 +1,50 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,Operation Veja: Fixing Fundamental Concepts Missing from Modern Roleplaying Training Paradigms,Yueze Liu; Ajay Nagi Reddy Kumdam; Ronit Kanjilal; Hao Yang; Yichi Zhang,,,persona2025.txt
+1,2025,paper,Uncovering Strategic Egoism Behaviors in Large Language Models,Yaoyuan Zhang; Aishan Liu; Zonghao Ying; Xianglong Liu; Jiangfan Liu; Yisong Xiao; Qihang Zhang,,,persona2025.txt
+1,2025,paper,"Diagnose, Localize, Align: A Full-Stack Framework for Reliable LLM Multi-Agent Systems under Instruction Conflicts",Guancheng Wan; Leixin Sun; Mengting Li,,,persona2025.txt
+1,2025,paper,"SCorPion: A Strategic, Controllable and Personified Conversational Companion",Luo Ji; Xiyuan Chen; Dan Wang; Qingqing Gu; Teng Chen; Feixiang Guo; Yetao Wu; Jinxian Qu; Yue Zhao; Kun Fan; Ningyuan Xi; Hange Zhou; Zhonglin Jiang; Yong Chen; Hongyan Li,,,persona2025.txt
+1,2025,paper,Enhancing Jailbreak Attacks on LLMs via Persona Prompts,Zheng Zhang; Peilin Zhao; Deheng Ye; Hao Wang,,,persona2025.txt
+1,2025,paper,Personas in Groups: LLM vs Human Social Dynamics in Role-Play,Anna B. Stephenson; Andrew Zhu; Chris Callison-Burch; Jan Kulveit,,,persona2025.txt
+1,2025,paper,Cognitive Heterogeneity and Behavioral Biases in Multi-Stage Supply Chains: Evidence from LLM-Based Agent Simulations,Jiuyun Jiang; Yuecheng Hong; Xiaomeng Guo; Guangxin Jiang; Guang Xiao,,,persona2025.txt
+1,2025,paper,On the Democratic Society of LLM Agents,Gordon Dai; Weijia Zhang; Devang Acharya; Jinhan Li; Qianyu Zhang; Victor Huang; Ryan Zhou; Keyi Wang; Dennis Niu; Misha Sra,,,persona2025.txt
+1,2025,paper,Misalignment of LLM-Generated Personas with Human Perceptions in Low-Resource Settings,Tabia Tanzin Prama; Peter Dodds; Christopher Danforth,,,persona2025.txt
+1,2025,paper,EQ-Negotiator: Dynamic Emotional Personas Empower Small Language Models for Edge-Deployable Credit Negotiation,Yuhan Liu; Yunbo Long,,,persona2025.txt
+1,2025,paper,"Building Responsible, Emotion-Driven Synthetic Dialogue Datasets",Ananya Tomar; Ayush Nangia,,,persona2025.txt
+1,2025,paper,Systematizing LLM Persona Design: A Four-Quadrant Technical Taxonomy for AI Companion Applications,Esther Sun; Zichu Wu,,,persona2025.txt
+1,2025,paper,Towards Fast Domain Adaptation and Fine-Grained User Simulation for Conversational Recommender Systems,Yuanzi Li; Quanyu Dai; Xueyang Feng; Jingyu Zhao; Weipeng Zhang; Xu Chen; Zhenhua Dong; Huifeng Guo,,,persona2025.txt
+1,2025,paper,Position: Simulating Society Requires Simulating Thought,Chance Jiajie Li; Jiayi Wu; Zhenze MO; Ao Qu; Yuhan Tang; Kaiya Zhao; Yulu Gan; Jie Fan; Jiangbo Yu; Jinhua Zhao; Paul Liang; Luis Pastor; Kent Larson,,,persona2025.txt
+1,2025,paper,From Caregiver–Child Dialogue to Persona-Consistent LLMs: The Resonance Corpus and Evaluation Protocols,Lingqin Meng; Yang Gao; Zhongzhi Huo; Stella Christie,,,persona2025.txt
+1,2025,paper,Steer the Language Model to Uncover the Social Value Alignment,Jinxian Qu; Qingqing Gu; Teng Chen; Luo Ji; Hongyan Li,,,persona2025.txt
+1,2025,paper,Joint Training Optimization: Calibrating Paired LLM Personas via Self-Play,Jingtian Wu; Yann Hicke,,,persona2025.txt
+1,2025,paper,LLM-Augmented Agent-Based Simulation of Cyber Social Agents,Lynnette Ng; Mihovil Bartulovic; Kathleen Carley,,,persona2025.txt
+1,2025,paper,Context Engineering 2.0: The Context of Context Engineering,Lyumanshan Ye; Qishuo Hua; Dayuan Fu; XiaoJie Cai; Yunze Wu; Jifan Lin; Junfei Wang; Yang Xiao; Pengfei Liu,,,persona2025.txt
+1,2025,paper,Moral Susceptibility and Robustness under Persona Role-Play in Large Language Models,Davi Bastos Costa; Felippe Alves; Renato Vicente,,,persona2025.txt
+1,2025,paper,Enhancing Collective AI Decision Robustness through Personality Diversity,Hengbin Yu; Jingzhe Lin; Shuhang Xu; Xuefeng Cui; Song-Chun Zhu; Fangwei Zhong,,,persona2025.txt
+1,2025,paper,HugAgent: Benchmarking LLMs for Simulation of Individualized Human Reasoning,Chance Jiajie Li; Zhenze MO; Yuhan Tang; Ao Qu; Jiayi Wu; Kaiya Zhao; Yulu Gan; Jie Fan; Jiangbo Yu; Hang Jiang; Paul Liang; Jinhua Zhao; Luis Pastor; Kent Larson,,,persona2025.txt
+1,2025,paper,DiverseDialogue: A Methodology for Designing Chatbots with Human-Like Diversity,Xiaoyu Lin; Xinkai Yu; ANKIT AICH; Salvatore Giorgi; Lyle Ungar,,,persona2025.txt
+1,2025,paper,Interaction as Intelligence: Deep Research With Human-AI Partnership,Lyumanshan Ye; XiaoJie Cai; Xinkai Wang; Junfei Wang; Xiangkun Hu; Jiadi Su; Yang Nan; Sihan Wang; Bohan Zhang; Xiaoze Fan; Luo Jinbin; Yuxiang Zheng; Tianze Xu; Dayuan Fu; Yunze Wu; Pengrui Lu; Zengzhi Wang; Yiwei Qin; Zhen Huang; Yan Ma; Zhulin Hu; Haoyang Zou; Tiantian Mi; Yixin Ye; Ethan Chern; Fan Zhou; Pengfei Liu,,,persona2025.txt
+1,2025,paper,The Personality Illusion: Revealing Dissociation Between Self-Reports & Behavior in LLMs,Pengrui Han; Rafal Kocielnik; Peiyang Song; Ramit Debnath; Dean Mobbs; Animashree Anandkumar; R. Michael Alvarez,,,persona2025.txt
+1,2025,paper,ActorMind: Emulating Human Actor Reasoning for Role-Playing in Large Language-Audio Models,Xi CHEN; Wei Xue; Yike Guo,,,persona2025.txt
+1,2025,paper,LLM-based Agents in Supply Chain Games: The Role of Incomplete Information and Model Heterogeneity,Jiuyun Jiang; Yuecheng Hong; Xiaomeng Guo; Guangxin Jiang; Guang Xiao,,,persona2025.txt
+1,2025,paper,Utilizing MCP and Shared Introspection for Targeted Agent-to-Agent Communication in Hierarchical Clinical Multi-Agent Systems,Krishna Arun; Paras Goel,,,persona2025.txt
+1,2025,paper,Discovering the Latent Persona of Large Language Models via Bridging Inference,Jisoo Yang; Jongwon Ryu; Ye-eun Cho; Junyeong Kim,,,persona2025.txt
+1,2025,paper,Do LLMs Give Good Romantic Relationship Advice? A Study on User Satisfaction and Attitude Change,Niva Manchanda; Akshata Kishore Moharir; Isabel Michel; Ratna Kandala,,,persona2025.txt
+1,2025,paper,Probing the Lack of Stable Internal Beliefs in LLMs,Yifan Luo; Kangping Xu; Yanzhen Lu; Yang Yuan; Andrew Yao,,,persona2025.txt
+1,2025,paper,An LLM-based Framework for Human-Swarm Teaming Cognition in Disaster Search and Rescue,Kailun Ji; Xinyu Zhang; Xiaoyu Hu; Jun Chen,,,persona2025.txt
+1,2025,paper,"Persona-Vector Routing: A Lightweight, Interpretable Guardrail for Mitigating LLM Hallucinations",Ayesha Imran; Soham Chatterjee,,,persona2025.txt
+1,2025,paper,"Love First, Know Later: Persona-Based Romantic Compatibility Through LLM Text World Engines",HaoYang Shang; Zhengyang Yan; Xuan Liu,,,persona2025.txt
+1,2025,paper,The Empty Chair: Using AI Personas to Raise Missing Perspectives in Policy Deliberations,Suyash Fulay; Deb Roy,,,persona2025.txt
+1,2025,paper,Multi-Persona Thinking for Bias Mitigation in Large Language Models,Yuxing Chen; Guoqing Luo; Zijun Wu; Lili Mou,,,persona2025.txt
+1,2025,paper,Integrating Long-term and Short-term Perspectives for Textual Personality Detection,Haohao Zhu; Xiaokun Zhang; Junyu Lu; Youlin Wu; Zewen Bai; Changrong Min; Liang Yang; Hongfei Lin,,,persona2025.txt
+1,2025,paper,"A New Behavioral Experimental Paradigm: AI Agents, Risk Preferences, and the Bullwhip Effect in Inventory Management",Jiuyun Jiang; Yuecheng Hong; Xiaomeng Guo; Guangxin Jiang; Guang Xiao,,,persona2025.txt
+1,2025,paper,Synergizing Large Language Models and Theory for Human-like Causal Reasoning,Yanxi Zhang; Xin Cong; Zhong Zhang; Xiao Liu; Dongyan Zhao; Yesai Wu,,,persona2025.txt
+1,2025,paper,ProMoral-Bench: Evaluating Prompting Strategies for Moral Reasoning and Safety in LLMs,Rohan Thomas; Abdullah Chaudhry; Shikhar Shiromani; Kevin Zhu; Sunishchal Dev; Vasu Sharma; Ruizhe Li,,,persona2025.txt
+1,2025,paper,Tip of the Tongue Query Elicitation for Simulated Evaluation,To Eun Kim; Fernando Diaz,,,persona2025.txt
+1,2025,session,Talks and panels,,,,persona2025.txt
+1,2025,talk,Persona Subgraphs: Discovering and Steering Persona-Specific Circuits in Language Models via Sparse Autoencoder Features,Arul Murugan,Talks and panels,,persona2025.txt
+1,2025,talk,Simulating Multipersona Cultural Interaction: LLM Personas for AI Alignment,Kushal Chattopadhyay,Talks and panels,,persona2025.txt
+1,2025,talk,Psychometrically Grounded Evaluation of LLM Personas,Jiaqi Xiong,Talks and panels,,persona2025.txt
+1,2025,talk,Persona Trait Independence in Activation Steering Depends on Framework Design,David Demitri Africa,Talks and panels,,persona2025.txt
+1,2025,talk,Meta-Consistent Persona Modulation for Large Language Models without Fine-Tuning,Hengxu Li,Talks and panels,,persona2025.txt
+1,2025,session,Organizers,,,,persona2025.txt
+1,2025,talk,Organizing committee,Yunze Xiao (organizer); Shu Yang (organizer); Zhuang Li (organizer); Lucio La Cava (organizer); Jen-Tse Huang (organizer); Andrea Tagarelli (organizer); Xintao Wang (organizer); Marco Guerini (organizer); Jiarui Liu (organizer); Jindong Wang (organizer); Mona Diab (organizer); Maarten Sap (organizer),Organizers,,persona2025.txt

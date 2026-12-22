@@ -1,0 +1,42 @@
+# QTNML 2021, held with NeurIPS 2021
+# source: https://neurips.cc/virtual/2021/workshop/21838 (read 2026-12-22)
+High Performance Computation for Tensor Networks Learning | Anwar Walid {Anwar Walid Dblphfxgeeg}; Xiao-Yang Liu {Xiao-Yang Liu Dblpbcfxjiej}
+Model based multi-agent reinforcement learning with tensor decompositions | Pascal van der Vaart {Pascal van der Vaart Dblpdaexifab}; Anuj Mahajan {Anuj Mahajan Dblpjjxdiaa}; Shimon Whiteson {Shimon Whiteson Dblpecxcfei}
+Improvements to gradient descent methods for quantum tensor network machine learning | Fergus Barratt {Fergus Barratt Dblpdbfxeaia}; James Dborin {James Dborin Dblpdbfxedhj}; Lewis Wright {Lewis Wright Dblpdbfxebbf}
+Tensor Rings for Learning Circular Hidden Markov Models | Mohammad Ali Javidian {Mohammad Ali Javidian Dblpcbhxdfaf}; Vaneet Aggarwal {Vaneet Aggarwal Dblpjbxgfga}; Zubin Jacob {Zubin Jacob Dblpcigxajjf}
+ContracTN: A Tensor Network Library Designed for Machine Learning | Jacob Miller; Guillaume Rabusseau {Guillaume Rabusseau Dblpbedxhdch}
+Tensor Ring Parametrized Variational Quantum Circuits for Large Scale Quantum Machine Learning | Dheeraj Peddireddy {Dheeraj Peddireddy Dblpcgbxjfig}; Vipul Bansal {Vipul Bansal Dblpdexcjej}; Zubin Jacob {Zubin Jacob Dblpcigxajjf}; Vaneet Aggarwal {Vaneet Aggarwal Dblpjbxgfga}
+Nonparametric tensor estimation with unknown permutations | Chanwoo Lee {Chanwoo Lee Dblpcbixaige}; Miaoyan Wang {Miaoyan Wang Dblpbjcxbdcb}
+Bayesian Tensor Networks | Kriton Konstantinidis {Kriton Konstantinidis Dblpcffxifdd}; Yao Lei Xu {Yao Lei Xu Dblpchexgjdb}; Qibin Zhao {Qibin Zhao Dblpbdxbbjd}; Danilo Mandic {Danilo Mandic Dblpebxgaac}
+A Tensorized Spectral Attention Mechanism for Efficient Natural Language Processing | Yao Lei Xu {Yao Lei Xu Dblpchexgjdb}; Kriton Konstantinidis {Kriton Konstantinidis Dblpcffxifdd}; Shengxi Li {Shengxi Li Dblpbehxfefd}; Danilo Mandic {Danilo Mandic Dblpebxgaac}
+Rademacher Random Projections with Tensor Networks | Beheshteh Rakhshan {Beheshteh Rakhshan Dblpcgaxgjbe}; Guillaume Rabusseau {Guillaume Rabusseau Dblpbedxhdch}
+Reinforcement Learning in Factored Action Spaces using Tensor Decompositions | Anuj Mahajan {Anuj Mahajan Dblpjjxdiaa}; Mikayel Samvelyan {Mikayel Samvelyan Dblpbhaxabab}; Lei Mao {Lei Mao Dblpabxidfj}; Viktor Makoviichuk; Animesh Garg {Animesh Garg Dblpbcdxfhci}; Jean Kossaifi {Jean Kossaifi Dblpbffxghgg}; Shimon Whiteson {Shimon Whiteson Dblpecxcfei}; Yuke Zhu {Yuke Zhu Dblpbddxbhhc}; Anima Anandkumar {Anima Anandkumar Dblpcfxbfcj}
+Towards a Trace-Preserving Tensor Network Representation of Quantum Channels | Siddarth Srinivasan {Siddarth Srinivasan Dblpcbhxcbde}; Sandesh Adhikary {Sandesh Adhikary Dblpcdhxjjeb}; Jacob Miller; Guillaume Rabusseau {Guillaume Rabusseau Dblpbedxhdch}; Byron Boots {Byron Boots Dblpchxbiad}
+Distributive Pre-training of Generative Modeling Using Matrix Product States | Sheng-Hsuan Lin {Sheng-Hsuan Lin Dblpcibxgdgj}; Olivier Kuijpers {Olivier Kuijpers Dblpdfaxagch}; Sebastian Peterhansl {Sebastian Peterhansl Dblpdfaxaeid}; Frank Pollmann {Frank Pollmann Dblpahxfibb}
+Discussion Pannel | Xiao-Yang Liu {Xiao-Yang Liu Dblpbcfxjiej}; Qibin Zhao {Qibin Zhao Dblpbdxbbjd}; Chao Li {Chao Li Dblpggxbjaybd}; Guillaume Rabusseau {Guillaume Rabusseau Dblpbedxhdch}
+Low-Rank Tensor Completion via Coupled Framelet Transform | Jian-Li Wang; Ting-Zhu Huang {Ting-Zhu Huang Dblpacxfchg}; Xi-Le Zhao; Tai-Xiang Jiang {Tai-Xiang Jiang Dblpcafxieaa}; Michael Ng {Michael Ng Dblpnxmichaelkng}
+Matrix product state for quantum-inspired feature extraction and compressed sensing | Wen-Jun Li {Wen-Jun Li Dblphfxfjci}; Zheng-Zhi Sun {Zheng-Zhi Sun Dblpcdixaddf}; Shi-Ju Ran {Shi-Ju Ran Dblpcbhxdgef}; Gang Su {Gang Su Dblpgjxffjh}
+Bayesian Latent Factor Model for Higher-order Data: an Extended Abstract | Zerui Tao {Zerui Tao Dblpcjgxefch}; Xuyang ZHAO {Xuyang ZHAO Dblpbbgxbfae}; Toshihisa Tanaka {Toshihisa Tanaka Dblpdjixbjfa}; Qibin Zhao {Qibin Zhao Dblpbdxbbjd}
+Is Rank Minimization of the Essence to Learn Tensor Network Structure? | Chao Li {Chao Li Dblpggxbjaybd}; Qibin Zhao {Qibin Zhao Dblpbdxbbjd}
+Born Machines for Periodic and Open XY Quantum Spin Chains | Abigail McClain Gomez {Abigail McClain Gomez Dblpebfxhicf}; Susanne Yelin; Khadijeh Najafi {Khadijeh Najafi Dblpdbhxfhag}
+Probabilistic Graphical Models and Tensor Networks: A Hybrid Framework | Jacob Miller {Jacob Miller Dblpbiixdeaiyd}; Geoffrey Roeder {Geoffrey Roeder Dblpbjixbdej}
+QTN-VQC: An End-to-End Learning Framework for Quantum Neural Networks | Jun Qi {Jun Qi Dblpbddxeafbyc}; Huck Yang {Huck Yang Dblpcdaxeabc}; Pin-Yu Chen {Pin-Yu Chen Dblpdjxijgj}
+Multiway Spherical Clustering via Degree-Corrected Tensor Block Models | Jiaxin Hu {Jiaxin Hu Dblpceaxaeidyb}; Miaoyan Wang {Miaoyan Wang Dblpbjcxbdcb}
+Graph-Tensor Singular Value Decomposition for Data Recovery | Lei Deng {Lei Deng Dblpjgxhffyd}; Haifeng Zheng {Haifeng Zheng Dblpjjxdjic}; Xiao-Yang Liu {Xiao-Yang Liu Dblpbcfxjiej}
+DTAE: Deep Tensor Autoencoder for 3-D Seismic Data Interpolation | Feng Qian {Feng Qian Dblpfexehgyf}; Zhangbo Liu {Zhangbo Liu Dblpcixbaijg}; Yan Wang {Yan Wang Dblpfjxccchyid}; Songjie Liao {Songjie Liao Dblpcedxgfci}; Shengli Pan {Shengli Pan Dblpbcgxfgdgyb}; Guangmin Hu {Guangmin Hu Dblpagxbadb}
+High Performance Hierarchical Tucker Tensor Learning Using GPU Tensor Cores | hao huang {hao huang Dblpaexfgbg}; Xiao-Yang Liu {Xiao-Yang Liu Dblpbcfxjiej}; Weiqin Tong {Weiqin Tong Dblphgxfbjg}; Tao Zhang {Tao Zhang Dblpbfxehhhyeg}; Anwar Walid {Anwar Walid Dblphfxgeeg}
+Fully-Connected Tensor Network Decomposition | Yu-Bang Zheng {Yu-Bang Zheng Dblpcdcxcdca}; Ting-Zhu Huang {Ting-Zhu Huang Dblpacxfchg}; Xi-Le Zhao; Qibin Zhao {Qibin Zhao Dblpbdxbbjd}; Tai-Xiang Jiang {Tai-Xiang Jiang Dblpcafxieaa}
+Codee: A Tensor Embedding Scheme for Binary Code Search | Jia Yang {Jia Yang Dblpccxggh}; Cai Fu {Cai Fu Dblphexgida}; Xiao-Yang Liu {Xiao-Yang Liu Dblpbcfxjiej}
+Deep variational reinforcement learning by optimizing Hamiltonian equation | Zeliang Zhang {Zeliang Zhang Dblpcbjxjdidyb}; Xiao-Yang Liu {Xiao-Yang Liu Dblpbcfxjiej}
+Quantum Machine Learning for Earth Observation Images | Su Yeon Chang {Su Yeon Chang Dblpcffxhdha}; Bertrand Le Saux {Bertrand Le Saux Dblpegxeabj}; SOFIA VALLECORSA {SOFIA VALLECORSA Dblpbicxffec}
+Spectral Tensor Layer for Model-Parallel Deep Neural Networks | Zhiyuan Wang; Xiao-Yang Liu {Xiao-Yang Liu Dblpbcfxjiej}
+@session Talks and panels |
+@talk Efficient Quantum Optimization via Multi-Basis Encodings and Tensor Rings | Anima Anandkumar {Anima Anandkumar Dblpcfxbfcj}
+@talk Talk | Anwar Walid {Anwar Walid Dblphfxgeeg}
+@talk Multi-graph Tensor Networks: Big Data Analytics on Irregular Domains | Danilo Mandic {Danilo Mandic Dblpebxgaac}
+@talk Danilo P. Mandic | Danilo Mandic {Danilo Mandic Dblpebxgaac}
+@talk Implicit Regularization in Quantum Tensor Networks | Nadav Cohen
+@talk Talk | Nadav Cohen
+@talk Talk | Stefanos Kourtis {Stefanos Kourtis Dblpcafxdcdh}
+@session Organizers |
+@talk Organizing committee | Xiao-Yang Liu {Xiao-Yang Liu Dblpbcfxjiej} [organizer]; Qibin Zhao {Qibin Zhao Dblpbdxbbjd} [organizer]; Ivan Oseledets {Ivan Oseledets Dblpfgxhbhf} [organizer]; Yufei Ding [organizer]; Guillaume Rabusseau {Guillaume Rabusseau Dblpbedxhdch} [organizer]; Jean Kossaifi {Jean Kossaifi Dblpbffxghgg} [organizer]; Khadijeh Najafi {Khadijeh Najafi Dblpdbhxfhag} [organizer]; Anwar Walid {Anwar Walid Dblphfxgeeg} [organizer]; Andrzej Cichocki {Andrzej Cichocki Dblpcxandrzejcichocki} [organizer]; Masashi Sugiyama {Masashi Sugiyama Dblpdfxbcci} [organizer]

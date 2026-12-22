@@ -1,0 +1,44 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,The Emergence of Abstract and Episodic Neurons in Episodic Meta-RL,Badr AlKhamissi; Muhammad ElNokrashy; Michael Spranger,,,memari2022.txt
+1,2022,paper,Learning to Reason and Memorize with Self-Questioning,Jack Lanchantin; Shubham Toshniwal; Jason E Weston; arthur szlam; Sainbayar Sukhbaatar,,,memari2022.txt
+1,2022,paper,Recall-gated plasticity as a principle of systems memory consolidation,Jack Lindsey; Ashok Litwin-Kumar,,,memari2022.txt
+1,2022,paper,The Opportunistic PFC: Downstream Modulation of a Hippocampus-inspired Network is Optimal for Contextual Memory Recall,Hugo Chateau-Laurent; Frederic Alexandre,,,memari2022.txt
+1,2022,paper,Learning to Control Rapidly Changing Synaptic Connections: An Alternative Type of Memory in Sequence Processing Artificial Neural Networks,Kazuki Irie; Jürgen Schmidhuber,,,memari2022.txt
+1,2022,paper,Constructing compressed number lines of latent variables using a cognitive model of memory and deep neural networks,Sahaj Singh Maini; James Mochizuki-Freeman; Chirag Shankar Indi; Brandon Jacques; Per B Sederberg; Marc Howard; Zoran Tiganj,,,memari2022.txt
+1,2022,paper,Experiences from the MediaEval Predicting Media Memorability Task,Alba Garcia Seco de Herrera; Mihai Gabriel Constantin; Claire-Helene Demarty; Camilo Fosco; Sebastian Halder; Graham Healy; Bogdan Ionescu; Ana Matran-Fernandez; Alan F Smeaton; Mushfika Sultana,,,memari2022.txt
+1,2022,paper,Meta-Learning General-Purpose Learning Algorithms with Transformers,Louis Kirsch; Luke Metz; James Harrison; Jascha Sohl-Dickstein,,,memari2022.txt
+1,2022,paper,Evidence accumulation in deep RL agents powered by a cognitive model,James Mochizuki-Freeman; Sahaj Singh Maini; Zoran Tiganj,,,memari2022.txt
+1,2022,paper,Using Hippocampal Replay to Consolidate Experiences in Memory-Augmented Reinforcement Learning,Chong Min John Tan; Mehul Motani,,,memari2022.txt
+1,2022,paper,Training language models for deeper understanding improves brain alignment,Khai Loong Aw; Mariya Toneva,,,memari2022.txt
+1,2022,paper,Transformer needs NMDA receptor nonlinearity for long-term memory,Dong-Kyum Kim; Jea Kwon; Meeyoung Cha; C. Lee,,,memari2022.txt
+1,2022,paper,Neural networks learn an environment's geometry in latent space by performing predictive coding on visual scenes,James Gornet; Matt Thomson,,,memari2022.txt
+1,2022,paper,Low Resource Retrieval Augmented Adaptive Neural Machine Translation,Vivek Harsha Lakkamaneni; Swair Shah; Anurag Beniwal; Narayanan Sadagopan,,,memari2022.txt
+1,2022,paper,Exploring The Precision of Real Intelligence Systems at Synapse Resolution,Mohammad Samavat; Tom Bartol; Kristen Harris; Terrence Sejnowski,,,memari2022.txt
+1,2022,paper,Cache-memory gated graph neural networks,Guixiang Ma; Vy Vo; Nesreen K. Ahmed; Theodore Willke,,,memari2022.txt
+1,2022,paper,CL-LSG: Continual Learning via Learnable Sparse Growth,Li Yang; Sen Lin; Junshan Zhang; Deliang Fan,,,memari2022.txt
+1,2022,paper,Toward Semantic History Compression for Reinforcement Learning,Fabian Paischer; Thomas Adler; Andreas Radler; Markus Hofmarcher; Sepp Hochreiter,,,memari2022.txt
+1,2022,paper,Neural Network Online Training with Sensitivity to Multiscale Temporal Structure,Matt Jones; Tyler Scott; Gamaleldin Elsayed; Mengye Ren; Katherine Hermann; David Mayo; Michael Mozer,,,memari2022.txt
+1,2022,paper,Mixed-Memory RNNs for Learning Long-term Dependencies in Irregularly-sampled Time Series,Mathias Lechner; Ramin Hasani,,,memari2022.txt
+1,2022,paper,Transformers generalize differently from information stored in context vs in weights,Stephanie Chan; Ishita Dasgupta; Junkyung Kim; Dharshan Kumaran; Andrew Lampinen; Felix Hill,,,memari2022.txt
+1,2022,paper,Memory in humans and deep language models: Linking hypotheses for model augmentation,Omri Raccah; Phoebe Chen; Theodore Willke; David Poeppel; Vy Vo,,,memari2022.txt
+1,2022,paper,Characterizing Verbatim Short-Term Memory in Neural Language Models,Kristijan Armeni; Christopher J Honey; Tal Linzen,,,memari2022.txt
+1,2022,paper,Informing generative replay for continual learning with long-term memory formation in the fruit fly,Brian Robinson; Justin Joyce; Raphael Norman-Tenazas; Gautam Vallabha; Erik Johnson,,,memari2022.txt
+1,2022,paper,Multiple Modes for Continual Learning,Siddhartha Datta; Nigel Shadbolt,,,memari2022.txt
+1,2022,paper,Self-recovery of memory via generative replay,Zhenglong Zhou; Geshi Yeung; Anna Schapiro,,,memari2022.txt
+1,2022,paper,Associative memory via covariance-learning predictive coding networks,Mufeng Tang; Tommaso Salvatori; Yuhang Song; Beren Millidge; Thomas Lukasiewicz; Rafal Bogacz,,,memari2022.txt
+1,2022,paper,Interpolating Compressed Parameter Subspaces,Siddhartha Datta; Nigel Shadbolt,,,memari2022.txt
+1,2022,paper,A Universal Abstraction for Hierarchical Hopfield Networks,Benjamin Hoover; Duen Horng Chau; Hendrik Strobelt; Dmitry Krotov,,,memari2022.txt
+1,2022,paper,Differentiable Neural Computers with Memory Demon,Ari Azarafrooz,,,memari2022.txt
+1,2022,paper,Leveraging Episodic Memory to Improve World Models for Reinforcement Learning,Julian Coda-Forno; Changmin Yu; Qinghai Guo; Zafeirios Fountas; Neil Burgess,,,memari2022.txt
+1,2022,paper,Biological Neurons vs Deep Reinforcement Learning: Sample efficiency in a simulated game-world,Forough Habibollahi; Moein Khajehnejad; Amitesh Gaurav; Brett J. Kagan,,,memari2022.txt
+1,2022,paper,Constructing Memory: Consolidation as Teacher-Student Training of a Generative Model,Eleanor Spens; Neil Burgess,,,memari2022.txt
+1,2022,session,Talks and panels,,,,memari2022.txt
+1,2022,talk,Modern Hopfield Networks,Sepp Hochreiter,Talks and panels,,memari2022.txt
+1,2022,talk,Brain-inspired memory models,Sainbayar Sukhbaatar,Talks and panels,,memari2022.txt
+1,2022,talk,Lifelong learning and supporting memory,Hava Siegelmann,Talks and panels,,memari2022.txt
+1,2022,talk,"Ida Mommenejad: ""Neuro-inspired Memory in Reinforcement Learning: State of the art, Challenges, and Opportunities",Ida Momennejad,Talks and panels,,memari2022.txt
+1,2022,talk,Memory for narratives,Janice Chen,Talks and panels,,memari2022.txt
+1,2022,talk,Learning at Multiple Timescales,Matt Jones,Talks and panels,,memari2022.txt
+1,2022,panel,Panel Discussion: Opportunities and Challenges,Kenneth Norman; Janice Chen; Samuel J Gershman; Albert Gu; Sepp Hochreiter; Ida Momennejad; Hava Siegelmann; Sainbayar Sukhbaatar,Talks and panels,,memari2022.txt
+1,2022,session,Organizers,,,,memari2022.txt
+1,2022,talk,Organizing committee,Mariya Toneva (organizer); Javier Turek (organizer); Vy Vo (organizer); Shailee Jain (organizer); Kenneth Norman (organizer); Alexander Huth (organizer); Uri Hasson (organizer); Mihai Capotă (organizer),Organizers,,memari2022.txt

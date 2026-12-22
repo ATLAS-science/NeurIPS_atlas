@@ -1,0 +1,48 @@
+# NFFL 2021, held with NeurIPS 2021
+# source: https://neurips.cc/virtual/2021/workshop/21829 (read 2026-12-22)
+Personalized Neural Architecture Search for Federated Learning | Minh Hoang {Minh Hoang Dblpbbhxcfge}; Carl Kingsford {Carl Kingsford Dblphfxefdh}
+A Unified Framework to Understand Decentralized and Federated Optimization Algorithms: A Multi-Rate Feedback Control Perspective | xinwei zhang {xinwei zhang Dblpffxjihayb}; Mingyi Hong {Mingyi Hong Dblpfhxiafd}; Nicola Elia {Nicola Elia Dblpabxejcd}
+Architecture Personalization in Resource-constrained Federated Learning | Mi Luo {Mi Luo Dblpcfhxddfj}; Fei Chen {Fei Chen Dblpibxedefybd}; Zhenguo Li {Zhenguo Li Dblpcdxgehj}; Jiashi Feng {Jiashi Feng Dblpfgxichi}
+Sharp Bounds for FedAvg (Local SGD) | Margalit Glasgow {Margalit Glasgow Dblpcgixaagd}; Honglin Yuan {Honglin Yuan Dblpbcfxdgfe}; Tengyu Ma {Tengyu Ma Dblpfexjagb}
+Efficient and Private Federated Learning with Partially Trainable Networks | Hakim Sidahmed {Hakim Sidahmed Dblpbhdxcgdj}; Zheng Xu {Zheng Xu Dblpidxcfdfyc}; Yuan Cao {Yuan Cao Dblpfcxeehc}
+FLoRA: Single-shot Hyper-parameter Optimization for Federated Learning | Yi Zhou {Yi Zhou Dblpabxbjabybf}; Parikshit Ram {Parikshit Ram Dblpjjxidbe}; Theodoros Salonidis {Theodoros Salonidis Dblphexfehb}; Nathalie Baracaldo {Nathalie Baracaldo Dblpihxbaaih}; Horst Samulowitz {Horst Samulowitz Dblpbdxcbgh}; Heiko Ludwig {Heiko Ludwig Dblplxheikoludwig}
+Advanced Free-rider Attacks in Federated Learning | Zhenqian Zhu {Zhenqian Zhu Dblpbehxcghj}; Jiangang Shu {Jiangang Shu Dblpbedxabbh}; Xiaohua Jia {Xiaohua Jia Dblpjxxiaohuajia}
+CosSGD: Communication-Efficient Federated Learning with a Simple Cosine-Based Quantization | Yang He {Yang He Dblpagxbjjiyc}; Hui-Po Wang {Hui-Po Wang Dblpcdhxaaej}; Maximilian Zenk {Maximilian Zenk Dblpcibxgjjj}; Mario Fritz {Mario Fritz Dblpahxfhab}
+Iterated Vector Fields and Conservatism, with Applications to Federated Learning | Zachary Charles {Zachary Charles Dblpcbdxdgcc}; John Rush {John Rush Dblpcejxibdf}
+Scalable Average Consensus with Compressed Communications | M. Taha Toghani; Cesar Uribe {Cesar Uribe Dblpebdxchfg}
+FedJAX: Federated learning simulation with JAX | Jae Hun Ro {Jae Hun Ro Dblpcfjxcbgb}; Ananda Theertha Suresh {Ananda Theertha Suresh Dblpbbjxdiie}; Ke Wu {Ke Wu Dblpgjxgbbg}
+Decentralized Personalized Federated Min-Max Problems | Ekaterina Borodich {Ekaterina Borodich Dblpdcbxdgcd}; Aleksandr Beznosikov {Aleksandr Beznosikov Dblpcgexcahe}; Abdurakhmon Sadiev {Abdurakhmon Sadiev Dblpcgexjeff}; Vadim Sushko {Vadim Sushko Dblpcibxggdh}; Alexander Gasnikov {Alexander Gasnikov Dblpbfdxbjda}
+Minimal Model Structure Analysis for Input Reconstruction in Federated Learning | Jia Qian {Jia Qian Dblpcdaxggid}; Hiba Nassar {Hiba Nassar Dblpcfbxdbif}; Lars Kai Hansen {Lars Kai Hansen Dblpiaxdegi}
+Certified Federated Adversarial Training | Giulio Zizzo {Giulio Zizzo Dblpcbbxihhc}; Ambrish Rawat {Ambrish Rawat Dblpcadxjahf}
+Private Federated Learning Without a Trusted Server: Optimal Algorithms for Convex Losses | Andrew Lowy {Andrew Lowy Dblpcifxfdbe}; Meisam Razaviyayn {Meisam Razaviyayn Dblpedxifhh}
+Certified Robustness for Free in Differentially Private Federated Learning | Chulin Xie {Chulin Xie Dblpcefxecie}; Yunhui Long {Yunhui Long Dblpbdfxhbcj}; Pin-Yu Chen {Pin-Yu Chen Dblpdjxijgj}; Krishnaram Kenthapadi {Krishnaram Kenthapadi Dblpcjxehib}; Bo Li {Bo Li Dblpfaxdeacycg}
+FedBABU: Towards Enhanced Representation for Federated Image Classification | Jaehoon Oh {Jaehoon Oh Dblpbiaxjjfb}; SangMook Kim {SangMook Kim Dblpchfxaaic}; Se-Young Yun {Se-Young Yun Dblpcdxiigc}
+FedMix: A Simple and Communication-Efficient Alternative to Local Methods in Federated Learning | Elnur Gasanov {Elnur Gasanov Dblpcdbxhgfb}; Ahmed Khaled Ragab Bayoumi; Samuel Horváth {Samuel Horváth Dblpcdexigae}; Peter Richtarik {Peter Richtarik Dblpgcxiaab}
+Bayesian SignSGD Optimizer for Federated Learning | Paulo Ferreira; Pablo Silva {Pablo Silva Dblpbggxficb}; Vinicius Gottin
+Learning Federated Representations and Recommendations with Limited Negatives | Lin Ning {Lin Ning Dblpdixdfcgyb}; Sushant Prakash {Sushant Prakash Dblpbfxibga}
+Secure Aggregation for Buffered Asynchronous Federated Learning | Jinhyun So {Jinhyun So Dblpbcaxhcah}; Ramy Ali {Ramy Ali Dblpbdjxafje}; Basak Guler {Basak Guler Dblpdjxbahjj}; Salman Avestimehr {Salman Avestimehr Dblpgdxbjeg}
+What Do We Mean by Generalization in Federated Learning? | Honglin Yuan {Honglin Yuan Dblpbcfxdgfeyc}; Warren Morningstar; Lin Ning {Lin Ning Dblpdixdfcgyb}
+Robust and Personalized Federated Learning with Spurious Features: an Adversarial Approach | Xiaoyang Wang {Xiaoyang Wang Dblpibxbidc}; Han Zhao; Klara Nahrstedt {Klara Nahrstedt Dblpefxdcce}; Sanmi Koyejo {Sanmi Koyejo Dblpbexiiif}
+Detecting Poisoning Nodes in Federated Learning by Ranking Gradients | Wanchuang Zhu {Wanchuang Zhu Dblpccgxbfga}; Benjamin Zhao {Benjamin Zhao Dblpefcxgecc}; Simon Luo {Simon Luo Dblpbjjxcgci}; Ke Deng {Ke Deng Dblpjhxbbjj}
+Federating for Learning Group Fair Models | Afroditi Papadaki {Afroditi Papadaki Dblpccaxfhab}; Natalia Martinez {Natalia Martinez Dblpihxcfbf}; Martin Bertran {Martin Bertran Dblpbfexbjee}; Guillermo Sapiro {Guillermo Sapiro Dblpicxfbhf}; Miguel Rodrigues {Miguel Rodrigues Dblpcbxghgd}
+Cronus: Robust and Heterogeneous Collaborative Learning with Black-Box Knowledge Transfer | CHANG hongyan; Virat Shejwalkar {Virat Shejwalkar Dblpcedxdbbd}; Reza Shokri {Reza Shokri Dblpcaxdbab}; Amir Houmansadr {Amir Houmansadr Dblpccxbhjh}
+FeO2: Federated Learning with Opt-Out Differential Privacy | Nasser Aldaghri {Nasser Aldaghri Dblpcdgxcibh}; Hessam Mahdavifar {Hessam Mahdavifar Dblpafxgjef}; Ahmad Beirami {Ahmad Beirami Dblpebxjdgh}
+RVFR: Robust Vertical Federated Learning via Feature Subspace Recovery | Jing Liu {Jing Liu Dblphcxcfja}; Chulin Xie {Chulin Xie Dblpcefxecie}; Krishnaram Kenthapadi {Krishnaram Kenthapadi Dblpcjxehib}; Sanmi Koyejo {Sanmi Koyejo Dblpbexiiif}; Bo Li {Bo Li Dblpfaxdeacycg}
+FairFed: Enabling Group Fairness in Federated Learning | Yahya Ezzeldin {Yahya Ezzeldin Dblpbdcxjaba}; Shen Yan {Shen Yan Dblpfbxijdjyh}; Chaoyang He {Chaoyang He Dblpcccxghcbyb}; Emilio Ferrara {Emilio Ferrara Dblpdixihhd}; Salman Avestimehr {Salman Avestimehr Dblpgdxbjeg}
+Secure Byzantine-Robust Distributed Learning via Clustering | Raj Kiriti Velicheti {Raj Kiriti Velicheti Dblpdaexcagf}; Sanmi Koyejo {Sanmi Koyejo Dblpbexiiif}
+WAFFLE: Weighted Averaging for Personalized Federated Learning | Martin Beaussart {Martin Beaussart Dblpdaexdcdc}; Mary-Anne Hartley {Mary-Anne Hartley Dblpchfxaadj}; Martin Jaggi {Martin Jaggi Dblpbhxeeac}
+Contribution Evaluation in Federated Learning: Examining Current Approaches | Jonathan Passerat-Palmbach {Jonathan Passerat-Palmbach Dblphaxbbcah}; Vasilis Siomos {Vasilis Siomos Dblpdfdxcdbb}
+Bayesian Framework for Gradient Leakage | Mislav Balunovic {Mislav Balunovic Dblpcdbxhgig}; Dimitar Dimitrov; Martin Vechev {Martin Vechev Dblpjdxcbij}
+FedRAD: Federated Robust Adaptive Distillation | Stefán Sturluson; Luis Muñoz-González {Luis Muñoz-González Dblpbgjxjgih}; Matei George Nicolae Grama; Jonathan Passerat-Palmbach {Jonathan Passerat-Palmbach Dblphaxbbcah}; Daniel Rueckert {Daniel Rueckert Dblpgjxcehi}; Amir Alansary {Amir Alansary Dblpbebxiijf}
+FedGMA: Federated Learning with Gradient Masked Averaging | Irene Tenison {Irene Tenison Dblpcffxbfia}; Sai Aravind Sreeramadas {Sai Aravind Sreeramadas Dblpdbcxghfc}; Vaikkunth Mugunthan {Vaikkunth Mugunthan Dblpcbdxbeab}; Irina Rish {Irina Rish Dblprxirinarish}
+Federated Reconnaissance: Efficient, Distributed, Class-Incremental Learning | Sean Hendryx {Sean Hendryx Dblpcffxejhi}; Dharma R KC; Bradley Walls {Bradley Walls Dblpdabxhiid}; Clayton Morrison {Clayton Morrison Dblpdifxbbgb}
+@session Talks and panels |
+@invited Building a New Economy: Federated Learning and Beyond (Alex Pentland) | Alex `Sandy' Pentland {Alex `Sandy' Pentland Dblppxalexpentland}
+@invited Permutation Compressors for Provably Faster Distributed Nonconvex Optimization | Peter Richtarik {Peter Richtarik Dblpgcxiaab}
+@invited Bringing Differential Private SGD to Practice: On the Independence of Gaussian Noise and the Number of Training Rounds | Marten van Dijk {Marten van Dijk Dblpdcxbdjj}
+@invited Fair or Robust: Addressing Competing Constraints in Federated Learning | Virginia Smith {Virginia Smith Dblpbcaxajcb}
+@invited Towards Building a Responsible Data Economy | Dawn Song {Dawn Song Dblpsxdxsong}
+@invited Personalization in Federated Learning: Adaptation and Clustering (Asu Ozdaglar) | Asuman Ozdaglar {Asuman Ozdaglar Dblpdfxcihf}
+@talk FedHist: A Federated-First Dataset for Learning in Healthcare | Usmann Khan {Usmann Khan Dblpcibxhacb}
+@session Organizers |
+@talk Organizing committee | Nghia Hoang {Nghia Hoang Dblpcefxjahd} [organizer]; Lam Nguyen {Lam Nguyen Dblpcdxhdeh} [organizer]; Pin-Yu Chen {Pin-Yu Chen Dblpdjxijgj} [organizer]; Tsui-Wei Weng {Tsui-Wei Weng Dblpbhhxjbjh} [organizer]; Sara Magliacane {Sara Magliacane Dblpbcaxfcfg} [organizer]; Bryan Kian Hsiang Low {Bryan Kian Hsiang Low Dblpjhxeihh} [organizer]; Anoop Deoras {Anoop Deoras Dblpffxihgb} [organizer]

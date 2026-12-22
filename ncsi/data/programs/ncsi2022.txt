@@ -1,0 +1,30 @@
+# nCSI 2022, held with NeurIPS 2022
+# source: https://neurips.cc/virtual/2022/workshop/50011 (read 2026-12-22)
+GlanceNets: Interpretable, Leak-proof Concept-based Models | Emanuele Marconato {Emanuele Marconato Dblpdcbxdddb}; Andrea Passerini {Andrea Passerini Dblpaaxgbig}; Stefano Teso {Stefano Teso Dblphixidfj}
+Meaning without reference in large language models | Steven Piantadosi {Steven Piantadosi Dblpiaxjjcf}; Felix Hill {Felix Hill Dblpbbgxafaj}
+Unlocking Slot Attention by Changing Optimal Transport Costs | Yan Zhang {Yan Zhang Dblpaexddei}; David Zhang {David Zhang Dblpbbjxajga}; Simon Lacoste-Julien {Simon Lacoste-Julien Dblpjexeeg}; Gertjan Burghouts {Gertjan Burghouts Dblpiexcagb}; Cees Snoek {Cees Snoek Dblpsxceessnoek}
+Interventional Causal Representation Learning | Kartik Ahuja {Kartik Ahuja Dblpbfexdgbj}; Yixin Wang {Yixin Wang Dblpdcxgidj}; Divyat Mahajan {Divyat Mahajan Dblpcecxijbb}; Yoshua Bengio {Yoshua Bengio Dblpfgxjfd}
+Probabilities of Causation: Adequate Size of Experimental and Observational Samples | Ang Li {Ang Li Dblpddxciafyj}; Ruirui Mao {Ruirui Mao Dblpcjixabdc}; Judea Pearl {Judea Pearl Dblppxjudeapearl}
+Discrete Learning Of DAGs Via Backpropagation | Andrew Wren; Pasquale Minervini {Pasquale Minervini Dblpfixbabec}; Luca Franceschi {Luca Franceschi Dblpcadxeefh}; Valentina Zantedeschi {Valentina Zantedeschi Dblpbhjxcbih}
+Symbolic Causal Inference via Operations on Probabilistic Circuits | Benjie Wang {Benjie Wang Dblpcffxhbgj}; Marta Kwiatkowska {Marta Kwiatkowska Dblpkxmartazkwiatkowska}
+Benchmarking Counterfactual Reasoning Abilities about Implicit Physical Properties | Maitreya Patel {Maitreya Patel Dblpccixieah}; Tejas Gokhale {Tejas Gokhale Dblpcebxjehc}; Chitta Baral {Chitta Baral Dblpbxchittabaral}; 'YZ' Yezhou Yang
+Hierarchical Abstraction for Combinatorial Generalization in Object Rearrangement | Michael Chang {Michael Chang Dblpbjcxbfgh}; Alyssa L Dayan {Alyssa L Dayan Dblpdecxjdga}; Franziska Meier {Franziska Meier Dblpidxbidg}; Tom Griffiths {Tom Griffiths Dblpdexeehc}; Sergey Levine {Sergey Levine Dblpiaxhfje}; Amy Zhang {Amy Zhang Dblpedxchfeyb}
+Enhancing Transfer of Reinforcement Learning Agents with Abstract Contextual Embeddings | Guy Azran {Guy Azran Dblpchfxddjf}; Mohamad Hosein Danesh {Mohamad Hosein Danesh Dblpcghxbjdf}; Stefano Albrecht {Stefano Albrecht Dblpbbixdjhf}; Sarah Keren {Sarah Keren Dblpbdcxadbh}
+Playgrounds for Abstraction and Reasoning | Subin Kim; Prin Phunyaphibarn {Prin Phunyaphibarn Dblpdgbxhafg}; Donghyun Ahn; Sundong Kim {Sundong Kim Dblpbgexbebb}
+Causal Discovery for Modular World Models | Anson Lei {Anson Lei Dblpdccxiheh}; Bernhard Schölkopf {Bernhard Schölkopf Dblpjhxbbj}; Ingmar Posner {Ingmar Posner Dblpfjxfec}
+Active Bayesian Causal Inference | Christian Toth {Christian Toth Dblpciexahbj}; Lars Lorch {Lars Lorch Dblpccjxecib}; Christian Knoll {Christian Knoll Dblpbhxibayc}; Andreas Krause {Andreas Krause Dblpihxbidbyb}; Franz Pernkopf {Franz Pernkopf Dblpjhxiih}; Robert Peharz {Robert Peharz Dblpdaxjcdc}; Julius von Kügelgen {Julius von Kügelgen Dblpccdxfggg}
+Learning Neuro-symbolic Programs for Language-Guided Robotic Manipulation | Namasivayam Kalithasan {Namasivayam Kalithasan Dblpdbaxecab}; Himanshu Singh; Vishal Bindal {Vishal Bindal Dblpdddxaijc}; Arnav Tuli {Arnav Tuli Dblpdddxbbfb}; Vishwajeet Agrawal {Vishwajeet Agrawal Dblpchexcchj}; Rahul Jain; Parag Singla {Parag Singla Dblpbexbgh}; Rohan Paul {Rohan Paul Dblpjcxhdje}
+Image Manipulation via Neuro-Symbolic Networks | Harman Singh {Harman Singh Dblpbgcxfafe}; Poorva Garg {Poorva Garg Dblpcchxiadh}; Mohit Gupta {Mohit Gupta Dblpgxmohitgupta}; Kevin Shah {Kevin Shah Dblpdeixgafg}; Arnab Kumar Mondal {Arnab Kumar Mondal Dblphdxbagaf}; Dinesh Khandelwal {Dinesh Khandelwal Dblpbhhxabge}; Parag Singla {Parag Singla Dblpbexbgh}; Dinesh Garg {Dinesh Garg Dblpjexeedi}
+Counterfactual reasoning: Do Language Models need world knowledge for causal inference? | Jiaxuan Li {Jiaxuan Li Dblpbecxjiig}; Lang Yu {Lang Yu Dblpcdxibaf}; Allyson Ettinger {Allyson Ettinger Dblpbgfxahfi}
+Graphs, Constraints, and Search for the Abstraction and Reasoning Corpus | Yudong Xu {Yudong Xu Dblpeaaxfebd}; Elias Khalil {Elias Khalil Dblpbfbxdcea}; Scott Sanner {Scott Sanner Dblpiixddhe}
+The Impact of Symbolic Representations on In-context Learning for Few-shot Reasoning | Hanlin Zhang {Hanlin Zhang Dblpgaxhihcyc}; yifan zhang {yifan zhang Dblpfhxehahye}; Li Erran Li {Li Erran Li Dblplxerranlli}; Eric Xing {Eric Xing Dblpdgxdiff}
+@session Talks and panels |
+@talk Neural Models with Symbolic Representations for Perceptuo-Reasoning Tasks | - Mausam
+@talk Causal Inference from Text | Dhanya Sridhar {Dhanya Sridhar Dblpbggxbhfc}
+@talk Representation Learning and Causality | Jovana Mitrovic {Jovana Mitrovic Dblpbhgxfbbe}
+@talk A Counterfactual Simulation Model of Causal Judgment | Tobias Gerstenberg {Tobias Gerstenberg Dblpbddxafgb}
+@talk AI can learn from data. But can it learn to reason? | Guy Van den Broeck {Guy Van den Broeck Dblpjgxhfcb}
+@talk Synthesized Differentiable Programs | Lucas Saldyt {Lucas Saldyt Dblpdghxhbac}
+@panel Panel Discussion: "Heading for a Unifying View on nCSI | Tobias Gerstenberg {Tobias Gerstenberg Dblpbddxafgb}; Sriraam Natarajan {Sriraam Natarajan Dblpbjxbadi}; - Mausam; Guy Van den Broeck {Guy Van den Broeck Dblpjgxhfcb}; Devendra Dhami {Devendra Dhami Dblpcabxcbda}
+@session Organizers |
+@talk Organizing committee | Matej Zečević {Matej Zečević Dblpcigxbieh} [organizer]; Devendra Dhami {Devendra Dhami Dblpcabxcbda} [organizer]; Christina Winkler {Christina Winkler Dblpbjcxgcgc} [organizer]; Thomas Kipf {Thomas Kipf Dblpbigxicag} [organizer]; Robert Peharz {Robert Peharz Dblpdaxjcdc} [organizer]; Petar Veličković {Petar Veličković Dblpbiexehig} [organizer]

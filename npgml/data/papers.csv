@@ -1,0 +1,99 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,Beyond Sparse Benchmarks: Evaluating GNNs with Realistic Missing Features,Francesco Ferrini; Veronica Lachi; Antonio Longa; Bruno Lepri; Andrea Passerini; XIN LIU; Manfred Jaeger,,,npgml2025.txt
+1,2025,paper,Bridging the Divide: End-to-End Sequence–Graph Learning,Yuen Chen; Yulun Wu; Samuel Sharpe; Igor Melnyk; Nam Nguyen; Furong Huang; C. Bayan Bruss; Rizal Fathony,,,npgml2025.txt
+1,2025,paper,Discovering Transformer Circuits via a Hybrid Attribution and Pruning Framework,Hao Gu; Vibhas Nair; Amrithaa Kumar; Ryan Lagasse; Sean O'Brien,,,npgml2025.txt
+1,2025,paper,Structure As Search: Unsupervised Permutation Learning for Combinatorial Optimization,Yimeng Min; Carla Gomes,,,npgml2025.txt
+1,2025,paper,Towards Quantifying Long-Range Interactions in Graph Machine Learning: a Large Graph Dataset and a Measurement,Huidong Liang; Haitz Sáez de Ocáriz Borde; Baskaran Sripathmanathan; Michael Bronstein; Xiaowen Dong,,,npgml2025.txt
+1,2025,paper,Learning the Neighborhood: Contrast-Free Self-Supervised Molecular Graph Pretraining,Boshra Ariguib; Mathias Niepert; Andrei Manolache,,,npgml2025.txt
+1,2025,paper,Learning (Approximately) Equivariant Networks via Constrained Optimization,Andrei Manolache; Luiz Chamon; Mathias Niepert,,,npgml2025.txt
+1,2025,paper,Transformers as Unrolled Inference in Probabilistic Laplacian Eigenmaps,Aditya Ravuri; Neil Lawrence,,,npgml2025.txt
+1,2025,paper,Biological Pathway Informed Models with Graph Attention Networks (GAT),Gavin Wong; Ping Ho; Ivan Yeung; Ka Chun Cheung; Simon See,,,npgml2025.txt
+1,2025,paper,Topological Clustering of Aphasic Brain Networks,Jiaying Yi; Jian Yin; Rahul Ghosal; Dirk Ouden; Julius Fridriksson; Rutvik Desai; Yuan Wang,,,npgml2025.txt
+1,2025,paper,Self-Exploring Language Models for Explainable Link Forecasting on Temporal Graphs via Reinforcement Learning,Zifeng Ding; Shenyang Huang; Zeyu Cao; Emma Kondrup; Zachary Yang; Xingyue Huang; Yuan Sui; Zhangdie Yuan; Yuqicheng Zhu; Xianglong Hu; Yuan He; Farimah Poursafaei; Michael Bronstein; Andreas Vlachos,,,npgml2025.txt
+1,2025,paper,Overcoming Class Imbalance: Unified GNN Learning with Structural and Semantic Connectivity Representations,Abdullah Alchihabi; Hao Yan; Yuhong Guo,,,npgml2025.txt
+1,2025,paper,Semantic-aware Vicinal Risk Minimization for Long-Tailed Text-Attributed Graphs,Leyao Wang; Yu Wang; Bo Ni; Yuying Zhao; Hanyu Wang; Yao Ma; Tyler Derr,,,npgml2025.txt
+1,2025,paper,A New Perspective for Graph Learning Architecture Design: Linearize Your Depth Away,Joël Mathys; Roger Wattenhofer,,,npgml2025.txt
+1,2025,paper,FireGNN: Neuro-Symbolic Graph Neural Networks with Trainable Fuzzy Rules for Interpretable Medical Image Classification,Prajit Sengupta; Islem Rekik,,,npgml2025.txt
+1,2025,paper,Connected Causal Graphs for Real-World Science,Amine M'Charrak; Abbavaram Gowtham Reddy; Thomas Lukasiewicz; Michael Bronstein; Krikamol Muandet,,,npgml2025.txt
+1,2025,paper,Efficient Learning on Large Graphs using a Densifying Regularity Lemma,Jonathan Kouchly; Ben Finkelshtein; Michael Bronstein; Ron Levie,,,npgml2025.txt
+1,2025,paper,Re-evaluating the Advancements of Heterophilic Graph Learning,Sitao Luan; Qincheng Lu; Chenqing Hua; Xinyu Wang; Jiaqi Zhu; Xiao-Wen Chang,,,npgml2025.txt
+1,2025,paper,Metropolis-Scale Road Network Datasets for Fine-Grained Urban Traffic Forecasting,Fedor Velikonivtsev; Oleg Platonov; Gleb Bazhenov; Mikhail Seleznyov; Liudmila Prokhorenkova,,,npgml2025.txt
+1,2025,paper,Landmark-Based Node Representations for Shortest Path Distance Approximations in Random Graphs,My Le; Luana Ruiz; Souvik Dhara,,,npgml2025.txt
+1,2025,paper,Exploring Heterophily in Graph-level Tasks,Qinhan Hou; Yilun Zheng; Xichun Zhang; Sitao Luan; Jing Tang,,,npgml2025.txt
+1,2025,paper,FedGraph: A Research Library and Benchmark for Federated Graph Learning,Yuhang Yao; Yuan Li; Xinyi (Cynthia) Fan; Junhao Li; Kay Liu; Yu Yang; Weizhao Jin; Srivatsan Ravi; Philip S Yu; Carlee Joe-Wong,,,npgml2025.txt
+1,2025,paper,Generalizable Insights for Graph Transformers in Theory and Practice,Timo Stoll; Luis Müller; Christopher Morris,,,npgml2025.txt
+1,2025,paper,Deep Modularity Networks with Diversity--Preserving Regularization,Yasmin Salehi; Dennis Giannacopoulos,,,npgml2025.txt
+1,2025,paper,HYPER: A Foundation Model for Inductive Link Prediction with Knowledge Hypergraphs,Xingyue Huang; Michael Galkin; Michael Bronstein; Ismail Ilkan Ceylan,,,npgml2025.txt
+1,2025,paper,On the (Non) Injectivity of Piecewise Linear Janossy Pooling,Ilai Reshef; Nadav Dym,,,npgml2025.txt
+1,2025,paper,Posterior Label Smoothing for Node Classification,Jaeseung Heo; MoonJeong Park; Dongwoo Kim,,,npgml2025.txt
+1,2025,paper,Ground-Truth Subgraphs for Better Training and Evaluation of Knowledge Graph Augmented LLMs,Alberto Cattaneo; Carlo Luschi; Daniel Justus,,,npgml2025.txt
+1,2025,paper,Equivariant Geometric Scattering Networks via Vector Diffusion Wavelets,Dave Johnson; Rishabh Anand; Smita Krishnaswamy; Michael Perlmutter,,,npgml2025.txt
+1,2025,paper,Predicting Microbial Interactions Using Graph Neural Networks,Elham Gholamzadeh; Kajal Singla; Nico Scherf,,,npgml2025.txt
+1,2025,paper,LGDC: Latent Graph Diffusion via Spectrum-Preserving Coarsening,Nagham Osman; Keyue Jiang; Davide Buffelli; Xiaowen Dong; Laura Toni,,,npgml2025.txt
+1,2025,paper,"A Graph Talks, But Who's Listening? Rethinking Evaluations for Graph-Language Models",Soham Petkar; Hari K; Anirudh Vempati; Akshit Sinha; Ponnurangam Kumaraguru; Chirag Agarwal,,,npgml2025.txt
+1,2025,paper,Federated Link Prediction on Dynamic Graphs,Yuhang Yao; Xinyi (Cynthia) Fan; Ryan Rossi; Sungchul Kim; Handong Zhao; Tong Yu; Carlee Joe-Wong,,,npgml2025.txt
+1,2025,paper,Understanding Generalization in Node and Link Prediction,Antonis Vasileiou; Timo Stoll; Christopher Morris,,,npgml2025.txt
+1,2025,paper,Graph Guided Diffusion: Unified Guidance for Conditional Graph Generation,Victor Manuel Tenorio Gomez; Nicolas Zilberstein; Santiago Segarra; Antonio G. Marques,,,npgml2025.txt
+1,2025,paper,The Cartesian Gaussian Additive Noise Model for Causal Inference with Dependent Samples,Bailey Andrew; David Westhead; Luisa Cutillo,,,npgml2025.txt
+1,2025,paper,Temporal Graph AutoEncoder: Mapping Dynamic Graphs to Dynamical Systems with Neural ODEs,Raphael Romero; Rembert Daems; Tijl De Bie,,,npgml2025.txt
+1,2025,paper,LOBSTUR: A Local Bootstrap Framework for Tuning Unsupervised Representations in Graph Neural Networks,Sowon Jeong; Claire Donnat,,,npgml2025.txt
+1,2025,paper,Second-Order Tensorial Partial Differential Equations on Graphs,Aref Einizade; Fragkiskos Malliaros; Jhony H. Giraldo,,,npgml2025.txt
+1,2025,paper,Are Large Language Models Good Temporal Graph Learners?,Shenyang Huang; Emma Kondrup; Ali Parviz; Zachary Yang; Zifeng Ding; Michael Bronstein; Reihaneh Rabbany; Guillaume Rabusseau,,,npgml2025.txt
+1,2025,paper,Wasserstein Hypergraph Neural Network,Iulia Duta; Pietro Lió,,,npgml2025.txt
+1,2025,paper,EquiHGNN: Scalable Rotationally Equivariant Hypergraph Neural Networks,Tien Dang; Truong-Son Hy,,,npgml2025.txt
+1,2025,paper,CrediBench : Building Web-Scale Network Datasets for Information Integrity,Emma Kondrup; Sebastian Sabry; Hussein Abdallah; Zachary Yang; James Zhou; Kellin Pelrine; Jean-François Godbout; Michael Bronstein; Reihaneh Rabbany; Shenyang Huang,,,npgml2025.txt
+1,2025,paper,Gromov-Wasserstein Graph Coarsening,Carlos A Taveras; Santiago Segarra; Cesar Uribe,,,npgml2025.txt
+1,2025,paper,Robust Tangent Space Estimation via Laplacian Eigenvector Gradient Orthogonalization,Dhruv Kohli; Sawyer Robertson; Gal Mishne; Alex Cloninger,,,npgml2025.txt
+1,2025,paper,Causal Structure Learning in Hawkes Processes with Complex Latent Confounder Networks,Songyao Jin; Biwei Huang,,,npgml2025.txt
+1,2025,paper,Of Graphs and Tables: Zero-Shot Node Classification with Tabular Foundation Models,Adrian Hayler; Xingyue Huang; Ismail Ilkan Ceylan; Michael Bronstein; Ben Finkelshtein,,,npgml2025.txt
+1,2025,paper,"Rethinking Graph Backdoor Defense: A Topological, Coarse-to-Fine Perspective",jiecheng Zhai; Xuzeng Li; Jian Wang; Jiqiang Liu,,,npgml2025.txt
+1,2025,paper,Unrolled Policy Iteration Via Graph Filters,Sergio Rozada; Samuel Rey; Miguel Alcocer Pérez; Gonzalo Mateos; Antonio G. Marques,,,npgml2025.txt
+1,2025,paper,Implicit Hypergraph Neural Networks: A Stable Framework for Higher-Order Relational Learning with Provable Guarantees,Xiaoyu Li; Guangyu Tang; Jiaojiao Jiang,,,npgml2025.txt
+1,2025,paper,WindMiL: Equivariant Graph Learning for Wind Loading Prediction,Themistoklis Vargiemezis; Charilaos Kanatsoulis; Catherine Gorle,,,npgml2025.txt
+1,2025,paper,Graph Neural Differential Equations in the Infinite‑Node Limit: Convergence and Rates via Graphon Theory,Mingsong Yan; Charles Kulick; Sui Tang,,,npgml2025.txt
+1,2025,paper,Actions Speak Louder than Prompts: A Large-Scale Study of LLMs for Graph Inference,Ben Finkelshtein; Silviu Cucerzan; Sujay Kumar Jauhar; Ryen White,,,npgml2025.txt
+1,2025,paper,"Rademacher Meets Colors: More Expressivity, but at What Cost?",Caio Deberaldini Netto; Caterina Graziani; Martin Carrasco; Ehimare Okoyomon; Vahan Martirosyan; Aneeqa Mehrab,,,npgml2025.txt
+1,2025,paper,GNNs Meet Sequence Models Along the Shortest-Path: an Expressive Method for Link Prediction,Francesco Ferrini; Veronica Lachi; Antonio Longa; Bruno Lepri; Andrea Passerini,,,npgml2025.txt
+1,2025,paper,Model Extraction Without Graphs Structure: How Homophily Drives Attack Effectiveness,Xuehai Wu; Qiong Wu,,,npgml2025.txt
+1,2025,paper,Inductive Transfer Learning for Graph-Based Recommenders,Florian Grötschla; Elia Trachsel; Luca Lanzendörfer; Roger Wattenhofer,,,npgml2025.txt
+1,2025,paper,Diffusion-augmented Graph Contrastive Learning for Collaborative Filtering,Fan Huang; Jianxiang Yu; Wei Wang,,,npgml2025.txt
+1,2025,paper,Learning Joint Embeddings of Function and Process Call Graphs for Malware Detection,Kartikeya Aneja; Nagender Aneja; Murat Kantarcioglu,,,npgml2025.txt
+1,2025,paper,GaLoRA: Parameter-Efficient Graph-Aware LLMs for Node Classification,Mayur Choudhary; Saptarshi Sengupta; Katerina Potika,,,npgml2025.txt
+1,2025,paper,Uncertainty-Aware Message Passing Neural Networks,Alesia Chernikova; Moritz Laber; Narayan Sabhahit; Tina Eliassi-Rad,,,npgml2025.txt
+1,2025,paper,A Generative Framework for Exchangeable Graphs with Global and Local Latent Structure,Daniele Micheletti; Federica Zoe Ricci; Erik Sudderth,,,npgml2025.txt
+1,2025,paper,Graph Representation Learning with Diffusion Generative Models,Daniel Wesego,,,npgml2025.txt
+1,2025,paper,Spatio-Temporal Directed Graph Learning for Account Takeover Fraud Detection,Mohsen Nayebi Kerdabadi; William A. Byron; xin sun; Amirfarrokh Iranitalab,,,npgml2025.txt
+1,2025,paper,Exploring Augmentation-Driven Invariances for Graph Self-supervised Learning in Spatial Omics,Lovro Rabuzin; Michel Tarnow; Valentina Boeva,,,npgml2025.txt
+1,2025,paper,AI-Generated Text Detection using ISGraphs and Graph Neural Networks,Andric Valenzuela; Helena Gomez Adorno; Manuel Montes,,,npgml2025.txt
+1,2025,paper,KAN-GCN: Combining Kolmogorov–Arnold Network with Graph Convolution Network for an Accurate Ice Sheet Emulator,Zesheng Liu; Younghyun Koo; Maryam Rahnemoonfar,,,npgml2025.txt
+1,2025,paper,RELATE: A Schema-Agnostic Cross-Attention Encoder for Multimodal Relational Graphs,Joe Meyer; Divyansha Lachi; Mahmoud Mohammadi; Roshan Upendra; Eva L Dyer; Minghua Li; Tom Palczewski,,,npgml2025.txt
+1,2025,paper,Galois Theory Challenges Weisfeiler Leman: Invariant Features for Symmetric Matrices and Point Clouds,Caio Deberaldini Netto; Beatrix Wen; Thabo Samakhoana; Teresa Huang; Soledad Villar,,,npgml2025.txt
+1,2025,paper,Predict Training Data Quality via Its Geometry in Metric Space,Yang Ba; Mohammad Sadeq Abolhasani; Rong Pan,,,npgml2025.txt
+1,2025,paper,DAG Convolutional Networks,Hamed Ajorlou; Samuel Rey; Gonzalo Mateos,,,npgml2025.txt
+1,2025,paper,Exploiting All Laplacian Eigenvectors for Node Classification with Graph Transformers,Vinam Arora; Divyansha Lachi; Shivashriganesh P. Mahato; Mehdi Azabou; Zihao Chen; Eva L Dyer,,,npgml2025.txt
+1,2025,paper,GNN-Parametrized Diffusion Policies for Wireless Resource Allocation,Yigit Berkay Uslu; Samar Hadou; Shirin Saeedi Bidokhti; Alejandro Ribeiro,,,npgml2025.txt
+1,2025,paper,Turning Tabular Foundation Models into Graph Foundation Models,Dmitry Eremeev; Gleb Bazhenov; Oleg Platonov; Artem Babenko; Liudmila Prokhorenkova,,,npgml2025.txt
+1,2025,paper,Generating Directed Graphs with Dual Attention and Asymmetric Encoding,Alba Carballo Castro; Manuel Madeira; Yiming QIN; Dorina Thanou; Pascal Frossard,,,npgml2025.txt
+1,2025,paper,Interpretable Regime Trajectories via Generative Graph State-Space Models,Jeremy Baffou; Adrien Depeursinge; Dorina Thanou,,,npgml2025.txt
+1,2025,paper,Transferability of Graph Transformers with Convolutional Positional Encodings,Javier Porras-Valenzuela; Zhiyang Wang; Xiaotao Shang; Alejandro Ribeiro,,,npgml2025.txt
+1,2025,paper,Multi-view Graph Condensation via Tensor Decomposition,Nicolas Roque dos Santos; Dawon Ahn; Diego Minatel; Alneu de Andrade Lopes; Vagelis Papalexakis,,,npgml2025.txt
+1,2025,paper,CR-Graphormer: From Cascades to Tokens via Mesoscopic Graph Rewiring,Meher Chaitanya Pindiprolu; My Le; Luana Ruiz,,,npgml2025.txt
+1,2025,paper,Graph Semi-Supervised Learning for Point Classification on Data Manifolds,Caio Deberaldini Netto; Zhiyang Wang; Luana Ruiz,,,npgml2025.txt
+1,2025,paper,A scalable platform to build the data layer of knowledge graph AI,Lucas Vittor; Iñaki Arango; Ayush Noori; Joaquin Polonuer; Marinka Zitnik,,,npgml2025.txt
+1,2025,paper,Efficient and Expressive Graph Neural Networks,Monika Varshney; Tanima Dutta,,,npgml2025.txt
+1,2025,paper,Staleness-based Subgraph Sampling for Training GNNs on Large-Scale Graphs,Limei Wang; Si Zhang; Hanqing Zeng; Hao Wu; Zhigang Hua; Kaveh Hassani; Andrey Malevich; Bo Long; Shuiwang Ji,,,npgml2025.txt
+1,2025,paper,Laplacian-Guided Denoising Graph Diffusion for Graph Learning with an Adaptive Prior,Seoyoon Kim; Hyemin Jung; Woohyung Lim,,,npgml2025.txt
+1,2025,paper,MINAR: Mechanistic Interpretability for Neural Algorithmic Reasoning,Jesse He; Helen Jenne; Max Vargas; Davis Brown; Gal Mishne; Yusu Wang; Henry Kvinge,,,npgml2025.txt
+1,2025,paper,Nonlinear Laplacians Improve Signed-Directed Graph Learning,Ali Parviz; Yuichi Yoshida,,,npgml2025.txt
+1,2025,paper,Diffusion-Generated Social Graphs Enhance Bot Detection,Alec Laprevotte; Ryan Lin; Siddhartha Ojha,,,npgml2025.txt
+1,2025,paper,G1: Teaching LLMs to Reason on Graphs with Reinforcement Learning,Xiaojun Guo; Ang Li; Yifei Wang; Stefanie Jegelka; Yisen Wang,,,npgml2025.txt
+1,2025,session,Talks and panels,,,,npgml2025.txt
+1,2025,invited,Talk,Yusu Wang,Talks and panels,,npgml2025.txt
+1,2025,talk,The GNN as a Low-Pass Filter: A Spectral Perspective on Achieving Stability in Neural PDE Solvers,Peilin Rao,Talks and panels,,npgml2025.txt
+1,2025,talk,When Curvature Beats Dimension: Euclidean Limits and Hyperbolic Design Rules for Trees,Sarwesh Rauniyar,Talks and panels,,npgml2025.txt
+1,2025,talk,Fundamental Limits of Local Graph-neural-networks on High-Girth Graphs,Kalyan Cherukuri,Talks and panels,,npgml2025.txt
+1,2025,talk,Semantic Priors for Drug–Drug Interaction Prediction Using Compact Graph Encoders,Annika Viswesh,Talks and panels,,npgml2025.txt
+1,2025,talk,Foundations for Robust yet Simple Sparse Hierarchical Pooling: A New Perspective on Sparse Graph Pooling,Sarith Imaduwage,Talks and panels,,npgml2025.txt
+1,2025,panel,Panel Discussion,Xiaowen Dong; Soledad Villar; Tom Palczewski,Talks and panels,,npgml2025.txt
+1,2025,session,Organizers,,,,npgml2025.txt
+1,2025,talk,Organizing committee,Zhiyang Wang (organizer); Juan Cervino (organizer); Luana Ruiz (organizer); Alejandro Ribeiro (organizer); Stefanie Jegelka (organizer); Charilaos Kanatsoulis (organizer),Organizers,,npgml2025.txt

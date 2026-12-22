@@ -1,0 +1,25 @@
+# Touch Processing 2023, held with NeurIPS 2023
+# source: https://neurips.cc/virtual/2023/workshop/66515 (read 2026-12-22)
+Tactile Active Texture Recognition With Vision-Based Tactile Sensors | Alina Boehm; Tim Schneider {Tim Schneider Dblpagxcbea}; Boris Belousov {Boris Belousov Dblpbjbxghcg}; Alap Kshirsagar {Alap Kshirsagar Dblpcdhxigif}; Lisa Lin; Katja Doerschner {Katja Doerschner Dblpdcxheaj}; Knut Drewing {Knut Drewing Dblpjexbfbj}; Constantin Rothkopf {Constantin Rothkopf Dblphbxffff}; Jan Peters {Jan Peters Dblppxjanpetersb}
+Tactile Sensing for Stable Object Placing | Luca Lach {Luca Lach Dblpchhxaija}; Niklas Funk {Niklas Funk Dblpcajxjffg}; Georgia Chalvatzaki {Georgia Chalvatzaki Dblpbefxddde}; Robert Haschke {Robert Haschke Dblpaixedbi}; Jan Peters {Jan Peters Dblppxjanpetersb}; Helge Ritter {Helge Ritter Dblprxhritter}
+Transferring Tactile-based Continuous Force Control Policies from Simulation to Robot | Luca Lach {Luca Lach Dblpchhxaija}; Robert Haschke {Robert Haschke Dblpaixedbi}; Davide Tateo {Davide Tateo Dblpcbexaiai}; Jan Peters {Jan Peters Dblppxjanpetersb}; Helge Ritter {Helge Ritter Dblprxhritter}; Júlia Borràs {Júlia Borràs Dblpdixfejj}; Carme Torras {Carme Torras Dblptxcarmetorras}
+An Embodied Biomimetic Model of Tactile Perception | Luke Burguete; Thom Griffith {Thom Griffith Dblpbfixcfhg}; Nathan F Lepora {Nathan F Lepora Dblphgxbaaba}
+Attention for Robot Touch: Tactile Saliency Prediction for Robust Sim-to-Real Tactile Control | Yijiong Lin {Yijiong Lin Dblpcdhxiihf}; Mauro Comi {Mauro Comi Dblpciexjhje}; Alex Church {Alex Church Dblpcbixafcf}; Dandan Zhang {Dandan Zhang Dblphexgdfjyb}; Nathan F Lepora {Nathan F Lepora Dblphgxbaaba}
+Bi-Touch: Bimanual Tactile Manipulation with Sim-to-Real Deep Reinforcement Learning | Yijiong Lin {Yijiong Lin Dblpcdhxiihf}; Alex Church {Alex Church Dblpcbixafcf}; Max Yang {Max Yang Dblpdecxbfdb}; Haoran Li {Haoran Li Dblpfaxbaadiybd}; John Lloyd {John Lloyd Dblpjaxcgi}; Dandan Zhang {Dandan Zhang Dblphexgdfjyb}; Nathan F Lepora {Nathan F Lepora Dblphgxbaaba}
+Robot Synesthesia: In-Hand Manipulation with Visuotactile Sensing | Ying Yuan {Ying Yuan Dblpjexfgfg}; Haichuan Che {Haichuan Che Dblpdaexefcd}; Yuzhe Qin {Yuzhe Qin Dblpcebxjddh}; Binghao Huang {Binghao Huang Dblpdcexcehf}; Zhao-Heng Yin {Zhao-Heng Yin Dblpcgexjggb}; YI WU {YI WU Dblpeexdgieybd}; Xiaolong Wang {Xiaolong Wang Dblpjbxjfcye}
+TouchSDF: A DeepSDF Approach for 3D Shape Reconstruction Using Vision-Based Tactile Sensing | Mauro Comi {Mauro Comi Dblpciexjhje}; Yijiong Lin {Yijiong Lin Dblpcdhxiihf}; Alex Church {Alex Church Dblpcbixafcf}; Laurence Aitchison {Laurence Aitchison Dblpbffxbjbi}; Nathan F Lepora {Nathan F Lepora Dblphgxbaaba}
+MimicTouch: Learning Human's Control Strategy with Multi-Modal Tactile Feedback | Kelin Yu {Kelin Yu Dblpddjxgjfe}; Yunhai Han {Yunhai Han Dblpchgxgbcg}; Matthew Zhu {Matthew Zhu Dblpcgjxjdfj}; Ye Zhao {Ye Zhao Dblphcxgbeeyc}
+Blind Robotic Grasp Stability Estimation Based on Tactile Measurements and Natural Language Prompts | Jan-Malte Giannikos; Oliver Kroemer {Oliver Kroemer Dblpaexhhed}; David Leins; Alexandra Moringen {Alexandra Moringen Dblpbhjxdghb}
+ViHOPE: Visuotactile In-Hand Object 6D Pose Estimation with Shape Completion | Hongyu Li {Hongyu Li Dblphcxcgdjyd}; Snehal Dikhale {Snehal Dikhale Dblpdbgxjhgh}; Soshi Iba {Soshi Iba Dblpecxgfbe}; Nawid Jamali {Nawid Jamali Dblpidxidgj}
+Curved Tactile Sensor Simulation with Hydroelastic Contacts in MuJoCo | Florian Patzelt {Florian Patzelt Dblpbiexhiij}; David Leins; Robert Haschke {Robert Haschke Dblpaixedbi}
+@session Talks and panels |
+@talk Neuromorphic Touch: from sensing to perception | Chiara Bartolozzi {Chiara Bartolozzi Dblpeixdah}
+@talk Multi-Sensory Neural Objects: Modeling, Datasets, and Applications | Jiajun Wu
+@talk Hand Morphology from Tactile Sensing with Spatial Deep Learning for Dexterous Tasks | Satoshi Funabashi {Satoshi Funabashi Dblpbhdxgagj}
+@talk Ted Adelson - Building fingers and hands with vision-based tactile sensing | Edward Adelson {Edward Adelson Dblphdxbed}
+@talk Nathan Lepora - Progress in real, simulated and sim2real optical tactile sensing | Nathan F Lepora {Nathan F Lepora Dblphgxbaaba}
+@talk Using touch to create human-like intelligence in general-purpose robots | Jeremy Fishel {Jeremy Fishel Dblpdggxgaie}
+@talk Tactile perception for human-robot systems | Veronica Santos {Veronica Santos Dblpdjaxgiec}
+@talk Haptic Intelligence | Katherine J. Kuchenbecker {Katherine J. Kuchenbecker Dblpkxkatherinejkuchenbecker}
+@session Organizers |
+@talk Organizing committee | Roberto Calandra {Roberto Calandra Dblpbbixicdj} [organizer]; Haozhi Qi {Haozhi Qi Dblpbjaxhiac} [organizer]; Mike Lambeta {Mike Lambeta Dblpbicxhbba} [organizer]; Perla Maiolino {Perla Maiolino Dblpacxjjef} [organizer]; Yasemin Bekiroglu {Yasemin Bekiroglu Dblpgcxjjed} [organizer]; Jitendra Malik {Jitendra Malik Dblpfixcjee} [organizer]

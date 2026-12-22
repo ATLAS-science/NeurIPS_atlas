@@ -1,0 +1,27 @@
+# Beyond Backpropagation 2020, held with NeurIPS 2020
+# source: https://neurips.cc/virtual/2020/workshop/16108 (read 2026-12-22)
+Orals 1.1: Randomized Automatic Differentiation | Deniz Oktay {Deniz Oktay Dblpbjbxegfe}; Nick McGreivy {Nick McGreivy Dblpchaxifha}; Alex Beatson {Alex Beatson Dblpbfhxgffj}; Ryan Adams {Ryan Adams Dblpdcxjaj}
+Orals 1.2: ZORB: A Derivative-Free Backpropagation Algorithm for Neural Networks | Varun Ranganathan {Varun Ranganathan Dblpcbfxdjih}; Alex Lewandowski {Alex Lewandowski Dblpchjxdbde}
+Orals 2.2: Hardware Beyond Backpropagation: a Photonic Co-Processor for Direct Feedback Alignmen | Julien Launay {Julien Launay Dblpcecxjcje}; Iacopo Poli {Iacopo Poli Dblpccaxeccj}; Laurent Daudet {Laurent Daudet Dblpeixgjef}; Florent Krzakala {Florent Krzakala Dblpcfxbcic}
+@session Talks and panels |
+@invited Bastiaan Veeling | Bas Veeling {Bas Veeling Dblpcccxbjae}
+@invited Talk | Olivier Teytaud {Olivier Teytaud Dblpfdxcfie}
+@invited Talk | Karl Friston {Karl Friston Dblpjcxiei}
+@invited Talk | Yoshua Bengio {Yoshua Bengio Dblpfgxjfd}
+@invited Danielle Bassett | Danielle S Bassett {Danielle S Bassett Dblpgixbahef}
+@invited Talk | David Duvenaud {David Duvenaud Dblpigxjdia}
+@invited Talk | Cristina Savin {Cristina Savin Dblpcdxbaicj}
+@talk Introduction: Bastiaan Veeling | Mateusz Malinowski {Mateusz Malinowski Dblpbaxdefb}
+@talk Introduction: Olivier Teytaud | Sindy Löwe {Sindy Löwe Dblpccdxehea}
+@talk Introduction: Karl Friston | Mateusz Malinowski {Mateusz Malinowski Dblpbaxdefb}
+@talk Introduction: Yoshua Bengio | Anna Choromanska {Anna Choromanska Dblpffxbbdfc}
+@talk Introduction: Danielle Bassett | Anna Choromanska {Anna Choromanska Dblpffxbbdfc}
+@talk Introduction: Oral 1.1 and Oral 1.2 | Viorica Patraucean {Viorica Patraucean Dblpcbxigbi}
+@talk Introduction: Oral 2.1 and Oral 2.2 | Viorica Patraucean {Viorica Patraucean Dblpcbxigbi}
+@talk Orals 2.1: Policy Manifold Search for Improving Diversity-based Neuroevolution | Nemanja Rakicevic {Nemanja Rakicevic Dblpbhcxhjcd}
+@talk Introduction: David Duvenaud | Yanping Huang {Yanping Huang Dblpaaxbabae}
+@talk Introduction: Cristina Savin | Yanping Huang {Yanping Huang Dblpaaxbabae}
+@panel Panel discussion 1 | Bas Veeling {Bas Veeling Dblpcccxbjae}; Olivier Teytaud {Olivier Teytaud Dblpfdxcfie}; Karl Friston {Karl Friston Dblpjcxiei}; Sindy Löwe {Sindy Löwe Dblpccdxehea}; Mateusz Malinowski {Mateusz Malinowski Dblpbaxdefb}
+@panel Panel discussion 2 | Danielle S Bassett {Danielle S Bassett Dblpgixbahef}; Yoshua Bengio {Yoshua Bengio Dblpfgxjfd}; Cristina Savin {Cristina Savin Dblpcdxbaicj}; David Duvenaud {David Duvenaud Dblpigxjdia}; Anna Choromanska {Anna Choromanska Dblpffxbbdfc}; Yanping Huang {Yanping Huang Dblpaaxbabae}
+@session Organizers |
+@talk Organizing committee | Mateusz Malinowski {Mateusz Malinowski Dblpbaxdefb} [organizer]; Grzegorz Swirszcz {Grzegorz Swirszcz Dblpfexgdeb} [organizer]; Viorica Patraucean {Viorica Patraucean Dblpcbxigbi} [organizer]; Marco Gori {Marco Gori Dblpgxmarcogori} [organizer]; Yanping Huang {Yanping Huang Dblpaaxbabae} [organizer]; Sindy Löwe {Sindy Löwe Dblpccdxehea} [organizer]; Anna Choromanska {Anna Choromanska Dblpffxbbdfc} [organizer]

@@ -1,0 +1,36 @@
+# DLDE 2022, held with NeurIPS 2022
+# source: https://neurips.cc/virtual/2022/workshop/49987 (read 2026-12-22)
+Provable Active Learning of Neural Networks for Parametric PDEs | Aarshvi Gajjar {Aarshvi Gajjar Dblpchfxjjde}; Chinmay Hegde {Chinmay Hegde Dblpdjxcafg}; Christopher Musco {Christopher Musco Dblpbejxcced}
+PIXEL: Physics-Informed Cell Representations for Fast and Accurate PDE Solvers | Namgyu Kang {Namgyu Kang Dblpbdbxjbhf}; Byeonghyeon Lee {Byeonghyeon Lee Dblpdcfxeebi}; Youngjoon Hong {Youngjoon Hong Dblpbbjxbchg}; Seok-Bae Yun {Seok-Bae Yun Dblpbccxgcfc}; Eunbyung Park {Eunbyung Park Dblpjcxjhch}
+Bridging the Gap Between Coulomb GAN and Gradient-regularized WGAN | Siddarth Asokan {Siddarth Asokan Dblpchhxffdc}; Chandra Seelamantula {Chandra Seelamantula Dblpbfxfgdh}
+How PINNs cheat: Predicting chaotic motion of a double pendulum | Sophie Steger {Sophie Steger Dblpdajxfhic}; Franz M. Rohrhofer {Franz M. Rohrhofer Dblpciexjecb}; Bernhard Geiger {Bernhard Geiger Dblpgjxfegj}
+Blind Drifting: Diffusion models with a linear SDE drift term for blind image restoration tasks | Simon Welker {Simon Welker Dblpdajxiffe}; Henry Chapman {Henry Chapman Dblpjbxjjji}; Timo Gerkmann {Timo Gerkmann Dblpfhxee}
+A Universal Abstraction for Hierarchical Hopfield Networks | Benjamin Hoover {Benjamin Hoover Dblpcfaxjebc}; Duen Horng Chau {Duen Horng Chau Dblpbaxcgha}; Hendrik Strobelt {Hendrik Strobelt Dblpghxhfch}; Dmitry Krotov {Dmitry Krotov Dblpbicxcdeb}
+On the impact of larger batch size in the training of Physics Informed Neural Networks | Shyam Sankaran {Shyam Sankaran Dblpcghxdedb}; Hanwen Wang {Hanwen Wang Dblpgcxbbdbg}; Leonardo Ferreira Guilhoto {Leonardo Ferreira Guilhoto Dblpdbaxbhdd}; Paris Perdikaris {Paris Perdikaris Dblpbiaxjbeb}
+PDE-GCN: Novel Architectures for Graph Neural Networks Motivated by Partial Differential Equations | Moshe Eliasof {Moshe Eliasof Dblpcdjxgaae}; Eldad Haber {Eldad Haber Dblpdexfhbi}; Eran Treister {Eran Treister Dblpccxbadie}
+A Neural ODE Interpretation of Transformer Layers | Yaofeng Zhong {Yaofeng Zhong Dblpcbdxdaha}; Tongtao Zhang {Tongtao Zhang Dblpeixbafhe}; Amit Chakraborty {Amit Chakraborty Dblpacxdibf}; Biswadip Dey {Biswadip Dey Dblpdfxibdh}
+Separable PINN: Mitigating the Curse of Dimensionality in Physics-Informed Neural Networks | Junwoo Cho {Junwoo Cho Dblpdbbxdiee}; Seungtae Nam {Seungtae Nam Dblpdcbxaabj}; Hyunmo Yang {Hyunmo Yang Dblpdcbxcgec}; Seok-Bae Yun {Seok-Bae Yun Dblpbccxgcfc}; Youngjoon Hong {Youngjoon Hong Dblpbbjxbchg}; Eunbyung Park {Eunbyung Park Dblpjcxjhch}
+LiFe-net: Data-driven Modelling of Time-dependent Temperatures and Charging Statistics Of Tesla’s LiFePo4 EV Battery | Jeyhun Rustamov {Jeyhun Rustamov Dblpddgxdcgj}; Luisa Fennert {Luisa Fennert Dblpddgxbhdf}; Nico Hoffmann {Nico Hoffmann Dblpbfcxcdff}
+Neural Latent Dynamics Models | Nicola Farenga {Nicola Farenga Dblpddcxbcgi}; Stefania Fresca {Stefania Fresca Dblpcfgxfcie}; Andrea Manzoni {Andrea Manzoni Dblpbcgxaeej}
+Optimal Control of PDEs Using Physics-Informed Neural Networks | Saviz Mowlavi {Saviz Mowlavi Dblpccdxejhc}; Saleh Nabi {Saleh Nabi Dblpbjcxdcba}
+Physics Informed Symbolic Networks | Ritam Majumdar {Ritam Majumdar Dblpdcexfgba}; Vishal Jadhav {Vishal Jadhav Dblpdcexfefi}; Anirudh Deodhar {Anirudh Deodhar Dblpdbjxghdi}; Shirish Karande {Shirish Karande Dblpbdgxidhh}; Lovekesh Vig {Lovekesh Vig Dblpbgxeffj}; Venkataramana Runkana {Venkataramana Runkana Dblpahxiiad}
+Evaluating Error Bound for Physics-Informed Neural Networks on Linear Dynamical Systems | Shuheng Liu {Shuheng Liu Dblpcdjxiidgyb}; Xiyue Huang {Xiyue Huang Dblpifxfgah}; Pavlos Protopapas {Pavlos Protopapas Dblpgfxbaha}
+Learning flows of control systems | Miguel Aguiar {Miguel Aguiar Dblpcidxcfei}; Amritam Das {Amritam Das Dblpcdbxbdbb}; Karl H. Johansson {Karl H. Johansson Dblpedfxahdb}
+Efficient Robustness Verification of Neural Ordinary Differential Equations | Mustafa Zeqiri {Mustafa Zeqiri Dblpdbfxeceg}; Mark Müller; Marc Fischer {Marc Fischer Dblpdhxjdhdyc}; Martin Vechev {Martin Vechev Dblpjdxcbij}
+Structure preserving neural networks based on ODEs | Davide Murari {Davide Murari Dblpcigxfbcb}; Elena Celledoni {Elena Celledoni Dblpchxeiii}; Brynjulf Owren {Brynjulf Owren Dblpbjxhaaj}; Carola-Bibiane Schönlieb {Carola-Bibiane Schönlieb Dblpahxibie}; Ferdia Sherry {Ferdia Sherry Dblpcedxdcic}
+Learned 1-D advection solver to accelerate air quality modeling | Manho Park {Manho Park Dblpcgaxefaf}; Zhonghua Zheng {Zhonghua Zheng Dblpbicxaafb}; Nicole Riemer {Nicole Riemer Dblpcedxbfai}; Christopher Tessum
+A PINN Approach to Symbolic Differential Operator Discovery with Sparse Data | Brydon Eastman {Brydon Eastman Dblpddgxdeif}; Lena Podina {Lena Podina Dblpdcjxeabb}; Mohammad Kohandel {Mohammad Kohandel Dblpajxjjdj}
+Modular Flows: Differential Molecular Generation | Yogesh Verma {Yogesh Verma Dblpciexcbff}; Samuel Kaski {Samuel Kaski Dblpgexficg}; Markus Heinonen {Markus Heinonen Dblpccxhhaj}; Vikas Garg {Vikas Garg Dblpcixiggd}
+Turning Normalizing Flows into Monge Maps with Geodesic Gaussian Preserving Flows | Guillaume Morel {Guillaume Morel Dblpdexdafg}; Lucas Drumetz {Lucas Drumetz Dblpbiaxgcgg}; Nicolas Courty {Nicolas Courty Dblphexecbj}; François Rousseau {François Rousseau Dblpfgxghijyc}; Simon Benaïchouche {Simon Benaïchouche Dblpcjgxehaa}
+Numerical integrators for learning dynamical systems from noisy data | Håkon Noren {Håkon Noren Dblpdecxchjf}; Sølve Eidnes {Sølve Eidnes Dblpcahxjbbb}; Elena Celledoni {Elena Celledoni Dblpchxeiii}
+Experimental study of Neural ODE training with adaptive solver for dynamical systems modeling | Alexandre Allauzen {Alexandre Allauzen Dblpfexibgd}; Thiago Petrilli Maffei Dardis {Thiago Petrilli Maffei Dardis Dblpdddxbdac}; Hannah De Oliveira Plath {Hannah De Oliveira Plath Dblpdddxagge}
+Hamiltonian Neural Koopman Operator | Jingdong Zhang {Jingdong Zhang Dblpbgdxaabfyb}; Qunxi Zhu {Qunxi Zhu Dblpcbjxhhec}; Wei LIN {Wei LIN Dblpjjxcgejyd}
+torchode: A Parallel ODE Solver for PyTorch | Marten Lienen {Marten Lienen Dblpbjcxdegi}; Stephan Günnemann {Stephan Günnemann Dblpedxdabb}
+@session Talks and panels |
+@invited Talk | Yang Song
+@invited Talk | Rose Yu {Rose Yu Dblpbgexhdbe}
+@invited Talk | Christopher Rackauckas {Christopher Rackauckas Dblpccdxgaia}
+@talk Solving Singular Liouville Equations Using Deep Learning | Yuxiang Ji {Yuxiang Ji Dblpdbixfjch}
+@talk Learning Ordinary Differential Equations with the Line Integral Loss Function | Albert Johannessen
+@session Organizers |
+@talk Organizing committee | Michael Poli {Michael Poli Dblpceixhfdi} [organizer]; Winnie Xu {Winnie Xu Dblpcifxgfga} [organizer]; Estefany Kelly Buchanan {Estefany Kelly Buchanan Dblpciaxbbji} [organizer]; Maryam Hosseini {Maryam Hosseini Dblpbeexhhed} [organizer]; Luca Celotti {Luca Celotti Dblpcbaxcgea} [organizer]; Martin Magill {Martin Magill Dblpccdxfhia} [organizer]; Ermal Rrapaj {Ermal Rrapaj Dblpdaixcedc} [organizer]; Qiyao Wei {Qiyao Wei Dblpdchxdbcb} [organizer]; Stefano Massaroli {Stefano Massaroli Dblpcefxfibc} [organizer]; Patrick Kidger {Patrick Kidger Dblpcebxhcgc} [organizer]; Archis Joglekar {Archis Joglekar Dblpchjxehgc} [organizer]; Animesh Garg {Animesh Garg Dblpbcdxfhci} [organizer]; David Duvenaud {David Duvenaud Dblpigxjdia} [organizer]

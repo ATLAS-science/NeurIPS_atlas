@@ -1,0 +1,381 @@
+edition,year,kind,title,people,session,track,programme
+1,2015,session,Organizers,,,,drl2015.txt
+1,2015,talk,Organizing committee,Pieter Abbeel (organizer); John Schulman (organizer); Satinder Singh (organizer); David Silver (organizer),Organizers,,drl2015.txt
+2,2016,session,Organizers,,,,drl2016.txt
+2,2016,talk,Organizing committee,David Silver (organizer); Satinder Singh (organizer); Pieter Abbeel (organizer); Peter Chen (organizer),Organizers,,drl2016.txt
+3,2017,session,Organizers,,,,drl2017.txt
+3,2017,talk,Organizing committee,Pieter Abbeel (organizer); Yan Duan (organizer); David Silver (organizer); Satinder Singh (organizer); Junhyuk Oh (organizer); Rein Houthooft (organizer),Organizers,,drl2017.txt
+4,2018,session,Organizers,,,,drl2018.txt
+4,2018,talk,Organizing committee,Pieter Abbeel (organizer); David Silver (organizer); Satinder Singh (organizer); Joelle Pineau (organizer); Joshua Achiam (organizer); Rein Houthooft (organizer); Aravind Srinivas (organizer),Organizers,,drl2018.txt
+5,2019,session,Organizers,,,,drl2019.txt
+5,2019,talk,Organizing committee,Pieter Abbeel (organizer); Chelsea Finn (organizer); Joelle Pineau (organizer); David Silver (organizer); Satinder Singh (organizer); Joshua Achiam (organizer); Carlos Florensa (organizer); Christopher Grimm (organizer); Haoran Tang (organizer); Vivek Veeriah (organizer),Organizers,,drl2019.txt
+6,2020,paper,Learning Functionally Decomposed Hierarchies for Continuous Control Tasks with Path Planning,Sammy Christen; Lukas Jendele; Emre Aksan; Otmar Hilliges,,,drl2020.txt
+6,2020,paper,Maximum Reward Formulation In Reinforcement Learning,Vijaya Sai Krishna Gottipati; Yashaswi Pathak; Rohan Nuttall; Sahir; Raviteja Chunduru; Ahmed Touati; Sriram Ganapathi; Matthew Taylor; Sarath Chandar,,,drl2020.txt
+6,2020,paper,Accelerating Reinforcement Learning with Learned Skill Priors,Karl Pertsch; Youngwoon Lee; Joseph Lim,,,drl2020.txt
+6,2020,paper,Asymmetric self-play for automatic goal discovery in robotic manipulation,OpenAI Robotics; Matthias Plappert; Raul Sampedro; Tao Xu; Ilge Akkaya; Vineet Kosaraju; Peter Welinder; Ruben D'Sa; Arthur Petron; Henrique Ponde; Alex Paino; Hyeonwoo Noh Noh; Lilian Weng; Qiming Yuan; Casey Chu; Wojciech Zaremba,,,drl2020.txt
+6,2020,paper,Mirror Descent Policy Optimization,Manan Tomar; Lior Shani; Yonathan Efroni; Mohammad Ghavamzadeh,,,drl2020.txt
+6,2020,paper,Planning from Pixels using Inverse Dynamics Models,Keiran Paster; Sheila McIlraith; Jimmy Ba,,,drl2020.txt
+6,2020,paper,MaxEnt RL and Robust Control,Benjamin Eysenbach; Sergey Levine,,,drl2020.txt
+6,2020,paper,Reset-Free Lifelong Learning with Skill-Space Planning,Kevin Lu; Aditya Grover; Pieter Abbeel; Igor Mordatch,,,drl2020.txt
+6,2020,paper,NeurIPS RL Competitions: MineRL,William Guss; Stephanie Milani,,,drl2020.txt
+6,2020,session,Talks and panels,,,,drl2020.txt
+6,2020,invited,"PierreYves Oudeyer ""Machines that invent their own problems: Towards open-ended learning of skills",Pierre-Yves Oudeyer,Talks and panels,,drl2020.txt
+6,2020,invited,Autonomous navigation of stratospheric balloons using reinforcement learning,Marc Bellemare,Talks and panels,,drl2020.txt
+6,2020,invited,Grounded Simulation Learning for Sim2Real with Connections to Off-Policy Reinforcement Learning,Peter Stone,Talks and panels,,drl2020.txt
+6,2020,invited,Alchemy: A Benchmark Task Distribution for Meta-Reinforcement Learning Research,Matt Botvinick,Talks and panels,,drl2020.txt
+6,2020,invited,We used RL but…. Did it work?!,Susan Murphy,Talks and panels,,drl2020.txt
+6,2020,invited,Model-based Deep Reinforcement Learning for Robotic Systems,Anusha Nagabandi,Talks and panels,,drl2020.txt
+6,2020,invited,Learning Offline from Observation,Ashley Edwards,Talks and panels,,drl2020.txt
+6,2020,invited,Deep Reinforcement Learning for Physical Human-Robot Interaction,Karen Liu,Talks and panels,,drl2020.txt
+6,2020,talk,NeurIPS RL Competitions: Flatland challenge,Sharada Mohanty,Talks and panels,,drl2020.txt
+6,2020,talk,NeurIPS RL Competitions: Learning to run a power network,Antoine Marot,Talks and panels,,drl2020.txt
+6,2020,talk,NeurIPS RL Competitions: Procgen challenge,Sharada Mohanty,Talks and panels,,drl2020.txt
+6,2020,panel,Panel discussion,Pierre-Yves Oudeyer; Marc Bellemare; Peter Stone; Matt Botvinick; Susan Murphy; Anusha Nagabandi; Ashley Edwards; Karen Liu; Pieter Abbeel,Talks and panels,,drl2020.txt
+6,2020,session,Organizers,,,,drl2020.txt
+6,2020,talk,Organizing committee,Pieter Abbeel (organizer); Chelsea Finn (organizer); Joelle Pineau (organizer); David Silver (organizer); Satinder Singh (organizer); Coline Devin (organizer); Misha Laskin (organizer); Kimin Lee (organizer); Janarthanan Rajendran (organizer); Vivek Veeriah (organizer),Organizers,,drl2020.txt
+7,2021,paper,Implicit Behavioral Cloning,Pete Florence; Corey Lynch; Andy Zeng; Oscar Ramirez; Ayzaan Wahid; Laura Downs; Adrian Wong; Igor Mordatch; Jonathan Tompson,,,drl2021.txt
+7,2021,paper,DR3: Value-Based Deep Reinforcement Learning Requires Explicit Regularization,Aviral Kumar; Rishabh Agarwal; Tengyu Ma; Aaron Courville; George Tucker; Sergey Levine,,,drl2021.txt
+7,2021,paper,HyAR: Addressing Discrete-Continuous Action Reinforcement Learning via Hybrid Action Representation,Boyan Li; Hongyao Tang; YAN ZHENG; Jianye Hao; Pengyi Li; Zhaopeng Meng; LI Wang,,,drl2021.txt
+7,2021,paper,Benchmarking the Spectrum of Agent Capabilities,Danijar Hafner,,,drl2021.txt
+7,2021,paper,Adaptive Scheduling of Data Augmentation for Deep Reinforcement Learning,Byungchan Ko; Jungseul Ok,,,drl2021.txt
+7,2021,paper,Offline Meta-Reinforcement Learning with Online Self-Supervision,Vitchyr Pong; Ashvin Nair; Laura Smith; Catherine Huang; Sergey Levine,,,drl2021.txt
+7,2021,paper,NeurIPS RL Competitions Results Presentations,Rohin Shah; Liam Paull; Tabitha Lee; Tim Rocktäschel; Heinrich Kuttler; Sharada Mohanty; Manuel Wuethrich,,,drl2021.txt
+7,2021,paper,Self-Imitation Learning from Demonstrations,Georgiy Pshikhachev; Dmitry Ivanov; Vladimir Egorov; Aleksei Shpilman,,,drl2021.txt
+7,2021,paper,Understanding and Preventing Capacity Loss in Reinforcement Learning,Clare Lyle; Mark Rowland; Will Dabney,,,drl2021.txt
+7,2021,paper,Variance-Seeking Meta-Exploration to Handle Out-of-Distribution Tasks,Yashvir Singh Grewal; Sarah Goodwin,,,drl2021.txt
+7,2021,paper,A Closer Look at Gradient Estimators with Reinforcement Learning as Inference,Jonathan Lavington; Michael Teng; Mark Schmidt; Frank Wood,,,drl2021.txt
+7,2021,paper,From One Hand to Multiple Hands: Imitation Learning for Dexterous Manipulation from Single-Camera Teleoperation,Yuzhe Qin; Hao Su; Xiaolong Wang,,,drl2021.txt
+7,2021,paper,Attention-based Partial Decoupling of Policy and Value for Generalization in Reinforcement Learning,Nasik Muhammad Nafi; Creighton Glasscock; William Hsu,,,drl2021.txt
+7,2021,paper,Imitation Learning from Observations under Transition Model Disparity,Tanmay Gangwani; Yuan Zhou; Jian Peng,,,drl2021.txt
+7,2021,paper,Vision-Guided Quadrupedal Locomotion in the Wild with Multi-Modal Delay Randomization,Minghao Zhang; Ruihan Yang; Yuzhe Qin; Xiaolong Wang,,,drl2021.txt
+7,2021,paper,Learning from demonstrations with SACR2: Soft Actor-Critic with Reward Relabeling,Jesús Bujalance Martín; Raphael Chekroun; Fabien Moutarde,,,drl2021.txt
+7,2021,paper,Plan Better Amid Conservatism: Offline Multi-Agent Reinforcement Learning with Actor Rectification,Ling Pan; Longbo Huang; Tengyu Ma; Huazhe Xu,,,drl2021.txt
+7,2021,paper,Generalisation in Lifelong Reinforcement Learning through Logical Composition,Geraud Nangue Tasse; Steven James; Benjamin Rosman,,,drl2021.txt
+7,2021,paper,DreamerPro: Reconstruction-Free Model-Based Reinforcement Learning with Prototypical Representations,Fei Deng; Ingook Jang; Sungjin Ahn,,,drl2021.txt
+7,2021,paper,Temporal-Difference Value Estimation via Uncertainty-Guided Soft Updates,Litian Liang; Yaosheng Xu; Stephen McAleer; Dailin Hu; Alexander Ihler; Pieter Abbeel; Roy Fox,,,drl2021.txt
+7,2021,paper,Improving Actor-Critic Reinforcement Learning via Hamiltonian Monte Carlo Method,Duo Xu; Faramarz Fekri,,,drl2021.txt
+7,2021,paper,Learning Vision-Guided Quadrupedal Locomotion End-to-End with Cross-Modal Transformers,Ruihan Yang; Minghao Zhang; Nicklas Hansen; Huazhe Xu; Xiaolong Wang,,,drl2021.txt
+7,2021,paper,Look Closer: Bridging Egocentric and Third-Person Views with Transformers for Robotic Manipulation,Rishabh Jangir; Nicklas Hansen; Xiaolong Wang,,,drl2021.txt
+7,2021,paper,Learning Value Functions from Undirected State-only Experience,Matthew Chang; Arjun Gupta; Saurabh Gupta,,,drl2021.txt
+7,2021,paper,Target Entropy Annealing for Discrete Soft Actor-Critic,Yaosheng Xu; Dailin Hu; Litian Liang; Stephen McAleer; Pieter Abbeel; Roy Fox,,,drl2021.txt
+7,2021,paper,Learning Action Translator for Meta Reinforcement Learning on Sparse-Reward Tasks,Yijie Guo; Qiucheng Wu; Honglak Lee,,,drl2021.txt
+7,2021,paper,Follow the Object: Curriculum Learning for Manipulation Tasks with Imagined Goals,Ozsel Kilinc; Giovanni Montana,,,drl2021.txt
+7,2021,paper,The Reflective Explorer: Online Meta-Exploration from Offline Data in Realistic Robotic Tasks,Rafael Rafailov; Tianhe Yu; Avi Singh; Mariano Phielipp; Chelsea Finn,,,drl2021.txt
+7,2021,paper,BLAST: Latent Dynamics Models from Bootstrapping,Keiran Paster; Lev McKinney; Sheila McIlraith; Jimmy Ba,,,drl2021.txt
+7,2021,paper,Value Function Spaces: Skill-Centric State Abstractions for Long-Horizon Reasoning,Dhruv Shah; Ted Xiao; Alexander Toshev; Sergey Levine; brian ichter,,,drl2021.txt
+7,2021,paper,Count-Based Temperature Scheduling for Maximum Entropy Reinforcement Learning,Dailin Hu; Pieter Abbeel; Roy Fox,,,drl2021.txt
+7,2021,paper,Data Sharing without Rewards in Multi-Task Offline Reinforcement Learning,Tianhe Yu; Aviral Kumar; Yevgen Chebotar; Chelsea Finn; Sergey Levine; Karol Hausman,,,drl2021.txt
+7,2021,paper,StarCraft II Unplugged: Large Scale Offline Reinforcement Learning,Michael Mathieu; Sherjil Ozair; Srivatsan Srinivasan; Caglar Gulcehre; Shangtong Zhang; Ray Jiang; Tom Paine; Konrad Żołna; Julian Schrittwieser; David Choi; Petko I Georgiev; Daniel Toyama; Roman Ring; Igor Babuschkin; Timo Ewalds; Aaron van den Oord; Wojciech Czarnecki; Nando de Freitas; Oriol Vinyals,,,drl2021.txt
+7,2021,paper,Learning Robust Dynamics through Variational Sparse Gating,Arnav Kumar Jain; Shivakanth Sujit; Shruti Joshi; Vincent Michalski; Danijar Hafner; Samira Ebrahimi Kahou,,,drl2021.txt
+7,2021,paper,Should I Run Offline Reinforcement Learning or Behavioral Cloning?,Aviral Kumar; Joey Hong; Anikait Singh; Sergey Levine,,,drl2021.txt
+7,2021,paper,Deep RePReL--Combining Planning and Deep RL for acting in relational domains,Harsha Kokel; Arjun Manoharan; Sriraam Natarajan; Balaraman Ravindran; Prasad Tadepalli,,,drl2021.txt
+7,2021,paper,Fast Inference and Transfer of Compositional Task for Few-shot Task Generalization,Sungryull Sohn; Hyunjae Woo; Jongwook Choi; Izzeddin Gur; Aleksandra Faust; Honglak Lee,,,drl2021.txt
+7,2021,paper,Benchmark for Out-of-Distribution Detection in Deep Reinforcement Learning,Aaqib Parvez Mohammed; Matias Valdenegro-Toro,,,drl2021.txt
+7,2021,paper,Learning from Guided Play: A Scheduled Hierarchical Approach for Improving Exploration in Adversarial Imitation Learning,Trevor Ablett; Bryan Chan; Jonathan Kelly,,,drl2021.txt
+7,2021,paper,Off-Policy Correction For Multi-Agent Reinforcement Learning,Michał Zawalski; Błażej Osiński; Henryk Michalewski; Piotr Miłoś,,,drl2021.txt
+7,2021,paper,Bayesian Exploration for Lifelong Reinforcement Learning,Haotian Fu; Shangqun Yu; Michael Littman; George Konidaris,,,drl2021.txt
+7,2021,paper,A Modern Self-Referential Weight Matrix That Learns to Modify Itself,Kazuki Irie; Imanol Schlag; Róbert Csordás; Jürgen Schmidhuber,,,drl2021.txt
+7,2021,paper,Distributional Decision Transformer for Offline Hindsight Information Matching,Hiroki Furuta; Yutaka Matsuo; Shixiang (Shane) Gu,,,drl2021.txt
+7,2021,paper,Offline Policy Selection under Uncertainty,Mengjiao (Sherry) Yang; Bo Dai; Ofir Nachum; George Tucker; Dale Schuurmans,,,drl2021.txt
+7,2021,paper,Learning Transferable Motor Skills with Hierarchical Latent Mixture Policies,Dushyant Rao; Fereshteh Sadeghi; Leonard Hasenclever; Markus Wulfmeier; Martina Zambelli; Giulia Vezzani; Dhruva Tirumala; Yusuf Aytar; Josh Merel; Nicolas Heess; Raia Hadsell,,,drl2021.txt
+7,2021,paper,Wish you were here: Hindsight Goal Selection for long-horizon dexterous manipulation,Todor Davchev; Oleg Sushkov; Jean-Baptiste Regli; Stefan Schaal; Yusuf Aytar; Markus Wulfmeier; Jonathan Scholz,,,drl2021.txt
+7,2021,paper,Continuously Discovering Novel Strategies via Reward-Switching Policy Optimization,Zihan Zhou; Wei Fu; Bingliang Zhang; Yi Wu,,,drl2021.txt
+7,2021,paper,Neighborhood Mixup Experience Replay: Local Convex Interpolation for Improved Sample Efficiency in Continuous Control Tasks,Ryan Sander; Wilko Schwarting; Tim Seyde; Igor Gilitschenski; Sertac Karaman; Daniela Rus,,,drl2021.txt
+7,2021,paper,Cross-Domain Imitation Learning via Optimal Transport,Arnaud Fickinger; Samuel Cohen; Stuart J Russell; Brandon Amos,,,drl2021.txt
+7,2021,paper,Lifting the veil on hyper-parameters for value-baseddeep reinforcement learning,João Madeira Araújo; Johan Obando Ceron; Pablo Samuel Castro,,,drl2021.txt
+7,2021,paper,Reward Uncertainty for Exploration in Preference-based Reinforcement Learning,Xinran Liang; Katherine Shu; Kimin Lee; Pieter Abbeel,,,drl2021.txt
+7,2021,paper,TransDreamer: Reinforcement Learning with Transformer World Models,Jaesik Yoon; Yi-Fu Wu; Sungjin Ahn,,,drl2021.txt
+7,2021,paper,Learning Parameterized Task Structure for Generalization to Unseen Entities,Anthony Liu; Sungryull Sohn; Honglak Lee,,,drl2021.txt
+7,2021,paper,The Effects of Reward Misspecification: Mapping and Mitigating Misaligned Models,Alexander Pan; Kush Bhatia; Jacob Steinhardt,,,drl2021.txt
+7,2021,paper,Learning a Subspace of Policies for Online Adaptation in Reinforcement Learning,Jean-Baptiste Gaya; Laure Soulier; Ludovic Denoyer,,,drl2021.txt
+7,2021,paper,Adaptively Calibrated Critic Estimates for Deep Reinforcement Learning,Nicolai Dorka; Joschka Boedecker; Wolfram Burgard,,,drl2021.txt
+7,2021,paper,Discriminator-Weighted Offline Imitation Learning from Suboptimal Demonstrations,Haoran Xu; Xianyuan Zhan; Honglei Yin,,,drl2021.txt
+7,2021,paper,Task-driven Discovery of Perceptual Schemas for Generalization in Reinforcement Learning,Wilka Carvalho Carvalho; Andrew Lampinen; Kyriacos Nikiforou; Felix Hill; Murray Shanahan,,,drl2021.txt
+7,2021,paper,Meta Arcade: A Configurable Environment Suite for Deep Reinforcement Learning and Meta-Learning,Edward Staley; Jared Markowitz; Kapil Katyal,,,drl2021.txt
+7,2021,paper,Hindsight Foresight Relabeling for Meta-Reinforcement Learning,Michael Wan; Jian Peng; Tanmay Gangwani,,,drl2021.txt
+7,2021,paper,CIC: Contrastive Intrinsic Control for Unsupervised Skill Discovery,Misha Laskin; Hao Liu; Xue Bin Peng; Denis Yarats; Aravind Rajeswaran; Pieter Abbeel,,,drl2021.txt
+7,2021,paper,Continuous Control With Ensemble Deep Deterministic Policy Gradients,Piotr Januszewski; Mateusz Olko; Michał Królikowski; Jakub Swiatkowski; Marcin Andrychowicz; Łukasz Kuciński; Piotr Miłoś,,,drl2021.txt
+7,2021,paper,What Would the Expert $do(\cdot)$?: Causal Imitation Learning,Gokul Swamy; Sanjiban Choudhury; James Bagnell; Steven Wu,,,drl2021.txt
+7,2021,paper,Grounding Aleatoric Uncertainty in Unsupervised Environment Design,Minqi Jiang; Michael Dennis; Jack Parker-Holder; Andrei Lupu; Heinrich Kuttler; Edward Grefenstette; Tim Rocktäschel; Jakob Foerster,,,drl2021.txt
+7,2021,paper,SURF: Semi-supervised Reward Learning with Data Augmentation for Feedback-efficient Preference-based Reinforcement Learning,Jongjin Park; Younggyo Seo; Jinwoo Shin; Honglak Lee; Pieter Abbeel; Kimin Lee,,,drl2021.txt
+7,2021,paper,Task-Induced Representation Learning,Jun Yamada; Karl Pertsch; Anisha Gunjal; Joseph Lim,,,drl2021.txt
+7,2021,paper,OVD-Explorer: A General Information-theoretic Exploration Approach for Reinforcement Learning,Jinyi Liu; Zhi Wang; YAN ZHENG; Jianye Hao; Junjie Ye; Chenjia Bai; Pengyi Li,,,drl2021.txt
+7,2021,paper,GrASP: Gradient-Based Affordance Selection for Planning,Vivek Veeriah; Zeyu Zheng; Richard L Lewis; Satinder Singh,,,drl2021.txt
+7,2021,paper,Beyond Target Networks: Improving Deep $Q$-learning with Functional Regularization,Alexandre Piche; Joseph Marino; Gian Maria Marconi; Valentin Thomas; Chris Pal; Mohammad Emtiyaz Khan,,,drl2021.txt
+7,2021,paper,No DICE: An Investigation of the Bias-Variance Tradeoff in Meta-Gradients,Risto Vuorio; Jacob Beck; Greg Farquhar; Jakob Foerster; Shimon Whiteson,,,drl2021.txt
+7,2021,paper,Block Contextual MDPs for Continual Learning,Shagun Sodhani; Franziska Meier; Joelle Pineau; Amy Zhang,,,drl2021.txt
+7,2021,paper,PFPN: Continuous Control of Physically Simulated Characters using Particle Filtering Policy Network,Pei Xu; Ioannis Karamouzas,,,drl2021.txt
+7,2021,paper,Recurrent Off-policy Baselines for Memory-based Continuous Control,Zhihan Yang; Nguyen Hai,,,drl2021.txt
+7,2021,paper,A Framework for Efficient Robotic Manipulation,Albert Zhan; Ruihan Zhao; Lerrel Pinto; Pieter Abbeel; Misha Laskin,,,drl2021.txt
+7,2021,paper,Transfer RL across Observation Feature Spaces via Model-Based Regularization,Yanchao Sun; Ruijie Zheng; Xiyao Wang; Andrew Cohen; Furong Huang,,,drl2021.txt
+7,2021,paper,Embodiment perspective of reward definition for behavioural homeostasis,Naoto Yoshida; Yasuo Kuniyoshi,,,drl2021.txt
+7,2021,paper,Communication-Efficient Actor-Critic Methods for Homogeneous Markov Games,Dingyang Chen; Yile Li; Qi Zhang,,,drl2021.txt
+7,2021,paper,URLB: Unsupervised Reinforcement Learning Benchmark,Misha Laskin; Denis Yarats; Hao Liu; Kimin Lee; Albert Zhan; Kevin Lu; Catherine Cang; Lerrel Pinto; Pieter Abbeel,,,drl2021.txt
+7,2021,paper,Offline Reinforcement Learning with In-sample Q-Learning,Ilya Kostrikov; Ashvin Nair; Sergey Levine,,,drl2021.txt
+7,2021,paper,Wasserstein Distance Maximizing Intrinsic Control,Ishan Durugkar; Steven Hansen; Stephen Spencer; Volodymyr Mnih,,,drl2021.txt
+7,2021,paper,Augmenting Reinforcement Learning with Behavior Primitives for Diverse Manipulation Tasks,Soroush Nasiriany; Huihan Liu; Yuke Zhu,,,drl2021.txt
+7,2021,paper,Strength Through Diversity: Robust Behavior Learning via Mixture Policies,Tim Seyde; Wilko Schwarting; Igor Gilitschenski; Markus Wulfmeier; Daniela Rus,,,drl2021.txt
+7,2021,paper,Long-Term Credit Assignment via Model-based Temporal Shortcuts,Michel Ma; Pierluca D'Oro; Yoshua Bengio; Pierre-Luc Bacon,,,drl2021.txt
+7,2021,paper,C-Planning: An Automatic Curriculum for Learning Goal-Reaching Tasks,Tianjun Zhang; Benjamin Eysenbach; Russ Salakhutdinov; Sergey Levine; Joseph Gonzalez,,,drl2021.txt
+7,2021,paper,General Characterization of Agents by States they Visit,Anssi Kanervisto; Ville Hautamäki,,,drl2021.txt
+7,2021,paper,TARGETED ENVIRONMENT DESIGN FROM OFFLINE DATA,Izzeddin Gur; Ofir Nachum; Aleksandra Faust,,,drl2021.txt
+7,2021,paper,GPU-Podracer: Scalable and Elastic Library for Cloud-Native Deep Reinforcement Learning,Xiao-Yang Liu; Zhuoran Yang; Zhaoran Wang; Anwar Walid; Jian Guo; Michael Jordan,,,drl2021.txt
+7,2021,paper,Behavior Predictive Representations for Generalization in Reinforcement Learning,Siddhant Agarwal; Aaron Courville; Rishabh Agarwal,,,drl2021.txt
+7,2021,paper,Fast and Data-Efficient Training of Rainbow: an Experimental Study on Atari,Dominik Schmidt; Thomas Schmied,,,drl2021.txt
+7,2021,paper,Policy Gradients Incorporating the Future,David Venuto; Elaine Lau; Doina Precup; Ofir Nachum,,,drl2021.txt
+7,2021,paper,TempoRL: Temporal Priors for Exploration in Off-Policy Reinforcement Learning,Marco Bagatella; Sammy Christen; Otmar Hilliges,,,drl2021.txt
+7,2021,paper,Dynamic Mirror Descent based Model Predictive Control for Accelerating Robot Learning,Utkarsh A Mishra; Soumya Samineni; Shalabh Bhatnagar; Shishir N Y,,,drl2021.txt
+7,2021,paper,Exploring through Random Curiosity with General Value Functions,Aditya Ramesh; Louis Kirsch; Sjoerd van Steenkiste; Jürgen Schmidhuber,,,drl2021.txt
+7,2021,paper,Maximum Entropy Model-based Reinforcement Learning,Oleg Svidchenko; Aleksei Shpilman,,,drl2021.txt
+7,2021,paper,Exponential Family Model-Based Reinforcement Learning via Score Matching,Gene Li; Junbo Li; Nathan Srebro; Zhaoran Wang; Zhuoran Yang,,,drl2021.txt
+7,2021,paper,Imitation Learning from Pixel Observations for Continuous Control,Samuel Cohen; Brandon Amos; Marc Deisenroth; Mikael Henaff; Eugene Vinitsky; Denis Yarats,,,drl2021.txt
+7,2021,paper,Covariate Shift of Latent Confounders in Imitation and Reinforcement Learning,Guy Tennenholtz; Assaf Hallak; Gal Dalal; Shie Mannor; Gal Chechik; Uri Shalit,,,drl2021.txt
+7,2021,paper,Latent Geodesics of Model Dynamics for Offline Reinforcement Learning,Guy Tennenholtz; Nir Baram; Shie Mannor,,,drl2021.txt
+7,2021,paper,An Empirical Study of Non-Uniform Sampling in Off-Policy Reinforcement Learning for Continuous Control,Nicholas Ioannidis; Jonathan Lavington; Mark Schmidt,,,drl2021.txt
+7,2021,paper,On Using Hamiltonian Monte Carlo Sampling for Reinforcement Learning Problems in High-dimension,Udari Madhushani; Biswadip Dey; Naomi Leonard; Amit Chakraborty,,,drl2021.txt
+7,2021,paper,Skill Preferences: Learning to Extract and Execute Robotic Skills from Human Feedback,Xiaofei Wang; Kimin Lee; Kourosh Hakhamaneshi; Pieter Abbeel; Misha Laskin,,,drl2021.txt
+7,2021,paper,That Escalated Quickly: Compounding Complexity by Editing Levels at the Frontier of Agent Capabilities,Jack Parker-Holder; Minqi Jiang; Michael Dennis; Mikayel Samvelyan; Jakob Foerster; Edward Grefenstette; Tim Rocktäschel,,,drl2021.txt
+7,2021,paper,The Information Geometry of Unsupervised Reinforcement Learning,Benjamin Eysenbach; Russ Salakhutdinov; Sergey Levine,,,drl2021.txt
+7,2021,paper,Mismatched No More: Joint Model-Policy Optimization for Model-Based RL,Benjamin Eysenbach; Alexander Khazatsky; Sergey Levine; Russ Salakhutdinov,,,drl2021.txt
+7,2021,paper,Graph Backup: Data Efficient Backup Exploiting Markovian Data,zhengyao Jiang; Tianjun Zhang; Robert Kirk; Tim Rocktäschel; Edward Grefenstette,,,drl2021.txt
+7,2021,paper,Unsupervised Learning of Temporal Abstractions using Slot-based Transformers,Anand Gopalakrishnan; Kazuki Irie; Jürgen Schmidhuber; Sjoerd van Steenkiste,,,drl2021.txt
+7,2021,paper,Modern Hopfield Networks for Return Decomposition for Delayed Rewards,Michael Widrich; Markus Hofmarcher; Vihang Patil; Angela Bitto; Sepp Hochreiter,,,drl2021.txt
+7,2021,paper,Learning Two-Player Mixture Markov Games: Kernel Function Approximation and Correlated Equilibrium,Chris Junchi Li; Dongruo Zhou; Quanquan Gu; Michael Jordan,,,drl2021.txt
+7,2021,paper,Interactive Robust Policy Optimization for Multi-Agent Reinforcement Learning,Videh Nema; Balaraman Ravindran,,,drl2021.txt
+7,2021,paper,Stability Analysis in Mixed-Autonomous Traffic with Deep Reinforcement Learning,Dongsu Lee; Minhae Kwon,,,drl2021.txt
+7,2021,paper,Understanding the Effects of Dataset Composition on Offline Reinforcement Learning,Kajetan Schweighofer; Markus Hofmarcher; Marius-Constantin Dinu; Philipp Renz; Angela Bitto; Vihang Patil; Sepp Hochreiter,,,drl2021.txt
+7,2021,paper,Learning Efficient Multi-Agent Cooperative Visual Exploration,Chao Yu; Jiaxuan Gao; Huazhong Yang; Yu Wang; Yi Wu,,,drl2021.txt
+7,2021,paper,Mean-Variance Efficient Reinforcement Learning by Expected Quadratic Utility Maximization,Masahiro Kato; Kei Nakagawa; Kenshi Abe; Tetsuro Morimura,,,drl2021.txt
+7,2021,paper,Learning compositional tasks from language instructions,Lajanugen Logeswaran; Wilka Carvalho Carvalho; Honglak Lee,,,drl2021.txt
+7,2021,paper,Large Scale Coordination Transfer for Cooperative Multi-Agent Reinforcement Learning,Ethan Wang; Binghong Chen; Le Song,,,drl2021.txt
+7,2021,paper,Return Dispersion as an Estimator of Learning Potential for Prioritized Level Replay,Iryna Korshunova; Minqi Jiang; Jack Parker-Holder; Tim Rocktäschel; Edward Grefenstette,,,drl2021.txt
+7,2021,paper,Status-quo policy gradient in Multi-Agent Reinforcement Learning,Pinkesh Badjatiya; Mausoom Sarkar; Nikaash Puri; Jayakumar Subramanian; Abhishek Sinha; Siddharth Singh; Balaji Krishnamurthy,,,drl2021.txt
+7,2021,paper,Deep Reinforcement Learning Explanation via Model Transforms,Sarah Keren; Yoav Kolumbus; Jeffrey S Rosenschein; David Parkes; Mira Finkelstein,,,drl2021.txt
+7,2021,paper,A Meta-Gradient Approach to Learning Cooperative Multi-Agent Communication Topology,Qi Zhang; Dingyang Chen,,,drl2021.txt
+7,2021,paper,A Family of Cognitively Realistic Parsing Environments for Deep Reinforcement Learning,Adrian Brasoveanu; Rohan Pandey; Maximilian Alfano-Smith,,,drl2021.txt
+7,2021,paper,OstrichRL: A Musculoskeletal Ostrich Simulation to Study Bio-mechanical Locomotion,Vittorio La Barbera; Fabio Pardo; Yuval Tassa; Petar Kormushev; John Hutchinson,,,drl2021.txt
+7,2021,paper,Hybrid Imitative Planning with Geometric and Predictive Costs in Offroad Environments,Daniel Shin; Dhruv Shah; Ali Agha; Nicholas Rhinehart; Sergey Levine,,,drl2021.txt
+7,2021,paper,Accelerated Deep Reinforcement Learning of Terrain-Adaptive Locomotion Skills,Khaled Refaat; Kai Ding,,,drl2021.txt
+7,2021,paper,CoMPS: Continual Meta Policy Search,Glen Berseth; Zhiwei Zhang; Grace Zhang; Chelsea Finn; Sergey Levine,,,drl2021.txt
+7,2021,paper,Continuous Control with Action Quantization from Demonstrations,Robert Dadashi; Leonard Hussenot; Damien Vincent; Anton Raichuk; Matthieu Geist; Olivier Pietquin,,,drl2021.txt
+7,2021,paper,Investigation of Independent Reinforcement Learning Algorithms in Multi-Agent Environments,Ken Ming Lee; Sriram Ganapathi; Mark Crowley,,,drl2021.txt
+7,2021,paper,Expert Human-Level Driving in Gran Turismo Sport Using Deep Reinforcement Learning with Image-based Representation,Ryuji Imamura; Takuma Seno; Kenta Kawamoto; Michael Spranger,,,drl2021.txt
+7,2021,paper,MHER: Model-based Hindsight Experience Replay,Yang Rui; Meng Fang; Lei Han; Yali Du; Feng Luo; Xiu Li,,,drl2021.txt
+7,2021,paper,On the Transferability of Deep-Q Networks,Matthia Sabatelli; Pierre Geurts,,,drl2021.txt
+7,2021,paper,Skill-based Meta-Reinforcement Learning,Taewook Nam; Shao-Hua Sun; Karl Pertsch; Sung Ju Hwang; Joseph Lim,,,drl2021.txt
+7,2021,paper,Introducing Symmetries to Black Box Meta Reinforcement Learning,Louis Kirsch; Sebastian Flennerhag; Hado van Hasselt; Abram Friesen; Junhyuk Oh; Yutian Chen,,,drl2021.txt
+7,2021,paper,A Graph Policy Network Approach for Volt-Var Control in Power Distribution Systems,Xian Yeow Lee; Soumik Sarkar,,,drl2021.txt
+7,2021,paper,Robust Robotic Control from Pixels using Contrastive Recurrent State-Space Models,Nitish Srivastava; Walter Talbott; Shuangfei Zhai; Joshua Susskind,,,drl2021.txt
+7,2021,paper,Component Transfer Learning for Deep RL Based on Abstract Representations,Geoffrey Driessel; Vincent Francois-Lavet,,,drl2021.txt
+7,2021,paper,ShinRL: A Library for Evaluating RL Algorithms from Theoretical and Practical Perspectives,Toshinori Kitamura; Ryo Yonetani,,,drl2021.txt
+7,2021,paper,Behavioral Priors and Dynamics Models: Improving Performance and Domain Transfer in Offline RL,Catherine Cang; Aravind Rajeswaran; Pieter Abbeel; Misha Laskin,,,drl2021.txt
+7,2021,paper,Conservative and Adaptive Penalty for Model-Based Safe Reinforcement Learning,Jason Yecheng Ma; Andrew Shen; Osbert Bastani; Dinesh Jayaraman,,,drl2021.txt
+7,2021,paper,Math Programming based Reinforcement Learning for Multi-Echelon Inventory Management,Pavithra Harsha; Ashish Jagmohan; Jayant Kalagnanam; Brian Quanz; Divya Singhvi,,,drl2021.txt
+7,2021,paper,Implicitly Regularized RL with Implicit Q-values,Nino Vieillard; Marcin Andrychowicz; Anton Raichuk; Olivier Pietquin; Matthieu Geist,,,drl2021.txt
+7,2021,paper,Towards Automatic Actor-Critic Solutions to Continuous Control,Jake Grigsby; Jin Yong Yoo; Yanjun Qi,,,drl2021.txt
+7,2021,paper,Transferring Dexterous Manipulation from GPU Simulation to a Remote Real-World Trifinger,Arthur Allshire; Mayank Mittal; Varun Lodaya; Viktor Makoviychuk; Denys Makoviichuk; Felix Widmaier; Manuel Wuethrich; Stefan Bauer; Ankur Handa; Animesh Garg,,,drl2021.txt
+7,2021,paper,Hierarchical Few-Shot Imitation with Skill Transition Models,Kourosh Hakhamaneshi; Ruihan Zhao; Albert Zhan; Pieter Abbeel; Misha Laskin,,,drl2021.txt
+7,2021,paper,Accelerating Robotic Reinforcement Learning via Parameterized Action Primitives,Murtaza Dalal; Deepak Pathak; Russ Salakhutdinov,,,drl2021.txt
+7,2021,paper,Who Is the Strongest Enemy? Towards Optimal and Efficient Evasion Attacks in Deep RL,Yanchao Sun; Ruijie Zheng; Yongyuan Liang; Furong Huang,,,drl2021.txt
+7,2021,paper,Automatic Curricula via Expert Demonstrations,Siyu Dai; Andreas Hofmann; Brian Williams,,,drl2021.txt
+7,2021,paper,Mastering Visual Continuous Control: Improved Data-Augmented Reinforcement Learning,Denis Yarats; Rob Fergus; Alessandro Lazaric; Lerrel Pinto,,,drl2021.txt
+7,2021,paper,Policy Optimization via Optimal Policy Evaluation,Alberto Maria Metelli; Samuele Meta; Marcello Restelli,,,drl2021.txt
+7,2021,paper,A Consciousness-Inspired Planning Agent for Model-Based Reinforcement Learning,Mingde Zhao; Zhen Liu; Sitao Luan; Shuyuan Zhang; Doina Precup; Yoshua Bengio,,,drl2021.txt
+7,2021,paper,Discriminator Augmented Model-Based Reinforcement Learning,Allan Zhou; Archit Sharma; Chelsea Finn,,,drl2021.txt
+7,2021,session,Talks and panels,,,,drl2021.txt
+7,2021,invited,"In praise of folly: Goals, play, and human cognition",Laura Schulz,Talks and panels,,drl2021.txt
+7,2021,invited,Signal to Symbol (via Skills),George Konidaris,Talks and panels,,drl2021.txt
+7,2021,invited,Understanding Deep Value Estimation,Dale Schuurmans,Talks and panels,,drl2021.txt
+7,2021,invited,Reinforcement Learning as a Data Sponge,Karol Hausman,Talks and panels,,drl2021.txt
+7,2021,invited,Natural and Artificial Reinforcement Learning,Kenji Doya,Talks and panels,,drl2021.txt
+7,2021,talk,Wilka Carvalho,Wilka Carvalho Carvalho,Talks and panels,,drl2021.txt
+7,2021,talk,Talk,Sergey Levine,Talks and panels,,drl2021.txt
+7,2021,session,Organizers,,,,drl2021.txt
+7,2021,talk,Organizing committee,Pieter Abbeel (organizer); Chelsea Finn (organizer); David Silver (organizer); Matthew Taylor (organizer); Martha White (organizer); Srijita Das (organizer); Yuqing Du (organizer); Andrew Patterson (organizer); Manan Tomar (organizer); Olivia Watkins (organizer),Organizers,,drl2021.txt
+8,2022,paper,ESCHER: ESCHEWING IMPORTANCE SAMPLING IN GAMES BY COMPUTING A HISTORY VALUE FUNCTION TO ESTIMATE REGRET,Stephen McAleer; Gabriele Farina; Marc Lanctot; Tuomas Sandholm,,,drl2022.txt
+8,2022,paper,Towards Universal Visual Reward and Representation via Value-Implicit Pre-Training,Jason Yecheng Ma; Shagun Sodhani; Dinesh Jayaraman; Osbert Bastani; Vikash Kumar; Amy Zhang,,,drl2022.txt
+8,2022,paper,Is Model Ensemble Necessary? Model-based RL via a Single Model with Lipschitz Regularized Value Function,Ruijie Zheng; Xiyao Wang; Huazhe Xu; Furong Huang,,,drl2022.txt
+8,2022,paper,Offline Q-learning on Diverse Multi-Task Data Both Scales And Generalizes,Aviral Kumar; Rishabh Agarwal; XINYANG GENG; George Tucker; Sergey Levine,,,drl2022.txt
+8,2022,paper,Transformers are Sample-Efficient World Models,Vincent Micheli; Eloi Alonso; François Fleuret,,,drl2022.txt
+8,2022,paper,Scaling Laws for a Multi-Agent Reinforcement Learning Model,Oren Neumann; Claudius Gros,,,drl2022.txt
+8,2022,paper,Talk,Ilya Kostrikov; Aviral Kumar,,,drl2022.txt
+8,2022,paper,Learning Dexterous Manipulation from Exemplar Object Trajectories and Pre-Grasps,Sudeep Dasari; Vikash Kumar,,,drl2022.txt
+8,2022,paper,Neural All-Pairs Shortest Path for Reinforcement Learning,Cristina Pinneri; Georg Martius; Andreas Krause,,,drl2022.txt
+8,2022,paper,VI2N: A Network for Planning Under Uncertainty based on Value of Information,Samantha Johnson; Michael Buice; Koosha Khalvati,,,drl2022.txt
+8,2022,paper,Efficient Multi-Horizon Learning for Off-Policy Reinforcement Learning,Raja Farrukh Ali; Nasik Muhammad Nafi; Kevin Duong; William Hsu,,,drl2022.txt
+8,2022,paper,Analyzing the Sensitivity to Policy-Value Decoupling in Deep Reinforcement Learning Generalization,Nasik Muhammad Nafi; Raja Farrukh Ali; William Hsu,,,drl2022.txt
+8,2022,paper,Lagrangian Model Based Reinforcement Learning,Adithya Ramesh; Balaraman Ravindran,,,drl2022.txt
+8,2022,paper,Noisy Symbolic Abstractions for Deep RL: A case study with Reward Machines,Andrew Li; Zizhao Chen; Pashootan Vaezipoor; Toryn Klassen; Rodrigo Toro Icarte; Sheila McIlraith,,,drl2022.txt
+8,2022,paper,Towards A Unified Policy Abstraction Theory and Representation Learning Approach in Markov Decision Processes,Min Zhang; Hongyao Tang; Jianye Hao; YAN ZHENG,,,drl2022.txt
+8,2022,paper,Informative rewards and generalization in curriculum learning,Rahul Siripurapu; Vihang Patil; Kajetan Schweighofer; Marius-Constantin Dinu; Markus Holzleitner; Hamid Eghbalzadeh; Luis Ferro; Thomas Schmied; Michael Kopp; Sepp Hochreiter,,,drl2022.txt
+8,2022,paper,Generalizable Point Cloud Reinforcement Learning for Sim-to-Real Dexterous Manipulation,Yuzhe Qin; Binghao Huang; Zhao-Heng Yin; Hao Su; Xiaolong Wang,,,drl2022.txt
+8,2022,paper,CLUTR: Curriculum Learning via Unsupervised Task Representation Learning,Abdus Salam Azad; Izzeddin Gur; Aleksandra Faust; Pieter Abbeel; Ion Stoica,,,drl2022.txt
+8,2022,paper,The Emphatic Approach to Average-Reward Policy Evaluation,Jiamin He; Yi Wan; Rupam Mahmood,,,drl2022.txt
+8,2022,paper,Learning Exploration Policies with View-based Intrinsic Rewards,Yijie Guo; Yao Fu; Run Peng; Honglak Lee,,,drl2022.txt
+8,2022,paper,Scaling Covariance Matrix Adaptation MAP-Annealing to High-Dimensional Controllers,Bryon Tjanaka; Matthew Fontaine; Aniruddha Kalkar; Stefanos Nikolaidis,,,drl2022.txt
+8,2022,paper,Policy Aware Model Learning via Transition Occupancy Matching,Jason Yecheng Ma; Kausik Sivakumar; Osbert Bastani; Dinesh Jayaraman,,,drl2022.txt
+8,2022,paper,On The Fragility of Learned Reward Functions,Lev McKinney; Yawen Duan; Adam Gleave; David Krueger,,,drl2022.txt
+8,2022,paper,Temporary Goals for Exploration,Haoyang Xu; Jimmy Ba; Silviu Pitis; Harris Chan,,,drl2022.txt
+8,2022,paper,Revisiting Bellman Errors for Offline Model Selection,Joshua Zitovsky; Daniel de Marchi; Rishabh Agarwal; Michael Kosorok,,,drl2022.txt
+8,2022,paper,Unleashing The Potential of Data Sharing in Ensemble Deep Reinforcement Learning,Zhixuan Lin; Pierluca D& x27 Oro; Evgenii Nikishin; Aaron Courville,,,drl2022.txt
+8,2022,paper,What Makes Certain Pre-Trained Visual Representations Better for Robotic Learning?,Kyle Hsu; Tyler Lum; Ruohan Gao; Shixiang (Shane) Gu; Jiajun Wu; Chelsea Finn,,,drl2022.txt
+8,2022,paper,Curiosity in Hindsight,Daniel Jarrett; Corentin Tallec; Florent Altché; Thomas Mesnard; Remi Munos; Michal Valko,,,drl2022.txt
+8,2022,paper,"Train Offline, Test Online: A Real Robot Learning Benchmark",Gaoyue Zhou; Victoria Dean; Mohan Kumar Srirama; Aravind Rajeswaran; Jyothish Pari; Kyle Hatch; Aryan Jain; Tianhe Yu; Pieter Abbeel; Lerrel Pinto; Chelsea Finn; Abhinav Gupta,,,drl2022.txt
+8,2022,paper,A Framework for Predictable Actor-Critic Control,Josiah Coad; James Ault; Jeff Hykin; Guni Sharon,,,drl2022.txt
+8,2022,paper,Ensemble based uncertainty estimation with overlapping alternative predictions,Dirk Eilers; Felippe Schmoeller Roza; Karsten Roscher,,,drl2022.txt
+8,2022,paper,Offline Reinforcement Learning on Real Robot with Realistic Data Sources,Gaoyue Zhou; Liyiming Ke; Siddhartha Srinivasa; Abhinav Gupta; Aravind Rajeswaran; Vikash Kumar,,,drl2022.txt
+8,2022,paper,Feasible Adversarial Robust Reinforcement Learning for Underspecified Environments,JB Lanier; Stephen McAleer; Pierre Baldi; Roy Fox,,,drl2022.txt
+8,2022,paper,Training Equilibria in Reinforcement Learning,Lauro Langosco; David Krueger; Adam Gleave,,,drl2022.txt
+8,2022,paper,"A Unified Approach to Reinforcement Learning, Quantal Response Equilibria, and Two-Player Zero-Sum Games",Samuel Sokota; Ryan D'Orazio; J. Zico Kolter; Nicolas Loizou; Marc Lanctot; Ioannis Mitliagkas; Noam Brown; Christian Kroer,,,drl2022.txt
+8,2022,paper,Replay Buffer With Local Forgetting for Adaptive Deep Model-Based Reinforcement Learning,Ali Rahimi-Kalahroudi; Janarthanan Rajendran; Ida Momennejad; Harm Van Seijen; Sarath Chandar,,,drl2022.txt
+8,2022,paper,Confidence-Conditioned Value Functions for Offline Reinforcement Learning,Joey Hong; Aviral Kumar; Sergey Levine,,,drl2022.txt
+8,2022,paper,Aggressive Q-Learning with Ensembles: Achieving Both High Sample Efficiency and High Asymptotic Performance,Yanqiu Wu; Xinyue Chen; Che Wang; Yiming Zhang; Keith Ross,,,drl2022.txt
+8,2022,paper,Integrating Episodic and Global Bonuses for Efficient Exploration,Mikael Henaff; Minqi Jiang; Roberta Raileanu,,,drl2022.txt
+8,2022,paper,Deconfounded Imitation Learning,Risto Vuorio; Pim de Haan; Johann Brehmer; Hanno Ackermann; Daniel Dijkman; Taco Cohen,,,drl2022.txt
+8,2022,paper,ABC: Adversarial Behavioral Cloning for Offline Mode-Seeking Imitation Learning,Eddy Hudson; Ishan Durugkar; Garrett Warnell; Peter Stone,,,drl2022.txt
+8,2022,paper,Human-AI Coordination via Human-Regularized Search and Learning,Hengyuan Hu; David Wu; Adam Lerer; Jakob Foerster; Noam Brown,,,drl2022.txt
+8,2022,paper,Proto-Value Networks: Scaling Representation Learning with Auxiliary Tasks,Jesse Farebrother; Joshua Greaves; Rishabh Agarwal; Charline Le Lan; Ross Goroshin; Pablo Samuel Castro; Marc Bellemare,,,drl2022.txt
+8,2022,paper,Return Augmentation gives Supervised RL Temporal Compositionality,Keiran Paster; Silviu Pitis; Sheila McIlraith; Jimmy Ba,,,drl2022.txt
+8,2022,paper,Design Process is a Reinforcement Learning Problem,Reza Kakooee; Benjamin Dillenburger,,,drl2022.txt
+8,2022,paper,Bayesian Q-learning With Imperfect Expert Demonstrations,Fengdi Che; Xiru Zhu; Doina Precup; David Meger; Gregory Dudek,,,drl2022.txt
+8,2022,paper,Efficient Deep Reinforcement Learning Requires Regulating Statistical Overfitting,Qiyang Li; Aviral Kumar; Ilya Kostrikov; Sergey Levine,,,drl2022.txt
+8,2022,paper,Pre-Training for Robots: Leveraging Diverse Multitask Data via Offline Reinforcement Learning,Anikait Singh; Aviral Kumar; Frederik Ebert; Yanlai Yang; Chelsea Finn; Sergey Levine,,,drl2022.txt
+8,2022,paper,Offline Reinforcement Learning from Heteroskedastic Data Via Support Constraints,Anikait Singh; Aviral Kumar; Quan Vuong; Yevgen Chebotar; Sergey Levine,,,drl2022.txt
+8,2022,paper,Variance Double-Down: The Small Batch Size Anomaly in Multistep Deep Reinforcement Learning,Johan Obando Ceron; Marc Bellemare; Pablo Samuel Castro,,,drl2022.txt
+8,2022,paper,Fantastic Rewards and How to Tame Them: A Case Study on Reward Learning for Task-Oriented Dialogue Systems,Yihao Feng; Shentao Yang; Shujian Zhang; Jianguo Zhang; Caiming Xiong; Mingyuan Zhou; Huan Wang,,,drl2022.txt
+8,2022,paper,In the ZONE: Measuring difficulty and progression in curriculum generation,Rose Wang; Jesse Mu; Dilip Arumugam; Natasha Jaques; Noah Goodman,,,drl2022.txt
+8,2022,paper,Better state exploration using action sequence equivalence,Nathan Grinsztajn; Toby Johnstone; Johan Ferret; philippe preux,,,drl2022.txt
+8,2022,paper,Deep Learning of Intrinsically Motivated Options in the Arcade Learning Environment,Louis Bagot; Kevin Mets; Tom De Schepper; Steven Latre,,,drl2022.txt
+8,2022,paper,Guiding Exploration Towards Impactful Actions,Vaibhav Saxena; Jimmy Ba; Danijar Hafner,,,drl2022.txt
+8,2022,paper,Domain Invariant Q-Learning for model-free robust continuous control under visual distractions,Tom Dupuis; Jaonary Rabarisoa; Quoc Cuong PHAM; David Filliat,,,drl2022.txt
+8,2022,paper,Multi-Agent Policy Transfer via Task Relationship Modeling,Rong-Jun Qin; Feng Chen; Tonghan Wang; Lei Yuan; Xiaoran Wu; Yipeng Kang; Zongzhang Zhang; Chongjie Zhang; Yang Yu,,,drl2022.txt
+8,2022,paper,Foundation Models for History Compression in Reinforcement Learning,Fabian Paischer; Thomas Adler; Andreas Radler; Markus Hofmarcher; Sepp Hochreiter,,,drl2022.txt
+8,2022,paper,A Game-Theoretic Perspective of Generalization in Reinforcement Learning,Chang Yang; RUIYU WANG; Xinrun Wang; Zhen Wang,,,drl2022.txt
+8,2022,paper,Imitating Human Behaviour with Diffusion Models,Tim Pearce; Tabish Rashid; Anssi Kanervisto; David Bignell; Mingfei Sun; Raluca Georgescu; Sergio Valcarcel Macua; Shan Zheng Tan; Ida Momennejad; Katja Hofmann; Sam Devlin,,,drl2022.txt
+8,2022,paper,EUCLID: Towards Efficient Unsupervised Reinforcement Learning with Multi-choice Dynamics Model,Yifu Yuan; Jianye Hao; Fei Ni; Yao Mu; YAN ZHENG; Yujing Hu; Jinyi Liu; Yingfeng Chen; Changjie Fan,,,drl2022.txt
+8,2022,paper,ERL-Re$^2$: Efficient Evolutionary Reinforcement Learning with Shared State Representation and Individual Policy Representation,Pengyi Li; Hongyao Tang; Jianye Hao; YAN ZHENG; Xian Fu; Zhaopeng Meng,,,drl2022.txt
+8,2022,paper,Quantization-aware Policy Distillation (QPD),Thomas Avé; Kevin Mets; Tom De Schepper; Steven Latre,,,drl2022.txt
+8,2022,paper,Fast and Precise: Adjusting Planning Horizon with Adaptive Subgoal Search,Michał Zawalski; Michał Tyrolski; Konrad Czechowski; Damian Stachura; Piotr Piękos; Tomasz Odrzygóźdź; Yuhuai Wu; Łukasz Kuciński; Piotr Miłoś,,,drl2022.txt
+8,2022,paper,Cyclophobic Reinforcement Learning,Stefan Wagner; Peter Arndt; Jan Robine; Stefan Harmeling,,,drl2022.txt
+8,2022,paper,AsymQ: Asymmetric Q-loss to mitigate overestimation bias in off-policy reinforcement learning,Qinsheng Zhang; Arjun Krishna; Sehoon Ha; Yongxin Chen,,,drl2022.txt
+8,2022,paper,Fine-tuning Offline Policies with Optimistic Action Selection,Max Sobol Mark; Ali Ghadirzadeh; Xi Chen; Chelsea Finn,,,drl2022.txt
+8,2022,paper,SEM2: Enhance Sample Efficiency and Robustness of End-to-end Urban Autonomous Driving via Semantic Masked World Model,Zeyu Gao; Yao Mu; Ruoyan Shen; Chen Chen; Yangang Ren; Jianyu Chen; Shengbo Li; Ping Luo; Yanfeng Lu,,,drl2022.txt
+8,2022,paper,Policy Architectures for Compositional Generalization in Control,Allan Zhou; Vikash Kumar; Chelsea Finn; Aravind Rajeswaran,,,drl2022.txt
+8,2022,paper,Rethinking Learning Dynamics in RL using Adversarial Networks,Ramnath Kumar; Tristan Deleu; Yoshua Bengio,,,drl2022.txt
+8,2022,paper,Look Back When Surprised: Stabilizing Reverse Experience Replay for Neural Approximation,Ramnath Kumar; Dheeraj Nagaraj,,,drl2022.txt
+8,2022,paper,Off-policy Reinforcement Learning with Optimistic Exploration and Distribution Correction,Jiachen Li; Shuo Cheng; Zhenyu Liao; Huayan Wang; William Yang Wang; Qinxun Bai,,,drl2022.txt
+8,2022,paper,to-Executable Trajectory Translation for One-Shot Task Generalization,Stone Tao; Xiaochen Li; Tongzhou Mu; Zhiao Huang; Yuzhe Qin; Hao Su,,,drl2022.txt
+8,2022,paper,Sample-Efficient Reinforcement Learning by Breaking the Replay Ratio Barrier,Pierluca D& x27 Oro; Max Schwarzer; Evgenii Nikishin; Pierre-Luc Bacon; Marc Bellemare; Aaron Courville,,,drl2022.txt
+8,2022,paper,Adversarial Policies Beat Professional-Level Go AIs,Tony Wang; Adam Gleave; Nora Belrose; Tom Tseng; Michael Dennis; Yawen Duan; Viktor Pogrebniak; Joseph Miller; Sergey Levine; Stuart J Russell,,,drl2022.txt
+8,2022,paper,VARIATIONAL REPARAMETRIZED POLICY LEARNING WITH DIFFERENTIABLE PHYSICS,Zhiao Huang; Litian Liang; Zhan Ling; Xuanlin Li; Chuang Gan; Hao Su,,,drl2022.txt
+8,2022,paper,Efficient Multi-Task Reinforcement Learning via Selective Behavior Sharing,Grace Zhang; Ayush Jain; Injune Hwang; Shao-Hua Sun; Joseph Lim,,,drl2022.txt
+8,2022,paper,Contrastive Example-Based Control,Kyle Hatch; Sarthak J Shetty; Benjamin Eysenbach; Tianhe Yu; Rafael Rafailov; Russ Salakhutdinov; Sergey Levine; Chelsea Finn,,,drl2022.txt
+8,2022,paper,A study of natural robustness of deep reinforcement learning algorithms towards adversarial perturbations,Qisai Liu; Xian Yeow Lee; Soumik Sarkar,,,drl2022.txt
+8,2022,paper,Multi-skill Mobile Manipulation for Object Rearrangement,Jiayuan Gu; Devendra Singh Chaplot; Hao Su; Jitendra Malik,,,drl2022.txt
+8,2022,paper,Visual Reinforcement Learning with Self-Supervised 3D Representations,Yanjie Ze; Nicklas Hansen; Yinbo Chen; Mohit Jain; Xiaolong Wang,,,drl2022.txt
+8,2022,paper,One-shot Visual Imitation via Attributed Waypoints and Demonstration Augmentation,Matthew Chang; Saurabh Gupta,,,drl2022.txt
+8,2022,paper,Building a Subspace of Policies for Scalable Continual Learning,Jean-Baptiste Gaya; Thang Long Doan; Lucas Page-Caccia; Laure Soulier; Ludovic Denoyer; Roberta Raileanu,,,drl2022.txt
+8,2022,paper,Skill Machines: Temporal Logic Composition in Reinforcement Learning,Geraud Nangue Tasse; Devon Jarvis; Steven James; Benjamin Rosman,,,drl2022.txt
+8,2022,paper,Learning Representations for Reinforcement Learning with Hierarchical Forward Models,Trevor McInroe; Lukas Schäfer; Stefano Albrecht,,,drl2022.txt
+8,2022,paper,In-context Reinforcement Learning with Algorithm Distillation,Misha Laskin; Luyu Wang; Junhyuk Oh; Emilio Parisotto; Stephen Spencer; Richie Steigerwald; DJ Strouse; Steven Hansen; Angelos Filos; Ethan Brooks; Maxime Gazeau; Himanshu Sahni; Satinder Singh; Volodymyr Mnih,,,drl2022.txt
+8,2022,paper,Time-Myopic Go-Explore: Learning A State Representation for the Go-Explore Paradigm,Marc Höftmann; Jan Robine; Stefan Harmeling,,,drl2022.txt
+8,2022,paper,MoDem: Accelerating Visual Model-Based Reinforcement Learning with Demonstrations,Nicklas Hansen; Yixin Lin; Hao Su; Xiaolong Wang; Vikash Kumar; Aravind Rajeswaran,,,drl2022.txt
+8,2022,paper,Scaling up and Stabilizing Differentiable Planning with Implicit Differentiation,Linfeng Zhao; Huazhe Xu; Lawson Wong,,,drl2022.txt
+8,2022,paper,Graph Inverse Reinforcement Learning from Diverse Videos,Sateesh Kumar; Jonathan Zamora; Nicklas Hansen; Rishabh Jangir; Xiaolong Wang,,,drl2022.txt
+8,2022,paper,Simple Emergent Action Representations from Multi-Task Policy Training,Pu Hua; Yubei Chen; Huazhe Xu,,,drl2022.txt
+8,2022,paper,Adversarial Cheap Talk,Chris Lu; Timon Willi; Alistair Letcher; Jakob Foerster,,,drl2022.txt
+8,2022,paper,On the Feasibility of Cross-Task Transfer with Model-Based Reinforcement Learning,yifan xu; Nicklas Hansen; Zirui Wang; Yung-Chieh Chan; Hao Su; Zhuowen Tu,,,drl2022.txt
+8,2022,paper,SPRINT: Scalable Semantic Policy Pre-training via Language Instruction Relabeling,Jesse Zhang; Karl Pertsch; Jiahui Zhang; Taewook Nam; Sung Ju Hwang; Xiang Ren; Joseph Lim,,,drl2022.txt
+8,2022,paper,Towards True Lossless Sparse Communication in Multi-Agent Systems,Seth Karten; Mycal Tucker; Siva Kailas; Katia Sycara,,,drl2022.txt
+8,2022,paper,Mastering the Game of No-Press Diplomacy via Human-Regularized Reinforcement Learning and Planning,Anton Bakhtin; David Wu; Adam Lerer; Jonathan Gray; Athul Jacob; Gabriele Farina; Alexander Miller; Noam Brown,,,drl2022.txt
+8,2022,paper,PnP-Nav: Plug-and-Play Policies for Generalizable Visual Navigation Across Robots,Dhruv Shah; Ajay Sridhar; Arjun Bhorkar; Noriaki Hirose; Sergey Levine,,,drl2022.txt
+8,2022,paper,Offline Reinforcement Learning for Customizable Visual Navigation,Dhruv Shah; Arjun Bhorkar; Hrishit Leen; Ilya Kostrikov; Nicholas Rhinehart; Sergey Levine,,,drl2022.txt
+8,2022,paper,Multi-Source Transfer Learning for Deep Model-Based Reinforcement Learning,Remo Sasso; Matthia Sabatelli; Marco Wiering,,,drl2022.txt
+8,2022,paper,Hyperbolic Deep Reinforcement Learning,Edoardo Cetin; Benjamin Chamberlain; Michael Bronstein; jonathan j hunt,,,drl2022.txt
+8,2022,paper,Investigating Multi-task Pretraining and Generalization in Reinforcement Learning,Adrien Ali Taiga; Rishabh Agarwal; Jesse Farebrother; Aaron Courville; Marc Bellemare,,,drl2022.txt
+8,2022,paper,Diffusion Policies as an Expressive Policy Class for Offline Reinforcement Learning,Zhendong Wang; jonathan j hunt; Mingyuan Zhou,,,drl2022.txt
+8,2022,paper,Efficient Exploration using Model-Based Quality-Diversity with Gradients,Bryan Lim; Manon Flageat; Antoine Cully,,,drl2022.txt
+8,2022,paper,Choreographer: Learning and Adapting Skills in Imagination,Pietro Mazzaglia; Tim Verbelen; Bart Dhoedt; Alexandre Lacoste; Sai Rajeswar Mudumba,,,drl2022.txt
+8,2022,paper,Giving Robots a Hand: Broadening Generalization via Hand-Centric Human Video Demonstrations,Moo J Kim; Jiajun Wu; Chelsea Finn,,,drl2022.txt
+8,2022,paper,Efficient Offline Policy Optimization with a Learned Model,Zichen Liu; Siyi Li; Wee Sun Lee; Shuicheng Yan; Zhongwen Xu,,,drl2022.txt
+8,2022,paper,Emergent collective intelligence from massive-agent cooperation and competition,Hanmo Chen; Stone Tao; JIAXIN CHEN; Weihan Shen; Xihui Li; Chenghui Yu; Sikai Cheng; Xiaolong Zhu; Xiu Li,,,drl2022.txt
+8,2022,paper,Distance-Sensitive Offline Reinforcement Learning,Li Jianxiong; Xianyuan Zhan; Haoran Xu; Xiangyu Zhu; Jingjing Liu; Ya-Qin Zhang,,,drl2022.txt
+8,2022,paper,Uncertainty-Driven Exploration for Generalization in Reinforcement Learning,Yiding Jiang; J. Zico Kolter; Roberta Raileanu,,,drl2022.txt
+8,2022,paper,Language Models Can Teach Themselves to Program Better,Patrick Haluptzok; Matthew Bowers; Adam Kalai,,,drl2022.txt
+8,2022,paper,Graph Q-Learning for Combinatorial Optimization,Victoria Magdalena Dax; Jiachen Li; Kevin Leahy; Mykel J Kochenderfer,,,drl2022.txt
+8,2022,paper,Transformer-based World Models Are Happy With 100k Interactions,Jan Robine; Marc Höftmann; Tobias Uelwer; Stefan Harmeling,,,drl2022.txt
+8,2022,paper,Contrastive Value Learning: Implicit Models for Simple Offline RL,Bogdan Mazoure; Benjamin Eysenbach; Ofir Nachum; Jonathan Tompson,,,drl2022.txt
+8,2022,paper,CASA: Bridging the Gap between Policy Improvement and Policy Evaluation with Conflict Averse Policy Iteration,Changnan Xiao; Haosen Shi; Jiajun Fan; Shihong Deng; Haiyan Yin,,,drl2022.txt
+8,2022,paper,MAESTRO: Open-Ended Environment Design for Multi-Agent Reinforcement Learning,Mikayel Samvelyan; Akbir Khan; Michael Dennis; Minqi Jiang; Jack Parker-Holder; Jakob Foerster; Roberta Raileanu; Tim Rocktäschel,,,drl2022.txt
+8,2022,paper,Pink Noise Is All You Need: Colored Noise Exploration in Deep Reinforcement Learning,Onno Eberhard; Jakob Hollenstein; Cristina Pinneri; Georg Martius,,,drl2022.txt
+8,2022,paper,Evaluating Long-Term Memory in 3D Mazes,Jurgis Pašukonis; Timothy Lillicrap; Danijar Hafner,,,drl2022.txt
+8,2022,paper,Visual Imitation Learning with Patch Rewards,Minghuan Liu; Tairan He; Weinan Zhang; Shuicheng Yan; Zhongwen Xu,,,drl2022.txt
+8,2022,paper,Memory-Efficient Reinforcement Learning with Priority based on Surprise and On-policyness,Ryosuke Unno; Yoshimasa Tsuruoka,,,drl2022.txt
+8,2022,paper,Learning a Domain-Agnostic Policy through Adversarial Representation Matching for Cross-Domain Policy Transfer,Hayato Watahiki; Ryo Iwase; Ryosuke Unno; Yoshimasa Tsuruoka,,,drl2022.txt
+8,2022,paper,Temporal Disentanglement of Representations for Improved Generalisation in Reinforcement Learning,Mhairi Dunion; Trevor McInroe; Kevin Sebastian Luck; Josiah Hanna; Stefano Albrecht,,,drl2022.txt
+8,2022,paper,Toward Effective Deep Reinforcement Learning for 3D Robotic Manipulation: End-to-End Learning from Multimodal Raw Sensory Data,Samyeul Noh; Hyun Myung,,,drl2022.txt
+8,2022,paper,Momentum Boosted Episodic Memory for Improving Learning in Long-Tailed RL Environments,Dolton Fernandes; Pramod Kaushik; Harsh Shukla; Raju Bapi,,,drl2022.txt
+8,2022,paper,A Ranking Game for Imitation Learning,Harshit Sushil Sikchi; Akanksha Saran; Wonjoon Goo; Scott Niekum,,,drl2022.txt
+8,2022,paper,Implicit Offline Reinforcement Learning via Supervised Learning,Alexandre Piche; Rafael Pardinas; David Vazquez; Igor Mordatch; Chris Pal,,,drl2022.txt
+8,2022,paper,Distributional deep Q-learning with CVaR regression,Mastane Achab; REDA ALAMI; YASSER ABDELAZIZ DAHOU DJILALI; Kirill Fedyanin; Eric Moulines; Maxim Panov,,,drl2022.txt
+8,2022,paper,The Surprising Effectiveness of Latent World Models for Continual Reinforcement Learning,Samuel Kessler; Piotr Miłoś; Jack Parker-Holder; S Roberts,,,drl2022.txt
+8,2022,paper,Understanding Hindsight Goal Relabeling Requires Rethinking Divergence Minimization,Lunjun Zhang; Bradly Stadie,,,drl2022.txt
+8,2022,paper,Perturbed Quantile Regression for Distributional Reinforcement Learning,Taehyun Cho; Seungyub Han; Heesoo Lee; Kyungjae Lee; Jungwoo Lee,,,drl2022.txt
+8,2022,paper,Concept-based Understanding of Emergent Multi-Agent Behavior,Niko Grupen; Shayegan Omidshafiei; Natasha Jaques; Been Kim,,,drl2022.txt
+8,2022,paper,Constrained Imitation Q-learning with Earth Mover’s Distance reward,WENYAN Yang; Nataliya Strokina; Joni Pajarinen; Joni-kristian Kamarainen,,,drl2022.txt
+8,2022,paper,Hierarchical Abstraction for Combinatorial Generalization in Object Rearrangement,Michael Chang; Alyssa L Dayan; Franziska Meier; Tom Griffiths; Sergey Levine; Amy Zhang,,,drl2022.txt
+8,2022,paper,SoftTreeMax: Policy Gradient with Tree Search,Gal Dalal; Assaf Hallak; Shie Mannor; Gal Chechik,,,drl2022.txt
+8,2022,paper,Hypernetwork-PPO for Continual Reinforcement Learning,Philemon Schöpf; Sayantan Auddy; Jakob Hollenstein; Antonio Rodriguez-sanchez,,,drl2022.txt
+8,2022,paper,DRL-EPANET: Deep reinforcement learning for optimal control at scale in Water Distribution Systems,Anas Belfadil; David Modesto; Jose Martin H,,,drl2022.txt
+8,2022,paper,Actor Prioritized Experience Replay,Baturay Saglam; Furkan Burak Mutlu; Doğan Can Çiçek; Suleyman Kozat,,,drl2022.txt
+8,2022,paper,Model and Method: Training-Time Attack for Cooperative Multi-Agent Reinforcement Learning,Siyang Wu; Tonghan Wang; Xiaoran Wu; Jingfeng ZHANG; Yujing Hu; Changjie Fan; Chongjie Zhang,,,drl2022.txt
+8,2022,paper,Converging to Unexploitable Policies in Continuous Control Adversarial Games,Maxwell Goldstein; Noam Brown,,,drl2022.txt
+8,2022,paper,Do As You Teach: A Multi-Teacher Approach to Self-Play in Deep Reinforcement Learning,Chaitanya Kharyal; Tanmay Sinha; Vijaya Sai Krishna Gottipati; Srijita Das; Matthew Taylor,,,drl2022.txt
+8,2022,paper,On All-Action Policy Gradients,Michal Nauman; Marek Cygan,,,drl2022.txt
+8,2022,paper,A Connection between One-Step Regularization and Critic Regularization in Reinforcement Learning,Benjamin Eysenbach; Matthieu Geist; Russ Salakhutdinov; Sergey Levine,,,drl2022.txt
+8,2022,paper,The Benefits of Model-Based Generalization in Reinforcement Learning,Kenny Young; Aditya Ramesh; Louis Kirsch; Jürgen Schmidhuber,,,drl2022.txt
+8,2022,paper,Training graph neural networks with policy gradients to perform tree search,Matthew Macfarlane; Diederik Roijers; Herke van Hoof,,,drl2022.txt
+8,2022,paper,Co-Imitation: Learning Design and Behaviour by Imitation,Chang Rajani; Karol Arndt; David Blanco-Mulero; Kevin Sebastian Luck; Ville Kyrki,,,drl2022.txt
+8,2022,paper,Rewarding Episodic Visitation Discrepancy for Exploration in Reinforcement Learning,Mingqi Yuan; Bo Li; Xin Jin; Wenjun Zeng,,,drl2022.txt
+8,2022,paper,BLaDE: Robust Exploration via Diffusion Models,Bilal Piot; Zhaohan Guo; Shantanu Thakoor; Mohammad Gheshlaghi Azar,,,drl2022.txt
+8,2022,paper,Learning Semantics-Aware Locomotion Skills from Human Demonstrations,Yuxiang Yang; Xiangyun Meng; Wenhao Yu; Tingnan Zhang; Jie Tan; Byron Boots,,,drl2022.txt
+8,2022,paper,Imitation from Observation With Bootstrapped Contrastive Learning,Medric Sonwa; Johanna Hansen; Eugene Belilovsky,,,drl2022.txt
+8,2022,paper,PD-MORL: Preference-Driven Multi-Objective Reinforcement Learning Algorithm,Toygun Basaklar; Suat Gumussoy; Umit Ogras,,,drl2022.txt
+8,2022,paper,Improving Assistive Robotics with Deep Reinforcement Learning,Yash Jakhotiya; Iman Haque,,,drl2022.txt
+8,2022,paper,Selectively Sharing Experiences Improves Multi-Agent Reinforcement Learning,Matthias Gerstgrasser; Tom Danino; Sarah Keren,,,drl2022.txt
+8,2022,paper,Pretraining the Vision Transformer using self-supervised methods for vision based Deep Reinforcement Learning,Manuel Goulão; Arlindo L Oliveira,,,drl2022.txt
+8,2022,paper,Variance Reduction in Off-Policy Deep Reinforcement Learning using Spectral Normalization,Payal Bawa; Rafael Oliveira; Fabio Ramos,,,drl2022.txt
+8,2022,paper,Planning Immediate Landmarks of Targets for Model-Free Skill Transfer across Agents,Minghuan Liu; Zhengbang Zhu; Menghui Zhu; Yuzheng Zhuang; Weinan Zhang; Jianye Hao,,,drl2022.txt
+8,2022,paper,Guided Skill Learning and Abstraction for Long-Horizon Manipulation,Shuo Cheng; Danfei Xu,,,drl2022.txt
+8,2022,paper,Locally Constrained Representations in Reinforcement Learning,Somjit Nath; Samira Ebrahimi Kahou,,,drl2022.txt
+8,2022,paper,Sample-efficient Adversarial Imitation Learning,Dahuin Jung; Hyungyu Lee; Sungroh Yoon,,,drl2022.txt
+8,2022,paper,Prioritizing Samples in Reinforcement Learning with Reducible Loss,Shivakanth Sujit; Somjit Nath; Pedro Braga; Samira Ebrahimi Kahou,,,drl2022.txt
+8,2022,paper,PCRL: Priority Convention Reinforcement Learning for Microscopically Sequencable Multi-agent Problems,Xing Zhou; Hao Gao; Xin Xu; Xinglong Zhang; Hongda Jia; Dongzi Wang,,,drl2022.txt
+8,2022,paper,A General Framework for Sample-Efficient Function Approximation in Reinforcement Learning,Zixiang Chen; Chris Junchi Li; Angela Yuan; Quanquan Gu; Michael Jordan,,,drl2022.txt
+8,2022,paper,"Simplifying Model-based RL: Learning Representations, Latent-space Models, and Policies with One Objective",Raj Ghugare; Homanga Bharadhwaj; Benjamin Eysenbach; Sergey Levine; Russ Salakhutdinov,,,drl2022.txt
+8,2022,paper,Value-based CTDE Methods in Symmetric Two-team Markov Game: from Cooperation to Team Competition,Pascal Leroy; Jonathan Pisane; Damien Ernst,,,drl2022.txt
+8,2022,paper,Reinforcement Learning in System Identification,Jose Martin H; Óscar Fernandez Vicente; Sergio Perez; Anas Belfadil; Cristina Ibanez-Llano; Freddy Perozo Rondón; Jose Valle; Javier Arechalde Pelaz,,,drl2022.txt
+8,2022,paper,Robust Option Learning for Adversarial Generalization,Kishor Jothimurugan; Steve Hsu; Osbert Bastani; Rajeev Alur,,,drl2022.txt
+8,2022,paper,Biological Neurons vs Deep Reinforcement Learning: Sample efficiency in a simulated game-world,Forough Habibollahi; Moein Khajehnejad; Amitesh Gaurav; Brett J. Kagan,,,drl2022.txt
+8,2022,paper,Inducing Functions through Reinforcement Learning without Task Specification,Junmo Cho; Donghwan Lee; Young-Gyu Yoon,,,drl2022.txt
+8,2022,paper,Learning Successor Feature Representations to Train Robust Policies for Multi-task Learning,Melissa Mozifian; Dieter Fox; David Meger; Fabio Ramos; Animesh Garg,,,drl2022.txt
+8,2022,paper,Supervised Q-Learning for Continuous Control,Hao Sun; Ziping Xu; Taiyi Wang; Meng Fang; Bolei Zhou,,,drl2022.txt
+8,2022,paper,MOPA: a Minimalist Off-Policy Approach to Safe-RL,Hao Sun; Ziping Xu; Zhenghao Peng; Meng Fang; Bo Dai; Bolei Zhou,,,drl2022.txt
+8,2022,paper,Novel Policy Seeking with Constrained Optimization,Hao Sun; Zhenghao Peng; Bolei Zhou,,,drl2022.txt
+8,2022,paper,Toward Causal-Aware RL: State-Wise Action-Refined Temporal Difference,Hao Sun; Taiyi Wang,,,drl2022.txt
+8,2022,session,Talks and panels,,,,drl2022.txt
+8,2022,talk,Talk,Tobias Gerstenberg,Talks and panels,,drl2022.txt
+8,2022,talk,Talk,Jakob Foerster,Talks and panels,,drl2022.txt
+8,2022,talk,Scientific Experiments in Reinforcement Learning,Scott Jordan,Talks and panels,,drl2022.txt
+8,2022,talk,Talk,Natasha Jaques,Talks and panels,,drl2022.txt
+8,2022,talk,The World is not Uniformly Distributed; Important Implications for Deep RL,Stephanie Chan,Talks and panels,,drl2022.txt
+8,2022,talk,Talk,Amy Zhang,Talks and panels,,drl2022.txt
+8,2022,talk,Talk,Igor Mordatch,Talks and panels,,drl2022.txt
+8,2022,talk,Talk,John Schulman,Talks and panels,,drl2022.txt
+8,2022,talk,Talk,Danijar Hafner,Talks and panels,,drl2022.txt
+8,2022,talk,Talk,Kristian Hartikainen,Talks and panels,,drl2022.txt
+8,2022,talk,Compositional Task Generalization with Modular Successor Feature Approximators,Wilka Carvalho Carvalho,Talks and panels,,drl2022.txt
+8,2022,talk,Dynamic Collaborative Multi-Agent Reinforcement Learning Communication for Autonomous Drone Reforestation,Philipp Siedler,Talks and panels,,drl2022.txt
+8,2022,talk,Automated Dynamics Curriculums for Deep Reinforcement Learning,Sean Metzger,Talks and panels,,drl2022.txt
+8,2022,session,Organizers,,,,drl2022.txt
+8,2022,talk,Organizing committee,Karol Hausman (organizer); Qi Zhang (organizer); Matthew Taylor (organizer); Martha White (organizer); Suraj Nair (organizer); Manan Tomar (organizer); Risto Vuorio (organizer); Ted Xiao (organizer); Zeyu Zheng (organizer),Organizers,,drl2022.txt

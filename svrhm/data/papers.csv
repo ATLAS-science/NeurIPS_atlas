@@ -1,0 +1,92 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,session,Organizers,,,,svrhm2019.txt
+1,2019,talk,Organizing committee,Arturo Deza (organizer); Joshua Peterson (organizer); Apurva Ratan Murty (organizer); Tom Griffiths (organizer),Organizers,,svrhm2019.txt
+2,2020,session,Organizers,,,,svrhm2020.txt
+2,2020,talk,Organizing committee,Arturo Deza (organizer); Joshua Peterson (organizer); N Apurva Ratan Murty (organizer); Tom Griffiths (organizer),Organizers,,svrhm2020.txt
+3,2021,paper,Modeling Category-Selective Cortical Regions with Topographic Variational Autoencoders,T. Anderson Keller; Qinghe Gao; Max Welling,,,svrhm2021.txt
+3,2021,paper,Learning to perceive objects by prediction,Tushar Arora; Li Erran Li; Mingbo Cai,,,svrhm2021.txt
+3,2021,paper,KDSalBox: A toolbox of efficient knowledge-distilled saliency models,Ard Kastrati; Zoya Bylinskii; Eli Shechtman,,,svrhm2021.txt
+3,2021,paper,Seeking the Building Blocks of Visual Imagery and Creativity in a Cognitively Inspired Neural Network,Shekoofeh Hedayati; Roger Beaty; Brad Wyble,,,svrhm2021.txt
+3,2021,paper,V1 and IT representations are directly accessible to human visual perception,Akshay Jagadeesh; Justin Gardner,,,svrhm2021.txt
+3,2021,paper,On the use of Cortical Magnification and Saccades as Biological Proxies for Data Augmentation,Binxu Wang; David Mayo; Arturo Deza; Andrei Barbu; Colin Conwell,,,svrhm2021.txt
+3,2021,paper,Exploring the Structure of Human Adjective Representations,Karan Grewal; Joshua Peterson; Bill Thompson; Tom Griffiths,,,svrhm2021.txt
+3,2021,paper,Combining Different V1 Brain Model Variants to Improve Robustness to Image Corruptions in CNNs,Avinash Baidya; Joel Dapello; James J DiCarlo; Tiago Marques,,,svrhm2021.txt
+3,2021,paper,Benchmarking human visual search computational models in natural scenes: models comparison and reference datasets,Fermín Travi; Gonzalo Ruarte; Gaston Bujia; Juan Esteban Kamienkowski,,,svrhm2021.txt
+3,2021,paper,Shared Visual Representations of Drawing for Communication: How do different biases affect human interpretability and intent?,Daniela Mihai; Jonathon Hare,,,svrhm2021.txt
+3,2021,paper,Out-of-distribution robustness: Limited image exposure of a four-year-old is enough to outperform ResNet-50,Lukas Huber; Robert Geirhos; Felix A. Wichmann,,,svrhm2021.txt
+3,2021,paper,Contrastive Learning Through Time,Felix Maximilian Schneider; Xia Xu; Markus Ernst; Zhengyang Yu; Jochen Triesch,,,svrhm2021.txt
+3,2021,paper,Convolutional Networks are Inherently Foveated,Bilal Alsallakh; Vivek Miglani; Narine Kokhlikyan; David Adkins; Orion Reblitz-Richardson,,,svrhm2021.txt
+3,2021,paper,Neural Structure Mapping For Learning Abstract Visual Analogies,Shashank Shekhar; Graham Taylor,,,svrhm2021.txt
+3,2021,paper,Bio-inspired Min-Nets Improve the Performance and Robustness of Deep Networks,Philipp Gruening; Erhardt Barth,,,svrhm2021.txt
+3,2021,paper,Boxhead: A Dataset for Learning Hierarchical Representations,Yukun Chen; Andrea Dittadi; Frederik Träuble; Stefan Bauer; Bernhard Schölkopf,,,svrhm2021.txt
+3,2021,paper,What Matters In Branch Specialization? Using a Toy Task to Make Predictions,Chenguang Li; Arturo Deza,,,svrhm2021.txt
+3,2021,paper,Cyclic orthogonal convolutions for long-range integration of features,Federica Freddi; Jezabel Garcia; Michael Bromberg; Sepehr Jalali; Da-shan Shiu; Alvin Chua; Alberto Bernacchia,,,svrhm2021.txt
+3,2021,paper,Category-orthogonal object features guide information processing in recurrent neural networks trained for object categorization,Sushrut Thorat; Giacomo Aldegheri; Tim Kietzmann,,,svrhm2021.txt
+3,2021,paper,Controlled-rearing studies of newborn chicks and deep neural networks,Donsuk Lee; Pranav Gujarathi; Justin Wood,,,svrhm2021.txt
+3,2021,paper,Multimodal neural networks better explain multivoxel patterns in the hippocampus,Bhavin Choksi; Milad Mozafari; Rufin VanRullen; Leila Reddy,,,svrhm2021.txt
+3,2021,paper,Bio-inspired learnable divisive normalization for ANNs,Vijay Veerabadran; Ritik Raina; Virginia de Sa,,,svrhm2021.txt
+3,2021,paper,What can 5.17 billion regression fits tell us about artificial models of the human visual system?,Colin Conwell; Jacob Prince; George Alvarez; Talia Konkle,,,svrhm2021.txt
+3,2021,paper,Unsupervised Representation Learning Facilitates Human-like Spatial Reasoning,Kaushik Lakshminarasimhan; Colin Conwell,,,svrhm2021.txt
+3,2021,paper,Finding Biological Plausibility for Adversarially Robust Features via Metameric Tasks,Anne Harrington; Arturo Deza,,,svrhm2021.txt
+3,2021,paper,Exploiting 3D Shape Bias towards Robust Vision,Yutaro Yamada; Yuval Kluger; Sahand Negahban; Ilker Yildirim,,,svrhm2021.txt
+3,2021,paper,Evaluating the Adversarial Robustness of a Foveated Texture Transform Module in a CNN,Jonathan Gant; Andrzej Banburski; Arturo Deza,,,svrhm2021.txt
+3,2021,paper,Are models trained on temporally-continuous data streams more adversarially robust?,Nathan Kong; Anthony Norcia,,,svrhm2021.txt
+3,2021,paper,In Silico Modelling of Neurodegeneration Using Deep Convolutional Neural Networks,Jasmine Moore; Anup Tuladhar; Zahinoor Ismail; Nils Daniel Forkert,,,svrhm2021.txt
+3,2021,paper,Signal Strength and Noise Drive Feature Preference in CNN Image Classifiers,Max Wolff; Stuart Wolff,,,svrhm2021.txt
+3,2021,paper,A finer mapping of convolutional neural network layers to the visual cortex,Tom Dupre la Tour; Michael Lu; Michael Eickenberg; Jack Gallant,,,svrhm2021.txt
+3,2021,session,Organizers,,,,svrhm2021.txt
+3,2021,talk,Organizing committee,Arturo Deza (organizer); Joshua Peterson (organizer); N Apurva Ratan Murty (organizer); Tom Griffiths (organizer),Organizers,,svrhm2021.txt
+4,2022,paper,Distinguishing representational geometries with controversial stimuli: Bayesian experimental design and its application to face dissimilarity judgments,Tal Golan; Wenxuan Guo; Heiko Schütt; Nikolaus Kriegeskorte,,,svrhm2022.txt
+4,2022,paper,Exploring the perceptual straightness of adversarially robust and biologically-inspired visual representations,Anne Harrington; Vasha DuTell; Ayush Tewari; Mark Hamilton; Simon Stent; Ruth Rosenholtz; Bill Freeman,,,svrhm2022.txt
+4,2022,paper,Image-computable Bayesian model for 3D motion estimation with natural stimuli explains human biases,Daniel Herrera-Esposito; Johannes Burge,,,svrhm2022.txt
+4,2022,paper,Deep tensor factorization models of first impressions,Yangyang Yu; Jordan Suchow,,,svrhm2022.txt
+4,2022,paper,Measuring the Alignment of ANNs and Primate V1 on Luminance and Contrast Response Characteristics,Stephanie Olaiya; Tiago Marques; James J DiCarlo,,,svrhm2022.txt
+4,2022,paper,The emergence of visual simulation in task-optimized recurrent neural networks,Alekh Karkada Ashok; Lakshmi Narasimhan Govindarajan; Drew Linsley; David Sheinberg; Thomas Serre,,,svrhm2022.txt
+4,2022,paper,Predictive Dynamics Improve Noise Robustness in a Deep Network Model of the Human Auditory System,Ching Fang; Erica Shook; Justin Buck; Guillermo Horga,,,svrhm2022.txt
+4,2022,paper,Adapting Brain-Like Neural Networks for Modeling Cortical Visual Prostheses,Jacob Granley; Alexander Riedel,,,svrhm2022.txt
+4,2022,paper,Implementing Divisive Normalization in CNNs Improves Robustness to Common Image Corruptions,Andrew Cirincione; Reginald Verrier; Artiom Bic; Stephanie Olaiya; James J DiCarlo; Lawrence Udeigwe; Tiago Marques,,,svrhm2022.txt
+4,2022,paper,Towards Disentangling the Roles of Vision & Language in Aesthetic Experience with Multimodal DNNs,Colin Conwell; Christopher Hamblin,,,svrhm2022.txt
+4,2022,paper,Fast temporal decoding from large-scale neural recordings in monkey visual cortex,Jerome Hadorn; Zuowen Wang; Bodo Rueckauer; Xing Chen; Pieter Roelfsema; Shih-Chii Liu,,,svrhm2022.txt
+4,2022,paper,Local Geometry Constraints in V1 with Deep Recurrent Autoencoders,Jonathan Huml; Demba Ba,,,svrhm2022.txt
+4,2022,paper,The bandwidth of perceptual awareness is constrained by specific high-level visual features,Michael Cohen; Kirsten Lydic; N Apurva Ratan Murty,,,svrhm2022.txt
+4,2022,paper,How do humans and machine learning models track multiple objects through occlusion?,Benjamin Peters; Eivinas Butkus; Nikolaus Kriegeskorte,,,svrhm2022.txt
+4,2022,paper,Workshop version: How hard are computer vision datasets? Calibrating dataset difficulty to viewing time,David Mayo; Jesse Cummings; Xinyu Lin; Dan Gutfreund; Boris Katz; Andrei Barbu,,,svrhm2022.txt
+4,2022,paper,Redundancy and dependency in brain activities,Sikun Lin; Thomas Sprague; Ambuj K Singh,,,svrhm2022.txt
+4,2022,paper,"System identification of neural systems: If we got it right, would we know?",Yena Han; Tomaso Poggio; Brian Cheung,,,svrhm2022.txt
+4,2022,paper,Cultural alignment of machine-vision representations,Necdet Gurkan; Jordan Suchow,,,svrhm2022.txt
+4,2022,paper,Generalized Predictive Coding: Bayesian Inference in Static and Dynamic models,André Ofner; Beren Millidge; Sebastian Stober,,,svrhm2022.txt
+4,2022,paper,Primate Inferotemporal Cortex Neurons Generalize Better to Novel Image Distributions Than Analogous Deep Neural Networks Units,Marliawaty I Gusti Bagus; Tiago Marques; Sachi Sanghavi; James J DiCarlo; Martin Schrimpf,,,svrhm2022.txt
+4,2022,paper,Teacher-generated pseudo human spatial-attention labels boost contrastive learning models,Yushi Yao; Chang Ye; Junfeng He; Gamaleldin Elsayed,,,svrhm2022.txt
+4,2022,paper,Model Stitching: Looking For Functional Similarity Between Representations,Adriano Hernandez; Rumen Dangovski; Peter Y. Lu,,,svrhm2022.txt
+4,2022,paper,Cortical Transformers: Robustness and Model Compression with Multi-Scale Connectivity Properties of the Neocortex,Brian Robinson; Nathan Drenkow,,,svrhm2022.txt
+4,2022,paper,Probing Representations of Numbers in Vision and Language Models,Ivana Kajic; Aida Nematzadeh,,,svrhm2022.txt
+4,2022,paper,Topographic DCNNs trained on a single self-supervised task capture the functional organization of cortex into visual processing streams,Dawn Finzi; Eshed Margalit; Kendrick Kay; Dan Yamins; Kalanit Grill-Spector,,,svrhm2022.txt
+4,2022,paper,Volumetric Neural Human for Robust Pose Optimization via Analysis-by-synthesis,Pengliang Ji; Angtian Wang; Yi Zhang; Adam Kortylewski; Alan Yuille,,,svrhm2022.txt
+4,2022,paper,What does an Adversarial Color look like?,John Chin; Arturo Deza,,,svrhm2022.txt
+4,2022,paper,Reconstruction-guided attention improves the robustness and shape processing of neural networks,Seoyoung Ahn; Hossein Adeli; Greg Zelinsky,,,svrhm2022.txt
+4,2022,paper,Hierarchical Abstraction for Combinatorial Generalization in Object Rearrangement,Michael Chang; Alyssa L Dayan; Franziska Meier; Tom Griffiths; Sergey Levine; Amy Zhang,,,svrhm2022.txt
+4,2022,paper,Exploring the role of image domain in self-supervised DNN models of rodent brains,Aaditya Prasad; Uri Manor; Talmo Pereira,,,svrhm2022.txt
+4,2022,paper,Top-down effects in an early visual cortex inspired hierarchical Variational Autoencoder,Ferenc Csikor; Balázs Meszéna; Bence Szabó; Gergo Orban,,,svrhm2022.txt
+4,2022,paper,"Comparing Intuitions about Agents’ Goals, Preferences and Actions in Human Infants and Video Transformers",Alice Hein; Klaus Diepold,,,svrhm2022.txt
+4,2022,paper,Joint rotational invariance and adversarial training of a dual-stream Transformer yields state of the art Brain-Score for Area V4,William Berrios; Arturo Deza,,,svrhm2022.txt
+4,2022,paper,Human alignment of neural network representations,Lukas Muttenthaler; Lorenz Linhardt; Jonas Dippel; Robert Vandermeulen; Simon Kornblith,,,svrhm2022.txt
+4,2022,paper,Learning to Look by Self-Prediction,Matthew Grimes; Joseph Modayil; Piotr Mirowski; Dushyant Rao; Raia Hadsell,,,svrhm2022.txt
+4,2022,paper,Enforcing Object Permanence using Hierarchical Object-Centric Generative Models,Toon Van de Maele; Stefano Ferraro; Tim Verbelen; Bart Dhoedt,,,svrhm2022.txt
+4,2022,paper,Adding neuroplasticity to a CNN-based in-silico model of neurodegeneration,Jasmine Moore; Matthias Wilms; Kayson Fakhar; Fatemeh Hadaeghi; Claus Hilgetag; Nils Daniel Forkert,,,svrhm2022.txt
+4,2022,session,Talks and panels,,,,svrhm2022.txt
+4,2022,talk,Do deep neural networks explain how humans represent scenes?,Iris Groen,Talks and panels,,svrhm2022.txt
+4,2022,talk,"Gestalt grouping cues for understanding complex scenes: evidence from psychophysics, neuroscience, and computer vision",Dirk Bernhardt-Walther,Talks and panels,,svrhm2022.txt
+4,2022,talk,Local Convolutions Cause an Implicit Bias towards High Frequency Adversarial Examples,Josue Ortega Caro,Talks and panels,,svrhm2022.txt
+4,2022,talk,Using machines to test ‘why’ human face perception works the way it does,Katharina Dobs,Talks and panels,,svrhm2022.txt
+4,2022,talk,The Perceptual Primacy of Feeling: Affectless machine vision models explain the majority of variance in visually evoked affect and aesthetics,Colin Conwell,Talks and panels,,svrhm2022.txt
+4,2022,talk,Generative Collage and its Sticky Questions on Human-AI Co-Creativity,Piotr Mirowski,Talks and panels,,svrhm2022.txt
+4,2022,talk,Line Drawings as Communication,Phillip Isola,Talks and panels,,svrhm2022.txt
+4,2022,talk,Tangible Abstractions,Tom White,Talks and panels,,svrhm2022.txt
+4,2022,talk,A computational model predicts humans' aesthetic judgments based on deep neural network feature values,Aenne Brielmann,Talks and panels,,svrhm2022.txt
+4,2022,talk,A report on recent experimental tests of two predictions of contemporary computable models of the biological deep neural network underling primate visual intelligence,James J DiCarlo,Talks and panels,,svrhm2022.txt
+4,2022,talk,Evaluating neural network models of vision and audition with model metamers,Jenelle Feather,Talks and panels,,svrhm2022.txt
+4,2022,talk,Complimenting Learning Systems supporting 3D object perception,tyler bonnen,Talks and panels,,svrhm2022.txt
+4,2022,talk,What's the endgame of neuroAI?,Patrick Mineault,Talks and panels,,svrhm2022.txt
+4,2022,talk,How much human-like visual experience do current self-supervised learning algorithms need in order to achieve human-level object recognition?,Emin Orhan,Talks and panels,,svrhm2022.txt
+4,2022,session,Organizers,,,,svrhm2022.txt
+4,2022,talk,Organizing committee,Arturo Deza (organizer); Joshua Peterson (organizer); N Apurva Ratan Murty (organizer); Tom Griffiths (organizer),Organizers,,svrhm2022.txt

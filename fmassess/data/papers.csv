@@ -1,0 +1,25 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,PATIENT-Ψ: Using Large Language Models to Simulate Patients for Training Mental Health Professionals,Ruiyi Wang; Stephanie Milani; Jamie Chiu; Jiayin Zhi; Shaun Eack; Travis Labrum; Samuel Murphy; Nev Jones; Kate Hardy; Hong Shen; Fei Fang; Zhiyu Chen,,,fmassess2024.txt
+1,2024,paper,Automated Feedback Generation for Open-Ended Questions: Insights from Fine-Tuned LLMs,Elisabetta Mazzullo; Okan Bulut,,,fmassess2024.txt
+1,2024,paper,MIRROR: A Novel Approach for the Automated Evaluation of Open-Ended Question Generation,Aniket Deroy; Subhankar Maity; Sudeshna Sarkar,,,fmassess2024.txt
+1,2024,paper,Automatic Generation of Question Hints for Mathematics Problems using Large Language Models in Educational Technology,Cedric Tonga; Benjamin Clement; Pierre-Yves Oudeyer,,,fmassess2024.txt
+1,2024,paper,ChatGPT as a Grader: Using Large Language Models for Automated Conceptual Question Grading in Large Classrooms,Rujun Gao; Xiaosu Guo; Arun Balajiee Lekshmi Narayanan; Xiaodi Li; Naveen Thomas; Arun Srinivasa,,,fmassess2024.txt
+1,2024,paper,When All Options Are Wrong: Evaluating Large Language Model Robustness with Incorrect Multiple-Choice Options,Gracjan Góral; Emilia Wiśnios,,,fmassess2024.txt
+1,2024,paper,Gemini Pro Defeated by GPT-4V: Evidence from Education,Ehsan Latif; Xiaoming Zhai,,,fmassess2024.txt
+1,2024,paper,BanditCAT and AutoIRT: Machine Learning Approaches to Computerized Adaptive Testing and Item Calibration,James L Sharpnack; Kevin Hao; Phoebe Mulcaire; Klinton Bicknell; Geoffrey LaFlair; Kevin Yancey; Alina A von Davier,,,fmassess2024.txt
+1,2024,paper,VISTA: Visual Integrated System for Tailored Automation in Math Problem Generation Using LLM,Jeongwoo Lee; KWANGSUK PARK; Jihyeon Park,,,fmassess2024.txt
+1,2024,paper,Fusion-Eval: Integrating Assistant Evaluators with LLMs,Lei Shu; Nevan Wichers; Liangchen Luo; Yun Zhu; Yinxiao Liu; Jindong Chen; Lei Meng,,,fmassess2024.txt
+1,2024,paper,DREsS: Dataset for Rubric-based Essay Scoring on EFL Writing,Haneul Yoo; Jieun Han; So-Yeon Ahn; Alice Oh,,,fmassess2024.txt
+1,2024,paper,Calibrating LLMs with Preference Optimization on Thought Trees for Generating Rationale in Science Question Scoring,Jiazheng Li; Hainiu Xu; ZHAOYUE SUN; Yuxiang Zhou; David West; Cesare Aloisi; Yulan He,,,fmassess2024.txt
+1,2024,paper,Leveraging Grounded Large Language Models to Automate Educational Presentation Generation,Eric Xie; Guangzhi Xiong; Haolin Yang; Aidong Zhang,,,fmassess2024.txt
+1,2024,paper,Enhancing Non-Cognitive Assessments with GPT: Innovations in Item Generation and Translation for the University Belonging Questionnaire,Mingfeng Xue; Yunting Liu; huaxia xiong,,,fmassess2024.txt
+1,2024,paper,A Graph-Based Foundation Model for Sample-Efficient Adaptive Learning,Jean Vassoyan; Anan Schütt; Jill-Jênn Vie; Arun Balajiee Lekshmi Narayanan; Elisabeth Andre; Nicolas Vayatis,,,fmassess2024.txt
+1,2024,paper,Generating Reading Assessment Passages Using a Large Language Model,Ummugul Bezirhan; Matthias von Davier,,,fmassess2024.txt
+1,2024,session,Talks and panels,,,,fmassess2024.txt
+1,2024,talk,Teaching Social Skill via Large Language Models,Diyi Yang,Talks and panels,,fmassess2024.txt
+1,2024,talk,Should an LLM grade your students’ exams?,Vered Shwartz,Talks and panels,,fmassess2024.txt
+1,2024,talk,AI-Enhanced Practices in Educational Assessment,Hong Jiao,Talks and panels,,fmassess2024.txt
+1,2024,talk,A Large Foundation Model for Assessing Spatially Distributed Personality Traits,Avi Bleiweiss,Talks and panels,,fmassess2024.txt
+1,2024,talk,Building a High Stakes Online Test with Human-in-the-loop AI,James L Sharpnack,Talks and panels,,fmassess2024.txt
+1,2024,session,Organizers,,,,fmassess2024.txt
+1,2024,talk,Organizing committee,Sheng Li (organizer); Zhongmin Cui (organizer); Jiasen Lu (organizer); Deborah Harris (organizer); Dongliang Guo (organizer); Daiqing Qi (organizer),Organizers,,fmassess2024.txt

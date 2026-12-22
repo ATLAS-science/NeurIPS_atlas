@@ -1,0 +1,20 @@
+# Offline RL 2020, held with NeurIPS 2020
+# source: https://neurips.cc/virtual/2020/workshop/16148 (read 2026-12-22)
+Addressing Distribution Shift in Online Reinforcement Learning with Offline Datasets | Seunghyun Lee {Seunghyun Lee Dblpcdxhhe}; Younggyo Seo {Younggyo Seo Dblpcgfxffig}; Kimin Lee {Kimin Lee Dblpbidxgiej}
+Distilled Thompson Sampling: Practical and Efficient Thompson Sampling via Imitation Learning | Samuel Daulton {Samuel Daulton Dblpcacxbhej}; Hongseok Namkoong {Hongseok Namkoong Dblpbjbxggia}
+@session Talks and panels |
+@talk Offline RL | Nando de Freitas {Nando de Freitas Dblpecxgdb}
+@talk Offline Reinforcement Learning by Solving Derived Non-Parametric MDPs | Aayam Shrestha {Aayam Shrestha Dblpchgxhcfj}
+@talk Chaining Behaviors from Data with Model-Free Reinforcement Learning | Avi Singh {Avi Singh Dblpbgixihei}
+@talk Addressing Extrapolation Error in Deep Offline Reinforcement Learning | Caglar Gulcehre {Caglar Gulcehre Dblpbcfxcbdc}
+@talk Causal Structure Discovery in RL | John Langford {John Langford Dblphhxeeii}
+@talk Learning a Multi-Agent Simulator from Offline Demonstrations | Brandyn White {Brandyn White Dblpgdxdahj}
+@talk Towards Reliable Validation and Evaluation for Offline RL | Nan Jiang {Nan Jiang Dblpagxeeijyi}
+@talk Latent Action Space for Offline Reinforcement Learning | Wenxuan Zhou
+@talk What are the Statistical Limits for Batch RL with Linear Function Approximation? | Ruosong Wang {Ruosong Wang Dblpbidxgbge}
+@talk Batch-Constrained Distributional Reinforcement Learning for Session-based Recommendation | Diksha Garg {Diksha Garg Dblpccfxigff}
+@talk Counterfactuals and Offline RL | Emma Brunskill {Emma Brunskill Dblpchxbchh}
+@talk Batch RL Models Built for Validation | Finale Doshi-Velez {Finale Doshi-Velez Dblpgexhafg}
+@panel Panel discussion | Emma Brunskill {Emma Brunskill Dblpchxbchh}; Nan Jiang {Nan Jiang Dblpagxeeijyi}; Nando de Freitas {Nando de Freitas Dblpecxgdb}; Finale Doshi-Velez {Finale Doshi-Velez Dblpgexhafg}; Sergey Levine {Sergey Levine Dblpiaxhfje}; John Langford {John Langford Dblphhxeeii}; Lihong Li {Lihong Li Dblplxlihongli}; George Tucker {George Tucker Dblpbdfxfhei}; Rishabh Agarwal {Rishabh Agarwal Dblpcbaxgefd}; Aviral Kumar {Aviral Kumar Dblpcacxhjgb}
+@session Organizers |
+@talk Organizing committee | Aviral Kumar {Aviral Kumar Dblpcacxhjgb} [organizer]; Rishabh Agarwal {Rishabh Agarwal Dblpcbaxgefd} [organizer]; George Tucker {George Tucker Dblpbdfxfhei} [organizer]; Lihong Li {Lihong Li Dblplxlihongli} [organizer]; Doina Precup {Doina Precup Dblppxdoinaprecup} [organizer]

@@ -1,0 +1,45 @@
+# WHY 2021, held with NeurIPS 2021
+# source: https://neurips.cc/virtual/2021/workshop/21871 (read 2026-12-22)
+Zaffalon, Antonucci, Cabañas - Causal Expectation-Maximisation | Marco Zaffalon {Marco Zaffalon Dblpaixegdd}; Alessandro Antonucci {Alessandro Antonucci Dblpgixdadb}; Rafael Cabañas {Rafael Cabañas Dblpbdbxjicg}
+Dominguez Olmedo, Karimi, Schölkopf - On the Adversarial Robustness of Causal Algorithmic Recourse | Ricardo Dominguez-Olmedo {Ricardo Dominguez-Olmedo Dblpdajxghcf}; Amir Karimi {Amir Karimi Dblpbfexeibh}; Bernhard Schölkopf {Bernhard Schölkopf Dblpjhxbbj}
+Javidian, Pandey, Jamshidi - Scalable Causal Domain Adaptation | Mohammad Ali Javidian {Mohammad Ali Javidian Dblpcbhxdfaf}; Om Pandey {Om Pandey Dblpchfxdjji}; Pooyan Jamshidi {Pooyan Jamshidi Dblpfhxcdab}
+Cundy, Grover, Ermon - BCD Nets: Scalable Variational Approaches for Bayesian Causal Discovery | Chris Cundy {Chris Cundy Dblpcagxhcdd}; Aditya Grover {Aditya Grover Dblpbgcxfafc}; Stefano Ermon {Stefano Ermon Dblpehxibdf}
+Unsupervised Causal Binary Concepts Discovery with VAE for Black-box Model Explanation | Thien Tran {Thien Tran Dblpcefxfjfi}; Kazuto Fukuchi {Kazuto Fukuchi Dblpbddxhhfd}; Youhei Akimoto {Youhei Akimoto Dblphbxbadf}; Jun Sakuma {Jun Sakuma Dblpedxfhbg}
+Amortized Causal Discovery: Learning to Infer Causal Graphs from Time-Series Data | Sindy Löwe {Sindy Löwe Dblpccdxehea}; David Madras {David Madras Dblpbiixgcbb}; Richard Zemel {Richard Zemel Dblpbgxgdgg}; Max Welling {Max Welling Dblpbgxccig}
+Disentangling Causal Effects from Sets of Interventions in the Presence of Unobserved Confounders | Olivier Jeunen {Olivier Jeunen Dblpcdcxiahj}; Ciaran Gilligan-Lee {Ciaran Gilligan-Lee Dblpcidxeibd}; Rishabh Mehrotra {Rishabh Mehrotra Dblpbcbxecij}; Mounia Lalmas {Mounia Lalmas Dblplxmlalmas}
+Typing assumptions improve identification in causal discovery | Philippe Brouillard {Philippe Brouillard Dblpcecxhjci}; Perouz Taslakian {Perouz Taslakian Dblpfcxbiej}; Alexandre Lacoste {Alexandre Lacoste Dblpfjxgcdj}; Sébastien Lachapelle {Sébastien Lachapelle Dblpccexaaia}; Alexandre Drouin {Alexandre Drouin Dblpbbhxdigb}
+Prequential MDL for Causal Structure Learning with Neural Networks | Jorg Bornschein {Jorg Bornschein Dblpbdxifba}; Silvia Chiappa {Silvia Chiappa Dblpegxhaaa}; Alan Malek {Alan Malek Dblpbecxcgia}; Nan Rosemary Ke {Nan Rosemary Ke Dblpbcaxfcjb}
+MANM-CS: Data Generation for Benchmarking Causal Structure Learning from Mixed Discrete-Continuous and Nonlinear Data | Johannes Huegle {Johannes Huegle Dblpcbbxbddd}; Christopher Hagedorn {Christopher Hagedorn Dblpcgjxefge}; Jonas Umland {Jonas Umland Dblpcefxadhc}; Rainer Schlosser {Rainer Schlosser Dblpbcjxejdb}
+DiBS: Differentiable Bayesian Structure Learning | Lars Lorch {Lars Lorch Dblpccjxecib}; Jonas Rothfuss {Jonas Rothfuss Dblpcbdxhdbj}; Bernhard Schölkopf {Bernhard Schölkopf Dblpjhxbbj}; Andreas Krause {Andreas Krause Dblpihxbidbyb}
+Learning Neural Causal Models with Active Interventions | Nino Scherrer {Nino Scherrer Dblpcjfxabji}; Olexa Bilaniuk {Olexa Bilaniuk Dblpbfixfhga}; Yashas Annadani {Yashas Annadani Dblpbjaxhebb}; Anirudh Goyal {Anirudh Goyal Dblpbhcxbadj}; Patrick Schwab {Patrick Schwab Dblpbfcxjdhi}; Bernhard Schölkopf {Bernhard Schölkopf Dblpjhxbbj}; Michael Mozer {Michael Mozer Dblpmxmichaelcmozer}; Yoshua Bengio {Yoshua Bengio Dblpfgxjfd}; Stefan Bauer {Stefan Bauer Dblpefxjbba}; Nan Rosemary Ke {Nan Rosemary Ke Dblpbcaxfcjb}
+Identification of Latent Graphs: A Quantum Entropic Approach | Mohammad Ali Javidian {Mohammad Ali Javidian Dblpcbhxdfaf}; Vaneet Aggarwal {Vaneet Aggarwal Dblpjbxgfga}; Zubin Jacob {Zubin Jacob Dblpcigxajjf}
+Reliable causal discovery based on mutual information supremum principle for finite datasets | Vincent Cabeli {Vincent Cabeli Dblpcffxgjjf}; Honghao Li {Honghao Li Dblpceexcjdc}; Marcel da Câmara Ribeiro Dantas {Marcel da Câmara Ribeiro Dantas Dblpcghxbfij}; Herve Isambert {Herve Isambert Dblpbeaxggad}
+Scalable Causal Domain Adaptation | Mohammad Ali Javidian {Mohammad Ali Javidian Dblpcbhxdfaf}; Om Pandey {Om Pandey Dblpchfxdjji}; Pooyan Jamshidi {Pooyan Jamshidi Dblpfhxcdab}
+Building Object-based Causal Programs for Human-like Generalization | Bonan Zhao {Bonan Zhao Dblpcdjxafdiyb}; Chris Lucas {Chris Lucas Dblpgjxdajd}
+On the Robustness of Causal Algorithmic Recourse | Ricardo Dominguez-Olmedo {Ricardo Dominguez-Olmedo Dblpdajxghcf}; Amir Karimi {Amir Karimi Dblpbfexeibh}; Bernhard Schölkopf {Bernhard Schölkopf Dblpjhxbbj}
+Desiderata for Representation Learning: A Causal Perspective | Yixin Wang {Yixin Wang Dblpdcxgidjyc}; Michael Jordan {Michael Jordan Dblpjxmichaelijordan}
+Scalable Variational Approaches for Bayesian Causal Discovery | Chris Cundy {Chris Cundy Dblpcagxhcdd}; Aditya Grover {Aditya Grover Dblpbgcxfafc}; Stefano Ermon {Stefano Ermon Dblpehxibdf}
+Individual treatment effect estimation in the presence of unobserved confounding based on a fixed relative treatment effect | Wouter van Amsterdam {Wouter van Amsterdam Dblpebaxcegf}; Rajesh Ranganath {Rajesh Ranganath Dblpjhxhafh}
+A Tree-based Model Averaging Approach for Personalized Treatment Effect Estimation from Heterogeneous Data Sources | Xiaoqing Tan {Xiaoqing Tan Dblpgaxbacgd}; Lu Tang {Lu Tang Dblpcdxdbbbyd}
+Multiple Environments Can Reduce Indeterminacy in VAEs | Quanhan (Johnny) Xi; Benjamin Bloem-Reddy {Benjamin Bloem-Reddy Dblpbicxijdi}
+Using Embeddings to Estimate Peer Influence on Social Networks | Irina Cristali {Irina Cristali Dblpdaexcjdc}; Victor Veitch {Victor Veitch Dblpbghxfgfa}
+Using Non-Linear Causal Models to StudyAerosol-Cloud Interactions in the Southeast Pacific | Andrew Jesson {Andrew Jesson Dblpcafxdehh}; Peter Manshausen {Peter Manshausen Dblpchixhifb}; Alyson Douglas {Alyson Douglas Dblpcfexcjfj}; Duncan Watson-Parris {Duncan Watson-Parris Dblpcfexdacb}; Yarin Gal {Yarin Gal Dblpghxjahg}; Philip Stier {Philip Stier Dblpcffxjcbe}
+Synthesis of Reactive Programs with Structured Latent State | Ria Das {Ria Das Dblpcdjxcghd}; Zenna Tavares {Zenna Tavares Dblpccjxifee}; Armando Solar-Lezama {Armando Solar-Lezama Dblpjfxgjbj}; Josh Tenenbaum {Josh Tenenbaum Dblptxjoshuabtenenbaum}
+Causal Inference Using Tractable Circuits | Adnan Darwiche {Adnan Darwiche Dblppxadarwiche}
+Causal Expectation-Maximisation | Marco Zaffalon {Marco Zaffalon Dblpaixegdd}; Alessandro Antonucci {Alessandro Antonucci Dblpgixdadb}; Rafael Cabañas {Rafael Cabañas Dblpbdbxjicg}
+@session Talks and panels |
+@talk Calibration, out-of-distribution generalization and a path towards causal representations | Uri Shalit {Uri Shalit Dblpihxhaej}
+@talk Independent mechanism analysis, a new concept? | Julius von Kügelgen {Julius von Kügelgen Dblpccdxfggg}
+@talk On the Assumptions of Synthetic Control Methods | David Blei {David Blei Dblpigxbjba}
+@talk The Road to Causal Programming | Ricardo Silva {Ricardo Silva Dblpecxcgecyb}
+@talk Causal discovery by generative modelling | Aapo Hyvarinen {Aapo Hyvarinen Dblpfgxdgcd}
+@talk Going beyond the here and now: Counterfactual simulation in human cognition | Tobias Gerstenberg {Tobias Gerstenberg Dblpbddxafgb}
+@talk A (topo)logical perspective on causal inference | Thomas Icard {Thomas Icard Dblpdcxicbj}
+@talk Rosemary Ke - From "What" to "Why": towards causal learning | Nan Rosemary Ke {Nan Rosemary Ke Dblpbcaxfcjb}
+@talk Casual Learning in Children and Computational Models | Alison Gopnik {Alison Gopnik Dblpejxcaii}
+@talk Effect Identification in Cluster Causal Diagrams | Adèle Ribeiro {Adèle Ribeiro Dblpdacxebbg}
+@talk Omitted Confounder Bias Bounds for Machine Learned Causal Models | Victor Chernozhukov {Victor Chernozhukov Dblpcagxejdf}
+@talk Encoding Causal Macrovariables | Benedikt Höltgen {Benedikt Höltgen Dblpdahxfdca}
+@talk Learning preventative and generative causal structures from point events in continuous time | Tianwei Gong {Tianwei Gong Dblpcdjxgcib}
+@session Organizers |
+@talk Organizing committee | Elias Bareinboim {Elias Bareinboim Dblpifxjaaf} [organizer]; Bernhard Schölkopf {Bernhard Schölkopf Dblpjhxbbj} [organizer]; Terrence Sejnowski {Terrence Sejnowski Dblpcgxcbjh} [organizer]; Yoshua Bengio {Yoshua Bengio Dblpfgxjfd} [organizer]; Judea Pearl {Judea Pearl Dblppxjudeapearl} [organizer]

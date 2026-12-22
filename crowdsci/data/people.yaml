@@ -1,0 +1,40 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alessandro-bozzon-dblpbcxcjca, dblp: "12/2920"}
+  - {id: name:alexey-drutsa-dblpbfhxgdhc, dblp: "157/6372"}
+  - {id: name:andrea-tocchetti-dblpcibxdiah, dblp: "281/3807"}
+  - {id: name:anjana-arunkumar-dblpcgexfacb, dblp: "264/5021"}
+  - {id: name:burcu-sayin-dblpciaxdfac, dblp: "280/3502"}
+  - {id: name:chitta-baral-dblpbxchittabaral, dblp: "b/ChittaBaral"}
+  - {id: name:daria-baidakova-dblpcfgxjcie, dblp: "256/9284"}
+  - {id: name:dmitry-ustalov-dblpbeixefai, dblp: "148/4508"}
+  - {id: name:evgeny-krivosheev-dblpcagxgecb, dblp: "206/6421"}
+  - {id: name:ezekiel-ogundepo-dblpcibxdhhf, dblp: "281/3775"}
+  - {id: name:fabio-casati-dblpcxfabiocasati, dblp: "c/FabioCasati"}
+  - {id: name:geert-jan-houben-dblphxgeertjanhouben, dblp: "h/GeertJanHouben"}
+  - {id: name:gianluca-demartini-dblpafxdecc, dblp: "05/3422"}
+  - {id: name:jie-yang-dblpbcxbbjiyci, dblp: "12/1198-28"}
+  - {id: name:libuse-hannah-veprek-dblpchjxdcca, dblp: "279/3220"}
+  - {id: name:lora-aroyo-dblpecxgbaa, dblp: "42/6100"}
+  - {id: name:marco-brambilla-dblpbxmarcobrambilla, dblp: "b/MarcoBrambilla"}
+  - {id: name:matt-lease-dblpcjxcdj, dblp: "29/239"}
+  - {id: name:olubayo-adekanmbi-dblpcgbxjfci, dblp: "261/9528"}
+  - {id: name:patricia-seymour-dblpchjxdceh, dblp: "279/3247"}
+  - {id: name:pietro-michelucci-dblpejxjdjj, dblp: "49/9399"}
+  - {id: name:praveen-paritosh-dblpchxfiig, dblp: "27/5886"}
+  - {id: name:seid-muhie-yimam-dblpbdgxigfj, dblp: "136/8659"}
+  - {id: name:sihang-qiu-dblpcbaxfhjf, dblp: "210/5795"}
+  - {id: name:swaroop-mishra-dblpcejxchie, dblp: "249/2784"}
+  - {id: name:ujwal-gadiraju-dblpbdaxadgf, dblp: "130/0365"}
+  - {id: name:wuraola-fisayo-oyewusi-dblpcgbxjbbc, dblp: "261/9112"}
+  - {id: name:zoltan-szlavik-dblpiexjgd, dblp: "84/963"}

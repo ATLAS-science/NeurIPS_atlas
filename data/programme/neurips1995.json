@@ -1,0 +1,117 @@
+{
+ "year": 1995,
+ "source": "https://mailman.srv.cs.cmu.edu/pipermail/connectionists/1995-October/016644.html",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Invited Talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Mapping Brain Function with Functional Magnetic Resonance Imaging",
+     "authors": [
+      "Bruce Rosen {Bruce R. Rosen Dblpibxbbdgj}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Learning Bayesian Networks",
+     "authors": [
+      "David Heckerman {David Heckerman Dblphxdavidheckerman}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Statistical Ideas for Selecting Network Architectures",
+     "authors": [
+      "Brian D. Ripley {Brian D. Ripley Dblpfgxjeif}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Application of Neural Networks in the Chemical Process Industries",
+     "authors": [
+      "Thomas McAvoy {Thomas McAvoy Dblpghxbbdgh}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Brain Organization for Language in Children and Adults",
+     "authors": [
+      "Elizabeth Bates {Elizabeth Bates Dblpjaxhccd}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Origins and Future of Flight: A Paleoecological Perspective (banquet talk)",
+     "authors": [
+      "John H. McMasters"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: Functional Anatomy of Primate Vision",
+     "authors": [
+      "Gary Blasdel {Gary G. Blasdel Dblpbfxebfc}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Neural Networks for Identification and Control",
+     "authors": [
+      "Kumpati S. Narendra {Kumpati S. Narendra Dblpgexbgij}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Cortical Circuits in a Multichip Communication Framework",
+     "authors": [
+      "Misha Mahowald {Misha Mahowald Dblpjbxghf}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Computational Learning and Statistical Prediction",
+     "authors": [
+      "Jerome Friedman {Jerome H. Friedman Dblpjcxfdja}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Unsupervised Learning Procedures",
+     "authors": [
+      "Geoffrey Hinton {Geoffrey E. Hinton Dblpbaxdcei}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Option Pricing in Modern Finance Theory and the Relevance of Artificial Neural Networks",
+     "authors": [
+      "Halbert White {Halbert White Dblpdaxcfc}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbaxdcei": "10/3248",
+  "Dblpbfxebfc": "15/4152",
+  "Dblpdaxcfc": "30/252",
+  "Dblpfgxjeif": "56/9485",
+  "Dblpgexbgij": "64/1689",
+  "Dblpghxbbdgh": "67/11367",
+  "Dblphxdavidheckerman": "h/DavidHeckerman",
+  "Dblpibxbbdgj": "81/11369",
+  "Dblpjaxhccd": "90/7223",
+  "Dblpjbxghf": "91/675",
+  "Dblpjcxfdja": "92/5390"
+ }
+}

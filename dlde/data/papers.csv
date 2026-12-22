@@ -1,0 +1,109 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,GRAND: Graph Neural Diffusion,Benjamin Chamberlain; James Rowbottom; Maria Gorinova; Stefan Webb; Emanuele Rossi; Michael Bronstein,,,dlde2021.txt
+1,2021,paper,Empirics on the expressiveness of Randomized Signature,Enea Monzio Compagnoni; Luca Biggio; Antonio Orvieto,,,dlde2021.txt
+1,2021,paper,Enhancing the trainability and expressivity of deep MLPs with globally orthogonal initialization,Hanwen Wang; Paris Perdikaris,,,dlde2021.txt
+1,2021,paper,Gotta Go Fast with Score-Based Generative Models,Alexia Jolicoeur-Martineau; Ke Li; Rémi Piché-Taillefer; Tal Kachman; Ioannis Mitliagkas,,,dlde2021.txt
+1,2021,paper,Quantized convolutional neural networks through the lens of partial differential equations,Ido Ben-Yair; Moshe Eliasof; Eran Treister,,,dlde2021.txt
+1,2021,paper,MGIC: Multigrid-in-Channels Neural Network Architectures,Moshe Eliasof; Jonathan Ephrath; Lars Ruthotto; Eran Treister,,,dlde2021.txt
+1,2021,paper,HyperPINN: Learning parameterized differential equations with physics-informed hypernetworks,Filipe de Avila Belbute-Peres; Yi-Fan Chen; Fei Sha,,,dlde2021.txt
+1,2021,paper,Learning Dynamics from Noisy Measurements using Deep Learning with a Runge-Kutta Constraint,Pawan Goyal; Peter Benner,,,dlde2021.txt
+1,2021,paper,Investigating the Role of Overparameterization While Solving the Pendulum with DeepONets,Pulkit Gopalani; Anirbit Mukherjee,,,dlde2021.txt
+1,2021,paper,Non Vanishing Gradients for Arbitrarily Deep Neural Networks: a Hamiltonian System Approach,Clara Galimberti; Luca Furieri,,,dlde2021.txt
+1,2021,paper,Performance-Guaranteed ODE Solvers with Complexity-Informed Neural Networks,Feng Zhao; Xiang Chen; Jun Wang; Zuoqiang Shi; Shao-Lun Huang,,,dlde2021.txt
+1,2021,paper,Neural ODE Processes: A Short Summary,Alexander Norcliffe; Cristian Bodnar; Ben Day; Jacob Moss; Pietro Lió,,,dlde2021.txt
+1,2021,paper,On Second Order Behaviour in Augmented Neural ODEs: A Short Summary,Alexander Norcliffe; Cristian Bodnar; Ben Day; Nikola Simidjievski; Pietro Lió,,,dlde2021.txt
+1,2021,paper,Layer-Parallel Training of Residual Networks with Auxiliary Variables,Qi Sun; Hexin Dong; Zewei Chen; WeiZhen Dian; Jiacheng Sun; Yitong Sun; Zhenguo Li; Bin Dong,,,dlde2021.txt
+1,2021,paper,"Statistical Numerical PDE : Fast Rate, Neural Scaling Law and When it’s Optimal",Yiping Lu; Haoxuan Chen; Jianfeng Lu; Lexing Ying; Jose Blanchet,,,dlde2021.txt
+1,2021,paper,Scaling physics-informed neural networks to large domains by using domain decomposition,Ben Moseley; Andrew Markham,,,dlde2021.txt
+1,2021,paper,Adversarial Sampling for Solving Differential Equations with Neural Networks,Kshitij Parwani; Pavlos Protopapas,,,dlde2021.txt
+1,2021,paper,Spectral PINNs: Fast Uncertainty Propagation with Physics-Informed Neural Networks,Björn Lütjens; Mark Veillette; Dava Newman,,,dlde2021.txt
+1,2021,paper,Uncertainty Quantification in Neural Differential Equations,Olga Graf; Pablo Flores; Pavlos Protopapas,,,dlde2021.txt
+1,2021,paper,Multigrid-augmented deep learning preconditioners for the Helmholtz equation,Yael Azulay; Eran Treister,,,dlde2021.txt
+1,2021,paper,Deep Reinforcement Learning for Online Control of Stochastic Partial Differential Equations,Erfan Pirmorad; Farnam Mansouri; Amir-massoud Farahmand,,,dlde2021.txt
+1,2021,paper,Accelerated PDEs for Construction and Theoretical Analysis of an SGD Extension,Yuxin Sun; Dong Lao; Ganesh Sundaramoorthi; Anthony Yezzi,,,dlde2021.txt
+1,2021,paper,Shape-Tailored Deep Neural Networks With PDEs,Naeemullah Khan; Angira Sharma; Philip Torr; Ganesh Sundaramoorthi,,,dlde2021.txt
+1,2021,paper,Long-time prediction of nonlinear parametrized dynamical systems by deep learning-based ROMs,Stefania Fresca; Federico Fatone; Andrea Manzoni,,,dlde2021.txt
+1,2021,paper,NeurInt-Learning Interpolation by Neural ODEs,Avinandan Bose; Aniket Das; Yatin Dandi; Piyush Rai,,,dlde2021.txt
+1,2021,paper,Learning Implicit PDE Integration with Linear Implicit Layers,Marcel Nonnenmacher; David Greenberg,,,dlde2021.txt
+1,2021,paper,Neural Solvers for Fast and Accurate Numerical Optimal Control,Federico Berto; Stefano Massaroli; Michael Poli; Jinkyoo Park,,,dlde2021.txt
+1,2021,paper,Fitting Regularized Population Dynamics with Neural Differential Equations,David Calhas; Rui Henriques,,,dlde2021.txt
+1,2021,paper,A neural multilevel method for high-dimensional parametric PDEs,Cosmas Heiß; Ingo Gühring; Martin Eigel,,,dlde2021.txt
+1,2021,paper,Sparse Gaussian Processes for Stochastic Differential Equations,Prakhar Verma; Vincent ADAM; Arno Solin,,,dlde2021.txt
+1,2021,paper,Expressive Power of Randomized Signature,Lukas Gonon; Josef Teichmann,,,dlde2021.txt
+1,2021,session,Talks and panels,,,,dlde2021.txt
+1,2021,talk,Machine Learning and PDEs,Weinan E,Talks and panels,,dlde2021.txt
+1,2021,talk,Deep learning methods for solving differential equations,Neha Yadav,Talks and panels,,dlde2021.txt
+1,2021,talk,Actor-Critic Algorithm for High-dimensional PDEs,Xiaohan Zhang,Talks and panels,,dlde2021.txt
+1,2021,talk,The Theory-to-Practice Gap in Deep Learning,Philipp Grohs,Talks and panels,,dlde2021.txt
+1,2021,talk,Data-driven Taylor-Galerkin finite-element scheme for convection problems,Luciano DROZDA,Talks and panels,,dlde2021.txt
+1,2021,talk,Anima Anandkumar - Neural operator: A new paradigm for learning PDEs,Animashree Anandkumar,Talks and panels,,dlde2021.txt
+1,2021,session,Organizers,,,,dlde2021.txt
+1,2021,talk,Organizing committee,Luca Celotti (organizer); Kelly Buchanan (organizer); Jorge Ortiz (organizer); Patrick Kidger (organizer); Stefano Massaroli (organizer); Michael Poli (organizer); Lily Hu (organizer); Ermal Rrapaj (organizer); Martin Magill (organizer); Thorsteinn Jonsson (organizer); Animesh Garg (organizer); Murtadha Aldeer (organizer),Organizers,,dlde2021.txt
+2,2022,paper,Provable Active Learning of Neural Networks for Parametric PDEs,Aarshvi Gajjar; Chinmay Hegde; Christopher Musco,,,dlde2022.txt
+2,2022,paper,PIXEL: Physics-Informed Cell Representations for Fast and Accurate PDE Solvers,Namgyu Kang; Byeonghyeon Lee; Youngjoon Hong; Seok-Bae Yun; Eunbyung Park,,,dlde2022.txt
+2,2022,paper,Bridging the Gap Between Coulomb GAN and Gradient-regularized WGAN,Siddarth Asokan; Chandra Seelamantula,,,dlde2022.txt
+2,2022,paper,How PINNs cheat: Predicting chaotic motion of a double pendulum,Sophie Steger; Franz M. Rohrhofer; Bernhard Geiger,,,dlde2022.txt
+2,2022,paper,Blind Drifting: Diffusion models with a linear SDE drift term for blind image restoration tasks,Simon Welker; Henry Chapman; Timo Gerkmann,,,dlde2022.txt
+2,2022,paper,A Universal Abstraction for Hierarchical Hopfield Networks,Benjamin Hoover; Duen Horng Chau; Hendrik Strobelt; Dmitry Krotov,,,dlde2022.txt
+2,2022,paper,On the impact of larger batch size in the training of Physics Informed Neural Networks,Shyam Sankaran; Hanwen Wang; Leonardo Ferreira Guilhoto; Paris Perdikaris,,,dlde2022.txt
+2,2022,paper,PDE-GCN: Novel Architectures for Graph Neural Networks Motivated by Partial Differential Equations,Moshe Eliasof; Eldad Haber; Eran Treister,,,dlde2022.txt
+2,2022,paper,A Neural ODE Interpretation of Transformer Layers,Yaofeng Zhong; Tongtao Zhang; Amit Chakraborty; Biswadip Dey,,,dlde2022.txt
+2,2022,paper,Separable PINN: Mitigating the Curse of Dimensionality in Physics-Informed Neural Networks,Junwoo Cho; Seungtae Nam; Hyunmo Yang; Seok-Bae Yun; Youngjoon Hong; Eunbyung Park,,,dlde2022.txt
+2,2022,paper,LiFe-net: Data-driven Modelling of Time-dependent Temperatures and Charging Statistics Of Tesla’s LiFePo4 EV Battery,Jeyhun Rustamov; Luisa Fennert; Nico Hoffmann,,,dlde2022.txt
+2,2022,paper,Neural Latent Dynamics Models,Nicola Farenga; Stefania Fresca; Andrea Manzoni,,,dlde2022.txt
+2,2022,paper,Optimal Control of PDEs Using Physics-Informed Neural Networks,Saviz Mowlavi; Saleh Nabi,,,dlde2022.txt
+2,2022,paper,Physics Informed Symbolic Networks,Ritam Majumdar; Vishal Jadhav; Anirudh Deodhar; Shirish Karande; Lovekesh Vig; Venkataramana Runkana,,,dlde2022.txt
+2,2022,paper,Evaluating Error Bound for Physics-Informed Neural Networks on Linear Dynamical Systems,Shuheng Liu; Xiyue Huang; Pavlos Protopapas,,,dlde2022.txt
+2,2022,paper,Learning flows of control systems,Miguel Aguiar; Amritam Das; Karl H. Johansson,,,dlde2022.txt
+2,2022,paper,Efficient Robustness Verification of Neural Ordinary Differential Equations,Mustafa Zeqiri; Mark Müller; Marc Fischer; Martin Vechev,,,dlde2022.txt
+2,2022,paper,Structure preserving neural networks based on ODEs,Davide Murari; Elena Celledoni; Brynjulf Owren; Carola-Bibiane Schönlieb; Ferdia Sherry,,,dlde2022.txt
+2,2022,paper,Learned 1-D advection solver to accelerate air quality modeling,Manho Park; Zhonghua Zheng; Nicole Riemer; Christopher Tessum,,,dlde2022.txt
+2,2022,paper,A PINN Approach to Symbolic Differential Operator Discovery with Sparse Data,Brydon Eastman; Lena Podina; Mohammad Kohandel,,,dlde2022.txt
+2,2022,paper,Modular Flows: Differential Molecular Generation,Yogesh Verma; Samuel Kaski; Markus Heinonen; Vikas Garg,,,dlde2022.txt
+2,2022,paper,Turning Normalizing Flows into Monge Maps with Geodesic Gaussian Preserving Flows,Guillaume Morel; Lucas Drumetz; Nicolas Courty; François Rousseau; Simon Benaïchouche,,,dlde2022.txt
+2,2022,paper,Numerical integrators for learning dynamical systems from noisy data,Håkon Noren; Sølve Eidnes; Elena Celledoni,,,dlde2022.txt
+2,2022,paper,Experimental study of Neural ODE training with adaptive solver for dynamical systems modeling,Alexandre Allauzen; Thiago Petrilli Maffei Dardis; Hannah De Oliveira Plath,,,dlde2022.txt
+2,2022,paper,Hamiltonian Neural Koopman Operator,Jingdong Zhang; Qunxi Zhu; Wei LIN,,,dlde2022.txt
+2,2022,paper,torchode: A Parallel ODE Solver for PyTorch,Marten Lienen; Stephan Günnemann,,,dlde2022.txt
+2,2022,session,Talks and panels,,,,dlde2022.txt
+2,2022,invited,Talk,Yang Song,Talks and panels,,dlde2022.txt
+2,2022,invited,Talk,Rose Yu,Talks and panels,,dlde2022.txt
+2,2022,invited,Talk,Christopher Rackauckas,Talks and panels,,dlde2022.txt
+2,2022,talk,Solving Singular Liouville Equations Using Deep Learning,Yuxiang Ji,Talks and panels,,dlde2022.txt
+2,2022,talk,Learning Ordinary Differential Equations with the Line Integral Loss Function,Albert Johannessen,Talks and panels,,dlde2022.txt
+2,2022,session,Organizers,,,,dlde2022.txt
+2,2022,talk,Organizing committee,Michael Poli (organizer); Winnie Xu (organizer); Estefany Kelly Buchanan (organizer); Maryam Hosseini (organizer); Luca Celotti (organizer); Martin Magill (organizer); Ermal Rrapaj (organizer); Qiyao Wei (organizer); Stefano Massaroli (organizer); Patrick Kidger (organizer); Archis Joglekar (organizer); Animesh Garg (organizer); David Duvenaud (organizer),Organizers,,dlde2022.txt
+3,2023,paper,Effective Latent Differential Equation Models via Attention and Multiple Shooting,Germán Abrevaya; Mahta Ramezanian-Panahi; Jean-Christophe Gagnon-Audet; Pablo Polosecki; Irina Rish; Silvina Ponce Dawson; Guillermo Cecchi; Guillaume Dumas,,,dlde2023.txt
+3,2023,paper,Adaptive Resolution Residual Networks,Léa Demeule; Mahtab Sandhu; Glen Berseth,,,dlde2023.txt
+3,2023,paper,Can Physics informed Neural Operators self improve?,Ritam Majumdar; Amey Varhade; Shirish Karande; Lovekesh Vig,,,dlde2023.txt
+3,2023,paper,ELeGANt: An Euler-Lagrange Analysis of Wasserstein Generative Adversarial Networks,Siddarth Asokan; Chandra Seelamantula,,,dlde2023.txt
+3,2023,paper,TANGO: Time-reversal Latent GraphODE for Multi-Agent Dynamical Systems,Zijie Huang; Wanjia Zhao; Jingdong Gao; Ziniu Hu; Xiao Luo; Yadi Cao; Yuanzhou Chen; Yizhou Sun; Wei Wang,,,dlde2023.txt
+3,2023,paper,Physics-Informed Transformer Networks,Fabricio Dos Santos; Tara Akhound-Sadegh; Siamak Ravanbakhsh,,,dlde2023.txt
+3,2023,paper,Generalized One-Shot Transfer Learning of Linear Ordinary and Partial Differential Equations,Pavlos Protopapas; Hari Raval,,,dlde2023.txt
+3,2023,paper,Towards Optimal Network Depths: Control-Inspired Acceleration of Training and Inference in Neural ODEs,Keyan Miao; Konstantinos Gatsis,,,dlde2023.txt
+3,2023,paper,Causal Graph ODE: Continuous Treatment Effect Modeling in Multi-agent Dynamical Systems,Zijie Huang; Jeehyun Hwang; Junkai Zhang; Jinwoo Baik; Weitong ZHANG; Quanquan Gu; Dominik Wodarz; Yizhou Sun; Wei Wang,,,dlde2023.txt
+3,2023,paper,Data-Driven Neural-ODE Modeling for Breast Cancer Tumor Dynamics and Progression-Free Survival Predictions,Jinlin Xiang; Bozhao Qi; Qi Tang; Marc Cerou; Wei Zhao,,,dlde2023.txt
+3,2023,paper,Advancing Graph Neural Networks Through Joint Time-Space Dynamics,Qiyu Kang; Yanan Zhao; Kai Zhao; Xuhao Li; Qinxu Ding; Wee Peng Tay; Sijie Wang,,,dlde2023.txt
+3,2023,paper,Two-Step Bayesian PINNs for Uncertainty Estimation,Pablo Flores; Olga Graf; Pavlos Protopapas; Karim Pichara,,,dlde2023.txt
+3,2023,paper,$ODE$Solvers are also Wayfinders: Neural ODEs for Multi-Agent Pathplanning,Progyan Das; Dwip Dalal,,,dlde2023.txt
+3,2023,paper,Physics-Informed Neural Operators with Exact Differentiation on Arbitrary Geometries,Colin White; Julius Berner; Jean Kossaifi; Mogab Elleithy; David Pitt; Daniel Leibovici; Zongyi Li; Kamyar Azizzadenesheli; Animashree Anandkumar,,,dlde2023.txt
+3,2023,paper,PINNs-Torch: Enhancing Speed and Usability of Physics-Informed Neural Networks with PyTorch,Reza Akbarian Bafghi; Maziar Raissi,,,dlde2023.txt
+3,2023,paper,One-Shot Transfer Learning for Nonlinear ODEs,Wanzhou Lei; Pavlos Protopapas; Joy Parikh,,,dlde2023.txt
+3,2023,paper,Deep PDE Solvers for Subgrid Modelling and Out-of-Distribution Generalization,Patrick Chatain; Adam Oberman,,,dlde2023.txt
+3,2023,paper,Multiscale Neural Operators for Solving Time-Independent PDEs,Winfried Ripken; Lisa Coiffard; Felix Pieper; Sebastian Dziadzio,,,dlde2023.txt
+3,2023,paper,Individualized Dosing Dynamics via Neural Eigen Decomposition,Stav Belogolovsky; Ido Greenberg; Danny Eytan; Shie Mannor,,,dlde2023.txt
+3,2023,paper,Neural Differential Recurrent Neural Network with Adaptive Time Steps,Yixuan Tan; Liyan Xie; Xiuyuan Cheng,,,dlde2023.txt
+3,2023,paper,Evaluating Uncertainty Quantification approaches for Neural PDEs in scientific application,Vardhan Dongre; Gurpreet Singh Hora,,,dlde2023.txt
+3,2023,paper,Multimodal base distributions for continuous-time normalising flows,Shane Josias; Willie Brink,,,dlde2023.txt
+3,2023,paper,Unifying Neural Controlled Differential Equations and Neural Flow for Irregular Time Series Classification,YongKyung Oh; Dongyoung Lim; SUNGIL KIM,,,dlde2023.txt
+3,2023,paper,Enhanced Distribution Modelling via Augmented Architectures For Neural ODE Flows,Etrit Haxholli; Marco Lorenzi,,,dlde2023.txt
+3,2023,paper,Does In-Context Operator Learning Generalize to Domain-Shifted Settings?,Jerry Liu; N. Benjamin Erichson; Kush Bhatia; Michael Mahoney; Christopher Ré,,,dlde2023.txt
+3,2023,paper,On the Generalization of Deep Neural Networks for Optimal Sensor Placement in Global Ocean Forecasting,Alexander Lobashev; Nikita Turko; Konstantin Ushakov; Maxim Kaurkin; Rashit Ibrayev,,,dlde2023.txt
+3,2023,paper,A Holistic Vision: Modeling Patient Trajectories in Longitudinal Medical Imaging,Nico Disch; David Zimmerer,,,dlde2023.txt
+3,2023,paper,Solving Noisy Inverse Problems via Posterior Sampling: A Policy Gradient View-Point,Haoyue Tang; Tian Xie; Aosong Feng; Hanyu Wang; Chenyang Zhang; Yang Bai,,,dlde2023.txt
+3,2023,paper,Neural oscillators for generalizing parametric PDEs,Taniya Kapoor; Abhishek Chandra; Daniel Tartakovsky; Hongrui Wang; Alfredo Nunez; Rolf Dollevoet,,,dlde2023.txt
+3,2023,session,Talks and panels,,,,dlde2023.txt
+3,2023,talk,Vertical AI-driven Scientific Discovery,Yexiang Xue,Talks and panels,,dlde2023.txt
+3,2023,talk,Orthogonal Polynomials Quadrature Algorithm: a functional analytic approach to inverse problems in deep learning,Lilian Wong,Talks and panels,,dlde2023.txt
+3,2023,session,Organizers,,,,dlde2023.txt
+3,2023,talk,Organizing committee,Luca Celotti (organizer); Martin Magill (organizer); Ermal Rrapaj (organizer); Winnie Xu (organizer); Qiyao Wei (organizer); Archis Joglekar (organizer); Michael Poli (organizer); Animashree Anandkumar (organizer),Organizers,,dlde2023.txt

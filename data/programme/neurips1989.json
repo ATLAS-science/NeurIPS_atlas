@@ -1,0 +1,239 @@
+{
+ "year": 1989,
+ "source": "https://mailman.srv.cs.cmu.edu/pipermail/connectionists/1989-October/011884.html",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Plenary Talk",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Some NeuroHistory: Neural Networks from 1952-1967",
+     "authors": [
+      "Jack Cowan {Jack D. Cowan Dblpcgxeicj}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Neuroscience",
+   "chairs": [
+    "James Bower {James M. Bower Dblpacxcadc}"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Acoustic-Imaging Computations by Echolocating Bats: Unification of Diversely-Represented Stimulus Features into Whole Images",
+     "authors": [
+      "Jim Simmons {James A. Simmons Dblpghxebj}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Rules for Neuromodulation of Small Neural Circuits",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Neural Network Analysis of Distributed Representations Of Sensory Information In The Leech",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reading a Neural Code",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Neural Network Simulation of Somatosensory Representational Plasticity",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brain Maps and Parallel Computer Maps",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Architectures, Algorithms, and Theory I",
+   "chairs": [
+    "John Moody {John E. Moody Dblpcexbecb}"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Statistical Properties of Polynomial Networks and Other Artificial Neural Networks: A Unifying View",
+     "authors": [
+      "Andrew Barron {Andrew R. Barron Dblpeexfjif}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Supervised Learning: A Theoretical Framework",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Practical Characteristics of Neural Network and Conventional Pattern Classifiers on Artificial and Speech Problems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Cocktail Party Problem: Speech/Data Signal Separation Comparison Between Backprop and SONN",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimal Brain Damage",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sequential Decision Problems and Neural Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Applications",
+   "chairs": [
+    "Richard Lippmann {Richard Lippmann Dblpihxbbag}"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Visual Preprocessing",
+     "authors": [
+      "George Sperling {George Sperling Dblphjxdbe}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Handwritten Digit Recognition with a Back-Propagation Network",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Self-Organizing Associative Memory System for Control Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Variable Resolution Learning Techniques for Speech Recognition",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Word Recognition in a Continuous Speech Recognition System Embedding MLP into HMM",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Computational Basis for Phonology",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Implementation and Simulation",
+   "chairs": [
+    "Jay Sage {Jay P. Sage Dblpdbexfade}"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Visual Object Recognition",
+     "authors": [
+      "Shimon Ullman {Shimon Ullman Dblpjdxcbfi}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "A Reconfigurable Analog VLSI Neural Network Chip",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Analog Circuits for Constrained Optimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "VLSI Implementation of a High-Capacity Neural Associative Memory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hybrid Analog-Digital 32x32x6-Bit Synapse Chips for Electronic Neural Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Aspect Graph Representations From View Sequences",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Architectures, Algorithms, and Theory II",
+   "chairs": [
+    "Eric Baum {Eric B. Baum Dblpifxggea}"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Identification and Control of Dynamical Systems Using Neural Networks",
+     "authors": [
+      "Kumpati S. Narendra {Kumpati S. Narendra Dblpgexbgij}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Discovering the Structure of a Reactive Environment by Exploration",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Perceptron Algorithm Is Fast at Modified Valiant Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Oscillations in Neural Computations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Incremental Parsing by Modular Recurrent Connectionist Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Neural Networks From Coupled Markov Random Fields via Mean Field Theory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Asymptotic Convergence of Back-Propagation",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpacxcadc": "02/2032",
+  "Dblpcexbecb": "24/1421",
+  "Dblpcgxeicj": "26/4829",
+  "Dblpdbexfade": "314/5034",
+  "Dblpeexfjif": "44/5985",
+  "Dblpgexbgij": "64/1689",
+  "Dblpghxebj": "67/419",
+  "Dblphjxdbe": "79/314",
+  "Dblpifxggea": "85/6640",
+  "Dblpihxbbag": "87/1106",
+  "Dblpjdxcbfi": "93/2158"
+ }
+}

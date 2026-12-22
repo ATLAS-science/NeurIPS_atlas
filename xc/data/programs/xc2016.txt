@@ -1,0 +1,12 @@
+# Extreme Classification 2016, held with NeurIPS 2016
+# source: https://neurips.cc/Conferences/2016/Schedule?showEvent=6211 (read 2026-12-22)
+# GAP: the page of the workshop names only the titles of the talks and papers, without the people. Here are the organizers and the papers whose title is in dblp.
+Distributed Optimization of Multi-Class SVMs | Maximilian Alber {Maximilian Alber Dblpbjaxhcid}; Julian Zimmert {Julian Zimmert Dblpbjaxhgdg}; Ürün Dogan {Ürün Dogan Dblpbbixehdj}; Marius Kloft {Marius Kloft Dblphdxccbh}
+DiSMEC - Distributed Sparse Machines for Extreme Multi-label Classification | Rohit Babbar {Rohit Babbar Dblpcgxiifh}; Bernhard Schölkopf {Bernhard Schölkopf Dblpjhxbbj}
+Log-time and Log-space Extreme Classification | Kalina Jasinska {Kalina Jasinska Dblpbicxijeh}; Nikos Karampatziakis {Nikos Karampatziakis Dblpjbxihhe}
+Regret Bounds for Non-decomposable Metrics with Missing Labels | Prateek Jain {Prateek Jain Dblpdcxegfyc}; Nagarajan Natarajan {Nagarajan Natarajan Dblpicxihhi}
+Efficient softmax approximation for GPUs | Edouard Grave {Edouard Grave Dblpfaxbacgb}; Armand Joulin {Armand Joulin Dblpgixigfd}; Moustapha Cissé {Moustapha Cisse Dblphfxifhf}; David Grangier {David Grangier Dblpfhxbbjc}; Hervé Jégou {Hervé Jégou Dblpbjxcbbf}
+Pointer Sentinel Mixture Models | Stephen Merity {Stephen Merity Dblpbhhxjcif}; Caiming Xiong {Caiming Xiong Dblpiaxhcic}; James Bradbury {James Bradbury Dblpbgaxddic}; Richard Socher {Richard Socher Dblphjxbci}
+A Simple but Tough-to-Beat Baseline for Sentence Embeddings | Sanjeev Arora {Sanjeev Arora Dblpaxsarora}; Yingyu Liang {Yingyu Liang Dblpiixhefi}; Tengyu Ma {Tengyu Ma Dblpfexjagb}
+@session Organizers |
+@talk Organizing committee | Moustapha Cisse {Moustapha Cisse Dblphfxifhf} [organizer]; Manik Varma {Manik Varma Dblpahxjbi} [organizer]; Samy Bengio {Samy Bengio Dblpbxsamybengio} [organizer]

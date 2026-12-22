@@ -1,0 +1,14 @@
+# All CoCo workshops known here, each held together with a conference, at the same place.
+#
+# n        entry number here (1, 2, 3...), not the workshop's own number
+# year     year it took place
+# dates    the days of the conference it was held with
+# place    the place of that conference
+# web      the page of the workshop on the site of the conference
+# program  the file in data/programs/ with its papers
+# checked  true when the days and the place were read on the record of the conference
+# host     the conference it was held together with: in the joint atlas the galaxy of the workshop
+#          touches the galaxies of its hosts
+
+- {n: 1, year: 2015, dates: "December 7-12, 2015", place: "Montreal, Canada", web: "https://neurips.cc/Conferences/2015/Schedule?showEvent=4912", program: "coco2015.txt", checked: true, host: neurips}
+- {n: 2, year: 2016, dates: "December 5-10, 2016", place: "Barcelona, Spain", web: "https://neurips.cc/Conferences/2016/Schedule?showEvent=6208", program: "coco2016.txt", checked: true, host: neurips}

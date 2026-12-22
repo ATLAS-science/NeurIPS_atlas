@@ -1,0 +1,46 @@
+# ML4CD 2020, held with NeurIPS 2020
+# source: https://neurips.cc/virtual/2020/workshop/16131 (read 2026-12-22)
+Latent Space Oddity: Exploring Latent Spaces to Design Guitar Timbres | Jason Taylor {Jason Taylor Dblpbcaxfiif}
+Diptychs of human and machine perceptions | Vivien Cabannes {Vivien Cabannes Dblpcfaxjgge}; Thomas Kerdreux {Thomas Kerdreux Dblpcbhxdbjg}; Louis Thiry {Louis Thiry Dblpccaxfgjj}
+Generating Novel Glyph without Human Data by Learning to Communicate | Seung Won Park {Seung Won Park Dblpebxjjic}
+TräumerAI: Dreaming Music with StyleGAN | Dasaem Jeong {Dasaem Jeong Dblpcadxdejc}; Seungheon Doh {Seungheon Doh Dblpchbxhibf}; Taegyun Kwon {Taegyun Kwon Dblpcajxjjfh}
+White-box Audio VST Effect Programming | Christopher Mitcheltree {Christopher Mitcheltree Dblpbigxibeg}; Hideki Koike {Hideki Koike Dblpfixdchg}
+A Note on Data Biases in Generative Models | Patrick Esser {Patrick Esser Dblpbiexbfeh}; Robin Rombach {Robin Rombach Dblpcgdxjhif}; Björn Ommer {Björn Ommer Dblpbbxeaji}
+A Framework and Dataset for Abstract Art Generation via CalligraphyGAN | Jinggang Zhuo {Jinggang Zhuo Dblpciaxaagi}; Ling Fan {Ling Fan Dblpjixjgbg}; Harry Jiannan Wang {Harry Jiannan Wang Dblphbxgbai}
+Mask-Guided Discovery of Semantic Manifolds in Generative Models | Mengyu Yang {Mengyu Yang Dblpciexahde}; David Rokeby {David Rokeby Dblpcjcxiefe}; Xavier Snelgrove {Xavier Snelgrove Dblpbffxjgcf}
+Painting from Music using Neural Visual StyleTransfer | Prateek Verma {Prateek Verma Dblpgdxhhjj}; Ingrid Odlen; pamela Davis kivelson {pamela Davis kivelson Dblpchdxdjgj}; Constantin Basica {Constantin Basica Dblpchdxdjda}
+Spatial Assembly:Generative Architecture With Reinforcement Learning, Self Play and Tree Search | Panagiotis Tigas {Panagiotis Tigas Dblpbfjxhcee}; Tyson Hosmer {Tyson Hosmer Dblpcidxgacj}
+Behaviour Aesthetics of Reinforcement Learning in a Robotic Art Installation | Sofian Audry {Sofian Audry Dblpecixfcfc}; Rosalie D Gagne; Hugo Scurto {Hugo Scurto Dblpcbdxjcaa}
+Image Generation With Neural Cellular Automatas | Mingxiang Chen {Mingxiang Chen Dblpacxigcd}; Zhecheng Wang {Zhecheng Wang Dblpcfbxdbeg}
+@session Talks and panels |
+@talk Farewell to Fart: Working with generated text in the age of huge neural nets | Janelle Shane
+@talk Artist+AI: Figures&Form | Scott Eaton
+@talk Artificial biodiversity | Sofia Crespo
+@talk magenta: Empowering Creative Agency with Machine Learning | Jesse Engel {Jesse Engel Dblpbhdxfcji}
+@talk Computation and the Human Visual Perception of Art | Aaron Hertzmann {Aaron Hertzmann Dblpjbxdbdc}
+@talk LIGHT: Language in Games with Humans and Text | Angela Fan {Angela Fan Dblpbjcxbihc}
+@talk Not the Only One | Stephanie Dinkins {Stephanie Dinkins Dblpcgaxbdgh}
+@talk Audio-reactive Latent Interpolations with StyleGAN | Hans Brouwer {Hans Brouwer Dblpcejxeifi}
+@talk Towards realistic MIDI instrument synthesizers | Rodrigo Castellon {Rodrigo Castellon Dblpcjhxdbbe}
+@talk Creative Sketch Generation | Songwei Ge {Songwei Ge Dblpccixcfib}
+@talk Agence: an interactive film exploring multi-agent systems and human agency | Dante Camarena {Dante Camarena Dblpdaixaejd}
+@talk Colorization Transformer | Manoj Kumar {Manoj Kumar Dblpfixbahg}
+@talk GANterpretations | Pablo Samuel Castro {Pablo Samuel Castro Dblpafxfeff}
+@talk Text to Dialog: Using Semantic Similarity to Extend Narrative Immersion in Virtual Worlds | Sherol Chen {Sherol Chen Dblpggxgi}
+@talk Weird AI Yankovic: Generating Parody Lyrics | Mark Riedl {Mark Riedl Dblpecexgibe}
+@talk Horses With Blue Jeans - Creating New Worlds by Rewriting a GAN | David Bau {David Bau Dblpehxdgbe}
+@talk Latent Compass | Sarah Schwettmann {Sarah Schwettmann Dblpcdjxaedh}
+@talk Transformer-GAN: Symbolic music generation using a learned loss | Aashiq Muhamed {Aashiq Muhamed Dblpcjexabah}
+@talk Choreo-Graph: Learning Latent Graph Representations of the Dancing Body | Mariel Pettee {Mariel Pettee Dblpcefxacjj}
+@talk LiveGAN | Cameron Smith {Cameron Smith Dblpjfxfcgh}
+@talk Randomized Overdrive Neural Networks | Christian Steinmetz {Christian Steinmetz Dblpcadxahjj}
+@talk Resolution Dependent GAN Interpolation for Controllable Image Synthesis Between Domains | Justin Pinkney
+@talk Network Bending Neural Vocoders | Louis McCallum {Louis McCallum Dblpbfdxacdi}
+@talk Copyspace: Where to Write on Images | Jessica Lundin {Jessica Lundin Dblpcafxijjb}
+@talk Musical Diary - AI Application for Music Making and Journaling | Suyash Joshi
+@talk A Speech-Based Music Composition Tool with Transformer | Jason d'Eon {Jason d'Eon Dblpcjgxebce}
+@talk Neural Style Transfer for Casual Creation | Simon Colton {Simon Colton Dblpjcxgdie}
+@panel Panel Discussion 1 | Luba Elliott {Luba Elliott Dblpcjcxjhab}; Janelle Shane; Sofia Crespo; Scott Eaton; Adam Roberts {Adam Roberts Dblpjfxgfgj}; Angela Fan {Angela Fan Dblpbjcxbihc}
+@panel Panel Discussion 2 | Tom White {Tom White Dblpaexhgac}; Jesse Engel {Jesse Engel Dblpbhdxfcji}; Aaron Hertzmann {Aaron Hertzmann Dblpjbxdbdc}; Stephanie Dinkins {Stephanie Dinkins Dblpcgaxbdgh}; Holly Grimm {Holly Grimm Dblpcdcxbjbc}
+@session Organizers |
+@talk Organizing committee | Luba Elliott {Luba Elliott Dblpcjcxjhab} [organizer]; Sander Dieleman {Sander Dieleman Dblpigxbafgj} [organizer]; Adam Roberts {Adam Roberts Dblpjfxgfgj} [organizer]; Tom White {Tom White Dblpaexhgac} [organizer]; Daphne Ippolito {Daphne Ippolito Dblpbjcxcadb} [organizer]; Holly Grimm {Holly Grimm Dblpcdcxbjbc} [organizer]; Mattie Tesfaldet {Mattie Tesfaldet Dblpcejxcihd} [organizer]; Samaneh Azadi {Samaneh Azadi Dblpbefxjjdc} [organizer]

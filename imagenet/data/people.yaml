@@ -1,0 +1,38 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:a-sophia-koepke-dblpccdxjifj, dblp: "223/9859"}
+  - {id: name:aaron-van-den-oord-dblpbbixdcaf, dblp: "118/3205"}
+  - {id: name:alex-hanna-dblpcffxeiag, dblp: "255/4806"}
+  - {id: name:alexander-kolesnikov-dblpbdhxgjgdyd, dblp: "137/6963-3"}
+  - {id: name:becca-roelofs-dblpbefxccce, dblp: "145/2224"}
+  - {id: name:chaitanya-ryali-dblpcdbxhghc, dblp: "231/7672"}
+  - {id: name:dan-hendrycks-dblpbicxcfae, dblp: "182/2504"}
+  - {id: name:dawn-song-dblpsxdxsong, dblp: "s/DXSong"}
+  - {id: name:diane-larlus-dblpeixeadd, dblp: "48/4033"}
+  - {id: name:emily-denton-dblpbbhxecce, dblp: "117/4224"}
+  - {id: name:hugo-touvron-dblpcedxdejc, dblp: "243/3492"}
+  - {id: name:kaiyu-yang-dblpbhhxjchgyb, dblp: "177/9276-1"}
+  - {id: name:lucas-beyer-dblpbcgxehca, dblp: "126/4720"}
+  - {id: name:matthias-bethge-dblphhxdaaf, dblp: "77/3005"}
+  - {id: name:olga-russakovsky-dblpfcxgiid, dblp: "52/6883"}
+  - {id: name:olivier-j-henaff-dblpbfgxaadf, dblp: "156/0035"}
+  - {id: name:rafael-rezende-dblpbdaxdgeh, dblp: "130/3647"}
+  - {id: name:ross-wightman-dblpcjfxijaf, dblp: "295/8905"}
+  - {id: name:sangdoo-yun-dblpbcexdaaj, dblp: "124/3009"}
+  - {id: name:sanghyuk-chun-dblpcbdxbajf, dblp: "213/1095"}
+  - {id: name:seong-joon-oh-dblpbgixiidf, dblp: "168/8835"}
+  - {id: name:shibani-santurkar-dblpbfdxcbeg, dblp: "153/2146"}
+  - {id: name:vittorio-ferrari-dblpbgxdgai, dblp: "16/3608"}
+  - {id: name:xiaohua-zhai-dblpggxgdg, dblp: "66/636"}
+  - {id: name:yixuan-li-dblpbeexgaihyb, dblp: "144/6087-1"}
+  - {id: name:zeynep-akata-dblpbbhxeidi, dblp: "117/4838"}

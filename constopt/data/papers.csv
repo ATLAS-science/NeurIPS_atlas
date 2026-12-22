@@ -1,0 +1,49 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,Fixed-Order Lexicographic Optimization via the $\lambda$-ladder Exponential Loss,Diego Calanzone; Arielle Gazzé; Pierre-Luc Bacon,,,constopt2025.txt
+1,2025,paper,ErA: Error-Aware Deep Unrolling Network for Single Image Defocus Debluring,Tu Vo; Chan Youn Park,,,constopt2025.txt
+1,2025,paper,Active-Set Identification by Stochastic and Noisy Optimization Algorithms for Constrained Learning,Lara Zebiane; Frank Curtis; Daniel Robinson,,,constopt2025.txt
+1,2025,paper,Online Statistical Inference for Proximal Stochastic Gradient Descent under Markovian Sampling,Xinchen Du; Sen Na,,,constopt2025.txt
+1,2025,paper,Hypercube-Constrained Graph Learning for Protein Fitness with Dynamic Laplacian Regularization,Muhammad Daud; Xavier Cadet; Philippe Charton; Cédric Damour; Jingbo Wang; Frederic CADET,,,constopt2025.txt
+1,2025,paper,Improving Transfer Learning via Uniform Boundedness Prior,Jingyuan Zheng; Ying Sun,,,constopt2025.txt
+1,2025,paper,Unrolled Neural Networks for Constrained Optimization,Samar Hadou; Alejandro Ribeiro,,,constopt2025.txt
+1,2025,paper,Exploring Black-box Adversarial Attacks on Low-rank Constrained Neural Networks,Hwan Hee Park; Steffen Schotthöfer; Stefan Schnake,,,constopt2025.txt
+1,2025,paper,A Constrained Multi-Agent Reinforcement Learning Approach to Autonomous Traffic Signal Control,Anirudh Satheesh; Keenan Powell,,,constopt2025.txt
+1,2025,paper,Online Omniprediction with Long-Term Constraints,Yahav Bechavod; Jiuyao Lu; Aaron Roth,,,constopt2025.txt
+1,2025,paper,Statistical Inference for Responsiveness Verification,Meredith Stewart; Seung Hyun Cheon; Berk Ustun; Bogdan Kulynych; Lily Weng,,,constopt2025.txt
+1,2025,paper,A Bilevel Optimization Approach for Computing Synthetic Data to Mitigate Unfairness in Collaborative Machine Learning,Chia-Yuan Wu; Frank Curtis; Daniel Robinson,,,constopt2025.txt
+1,2025,paper,The Explore-Exploit Tradeoff Redefined: Balancing Regret and Treatment Effects in Contextual Bandits,Alec Koppel; Sujay Bhatt; Sihan Zeng; Sumitra Ganesh,,,constopt2025.txt
+1,2025,paper,Fair Supervised Learning Through Constraints on Smooth Nonconvex Unfairness-Measure Surrogates,Zahra Khatti; Daniel Robinson; Frank Curtis,,,constopt2025.txt
+1,2025,paper,Compressing Vision Transformers in Geospatial Transfer Learning with Manifold-Constrained Optimization,Thomas Snyder; Lexie Yang; Stefan Schnake; Steffen Schotthöfer,,,constopt2025.txt
+1,2025,paper,A Constrained Optimization Perspective of Unrolled Transformers,Javier Porras-Valenzuela; Samar Hadou; Alejandro Ribeiro,,,constopt2025.txt
+1,2025,paper,Sample Complexity Bounds for Linear Constrained MDPs with a Generative Model,Xingtu Liu; Lin Yang; Sharan Vaswani,,,constopt2025.txt
+1,2025,paper,Statistical Inference of Constrained Model Estimation via Derivative-Free Stochastic Sequential Quadratic Programming,Jianliang Ye; Sen Na,,,constopt2025.txt
+1,2025,paper,Learning (Approximately) Equivariant Networks via Constrained Optimization,Andrei Manolache; Luiz Chamon; Mathias Niepert,,,constopt2025.txt
+1,2025,paper,humancompatible.train: Implementing Optimization Algorithms for Stochastically-Constrained Stochastic Optimization Problems,Andrii Kliachkin; Jana Lepšová; Gilles Bareilles; Jakub Marecek,,,constopt2025.txt
+1,2025,paper,Inexact Moreau Envelope Augmented Lagrangian Method for Nonconvex Robust Constrained Optimization,Yinbin Han; Meisam Razaviyayn,,,constopt2025.txt
+1,2025,paper,Global Solutions to Non-Convex Functional Constrained Problems via Hidden Convexity,Ilyas Fatkhullin; Niao He; Guanghui Lan; Florian Wolf,,,constopt2025.txt
+1,2025,paper,Alignment of Large Language Models with Constrained Learning,Botong Zhang; Shuo Li; Ignacio Hounie; Osbert Bastani; Dongsheng Ding; Alejandro Ribeiro,,,constopt2025.txt
+1,2025,paper,HardNet: Hard-Constrained Neural Networks with Universal Approximation Guarantees,Youngjae Min; Navid Azizan,,,constopt2025.txt
+1,2025,paper,Infinity Embeddings: Representation learning with ultrametric structure for faster search via Constrained Learning,Antonio Granero; Ignacio Hounie; Alejandro Ribeiro,,,constopt2025.txt
+1,2025,paper,CAFL-L: Constraint-Aware Federated Learning with Lagrangian Dual Optimization for On-Device Language Models,Dongqi Zheng; Wenjin Fu,,,constopt2025.txt
+1,2025,paper,Combining Online CUR Decomposition and Matrix Sketching for Data Streams in Open Feature Spaces,Zhong Chen; Chen Zhao; Zhenyi Wang; Yi He,,,constopt2025.txt
+1,2025,paper,Causal-Informed Hybrid Online Adaptive Optimization for Ad Load Personalization in Large-Scale Social Networks,Aakash Mishra; Qi Xu; Zhigang Hua; Vishwanath Sangale; Jizhe Zhang,,,constopt2025.txt
+1,2025,paper,FineAMP: Optimization-Based Automatic Mixed Precision Quantization for Efficient Diffusion Model Inference,Burak Bartan; Ruizhong Qiu; Rafael Esteves; Yuwei Ren; Weiliang Zeng; An Chen,,,constopt2025.txt
+1,2025,paper,Sharpness-Aware Minimization Meets Spectral Norm,Artur Zagitov; Roman Garaev; Bader Rasheed,,,constopt2025.txt
+1,2025,paper,The Lagrangian Method for Solving Locally Constrained Markov Games,Soham Das; Santiago Paternain; Luiz Chamon; Ceyhun Eksin,,,constopt2025.txt
+1,2025,paper,Constrained Active Regression via Ellipsoid Regularized Leverage Scores,Aarshvi Gajjar; Syamantak Kumar; Christopher Musco; Yihan Zhou,,,constopt2025.txt
+1,2025,paper,Certified Training with Branch-and-Bound: A Case Study on Lyapunov-stable Neural Control,Zhouxing Shi; Cho-Jui Hsieh; Huan Zhang,,,constopt2025.txt
+1,2025,paper,Augmented Lagrangian for Constrained Learning,Ignacio Boero; Ignacio Hounie; Alejandro Ribeiro,,,constopt2025.txt
+1,2025,paper,RL-Guided Data Selection for Language Model Finetuning,Animesh Jha; Harshit Gupta; Ananjan Nandi,,,constopt2025.txt
+1,2025,paper,Cooper: A Library for Constrained Optimization in Deep Learning,Jose Gallego; Juan Ramirez; Meraj Hashemizadeh; Simon Lacoste-Julien,,,constopt2025.txt
+1,2025,paper,Composition and Alignment of Diffusion Models using Constrained Learning,Shervin Khalafi; Ignacio Hounie; Dongsheng Ding; Alejandro Ribeiro,,,constopt2025.txt
+1,2025,paper,Generalized Constrained Flow Matching for Constraint-Aware Generative Modeling,JINHAO LIANG; Sandeep Madireddy; Ferdinando Fioretto,,,constopt2025.txt
+1,2025,paper,SIMU: Selective Influence Machine Unlearning,Mihir Pamnani; Anu Agarwal; Dilek Hakkani-Tur,,,constopt2025.txt
+1,2025,paper,FPS: Feedforward-based Parameter Selection For Efficient Fine-Tuning,Kenneth Yang; Wen-Li Wei; Jen-Chun Lin,,,constopt2025.txt
+1,2025,paper,Machine Unlearning Meets Adversarial Robustness via Constrained Interventions on LLMs,Rania Rezkellah; Ramzi Dakhmouche,,,constopt2025.txt
+1,2025,session,Talks and panels,,,,constopt2025.txt
+1,2025,invited,Stochastic Algorithms for Nonlinearly Constrained Optimization,Frank Curtis,Talks and panels,,constopt2025.txt
+1,2025,invited,The 5 W's and H of constrained learning,Luiz Chamon,Talks and panels,,constopt2025.txt
+1,2025,invited,Constraint-Aware Generative Models,Ferdinando Fioretto,Talks and panels,,constopt2025.txt
+1,2025,talk,Stochastic Safe-Set Projection,Kalyan Cherukuri,Talks and panels,,constopt2025.txt
+1,2025,session,Organizers,,,,constopt2025.txt
+1,2025,talk,Organizing committee,Juan Ramirez (organizer); Meraj Hashemizadeh (organizer); Ignacio Hounie (organizer); Juan Elenter (organizer); Katya Scheinberg (organizer); Alejandro Ribeiro (organizer); Simon Lacoste-Julien (organizer),Organizers,,constopt2025.txt

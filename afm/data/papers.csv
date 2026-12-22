@@ -1,0 +1,142 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,One Initialization to Rule them All: Fine-tuning via Explained Variance Adaptation,Fabian Paischer; Lukas Hauzenberger; Thomas Schmied; Benedikt Alkin; Marc Deisenroth; Sepp Hochreiter,,,afm2024.txt
+1,2024,paper,Personalized Soups: Personalized Large Language Model Alignment via Post-hoc Parameter Merging,Joel Jang; Seungone Kim; Bill Yuchen Lin; Yizhong Wang; Jack Hessel; Luke Zettlemoyer; Hannaneh Hajishirzi; Yejin Choi; Prithviraj Ammanabrolu,,,afm2024.txt
+1,2024,paper,RAGGED: Towards Informed Design of Retrieval Augmented Generation Systems,Jennifer Hsia; Afreen Shaikh; Zhiruo Wang; Graham Neubig,,,afm2024.txt
+1,2024,paper,Continual Foundation Model Learning,Matthias Bethge; Vishaal Udandarao,,,afm2024.txt
+1,2024,paper,Self-Play Preference Optimization for Language Model Alignment,Yue Wu; Zhiqing Sun; Huizhuo Yuan; Kaixuan Ji; Yiming Yang; Quanquan Gu,,,afm2024.txt
+1,2024,paper,Fast and Accurate Language Model Decoding via Parallel Token Processing,Zhepei Wei; Wei-Lin Chen; Xinyu Zhu; Yu Meng,,,afm2024.txt
+1,2024,paper,Fine-tuning LLM Agents with Retrospective In-Context Online Learning,Wen-Tse Chen; Jiayu Chen; Fahim Tajwar; Hao Zhu; Xintong Duan; Ruslan Salakhutdinov; Jeff Schneider,,,afm2024.txt
+1,2024,paper,Are LLMs Prescient? A Continuous Evaluation using Daily News as the Oracle,Amelia Hui Dai; Ryan Teehan; Mengye Ren,,,afm2024.txt
+1,2024,paper,Generative Adapter: Contextualizing Language Models in Parameters with A Single Forward Pass,Tong Chen; Hao Fang; Patrick Xia; Xiaodong Liu; Ben Van Durme; Luke Zettlemoyer; Jianfeng Gao; Hao Cheng,,,afm2024.txt
+1,2024,paper,Towards Personalized Language Models via Inference-time Human Preference Optimization,Nikki Lijing Kuang; Wei Sun; Scott McFaddin; Yian Ma; Markus Ettl,,,afm2024.txt
+1,2024,paper,XLand-100B: A Large-Scale Multi-Task Dataset for In-Context Reinforcement Learning,Alexander Nikulin; Ilya Zisman; Alexey Zemtsov; Vladislav Kurenkov,,,afm2024.txt
+1,2024,paper,SeCom: On Memory Construction and Retrieval for Personalized Conversational Agents,Zhuoshi Pan; Qianhui Wu; Huiqiang Jiang; Xufang Luo; Hao Cheng; Dongsheng Li; Yuqing Yang; Chin-Yew Lin; H. Vicky Zhao; Lili Qiu; Jianfeng Gao,,,afm2024.txt
+1,2024,paper,metaTextGrad: Learning to learn with language models as optimizers,Guowei Xu; Mert Yuksekgonul; Carlos Guestrin; James Zou,,,afm2024.txt
+1,2024,paper,Adapting Foundation Models via Training-free Dynamic Weight Interpolation,Changdae Oh; Sharon Li; Kyungwoo Song; Sangdoo Yun; Dongyoon Han,,,afm2024.txt
+1,2024,paper,Personalized Language Modeling from Personalized Human Feedback,Xinyu Li; Ruiyang Zhou; Zachary Lipton; Liu Leqi,,,afm2024.txt
+1,2024,paper,AdaptAgent: Adapting Multimodal Web Agents with Few-Shot Learning from Human Demonstrations,Gaurav Verma; Rachneet Kaur; Nishan Srishankar; Zhen Zeng; Tucker Balch; Manuela Veloso,,,afm2024.txt
+1,2024,paper,ZO-Offloading: Fine-Tuning LLMs with 100 Billion Parameters on a Single GPU,Liangyu Wang; Jie Ren; Hang Xu; Junxiao Wang; David Keyes; Di Wang,,,afm2024.txt
+1,2024,paper,LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory,Di Wu; Hongwei Wang; Wenhao Yu; Yuwei Zhang; Kai-Wei Chang; Dong Yu,,,afm2024.txt
+1,2024,paper,InvestAlign: Align LLMs with Investor Decision-Making under Herd Behavior,Huisheng Wang; Zhuoshi Pan; Hangjing Zhang; Mingxiao Liu; Yiqing Lin; H. Vicky Zhao,,,afm2024.txt
+1,2024,paper,Improving Model Merging with Natural Niches,João Abrantes; Robert Lange; Yujin Tang,,,afm2024.txt
+1,2024,paper,Improving In-Context Learning with Small Language Model Ensembles,Mehdi Mojarradi; Lingyi Yang; Robert McCraith; Adam Mahdi,,,afm2024.txt
+1,2024,paper,Adaptive LoRA Merging for Efficient Domain Incremental Learning,Eric Nuertey Coleman; Luigi Quarantiello; Julio Hurtado; Vincenzo Lomonaco,,,afm2024.txt
+1,2024,paper,Embodied-RAG: General Non-parametric Embodied Memory for Retrieval and Generation,Quanting Xie; So Yeon Min; Tianyi Zhang; Kedi Xu; Aarav Bajaj; Ruslan Salakhutdinov; Matthew Johnson-Roberson; Yonatan Bisk,,,afm2024.txt
+1,2024,paper,Slaying the HyDRA: Parameter-Efficient Hyper Networks with Low-Displacement Rank Adaptation,Xiangyu Chen; Ye Wang; Matthew Brand; Perry Wang; Jing Liu; Toshiaki Koike-Akino,,,afm2024.txt
+1,2024,paper,Generating Diverse Negations from Affirmative Sentences,Darian Vasquez; Afroditi Papadaki,,,afm2024.txt
+1,2024,paper,P3O: Pessimistic Preference-based Policy Optimization for Robust Alignment from Preferences,Dhawal Gupta; Christoph Dann; Alekh Agarwal,,,afm2024.txt
+1,2024,paper,MMed-RAG: Versatile Multimodal RAG System for Medical Vision Language Models,Peng Xia; Kangyu Zhu; Haoran Li; Tianze Wang; Weijia Shi; Linjun Zhang; James Zou; Huaxiu Yao,,,afm2024.txt
+1,2024,paper,IFCap: Image-like Retrieval and Frequency-based Entity Filtering for Zero-shot Captioning,Soeun Lee; Si-Woo Kim; taewhan Kim; Dong-Jin Kim,,,afm2024.txt
+1,2024,paper,Retrieval-Augmented Data Augmentation for Low-Resource Domain Tasks,Minju Seo; Jinheon Baek; James Thorne; Sung Ju Hwang,,,afm2024.txt
+1,2024,paper,$\text{Transformer}^2$: Self-adaptive LLMs,Qi Sun; Edoardo Cetin; Yujin Tang,,,afm2024.txt
+1,2024,paper,Data-Efficient Training by Evolved Sampling,Ziheng Cheng; Zhong Li; Jiang Bian,,,afm2024.txt
+1,2024,paper,Make-An-Agent: A Generalizable Policy Network Generator with Behavior-Prompted Diffusion,Yongyuan Liang; Tingqiang Xu; Kaizhe Hu; Guangqi Jiang; Furong Huang; Huazhe Xu,,,afm2024.txt
+1,2024,paper,Agent Skill Acquisition for LLMs via CycleQD,So Kuroki; Taishi Nakamura; Takuya Akiba; Yujin Tang,,,afm2024.txt
+1,2024,paper,Enhancing Low-Light Imagery: A Fusion of Deep Learning and Diffusion Models for Superior Visibility,Yangfan He; Jianhui Wang; Sida Li; Haoyuan Li; TIANYU SHI,,,afm2024.txt
+1,2024,paper,AgentMerge: Enhancing Generalization in Fine-Tuned LLM Agents,Megh Thakkar; Léo Boisvert; Thibault de Chezelles; Alexandre Piche; Maxime Gasse; Massimo Caccia; Alexandre Lacoste,,,afm2024.txt
+1,2024,paper,Device-Directed Speech Detection for Follow-up Conversations Using Large Language Models,Ognjen Rudovic; Pranay Dighe; Yi Su; Vineet Garg; Sameer Dharur; Xiaochuan Niu; Ahmed Abdelaziz; Saurabh Adya; Ahmed Tewfik,,,afm2024.txt
+1,2024,paper,AoP-SAM: Automation of Prompts for Efficient Segmentation,Yi Chen; Muyoung Son; Chuanbo Hua; Joo-Young Kim,,,afm2024.txt
+1,2024,paper,Model Developmental Safety: A Safety-Centric Method and Applications in Vision-Language Models,Gang Li; Wendi Yu; Yao Yao; Wei Tong; Yingbin Liang; Qihang Lin; Tianbao Yang,,,afm2024.txt
+1,2024,paper,Enhancing Fine-Tuning Efficiency of LLMs Through Gradient Subspace Tracking,Sahar Rajabi; Sirisha Rambhatla,,,afm2024.txt
+1,2024,paper,Memory Efficient Continual Learning with CLIP Models,Ryan King; Gang Li; Bobak J Mortazavi; Tianbao Yang,,,afm2024.txt
+1,2024,paper,Empowering LLM Agents with Zero-Shot Optimal Decision-Making through Q-learning,Jiajun Chai; Sicheng Li; Yuqian Fu; Dongbin Zhao; Yuanheng Zhu,,,afm2024.txt
+1,2024,paper,Leveraging Self Weak-supervision for Improved VLM Performance,Shuvendu Roy; Ali Etemad,,,afm2024.txt
+1,2024,paper,Mitigating Hallucination in Large Vision-Language Models via Modular Attribution and Intervention,Tianyun Yang; Ziniu Li; Juan Cao; Chang Xu,,,afm2024.txt
+1,2024,paper,Deliberate Practice with Synthetic Data,Reyhane Askari Hemmat; Mohammad Pezeshki; Pietro Astolfi; Melissa Hall; Florian Bordes; Jakob Verbeek; Michal Drozdzal; Adriana Romero,,,afm2024.txt
+1,2024,paper,LangDA: Adapting Visual Features with Instruction Tuning for Semantic Segmentation,Chang Liu; Saad Hossain; C Thomas; Kwei-Herng Lai; Raviteja Vemulapalli; Sirisha Rambhatla; Alexander Wong,,,afm2024.txt
+1,2024,paper,Fine-Grained Visual Recognition in the Age of Multimodal LLMs,Hari Chandana Kuchibhotla; Abbavaram Gowtham Reddy; Sai Srinivas Kancheti; Vineeth N Balasubramanian,,,afm2024.txt
+1,2024,paper,APE: Faster and Longer Context-Augmented Generation via Adaptive Parallel Encoding,Xinyu Yang; Tianqi Chen; Beidi Chen,,,afm2024.txt
+1,2024,paper,Imbalance-Regularized LoRA: A Plug-and-Play Method for Improving Fine-Tuning of Foundation Models,Zhenyu Zhu; Yongtao Wu; Quanquan Gu; Volkan Cevher,,,afm2024.txt
+1,2024,paper,Transfer Learning for Finetuning Large Language Models,Tobias Strangmann; Lennart Purucker; Jörg Franke; Ivo Rapant; Fabio Ferreira; Frank Hutter,,,afm2024.txt
+1,2024,paper,Enhancing Long Context Performance in LLMs Through Inner Loop Query Mechanism,Yimin Tang; Yurong Xu; Ning Yan; Masood Seyed Mortazavi,,,afm2024.txt
+1,2024,paper,Synergistic Weak-Strong Collaboration by Aligning Preferences,Yizhu Jiao; Xuchao Zhang; Zhaoyang Wang; Yubo Ma; Zhun Deng; Rujia Wang; Chetan Bansal; Saravan Rajmohan; Jiawei Han; Huaxiu Yao,,,afm2024.txt
+1,2024,paper,ViPCap: Retrieval Text-based Visual Prompts for Lightweight Image Captioning,taewhan Kim; Soeun Lee; Si-Woo Kim; Dong-Jin Kim,,,afm2024.txt
+1,2024,paper,Enhancing Cross-Language Code Translation via Task-Specific Embedding Alignment in Retrieval-Augmented Generation,Manish Bhattarai; Minh Vu; Javier E. Santos; Ismael Boureima; Daniel O'Malley,,,afm2024.txt
+1,2024,paper,REGENT: A Retrieval-Augmented Generalist Agent That Can Act in-Context In New Environments,Kaustubh Sridhar; Souradeep Dutta; Dinesh Jayaraman; Insup Lee,,,afm2024.txt
+1,2024,paper,Pixelated Instructions: Can Multimodal Large Language Models Follow Printed Instructions in Images?,Xiujun Li; Yujie Lu; William Yang Wang; Yejin Choi,,,afm2024.txt
+1,2024,paper,Can Vision Language Models Learn from Visual Demonstrations of Ambiguous Spatial Reasoning?,Bowen Zhao; Leo Dirac; Paulina Varshavskaya,,,afm2024.txt
+1,2024,paper,CAT Pruning: Cluster-Aware Token Pruning For Text-to-Image Diffusion Models,Xinle Cheng; Zhuoming Chen; Zhihao Jia,,,afm2024.txt
+1,2024,paper,Personalized Adaptation via In-Context Preference Learning,Allison Lau; Younwoo Choi; Vahid Balazadeh; Keertana Chidambaram; Vasilis Syrgkanis; Rahul Krishnan,,,afm2024.txt
+1,2024,paper,OmniPredict: GPT-4o Enhanced Multi-modal Pedestrian Crossing Intention Prediction,Je-Seok Ham; Jia Huang; Peng Jiang; Jinyoung Moon; Yongjin Kwon; Srikanth Saripalli; Changick Kim,,,afm2024.txt
+1,2024,paper,Common Pitfalls of Margin-based Preference Optimization in Language Model Alignment,Hui Yuan; Yifan Zeng; Yue Wu; Huazheng Wang; Mengdi Wang; Liu Leqi,,,afm2024.txt
+1,2024,paper,Towards Full Delegation: Designing Ideal Agentic Behaviors for Travel Planning,Song Jiang; Da JU; Andrew Cohen; Sasha Mitts; Aaron Foss; Justine Kao; Xian Li; Yuandong Tian,,,afm2024.txt
+1,2024,paper,Optimizing Multi-Round Enhanced Training in Diffusion Models for Improved Preference Understanding,Yangfan He; Jianhui Wang; Haoyuan Li; Sida Li; Li Sun; TIANYU SHI,,,afm2024.txt
+1,2024,paper,Towards Federated Low-Rank Adaptation with Rank Heterogeneity,Yuji Byun; Jaeho Lee,,,afm2024.txt
+1,2024,paper,UniTMGE: Uniform Text-Motion Generation and Editing via Diffusion Model,Ruoyu Wang; Xiang Li; Tengjiao Sun; Yangfan He; TIANYU SHI; yitingxie,,,afm2024.txt
+1,2024,paper,Assisted Few-Shot Learning for Vision-Language Models in Agricultural Stress Phenotype Identification,"Muhammad Arbab Arshad; Talukder ""Zaki"" Jubery; Asheesh Singh; ARTI SINGH; Chinmay Hegde; Baskar Ganapathysubramanian; Aditya Balu; Adarsh Krishnamurthy; Soumik Sarkar",,,afm2024.txt
+1,2024,paper,On Pre-training of Multimodal Language Models Customized for Chart Understanding,Wan-Cyuan Fan; Yen-Chun Chen; Mengchen Liu; Lu Yuan; Leonid Sigal,,,afm2024.txt
+1,2024,paper,Personas within Parameters: Fine-Tuning Small Language Models with Low-Rank Adapters to Mimic User Behaviors,Himanshu Thakur; Eshani Agrawal; Smruthi Mukund,,,afm2024.txt
+1,2024,paper,Controlling Multimodal LLMs via Reward-guided Decoding,Oscar Mañas; Pierluca D& x27 Oro; Koustuv Sinha; Adriana Romero; Michal Drozdzal; Aishwarya Agrawal,,,afm2024.txt
+1,2024,paper,Dream To Adapt: Learning Behaviors by Latent Imagination Under Non-Stationarity,Emiliyan Gospodinov; Vaisakh Shaj Kumar; Philipp Becker; Stefan Geyer; Gerhard Neumann,,,afm2024.txt
+1,2024,paper,Sirius: Contextual Sparsity with Correction for Efficient LLM,Yang Zhou; Zhuoming Chen; Zhaozhuo Xu; Victoria Lin; Beidi Chen,,,afm2024.txt
+1,2024,paper,Approximate Top-k for Increased Parallelism,Oscar Key; Luka Ribar; Alberto Cattaneo; Luke Hudlass-Galley; Douglas Orr,,,afm2024.txt
+1,2024,paper,PAL: Pluralistic Alignment Framework for Learning from Heterogeneous Preferences,Daiwei Chen; Yi Chen; Aniket Rege; Ramya Korlakai Vinayak,,,afm2024.txt
+1,2024,paper,Instant Transformer Adaption via HyperLoRA,Rujikorn Charakorn; Edoardo Cetin; Yujin Tang; Robert Lange,,,afm2024.txt
+1,2024,paper,MMIE: Massive Multimodal Interleaved Comprehension Benchmark for Large Vision-Language Models,Peng Xia; Siwei Han; Shi Qiu; Yiyang Zhou; Zhaoyang Wang; Wenhao Zheng; Zhaorun Chen; Chenhang Cui; Mingyu Ding; Linjie Li; Lijuan Wang; Huaxiu Yao,,,afm2024.txt
+1,2024,paper,MagicPIG: LSH Sampling for Efficient LLM Generation,Zhuoming Chen; Ranajoy Sadhukhan; Zihao Ye; Yang Zhou; Jianyu Zhang; Niklas S Nolte; Yuandong Tian; Matthijs Douze; Leon Bottou; Zhihao Jia; Beidi Chen,,,afm2024.txt
+1,2024,paper,Efficient Domain Adaptation of Robotic Foundation Models via Hypernetwork-Generated LoRA,Zheng Xiong; Siddhant Sharma; Kang Li; Risto Vuorio; Shimon Whiteson,,,afm2024.txt
+1,2024,paper,NegMerge: Consensual Weight Negation for Strong Machine Unlearning,Hyoseo Kim; Dongyoon Han; Junsuk Choe,,,afm2024.txt
+1,2024,paper,Controlling Forgetting with Test-Time Data in Continual Learning,Vaibhav Singh; Rahaf Aljundi; Eugene Belilovsky,,,afm2024.txt
+1,2024,paper,Efficient Transfer Learning driven by Layer-wise Features Aggregation,Chanwoo Kim; Jeyoon Yeom; JOOWANG KIM; Suho Kang; Kyungwoo Song,,,afm2024.txt
+1,2024,paper,Ensemble-based Offline Reinforcement Learning with Adaptive Behavior Cloning,Danyang Wang; Lingsong Zhang,,,afm2024.txt
+1,2024,paper,Dynamic Subset Tuning: Expanding the Operational Range of Parameter-Efficient Training for Large Language Models,Felix Stahlberg; Jared Lichtarge; Shankar Kumar,,,afm2024.txt
+1,2024,paper,MESS+: Energy-Optimal Inferencing in Language Model Zoos with Service Level Guarantees,Ryan Zhang; Herbert Woisetschläger; Shiqiang Wang; Hans Arno Jacobsen,,,afm2024.txt
+1,2024,paper,Uncertainty-Penalized Direct Preference Optimization,Sam Houliston; Alizée Pace; Alexander Immer; Gunnar Rätsch,,,afm2024.txt
+1,2024,paper,Continuous Language Model Interpolation for Dynamic and Controllable Text Generation,Sara Kangaslahti; David Alvarez-Melis,,,afm2024.txt
+1,2024,paper,Long Context RAG Performance of Large Language Models,Quinn Leng; Jacob Portes; Samuel Havens; Matei A Zaharia; Michael Carbin,,,afm2024.txt
+1,2024,paper,Adapting Language Models via Token Alignment,Zhili Feng; Tanya Marwah; Lester Mackey; David Alvarez-Melis; Nicolo Fusi,,,afm2024.txt
+1,2024,paper,Exploring Visual Prompt Tuning for Demographic Adaptation in Foundation Models for Medical Imaging,Artur Parkhimchyk; Amirreza Naziri; Laleh Seyyed-Kalantari,,,afm2024.txt
+1,2024,paper,Nexus: Specialization meets Adaptability for Efficiently Training Mixture of Experts,Nikolas Gritsch; Qizhen (Irene) Zhang; Acyr Locatelli; Sara Hooker; Ahmet Üstün,,,afm2024.txt
+1,2024,paper,Narrow Transformer: Mono-lingual Code SLM for Desktop,Kamalkumar Rathinasamy; Balaji J; Ankush Kumar; Gagan Gayari; Harshini K; Rajab Mondal; Sreenivasa S; Swayam Singh; Mohammed Rafee Tarafdar,,,afm2024.txt
+1,2024,paper,Combining Domain and Alignment Vectors to Achieve Better Knowledge-Safety Trade-offs in LLMs,Megh Thakkar; Yash More; Quentin Fournier; Matthew Riemer; Pin-Yu Chen; Amal Zouaq; Payel Das; Sarath Chandar,,,afm2024.txt
+1,2024,paper,N-Gram Induction Heads for In-Context RL: Improving Stability and Reducing Data Needs,Ilya Zisman; Alexander Nikulin; Andrei Polubarov; Nikita Lyubaykin; Vladislav Kurenkov,,,afm2024.txt
+1,2024,paper,In-Context Learning behaves as a greedy layer-wise gradient descent algorithm,Brian Chen; Tianyang Hu; Hui Jin; Hwee Lee; Kenji Kawaguchi,,,afm2024.txt
+1,2024,paper,Dynamically Managing a Prompt Pool via Self-Enhancement in Continual Learning,Hayun Lee; Kiseong Hong; Hwanhee Lee; Sungho Suh; Eunwoo Kim,,,afm2024.txt
+1,2024,paper,DuoDiff: Accelerating Diffusion Models with a Dual-Backbone Approach,Daniel Gallo Fernández; Răzvan-Andrei Matișan; Alejandro Monroy; Ana Vasilcoiu; Janusz Partyka; Tin Hadži Veljković; Metod Jazbec,,,afm2024.txt
+1,2024,paper,Is In-Context Learning Sufficient for Instruction Following in LLMs?,Hao Zhao; Maksym Andriushchenko; Francesco Croce; Nicolas Flammarion,,,afm2024.txt
+1,2024,paper,Fully-inductive Node Classification on Arbitrary Graphs,Jianan Zhao; Michael Galkin; Hesham Mostafa; Michael Bronstein; Zhaocheng Zhu; Jian Tang,,,afm2024.txt
+1,2024,paper,Visual Language Alignment Tuning,LE ZHANG; Qian Yang; Aishwarya Agrawal,,,afm2024.txt
+1,2024,paper,Enhancing Multi-Agent Multi-Modal Collaboration with Fine-Grained Reward Modeling,Qian Yang; Weixiang Yan; Aishwarya Agrawal,,,afm2024.txt
+1,2024,paper,Enhancing Reasoning to Adapt Large Language Models for Domain-Specific Applications,Bo Wen; Xin Zhang,,,afm2024.txt
+1,2024,paper,InstructRAG: Instructing Retrieval Augmented Generation via Self-Synthesized Rationales,Zhepei Wei; Wei-Lin Chen; Yu Meng,,,afm2024.txt
+1,2024,paper,Towards Conversational AI for Spina Bifida Care,Asfandyar Azhar; Shaurjya Mandal; Nidhish Shah,,,afm2024.txt
+1,2024,paper,Informed Tree of Thought: Cost-efficient Problem Solving with Large Language Models,Sajad Mousavi; Desik Rengarajan; Ashwin Ramesh Babu; Sahand Ghorbanpour; Vineet Gundecha; Avisek Naug; Soumyendu Sarkar,,,afm2024.txt
+1,2024,paper,Efficient Fine-Tuning of Image-Conditional Diffusion Models for Depth and Surface Normal Estimation,Gonzalo Martin Garcia; Karim Abou Zeid; Christian Schmidt; Daan de Geus; Alexander Hermans; Bastian Leibe,,,afm2024.txt
+1,2024,paper,LinkGPT: Teaching Large Language Models To Predict Missing Links,Zhongmou He; Jing Zhu; Shengyi Qian; Joyce Chai; Danai Koutra,,,afm2024.txt
+1,2024,paper,Extracting Parallelism from Large Language Model Queries,Steven Kolawole; Keshav Santhanam; Pratiksha Thaker; Virginia Smith,,,afm2024.txt
+1,2024,paper,PM-Jewelry: Personalized Multimodal Adaptation for Virtual Jewelry Try-On with Latent Diffusion,Yangfan He; Yinghui Xia; Jinfeng Wei; TIANYU SHI; Yang Jingsong,,,afm2024.txt
+1,2024,paper,CTRL-O: Language-Controllable Object-Centric Visual Representation Learning,Aniket Didolkar; Andrii Zadaianchuk; Rabiul Awal; Maximilian Seitzer; Efstratios Gavves; Aishwarya Agrawal,,,afm2024.txt
+1,2024,paper,COrAL: Order-Agnostic Language Modeling for Efficient Iterative Refinement,Yuxi Xie; Anirudh Goyal; Xiaobao Wu; Xunjian Yin; Xiao Xu; Min-Yen Kan; Liangming Pan; William Yang Wang,,,afm2024.txt
+1,2024,paper,Do Think Tags Really Help LLMs Plan? A Critical Evaluation of ReAct-Style Prompting,Mudit Verma; Siddhant Bhambri; Subbarao Kambhampati,,,afm2024.txt
+1,2024,paper,SpikingVTG: Saliency Feedback Gating Enabled Spiking Video Temporal Grounding,Malyaban Bal; Brian Matejek; Susmit Jha; Adam Cobb,,,afm2024.txt
+1,2024,paper,Domain Adaptation for Robust Model Routing,Christoph Dann; Yishay Mansour; Teodor Vanislavov Marinov; Mehryar Mohri,,,afm2024.txt
+1,2024,paper,Automated Design of Agentic Systems,Shengran Hu; Cong Lu; Jeff Clune,,,afm2024.txt
+1,2024,paper,Can the Spectrum of the Neural Tangent Kernel Anticipate Fine-Tuning Performance?,Zahra Rahimi Afzal; Tara Esmaeilbeig; Mojtaba Soltanalian; Mesrob I Ohannessian,,,afm2024.txt
+1,2024,paper,Situated Instruction Following Under Ambiguous Human Intent,So Yeon Min; Xavier Puig; Devendra Singh Chaplot; Tsung-Yen Yang; Akshara Rai; Priyam Parashar; Ruslan Salakhutdinov; Yonatan Bisk; Roozbeh Mottaghi,,,afm2024.txt
+1,2024,paper,Better Prompt Compression Without Multi-Layer Perceptrons,Edouardo Honig; Andrew Lizarraga; Zijun Frank Zhang; Ying Nian Wu,,,afm2024.txt
+1,2024,paper,Effective Text-to-Image Alignment with Quality Aware Pair Ranking,Kunal Singh; Mukund Khanna; Pradeep Moturi,,,afm2024.txt
+1,2024,paper,FlashDP: Memory-Efficient and High-Throughput DP-SGD Training for Large Language Models,Liangyu Wang; Junxiao Wang; Jie Ren; Zihang Xiang; David Keyes; Di Wang,,,afm2024.txt
+1,2024,paper,GraphText: Graph Reasoning in Text Space,Jianan Zhao; Le Zhuo; Yikang Shen; Meng Qu; Kai Liu; Michael Bronstein; Zhaocheng Zhu; Jian Tang,,,afm2024.txt
+1,2024,paper,Prompt Learning Based Adaptor for Enhanced Video Editing with Pretrained Text-to-Image Diffusion Models,Yangfan He; Sida Li; Jianhui Wang,,,afm2024.txt
+1,2024,paper,Efficiently Learning at Test-Time: Active Fine-Tuning of LLMs,Jonas Hübotter; Sascha Bongni; Ido Hakimi; Andreas Krause,,,afm2024.txt
+1,2024,paper,Understanding Visual Concepts Across Models,Brandon Trabucco; Max Gurinas; Kyle Doherty; Ruslan Salakhutdinov,,,afm2024.txt
+1,2024,paper,From One to Zero: RAG-IM Adapts Language Models for Interpretable Zero-Shot Clinical Predictions,Sazan Mahbub; Caleb Ellington; Sina Alinejad; Kevin Wen; Yingtao Luo; Ben Lengerich; Eric Xing,,,afm2024.txt
+1,2024,paper,Pick Your Influencer: Being Selective is Good for Personalization,Ashutosh Ranjan; Vivek Srivastava; Shirish Karande,,,afm2024.txt
+1,2024,paper,Warmstarting for scaling language models,Neeratyoy Mallik; Maciej Janowski; Johannes Hog; Herilalaina Rakotoarison; Aaron Klein; Josif Grabocka; Frank Hutter,,,afm2024.txt
+1,2024,paper,Evaluating RAG System Performance: The Impact of Knowledge Cut-off and Fine-Tuning,Omkar Dige; John Willes; David B. Emerson,,,afm2024.txt
+1,2024,paper,Tensor Attention Training: Provably Efficient Learning of Higher-order Transformers,Yingyu Liang; Zhenmei Shi; Zhao Song; Yufa Zhou,,,afm2024.txt
+1,2024,paper,MD-DiT: Step-aware Mixture-of-Depths for Efficient Diffusion Transformers,Mingzhu Shen; pengtao chen; Peng Ye; Guoxuan Xia; Tao Chen; Christos Bouganis; Yiren Zhao,,,afm2024.txt
+1,2024,paper,Accelerated Preference Optimization for Large Language Model Alignment,Jiafan He; Huizhuo Yuan; Quanquan Gu,,,afm2024.txt
+1,2024,paper,Towards Robust and Cost-Efficient Knowledge Unlearning for Large Language Models,Sungmin Cha; Sungjun Cho; Dasol Hwang; Moontae Lee,,,afm2024.txt
+1,2024,paper,CITER: Collaborative Inference for Efficient Large Language Model Decoding with Token-Level Routing,Wenhao Zheng; Yixiao Chen; Weitong Zhang; Souvik Kundu; Yun Li; Zhengzhong Liu; Eric Xing; Hongyi Wang; Huaxiu Yao,,,afm2024.txt
+1,2024,session,Talks and panels,,,,afm2024.txt
+1,2024,invited,Tree Search for Language Model Agents,Ruslan Salakhutdinov,Talks and panels,,afm2024.txt
+1,2024,talk,Multimodal Iterative Refinement,Sander Dieleman,Talks and panels,,afm2024.txt
+1,2024,talk,Is pre-training the key to successful domain generalization?,Kate Saenko,Talks and panels,,afm2024.txt
+1,2024,talk,On the Knowledge Adaptability of Language Models,Minjoon Seo,Talks and panels,,afm2024.txt
+1,2024,talk,Continual Learning with Large Language Models,Bing Liu,Talks and panels,,afm2024.txt
+1,2024,talk,Enable Large Language Model Deployment Across Cloud and Edge with ML Compilation,Tianqi Chen,Talks and panels,,afm2024.txt
+1,2024,talk,Automatically Generating Custom Context-Driven SFT Data for LLMs with Multi-Granularity,Shanghaoran Quan,Talks and panels,,afm2024.txt
+1,2024,panel,Panel Discussion,Ruslan Salakhutdinov; Sander Dieleman; Kate Saenko; Matthias Bethge; Minjoon Seo; Bing Liu,Talks and panels,,afm2024.txt
+1,2024,session,Organizers,,,,afm2024.txt
+1,2024,talk,Organizing committee,Mengye Ren (organizer); Paul Vicol (organizer); Naila Murray (organizer); Renjie Liao (organizer); Beidi Chen (organizer); Wei-Chiu Ma (organizer),Organizers,,afm2024.txt

@@ -1,0 +1,44 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,Exploring Student-ChatGPT Dialogue in EFL Writing Education,Jieun Han; Haneul Yoo; Junho Myung; Minsun Kim; Tak Yeon Lee; So-Yeon Ahn; Alice Oh,,,gaied2023.txt
+1,2023,paper,Retrieval-augmented Generation to Improve Math Question-Answering: Trade-offs Between Groundedness and Human Preference,Zachary Levonian; Chenglu Li; Wangda Zhu; Anoushka Gade; Owen Henkel; Millie-Ellen Postle; Wanli Xing,,,gaied2023.txt
+1,2023,paper,Beyond Hallucination: Building a Reliable Question Answering & Explanation System with GPTs,Kazem Jahanbakhsh; Hajiabadi; Vipul Gagrani; Jennifer Louie; Saurabh Khanwalkar,,,gaied2023.txt
+1,2023,paper,Angel: A New Generation Tool for Learning Material based Questions and Answers,Ariel Blobstein; Daniel Izmaylov; Tal Yifat; Michal Levy; Avi Segal,,,gaied2023.txt
+1,2023,paper,Diffusion Models in Dermatological Education: Flexible High Quality Image Generation for VR-based Clinical Simulations,Leon Pielage; Paul Schmidle; Bernhard Marschall; Benjamin Risse,,,gaied2023.txt
+1,2023,paper,Improving the Coverage of GPT for Automated Feedback on High School Programming Assignments,Shubham Sahai; Umair Ahmed; Ben Leong,,,gaied2023.txt
+1,2023,paper,Generative Agent for Teacher Training: Designing Educational Problem-Solving Simulations with Large Language Model-based Agents for Pre-Service Teachers,Unggi Lee; Sanghyeok Lee; Junbo Koh; Yeil Jeong; Haewon Jung; Gyuri Byun; Yunseo Lee; Jewoong Moon; Jieun Lim; Hyeoncheol Kim,,,gaied2023.txt
+1,2023,paper,The Behavior of Large Language Models When Prompted to Generate Code Explanations,Priti Oli; Rabin Banjade; Vasile Rus; Jeevan Chapagain,,,gaied2023.txt
+1,2023,paper,Large language model augmented exercise retrieval for personalized language learning,Austin Xu; Klinton Bicknell; Will Monroe,,,gaied2023.txt
+1,2023,paper,Code Soliloquies for Accurate Calculations in Large Language Models,Shashank Sonkar; MyCo Le; Xinghe Chen; Naiming Liu; Debshila Basu Mallick; Richard Baraniuk; Johaun Hatchett,,,gaied2023.txt
+1,2023,paper,Generative AI in the classroom: can student remain active learners?,RANIA ABDELGHANI; Hélène Sauzéon; Pierre-Yves Oudeyer,,,gaied2023.txt
+1,2023,paper,WordPlay: An Agent Framework for AuthoringPlayful Language Learning Puzzles,Suma Bailis; Lara McConnaughey; Jane Friedhoff; Feiyang Chen; Chase Adams; Jacob Moon,,,gaied2023.txt
+1,2023,paper,EHRTutor: Enhancing Patient Understanding of Discharge Instructions,Zihao Zhang; Zonghai Yao; Huixue Zhou; Feiyun; Hong Yu,,,gaied2023.txt
+1,2023,paper,Evaluating ChatGPT-generated Textbook Questions using IRT,Shreya Bhandari; Yunting Liu; Zachary Pardos,,,gaied2023.txt
+1,2023,paper,Enhancing Chilean Adolescents Writing Skills: Assisted Story Creation with LLMs,Hernan Lira; Luis Martí; Nayat Sánchez-Pi,,,gaied2023.txt
+1,2023,paper,Benchmarking Educational Program Repair,Charles Koutcheme; Nicola Dainese; Sami Sarsa; Juho Leinonen; Arto Hellas; Paul Denny,,,gaied2023.txt
+1,2023,paper,Detecting Educational Content in Online Videos by Combining Multimodal Cues,Anirban Roy; Sujeong Kim; Claire Christensen; Madeline Cincebeaux,,,gaied2023.txt
+1,2023,paper,AuthentiGPT: Detecting Machine-Generated Text via Black-Box Language Models Denoising,Zhen Guo; Shangdi Yu,,,gaied2023.txt
+1,2023,paper,Are LLMs Useful in the Poorest Schools? TheTeacher.AI in Sierra Leone,Jun Ho Choi; Oliver Garrod; Paul Atherton; Andrew Joyce-Gibbons; Miriam Mason-Sesay; Daniel Bjorkegren,,,gaied2023.txt
+1,2023,paper,Field experiences and reflections on using LLMs to generate comprehensive lecture metadata,sumit asthana; Taimoor Arif; Kevyn Collins-Thompson,,,gaied2023.txt
+1,2023,paper,GAI-Enhanced Assignment Framework: A Case Study on Generative AI Powered History Education,Cagla Acun; Ramazan Acun,,,gaied2023.txt
+1,2023,paper,Efficient Classification of Student Help Requests in Programming Courses Using Large Language Models,Jaromir Savelka; Paul Denny; Mark Liffiton; Brad Sheese,,,gaied2023.txt
+1,2023,paper,An Automated Graphing System for Mathematical Pedagogy,Arya Bulusu; Brandon Man; Ashish Jagmohan; Aditya Vempaty; Jennifer Mari-Wyka,,,gaied2023.txt
+1,2023,paper,Small Generative Language Models for Educational Question Generation,Fares Fawzi; Sadie Amini; Sahan Bulathwela; Zhengxiang Shi,,,gaied2023.txt
+1,2023,paper,Conversational Programming with LLM-Powered Interactive Support in an Introductory Computer Science Course,J.D. Zamfirescu-Pereira; Laryn Qi; Bjorn Hartmann; john denero; Narges Norouzi,,,gaied2023.txt
+1,2023,paper,AI-Augmented Advising: A Comparative Study of ChatGPT-4 and Advisor-based Major Recommendations,Kasra Lekan; Zachary Pardos,,,gaied2023.txt
+1,2023,paper,The Power of Personalization and Contextualization: Early Student Performance Forecasting with Language Models,Ahatsham Hayat; Mohammad Hasan,,,gaied2023.txt
+1,2023,paper,Neural Task Synthesis for Visual Programming,Victor-Alexandru Pădurean; Georgios Tzannetos; Adish Singla,,,gaied2023.txt
+1,2023,paper,Ruffle&Riley: Towards the Automated Induction of Conversational Tutoring Systems,Robin Schmucker; Meng Xia; Amos Azaria; Tom Mitchell,,,gaied2023.txt
+1,2023,paper,Towards AI-Assisted Multiple Choice Question Generation and Quality Evaluation at Scale: Aligning with Bloom’s Taxonomy,Kevin Hwang; Sai Challagundla; Maryam Alomair; Karen Chen; Fow-Sen Choa,,,gaied2023.txt
+1,2023,paper,Automated Distractor and Feedback Generation for Math Multiple-choice Questions via In-context Learning,Hunter McNichols; Wanyong Feng; Jaewook Lee; Alexander Scarlatos; Digory Smith; Simon Woodhead; Andrew Lan,,,gaied2023.txt
+1,2023,paper,Mathify: Evaluating Large Language Models on Mathematical Problem Solving Tasks,Indraprastha Delhi; Mohit Gupta; Kritarth Prasad; Navya Singla; Sanjana Sanjeev; Jatin Kumar; Adarsh Raj Shivam; Rajiv Ratn Shah,,,gaied2023.txt
+1,2023,paper,Transforming Healthcare Education: Harnessing Large Language Models for Frontline Health Worker Capacity Building using Retrieval-Augmented Generation,Yasmina Al Ghadban; Huiqi Yvonne Lu; Uday Adavi; Ankita; Sridevi Gara; Neelanjana Das; Bhaskar Kumar; Renu Johns; Praveen Devarsetty; Jane Hirst,,,gaied2023.txt
+1,2023,session,Talks and panels,,,,gaied2023.txt
+1,2023,invited,Personalized Writing Learning Assistant using Natural Language Processing: Opportunities and Challenges,Lu Wang,Talks and panels,,gaied2023.txt
+1,2023,invited,Generating and Revealing Structured Variation to Help Humans Learn [Programming],Elena Glassman,Talks and panels,,gaied2023.txt
+1,2023,invited,Learning Programming in the Era of Generative AI,Hieke Keuning,Talks and panels,,gaied2023.txt
+1,2023,invited,Hopes and Fears: Should We Use AI in Schools and Will It Revolutionise How We Think About Education?,Tobias Kohn,Talks and panels,,gaied2023.txt
+1,2023,invited,Generative AI for Joyful Education,Chris Piech,Talks and panels,,gaied2023.txt
+1,2023,invited,Implementation of AI Tools in Education at Scale,Kristen DiCerbo,Talks and panels,,gaied2023.txt
+1,2023,panel,Panel Discussion,Kristen DiCerbo; Elena Glassman; Hieke Keuning; Tobias Kohn; Chris Piech; Lu Wang,Talks and panels,,gaied2023.txt
+1,2023,session,Organizers,,,,gaied2023.txt
+1,2023,talk,Organizing committee,Paul Denny (organizer); Sumit Gulwani (organizer); Neil Heffernan (organizer); Tanja Käser (organizer); Steven Moore (organizer); Anna Rafferty (organizer); Adish Singla (organizer),Organizers,,gaied2023.txt

@@ -1,0 +1,24 @@
+edition,year,kind,title,people,session,track,programme
+1,2008,paper,Causal Inference,Judea Pearl,,,coa2008.txt
+1,2008,paper,Learning Causal Models That Make Correct Manipulation Predictions,Mark Voortman; Denver Dash; Marek J. Druzdzel,,,coa2008.txt
+1,2008,paper,When causality matters for prediction,Robert E. Tillman; Peter Spirtes,,,coa2008.txt
+1,2008,paper,Distinguishing between cause and effect,Joris M. Mooij; Dominik Janzing,,,coa2008.txt
+1,2008,paper,Bayesian Algorithms for Causal Data Mining,Subramani Mani; Constantin F. Aliferis; Alexander R. Statnikov,,,coa2008.txt
+1,2008,paper,Fast Committee-Based Structure Learning,Ernest Mwebaze; John A. Quinn,,,coa2008.txt
+1,2008,paper,Causality Challenge: Benchmarking relevant signal components for effective monitoring and process control,Michael McCann; Yuhua Li; Liam P. Maguire; Adrian Johnston,,,coa2008.txt
+1,2008,paper,Nonlinear acyclic causal models,Kun Zhang; Aapo Hyvärinen,,,coa2008.txt
+1,2008,paper,Recovering Cyclic Causal Structure,Sleiman Itani; Mesrob I. Ohannessian; Karen Sachs; Garry P. Nolan; Munther A. Dahleh,,,coa2008.txt
+1,2008,paper,Sparse Causal Discovery in Multivariate Time Series,Stefan Haufe; Klaus-Robert Müller; Guido Nolte; Nicole Krämer,,,coa2008.txt
+1,2008,paper,Discover Local Causal Network around a Target to a Given Depth,You Zhou; Changzhang Wang; Jianxin Yin; Zhi Geng,,,coa2008.txt
+1,2008,paper,Causal Discovery as a Game,Frederick Eberhardt,,,coa2008.txt
+1,2008,paper,Causal learning without DAGs,David Duvenaud; Daniel Eaton; Kevin P. Murphy; Mark Schmidt,,,coa2008.txt
+1,2008,paper,The Use of Bernoulli Mixture Models for Identifying Corners of a Hypercube and Extracting Boolean Rules From Data,Mehreen Saeed,,,coa2008.txt
+1,2008,paper,Inference of Graphical Causal Models: Representing the Meaningful Information of Probability Distributions,Jan Lemeire; Kris Steenhaut,,,coa2008.txt
+1,2008,paper,Beware of the DAG!,A. Philip Dawid,,,coa2008.txt
+1,2008,paper,TIED: An Artificially Simulated Dataset with Multiple Markov Boundaries,Alexander R. Statnikov; Constantin F. Aliferis,,,coa2008.txt
+1,2008,paper,Causality: Objectives and Assessment,Isabelle Guyon; Dominik Janzing; Bernhard Schölkopf,,,coa2008.txt
+1,2008,paper,SIGNET: Boolean Rile Deetermination for Abscisic Acid Signaling,Jerry Jenkins,,,coa2008.txt
+1,2008,paper,Comparison of Granger Causality and Phase Slope Index,Guido Nolte; Andreas Ziehe; Nicole Krämer; Florin Popescu; Klaus-Robert Müller,,,coa2008.txt
+1,2008,paper,Reverse Engineering of Asynchronous Boolean Networks,Cheng Zheng; Zhi Geng,,,coa2008.txt
+1,2008,session,Organizers,,,,coa2008.txt
+1,2008,talk,Organizing committee,Isabelle Guyon (organizer); Dominik Janzing (organizer); Bernhard Schölkopf (organizer),Organizers,,coa2008.txt

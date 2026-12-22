@@ -1,0 +1,392 @@
+{
+ "year": 1997,
+ "source": "https://mailman.srv.cs.cmu.edu/pipermail/connectionists/1997-September/017927.html",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Banquet Talk",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Psychological Studies of Visual Perception",
+     "authors": [
+      "Ken Nakayama {Ken Nakayama Dblpgjxbaab}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tuesday, December 2, morning I",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "DNA^2 DNA Computation: A Potential Killer Application?",
+     "authors": [
+      "Richard J. Lipton {Richard J. Lipton Dblplxrichardjlipton}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Incorporating Contextual Information in White Blood Cell Identification",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Extended ICA Removes Artifacts from Electroencephalographic Recordings",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Solution for Missing Data in Recurrent Neural Networks with an Application to Blood Glucose Prediction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reinforcement Learning for Call Admission Control in Routing in Integrated Service Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Intrusion Detection with Neural Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Structure Driven Image Database Retrieval",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Analog VLSI Model of Intersegmental Coordination with Nearest-neighbor Coupling",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Tuesday, December 2, morning II",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Framework for Multiple-Instance Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hierarchical Non-linear Factor Analysis and Topographic Maps",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Continuous Attractors in Recurrent Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Classification by Pairwise Coupling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Agnostic Clustering of Markovian Sequences",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "EM Algorithms for PCA and SPCA",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Training Methods for Adaptive Boosting of Neural Networks for Character Recognition",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning to Order Things",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On Efficient Heuristic Ranking of Hypotheses",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Estimating Dependency Structure as a Hidden Variable",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Tuesday, December 2, afternoon",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Learning in Rational Agents",
+     "authors": [
+      "Stuart Russell {Stuart Russell Dblprxsjrussell}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Visual Navigation in a Robot Using Zig-zag Behavior",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Nonparametric Model-based Reinforcement Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reinforcement Learning with Hierarchies of Machines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the Infeasibility of Training Neural Networks with Small Squared Error",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Data Dependent Structural Risk Minimization for Perceptron Decision Trees",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Generalization in Decision Trees and DNF: Does Size Matter?",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Asymptotic Convergence Rate of Q-learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Improved Policy Iteration Algorithm for Partially Observable MDPs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Wednesday, December 3, morning I",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Relative Loss Bounds, the Minimum Relative Entropy Principle and EM",
+     "authors": [
+      "Manfred Warmuth {Manfred K. Warmuth Dblpwxmanfredkwarmuth}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Saddle Point and Hamiltonian Structure in Excitatory-inhibitory Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "From Regularization Operators to Support Vector Kernels",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Globally Optimal On-line Learning Rules",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Asymptotics for Regularization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Prior Knowledge in Support Vector Kernels",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimization of the Drift for Nonequilibrium Diffusion Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Revolution: Belief Propagation in Graphs With Cycles",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Wednesday, December 3, morning II",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Using Expectation to Guide Processing: A Study of Three Real-world Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bayesian Robustification for Audio Visual Fusion in Non-stationary Environments",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Spectrotemporal Receptive Fields for Neurons in the Primary Auditory Cortex of the Awake Primate",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Active Data Clustering",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Nonlinear Overcomplete Representations for Efficient Coding",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Non-parametric Multi-scale Statistical Model for Natural Images",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Modeling Acoustic Correlations by Factor Analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Blind Separation of Radio Signals in Fading Channels",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Features as Sufficient Statistics",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bayesian Model of Surface Perception",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "2D Observers for Human 3D Object Recognition?",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Wednesday, December 3, afternoon",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Computing with Action Potentials",
+     "authors": [
+      "John J. Hopfield {John J. Hopfield Dblpfbxdcbh}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Coding of Naturalistic Stimuli by Auditory Midbrain Neurons",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Refractoriness and Neural Precision",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Mathematical Model of Axon Guidance by Diffusible Factors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Neural Basis of Object-centered Representations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Model of Early Visual Processing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Effects of Spike Timing Underlying Binocular Integration and Rivalry in a Neural Model of Early Visual Cortex",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Statistical Models of Conditioning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Thursday, December 4, morning I",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Odor Coding by the Olfactory System: Distributed Processing in Biological and Artificial Systems",
+     "authors": [
+      "John S. Kauer {John Kauer Dblpfgxcebj}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Adaptation in Speech Motor Control",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Superadditive-impairment Theory of Optic Aphasia",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Human-like Knowledge by Singular Value Decomposition: A Progress Report",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Thursday, December 4, morning II",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Local Independent Component Analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Stacked Density Estimation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Ensemble Learning for Multi-layer Networks",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpfbxdcbh": "51/3217",
+  "Dblpfgxcebj": "56/2419",
+  "Dblpgjxbaab": "69/1001",
+  "Dblplxrichardjlipton": "l/RichardJLipton",
+  "Dblprxsjrussell": "r/SJRussell",
+  "Dblpwxmanfredkwarmuth": "w/ManfredKWarmuth"
+ }
+}

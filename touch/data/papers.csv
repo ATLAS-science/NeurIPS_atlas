@@ -1,0 +1,40 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,Tactile Active Texture Recognition With Vision-Based Tactile Sensors,Alina Boehm; Tim Schneider; Boris Belousov; Alap Kshirsagar; Lisa Lin; Katja Doerschner; Knut Drewing; Constantin Rothkopf; Jan Peters,,,touch2023.txt
+1,2023,paper,Tactile Sensing for Stable Object Placing,Luca Lach; Niklas Funk; Georgia Chalvatzaki; Robert Haschke; Jan Peters; Helge Ritter,,,touch2023.txt
+1,2023,paper,Transferring Tactile-based Continuous Force Control Policies from Simulation to Robot,Luca Lach; Robert Haschke; Davide Tateo; Jan Peters; Helge Ritter; Júlia Borràs; Carme Torras,,,touch2023.txt
+1,2023,paper,An Embodied Biomimetic Model of Tactile Perception,Luke Burguete; Thom Griffith; Nathan F Lepora,,,touch2023.txt
+1,2023,paper,Attention for Robot Touch: Tactile Saliency Prediction for Robust Sim-to-Real Tactile Control,Yijiong Lin; Mauro Comi; Alex Church; Dandan Zhang; Nathan F Lepora,,,touch2023.txt
+1,2023,paper,Bi-Touch: Bimanual Tactile Manipulation with Sim-to-Real Deep Reinforcement Learning,Yijiong Lin; Alex Church; Max Yang; Haoran Li; John Lloyd; Dandan Zhang; Nathan F Lepora,,,touch2023.txt
+1,2023,paper,Robot Synesthesia: In-Hand Manipulation with Visuotactile Sensing,Ying Yuan; Haichuan Che; Yuzhe Qin; Binghao Huang; Zhao-Heng Yin; YI WU; Xiaolong Wang,,,touch2023.txt
+1,2023,paper,TouchSDF: A DeepSDF Approach for 3D Shape Reconstruction Using Vision-Based Tactile Sensing,Mauro Comi; Yijiong Lin; Alex Church; Laurence Aitchison; Nathan F Lepora,,,touch2023.txt
+1,2023,paper,MimicTouch: Learning Human's Control Strategy with Multi-Modal Tactile Feedback,Kelin Yu; Yunhai Han; Matthew Zhu; Ye Zhao,,,touch2023.txt
+1,2023,paper,Blind Robotic Grasp Stability Estimation Based on Tactile Measurements and Natural Language Prompts,Jan-Malte Giannikos; Oliver Kroemer; David Leins; Alexandra Moringen,,,touch2023.txt
+1,2023,paper,ViHOPE: Visuotactile In-Hand Object 6D Pose Estimation with Shape Completion,Hongyu Li; Snehal Dikhale; Soshi Iba; Nawid Jamali,,,touch2023.txt
+1,2023,paper,Curved Tactile Sensor Simulation with Hydroelastic Contacts in MuJoCo,Florian Patzelt; David Leins; Robert Haschke,,,touch2023.txt
+1,2023,session,Talks and panels,,,,touch2023.txt
+1,2023,talk,Neuromorphic Touch: from sensing to perception,Chiara Bartolozzi,Talks and panels,,touch2023.txt
+1,2023,talk,"Multi-Sensory Neural Objects: Modeling, Datasets, and Applications",Jiajun Wu,Talks and panels,,touch2023.txt
+1,2023,talk,Hand Morphology from Tactile Sensing with Spatial Deep Learning for Dexterous Tasks,Satoshi Funabashi,Talks and panels,,touch2023.txt
+1,2023,talk,Ted Adelson - Building fingers and hands with vision-based tactile sensing,Edward Adelson,Talks and panels,,touch2023.txt
+1,2023,talk,"Nathan Lepora - Progress in real, simulated and sim2real optical tactile sensing",Nathan F Lepora,Talks and panels,,touch2023.txt
+1,2023,talk,Using touch to create human-like intelligence in general-purpose robots,Jeremy Fishel,Talks and panels,,touch2023.txt
+1,2023,talk,Tactile perception for human-robot systems,Veronica Santos,Talks and panels,,touch2023.txt
+1,2023,talk,Haptic Intelligence,Katherine J. Kuchenbecker,Talks and panels,,touch2023.txt
+1,2023,session,Organizers,,,,touch2023.txt
+1,2023,talk,Organizing committee,Roberto Calandra (organizer); Haozhi Qi (organizer); Mike Lambeta (organizer); Perla Maiolino (organizer); Yasemin Bekiroglu (organizer); Jitendra Malik (organizer),Organizers,,touch2023.txt
+2,2024,paper,Learning Force Distribution Estimation for the GelSight Mini Optical Tactile Sensor based on Finite Element Analysis,Erik Helmut; Luca Dziarski; Niklas Funk; Boris Belousov; Jan Peters,,,touch2024.txt
+2,2024,paper,A Machine Learning Approach to Contact Localization in Variable Density Three-Dimensional Tactile Artificial Skin,Mitchell Murray; Yutong Zhang; Carson Kohlbrenner; Caleb Escobedo; Thomas Dunnington; Nolan Stevenson; Nikolaus Correll; Alessandro Roncone,,,touch2024.txt
+2,2024,paper,An initial exploration of using Persistent Homology for Noise-Resilient Tactile Object Recognition,Tarun Raheja; Nilay Pochhi,,,touch2024.txt
+2,2024,paper,Enhance Vision-based Tactile Sensors via Dynamic Illumination and Image Fusion,Artemii Redkin; Zdravko Dugonjic; Mike Lambeta; Roberto Calandra,,,touch2024.txt
+2,2024,paper,3D-ViTac: Learning Fine-Grained Manipulation with Visuo-Tactile Sensing,Binghao Huang; Yixuan Wang; Xinyi Yang; Yiyue Luo; Yunzhu Li,,,touch2024.txt
+2,2024,paper,"Aligning Touch, Vision, and Language for Multimodal Perception",Max Fu; Gaurav Datta; Huang Huang; William Panitch; Jaimyn Drake; Joseph Ortiz; Mustafa Mukadam; Mike Lambeta; Roberto Calandra; Ken Goldberg,,,touch2024.txt
+2,2024,paper,Smart Insole: Predicting 3D human pose from foot pressure,Isaac Han; Seoyoung Lee; Sangyeon Park; Ecehan Akan; Yiyue Luo; KyungJoong Kim,,,touch2024.txt
+2,2024,paper,AnySkin: Plug-and-play Skin Sensing for Robotic Touch,Raunaq Bhirangi; Venkatesh Pattabiraman; Mehmet Erciyes; Yifeng Cao; Tess Hellebrekers; Lerrel Pinto,,,touch2024.txt
+2,2024,paper,"Learning Precise, Contact-Rich Manipulation through Uncalibrated Tactile Skins",Venkatesh Pattabiraman; Yifeng Cao; Siddhant Haldar; Lerrel Pinto; Raunaq Bhirangi,,,touch2024.txt
+2,2024,session,Talks and panels,,,,touch2024.txt
+2,2024,invited,Talk,Roland Bennewitz,Talks and panels,,touch2024.txt
+2,2024,invited,Talk,Yiyue Luo,Talks and panels,,touch2024.txt
+2,2024,invited,Talk,Anh Van Ho,Talks and panels,,touch2024.txt
+2,2024,talk,Touch Processing for Terrain Classification with Feature Selection,Stephen Liang,Talks and panels,,touch2024.txt
+2,2024,session,Organizers,,,,touch2024.txt
+2,2024,talk,Organizing committee,Roberto Calandra (organizer); Haozhi Qi (organizer); Perla Maiolino (organizer); Mike Lambeta (organizer); Yasemin Bekiroglu (organizer); Jitendra Malik (organizer),Organizers,,touch2024.txt

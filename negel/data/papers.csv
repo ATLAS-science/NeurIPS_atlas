@@ -1,0 +1,36 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,Extracting information from fine-tuned weights,Nan Chen; Hayden Helm; Youngser Park; Carey E Priebe; Soledad Villar,,,negel2025.txt
+1,2025,paper,RL's Razor: Why On-Policy Reinforcement Learning Forgets Less,Idan Shenfeld; Jyo Pari; Pulkit Agrawal,,,negel2025.txt
+1,2025,paper,Differentiable Lifting for Topological Neural Networks,Jorge Franco; Gabriel Duarte; Alexander Nikitin; Moacir Ponti; Diego Mesquita; Amauri Souza,,,negel2025.txt
+1,2025,paper,CAT: Curvature-Adaptive Transformers for Geometry-Aware Learning,Ryan Lin; Siddhartha Ojha; Nicholas Bai,,,negel2025.txt
+1,2025,paper,Any-Subgroup Equivariant Networks via Symmetry Breaking,Abhinav Goel; Derek Lim; Hannah Lawrence; Stefanie Jegelka; Teresa Huang,,,negel2025.txt
+1,2025,paper,Attentive Multi-Channel Molecular Representation in Drug–Target Affinity Prediction,Ming Shen; Yijingxiu Lu; Boyu Feng; Irwin King,,,negel2025.txt
+1,2025,paper,Memorization-Compression Cycles Improve Generalization,Fangyuan Yu,,,negel2025.txt
+1,2025,paper,CoPE: A Lightweight Complex Positional Encoding,Avinash Amballa,,,negel2025.txt
+1,2025,paper,HypBench: Hyperbolic Benchmark for Graph Neural Network Performance,Roya Aliakbarisani; Robert Jankowski; M. Serrano; Marian Boguña,,,negel2025.txt
+1,2025,paper,Towards Intrinsic Topology Search: Differentiable Isomap Application,Julia Borisova; Alexander Hvatov,,,negel2025.txt
+1,2025,paper,ONG: Orthogonal Natural Gradient Descent,Yajat Yadav; Patrick Mendoza; Jathin Korrapati,,,negel2025.txt
+1,2025,paper,Geometry-Aware Backdoor Attacks: Leveraging Curvature in Hyperbolic Embeddings,Ali Baheri,,,negel2025.txt
+1,2025,paper,Hyperbolic Residual Quantization: Discrete Representations for Data with Latent Hierarchies,Piotr Piękos; Subhradeep Kayal; Alexandros Karatzoglou,,,negel2025.txt
+1,2025,paper,Johnson-Lindenstrauss Lemma Beyond Euclidean Geometry,Chengyuan Deng; Jie Gao; Kevin Lu; Feng Luo; Cheng Xin,,,negel2025.txt
+1,2025,paper,HyperHELM: Hyperbolic Hierarchy Encoding for mRNA Language Modeling,Max van Spengler; Artem Moskalev; Tommaso Mansi; Mangal Prakash; Rui Liao,,,negel2025.txt
+1,2025,paper,Biological Pathway Informed Models with Graph Attention Networks (GATs),Gavin Wong; Ping Ho; Ivan Yeung; Ka Chun Cheung; Simon See,,,negel2025.txt
+1,2025,paper,"AQuaMaM: An Autoregressive, Quaternion Manifold Model for Rapidly Estimating Complex SO(3) Distributions",Michael A. Alcorn,,,negel2025.txt
+1,2025,paper,Riemannian Fuzzy K-Means on Product Manifolds,Jinghui Yuan; Zhuo Liu; Feiping Nie,,,negel2025.txt
+1,2025,paper,A geometric framework for momentum-based optimizers for low-rank training,Steffen Schotthöfer; Timon Klein; Jonas Kusch,,,negel2025.txt
+1,2025,paper,SphereEdit: Geometric Control for Composable Diffusion-Based Image Editing,Salamata Konate; Hassan Hamidi; Elham Dolatabadi; Frank Rudzicz; Laleh Seyyed-Kalantari,,,negel2025.txt
+1,2025,session,Talks and panels,,,,negel2025.txt
+1,2025,invited,Talk,Bo Xiong,Talks and panels,,negel2025.txt
+1,2025,invited,Talk,Smita Krishnaswamy,Talks and panels,,negel2025.txt
+1,2025,invited,Talk,Pascal Mettes,Talks and panels,,negel2025.txt
+1,2025,invited,Prof. Philip S. Yu,Philip S Yu,Talks and panels,,negel2025.txt
+1,2025,invited,Talk,Lucas Vinh Tran,Talks and panels,,negel2025.txt
+1,2025,talk,When Curvature Beats Dimension: Euclidean Limits and Hyperbolic Design Rules for Trees,Sarwesh Rauniyar,Talks and panels,,negel2025.txt
+1,2025,talk,Contrastive MIM: A Contrastive Mutual Information Framework for Unified Generative and Discriminative Representation Learning,Micha Livne,Talks and panels,,negel2025.txt
+1,2025,talk,GLASS: A Differentiable Geometric Alignment Layer on Manifolds and Graphs via Learned Slices and Soft Optimal Transport,Nizar Benbouchta,Talks and panels,,negel2025.txt
+1,2025,talk,Boundary Guidance for Efficient 3D CT Vision–Language Reasoning,Soo Kim,Talks and panels,,negel2025.txt
+1,2025,talk,The Geometry of Thought,Kalyan Cherukuri,Talks and panels,,negel2025.txt
+1,2025,talk,Quantum-Inspired Complex Transformers: Resolving the Fundamental Algebraic Ambiguity for Enhanced Neural Representations,Bhargav Patel,Talks and panels,,negel2025.txt
+1,2025,talk,New Geometric Primitives for Machine Reasoning,Peihao Wang,Talks and panels,,negel2025.txt
+1,2025,session,Organizers,,,,negel2025.txt
+1,2025,talk,Organizing committee,Menglin Yang (organizer); Neil He (organizer); Yifei Zhang (organizer); Weikang Qiu (organizer); Ngoc Bui (organizer); Jiahong Liu (organizer); Melanie Weber (organizer); Rex Ying (organizer),Organizers,,negel2025.txt

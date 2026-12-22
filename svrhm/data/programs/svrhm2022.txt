@@ -1,0 +1,56 @@
+# SVRHM 2022, held with NeurIPS 2022
+# source: https://neurips.cc/virtual/2022/workshop/50004 (read 2026-12-22)
+Distinguishing representational geometries with controversial stimuli: Bayesian experimental design and its application to face dissimilarity judgments | Tal Golan {Tal Golan Dblpbgfxfiai}; Wenxuan Guo {Wenxuan Guo Dblpddxehhj}; Heiko Schütt {Heiko Schütt Dblpcacxbiij}; Nikolaus Kriegeskorte {Nikolaus Kriegeskorte Dblpacxccec}
+Exploring the perceptual straightness of adversarially robust and biologically-inspired visual representations | Anne Harrington {Anne Harrington Dblpcjxgbjc}; Vasha DuTell {Vasha DuTell Dblpgcxjjcc}; Ayush Tewari {Ayush Tewari Dblpbjixbacb}; Mark Hamilton {Mark Hamilton Dblpjbxgdb}; Simon Stent {Simon Stent Dblpbegxcegb}; Ruth Rosenholtz {Ruth Rosenholtz Dblpibxfcia}; Bill Freeman {Bill Freeman Dblpigxggfa}
+Image-computable Bayesian model for 3D motion estimation with natural stimuli explains human biases | Daniel Herrera-Esposito {Daniel Herrera-Esposito Dblpeabxafjf}; Johannes Burge {Johannes Burge Dblpbgjxijfe}
+Deep tensor factorization models of first impressions | Yangyang Yu {Yangyang Yu Dblpfjxdgij}; Jordan Suchow {Jordan Suchow Dblpiaxbafdj}
+Measuring the Alignment of ANNs and Primate V1 on Luminance and Contrast Response Characteristics | Stephanie Olaiya {Stephanie Olaiya Dblpdeixjedg}; Tiago Marques {Tiago Marques Dblpdixjhhg}; James J DiCarlo {James J DiCarlo Dblpiaxhgfi}
+The emergence of visual simulation in task-optimized recurrent neural networks | Alekh Karkada Ashok {Alekh Karkada Ashok Dblpcdaxccbc}; Lakshmi Narasimhan Govindarajan {Lakshmi Narasimhan Govindarajan Dblpbejxhejg}; Drew Linsley {Drew Linsley Dblpbjexcdai}; David Sheinberg {David Sheinberg Dblpdcxgiaj}; Thomas Serre {Thomas Serre Dblpcaxdfi}
+Predictive Dynamics Improve Noise Robustness in a Deep Network Model of the Human Auditory System | Ching Fang {Ching Fang Dblpdaexijdd}; Erica Shook; Justin Buck {Justin Buck Dblpdegxjbca}; Guillermo Horga {Guillermo Horga Dblpcfixieic}
+Adapting Brain-Like Neural Networks for Modeling Cortical Visual Prostheses | Jacob Granley {Jacob Granley Dblpcgaxfjea}; Alexander Riedel {Alexander Riedel Dblpbcexjhhe}
+Implementing Divisive Normalization in CNNs Improves Robustness to Common Image Corruptions | Andrew Cirincione; Reginald Verrier; Artiom Bic; Stephanie Olaiya {Stephanie Olaiya Dblpdeixjedg}; James J DiCarlo {James J DiCarlo Dblpiaxhgfi}; Lawrence Udeigwe; Tiago Marques {Tiago Marques Dblpdixjhhg}
+Towards Disentangling the Roles of Vision & Language in Aesthetic Experience with Multimodal DNNs | Colin Conwell {Colin Conwell Dblpdajxgbch}; Christopher Hamblin {Christopher Hamblin Dblpdjbxhdhi}
+Fast temporal decoding from large-scale neural recordings in monkey visual cortex | Jerome Hadorn {Jerome Hadorn Dblpecaxfbbb}; Zuowen Wang {Zuowen Wang Dblpcedxfhcg}; Bodo Rueckauer {Bodo Rueckauer Dblpbjcxbheb}; Xing Chen; Pieter Roelfsema {Pieter Roelfsema Dblpajxbcig}; Shih-Chii Liu {Shih-Chii Liu Dblpbaxdgii}
+Local Geometry Constraints in V1 with Deep Recurrent Autoencoders | Jonathan Huml {Jonathan Huml Dblpdeaxifhb}; Demba Ba {Demba Ba Dblpjgxehhc}
+The bandwidth of perceptual awareness is constrained by specific high-level visual features | Michael Cohen {Michael Cohen Dblpefxegef}; Kirsten Lydic {Kirsten Lydic Dblpdhdxjbgd}; N Apurva Ratan Murty
+How do humans and machine learning models track multiple objects through occlusion? | Benjamin Peters {Benjamin Peters Dblpbbfxihji}; Eivinas Butkus {Eivinas Butkus Dblpciexeihh}; Nikolaus Kriegeskorte {Nikolaus Kriegeskorte Dblpacxccec}
+Workshop version: How hard are computer vision datasets? Calibrating dataset difficulty to viewing time | David Mayo {David Mayo Dblpbjaxiidg}; Jesse Cummings {Jesse Cummings Dblpdcexffba}; Xinyu Lin {Xinyu Lin Dblpdcxdjha}; Dan Gutfreund {Dan Gutfreund Dblpgxdangutfreund}; Boris Katz {Boris Katz Dblpkxboriskatz}; Andrei Barbu {Andrei Barbu Dblpfixidgf}
+Redundancy and dependency in brain activities | Sikun Lin {Sikun Lin Dblpbjexghde}; Thomas Sprague {Thomas Sprague Dblpfixcgja}; Ambuj K Singh {Ambuj K Singh Dblpsxambujksingh}
+System identification of neural systems: If we got it right, would we know? | Yena Han {Yena Han Dblpccjxigdj}; Tomaso Poggio {Tomaso Poggio Dblpbcxffee}; Brian Cheung {Brian Cheung Dblpdexhejd}
+Cultural alignment of machine-vision representations | Necdet Gurkan {Necdet Gurkan Dblpciexeeeg}; Jordan Suchow {Jordan Suchow Dblpiaxbafdj}
+Generalized Predictive Coding: Bayesian Inference in Static and Dynamic models | André Ofner {André Ofner Dblpcbdxfcfa}; Beren Millidge {Beren Millidge Dblpceexjjgh}; Sebastian Stober {Sebastian Stober Dblphdxgfa}
+Primate Inferotemporal Cortex Neurons Generalize Better to Novel Image Distributions Than Analogous Deep Neural Networks Units | Marliawaty I Gusti Bagus; Tiago Marques {Tiago Marques Dblpdixjhhg}; Sachi Sanghavi; James J DiCarlo {James J DiCarlo Dblpiaxhgfi}; Martin Schrimpf {Martin Schrimpf Dblpbjaxhagd}
+Teacher-generated pseudo human spatial-attention labels boost contrastive learning models | Yushi Yao {Yushi Yao Dblpbhgxffbc}; Chang Ye {Chang Ye Dblpcbaxfhfc}; Junfeng He {Junfeng He Dblpbfxbdie}; Gamaleldin Elsayed {Gamaleldin Elsayed Dblpcjfxjgea}
+Model Stitching: Looking For Functional Similarity Between Representations | Adriano Hernandez {Adriano Hernandez Dblpdecxjehb}; Rumen Dangovski {Rumen Dangovski Dblpcahxifeg}; Peter Y. Lu {Peter Y. Lu Dblpceexjjdh}
+Cortical Transformers: Robustness and Model Compression with Multi-Scale Connectivity Properties of the Neocortex | Brian Robinson {Brian Robinson Dblpcfxdjba}; Nathan Drenkow {Nathan Drenkow Dblpbecxebbg}
+Probing Representations of Numbers in Vision and Language Models | Ivana Kajic {Ivana Kajic Dblpbdfxdfbe}; Aida Nematzadeh {Aida Nematzadeh Dblpbfdxjffg}
+Topographic DCNNs trained on a single self-supervised task capture the functional organization of cortex into visual processing streams | Dawn Finzi; Eshed Margalit {Eshed Margalit Dblpcagxcgfd}; Kendrick Kay {Kendrick Kay Dblpgcxcbbi}; Dan Yamins {Dan Yamins Dblpegxdcgg}; Kalanit Grill-Spector {Kalanit Grill-Spector Dblpfhxfgjf}
+Volumetric Neural Human for Robust Pose Optimization via Analysis-by-synthesis | Pengliang Ji {Pengliang Ji Dblpcijxfgbg}; Angtian Wang {Angtian Wang Dblpcchxehdj}; Yi Zhang; Adam Kortylewski {Adam Kortylewski Dblpbgbxahhc}; Alan Yuille {Alan Yuille Dblpyxalanlyuille}
+What does an Adversarial Color look like? | John Chin {John Chin Dblpbixfcgb}; Arturo Deza {Arturo Deza Dblpbgaxigag}
+Reconstruction-guided attention improves the robustness and shape processing of neural networks | Seoyoung Ahn {Seoyoung Ahn Dblpcebxiahj}; Hossein Adeli {Hossein Adeli Dblpbjbxggfc}; Greg Zelinsky {Greg Zelinsky Dblpgcxcdeb}
+Hierarchical Abstraction for Combinatorial Generalization in Object Rearrangement | Michael Chang {Michael Chang Dblpbjcxbfgh}; Alyssa L Dayan {Alyssa L Dayan Dblpdecxjdga}; Franziska Meier {Franziska Meier Dblpidxbidg}; Tom Griffiths {Tom Griffiths Dblpdexeehc}; Sergey Levine {Sergey Levine Dblpiaxhfje}; Amy Zhang {Amy Zhang Dblpedxchfeyb}
+Exploring the role of image domain in self-supervised DNN models of rodent brains | Aaditya Prasad {Aaditya Prasad Dblpdacxdjgg}; Uri Manor {Uri Manor Dblpcchxdcdc}; Talmo Pereira {Talmo Pereira Dblpbifxijij}
+Top-down effects in an early visual cortex inspired hierarchical Variational Autoencoder | Ferenc Csikor {Ferenc Csikor Dblpdccxcaab}; Balázs Meszéna {Balázs Meszéna Dblpdccxbjbh}; Bence Szabó {Bence Szabó Dblpdccxcbeb}; Gergo Orban {Gergo Orban Dblpfexjff}
+Comparing Intuitions about Agents’ Goals, Preferences and Actions in Human Infants and Video Transformers | Alice Hein {Alice Hein Dblpdcgxifih}; Klaus Diepold {Klaus Diepold Dblpchxfhbe}
+Joint rotational invariance and adversarial training of a dual-stream Transformer yields state of the art Brain-Score for Area V4 | William Berrios {William Berrios Dblpdbfxjbgi}; Arturo Deza {Arturo Deza Dblpbgaxigag}
+Human alignment of neural network representations | Lukas Muttenthaler {Lukas Muttenthaler Dblpcefxedgj}; Lorenz Linhardt {Lorenz Linhardt Dblpcbaxfebi}; Jonas Dippel {Jonas Dippel Dblpcejxdbfi}; Robert Vandermeulen {Robert Vandermeulen Dblpbdhxddhf}; Simon Kornblith {Simon Kornblith Dblpccaxeafj}
+Learning to Look by Self-Prediction | Matthew Grimes {Matthew Grimes Dblpfcxdhib}; Joseph Modayil {Joseph Modayil Dblpagxgjfb}; Piotr Mirowski {Piotr Mirowski Dblpchxfifd}; Dushyant Rao {Dushyant Rao Dblpbcdxgega}; Raia Hadsell {Raia Hadsell Dblpjixfbdg}
+Enforcing Object Permanence using Hierarchical Object-Centric Generative Models | Toon Van de Maele {Toon Van de Maele Dblpcijxchbe}; Stefano Ferraro {Stefano Ferraro Dblpbddxajgg}; Tim Verbelen {Tim Verbelen Dblphbxiifd}; Bart Dhoedt {Bart Dhoedt Dblpdjxcbb}
+Adding neuroplasticity to a CNN-based in-silico model of neurodegeneration | Jasmine Moore {Jasmine Moore Dblpedaxdhig}; Matthias Wilms {Matthias Wilms Dblpbfxjiff}; Kayson Fakhar {Kayson Fakhar Dblpdcbxbbdb}; Fatemeh Hadaeghi {Fatemeh Hadaeghi Dblpbffxfjdj}; Claus Hilgetag; Nils Daniel Forkert {Nils Daniel Forkert Dblpihxbcbi}
+@session Talks and panels |
+@talk Do deep neural networks explain how humans represent scenes? | Iris Groen {Iris Groen Dblpefaxabcc}
+@talk Gestalt grouping cues for understanding complex scenes: evidence from psychophysics, neuroscience, and computer vision | Dirk Bernhardt-Walther {Dirk Bernhardt-Walther Dblpjjxihjh}
+@talk Local Convolutions Cause an Implicit Bias towards High Frequency Adversarial Examples | Josue Ortega Caro {Josue Ortega Caro Dblpcacxcaah}
+@talk Using machines to test ‘why’ human face perception works the way it does | Katharina Dobs {Katharina Dobs Dblpcbhxihdg}
+@talk The Perceptual Primacy of Feeling: Affectless machine vision models explain the majority of variance in visually evoked affect and aesthetics | Colin Conwell {Colin Conwell Dblpdajxgbch}
+@talk Generative Collage and its Sticky Questions on Human-AI Co-Creativity | Piotr Mirowski {Piotr Mirowski Dblpchxfifd}
+@talk Line Drawings as Communication | Phillip Isola {Phillip Isola Dblpdgxjjii}
+@talk Tangible Abstractions | Tom White {Tom White Dblpaexhgac}
+@talk A computational model predicts humans' aesthetic judgments based on deep neural network feature values | Aenne Brielmann {Aenne Brielmann Dblpcdgxidfb}
+@talk A report on recent experimental tests of two predictions of contemporary computable models of the biological deep neural network underling primate visual intelligence | James J DiCarlo {James J DiCarlo Dblpiaxhgfi}
+@talk Evaluating neural network models of vision and audition with model metamers | Jenelle Feather {Jenelle Feather Dblpcedxjjgd}
+@talk Complimenting Learning Systems supporting 3D object perception | tyler bonnen {tyler bonnen Dblpdffxdabg}
+@talk What's the endgame of neuroAI? | Patrick Mineault {Patrick Mineault Dblpebaxehdi}
+@talk How much human-like visual experience do current self-supervised learning algorithms need in order to achieve human-level object recognition? | Emin Orhan {Emin Orhan Dblpedgxaejj}
+@session Organizers |
+@talk Organizing committee | Arturo Deza {Arturo Deza Dblpbgaxigag} [organizer]; Joshua Peterson {Joshua Peterson Dblpdfhxihdc} [organizer]; N Apurva Ratan Murty [organizer]; Tom Griffiths {Tom Griffiths Dblpdexeehc} [organizer]

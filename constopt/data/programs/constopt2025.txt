@@ -1,0 +1,50 @@
+# COML 2025, held with NeurIPS 2025
+# source: https://neurips.cc/virtual/2025/workshop/109533 (read 2026-12-22)
+Fixed-Order Lexicographic Optimization via the $\lambda$-ladder Exponential Loss | Diego Calanzone {Diego Calanzone Dblpdgcxfbaf}; Arielle Gazzé; Pierre-Luc Bacon {Pierre-Luc Bacon Dblpbgexhbcb}
+ErA: Error-Aware Deep Unrolling Network for Single Image Defocus Debluring | Tu Vo {Tu Vo Dblpcjaxbfhb}; Chan Youn Park
+Active-Set Identification by Stochastic and Noisy Optimization Algorithms for Constrained Learning | Lara Zebiane {Lara Zebiane Dblpebixbabi}; Frank Curtis; Daniel Robinson {Daniel Robinson Dblpbixgfhh}
+Online Statistical Inference for Proximal Stochastic Gradient Descent under Markovian Sampling | Xinchen Du; Sen Na {Sen Na Dblpbdaxgecc}
+Hypercube-Constrained Graph Learning for Protein Fitness with Dynamic Laplacian Regularization | Muhammad Daud {Muhammad Daud Dblpdhjxcfgd}; Xavier Cadet {Xavier Cadet Dblpchcxgaie}; Philippe Charton {Philippe Charton Dblpbgfxfaha}; Cédric Damour {Cédric Damour Dblpcddxcfea}; Jingbo Wang; Frederic CADET {Frederic CADET Dblpcibxjfhj}
+Improving Transfer Learning via Uniform Boundedness Prior | Jingyuan Zheng {Jingyuan Zheng Dblpdgcxfiig}; Ying Sun
+Unrolled Neural Networks for Constrained Optimization | Samar Hadou {Samar Hadou Dblpdaexcgjc}; Alejandro Ribeiro {Alejandro Ribeiro Dblpdcxbf}
+Exploring Black-box Adversarial Attacks on Low-rank Constrained Neural Networks | Hwan Hee Park; Steffen Schotthöfer {Steffen Schotthöfer Dblpcjfxigdj}; Stefan Schnake {Stefan Schnake Dblpcbfxcbgi}
+A Constrained Multi-Agent Reinforcement Learning Approach to Autonomous Traffic Signal Control | Anirudh Satheesh {Anirudh Satheesh Dblpdicxdghi}; Keenan Powell {Keenan Powell Dblpeacxfded}
+Online Omniprediction with Long-Term Constraints | Yahav Bechavod {Yahav Bechavod Dblpcadxjaei}; Jiuyao Lu {Jiuyao Lu Dblpeaaxfach}; Aaron Roth {Aaron Roth Dblpiaxddbb}
+Statistical Inference for Responsiveness Verification | Meredith Stewart {Meredith Stewart Dblpebcxgdhg}; Seung Hyun Cheon {Seung Hyun Cheon Dblpdjbxifch}; Berk Ustun {Berk Ustun Dblpbdixffif}; Bogdan Kulynych {Bogdan Kulynych Dblpcadxjafg}; Lily Weng
+A Bilevel Optimization Approach for Computing Synthetic Data to Mitigate Unfairness in Collaborative Machine Learning | Chia-Yuan Wu {Chia-Yuan Wu Dblpdihxdged}; Frank Curtis; Daniel Robinson {Daniel Robinson Dblpcaxiccc}
+The Explore-Exploit Tradeoff Redefined: Balancing Regret and Treatment Effects in Contextual Bandits | Alec Koppel {Alec Koppel Dblpbejxaahg}; Sujay Bhatt {Sujay Bhatt Dblpbiexehjd}; Sihan Zeng {Sihan Zeng Dblpcajxdabg}; Sumitra Ganesh {Sumitra Ganesh Dblpjixegd}
+Fair Supervised Learning Through Constraints on Smooth Nonconvex Unfairness-Measure Surrogates | Zahra Khatti {Zahra Khatti Dblpeaixdcgh}; Daniel Robinson; Frank Curtis
+Compressing Vision Transformers in Geospatial Transfer Learning with Manifold-Constrained Optimization | Thomas Snyder {Thomas Snyder Dblpbfexcihj}; Lexie Yang {Lexie Yang Dblpcgxbaddi}; Stefan Schnake {Stefan Schnake Dblpcbfxcbgi}; Steffen Schotthöfer {Steffen Schotthöfer Dblpcjfxigdj}
+A Constrained Optimization Perspective of Unrolled Transformers | Javier Porras-Valenzuela {Javier Porras-Valenzuela Dblpdgixibdi}; Samar Hadou {Samar Hadou Dblpdaexcgjc}; Alejandro Ribeiro {Alejandro Ribeiro Dblpdcxbf}
+Sample Complexity Bounds for Linear Constrained MDPs with a Generative Model | Xingtu Liu {Xingtu Liu Dblpbjhxcfgcyb}; Lin Yang {Lin Yang Dblpbggxgcge}; Sharan Vaswani {Sharan Vaswani Dblpbdgxfjbg}
+Statistical Inference of Constrained Model Estimation via Derivative-Free Stochastic Sequential Quadratic Programming | Jianliang Ye {Jianliang Ye Dblpecaxddjf}; Sen Na {Sen Na Dblpbdaxgecc}
+Learning (Approximately) Equivariant Networks via Constrained Optimization | Andrei Manolache {Andrei Manolache Dblpcjaxcchf}; Luiz Chamon {Luiz Chamon Dblpbcaxgjic}; Mathias Niepert {Mathias Niepert Dblpnxmathiasniepert}
+humancompatible.train: Implementing Optimization Algorithms for Stochastically-Constrained Stochastic Optimization Problems | Andrii Kliachkin {Andrii Kliachkin Dblpdhcxhaai}; Jana Lepšová {Jana Lepšová Dblpcjdxjbhh}; Gilles Bareilles {Gilles Bareilles Dblpchexiecj}; Jakub Marecek {Jakub Marecek Dblpacxeicc}
+Inexact Moreau Envelope Augmented Lagrangian Method for Nonconvex Robust Constrained Optimization | Yinbin Han {Yinbin Han Dblpdecxhffa}; Meisam Razaviyayn {Meisam Razaviyayn Dblpedxifhh}
+Global Solutions to Non-Convex Functional Constrained Problems via Hidden Convexity | Ilyas Fatkhullin {Ilyas Fatkhullin Dblpcjexihbb}; Niao He {Niao He Dblpbccxdabe}; Guanghui Lan {Guanghui Lan Dblpfdxdadd}; Florian Wolf {Florian Wolf Dblpbcxeegf}
+Alignment of Large Language Models with Constrained Learning | Botong Zhang {Botong Zhang Dblpdcixfcbd}; Shuo Li {Shuo Li Dblpejxfjf}; Ignacio Hounie {Ignacio Hounie Dblpchaxebde}; Osbert Bastani {Osbert Bastani Dblpcbxbbchf}; Dongsheng Ding {Dongsheng Ding Dblpbcaxegba}; Alejandro Ribeiro {Alejandro Ribeiro Dblpdcxbf}
+HardNet: Hard-Constrained Neural Networks with Universal Approximation Guarantees | Youngjae Min {Youngjae Min Dblpcdjxgabg}; Navid Azizan {Navid Azizan Dblpbgaxijhe}
+Infinity Embeddings: Representation learning with ultrametric structure for faster search via Constrained Learning | Antonio Granero; Ignacio Hounie {Ignacio Hounie Dblpchaxebde}; Alejandro Ribeiro {Alejandro Ribeiro Dblpdcxbf}
+CAFL-L: Constraint-Aware Federated Learning with Lagrangian Dual Optimization for On-Device Language Models | Dongqi Zheng {Dongqi Zheng Dblpdchxgbhb}; Wenjin Fu {Wenjin Fu Dblpdbexgggd}
+Combining Online CUR Decomposition and Matrix Sketching for Data Streams in Open Feature Spaces | Zhong Chen; Chen Zhao; Zhenyi Wang {Zhenyi Wang Dblpbaxbacccyb}; Yi He
+Causal-Informed Hybrid Online Adaptive Optimization for Ad Load Personalization in Large-Scale Social Networks | Aakash Mishra {Aakash Mishra Dblpdejxfejc}; Qi Xu {Qi Xu Dblpiexbgia}; Zhigang Hua {Zhigang Hua Dblphgxbha}; Vishwanath Sangale {Vishwanath Sangale Dblpdbdxcdbe}; Jizhe Zhang {Jizhe Zhang Dblpbfgxbebi}
+FineAMP: Optimization-Based Automatic Mixed Precision Quantization for Efficient Diffusion Model Inference | Burak Bartan {Burak Bartan Dblpbjhxbcbf}; Ruizhong Qiu {Ruizhong Qiu Dblpddaxjiga}; Rafael Esteves {Rafael Esteves Dblpdiaxaaie}; Yuwei Ren {Yuwei Ren Dblpddxbeaf}; Weiliang Zeng {Weiliang Zeng Dblpdcexfaah}; An Chen {An Chen Dblpeixeeihyc}
+Sharpness-Aware Minimization Meets Spectral Norm | Artur Zagitov {Artur Zagitov Dblpedexhdjg}; Roman Garaev {Roman Garaev Dblpdfexhjai}; Bader Rasheed {Bader Rasheed Dblpdeixadee}
+The Lagrangian Method for Solving Locally Constrained Markov Games | Soham Das; Santiago Paternain {Santiago Paternain Dblpbggxdfhi}; Luiz Chamon {Luiz Chamon Dblpbcaxgjic}; Ceyhun Eksin {Ceyhun Eksin Dblpbhxbbega}
+Constrained Active Regression via Ellipsoid Regularized Leverage Scores | Aarshvi Gajjar {Aarshvi Gajjar Dblpchfxjjde}; Syamantak Kumar {Syamantak Kumar Dblpcjhxejfb}; Christopher Musco {Christopher Musco Dblpbejxcced}; Yihan Zhou {Yihan Zhou Dblpbjjxgiaf}
+Certified Training with Branch-and-Bound: A Case Study on Lyapunov-stable Neural Control | Zhouxing Shi {Zhouxing Shi Dblpcdcxcbgj}; Cho-Jui Hsieh {Cho-Jui Hsieh Dblpbexchha}; Huan Zhang {Huan Zhang Dblpcdxbhjhyb}
+Augmented Lagrangian for Constrained Learning | Ignacio Boero {Ignacio Boero Dblpdfixddjf}; Ignacio Hounie {Ignacio Hounie Dblpchaxebde}; Alejandro Ribeiro {Alejandro Ribeiro Dblpdcxbf}
+RL-Guided Data Selection for Language Model Finetuning | Animesh Jha {Animesh Jha Dblpciaxfdic}; Harshit Gupta {Harshit Gupta Dblpbfhxcdid}; Ananjan Nandi {Ananjan Nandi Dblpdfbxfdai}
+Cooper: A Library for Constrained Optimization in Deep Learning | Jose Gallego; Juan Ramirez {Juan Ramirez Dblpbeixjjib}; Meraj Hashemizadeh {Meraj Hashemizadeh Dblpchcxfdfa}; Simon Lacoste-Julien {Simon Lacoste-Julien Dblpjexeeg}
+Composition and Alignment of Diffusion Models using Constrained Learning | Shervin Khalafi {Shervin Khalafi Dblpdfjxaecb}; Ignacio Hounie {Ignacio Hounie Dblpchaxebde}; Dongsheng Ding {Dongsheng Ding Dblpbcaxegba}; Alejandro Ribeiro {Alejandro Ribeiro Dblpdcxbf}
+Generalized Constrained Flow Matching for Constraint-Aware Generative Modeling | JINHAO LIANG {JINHAO LIANG Dblpbjfxbiaj}; Sandeep Madireddy {Sandeep Madireddy Dblpcafxhfch}; Ferdinando Fioretto {Ferdinando Fioretto Dblpbbjxgeae}
+SIMU: Selective Influence Machine Unlearning | Mihir Pamnani {Mihir Pamnani Dblpebjxhaee}; Anu Agarwal {Anu Agarwal Dblpciaxdbfd}; Dilek Hakkani-Tur {Dilek Hakkani-Tur Dblphxdilekzhakkanitur}
+FPS: Feedforward-based Parameter Selection For Efficient Fine-Tuning | Kenneth Yang {Kenneth Yang Dblpdicxcijh}; Wen-Li Wei {Wen-Li Wei Dblpajxbabed}; Jen-Chun Lin {Jen-Chun Lin Dblphaxbabfc}
+Machine Unlearning Meets Adversarial Robustness via Constrained Interventions on LLMs | Rania Rezkellah {Rania Rezkellah Dblpdgaxggae}; Ramzi Dakhmouche {Ramzi Dakhmouche Dblpeahxigbe}
+@session Talks and panels |
+@invited Stochastic Algorithms for Nonlinearly Constrained Optimization | Frank Curtis
+@invited The 5 W's and H of constrained learning | Luiz Chamon {Luiz Chamon Dblpbcaxgjic}
+@invited Constraint-Aware Generative Models | Ferdinando Fioretto {Ferdinando Fioretto Dblpbbjxgeae}
+@talk Stochastic Safe-Set Projection | Kalyan Cherukuri {Kalyan Cherukuri Dblpeafxhfhe}
+@session Organizers |
+@talk Organizing committee | Juan Ramirez {Juan Ramirez Dblpbeixjjib} [organizer]; Meraj Hashemizadeh {Meraj Hashemizadeh Dblpchcxfdfa} [organizer]; Ignacio Hounie {Ignacio Hounie Dblpchaxebde} [organizer]; Juan Elenter {Juan Elenter Dblpdbdxjfif} [organizer]; Katya Scheinberg {Katya Scheinberg Dblpjixdicd} [organizer]; Alejandro Ribeiro {Alejandro Ribeiro Dblpdcxbf} [organizer]; Simon Lacoste-Julien {Simon Lacoste-Julien Dblpjexeeg} [organizer]

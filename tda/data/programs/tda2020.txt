@@ -1,0 +1,40 @@
+# TDA and Beyond 2020, held with NeurIPS 2020
+# source: https://neurips.cc/virtual/2020/workshop/16159 (read 2026-12-22)
+Topo Sampler: A Topology Constrained Noise Sampling for GANs | Adrish Dey {Adrish Dey Dblpdahxfcaj}; Sayantan Das
+Weighting Vectors for Machine Learning: Numerical Harmonic Analysis Applied to Boundary Detection | Eric Bunch {Eric Bunch Dblpcgixfgcc}; Jeffery Kline {Jeffery Kline Dblpicxcbg}; Daniel Dickinson {Daniel Dickinson Dblpcgixfeig}; Glenn Fung {Glenn Fung Dblpacxchb}
+Hypothesis Classes with a Unique Persistence Diagram are Nonuniformly Learnable | Nicholas Bishop {Nicholas Bishop Dblpcjexbjca}; Long Tran-Thanh {Long Tran-Thanh Dblpegxiddd}; Thomas Davies
+Quantifying Barley Morphology Using the Euler Characteristic Transform | Erik Amézquita; Elizabeth Munch {Elizabeth Munch Dblpghxbacgb}; Michelle Quigley {Michelle Quigley Dblpchgxgfab}; Tim Ophelders {Tim Ophelders Dblpbggxbcfh}; Jacob Landis; Daniel Chitwood; Daniel Koenig
+giotto-tda: A Topological Data Analysis Toolkit for Machine Learning and Data Exploration | Guillaume Tauzin {Guillaume Tauzin Dblpcfbxdadd}; Umberto Lupo {Umberto Lupo Dblpcgcxdgja}; Kathryn Hess {Kathryn Hess Dblpiexgiih}; Lewis Tunstall {Lewis Tunstall Dblpcegxifbj}; Julian Pérez; Matteo Caorsi {Matteo Caorsi Dblpcgcxdhhd}; Wojciech Reise {Wojciech Reise Dblpdaaxefgc}; ‪Anibal Medina-Mardones {‪Anibal Medina-Mardones Dblpcifxfhgg}; Alberto Dassatti {Alberto Dassatti Dblpjjxbgcg}
+Sheaf Neural Networks | Jakob Hansen {Jakob Hansen Dblpbifxafcf}; Thomas Gebhart {Thomas Gebhart Dblpcbaxcejb}
+Characterizing the Latent Space of Molecular Generative Models with Persistent Homology Metrics | Yair Schiff {Yair Schiff Dblpchgxhghi}; Payel Das {Payel Das Dblpfgxhjcg}; Vijil Chenthamarakshan {Vijil Chenthamarakshan Dblpibxbfia}; Karthikeyan Natesan Ramamurthy {Karthikeyan Natesan Ramamurthy Dblpfixhiaa}
+Permutation Invariant Networks to Learn Wasserstein Metrics | Arijit Sehanobish {Arijit Sehanobish Dblpcejxfdcc}; Neal G Ravindra {Neal G Ravindra Dblpcfjxdbge}; David van Dijk {David van Dijk Dblpbdgxjjda}
+@session Talks and panels |
+@invited Topological Insights in Neuroscience | Kathryn Hess {Kathryn Hess Dblpiexgiih}
+@invited Singularity Detection in Data | Vidit Nanda {Vidit Nanda Dblpfbxcccc}
+@invited Industrial Application of TDA-ML technology: Achievement so far and expectations of future | Yuzuru Yamakage {Yuzuru Yamakage Dblpbeixhcjc}
+@invited Talk | Katharine Turner {Katharine Turner Dblphaxbagha}
+@invited Solving Partial Assignment Problems using Random Simplicial Complexes | Manohar Kaul {Manohar Kaul Dblpcjxbahdf}
+@invited Characterizing Rare Events in Persistent Homology | Yasuaki Hiraoka {Yasuaki Hiraoka Dblpbejxceee}
+@invited Topological Obstructions to Neural Networks’ Learning | Serguei Barannikov {Serguei Barannikov Dblpcffxfcad}
+@invited The Representation Theory of Filtered Hierarchical Clustering | Ulrich Bauer {Ulrich Bauer Dblpdaxbibf}
+@invited Talk | Gunnar Carlsson {Gunnar Carlsson Dblphfxigj}
+@invited A Topological Insight on Neuronal Morphologies | Lida Kanari {Lida Kanari Dblpbhhxjahj}
+@invited Talk | Peter Bubenik {Peter Bubenik Dblpebxchf}
+@invited Andrew J. Blumberg | Andrew Blumberg {Andrew Blumberg Dblpjdxbafe}
+@invited Topology and Neuron Activations in Deep Learning | Bei Wang {Bei Wang Dblpaixgdjbyb}
+@invited A Machine Learning Pipeline for Feature Selection and Association Mapping with 3D Shapes | Lorin Crawford {Lorin Crawford Dblpcdexijdb}
+@invited Talk | Chao Chen
+@invited Mathieu Carrière: Probabilistic and Statistical Aspects of Reeb spaces and Mappers | Mathieu Carrière {Mathieu Carrière Dblpbghxbabf}
+@invited Searching in the Space of Persistence Diagrams | Brittany Terese Fasy {Brittany Terese Fasy Dblpfcxhchc}
+@invited Don Sheehy | Donald Sheehy
+@invited TDA on Covid 19 OMICS data | LAXMI PARIDA {LAXMI PARIDA Dblpgbxfhcc}
+@invited TALLEM – Topological Assembly of LocalLy Euclidean Models | Jose Perea {Jose Perea Dblpcfixiffc}
+@invited Discrete Morse-based Graph Reconstruction and Data Analysis | Yusu Wang
+@invited The Tarski Laplacian | Robert Ghrist {Robert Ghrist Dblphaxcaad}
+@invited Persistent Homology of Complex Networks for Dynamic State Detection in Time Series | Elizabeth Munch {Elizabeth Munch Dblpghxbacgb}
+@invited UMAP + MAPPER = UMAPPER | Leland McInnes {Leland McInnes Dblpcbbxdjjb}
+@invited Spatiotemporal Persistent Homology for Dynamic Metric Spaces | Facundo Mémoli {Facundo Mémoli Dblpgaxdfhe}
+@talk k-simplex2vec: A Simplicial Extension of node2vec | Celia Hacker {Celia Hacker Dblpchgxfcga}
+@talk Multidimensional Persistence Module Classification via Lattice-Theoretic Convolutions | Hans Riess {Hans Riess Dblpchbxbiec}
+@session Organizers |
+@talk Organizing committee | Bastian Rieck {Bastian Rieck Dblpbbjxiiga} [organizer]; Frederic Chazal {Frederic Chazal Dblpidxeedi} [organizer]; Smita Krishnaswamy {Smita Krishnaswamy Dblphexcefh} [organizer]; Roland Kwitt {Roland Kwitt Dblpgaxebea} [organizer]; Karthikeyan Natesan Ramamurthy {Karthikeyan Natesan Ramamurthy Dblpfixhiaa} [organizer]; Yuhei Umeda {Yuhei Umeda Dblpfjxiada} [organizer]; Guy Wolf {Guy Wolf Dblpbcaxbdai} [organizer]

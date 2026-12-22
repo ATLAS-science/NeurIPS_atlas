@@ -1,0 +1,41 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,Can Calibration Improve Sample Prioritization?,Ganesh Tata; Gautham Krishna Gudur; Gopinath Chennupati; Mohammad Emtiyaz Khan,,,hity2022.txt
+1,2022,paper,Unmasking the Lottery Ticket Hypothesis: Efficient Adaptive Pruning for Finding Winning Tickets,Mansheej Paul; Feng Chen; Brett Larsen; Jonathan Frankle; Surya Ganguli; Gintare Karolina Dziugaite,,,hity2022.txt
+1,2022,paper,Layover Intermediate Layer for Multi-Label Classification in Efficient Transfer Learning,Seongha Eom; Taehyeon Kim; Se-Young Yun,,,hity2022.txt
+1,2022,paper,A Scalable Technique for Weak-Supervised Learning with Domain Constraints,Sudhir Agarwal; Anu Sreepathy; Lalla M,,,hity2022.txt
+1,2022,paper,IMPON: Efficient IMPortance sampling with ONline regression for rapid neural network training,Vignesh Ganapathiraman; Francisco Calderon; Anila Joshi,,,hity2022.txt
+1,2022,paper,Relating Regularization and Generalization through the Intrinsic Dimension of Activations,Bradley Brown; Jordan Juravsky; Anthony Caterini; Gabriel Loaiza-Ganem,,,hity2022.txt
+1,2022,paper,The Slingshot Mechanism: An Empirical Study of Adaptive Optimizers and the \emph{Grokking Phenomenon},Vimal Thilak; Etai Littwin; Shuangfei Zhai; Omid Saremi; Roni Paiss; Joshua Susskind,,,hity2022.txt
+1,2022,paper,Fishy: Layerwise Fisher Approximation for Higher-order Neural Network Optimization,Abel Peirson; Ehsan Amid; Yatong Chen; Vladimir Feinberg; Manfred Warmuth; Rohan Anil,,,hity2022.txt
+1,2022,paper,Fast Implicit Constrained Optimization of Non-decomposable Objectives for Deep Networks,Yatong Chen; Abhishek Kumar; Yang Liu; Ehsan Amid,,,hity2022.txt
+1,2022,paper,Efficient regression with deep neural networks: how many datapoints do we need?,Daniel Lengyel; Anastasia Borovykh,,,hity2022.txt
+1,2022,paper,Perturbing BatchNorm and Only BatchNorm Benefits Sharpness-Aware Minimization,Maximilian Mueller; Matthias Hein,,,hity2022.txt
+1,2022,paper,Stop Wasting My Time! Saving Days of ImageNet and BERT Training with Latest Weight Averaging,Jean Kaddour,,,hity2022.txt
+1,2022,paper,Batch size selection by stochastic optimal contro,Jim Zhao; Aurelien Lucchi; Frank Proske; Antonio Orvieto; Hans Kersting,,,hity2022.txt
+1,2022,paper,MC-DARTS : Model Size Constrained Differentiable Architecture Search,Kazuki Hemmi; Yuki Tanigaki; Masaki Onishi,,,hity2022.txt
+1,2022,paper,Adan: Adaptive Nesterov Momentum Algorithm for Faster Optimizing Deep Models,Xingyu Xie; Pan Zhou; Huan Li; Zhouchen Lin; Shuicheng Yan,,,hity2022.txt
+1,2022,paper,Win: Weight-Decay-Integrated Nesterov Acceleration for Adaptive Gradient Algorithms,Pan Zhou; Xingyu Xie; Shuicheng Yan,,,hity2022.txt
+1,2022,paper,Active Learning is a Strong Baseline for Data Subset Selection,Dongmin Park; Dimitris Papailiopoulos; Kangwook Lee,,,hity2022.txt
+1,2022,paper,APE: Aligning Pretrained Encoders to Quickly Learn Aligned Multimodal Representations,Elan Rosenfeld; Preetum Nakkiran; Hadi Pouransari; Oncel Tuzel; Fartash Faghri,,,hity2022.txt
+1,2022,paper,LOFT: Finding Lottery Tickets through Filter-wise Training,Qihan Wang; Chen Dun; Fangshuo Liao; Christopher Jermaine; Anastasios Kyrillidis,,,hity2022.txt
+1,2022,paper,Trajectory ensembling for fine tuning - performance gains without modifying training,Louise Anderson-Conway; Vighnesh Birodkar; Saurabh Singh; Hossein Mobahi; Alexander Alemi,,,hity2022.txt
+1,2022,paper,Training a Vision Transformer from scratch in less than 24 hours with 1 GPU,Saghar Irandoust; Thibaut Durand; Yunduz Rakhmangulova; Wenjie Zi; Hossein Hajimirsadeghi,,,hity2022.txt
+1,2022,paper,PyHopper - A Plug-and-Play Hyperparameter Optimization Engine,Mathias Lechner; Ramin Hasani; Sophie Neubauer; Philipp Neubauer; Daniela Rus,,,hity2022.txt
+1,2022,paper,Faster and Cheaper Energy Demand Forecasting at Scale,Fabien Bernier; Matthieu Jimenez; Maxime Cordy; YVES LE TRAON,,,hity2022.txt
+1,2022,paper,Late-Phase Second-Order Training,Lukas Tatzel; Philipp Hennig; Frank Schneider,,,hity2022.txt
+1,2022,paper,SADT: Combining Sharpness-Aware Minimization with Self-Distillation for Improved Model Generalization,MASUD AN NUR ISLAM FAHIM; Jani Boutellier,,,hity2022.txt
+1,2022,paper,Learnable Graph Convolutional Attention Networks,Adrián Javaloy; Pablo Sanchez-Martin; Amit Levi; Isabel Valera,,,hity2022.txt
+1,2022,paper,When & How to Transfer with Transfer Learning,Adrián Tormos; Dario Garcia-Gasulla; Victor Gimenez-Abalos; Sergio Alvarez-Napagao,,,hity2022.txt
+1,2022,paper,FastCPH: Efficient Survival Analysis for Neural Networks,Xuelin Yang; Louis F Abraham; Sejin Kim; Petr Smirnov; Feng Ruan; Benjamin Haibe-Kains; Robert Tibshirani,,,hity2022.txt
+1,2022,paper,Fast Benchmarking of Accuracy vs. Training Time with Cyclic Learning Rates,Jacob Portes; Davis Blalock; Cory Stephenson; Jonathan Frankle,,,hity2022.txt
+1,2022,session,Talks and panels,,,,hity2022.txt
+1,2022,invited,Talk,Aakanksha Chowdhery,Talks and panels,,hity2022.txt
+1,2022,invited,Talk,Jimmy Ba,Talks and panels,,hity2022.txt
+1,2022,invited,Talk,Susan Zhang,Talks and panels,,hity2022.txt
+1,2022,invited,Talk,Boris Dayma,Talks and panels,,hity2022.txt
+1,2022,invited,Talk,Stanislav Fort,Talks and panels,,hity2022.txt
+1,2022,talk,Benchmarking Trainng Algorithms,Zachary Nado,Talks and panels,,hity2022.txt
+1,2022,talk,Breadth-first pipeline parallelism,Joel Lamy-Poirier,Talks and panels,,hity2022.txt
+1,2022,talk,Feature Encodings for Gradient Boosting with Automunge,Nicholas Teague,Talks and panels,,hity2022.txt
+1,2022,session,Organizers,,,,hity2022.txt
+1,2022,talk,Organizing committee,Frank Schneider (organizer); Zachary Nado (organizer); Philipp Hennig (organizer); George Dahl (organizer); Naman Agarwal (organizer),Organizers,,hity2022.txt

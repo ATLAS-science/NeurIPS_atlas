@@ -1,0 +1,13 @@
+# All CompSust workshops known here, each held together with a conference, at the same place.
+#
+# n        entry number here (1, 2, 3...), not the workshop's own number
+# year     year it took place
+# dates    the days of the conference it was held with
+# place    the place of that conference
+# web      the page of the workshop on the site of the conference
+# program  the file in data/programs/ with its papers
+# checked  true when the days and the place were read on the record of the conference
+# host     the conference it was held together with: in the joint atlas the galaxy of the workshop
+#          touches the galaxies of its hosts
+
+- {n: 1, year: 2023, dates: "December 10-16, 2023", place: "New Orleans, LA, USA", web: "https://neurips.cc/virtual/2023/workshop/66523", program: "compsust2023.txt", checked: true, host: neurips}

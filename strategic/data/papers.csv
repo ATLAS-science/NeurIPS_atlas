@@ -1,0 +1,50 @@
+edition,year,kind,title,people,session,track,programme
+1,2017,session,Organizers,,,,strategic2017.txt
+1,2017,talk,Organizing committee,Nika Haghtalab (organizer); Yishay Mansour (organizer); Tim Roughgarden (organizer); Vasilis Syrgkanis (organizer); Jennifer Wortman Vaughan (organizer),Organizers,,strategic2017.txt
+2,2021,paper,Exploration and Incentives in Reinforcement Learning,Max Simchowitz; Aleksandrs Slivkins,,,strategic2021.txt
+2,2021,paper,Models of fairness in federated learning,Kate Donahue; Jon Kleinberg,,,strategic2021.txt
+2,2021,paper,Efficient Competitions and Online Learning with Strategic Forecasters,Anish Thilagar; Rafael Frongillo; Bo Waggoner; Robert Gomez,,,strategic2021.txt
+2,2021,paper,Estimation of Standard Asymmetric Auction Models,Yeshwanth Cherapanamjeri; Constantinos Daskalakis; Andrew Ilyas; Emmanouil Zampetakis,,,strategic2021.txt
+2,2021,paper,Strategic clustering,Ana-Andreea Stoica; Christos Papadimitriou,,,strategic2021.txt
+2,2021,paper,Alternative Microfoundations for Strategic Classification,Meena Jagadeesan; Celestine Mendler-Dünner; Moritz Hardt,,,strategic2021.txt
+2,2021,paper,Near-Optimal No-Regret Learning in General Games,Constantinos Daskalakis; Maxwell Fishelson; Noah Golowich,,,strategic2021.txt
+2,2021,paper,Bounded Rationality for Multi-Agent Motion Planning and Behavior Learning,Junhong Xu; Kai Yin; Lantao Liu,,,strategic2021.txt
+2,2021,paper,Information Discrepancy in Strategic Learning,Yahav Bechavod; Chara Podimata; Steven Wu; Juba Ziani,,,strategic2021.txt
+2,2021,paper,When to Call Your Neighbor? Strategic Communication in Cooperative Stochastic Bandits,Udari Madhushani; Naomi Leonard,,,strategic2021.txt
+2,2021,paper,Gaming Helps! Learning from Strategic Interactions in Natural Dynamics,Yahav Bechavod; Katrina Ligett; Steven Wu; Juba Ziani,,,strategic2021.txt
+2,2021,paper,Interactive Robust Policy Optimization for Multi-Agent Reinforcement Learning,Videh Nema; Balaraman Ravindran,,,strategic2021.txt
+2,2021,paper,Negotiating networks in oligopoly markets for price sensitive products,Naman Shukla; Kartik Yellepeddi,,,strategic2021.txt
+2,2021,paper,"One for One, or All for All: Equilibria and Optimality of Collaboration in Federated Learning",Richard Phillips; Han Shao; Avrim Blum; Nika Haghtalab,,,strategic2021.txt
+2,2021,paper,"Regret, stability, and fairness in matching markets with bandit learners",Sarah Cen; Devavrat Shah,,,strategic2021.txt
+2,2021,paper,On classification of strategic agents who can both game and improve,Saba Ahmadi; Hedyeh Beyhaghi; Avrim Blum; Keziah Naggita,,,strategic2021.txt
+2,2021,paper,The Strategic Perceptron,Saba Ahmadi; Hedyeh Beyhaghi; Avrim Blum; Keziah Naggita,,,strategic2021.txt
+2,2021,paper,Price Discovery and Efficiency in Waiting Lists: A Connection to Stochastic Gradient Descent,Itai Ashlagi; Jacob Leshno; Pengyu Qian; Amin Saberi,,,strategic2021.txt
+2,2021,paper,Unfairness Despite Awareness: Group-Fair Classification with Strategic Agents,Andrew Estornell; Sanmay Das; Yang Liu; Yevgeniy Vorobeychik,,,strategic2021.txt
+2,2021,paper,Learning Losses for Strategic Classification,Tosca Lechner; Ruth Urner,,,strategic2021.txt
+2,2021,paper,Normative disagreement as a challenge for Cooperative AI,Julian Stastny; Maxime Riché; Aleksandr Lyzhov; Johannes Treutlein; Allan Dafoe; Jesse Clifton,,,strategic2021.txt
+2,2021,paper,Learning through Recourse under Censoring,Jennifer Chien; Berk Ustun; Margaret Roberts,,,strategic2021.txt
+2,2021,paper,Promoting Resilience of Multi-Agent Reinforcement Learning via Confusion-Based Communication,Ofir Abu; Sarah Keren; Matthias Gerstgrasser; Jeffrey S Rosenschein,,,strategic2021.txt
+2,2021,paper,Game Redesign in No-regret Game Playing,Yuzhe Ma; Young Wu; Jerry Zhu,,,strategic2021.txt
+2,2021,paper,Pseudo-Competitive Games and Algorithmic Pricing,Chamsi Hssaine; Vijay Kamble; Siddhartha Banerjee,,,strategic2021.txt
+2,2021,paper,Learning in Matrix Games can be Arbitrarily Complex,Gabriel Andrade; Rafael Frongillo; Georgios Piliouras,,,strategic2021.txt
+2,2021,paper,Test-optional Policies: Overcoming Strategic Behavior and Informational Gaps,Zhi Liu; Nikhil Garg,,,strategic2021.txt
+2,2021,paper,Improving Robustness of Malware Classifiers using Adversarial Strings Generated from Perturbed Latent Representations,Marek Galovic; Branislav Bosansky; Viliam Lisy,,,strategic2021.txt
+2,2021,paper,Improving Fairness in Credit Lending Models using Subgroup Threshold Optimization,Cecilia Ying; Stephen Thomas,,,strategic2021.txt
+2,2021,paper,The Platform Design Problem,Christos Papadimitriou; Kiran Vodrahalli; Mihalis Yannakakis,,,strategic2021.txt
+2,2021,paper,Strategic Classification in the Dark,Ganesh Ghalme; Vineet Nair; Itay Eilat; Inbal Talgam-Cohen; Nir Rosenfeld,,,strategic2021.txt
+2,2021,paper,Scoring Rules for Performative Binary Prediction,Alan Chan,,,strategic2021.txt
+2,2021,paper,Approximating Bayes Nash Equilibria in Auction Games via Gradient Dynamics,Maximilian Fichtl; Matthias Oberlechner; Martin Bichler,,,strategic2021.txt
+2,2021,paper,Strategic Classification Made Practical,Nir Rosenfeld; Sagi Levanon,,,strategic2021.txt
+2,2021,paper,Nash Convergence of Mean-Based Learning Algorithms in First Price Auctions,Xiaotie Deng; Xinyan Hu; Tao Lin; Weiqiang Zheng,,,strategic2021.txt
+2,2021,paper,Bayesian Persuasion for Algorithmic Recourse,Keegan Harris; Valerie Chen; Joon Kim; Ameet S Talwalkar; Hoda Heidari; Steven Wu,,,strategic2021.txt
+2,2021,paper,Reward-Free Attacks in Multi-Agent Reinforcement Learning,Ted Fujimoto; Tim Doster; Adam Attarian; Jill Brandenberger; Nathan Hodas,,,strategic2021.txt
+2,2021,paper,Reward Poisoning in Reinforcement Learning: Attacks Against Unknown Learners in Unknown Environments,Amin Rakhsha; Xuezhou Zhang; Jerry Zhu; Adish Singla,,,strategic2021.txt
+2,2021,paper,Global Convergence of Multi-Agent Policy Gradient in Markov Potential Games,Stefanos Leonardos; Will Overman; Ioannis Panageas; Georgios Piliouras,,,strategic2021.txt
+2,2021,paper,Exploration-Exploitation in Multi-Agent Competition: Convergence with Bounded Rationality,Stefanos Leonardos; Kelly Spendlove; Georgios Piliouras,,,strategic2021.txt
+2,2021,paper,Timing is Money: The Impact of Arrival Order in Beta-Bernoulli Prediction Markets,Blake Martin; Mithun Chakraborty; Sindhu Kutty,,,strategic2021.txt
+2,2021,paper,The Price of Incentivizing Exploration: A Characterization via Thompson Sampling and Sample Complexity,Mark Sellke; Aleksandrs Slivkins,,,strategic2021.txt
+2,2021,paper,Coopetition Against an Amazon,Ronen Gradwohl; Moshe Tennenholtz,,,strategic2021.txt
+2,2021,session,Talks and panels,,,,strategic2021.txt
+2,2021,talk,Pessimistic Offline Reinforcement Learning with Multiple Agents,Yihang Chen,Talks and panels,,strategic2021.txt
+2,2021,session,Organizers,,,,strategic2021.txt
+2,2021,talk,Organizing committee,Omer Ben-Porat (organizer); Nika Haghtalab (organizer); Annie Liang (organizer); Yishay Mansour (organizer); David Parkes (organizer),Organizers,,strategic2021.txt

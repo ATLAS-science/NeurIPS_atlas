@@ -1,0 +1,40 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:andrea-loreggia-dblpbchxhddc, dblp: "127/7332"}
+  - {id: name:bernhard-scholkopf-dblpjhxbbj, dblp: "97/119"}
+  - {id: name:biplav-srivastava-dblpddxeebb, dblp: "33/4411"}
+  - {id: name:ezgi-korkmaz-dblpdaaxhida, dblp: "300/7830"}
+  - {id: name:falk-lieder-dblpbcgxbhbe, dblp: "126/1714"}
+  - {id: name:felipe-de-brigard-dblpbeaxffcd, dblp: "140/5523"}
+  - {id: name:francesca-rossi-dblprxfrancescarossi, dblp: "r/FrancescaRossi"}
+  - {id: name:frederic-becker-dblpcggxbdcf, dblp: "266/1325"}
+  - {id: name:ingmar-posner-dblpfjxfec, dblp: "59/542"}
+  - {id: name:jiangying-zhou-dblpdjxbiaa, dblp: "39/1800"}
+  - {id: name:john-pearson-dblpcgxeffh, dblp: "26/4557"}
+  - {id: name:jurgen-schmidhuber-dblpsxjurgenschmidhuber, dblp: "s/JurgenSchmidhuber"}
+  - {id: name:kevin-o-neill-dblpdcxgbhi, dblp: "32/6178"}
+  - {id: name:lior-horesh-dblpbexbadie, dblp: "14/10384"}
+  - {id: name:megan-peters-dblpecfxjche, dblp: "425/9274"}
+  - {id: name:nick-roy-dblpbjixfeij, dblp: "198/5489"}
+  - {id: name:oiwi-parker-jones-dblpcaexcdig, dblp: "204/2386"}
+  - {id: name:paul-henne-dblpcejxgjhh, dblp: "249/6977"}
+  - {id: name:pierluca-d-oro-dblpceixidcg, dblp: "248/8326"}
+  - {id: name:rohan-paul-dblpjcxhdje, dblp: "92/7394"}
+  - {id: name:ruiqi-he-dblpdbaxbhgc, dblp: "310/1762"}
+  - {id: name:rylan-schaeffer-dblpciaxbdeb, dblp: "280/1341"}
+  - {id: name:simona-ghetti-dblpbfcxbcbg, dblp: "152/1216"}
+  - {id: name:steve-fleming-dblpeacxajhc, dblp: "402/0972"}
+  - {id: name:susan-l-epstein-dblphjxedfd, dblp: "79/4353"}
+  - {id: name:taylor-webb-dblpbidxgbee, dblp: "183/6144"}
+  - {id: name:yash-raj-jain-dblpcejxgjce, dblp: "249/6924"}
+  - {id: name:yoshua-bengio-dblpfgxjfd, dblp: "56/953"}

@@ -1,0 +1,47 @@
+# SafeRL Control 2021, held with NeurIPS 2021
+# source: https://neurips.cc/virtual/2021/workshop/21843 (read 2026-12-22)
+Learning Contraction Policies from Offline Data | Navid Rezazadeh {Navid Rezazadeh Dblpbjhxhfec}; Negar Mehr {Negar Mehr Dblpbjcxdbce}
+Safety-guaranteed trajectory planning and control based on GP estimation for unmanned surface vessels | Shuhao Zhang {Shuhao Zhang Dblpbdfxegfhye}; Seth Siriya {Seth Siriya Dblpcdixcefb}
+Efficiently Improving the Robustness of RL Agents against Strongest Adversaries | Yongyuan Liang {Yongyuan Liang Dblpcdixebae}; Yanchao Sun {Yanchao Sun Dblpbdcxgiea}; Ruijie Zheng {Ruijie Zheng Dblpcjexiehe}; Furong Huang {Furong Huang Dblphcxifbd}
+Safe RL Debate | Sylvia Herbert {Sylvia Herbert Dblpbjcxdcec}; Animesh Garg {Animesh Garg Dblpbcdxfhci}; Emma Brunskill {Emma Brunskill Dblpchxbchh}; Aleksandra Faust {Aleksandra Faust Dblpbdfxieca}; Dylan Hadfield-Menell {Dylan Hadfield-Menell Dblpbdfxiddc}
+Reinforcement Learning with Feedback from Multiple Humans with Diverse Skills | Taku Yamagata {Taku Yamagata Dblpcehxfigf}; Ryan McConville {Ryan McConville Dblpbhdxefjc}; Raul Santos-Rodriguez {Raul Santos-Rodriguez Dblpcexhcfd}
+What Would the Expert do()?: Causal Imitation Learning | Gokul Swamy {Gokul Swamy Dblpdbxbbfajyb}; Sanjiban Choudhury {Sanjiban Choudhury Dblpbdfxicah}; James Bagnell {James Bagnell Dblpgfxcacb}; Steven Wu {Steven Wu Dblpbdhxidfa}
+Who Is the Strongest Enemy? Towards Optimal and Efficient Evasion Attacks in Deep RL | Yanchao Sun {Yanchao Sun Dblpbdcxgiea}; Ruijie Zheng {Ruijie Zheng Dblpcjexiehe}; Yongyuan Liang {Yongyuan Liang Dblpcdixebae}; Furong Huang {Furong Huang Dblphcxifbd}
+Learning Behavioral Soft Constraints from Demonstrations | Arie Glazier {Arie Glazier Dblpdacxedib}; Andrea Loreggia {Andrea Loreggia Dblpbchxhddc}; Nicholas Mattei {Nicholas Mattei Dblpfexhbbf}; Taher Rahgooy {Taher Rahgooy Dblpbiexcbad}; Francesca Rossi {Francesca Rossi Dblprxfrancescarossi}; Brent Venable {Brent Venable Dblpvxkristenbrentvenable}
+Conservative and Adaptive Penalty for Model-Based Safe Reinforcement Learning | Jason Yecheng Ma {Jason Yecheng Ma Dblpchjxgedgyb}; Andrew Shen {Andrew Shen Dblpcdjxigja}; Osbert Bastani {Osbert Bastani Dblpcbxbbchf}; Dinesh Jayaraman {Dinesh Jayaraman Dblpbefxdiha}
+Execute Order 66: Targeted Data Poisoning for Reinforcement Learning via Minuscule Perturbations | Harrison Foley {Harrison Foley Dblpcidxgbai}; Liam Fowl {Liam Fowl Dblpcebxgjea}; Tom Goldstein {Tom Goldstein Dblpcfxibie}; Gavin Taylor {Gavin Taylor Dblpdhxbec}
+State Augmented Constrained Reinforcement Learning: Overcoming the Limitations of Learning with Rewards | Miguel Calvo-Fullana {Miguel Calvo-Fullana Dblpbghxjdgd}; Santiago Paternain {Santiago Paternain Dblpbggxdfhi}; Alejandro Ribeiro {Alejandro Ribeiro Dblpdcxbf}
+Safe Learning of Linear Time-Invariant Systems | Farhad Farokhi {Farhad Farokhi Dblpgaxbbbeb}; Alex Leong {Alex Leong Dblpffxdidj}; Mohammad Zamani {Mohammad Zamani Dblpgcxffdh}; Iman Shames {Iman Shames Dblpfgxecgi}
+MESA: Offline Meta-RL for Safe Adaptation and Fault Tolerance | Michael Luo {Michael Luo Dblpbfcxaajc}; Ashwin Balakrishna {Ashwin Balakrishna Dblpcbixfceg}; Brijen Thananjeyan {Brijen Thananjeyan Dblpcadxfegg}; Suraj Nair {Suraj Nair Dblpfcxfbfcyd}; Julian Ibarz {Julian Ibarz Dblpggxbafaj}; Jie Tan {Jie Tan Dblpibxhebjyb}; Chelsea Finn {Chelsea Finn Dblpbdbxbhid}; Ion Stoica {Ion Stoica Dblpsxionstoica}; Ken Goldberg {Ken Goldberg Dblpgxkennethygoldberg}
+Risk Sensitive Model-Based Reinforcement Learning using Uncertainty Guided Planning | Stefan Radic Webster {Stefan Radic Webster Dblpdafxiaag}; Peter A. Flach {Peter A. Flach Dblpfxpeteraflach}
+Robust Physical Parameter Identification through Global Linearisation of System Dynamics | Yordan Hristov {Yordan Hristov Dblpcacxbhbh}; Subramanian Ramamoorthy {Subramanian Ramamoorthy Dblpjhxffji}
+Specification-Guided Learning of Nash Equilibria with High Social Welfare | Kishor Jothimurugan {Kishor Jothimurugan Dblpcffxhafj}; Suguman Bansal {Suguman Bansal Dblpcbhxehhh}; Osbert Bastani {Osbert Bastani Dblpcbxbbchf}; Rajeev Alur {Rajeev Alur Dblpaxralur}
+Safe Reinforcement Learning for Grid Voltage Control | Thanh Long Vu {Thanh Long Vu Dblpbfbxgefcyc}; Sayak Mukherjee {Sayak Mukherjee Dblpbgfxhcaf}; Renke Huang {Renke Huang Dblpcaxjbja}; Qiuhua Huang {Qiuhua Huang Dblpbegxicje}
+Distributionally robust chance constrained programs using maximum mean discrepancy | Yassine Nemmour {Yassine Nemmour Dblpcehxgcfa}; Bernhard Schölkopf {Bernhard Schölkopf Dblpjhxbbj}; Jia-Jie Zhu {Jia-Jie Zhu Dblpbjfxfiac}
+Unbiased Efficient Feature Counts for Inverse RL | Gerard Donahue {Gerard Donahue Dblpdigxhaie}; Brendan Crowe {Brendan Crowe Dblpcidxehfi}; Marek Petrik {Marek Petrik Dblpebxgfeg}; Daniel Brown {Daniel Brown Dblpbebxhhgj}
+Parametric-Control Barrier Function-based Adaptive Safe Merging Control for Heterogeneous Vehicles | Yiwei Lyu {Yiwei Lyu Dblpcdaxhijbyb}; John Dolan {John Dolan Dblpfcxfdc}
+Bayesian Inverse Constrained Reinforcement Learning | Dimitris Papadimitriou {Dimitris Papadimitriou Dblpcbdxgjea}; Daniel Brown {Daniel Brown Dblpbebxhhgj}; Usman Anwar {Usman Anwar Dblpccjxceaj}
+ProBF: Probabilistic Safety Certificates with Barrier Functions | Sulin Liu {Sulin Liu Dblpbjcxbcij}; Athindran Ramesh Kumar {Athindran Ramesh Kumar Dblpbjfxdeae}; Jaime Fisac {Jaime Fisac Dblpbfgxabaj}; Ryan Adams {Ryan Adams Dblpdcxjaj}; Peter J Ramadge {Peter J Ramadge Dblphhxdcfg}
+Behavior Policy Search for Risk Estimators in Reinforcement Learning | Elita Lobo {Elita Lobo Dblpchjxgcfb}; Marek Petrik {Marek Petrik Dblpebxgfeg}; Dharmashankar Subramanian {Dharmashankar Subramanian Dblpgfxfega}
+Safe Online Exploration with Nonlinear Constraints | Eleanor Quint {Eleanor Quint Dblpcejxjdgd}; Garrett Wirka; Stephen Scott
+Avoiding Negative Side Effects by Considering Others | Parand Alizadeh Alamdari {Parand Alizadeh Alamdari Dblpcggxbecb}; Toryn Klassen {Toryn Klassen Dblpcbdxejge}; Rodrigo Toro Icarte {Rodrigo Toro Icarte Dblpcaaxigga}; Sheila McIlraith {Sheila McIlraith Dblpggxdccb}
+Robust Reinforcement Learning for Shifting Dynamics During Deployment | Samuel Stanton {Samuel Stanton Dblpcgexbijf}; Rasool Fakoor {Rasool Fakoor Dblpbcdxceeh}; Jonas Mueller {Jonas Mueller Dblpbhixdcfa}; Andrew Gordon Wilson {Andrew Gordon Wilson Dblpgfxbaefd}; Alexander Smola {Alexander Smola Dblpsxalexanderjsmola}
+Uncertainty-based Safety-Critical Control using Bayesian Methods | Carlos Montenegro; Santiago Jimenez Leudo {Santiago Jimenez Leudo Dblpcidxbfdi}; Carlos Rodríguez
+@session Talks and panels |
+@talk Talk | Ye Pu {Ye Pu Dblpbcdxfgij}
+@talk Talk | Ye Pu {Ye Pu Dblpbcdxfgij}
+@talk Talk | Aleksandra Faust {Aleksandra Faust Dblpbdfxieca}
+@talk Talk | Aleksandra Faust {Aleksandra Faust Dblpbdfxieca}
+@talk Talk | Shie Mannor {Shie Mannor Dblpcaxbggj}
+@talk Talk | Shie Mannor {Shie Mannor Dblpcaxbggj}
+@talk Talk | Rohin Shah {Rohin Shah Dblpbefxbaaj}
+@talk Talk | Rohin Shah {Rohin Shah Dblpbefxbaaj}
+@talk Talk | Angelique Taylor {Angelique Taylor Dblpbcixdagc}
+@talk Talk | Angelique Taylor {Angelique Taylor Dblpbcixdagc}
+@talk Talk | Ugo Rosolia {Ugo Rosolia Dblpbigxiefi}
+@talk Talk | Ugo Rosolia {Ugo Rosolia Dblpbigxiefi}
+@talk Learning Robustly Safe Output Feedback Controllers from Noisy Data with Performance Guarantees | Luca Furieri {Luca Furieri Dblpbigxhjci}
+@talk Adversarial Training Blocks Generalization in Neural Policies | Ezgi Korkmaz {Ezgi Korkmaz Dblpdaaxhida}
+@panel Safe RL Panel Discussion | Animesh Garg {Animesh Garg Dblpbcdxfhci}; Marek Petrik {Marek Petrik Dblpebxgfeg}; Shie Mannor {Shie Mannor Dblpcaxbggj}; Claire Tomlin {Claire Tomlin Dblpdexhbec}; Ugo Rosolia {Ugo Rosolia Dblpbigxiefi}; Dylan Hadfield-Menell {Dylan Hadfield-Menell Dblpbdfxiddc}
+@session Organizers |
+@talk Organizing committee | Ashwin Balakrishna {Ashwin Balakrishna Dblpcbixfceg} [organizer]; Brijen Thananjeyan {Brijen Thananjeyan Dblpcadxfegg} [organizer]; Daniel Brown {Daniel Brown Dblpbebxhhgj} [organizer]; Marek Petrik {Marek Petrik Dblpebxgfeg} [organizer]; Melanie Zeilinger {Melanie Zeilinger Dblpebxhbec} [organizer]; Sylvia Herbert {Sylvia Herbert Dblpbjcxdcec} [organizer]

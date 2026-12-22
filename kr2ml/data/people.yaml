@@ -1,0 +1,44 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:agnieszka-dobrowolska-dblpdbfxdccb, dblp: "315/3221"}
+  - {id: name:chenwei-zhang-dblpbddxdcah, dblp: "133/3207"}
+  - {id: name:christian-muise-dblphaxbigc, dblp: "70/1862"}
+  - {id: name:christopher-re-dblprxchristopherre, dblp: "r/ChristopherRe"}
+  - {id: name:daniel-kahneman-dblpdfjxfifa, dblp: "359/5850"}
+  - {id: name:feiyang-niu-dblpchjxdcfe, dblp: "279/3254"}
+  - {id: name:gary-marcus-dblpbgexfjbj, dblp: "164/5919"}
+  - {id: name:george-stoica-dblpbcxdef, dblp: "12/345"}
+  - {id: name:govindarajan-thattai-dblpghxjceh, dblp: "67/9247"}
+  - {id: name:heng-ji-dblpgbxceaiyb, dblp: "61/2408-1"}
+  - {id: name:henry-kautz-dblpedhxijce, dblp: "437/8924"}
+  - {id: name:hongyu-ren-dblpdaxbaiif, dblp: "30/10885"}
+  - {id: name:josh-tenenbaum-dblptxjoshuabtenenbaum, dblp: "t/JoshuaBTenenbaum"}
+  - {id: name:jupinder-parmar-dblpchixcfbd, dblp: "278/2513"}
+  - {id: name:kartik-talamadupula-dblpjjxcejh, dblp: "99/2497"}
+  - {id: name:leon-illanes-dblpbddxbjbi, dblp: "133/1918"}
+  - {id: name:luca-biggio-dblpchjxcddd, dblp: "279/2333"}
+  - {id: name:luis-lamb-dblplxlclamb, dblp: "l/LCLamb"}
+  - {id: name:maayan-shvo-dblpcbhxjhcc, dblp: "217/9722"}
+  - {id: name:neev-parikh-dblpcjdxjfed, dblp: "293/9543"}
+  - {id: name:oren-etzioni-dblpexoetzioni, dblp: "e/OEtzioni"}
+  - {id: name:pashootan-vaezipoor-dblpfaxbacgd, dblp: "50/10263"}
+  - {id: name:sameer-singh-dblpbdxdfgiyb, dblp: "13/3568-1"}
+  - {id: name:sheila-mcilraith-dblpggxdccb, dblp: "66/3221"}
+  - {id: name:srivamshi-pittala-dblpbhaxhdjj, dblp: "170/7399"}
+  - {id: name:subbarao-kambhampati-dblpkxskambhampati, dblp: "k/SKambhampati"}
+  - {id: name:tara-safavi-dblpbjcxbfif, dblp: "192/1585"}
+  - {id: name:veronika-thost-dblpbdcxdihe, dblp: "132/3874"}
+  - {id: name:victor-kolev-dblpchjxddhi, dblp: "279/3378"}
+  - {id: name:victoria-lin-dblpcbfxfcge, dblp: "215/5264"}
+  - {id: name:vivek-srikumar-dblpdhxee, dblp: "37/44"}
+  - {id: name:yoshua-bengio-dblpfgxjfd, dblp: "56/953"}

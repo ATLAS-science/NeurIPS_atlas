@@ -1,0 +1,140 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,Formalizing the Problem of Side Effect Regularization,Alex Turner; Aseem Saxena; Prasad Tadepalli,,,mlsafety2022.txt
+1,2022,paper,Measuring Robustness with Black-Box Adversarial Attack using Reinforcement Learning,Soumyendu Sarkar; Sajad Mousavi; Ashwin Ramesh Babu; Vineet Gundecha; Sahand Ghorbanpour; Alexander Shmakov,,,mlsafety2022.txt
+1,2022,paper,Investigating causal understanding in LLMs,Marius Hobbhahn; Tom Lieberum; David Seiler,,,mlsafety2022.txt
+1,2022,paper,Reflection Mechanisms as an Alignment Target: A Survey,Marius Hobbhahn; Eric Landgrebe; Elizabeth Barnes,,,mlsafety2022.txt
+1,2022,paper,Interpolating Compressed Parameter Subspaces,Siddhartha Datta; Nigel Shadbolt,,,mlsafety2022.txt
+1,2022,paper,Probabilistically Robust PAC Learning,Vinod Raman; Ambuj Tewari; UNIQUE SUBEDI,,,mlsafety2022.txt
+1,2022,paper,Multiple Remote Adversarial Patches: Generating Patches based on Diffusion Models for Object Detection using CNNs,Kento Oonishi; Tsunato Nakai; Daisuke Suzuki,,,mlsafety2022.txt
+1,2022,paper,Misspecification in Inverse Reinforcement Learning,Joar Skalse; Alessandro Abate,,,mlsafety2022.txt
+1,2022,paper,Red-Teaming the Stable Diffusion Safety Filter,Javier Rando; Daniel Paleka; David Lindner; Lennart Heim; Florian Tramer,,,mlsafety2022.txt
+1,2022,paper,Tracking the Risk of Machine Learning Systems with Partial Monitoring,Maxime Heuillet; Audrey Durand,,,mlsafety2022.txt
+1,2022,paper,The Reward Hypothesis is False,Joar Skalse; Alessandro Abate,,,mlsafety2022.txt
+1,2022,paper,Training Time Adversarial Attack Aiming the Vulnerability of Continual Learning,Gyojin Han; Jaehyun Choi; HyeongGwon Hong; Junmo Kim,,,mlsafety2022.txt
+1,2022,paper,Measuring Reliability of Large Language Models through Semantic Consistency,Harsh Raj; Domenic Rosati; Subhabrata Majumdar,,,mlsafety2022.txt
+1,2022,paper,CUDA: Curriculum of Data Augmentation for Long-tailed Recognition,Sumyeong Ahn; Jongwoo Ko; Se-Young Yun,,,mlsafety2022.txt
+1,2022,paper,Certified defences hurt generalisation,Piersilvio De Bartolomeis; Jacob Clarysse; Fanny Yang; Amartya Sanyal,,,mlsafety2022.txt
+1,2022,paper,Discovering Bugs in Vision Models using Off-the-shelf Image Generation and Captioning,Olivia Wiles; Isabela Albuquerque; Sven Gowal,,,mlsafety2022.txt
+1,2022,paper,Context-Adaptive Deep Neural Networks via Bridge-Mode Connectivity,Nathan Drenkow; Alvin Tan; Clayton Ashcraft; Kiran Karra,,,mlsafety2022.txt
+1,2022,paper,Constraining Low-level Representations to Define Effective Confidence Scores,Joao Monteiro; Pau Rodriguez; Pierre-Andre Noel; Issam Hadj Laradji; David Vázquez,,,mlsafety2022.txt
+1,2022,paper,On the Robustness of Safe Reinforcement Learning under Observational Perturbations,ZUXIN LIU; Zijian Guo; Zhepeng Cen; Huan Zhang; Jie Tan; Bo Li; DING ZHAO,,,mlsafety2022.txt
+1,2022,paper,Improving Zero-shot Generalization and Robustness of Multi-modal Models,Yunhao Ge; Jie Ren; Ming-Hsuan Yang; Yuxiao Wang; Andrew Gallagher; Hartwig Adam; Laurent Itti; Balaji Lakshminarayanan; Jiaping Zhao,,,mlsafety2022.txt
+1,2022,paper,Dynamic Stochastic Ensemble with Adversarial Robust Lottery Ticket Subnetworks,Qi Peng; Wenlin Liu; Qin RuoXi; Libin Hou; Bin Yan; Linyuan Wang,,,mlsafety2022.txt
+1,2022,paper,Exploring Transformer Backbones for Heterogeneous Treatment Effect Estimation,yifan zhang; Hanlin Zhang; Zachary Lipton; Li Erran Li; Eric Xing,,,mlsafety2022.txt
+1,2022,paper,Bandits with Costly Reward Observations,Aaron Tucker; Caleb Biddulph; Claire Wang; Thorsten Joachims,,,mlsafety2022.txt
+1,2022,paper,RobustAugMix: Joint Optimization of Natural and Adversarial Robustness,Josue Martinez-Martinez; Olivia Brown,,,mlsafety2022.txt
+1,2022,paper,Pre-training Robust Feature Extractor Against Clean-label Data Poisoning Attacks,Ting Zhou; Hanshu Yan; Lei LIU; Jingfeng Zhang; Bo Han,,,mlsafety2022.txt
+1,2022,paper,MoAT: Meta-Evaluation of Anti-Malware Trustworthiness,Sharon Lin; Marc Fyrbiak; Christof Paar,,,mlsafety2022.txt
+1,2022,paper,Cold Posteriors through PAC-Bayes,Konstantinos Pitas; Julyan Arbel,,,mlsafety2022.txt
+1,2022,paper,"How Sure to Be Safe? Difficulty, Confidence and Negative Side Effects",John Burden; José Hernández-Orallo; Sean O hEigeartaigh,,,mlsafety2022.txt
+1,2022,paper,System Safety Engineering for Social and Ethical ML Risks: A Case Study,Edgar Jatho; Logan Mailloux; Shalaleh Rismani; Eugene Williams; Joshua Kroll,,,mlsafety2022.txt
+1,2022,paper,Quantifying Misalignment Between Agents,Aidan Kierans; Hananel Hazan; Shiri Dori-Hacohen,,,mlsafety2022.txt
+1,2022,paper,Lower Bounds on 0-1 Loss for Multi-class Classification with a Test-time Attacker,Sihui Dai; Wenxin Ding; Arjun Nitin Bhagoji; Daniel Cullina; Prateek Mittal; Ben Zhao,,,mlsafety2022.txt
+1,2022,paper,HEAT: Hybrid Energy Based Model in the Feature Space for Out-of-Distribution Detection,Marc Lafon; Clément Rambour; Nicolas THOME,,,mlsafety2022.txt
+1,2022,paper,Fine-grain Inference on Out-of-Distribution Data with Hierarchical Classification,Randolph Linderman; Jingyang Zhang; Nathan Inkawhich; Hai Li; Yiran Chen,,,mlsafety2022.txt
+1,2022,paper,Indiscriminate Data Poisoning Attacks on Neural Networks,Yiwei Lu; Gautam Kamath; Yaoliang Yu,,,mlsafety2022.txt
+1,2022,paper,Mitigating Lies in Vision-Language Models,Junbo Li; Xianhang Li; Cihang Xie,,,mlsafety2022.txt
+1,2022,paper,Risk-aware Bayesian Reinforcement Learning for Cautious Exploration,Rohan Mitta; Hosein Hasanbeig; Daniel Kroening; Alessandro Abate,,,mlsafety2022.txt
+1,2022,paper,The Expertise Problem: Learning from Specialized Feedback,Oliver Daniels-Koch; Rachel Freedman,,,mlsafety2022.txt
+1,2022,paper,Cryptographic Auditing for Collaborative Learning,Hidde Lycklama; Nicolas Küchler; Alexander Viand; Emanuel Opel; Lukas Burkhalter; Anwar Hithnawi,,,mlsafety2022.txt
+1,2022,paper,Certifiable Metric One Class Learning with adversarially trained Lipschitz Classifier,Louis Béthune; Mathieu Serrurier,,,mlsafety2022.txt
+1,2022,paper,An Adversarial Robustness Perspective on the Topology of Neural Networks,Morgane Goibert; Elvis Dohmatob; Thomas Ricatte,,,mlsafety2022.txt
+1,2022,paper,Falsehoods that ML researchers believe about OOD detection,Andi Zhang; Damon Wischik,,,mlsafety2022.txt
+1,2022,paper,Ignore Previous Prompt: Attack Techniques For Language Models,Fabio Perez; Ian Ribeiro,,,mlsafety2022.txt
+1,2022,paper,Towards Adversarial Purification using Denoising AutoEncoders,Dvij Kalaria; Aritra Hazra; Partha Chakrabarti,,,mlsafety2022.txt
+1,2022,paper,Continual Poisoning of Generative Models to Promote Catastrophic Forgetting,Siteng Kang; Xinhua Zhang,,,mlsafety2022.txt
+1,2022,paper,Adversarial Attacks on Transformers-Based Malware Detectors,Yash Jakhotiya; Heramb Patil; Jugal Rawlani,,,mlsafety2022.txt
+1,2022,paper,A Cooperative Reinforcement Learning Environment for Detecting and Penalizing Betrayal,Nikiforos Pittaras,,,mlsafety2022.txt
+1,2022,paper,REAP: A Large-Scale Realistic Adversarial Patch Benchmark,Nabeel Hingun; Chawin Sitawarin; Jerry Li; David Wagner,,,mlsafety2022.txt
+1,2022,paper,Adversarial Policies Beat Professional-Level Go AIs,Tony Wang; Adam Gleave; Nora Belrose; Tom Tseng; Michael Dennis; Yawen Duan; Viktor Pogrebniak; Joseph Miller; Sergey Levine; Stuart Russell,,,mlsafety2022.txt
+1,2022,paper,A Deep Dive into Dataset Imbalance and Bias in Face Identification,Valeriia Cherepanova; Steven Reich; Samuel Dooley; Hossein Souri; John Dickerson; Micah Goldblum; Tom Goldstein,,,mlsafety2022.txt
+1,2022,paper,Part-Based Models Improve Adversarial Robustness,Chawin Sitawarin; Kornrapat Pongmala; Yizheng Chen; Nicholas Carlini; David Wagner,,,mlsafety2022.txt
+1,2022,paper,Smoothed-SGDmax: A Stability-Inspired Algorithm to Improve Adversarial Generalization,Jiancong Xiao; Jiawei Zhang; Zhiquan Luo; Asuman Ozdaglar,,,mlsafety2022.txt
+1,2022,paper,Hidden Poison: Machine unlearning enables camouflaged poisoning attacks,Jimmy Di; Jack Douglas; Jayadev Acharya; Gautam Kamath; Ayush Sekhari,,,mlsafety2022.txt
+1,2022,paper,DrML: Diagnosing and Rectifying Vision Models using Language,Yuhui Zhang; Jeff Z. HaoChen; Shih-Cheng Huang; Kuan-Chieh Wang; James Zou; Serena Yeung,,,mlsafety2022.txt
+1,2022,paper,Deceiving the CKA Similarity Measure in Deep Learning,MohammadReza Davari; Stefan Horoi; Amine Natik; Guillaume Lajoie; Guy Wolf; Eugene Belilovsky,,,mlsafety2022.txt
+1,2022,paper,A Mechanistic Lens on Mode Connectivity,Ekdeep S Lubana; Eric Bigelow; Robert Dick; David Krueger; Hidenori Tanaka,,,mlsafety2022.txt
+1,2022,paper,Visual Prompting for Adversarial Robustness,Aochuan Chen; Peter Lorenz; Yuguang Yao; Pin-Yu Chen; Sijia Liu,,,mlsafety2022.txt
+1,2022,paper,Identification of the Adversary from a Single Adversarial Example,Minhao Cheng; Rui Min,,,mlsafety2022.txt
+1,2022,paper,Mitigating Dataset Bias by Using Per-sample Gradient,Sumyeong Ahn; SeongYoon Kim; Se-Young Yun,,,mlsafety2022.txt
+1,2022,paper,A General Framework for Safe Decision Making: A Convex Duality Approach,Martino Bernasconi; Federico Cacciamani; Nicola Gatti; Francesco Trovò,,,mlsafety2022.txt
+1,2022,paper,A Unifying Framework for Online Safe Optimization,Matteo Castiglioni; Andrea Celli; Alberto Marchesi; Giulia Romano; Nicola Gatti,,,mlsafety2022.txt
+1,2022,paper,Targeted Adversarial Self-Supervised Learning,Minseon Kim; Hyeonjeong Ha; Sooel Son; Sung Ju Hwang,,,mlsafety2022.txt
+1,2022,paper,Canary in a Coalmine: Better Membership Inference with Ensembled Adversarial Queries,Yuxin Wen; Arpit Bansal; Hamid Kazemi; Eitan Borgnia; Micah Goldblum; Jonas Geiping; Tom Goldstein,,,mlsafety2022.txt
+1,2022,paper,Can Large Language Models Truly Follow your Instructions?,Joel Jang; Seonghyeon Ye; Minjoon Seo,,,mlsafety2022.txt
+1,2022,paper,Broken Neural Scaling Laws,Ethan Caballero; kshitij Gupta; Irina Rish; David Krueger,,,mlsafety2022.txt
+1,2022,paper,Do Domain Generalization Methods Generalize Well?,Akshay Mehra; Bhavya Kailkhura; Pin-Yu Chen; Jihun Hamm,,,mlsafety2022.txt
+1,2022,paper,What You See is What You Get: Principled Deep Learning via Distributional Generalization,Bogdan Kulynych; Yao-Yuan Yang; Yaodong Yu; Jaroslaw Blasiok; Preetum Nakkiran,,,mlsafety2022.txt
+1,2022,paper,Adversarial poisoning attacks on reinforcement learning-driven energy pricing,Sam Gunn; Doseok Jang; Orr Paradise; Lucas Spangher; Costas J Spanos,,,mlsafety2022.txt
+1,2022,paper,OOD Detection with Class Ratio Estimation,Mingtian Zhang; Andi Zhang; Tim Xiao; Yitong Sun; Steven McDonagh,,,mlsafety2022.txt
+1,2022,paper,The Use of Non-epistemic Values to Account for Bias in Automated Decision Making,Jesse Hoey; Gabrielle Chan; Mathieu Doucet; Christopher Risi; Freya Zhang,,,mlsafety2022.txt
+1,2022,paper,Few-Shot Transferable Robust Representation Learning via Bilevel Attacks,Minseon Kim; Hyeonjeong Ha; Sung Ju Hwang,,,mlsafety2022.txt
+1,2022,paper,What 'Out-of-distribution' Is and Is Not,Sebastian Farquhar; Yarin Gal,,,mlsafety2022.txt
+1,2022,paper,Semantic Uncertainty: Linguistic Invariances for Uncertainty Estimation in Natural Language Generation,Lorenz Kuhn; Yarin Gal; Sebastian Farquhar,,,mlsafety2022.txt
+1,2022,paper,On Outlier Exposure with Generative Models,Konstantin Kirchheim; Frank Ortmeier,,,mlsafety2022.txt
+1,2022,paper,An Efficient Framework for Monitoring Subgroup Performance of Machine Learning Systems,Huong Ha,,,mlsafety2022.txt
+1,2022,paper,Interpretable Reward Learning via Differentiable Decision Trees,Akansha Kalra; Daniel S. Brown,,,mlsafety2022.txt
+1,2022,paper,Steering Large Language Models using APE,Yongchao Zhou; Andrei Muresanu; Ziwen Han; Keiran Paster; Silviu Pitis; Harris Chan; Jimmy Ba,,,mlsafety2022.txt
+1,2022,paper,A Multi-Level Framework for the AI Alignment Problem,Betty L Hou; Brian Green,,,mlsafety2022.txt
+1,2022,paper,Error Resilient Deep Neural Networks using Neuron Gradient Statistics,Chandramouli Amarnath; Abhijit Chatterjee; Kwondo Ma; Mohamed Mejri,,,mlsafety2022.txt
+1,2022,paper,Aligning Robot Representations with Humans,Andreea Bobu; Andi Peng; Pulkit Agrawal; Julie A Shah; Anca Dragan,,,mlsafety2022.txt
+1,2022,paper,Instance-Aware Observer Network for Out-of-Distribution Object Segmentation,Victor Besnier; Andrei Bursuc; Alexandre Briot; David Picard,,,mlsafety2022.txt
+1,2022,paper,A general framework for reward function distances,Erik Jenner; Joar Skalse; Adam Gleave,,,mlsafety2022.txt
+1,2022,paper,Certifiable Robustness Against Patch Attacks Using an ERM Oracle,Kevin Stangl; Avrim Blum; Omar Montasser; Saba Ahmadi,,,mlsafety2022.txt
+1,2022,paper,On the Adversarial Robustness of Vision Transformers,Rulin Shao; Zhouxing Shi; Jinfeng Yi; Pin-Yu Chen; Cho-Jui Hsieh,,,mlsafety2022.txt
+1,2022,paper,Unified Probabilistic Neural Architecture and Weight Ensembling Improves Model Robustness,Sumegha Premchandar; Sanket Jantre; Prasanna Balaprakash; Sandeep Madireddy,,,mlsafety2022.txt
+1,2022,paper,All’s Well That Ends Well: Avoiding Side Effects with Distance-Impact Penalties,Charlie Griffin; Joar Skalse; Lewis Hammond; Alessandro Abate,,,mlsafety2022.txt
+1,2022,paper,System III: Learning with Domain Knowledge for Safety Constraints,Fazl Barez; Hosein Hasanbeig; Alessandro Abate,,,mlsafety2022.txt
+1,2022,paper,Can Active Sampling Reduce Causal Confusion in Offline Reinforcement Learning?,Gunshi Gupta; Tim G. J. Rudner; Rowan McAllister; Adrien Gaidon; Yarin Gal,,,mlsafety2022.txt
+1,2022,paper,Boundary Adversarial Examples Against Adversarial Overfitting,Muhammad Zaid Hameed; Beat Buesser,,,mlsafety2022.txt
+1,2022,paper,Two-Turn Debate Does Not Help Humans Answer Hard Reading Comprehension Questions,Alicia Parrish; Harsh Trivedi; Nikita Nangia; Jason Phang; Vishakh Padmakumar; Amanpreet Singh Saimbhi; Samuel Bowman,,,mlsafety2022.txt
+1,2022,paper,Panning for Gold in Federated Learning: Targeted Text Extraction under Arbitrarily Large-Scale Aggregation,Hong-Min Chu; Jonas Geiping; Liam Fowl; Micah Goldblum; Tom Goldstein,,,mlsafety2022.txt
+1,2022,paper,"Despite ""super-human"" performance, current LLMs are unsuited for decisions about ethics and safety",Josh Albrecht; Ellie Kitanidis; Abraham Fetterman,,,mlsafety2022.txt
+1,2022,paper,Interpretability in the Wild: a Circuit for Indirect Object Identification in GPT-2 small,Kevin Wang; Alexandre Variengien; Arthur Conmy; Buck Shlegeris; Jacob Steinhardt,,,mlsafety2022.txt
+1,2022,paper,From plane crashes to algorithmic harm: applicability of safety engineering frameworks for responsible ML,Shalaleh Rismani; Renee Shelby; Andrew Smart; Edgar Jatho; Joshua Kroll; AJung Moon; Negar Rostamzadeh,,,mlsafety2022.txt
+1,2022,paper,Best of Both Worlds: Towards Adversarial Robustness with Transduction and Rejection,Nils Palumbo; Yang Guo; Xi Wu; Jiefeng Chen; Yingyu Liang; Somesh Jha,,,mlsafety2022.txt
+1,2022,paper,c-MBA: Adversarial Attack for Cooperative MARL Using Learned Dynamics Model,Nhan H Pham; Lam Nguyen; Jie Chen; Thanh Lam Hoang; Subhro Das; Lily Weng,,,mlsafety2022.txt
+1,2022,paper,Adversarial Attacks on Feature Visualization Methods,Michael Eickenberg; Eugene Belilovsky; Jonathan Marty,,,mlsafety2022.txt
+1,2022,paper,Embedding Reliability: On the Predictability of Downstream Performance,Shervin Ardeshir; Navid Azizan,,,mlsafety2022.txt
+1,2022,paper,On The Fragility of Learned Reward Functions,Lev McKinney; Yawen Duan; David Krueger; Adam Gleave,,,mlsafety2022.txt
+1,2022,paper,Decepticons: Corrupted Transformers Breach Privacy in Federated Learning for Language Models,Liam Fowl; Jonas Geiping; Steven Reich; Yuxin Wen; Wojciech Czaja; Micah Goldblum; Tom Goldstein,,,mlsafety2022.txt
+1,2022,paper,Adversarial Robustness for Tabular Data through Cost and Utility Awareness,Klim Kireev; Bogdan Kulynych; Carmela Troncoso,,,mlsafety2022.txt
+1,2022,paper,Epistemic Side Effects & Avoiding Them (Sometimes),Toryn Klassen; Parand Alizadeh Alamdari; Sheila McIlraith,,,mlsafety2022.txt
+1,2022,paper,Improving the Robustness of Conditional Language Models by Detecting and Removing Input Noise,Kundan Krishna; Yao Zhao; Jie Ren; Balaji Lakshminarayanan; Jiaming Luo; Mohammad Saleh; Peter Liu,,,mlsafety2022.txt
+1,2022,paper,Diagnostics for Deep Neural Networks with Automated Copy/Paste Attacks,Stephen Casper; Kaivalya Hariharan; Dylan Hadfield-Menell,,,mlsafety2022.txt
+1,2022,paper,On Representation Learning Under Class Imbalance,Ravid Shwartz-Ziv; Micah Goldblum; Yucen Li; C. Bayan Bruss; Andrew Gordon Wilson,,,mlsafety2022.txt
+1,2022,paper,Robust Representation Learning for Group Shifts and Adversarial Examples,Ming-Chang Chiu; Xuezhe Ma,,,mlsafety2022.txt
+1,2022,paper,DP-InstaHide: Data Augmentations Provably Enhance Guarantees Against Dataset Manipulations,Eitan Borgnia; Jonas Geiping; Valeriia Cherepanova; Liam Fowl; Arjun Gupta; Amin Ghiasi; Furong Huang; Micah Goldblum; Tom Goldstein,,,mlsafety2022.txt
+1,2022,paper,Geometric attacks on batch normalization,Amur Ghose; Apurv Gupta; Yaoliang Yu; Pascal Poupart,,,mlsafety2022.txt
+1,2022,paper,Improving Adversarial Robustness via Joint Classification and Multiple Explicit Detection Classes,Sina Baharlouei; Fatemeh Sheikholeslami; Meisam Razaviyayn; J. Zico Kolter,,,mlsafety2022.txt
+1,2022,paper,On the Abilities of Mathematical Extrapolation with Implicit Models,Juliette Decugis; Alicia Tsai; Ashwin Ganesh; Max Emerling; Laurent El Ghaoui,,,mlsafety2022.txt
+1,2022,paper,Netflix and Forget: Fast Severance From Memorizing Training Data in Recommendations,Xinlei XU; Jiankai Sun; Xin Yang; Yuanshun Yao; Chong Wang,,,mlsafety2022.txt
+1,2022,paper,Evaluating Worst Case Adversarial Weather Perturbations Robustness,Yihan Wang; Yunhao Ba; Howard Zhang; Huan Zhang; Achuta Kadambi; Stefano Soatto; Alex Wong; Cho-Jui Hsieh,,,mlsafety2022.txt
+1,2022,paper,"Introspection, Updatability, and Uncertainty Quantification with Transformers: Concrete Methods for AI Safety",Allen Schmaltz; Danielle Rasooly,,,mlsafety2022.txt
+1,2022,paper,BAAT: Towards Sample-specific Backdoor Attack with Clean Labels,Yiming Li; Mingyan Zhu; Chengxiao Luo; Haiqing Weng; Yong Jiang; Tao Wei; Shu-Tao Xia,,,mlsafety2022.txt
+1,2022,paper,Out-Of-Distribution Detection Is Not All You Need,Joris Guerin; Kevin Delmas; Raul S Ferreira; Jérémie Guiochet,,,mlsafety2022.txt
+1,2022,paper,Revisiting Robustness in Graph Machine Learning,Lukas Gosch; Daniel Sturm; Simon Geisler; Stephan Günnemann,,,mlsafety2022.txt
+1,2022,paper,Assistance with large language models,Dmitrii Krasheninnikov; Egor Krasheninnikov; David Krueger,,,mlsafety2022.txt
+1,2022,paper,Policy Resilience to Environment Poisoning Attack on Reinforcement Learning,Hang Xu; Zinovi Rabinovich,,,mlsafety2022.txt
+1,2022,paper,Image recognition time for humans predicts adversarial vulnerability for models,David Mayo; Jesse Cummings; Xinyu Lin; Boris Katz; Andrei Barbu,,,mlsafety2022.txt
+1,2022,paper,Rational Multi-Objective Agents Must Admit Non-Markov Reward Representations,Silviu Pitis; Duncan Bailey; Jimmy Ba,,,mlsafety2022.txt
+1,2022,paper,Runtime Monitors for Operational Design Domains of Black-Box ML-Models,Hazem Torfah; Sanjit A. Seshia,,,mlsafety2022.txt
+1,2022,paper,Unifying Grokking and Double Descent,Xander Davies; Lauro Langosco; David Krueger,,,mlsafety2022.txt
+1,2022,paper,Assessing Robustness of Image Recognition Models to Changes in the Computational Environment,Nikolaos Louloudakis; Perry Gibson; José Cano; Ajitha Rajan,,,mlsafety2022.txt
+1,2022,paper,Fake It Until You Make It : Towards Accurate Near-Distribution Novelty Detection,Hossein Mirzaei; Mohammadreza Salehi; Sajjad Shahabi; Efstratios Gavves; Cees Snoek; Mohammad Sabokrou; Mohammad Hossein Rohban,,,mlsafety2022.txt
+1,2022,paper,Revisiting Hyperparameter Tuning with Differential Privacy,Youlong Ding; Xueyang Wu,,,mlsafety2022.txt
+1,2022,session,Talks and panels,,,,mlsafety2022.txt
+1,2022,talk,Trustworthy Machine Learning via Learning with Reasoning,Bo Li,Talks and panels,,mlsafety2022.txt
+1,2022,talk,Sources of Specification Failure,David Krueger,Talks and panels,,mlsafety2022.txt
+1,2022,talk,Sam Bowman: What's the deal with AI safety?,Samuel Bowman,Talks and panels,,mlsafety2022.txt
+1,2022,talk,Disclosing the Biases in Large Language Models via Reward Structured Questions,Ezgi Korkmaz,Talks and panels,,mlsafety2022.txt
+1,2022,talk,Towards Defining Deception in Structural Causal Games,Francis Ward,Talks and panels,,mlsafety2022.txt
+1,2022,talk,Alignment as a Dynamic Process,Paul de Font-Reaulx,Talks and panels,,mlsafety2022.txt
+1,2022,talk,Adversarial Robustness of Deep Inverse Reinforcement Learning,Ezgi Korkmaz,Talks and panels,,mlsafety2022.txt
+1,2022,talk,Spectral Robustness Analysis of Deep Imitation Learning,Ezgi Korkmaz,Talks and panels,,mlsafety2022.txt
+1,2022,talk,Deep Reinforcement Learning Policies Learn Shared Adversarial Directions Across MDPs,Ezgi Korkmaz,Talks and panels,,mlsafety2022.txt
+1,2022,talk,Neural Autoregressive Refinement for Self-Supervised Anomaly Detection in Accelerator Physics,Jiaxin Zhang,Talks and panels,,mlsafety2022.txt
+1,2022,talk,Avoiding Calvinist Decision Traps using Structural Causal Models,Arvind Raghavan,Talks and panels,,mlsafety2022.txt
+1,2022,talk,Deep Reinforcement Learning Policies in the Frequency Domain,Ezgi Korkmaz,Talks and panels,,mlsafety2022.txt
+1,2022,session,Organizers,,,,mlsafety2022.txt
+1,2022,talk,Organizing committee,Dan Hendrycks (organizer); Victoria Krakovna (organizer); Dawn Song (organizer); Jacob Steinhardt (organizer); Nicholas Carlini (organizer),Organizers,,mlsafety2022.txt

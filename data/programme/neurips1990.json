@@ -1,0 +1,338 @@
+{
+ "year": 1990,
+ "source": "https://mailman.srv.cs.cmu.edu/pipermail/connectionists/1990-September/012708.html",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Invited Talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Cortical Memory Systems in Humans",
+     "authors": [
+      "Antonio Damasio {Antonio Damasio Dblpdbxjfia}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Learning and Memory",
+   "chairs": [
+    "John Moody {John E. Moody Dblpcexbecb}"
+   ],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Multiple Components of Learning and Memory in Aplysia",
+     "authors": [
+      "Thomas Carew"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "VLSI Implementations of Learning and Memory Systems: A Review",
+     "authors": [
+      "Mark Holler"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "A Short-Term Memory Architecture for the Learning of Morphophonemic Rules",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Short Term Active Memory: A Recurrent Network Model of the Neural Mechanism",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Direct Memory Access Using Two Cues: Finding the Intersection of Sets in a Connectionist Model",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Navigation and Planning",
+   "chairs": [
+    "Lee Giles {C. Lee Giles Dblpgxcleegiles}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Real-Time Autonomous Robot Navigation Using VLSI Neural Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Planning with an Adaptive World Model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Connectionist Learning Control Architecture for Navigation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Temporal and Real Time Processing",
+   "chairs": [
+    "Josh Alspector {Joshua Alspector Dblpecxdjhi}"
+   ],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Learning and Adaptation in Real Time Systems",
+     "authors": [
+      "Carver Mead {Carver Mead Dblpmxcarvermead}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Applications of Neural Networks in Video Signal Processing",
+     "authors": [
+      "John Pearson {John C. Pearson Dblpgaxbhba}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Predicting the Future: A Connectionist Approach",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Algorithmic Musical Composition with Melodic and Stylistic Constraints",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Representation, Learning, and Generalization I",
+   "chairs": [
+    "Gerry Tesauro {Gerald Tesauro Dblpgixcbjh}"
+   ],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "An Overview of Representation and Convergence Results for Multilayer Feedforward Networks",
+     "authors": [
+      "Halbert White {Halbert White Dblpdaxcfc}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "A Simplified Linear-Threshold-Based Neural Network Pattern Classifier",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Novel approach to prediction of the 3-dimensional structures of protein backbones by neural networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the Circuit Complexity of Neural Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Visual Processing",
+   "chairs": [
+    "Yann Le Cun {Yann LeCun Dblplxyannlecun}"
+   ],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Neural Dynamics of Motion Segmentation",
+     "authors": [
+      "Ennio Mingolla {Ennio Mingolla Dblpaexfdjc}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "VLSI Implementation of a Network for Color Constancy",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimal Filtering in the Salamander Retina",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Grouping Contour Elements Using a Locally Connected Network",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Speech Processing",
+   "chairs": [
+    "Richard Lippmann {Richard Lippmann Dblpihxbbag}"
+   ],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "From Speech Recognition to Understanding: Development of the MIT, SUMMIT, and VOYAGER Systems",
+     "authors": [
+      "James Glass {James R. Glass Dblpdhxgfia}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Speech Recognition using Connectionist Approaches",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Continuous Speech Recognition Using Linked Predictive Neural Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Representation, Learning and Generalization II",
+   "chairs": [
+    "Steve Hanson {Stephen Jose Hanson Dblphgxcidb}"
+   ],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Learning and Understanding Functions of Many Variables Through Adaptive Spline Networks",
+     "authors": [
+      "Jerome Friedman {Jerome H. Friedman Dblpjcxfdja}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Connectionist Modeling of Generalization and Classification",
+     "authors": [
+      "Roger Shepard {Roger N. Shepard Dblpbjxdjjc}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Bumptrees for Efficient Function, Constraint, and Classification Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Generalization Properties of Networks using the Least Mean Square Algorithm",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Control",
+   "chairs": [
+    "David Touretzky {David S. Touretzky Dblpefxeceg}"
+   ],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Neural Network Application to Diagnostics and Control of Vehicle Control Systems",
+     "authors": [
+      "Kenneth Marko {Kenneth A. Marko Dblpeaxgjci}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Neural Network Models Reveal the Organizational Principles of the Vestibulo-Ocular Reflex and Explain the Properties of its Interneurons",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A General Network Architecture for Nonlinear Control Problems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Design and Implementation of a High Speed CMAC Neural Network Using Programmable CMOS Logic Cell Arrays",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Self Organization and Unsupervised Learning",
+   "chairs": [
+    "Terrence J. Sejnowski {Terrence J. Sejnowski Dblpcgxcbjh}"
+   ],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Self-Organization in a Developing Visual Pattern",
+     "authors": [
+      "Martha Constantine-Paton"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Models for the Development of Eye-Brain Maps",
+     "authors": [
+      "Jack Cowan {Jack D. Cowan Dblpcgxeicj}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "VLSI Implementation of TInMANN",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fast Adaptive K-Means Clustering",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Theory and Experiments with Competitive Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Self-Organization and Non-Linear Processing in Hippocampal Neurons",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Weight-Space Dynamics of Recurrent Hebbian Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Discovering and Using the Single Viewpoint Constraint",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Task Decompostion Through Competition in A Modular Connectionist Architecture: The What and Where Vision Tasks",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpaexfdjc": "04/5392",
+  "Dblpbjxdjjc": "19/3992",
+  "Dblpcexbecb": "24/1421",
+  "Dblpcgxcbjh": "26/2197",
+  "Dblpcgxeicj": "26/4829",
+  "Dblpdaxcfc": "30/252",
+  "Dblpdbxjfia": "31/9580",
+  "Dblpdhxgfia": "37/6580",
+  "Dblpeaxgjci": "40/6928",
+  "Dblpecxdjhi": "42/3978",
+  "Dblpefxeceg": "45/4246",
+  "Dblpgaxbhba": "60/1710",
+  "Dblpgixcbjh": "68/2197",
+  "Dblpgxcleegiles": "g/CLeeGiles",
+  "Dblphgxcidb": "76/2831",
+  "Dblpihxbbag": "87/1106",
+  "Dblpjcxfdja": "92/5390",
+  "Dblplxyannlecun": "l/YannLeCun",
+  "Dblpmxcarvermead": "m/CarverMead"
+ }
+}

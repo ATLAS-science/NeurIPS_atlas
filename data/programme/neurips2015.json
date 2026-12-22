@@ -1,0 +1,1163 @@
+{
+ "year": 2015,
+ "source": "https://neurips.cc/Conferences/2015/Schedule",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Invited Talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Probabilistic Machine Learning: Foundations and Frontiers",
+     "authors": [
+      "Zoubin Ghahramani {Zoubin Ghahramani Dblpgxzoubinghahramani}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Incremental Methods for Additive Cost Convex Optimization",
+     "authors": [
+      "Asuman Ozdaglar {Asuman E. Ozdaglar Dblpdfxcihf}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Post-selection Inference for Forward Stepwise Regression, Lasso and other Adaptive Statistical procedures",
+     "authors": [
+      "Robert Tibshirani {Robert Tibshirani Dblptxroberttibshirani}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Diagnosis and Therapy of Psychiatric Disorders Based on Brain Dynamics",
+     "authors": [
+      "Mitsuo Kawato {Mitsuo Kawato Dblpbfxdbaa}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Computational Principles for Deep Neuronal Architectures",
+     "authors": [
+      "Haim Sompolinsky {Haim Sompolinsky Dblpddxffef}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Learning with Intelligent Teacher: Similarity Control and Knowledge Transfer",
+     "authors": [
+      "Vladimir Vapnik {Vladimir Vapnik Dblpdbxgeie}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Oral Session 1",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Randomized Block Krylov Methods for Stronger and Faster Approximate Singular Value Decomposition",
+     "authors": [
+      "Cameron Musco",
+      "Christopher Musco"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Oral Session 2",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Solving Random Quadratic Systems of Equations Is Nearly as Easy as Solving Linear Systems",
+     "authors": [
+      "Yuxin Chen",
+      "Emmanuel Candes"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Sampling from Probabilistic Submodular Models",
+     "authors": [
+      "Alkis Gotovos",
+      "Hamed Hassani",
+      "Andreas Krause"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Oral Session 3",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Probabilistic Line Searches for Stochastic Optimization",
+     "authors": [
+      "Maren Mahsereci",
+      "Philipp Hennig"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "COEVOLVE: A Joint Point Process Model for Information Diffusion and Network Co-evolution",
+     "authors": [
+      "Mehrdad Farajtabar",
+      "Yichen Wang",
+      "Manuel Rodriguez",
+      "Shuang Li",
+      "Hongyuan Zha",
+      "Le Song"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Oral Session 4",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Competitive Distribution Estimation: Why is Good-Turing Good",
+     "authors": [
+      "Alon Orlitsky",
+      "Ananda Theertha Suresh"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Fast Convergence of Regularized Learning in Games",
+     "authors": [
+      "Vasilis Syrgkanis",
+      "Alekh Agarwal",
+      "Haipeng Luo",
+      "Robert Schapire"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Interactive Control of Diverse Complex Characters with Neural Networks",
+     "authors": [
+      "Igor Mordatch",
+      "Kendall Lowrey",
+      "Galen Andrew",
+      "Zoran Popovic",
+      "Emanuel Todorov"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Oral Session 5",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Learning Theory and Algorithms for Forecasting Non-stationary Time Series",
+     "authors": [
+      "Vitaly Kuznetsov",
+      "Mehryar Mohri"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Oral Session 6",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Deep Visual Analogy-Making",
+     "authors": [
+      "Scott E Reed",
+      "Yi Zhang",
+      "Yuting Zhang",
+      "Honglak Lee"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "End-To-End Memory Networks",
+     "authors": [
+      "Sainbayar Sukhbaatar",
+      "arthur szlam",
+      "Jason Weston",
+      "Rob Fergus"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Oral Session 7",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Reduced-Dimension fMRI Shared Response Model",
+     "authors": [
+      "Cameron Po-Hsuan Chen",
+      "Janice Chen",
+      "Yaara Yeshurun",
+      "Uri Hasson",
+      "James Haxby",
+      "Peter J Ramadge"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Attractor Network Dynamics Enable Preplay and Rapid Path Planning in Maze–like Environments",
+     "authors": [
+      "Dane Corneil",
+      "Wulfram Gerstner"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Oral Session 8",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Efficient Exact Gradient Update for training Deep Networks with Very Large Sparse Targets",
+     "authors": [
+      "Pascal Vincent",
+      "Alexandre de Brébisson",
+      "Xavier Bouthillier"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Oral Session 9",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Less is More: Nyström Computational Regularization",
+     "authors": [
+      "Alessandro Rudi",
+      "Raffaello Camoriano",
+      "Lorenzo Rosasco"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Spotlight Session 1",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Minimum Weight Perfect Matching via Blossom Belief Propagation",
+     "authors": [
+      "Sungsoo Ahn",
+      "Sejun Park",
+      "Michael Chertkov",
+      "Jinwoo Shin"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Super-Resolution Off the Grid",
+     "authors": [
+      "Qingqing Huang",
+      "Sham Kakade"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "b-bit Marginal Regression",
+     "authors": [
+      "Martin Slawski",
+      "Ping Li"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "LASSO with Non-linear Measurements is Equivalent to One With Linear Measurements",
+     "authors": [
+      "CHRISTOS THRAMPOULIDIS",
+      "Ehsan Abbasi",
+      "Babak Hassibi"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Optimal Rates for Random Fourier Features",
+     "authors": [
+      "Bharath Sriperumbudur",
+      "Zoltan Szabo"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Submodular Hamming Metrics",
+     "authors": [
+      "Jennifer Gillenwater",
+      "Rishabh K Iyer",
+      "Bethany Lusch",
+      "Rahul Kidambi",
+      "Jeffrey A Bilmes"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Top-k Multiclass SVM",
+     "authors": [
+      "Maksim Lapin",
+      "Matthias Hein",
+      "Bernt Schiele"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Spotlight Session 2",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Distributionally Robust Logistic Regression",
+     "authors": [
+      "Soroosh Shafieezadeh Abadeh",
+      "Peyman Esfahani",
+      "Daniel Kuhn"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "On some provably correct cases of variational inference for topic models",
+     "authors": [
+      "Pranjal Awasthi",
+      "Andrej Risteski"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Extending Gossip Algorithms to Distributed Estimation of U-statistics",
+     "authors": [
+      "Igor Colin",
+      "Aurélien Bellet",
+      "Joseph Salmon",
+      "Stéphan Clémençon"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "The Self-Normalized Estimator for Counterfactual Learning",
+     "authors": [
+      "Adith Swaminathan",
+      "Thorsten Joachims"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Frank-Wolfe Bayesian Quadrature: Probabilistic Integration with Theoretical Guarantees",
+     "authors": [
+      "François-Xavier Briol",
+      "Chris Oates",
+      "Mark Girolami",
+      "Michael A Osborne"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Newton-Stein Method: A Second Order Method for GLMs via Stein's Lemma",
+     "authors": [
+      "Murat Erdogdu"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Asynchronous Parallel Stochastic Gradient for Nonconvex Optimization",
+     "authors": [
+      "Xiangru Lian",
+      "Yijun Huang",
+      "Yuncheng Li",
+      "Ji Liu"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Distributed Submodular Cover: Succinctly Summarizing Massive Data",
+     "authors": [
+      "Baharan Mirzasoleiman",
+      "Amin Karbasi",
+      "Ashwinkumar Badanidiyuru",
+      "Andreas Krause"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Spotlight Session 3",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Linear Response Methods for Accurate Covariance Estimates from Mean Field Variational Bayes",
+     "authors": [
+      "Ryan Giordano",
+      "Tamara Broderick",
+      "Michael Jordan"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Latent Bayesian melding for integrating individual and population models",
+     "authors": [
+      "Mingjun Zhong",
+      "Nigel Goddard",
+      "Charles Sutton"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Rapidly Mixing Gibbs Sampling for a Class of Factor Graphs Using Hierarchy Width",
+     "authors": [
+      "Christopher M De Sa",
+      "Ce Zhang",
+      "Kunle Olukotun",
+      "Christopher Ré"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Automatic Variational Inference in Stan",
+     "authors": [
+      "Alp Kucukelbir",
+      "Rajesh Ranganath",
+      "Andrew Gelman",
+      "David Blei"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Data Generation as Sequential Decision Making",
+     "authors": [
+      "Philip Bachman",
+      "Doina Precup"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Stochastic Expectation Propagation",
+     "authors": [
+      "Yingzhen Li",
+      "José Miguel Hernández-Lobato",
+      "Richard Turner"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Deep learning with Elastic Averaging SGD",
+     "authors": [
+      "Sixin Zhang",
+      "Anna Choromanska",
+      "Yann LeCun"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Spotlight Session 4",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The Human Kernel",
+     "authors": [
+      "Andrew Wilson",
+      "Christoph Dann",
+      "Chris Lucas",
+      "Eric Xing"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "On the Pseudo-Dimension of Nearly Optimal Auctions",
+     "authors": [
+      "Jamie Morgenstern",
+      "Tim Roughgarden"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "High-dimensional neural spike train analysis with generalized count linear dynamical systems",
+     "authors": [
+      "Yuanjun Gao",
+      "Lars Busing",
+      "Krishna V Shenoy",
+      "John Cunningham"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Measuring Sample Quality with Stein's Method",
+     "authors": [
+      "Jackson Gorham",
+      "Lester Mackey"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Biologically Inspired Dynamic Textures for Probing Motion Perception",
+     "authors": [
+      "Jonathan Vacher",
+      "Andrew Isaac Meso",
+      "Laurent U Perrinet",
+      "Gabriel Peyré"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Large-Scale Bayesian Multi-Label Learning via Topic-Based Label Embeddings",
+     "authors": [
+      "Piyush Rai",
+      "Changwei Hu",
+      "Ricardo Henao",
+      "Lawrence Carin"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Closed-form Estimators for High-dimensional Generalized Linear Models",
+     "authors": [
+      "Eunho Yang",
+      "Aurelie Lozano",
+      "Pradeep Ravikumar"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Stationary Time Series using Gaussian Processes with Nonparametric Kernels",
+     "authors": [
+      "Felipe Tobar",
+      "Thang Bui",
+      "Richard Turner"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Spotlight Session 5",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Empirical Localization of Homogeneous Divergences on Discrete Sample Spaces",
+     "authors": [
+      "Takashi Takenouchi",
+      "Takafumi Kanamori"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Multi-Layer Feature Reduction for Tree Structured Group Lasso via Hierarchical Projection",
+     "authors": [
+      "Jie Wang",
+      "Jieping Ye"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Optimal Testing for Properties of Distributions",
+     "authors": [
+      "Jayadev Acharya",
+      "Constantinos Daskalakis",
+      "Gautam Kamath"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Market Scoring Rules Act As Opinion Pools For Risk-Averse Agents",
+     "authors": [
+      "Mithun Chakraborty",
+      "Sanmay Das"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Information-theoretic lower bounds for convex optimization with erroneous oracles",
+     "authors": [
+      "Yaron Singer",
+      "Jan Vondrak"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Bandit Smooth Convex Optimization: Improving the Bias-Variance Tradeoff",
+     "authors": [
+      "Ofer Dekel",
+      "Ronen Eldan",
+      "Tomer Koren"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Accelerated Mirror Descent in Continuous and Discrete Time",
+     "authors": [
+      "Walid Krichene",
+      "Alexandre Bayen",
+      "Peter Bartlett"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Adaptive Online Learning",
+     "authors": [
+      "Dylan Foster",
+      "Alexander Rakhlin",
+      "Karthik Sridharan"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Spotlight Session 6",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Attention-Based Models for Speech Recognition",
+     "authors": [
+      "Jan K Chorowski",
+      "Dzmitry Bahdanau",
+      "Dmitriy Serdyuk",
+      "Kyunghyun Cho",
+      "Yoshua Bengio"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Where are they looking?",
+     "authors": [
+      "Adria Recasens",
+      "Aditya Khosla",
+      "Carl Vondrick",
+      "Antonio Torralba"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Semi-supervised Convolutional Neural Networks for Text Categorization via Region Embedding",
+     "authors": [
+      "Rie Johnson",
+      "Tong Zhang"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Training Very Deep Networks",
+     "authors": [
+      "Rupesh K Srivastava",
+      "Klaus Greff",
+      "Jürgen Schmidhuber"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Deep Convolutional Inverse Graphics Network",
+     "authors": [
+      "Tejas Kulkarni",
+      "William Whitney",
+      "Pushmeet Kohli",
+      "Josh Tenenbaum"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Learning to Segment Object Candidates",
+     "authors": [
+      "Pedro O. Pinheiro",
+      "Ronan Collobert",
+      "Piotr Dollar"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "The Return of the Gating Network: Combining Generative Models and Discriminative Training in Natural Image Priors",
+     "authors": [
+      "Dan Rosenbaum",
+      "Yair Weiss"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Spatial Transformer Networks",
+     "authors": [
+      "Max Jaderberg",
+      "Karen Simonyan",
+      "Andrew Zisserman",
+      "koray kavukcuoglu"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Spotlight Session 7",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Inferring Algorithmic Patterns with Stack-Augmented Recurrent Nets",
+     "authors": [
+      "Armand Joulin",
+      "Tomas Mikolov"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Decoupled Deep Neural Network for Semi-supervised Semantic Segmentation",
+     "authors": [
+      "Seunghoon Hong",
+      "Hyeonwoo Noh",
+      "Bohyung Han"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Action-Conditional Video Prediction using Deep Networks in Atari Games",
+     "authors": [
+      "Junhyuk Oh",
+      "Xiaoxiao Guo",
+      "Honglak Lee",
+      "Richard L Lewis",
+      "Satinder Singh"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "On-the-Job Learning with Bayesian Decision Theory",
+     "authors": [
+      "Keenon Werling",
+      "Arun Tejasvi Chaganty",
+      "Percy Liang",
+      "Christopher Manning"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Wake-Sleep Recurrent Attention Models",
+     "authors": [
+      "Jimmy Ba",
+      "Russ Salakhutdinov",
+      "Roger Grosse",
+      "Brendan J Frey"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Backpropagation for Energy-Efficient Neuromorphic Computing",
+     "authors": [
+      "Steve Esser",
+      "Rathinakumar Appuswamy",
+      "Paul Merolla",
+      "John Arthur",
+      "Dharmendra S Modha"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "A Tractable Approximation to Optimal Point Process Filtering: Application to Neural Encoding",
+     "authors": [
+      "Yuval Harel",
+      "Ron Meir",
+      "Manfred Opper"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Color Constancy by Learning to Predict Chromaticity from Luminance",
+     "authors": [
+      "Ayan Chakrabarti"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Spotlight Session 8",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Pointer Networks",
+     "authors": [
+      "Oriol Vinyals",
+      "Meire Fortunato",
+      "Navdeep Jaitly"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Precision-Recall-Gain Curves: PR Analysis Done Right",
+     "authors": [
+      "Peter Flach",
+      "Meelis Kull"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "NEXT: A System for Real-World Development, Evaluation, and Application of Active Learning",
+     "authors": [
+      "Kevin G Jamieson",
+      "Lalit Jain",
+      "Chris Fernandez",
+      "Nicholas J. Glattard",
+      "Rob Nowak"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Structured Transforms for Small-Footprint Deep Learning",
+     "authors": [
+      "Vikas Sindhwani",
+      "Tara Sainath",
+      "Sanjiv Kumar"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Equilibrated adaptive learning rates for non-convex optimization",
+     "authors": [
+      "Yann Dauphin",
+      "Harm de Vries",
+      "Yoshua Bengio"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Spotlight Session 9",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Logarithmic Time Online Multiclass prediction",
+     "authors": [
+      "Anna Choromanska",
+      "John Langford"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Collaborative Filtering with Graph Information: Consistency and Scalable Methods",
+     "authors": [
+      "Nikhil Rao",
+      "Hsiang-Fu Yu",
+      "Pradeep Ravikumar",
+      "Inderjit Dhillon"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient and Parsimonious Agnostic Active Learning",
+     "authors": [
+      "Tzu-Kuo Huang",
+      "Alekh Agarwal",
+      "Daniel Hsu",
+      "John Langford",
+      "Robert Schapire"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Matrix Completion with Noisy Side Information",
+     "authors": [
+      "Kai-Yang Chiang",
+      "Cho-Jui Hsieh",
+      "Inderjit Dhillon"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Learning with Symmetric Label Noise: The Importance of Being Unhinged",
+     "authors": [
+      "Brendan van Rooyen",
+      "Aditya Menon",
+      "Robert Williamson"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Scalable Semi-Supervised Aggregation of Classifiers",
+     "authors": [
+      "Akshay Balsubramani",
+      "Yoav Freund"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Spherical Random Features for Polynomial Kernels",
+     "authors": [
+      "Jeffrey Pennington",
+      "Felix Yu",
+      "Sanjiv Kumar"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Fast and Guaranteed Tensor Decomposition via Sketching",
+     "authors": [
+      "Yining Wang",
+      "Hsiao-Yu Tung",
+      "Alexander Smola",
+      "Anima Anandkumar"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: Deep Learning",
+     "authors": [
+      "Geoffrey E Hinton {Geoffrey E. Hinton Dblpbaxdcei}",
+      "Yoshua Bengio {Yoshua Bengio Dblpfgxjfd}",
+      "Yann LeCun {Yann LeCun Dblplxyannlecun}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Large-Scale Distributed Systems for Training Neural Networks",
+     "authors": [
+      "Jeff Dean {Jeffrey Dean Dblpdxjeffreydean}",
+      "Oriol Vinyals {Oriol Vinyals Dblpafxhcg}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Monte Carlo Inference Methods",
+     "authors": [
+      "Iain Murray {Iain Murray Dblpicxdie}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Probabilistic Programming",
+     "authors": [
+      "Frank Wood {Frank D. Wood Dblpeexehfa}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: High-Performance Hardware for Machine Learning",
+     "authors": [
+      "Bill Dally {Bill Dally Dblpdxwjdally}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Introduction to Reinforcement Learning with Function Approximation",
+     "authors": [
+      "Richard Sutton {Richard S. Sutton Dblpeixgaha}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Demonstrations",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "demo",
+     "title": "An interactive system for the extraction of meaningful visualizations from high-dimensional data",
+     "authors": [
+      "Madalina Fiterau {Madalina Fiterau Dblpafxiaja}",
+      "Artur Dubrawski {Artur Dubrawski Dblphgxei}",
+      "Donghan Wang {Donghan Wang Dblpbidxaiji}"
+     ]
+    },
+    {
+     "kind": "demo",
+     "title": "Claudico: The World's Strongest No-Limit Texas Hold'em Poker AI",
+     "authors": [
+      "Noam Brown {Noam Brown Dblpbejxbdcj}",
+      "Tuomas Sandholm {Tuomas Sandholm Dblpsxtuomassandholm}"
+     ]
+    },
+    {
+     "kind": "demo",
+     "title": "Deep Learning using Approximate Hardware",
+     "authors": [
+      "Joseph Bates {Joseph Bates Dblpiexgddd}"
+     ]
+    },
+    {
+     "kind": "demo",
+     "title": "DIANNE - Distributed Artificial Neural Networks",
+     "authors": [
+      "Steven Bohez {Steven Bohez Dblpbedxcdac}",
+      "Tim Verbelen {Tim Verbelen Dblphbxiifd}"
+     ]
+    },
+    {
+     "kind": "demo",
+     "title": "Vitruvian Science: a visual editor for quickly building neural networks in the cloud",
+     "authors": [
+      "Markus Beissinger {Markus Beissinger Dblpcbixghgh}",
+      "Sherjil Ozair {Sherjil Ozair Dblpbdjxahdg}"
+     ]
+    },
+    {
+     "kind": "demo",
+     "title": "Fast sampling with neuromorphic hardware",
+     "authors": [
+      "Mihai A Petrovici {Mihai A. Petrovici Dblpifxjhej}",
+      "David Stöckel {David Stöckel Dblpbjixaidd}",
+      "Ilja Bytschok {Ilja Bytschok Dblpbdhxicgj}",
+      "Johannes Bill {Johannes Bill Dblpfcxjedc}",
+      "Thomas Pfeil {Thomas Pfeil Dblpcixjhej}",
+      "Johannes Schemmel {Johannes Schemmel Dblpjdxeigg}",
+      "Karlheinz Meier {Karlheinz Meier Dblpibxfhhc}"
+     ]
+    },
+    {
+     "kind": "demo",
+     "title": "Scaling up visual search for product recommendation",
+     "authors": [
+      "Kevin Jing {Kevin Jing Dblpebxjjii}"
+     ]
+    },
+    {
+     "kind": "demo",
+     "title": "Interactive Incremental Question Answering",
+     "authors": [
+      "Jordan Boyd-Graber",
+      "Mohit Iyyer {Mohit Iyyer Dblpbeixjbhi}"
+     ]
+    },
+    {
+     "kind": "demo",
+     "title": "The pMMF multiresolution matrix factorization library",
+     "authors": [
+      "Risi Kondor {Risi Kondor Dblpjaxigj}",
+      "Pramod Kaushik Mudrakarta {Pramod Kaushik Mudrakarta Dblpbffxbihg}",
+      "Nedelina Teneva {Nedelina Teneva Dblpbfdxfeed}"
+     ]
+    },
+    {
+     "kind": "demo",
+     "title": "Accelerated Deep Learning on GPUs: From Large Scale Training to Embedded Deployment",
+     "authors": [
+      "Allison Gray {Allison Gray Dblpbjhxbfaf}",
+      "Julie Bernauer {Julie Bernauer Dblpjfxfgif}"
+     ]
+    },
+    {
+     "kind": "demo",
+     "title": "Data-Driven Speech Animation",
+     "authors": [
+      "Yisong Yue {Yisong Yue Dblpcixbcee}",
+      "Iain Matthews {Iain Matthews Dblpdiexihca}"
+     ]
+    },
+    {
+     "kind": "demo",
+     "title": "CodaLab Worksheets for Reproducible, Executable Papers",
+     "authors": [
+      "Percy Liang {Percy Liang Dblpaexbhab}",
+      "Evelyne Viegas {Evelyne Viegas Dblpaaxecdd}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Symposia",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Symposium: Brains, Minds and Machines",
+     "authors": [
+      "Gabriel Kreiman {Gabriel Kreiman Dblpbcxbdgh} [organizer]",
+      "Tomaso Poggio {Tomaso A. Poggio Dblpbcxffee} [organizer]",
+      "Maximilian Nickel {Maximilian Nickel Dblpidxbagcc} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Symposium: Deep Learning Symposium",
+     "authors": [
+      "Yoshua Bengio {Yoshua Bengio Dblpfgxjfd} [organizer]",
+      "Marc'Aurelio Ranzato {Marc'Aurelio Ranzato Dblpcixbhdc} [organizer]",
+      "Honglak Lee {Honglak Lee Dblpfixcfgc} [organizer]",
+      "Max Welling {Max Welling Dblpbgxccig} [organizer]",
+      "Andrew Y Ng {Andrew Y. Ng Dblpnxandrewyng} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Symposium: Algorithms Among Us: the Societal Impacts of Machine Learning",
+     "authors": [
+      "Michael A Osborne {Michael A. Osborne Dblpfjxgead} [organizer]",
+      "Adrian Weller {Adrian Weller Dblphdxidce} [organizer]",
+      "Murray Shanahan {Murray Shanahan Dblpbbxfcgi} [organizer]"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpaaxecdd": "00/4233",
+  "Dblpaexbhab": "04/1701",
+  "Dblpafxhcg": "05/726",
+  "Dblpafxiaja": "05/8090",
+  "Dblpbaxdcei": "10/3248",
+  "Dblpbbxfcgi": "11/5268",
+  "Dblpbcxbdgh": "12/1367",
+  "Dblpbcxffee": "12/5544",
+  "Dblpbdhxicgj": "137/8269",
+  "Dblpbdjxahdg": "139/0736",
+  "Dblpbedxcdac": "143/2302",
+  "Dblpbeixjbhi": "148/9178",
+  "Dblpbejxbdcj": "149/1329",
+  "Dblpbfdxfeed": "153/5443",
+  "Dblpbffxbihg": "155/1876",
+  "Dblpbfxdbaa": "15/3100",
+  "Dblpbgxccig": "16/2286",
+  "Dblpbidxaiji": "183/0898",
+  "Dblpbjhxbfaf": "197/1505",
+  "Dblpbjixaidd": "198/0833",
+  "Dblpcbixghgh": "218/6767",
+  "Dblpcixbcee": "28/1244",
+  "Dblpcixbhdc": "28/1732",
+  "Dblpcixjhej": "28/9749",
+  "Dblpdbxgeie": "31/6484",
+  "Dblpddxffef": "33/5545",
+  "Dblpdfxcihf": "35/2875",
+  "Dblpdiexihca": "384/8720",
+  "Dblpdxjeffreydean": "d/JeffreyDean",
+  "Dblpdxwjdally": "d/WJDally",
+  "Dblpebxjjii": "41/9988",
+  "Dblpeexehfa": "44/4750",
+  "Dblpeixgaha": "48/6070",
+  "Dblpfcxjedc": "52/9432",
+  "Dblpfgxjfd": "56/953",
+  "Dblpfixcfgc": "58/2562",
+  "Dblpfjxgead": "59/6403",
+  "Dblpgxzoubinghahramani": "g/ZoubinGhahramani",
+  "Dblphbxiifd": "71/8853",
+  "Dblphdxidce": "73/8324",
+  "Dblphgxei": "76/48",
+  "Dblpibxfhhc": "81/5772",
+  "Dblpicxdie": "82/384",
+  "Dblpidxbagcc": "83/10622",
+  "Dblpiexgddd": "84/6333",
+  "Dblpifxjhej": "85/9749",
+  "Dblpjaxigj": "90/869",
+  "Dblpjdxeigg": "93/4866",
+  "Dblpjfxfgif": "95/5685",
+  "Dblplxyannlecun": "l/YannLeCun",
+  "Dblpnxandrewyng": "n/AndrewYNg",
+  "Dblpsxtuomassandholm": "s/TuomasSandholm",
+  "Dblptxroberttibshirani": "t/RobertTibshirani"
+ }
+}

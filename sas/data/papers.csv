@@ -1,0 +1,26 @@
+edition,year,kind,title,people,session,track,programme
+1,2020,paper,Self-supervised Pre-training Reduces Label Permutation Instability of Speech Separation,Sung-Feng Huang; Shun-Po Chuang; Da-Rong Liu; Yi-Chen Chen; Gene-Ping Yang; Hung-yi Lee,,,sas2020.txt
+1,2020,paper,Neural Composition: Learning to Generate from Multiple Models,Denis Filimonov; Ravi Teja Gadde; Ariya Rastrow,,,sas2020.txt
+1,2020,paper,The Zero Resource Speech Benchmark 2021. Metrics and baselines for unsupervised spoken language modeling,Tu Anh Nguyen; Maureen de Seyssel; Patricia Rozé; Morgane Rivière; Evgeny Kharitonov; Alexei Baevski; Ewan Dunbar; Emmanuel Dupoux,,,sas2020.txt
+1,2020,paper,Towards Localisation of Keywords in Speech Using Weak Supervision,Kayode Olaleye; Benjamin van Niekerk; Herman Kamper,,,sas2020.txt
+1,2020,paper,Text-Free Image-to-Speech Synthesis Using Learned Segmental Units,Wei-Ning Hsu; David Harwath; Tyler Miller; Christopher Song; James R. Glass,,,sas2020.txt
+1,2020,paper,Multi-Format Contrastive Learning of Audio Representations,Luyu Wang; Aäron van den Oord,,,sas2020.txt
+1,2020,paper,Similarity Analysis of Self-Supervised Speech Representations,Yu-An Chung; Yonatan Belinkov; James R. Glass,,,sas2020.txt
+1,2020,paper,Pushing the Limits of Semi-Supervised Learning for Automatic Speech Recognition,Yu Zhang; James Qin; Daniel S. Park; Wei Han; Chung-Cheng Chiu; Ruoming Pang; Quoc V. Le; Yonghui Wu,,,sas2020.txt
+1,2020,paper,HUBERT: How much can a bad teacher benefit ASR pre-training?,Wei-Ning Hsu; Yao-Hung Hubert Tsai; Benjamin Bolte; Ruslan Salakhutdinov; Abdelrahman Mohamed,,,sas2020.txt
+1,2020,session,Talks and panels,,,,sas2020.txt
+1,2020,invited,A Broad Perspective into Self Supervised Learning for Speech Recognition,Bhuvana Ramabhadran,Talks and panels,,sas2020.txt
+1,2020,invited,Multimodal Distant Supervision,Mark Hasegawa-Johnson,Talks and panels,,sas2020.txt
+1,2020,invited,Speech Processing with Weak Supervision,Dong Yu,Talks and panels,,sas2020.txt
+1,2020,invited,Underfitting and Uncertainty in Self-Supervised Predictive Models,Chelsea Finn,Talks and panels,,sas2020.txt
+1,2020,invited,Towards robust self-supervised learning of speech representations,Mirco Ravanelli,Talks and panels,,sas2020.txt
+1,2020,invited,Flexible contextualized speech representation learning for diverse downstream tasks,Katrin Kirchhhoff,Talks and panels,,sas2020.txt
+1,2020,invited,De-noising Sequence-to-Sequence Pre-training,Luke Zettlemoyer,Talks and panels,,sas2020.txt
+1,2020,talk,Self-Supervised Learning using Contrastive Mixtures for Personalized Speech Enhancement,Aswin Sivaraman,Talks and panels,,sas2020.txt
+1,2020,talk,Augmentation adversarial training for self-supervised speaker recognition,Jaesung Huh,Talks and panels,,sas2020.txt
+1,2020,talk,Towards Semi-Supervised Semantics Understanding from Speech,Cheng-I Jeff Lai,Talks and panels,,sas2020.txt
+1,2020,talk,Self-Supervised Audio-Visual Separation of On-Screen Sounds from Unlabeled Videos,Efthymios Tzinis,Talks and panels,,sas2020.txt
+1,2020,talk,Representation Learning for Sequence Data with Deep Autoencoding Predictive,Junwen Bai,Talks and panels,,sas2020.txt
+1,2020,talk,A Correspondence Variational Autoencoder for Unsupervised Acoustic Word Embedding,Puyuan Peng,Talks and panels,,sas2020.txt
+1,2020,session,Organizers,,,,sas2020.txt
+1,2020,talk,Organizing committee,Abdelrahman Mohamed (organizer); Hung-yi Lee (organizer); Shinji Watanabe (organizer); Shang-Wen Li (organizer); Tara Sainath (organizer); Karen Livescu (organizer),Organizers,,sas2020.txt

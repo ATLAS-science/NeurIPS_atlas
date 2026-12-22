@@ -1,0 +1,31 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,Adaptive maximization of social welfare,Nicolò Cesa-Bianchi; Roberto Colomboni; Maximilian Kasy,,,mlmecon2021.txt
+1,2021,paper,Causal Gradient Boosting: Boosted Instrumental Variable Regression,Edvard Bakhitov; Amandeep Singh,,,mlmecon2021.txt
+1,2021,paper,"Causal Inference with Corrupted Data: Measurement Error, Missing Values, Discretization, and Differential Privacy",Anish Agarwal; Rahul Singh,,,mlmecon2021.txt
+1,2021,paper,Efficient Online Estimation of Causal Effects by Deciding What to Observe,Shantanu Gupta; Zachary C. Lipton; David Childers,,,mlmecon2021.txt
+1,2021,paper,An Outcome Test of Discrimination for Ranked Lists,Jonathan Roth; Guillaume Saint-Jacques; YinYin Yu,,,mlmecon2021.txt
+1,2021,session,Talks and panels,,,,mlmecon2021.txt
+1,2021,talk,Off-Policy Evaluation with General Logging Policies,Kyohei Okumura,Talks and panels,,mlmecon2021.txt
+1,2021,talk,Estimation and Inference of Semiparametric Single-Index Models with High-Dimensional Covariates,RUIXUAN LIU,Talks and panels,,mlmecon2021.txt
+1,2021,talk,On Parameter Estimation in Unobserved Components Models subject to Linear Inequality Constraints,Abhishek Kumar Umrawal,Talks and panels,,mlmecon2021.txt
+1,2021,talk,Learning Causal Relationships from Conditional Moment Restrictions by Importance Weighting,Shota Yasui,Talks and panels,,mlmecon2021.txt
+1,2021,talk,Deep Vector Autoregression for Macroeconomic Data,Patrick Altmeyer,Talks and panels,,mlmecon2021.txt
+1,2021,talk,Safe Online Bid Optimization with Uncertain Return-On-Investment and Budget Constraints,Giulia Romano,Talks and panels,,mlmecon2021.txt
+1,2021,talk,A Bayesian take on option pricing with Gaussian processes,Martin Tegnér,Talks and panels,,mlmecon2021.txt
+1,2021,talk,Quasi-Bayesian Dual Instrumental Variable Regression,Ziyu Wang,Talks and panels,,mlmecon2021.txt
+1,2021,talk,How informative is the Order Book Beyond the Best Levels? Machine Learning Perspective,Dat T Tran,Talks and panels,,mlmecon2021.txt
+1,2021,talk,Inference of Heterogeneous Treatment Effects Using Observational Data with High-Dimensional Covariates,Jing Tao,Talks and panels,,mlmecon2021.txt
+1,2021,talk,Many Proxy Controls,Ben Deaner,Talks and panels,,mlmecon2021.txt
+1,2021,talk,Unsupervised Feature Extraction Clustering for Crisis Prediction,Ran Wang,Talks and panels,,mlmecon2021.txt
+1,2021,talk,Double machine learning for sample selection models,Martin Huber,Talks and panels,,mlmecon2021.txt
+1,2021,talk,Evolution of topics in central bank speech communication,Magnus Hansson,Talks and panels,,mlmecon2021.txt
+1,2021,talk,Causal Matrix Completion,Anish Agarwal,Talks and panels,,mlmecon2021.txt
+1,2021,talk,Policy learning under ambiguity,Riccardo D Adamo,Talks and panels,,mlmecon2021.txt
+1,2021,talk,Modeling Worker Career Trajectories with Neural Sequence Models,Keyon Vafa,Talks and panels,,mlmecon2021.txt
+1,2021,talk,Deep Causal Inequalities: Demand Estimation in Differentiated Products Markets,Amandeep Singh,Talks and panels,,mlmecon2021.txt
+1,2021,talk,Boosting engagement in ed tech with personalized recommendations,Ayush Kanodia,Talks and panels,,mlmecon2021.txt
+1,2021,talk,Robust Algorithms for GMM Estimation: A Finite Sample Viewpoint,Dhruv Rohatgi,Talks and panels,,mlmecon2021.txt
+1,2021,talk,Optimal design of interventions in complex socio-economic systems,Michel Besserve,Talks and panels,,mlmecon2021.txt
+1,2021,panel,Panel Discussion: “Machine Learning in Social Systems: Challenges and Opportunities from Program Evaluation,Jennifer Hill; guido imbens; Vasilis Syrgkanis,Talks and panels,,mlmecon2021.txt
+1,2021,session,Organizers,,,,mlmecon2021.txt
+1,2021,talk,Organizing committee,David Bruns-Smith (organizer); Arthur Gretton (organizer); Limor Gultchin (organizer); Niki Kilbertus (organizer); Krikamol Muandet (organizer); Evan Munro (organizer); Angela Zhou (organizer),Organizers,,mlmecon2021.txt

@@ -1,0 +1,357 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,Kendall Shape-VAE : Learning Shapes in a Generative Framework,Sharvaree Vadgama; Jakub Tomczak; Erik Bekkers,,,neurreps2022.txt
+1,2022,paper,Equivariance with Learned Canonical Mappings,Oumar Kaba; Arnab Mondal; Yan Zhang; Yoshua Bengio; Siamak Ravanbakhsh,,,neurreps2022.txt
+1,2022,paper,Capacity of Group-invariant Linear Readouts from Equivariant Representations: How Many Objects can be Linearly Classified Under All Possible Views?,Matthew Farrell; Blake Bordelon; Shubhendu Trivedi; Cengiz Pehlevan,,,neurreps2022.txt
+1,2022,paper,Expander Graph Propagation,Andreea-Ioana Deac; Marc Lackenby; Petar Veličković,,,neurreps2022.txt
+1,2022,paper,Homomorphism AutoEncoder --- Learning Group Structured Representations from Observed Transitions,Hamza Keurti; Hsiao-Ru Pan; Michel Besserve; Benjamin F. Grewe; Bernhard Schölkopf,,,neurreps2022.txt
+1,2022,paper,Sheaf Attention Networks,Federico Barbero; Cristian Bodnar; Haitz Sáez de Ocáriz Borde; Pietro Liò,,,neurreps2022.txt
+1,2022,paper,On the Expressive Power of Geometric Graph Neural Networks,Cristian Bodnar; Chaitanya K. Joshi; Simon Mathis; Taco Cohen; Pietro Liò,,,neurreps2022.txt
+1,2022,paper,Exact Visualization of Deep Neural Network Geometry and Decision Boundary,Ahmed Imtiaz Humayun; Randall Balestriero; Richard Baraniuk,,,neurreps2022.txt
+1,2022,paper,Graph Neural Networks for Connectivity Inference in Spatially Patterned Neural Responses,Taehoon Park; JuHyeon Kim; DongHee Kang; Kijung Yoon,,,neurreps2022.txt
+1,2022,paper,Object-centric causal representation learning,Amin Mansouri; Jason Hartford; Kartik Ahuja; Yoshua Bengio,,,neurreps2022.txt
+1,2022,paper,Category-Level 6D Object Pose Estimation in the Wild: A Semi-Supervised Learning Approach and A New Dataset,Yanjie Ze; Xiaolong Wang,,,neurreps2022.txt
+1,2022,paper,Charting Flat Minima Using the Conserved Quantities of Gradient Flow,Bo Zhao; Iordan Ganev; Robin Walters; Rose Yu; Nima Dehmamy,,,neurreps2022.txt
+1,2022,paper,Learning Generative Models with Invariance to Symmetries,James Allingham; Javier Antorán; Shreyas Padhy; Eric Nalisnick; José Miguel Hernández-Lobato,,,neurreps2022.txt
+1,2022,paper,Learning unfolded networks with a cyclic group structure,Emmanouil Theodosis; Demba Ba,,,neurreps2022.txt
+1,2022,paper,Improved Representation of Asymmetrical Distances with Interval Quasimetric Embeddings,Tongzhou Wang; Phillip Isola,,,neurreps2022.txt
+1,2022,paper,Learning and Shaping Manifold Attractors for Computation in Gated Neural ODEs,Timothy Kim; Tankut Can; Kamesh Krishnamurthy,,,neurreps2022.txt
+1,2022,paper,Testing geometric representation hypotheses from simulated place cell recordings,Thibault Niederhauser; Adam Lester; Nina Miolane; Khanh Dao Duc; Manu Madhav,,,neurreps2022.txt
+1,2022,paper,Understanding Optimization Challenges when Encoding to Geometric Structures,Babak Esmaeili; Robin Walters; Heiko Zimmermann; Jan-Willem van de Meent,,,neurreps2022.txt
+1,2022,paper,Surfing on the Neural Sheaf,Julian Suk; Lorenzo Giusti; Tamir Hemo; Miguel Lopez; Marco La Vecchia; Konstantinos Barmpas; Cristian Bodnar,,,neurreps2022.txt
+1,2022,paper,Unsupervised learning of geometrical features from images by explicit group actions enforcement,Francesco Calisto; Luca Bottero; Valerio Pagliarino,,,neurreps2022.txt
+1,2022,paper,Learning to Continually Learn with Topological Regularization,Tananun Songdechakraiwut; Xiaoshuang Yin; Barry Van Veen,,,neurreps2022.txt
+1,2022,paper,Optimal Latent Transport,Hrittik Roy; Søren Hauberg,,,neurreps2022.txt
+1,2022,paper,Practical Structured Riemannian Optimization with Momentum by using Generalized Normal Coordinates,Wu Lin; Valentin Duruisseaux; Melvin Leok; Frank Nielsen; Mohammad Emtiyaz Khan; Mark Schmidt,,,neurreps2022.txt
+1,2022,paper,Image to Icosahedral Projection for $\mathrm{SO}(3)$ Object Reasoning from Single-View Images,David Klee; Ondrej Biza; Robert Platt; Robin Walters,,,neurreps2022.txt
+1,2022,paper,Breaking the Symmetry: Resolving Symmetry Ambiguities in Equivariant Neural Networks,Sidhika Balachandar; Adrien Poulenard; Congyue Deng; Leonidas Guibas,,,neurreps2022.txt
+1,2022,paper,Spatial Symmetry in Slot Attention,Ondrej Biza; Sjoerd van Steenkiste; Mehdi S. M. Sajjadi; Gamaleldin Elsayed; Aravindh Mahendran; Thomas Kipf,,,neurreps2022.txt
+1,2022,paper,Nonlinear and Commutative Editing in Pretrained GAN Latent Space,Takehiro Aoshima; Takashi Matsubara,,,neurreps2022.txt
+1,2022,paper,Representing Repeated Structure in Reinforcement Learning Using Symmetric Motifs,Matthew Sargent; Augustine Mavor-Parker; Peter J Bentley; Caswell Barry,,,neurreps2022.txt
+1,2022,paper,Hierarchical Abstraction for Combinatorial Generalization in Object Rearrangement,Michael Chang; Alyssa L Dayan; Franziska Meier; Tom Griffiths; Sergey Levine; Amy Zhang,,,neurreps2022.txt
+1,2022,paper,Neuromorphic Visual Scene Understanding with Resonator Networks (in brief),Alpha Renner; Giacomo Indiveri; Lazar Supic; Andreea Danielescu; Bruno Olshausen; Fritz Sommer; Yulia Sandamirskaya; Edward Frady,,,neurreps2022.txt
+1,2022,paper,SeLCA: Self-Supervised Learning of Canonical Axis,Seungwook Kim; Yoonwoo Jeong; Chunghyun Park; Jaesik Park; Minsu Cho,,,neurreps2022.txt
+1,2022,paper,Neural Implicit Style-net: synthesizing shapes in a preferred style exploiting self supervision,Marco Fumero; Hooman Shayani; Aditya Sanghi; Emanuele Rodolà,,,neurreps2022.txt
+1,2022,paper,Scalable Vector Representation for Topological Data Analysis Based Classification,Tananun Songdechakraiwut; Bryan Krause; Matthew Banks; Kirill Nourski; Barry Van Veen,,,neurreps2022.txt
+1,2022,paper,Geometry reveals an instructive role of retinal waves as biologically plausible pre-training signals,Andrew Ligeralde; Miah Pitcher; Marla Feller; SueYeon Chung,,,neurreps2022.txt
+1,2022,paper,Equivariant Representations for Non-Free Group Actions,Luis Armando Pérez Rey; Giovanni Luca Marchetti; Danica Kragic; Dmitri Jarnikov; Mike Holenderski,,,neurreps2022.txt
+1,2022,paper,Identifying latent distances with Finslerian geometry,Alison Pouplin; David Eklund; Carl Henrik Ek; Søren Hauberg,,,neurreps2022.txt
+1,2022,paper,Towards architectural optimization of equivariant neural networks over subgroups,Kaitlin Maile; Dennis Wilson; Patrick Forré,,,neurreps2022.txt
+1,2022,paper,Lorentz Direct Concatenation for Stable Training in Hyperbolic Neural Networks,Eric Qu; Dongmian Zou,,,neurreps2022.txt
+1,2022,paper,Generalized Laplacian Positional Encoding for Graph Representation Learning,Sohir Maskey; Ali Parviz; Maximilian Thiessen; Hannes Stärk; Ylli Sadikaj; Haggai Maron,,,neurreps2022.txt
+1,2022,paper,Local Geometry Constraints in V1 with Deep Recurrent Autoencoders,Jonathan Huml; Demba Ba,,,neurreps2022.txt
+1,2022,paper,The Union of Manifolds Hypothesis,Bradley Brown; Anthony Caterini; Brendan Ross; Jesse Cresswell; Gabriel Loaiza-Ganem,,,neurreps2022.txt
+1,2022,paper,Hyperbolic and Mixed Geometry Graph Neural Networks,Rishi Sonthalia; Xinyue Cui,,,neurreps2022.txt
+1,2022,paper,What shapes the loss landscape of self-supervised learning?,Liu Ziyin; Ekdeep S Lubana; Masahito Ueda; Hidenori Tanaka,,,neurreps2022.txt
+1,2022,paper,Discretization Invariant Learning on Neural Fields,Clinton Wang; Polina Golland,,,neurreps2022.txt
+1,2022,paper,Training shapes the curvature of shallow neural network representations,Jacob Zavatone-Veth; Julian Rubinfien; Cengiz Pehlevan,,,neurreps2022.txt
+1,2022,paper,Data-driven emergence of convolutional structure in neural networks,Alessandro Ingrosso; Sebastian Goldt,,,neurreps2022.txt
+1,2022,paper,On the level sets and invariance of neural tuning landscapes,Binxu Wang; Carlos R. Ponce,,,neurreps2022.txt
+1,2022,paper,Learning invariance manifolds of visual sensory neurons,Luca Baroni; Mohammad Bashiri; Konstantin F. Willeke; Ján Antolík; Fabian Sinz,,,neurreps2022.txt
+1,2022,paper,Periodic signal recovery with regularized sine neural networks,David A. R. Robin; Kevin Scaman; Marc Lelarge,,,neurreps2022.txt
+1,2022,paper,Moving frame net: SE(3)-equivariant network for volumes,Mateus Sangalli; Samy Blusseau; Santiago Velasco-Forero; Jesús Angulo,,,neurreps2022.txt
+1,2022,paper,Does Geometric Structure in Convolutional Filter Space Provide Filter Redundancy Information?,Anshul Thakur; Vinayak Abrol; Pulkit Sharma,,,neurreps2022.txt
+1,2022,paper,Group invariant machine learning by fundamental domain projections,Benjamin Aslan; Daniel Platt; David Sheard,,,neurreps2022.txt
+1,2022,paper,Conformal Isometry of Lie Group Representation in Recurrent Network of Grid Cells,Dehong Xu; Ruiqi Gao; Wenhao Zhang; Xue-Xin Wei; Ying Nian Wu,,,neurreps2022.txt
+1,2022,paper,See and Copy: Generation of complex compositional movements from modular and geometric RNN representations,Sunny Duan; Mikail Khona; Adrian Bertagnoli; Sarthak Chandra; Ila Fiete,,,neurreps2022.txt
+1,2022,paper,Is the information geometry of probabilistic population codes learnable?,John Vastola; Zach Cohen; Jan Drugowitsch,,,neurreps2022.txt
+1,2022,paper,Disentangling images with Lie group transformations and sparse coding,Ho Yin Chau; Frank Qiu; Yubei Chen; Bruno A. Olshausen,,,neurreps2022.txt
+1,2022,paper,Image to Icosahedral Projection for SO(3) Object Reasoning from Single-View Images,David Klee; Ondrej Biza; Robert Platt; Robin Walters,,,neurreps2022.txt
+1,2022,paper,On the ambiguity in classification,Arif Dönmez,,,neurreps2022.txt
+1,2022,paper,Fuzzy c-means clustering in persistence diagram space for deep learning model selection,Thomas Davies; Jack Aspinall; Bryan Wilder; Tran-Thanh Long,,,neurreps2022.txt
+1,2022,paper,Mixed-membership community detection via line graph curvature,Yu Tian; Zachary Lubberts; Melanie Weber,,,neurreps2022.txt
+1,2022,paper,Connectedness of loss landscapes via the lens of Morse theory,Danil Akhtiamov; Matt Thomson,,,neurreps2022.txt
+1,2022,paper,Sparse Convolutions on Lie Groups,Tycho F. A. van der Ouderaa; Mark van der Wilk,,,neurreps2022.txt
+1,2022,paper,Topological ensemble detection with differentiable yoking,David Klindt; Sigurd Gaukstad; Melvin Vaupel; Erik Hermansen; Benjamin A. Dunn,,,neurreps2022.txt
+1,2022,paper,Capturing cross-session neural population variability through self-supervised identification of consistent neuron ensembles,Justin Jude; Matthew G Perich; Lee E. Miller; Matthias H. Hennig,,,neurreps2022.txt
+1,2022,paper,Geometry of inter-areal interactions in mouse visual cortex,Ramakrishnan Iyer; Joshua H. Siegle; Gayathri Mahalingam; Shawn R. Olsen; Stefan Mihalas,,,neurreps2022.txt
+1,2022,paper,Do neural networks trained with topological features learn different internal representations?,Sarah McGuire; Shane Jackson; Tegan Emerson; Henry Kvinge,,,neurreps2022.txt
+1,2022,paper,Computing representations for Lie algebraic networks,Noah Shutty; Casimir Wierzynski,,,neurreps2022.txt
+1,2022,session,Talks and panels,,,,neurreps2022.txt
+1,2022,talk,In search of invariance in brains and machines,Bruno Olshausen,Talks and panels,,neurreps2022.txt
+1,2022,talk,Symmetry-Based Representations for Artificial and Biological Intelligence,Irina Higgins,Talks and panels,,neurreps2022.txt
+1,2022,talk,From Equivariance to Naturality,Taco Cohen,Talks and panels,,neurreps2022.txt
+1,2022,talk,Generative models of non-Euclidean neural population dynamics,Kristopher Jensen,Talks and panels,,neurreps2022.txt
+1,2022,talk,Robustness of representations in artificial and biological neural networks,Gabriel Kreiman,Talks and panels,,neurreps2022.txt
+1,2022,talk,Neural Ideograms and Equivariant Representation Learning,Erik Bekkers,Talks and panels,,neurreps2022.txt
+1,2022,talk,Barron's Theorem for Equivariant Networks,Hannah Lawrence,Talks and panels,,neurreps2022.txt
+1,2022,panel,Panel Discussion I: Geometric and topological principles for representation learning in ML,Irina Higgins; Taco Cohen; Erik Bekkers; Nina Miolane; Rose Yu,Talks and panels,,neurreps2022.txt
+1,2022,panel,Panel Discussion II: Geometric and topological principles for representations in the brain,Bruno Olshausen; Kristopher Jensen; Gabriel Kreiman; Manu Madhav; Christian A Shewmake,Talks and panels,,neurreps2022.txt
+1,2022,session,Organizers,,,,neurreps2022.txt
+1,2022,talk,Organizing committee,Sophia Sanborn (organizer); Christian A Shewmake (organizer); Simone Azeglio (organizer); Arianna Di Bernardo (organizer); Nina Miolane (organizer),Organizers,,neurreps2022.txt
+2,2023,paper,Towards Information Theory-Based Discovery of Equivariances,Hippolyte Charvin; Nicola Catenacci Volpi; Daniel Polani,,,neurreps2023.txt
+2,2023,paper,Data Augmentations in Deep Weight Spaces,Aviv Shamsian; David Zhang; Aviv Navon; Yan Zhang; Miltiadis (Miltos) Kofinas; Idan Achituve; Riccardo Valperga; Gertjan Burghouts; Efstratios Gavves; Cees Snoek; Ethan Fetaya; Gal Chechik; Haggai Maron,,,neurreps2023.txt
+2,2023,paper,"Euclidean, Projective, Conformal: Choosing a Geometric Algebra for Equivariant Transformers",Pim de Haan; Taco Cohen; Johann Brehmer,,,neurreps2023.txt
+2,2023,paper,Symmetry Breaking and Equivariant Neural Networks,Oumar Kaba; Siamak Ravanbakhsh,,,neurreps2023.txt
+2,2023,paper,From Bricks to Bridges: Product of Invariances to Enhance Latent Space Communication,Irene Cannistraci; Luca Moschella; Marco Fumero; Valentino Maiorca; Emanuele Rodolà,,,neurreps2023.txt
+2,2023,paper,Learning Useful Representations of Recurrent Neural Network Weight Matrices,Vincent Herrmann; Francesco Faccio; Jürgen Schmidhuber,,,neurreps2023.txt
+2,2023,paper,An Information-Theoretic Understanding of Maximum Manifold Capacity Representations,Victor Lecomte; Rylan Schaeffer; Berivan Isik; Mikail Khona; Yann LeCun; Sanmi Koyejo; Andrey Gromov; Ravid Shwartz-Ziv,,,neurreps2023.txt
+2,2023,paper,Sample Efficient Modeling of Drag Coefficients for Satellites with Symmetry,Neel Sortur; Linfeng Zhao; Robin Walters,,,neurreps2023.txt
+2,2023,paper,How do language models bind entities in context?,Jiahai Feng; Jacob Steinhardt,,,neurreps2023.txt
+2,2023,paper,Improving Convergence and Generalization Using Parameter Symmetries,Bo Zhao; Robert Gower; Robin Walters; Rose Yu,,,neurreps2023.txt
+2,2023,paper,"How Capable Can a Transformer Become? A Study on Synthetic, Interpretable Tasks",Rahul Ramesh; Mikail Khona; Robert Dick; Hidenori Tanaka; Ekdeep S Lubana,,,neurreps2023.txt
+2,2023,paper,Structure-wise Uncertainty for Curvilinear Image Segmentation,Saumya Gupta; Xiaoling Hu; Chao Chen,,,neurreps2023.txt
+2,2023,paper,On the Varied Faces of Overparameterization in Supervised and Self-Supervised Learning,Matteo Gamba; Arna Ghosh; Kumar Krishna Agrawal; Blake Richards; Hossein Azizpour; Mårten Björkman,,,neurreps2023.txt
+2,2023,paper,Geometric Epitope and Paratope Prediction,Marco Pegoraro; Clémentine Dominé; Emanuele Rodolà; Petar Veličković; Andreea-Ioana Deac,,,neurreps2023.txt
+2,2023,paper,RelWire: Metric Based Graph Rewiring,Rishi Sonthalia; Anna Gilbert; Matthew Durham,,,neurreps2023.txt
+2,2023,paper,INRFormer: Neuron Permutation Equivariant Transformer on Implicit Neural Representations,Lei Zhou; Varun Belagali; Joseph Bae; Prateek Prasanna; Dimitris Samaras,,,neurreps2023.txt
+2,2023,paper,Growing Brains in Recurrent Neural Networks for Multiple Cognitive Tasks,Ziming Liu; Mikail Khona; Ila Fiete; Max Tegmark,,,neurreps2023.txt
+2,2023,paper,Are “Hierarchical” Visual Representations Hierarchical?,Ethan Shen; Ali Farhadi; Aditya Kusupati,,,neurreps2023.txt
+2,2023,paper,Visual Scene Representation with Hierarchical Equivariant Sparse Coding,Christian A Shewmake; Domas Buracas; Hansen Lillemark; Jinho Shin; Erik Bekkers; Nina Miolane; Bruno A. Olshausen,,,neurreps2023.txt
+2,2023,paper,Symmetry-based Learning of Radiance Fields for Rigid Objects,Zhiwei Han; Stefan Matthes; Hao Shen; Yuanting Liu,,,neurreps2023.txt
+2,2023,paper,Manifold-augmented Eikonal Equations: Geodesic Distances and Flows on Differentiable Manifolds,Daniel Kelshaw; Luca Magri,,,neurreps2023.txt
+2,2023,paper,Changes in the geometry of hippocampal representations across brain states,Wannan Yang; Chen Sun; Gyorgy Buzsaki,,,neurreps2023.txt
+2,2023,paper,Entropy-MCMC: Sampling from Flat Basins with Ease,Bolian Li; Ruqi Zhang,,,neurreps2023.txt
+2,2023,paper,Roto-translation Equivariant YOLO for Aerial Images,Benjamin Maurel; Samy Blusseau; Santiago Velasco-Forero; Teodora Petrisor,,,neurreps2023.txt
+2,2023,paper,Emergence of Latent Binary Encoding in Deep Neural Network Classifiers,Luigi Sbailò; Luca Ghiringhelli,,,neurreps2023.txt
+2,2023,paper,Testing Assumptions Underlying a Unified Theory for the Origin of Grid Cells,Rylan Schaeffer; Mikail Khona; Adrian Bertagnoli; Sanmi Koyejo; Ila Fiete,,,neurreps2023.txt
+2,2023,paper,SO(3)-Equivariant Representation Learning in 2D Images,Darnell Granberry; Alireza Nasiri; Jiayi Shou; Alex J. Noble; Tristan Bepler,,,neurreps2023.txt
+2,2023,paper,Self-Supervised Latent Symmetry Discovery via Class-Pose Decomposition,Gustaf Tegnér; Hedvig Kjellstrom,,,neurreps2023.txt
+2,2023,paper,On the Information Geometry of Vision Transformers,Sonia Joseph; Kumar Krishna Agrawal; Arna Ghosh; Blake Richards,,,neurreps2023.txt
+2,2023,paper,"The Variability of Representations in Mice and Humans Changes with Learning, Engagement, and Attention",Praveen Venkatesh; Corbett Bennett; Sam Gale; Juri Minxha; Hristos Courellis; Greggory Heller; Tamina Ramirez; Severine Durand; Ueli Rutishauser; Shawn R. Olsen; Stefan Mihalas,,,neurreps2023.txt
+2,2023,paper,The Surprising Effectiveness of Equivariant Models in Domains with Latent Symmetry,Dian Wang; Jung Yeon Park; Neel Sortur; Lawson Wong; Robin Walters; Robert Platt,,,neurreps2023.txt
+2,2023,paper,Large language models partially converge toward human-like concept organization,Jonathan Gabel Christiansen; Mathias Gammelgaard; Anders Søgaard,,,neurreps2023.txt
+2,2023,paper,Cayley Graph Propagation,Joseph Wilson; Petar Veličković,,,neurreps2023.txt
+2,2023,paper,A Comparison of Equivariant Vision Models with ImageNet Pre-training,David Klee; Jung Yeon Park; Robert Platt; Robin Walters,,,neurreps2023.txt
+2,2023,paper,Almost Equivariance via Lie Algebra Convolutions,Daniel McNeela,,,neurreps2023.txt
+2,2023,paper,Deep Ridgelet Transform: Voice with Koopman Operator Constructively Proves Universality of Formal Deep Networks,Sho Sonoda; Yuka Hashimoto; Isao Ishikawa; Masahiro Ikeda,,,neurreps2023.txt
+2,2023,paper,Learning Symmetrization for Equivariance with Orbit Distance Minimization,Dat Nguyen; Jinwoo Kim; Hongseok Yang; Seunghoon Hong,,,neurreps2023.txt
+2,2023,paper,Algebraic Topological Networks via the Persistent Local Homology Sheaf,Gabriele Cesa; Arash Behboodi,,,neurreps2023.txt
+2,2023,paper,Neural Lattice Reduction: A Self-Supervised Geometric Deep Learning Approach,Giovanni Luca Marchetti; Gabriele Cesa; Kumar Pratik; Arash Behboodi,,,neurreps2023.txt
+2,2023,paper,Structural Similarities Between Language Models and Neural Response Measurements,Jiaang Li; Antonia Karamolegkou; Yova Kementchedjhieva; Mostafa Abdou; Anders Søgaard,,,neurreps2023.txt
+2,2023,paper,Discovering latent causes and memory modification: A computational approach using symmetry and geometry,Arif Dönmez,,,neurreps2023.txt
+2,2023,paper,Distance Learner: Incorporating Manifold Prior to Model Training,Aditya Chetan; Nipun Kwatra,,,neurreps2023.txt
+2,2023,paper,AMES: A differentiable embedding space selection framework for latent graph inference,Yuan Lu; Haitz Sáez de Ocáriz Borde; Pietro Liò,,,neurreps2023.txt
+2,2023,paper,From charts to atlas: Merging latent spaces into one,Donato Crisostomi; Irene Cannistraci; Luca Moschella; Pietro Barbiero; Marco Ciccone; Pietro Liò; Emanuele Rodolà,,,neurreps2023.txt
+2,2023,paper,Decorrelating neurons using persistence,Rubén Ballester; Carles Casacuberta; Sergio Escalera,,,neurreps2023.txt
+2,2023,paper,Curvature Fields from Shading Fields,Xinran Han; Todd E. Zickler,,,neurreps2023.txt
+2,2023,paper,Fast Temporal Wavelet Graph Neural Networks,Duc Thien Nguyen; Manh Duc Tuan Nguyen; Truong Son Hy; Risi Kondor,,,neurreps2023.txt
+2,2023,paper,Sheaf-based Positional Encodings for Graph Neural Networks,Yu He; Cristian Bodnar; Pietro Liò,,,neurreps2023.txt
+2,2023,paper,Geometry of abstract learned knowledge in deep RL agents,James Mochizuki-Freeman; Md Rysul Kabir; Mitesh Gulecha; Zoran Tiganj,,,neurreps2023.txt
+2,2023,paper,On complex network dynamics of an in vitro neuronal system during Rest and Gameplay,Moein Khajehnejad; Forough Habibollahi; Alon Loeffler; Brett J. Kagan; Adeel Razi,,,neurreps2023.txt
+2,2023,paper,Joint Group Invariant Functions on Data-Parameter Domain Induce Universal Neural Networks,Sho Sonoda; Hideyuki Ishi; Isao Ishikawa; Masahiro Ikeda,,,neurreps2023.txt
+2,2023,paper,Scalar Invariant Networks with Zero Bias,Chuqin Geng; Xiaojie Xu; Haolin Ye; Xujie Si,,,neurreps2023.txt
+2,2023,paper,Haldane bundles: a dataset for learning to predict the Chern number of line bundles on the torus,Cody Tipton; Elizabeth Coda; Davis Brown; Alyson Bittner; Jung Lee; Grayson Jorgenson; Tegan Emerson; Henry Kvinge,,,neurreps2023.txt
+2,2023,paper,Homological Convolutional Neural Networks,Antonio Briola; Yuanrong Wang; Silvia Bartolucci; Tomaso Aste,,,neurreps2023.txt
+2,2023,paper,Internal representations of vision models through the lens of frames on data manifolds,Henry Kvinge; Grayson Jorgenson; Davis Brown; Charles Godfrey; Tegan Emerson,,,neurreps2023.txt
+2,2023,paper,Expressive dynamics models with nonlinear injective readouts enable reliable recovery of latent features from neural activity,Christopher Versteeg; Andrew R. Sedler; Jonathan D. McCart; Chethan Pandarinath,,,neurreps2023.txt
+2,2023,paper,Spectral Maps for Learning on Subgraphs,Marco Pegoraro; Riccardo Marin; Arianna Rampini; Simone Melzi; Luca Cosmo; Emanuele Rodolà,,,neurreps2023.txt
+2,2023,paper,Pitfalls in Measuring Neural Transferability,Suryaka Suresh; Vinayak Abrol; Anshul Thakur,,,neurreps2023.txt
+2,2023,paper,Random field augmentations for self-supervised representation learning,Philip Andrew Mansfield; Arash Afkanpour; Warren Richard Morningstar; Karan Singhal,,,neurreps2023.txt
+2,2023,paper,Symmetric models for radar response modeling,Colin Kohler; Nathan Vaska; Ramya Muthukrishnan; Whangbong Choi; Jung Yeon Park; Justin A. Goodwin; Rajmonda Caceres; Robin Walters,,,neurreps2023.txt
+2,2023,paper,Optimal packing of attractor states in neural representations,John Vastola,,,neurreps2023.txt
+2,2023,paper,Explicit neural surfaces: learning continuous geometry with deformation fields,Thomas Walker; Octave Mariotti; Amir Vaxman; Hakan Bilen,,,neurreps2023.txt
+2,2023,session,Talks and panels,,,,neurreps2023.txt
+2,2023,talk,"Pre-structured low-dimensional manifolds for rapid and efficient learning, memory, and inference in the brain",Ila Fiete,Talks and panels,,neurreps2023.txt
+2,2023,talk,Topological Deep Learning: Going Beyond Graph Data,Mustafa Hajij,Talks and panels,,neurreps2023.txt
+2,2023,talk,From Local Diffeomorphism Detection to Symbolic Representation,Doris Tsao,Talks and panels,,neurreps2023.txt
+2,2023,talk,Rotation-equivariant predictive modeling reveals the functional organization of primary visual cortex,Alexander Ecker,Talks and panels,,neurreps2023.txt
+2,2023,talk,Physics Priors in Machine Learning,Max Welling,Talks and panels,,neurreps2023.txt
+2,2023,talk,Optimal packing of attractor states in neural representations,John Vastola,Talks and panels,,neurreps2023.txt
+2,2023,talk,Grokking in recurrent networks with attractive and oscillatory dynamics,Keith Murray,Talks and panels,,neurreps2023.txt
+2,2023,talk,Quantifying Lie Group Learning with Local Symmetry Error,Vasco Portilheiro,Talks and panels,,neurreps2023.txt
+2,2023,talk,Full-dimensional Characterisation of Time-Warped Spike-Time Stimulus-Response Distribution Geometries,James Isbister,Talks and panels,,neurreps2023.txt
+2,2023,session,Organizers,,,,neurreps2023.txt
+2,2023,talk,Organizing committee,Sophia Sanborn (organizer); Christian A Shewmake (organizer); Simone Azeglio (organizer); Nina Miolane (organizer),Organizers,,neurreps2023.txt
+3,2024,paper,Leveraging Symmetry to Accelerate Learning of Trajectory Tracking Controllers for Free-Flying Robotic Systems,Jake Welde; Nishanth Arun Rao; Pratik Kunapuli; Dinesh Jayaraman; Vijay Kumar,,,neurreps2024.txt
+3,2024,paper,World Models & Equivariance,Sophia Sanborn; Eero Simoncelli; Talia Konkle; Ilker Yildirim; Srini Turaga; Stefanie Jegelka; Savannah Thais,,,neurreps2024.txt
+3,2024,paper,Announcements & Closing Remarks,Simone Azeglio; Bahareh Tolooshams; Sophia Sanborn; Christian A Shewmake; Nina Miolane,,,neurreps2024.txt
+3,2024,paper,Enhancing the Expressivity of Temporal Graph Networks through Source-Target Identification,Benedict Aaron Tjandra; Federico Barbero; Michael Bronstein,,,neurreps2024.txt
+3,2024,paper,Graph Neural Networks Uncover Geometric Neural Representations in Reinforcement-Based Motor Learning,Federico Nardi; Jinpei Han; Shlomi Haar; Aldo Faisal,,,neurreps2024.txt
+3,2024,paper,A minimalistic representation model for head direction system,Minglu Zhao; Dehong Xu; Deqian Kong; Wenhao Zhang; Ying Nian Wu,,,neurreps2024.txt
+3,2024,paper,Counterfactual Explanations via Riemannian Latent Space Traversal,Paraskevas Pegios; Aasa Feragen; Andreas Abildtrup Hansen; Georgios Arvanitidis,,,neurreps2024.txt
+3,2024,paper,In-Context Symmetries: Self-Supervised Learning through Contextual World Models,Sharut Gupta; Chenyu Wang; Yifei Wang; Tommi Jaakkola; Stefanie Jegelka,,,neurreps2024.txt
+3,2024,paper,An Informational Parsimony Perspective on Symmetry-Based Structure Extraction,Hippolyte Charvin; Nicola Catenacci Volpi; Daniel Polani,,,neurreps2024.txt
+3,2024,paper,Supervised Quadratic Feature Analysis: An information geometry approach to dimensionality reduction,Daniel Herrera-Esposito; Johannes Burge,,,neurreps2024.txt
+3,2024,paper,Multi-task Learning yields Disentangled World Models: Impact and Implications,Pantelis Vafidis; Aman Bhargava; Antonio Rangel,,,neurreps2024.txt
+3,2024,paper,Learning Symmetric Contexts for Anomaly Detection,Alain Ryser; Thomas Sutter; Alexander Marx; Julia Vogt,,,neurreps2024.txt
+3,2024,paper,ManiPose: Manifold-Constrained Multi-Hypothesis 3D Human Pose Estimation,Cédric ROMMEL; Victor Letzelter; Nermin Samet; Renaud Marlet; Matthieu Cord; Patrick Perez; Eduardo Valle,,,neurreps2024.txt
+3,2024,paper,Range-aware Positional Encoding via High-order Pretraining: Theory and Practice,Viet Nguyen; Nhat Ngo; Truong Son Hy,,,neurreps2024.txt
+3,2024,paper,A New Geometric Approach of Adaptive Neighborhood Selection for Classification,Alexandre Levada; Frank Nielsen; Michel Ferreira Cardia Haddad,,,neurreps2024.txt
+3,2024,paper,Galois features: Nearly-complete invariants on symmetric matrices,Ben Blum-Smith; Ningyuan Huang; Marco Cuturi; Soledad Villar,,,neurreps2024.txt
+3,2024,paper,Convergence of Manifold Filter-Combine Networks,David R Johnson; Joyce Chew; Siddharth Viswanath; Edward De Brouwer; Deanna Needell; Smita Krishnaswamy; Michael Perlmutter,,,neurreps2024.txt
+3,2024,paper,Structured In-Context Task Representations,Core Francisco Park; Andrew Lee; Ekdeep S Lubana; Kento Nishi; Maya Okawa; Hidenori Tanaka,,,neurreps2024.txt
+3,2024,paper,On Optimal Lifting to SE(2) in Equivariant Neural Networks,Chase van de Geijn; Remco Duits; Erik Bekkers,,,neurreps2024.txt
+3,2024,paper,CantorNet: A Sandbox for Testing Topological and Geometrical Measures,Michal Lewandowski; Hamid Eghbalzadeh; Bernhard A. Moser,,,neurreps2024.txt
+3,2024,paper,Does Maximizing Neural Regression Scores Teach Us About The Brain?,Rylan Schaeffer; Mikail Khona; Sarthak Chandra; Mitchell Ostrow; Brando Miranda; Sanmi Koyejo,,,neurreps2024.txt
+3,2024,paper,Symmetry-Aware Generative Modeling through Learned Canonicalization,Kusha Sareen; Daniel Levy; Arnab Kumar Mondal; Oumar Kaba; Tara Akhound-Sadegh; Siamak Ravanbakhsh,,,neurreps2024.txt
+3,2024,paper,Adversarially-robust representation learning through spectral regularization of features,Sheng Yang; Jacob Zavatone-Veth; Cengiz Pehlevan,,,neurreps2024.txt
+3,2024,paper,RelWire: Metric Based Rewiring,Rishi Sonthalia; Anna Gilbert; Matthew Durham,,,neurreps2024.txt
+3,2024,paper,Hidden Holes - topological aspects of language models,Stephen Fitz; Peter Romero; Jiyan Jonas Schneider,,,neurreps2024.txt
+3,2024,paper,Communication subspaces align with training in ANNs,Peter Poggi; Stefan Mihalas; Dana Mastrovito,,,neurreps2024.txt
+3,2024,paper,Constrained Belief Updating and Geometric Structures in Transformer Representations,Mateusz Piotrowski; Paul Riechers; Daniel Filan; Adam Shai,,,neurreps2024.txt
+3,2024,paper,Topological Blindspots: Understanding and Extending Topological Deep Learning Through the Lens of Expressivity,Yam Eitan; Yoav Gelberg; Guy Bar-Shalom; Fabrizio Frasca; Michael Bronstein; Haggai Maron,,,neurreps2024.txt
+3,2024,paper,Improving Deep Learning Speed and Performance through Synaptic Neural Balance,Antonios Alexos; ian domingo; Pierre Baldi,,,neurreps2024.txt
+3,2024,paper,On Layer-wise Representation Similarity: Application for Multi-Exit Models with a Single Classifier,Jiachen Jiang; Jinxin Zhou; Zhihui Zhu,,,neurreps2024.txt
+3,2024,paper,Toward Understanding How the Data Affects Neural Collapse: A Kernel-Based Approach,Vignesh Kothapalli; Tom Tirer,,,neurreps2024.txt
+3,2024,paper,Connecting Neural Models Latent Geometries with Relative Geodesic Representations,Hanlin Yu; Berfin Inal; Marco Fumero,,,neurreps2024.txt
+3,2024,paper,Theoretical Insights into Line Graph Transformation on Graph Learning,Fan Yang; Xingyue Huang,,,neurreps2024.txt
+3,2024,paper,On the Ricci Curvature of Attention Maps and Transformers Training and Robustness,Amirhossein Farzam; Oded Schlesinger; Joshua Susskind; Juan Matias Di Martino; Guillermo Sapiro,,,neurreps2024.txt
+3,2024,paper,Towards Foundation Models on Graphs: An Analysis on Cross-Dataset Transfer of Pretrained GNNs,Fabrizio Frasca; Fabian Jogl; Moshe Eliasof; Matan Ostrovsky; Carola-Bibiane Schönlieb; Thomas Gärtner; Haggai Maron,,,neurreps2024.txt
+3,2024,paper,Knowledge Distillation for Teaching Symmetry Invariances,Patrick Odagiu; Nicole Nobili; Fabian Dionys Schrag; Yves Bicker; Yuhui Ding,,,neurreps2024.txt
+3,2024,paper,Structure Matters: Deciphering Neural Network's Properties from its Structure,Shashata Sawmya; Toki Tahmid; Gourab Saha; Arpita Saha; Nir Shavit; Lu Mi,,,neurreps2024.txt
+3,2024,paper,Hamiltonian Matching for Symplectic Neural Integrators,Priscilla Canizares; Davide Murari; Carola-Bibiane Schönlieb; Ferdia Sherry; Zakhar Shumaylov,,,neurreps2024.txt
+3,2024,paper,Visualizing Loss Functions as Topological Landscape Profiles,Caleb Geniesse; Jiaqing Chen; Tiankai Xie; Ge Shi; Yaoqing Yang; Dmitriy Morozov; Talita Perciano; Michael Mahoney; Ross Maciejewski; Gunther Weber,,,neurreps2024.txt
+3,2024,paper,EqNIO: Subequivariant Neural Inertial Odometry,Royina Jayanth; Yinshuang Xu; Daniel Gehrig; Ziyun Wang; Evangelos Chatzipantazis; Kostas Daniilidis,,,neurreps2024.txt
+3,2024,paper,A Cosmic-Scale Benchmark for Symmetry-Preserving Data Processing,Julia Balla; Siddharth Mishra-Sharma; Carolina Cuesta; Tommi Jaakkola; Tess Smidt,,,neurreps2024.txt
+3,2024,paper,sa-SVAE: a Shared and Aligned Structured Variational Autoencoder for Extracting Behaviorally Relevant and Preserved Neural Dynamics Across Animals,Yiqi Jiang; Kaiwen Sheng; Seung Je Woo; Yu Shikano; Yixiu Zhao; Canwen Zhang; Scott Linderman; Mark Schnitzer,,,neurreps2024.txt
+3,2024,paper,Structure Development in List Sorting Transformers,Einar Urdshals; Jasmina Urdshals,,,neurreps2024.txt
+3,2024,paper,On the Reconstruction of Training Data from Group Invariant Networks,Ran Elbaz; Gilad Yehudai; Meirav Galun; Haggai Maron,,,neurreps2024.txt
+3,2024,paper,Does equivariance matter at scale?,Johann Brehmer; Sönke Behrends; Pim de Haan; Taco Cohen,,,neurreps2024.txt
+3,2024,paper,Geometric Signatures of Compositionality Across a Language Model’s Lifetime,Jin Hwa Lee; Thomas Jiralerspong; Lei Yu; Emily Cheng,,,neurreps2024.txt
+3,2024,paper,Storing overlapping associative memories on latent manifolds in low-rank spiking networks,William F. Podlaski; Christian Machens,,,neurreps2024.txt
+3,2024,paper,Probabilistic Nested Homogeneous Spaces for Dimensionality Reduction,Xiran Fan; Baba Vemuri,,,neurreps2024.txt
+3,2024,paper,Exploring Geometric Representational Alignment through Ollivier-Ricci Curvature and Ricci Flow,Nahid Torbati; Michael Gaebler; Simon M. Hofmann; Nico Scherf,,,neurreps2024.txt
+3,2024,paper,Harmformer: Harmonic Networks Meet Transformers for Continuous Roto-Translation Equivariance,Tomáš Karella; Adam Harmanec; Jan Kotera; Jan Blažek; Filip Sroubek,,,neurreps2024.txt
+3,2024,paper,Certifying Robustness via Topological Representations,Jens Agerberg; Andrea Guidolin; Andrea Martinelli; Pepijn Hoefgeest; David Eklund; Martina Scolamiero,,,neurreps2024.txt
+3,2024,paper,Neural Network Symmetrisation in Concrete Settings,Rob Cornish,,,neurreps2024.txt
+3,2024,paper,Klein Model for Hyperbolic Neural Networks,Yidan Mao; Jing Gu; Marcus Werner; Dongmian Zou,,,neurreps2024.txt
+3,2024,paper,MNIST-Nd: a set of naturalistic datasets to benchmark clustering across dimensions,Polina Turishcheva; Laura Hansel; Martin Ritzert; Marissa A. Weis; Alexander Ecker,,,neurreps2024.txt
+3,2024,paper,Efficient Subgraph GNNs via Graph Products and Coarsening,Guy Bar-Shalom; Yam Eitan; Fabrizio Frasca; Haggai Maron,,,neurreps2024.txt
+3,2024,paper,Invariant Graphon Networks: Approximation and Cut Distance,Daniel Herbst; Stefanie Jegelka,,,neurreps2024.txt
+3,2024,paper,Learning Effective NeRFs and SDFs Representations with 3D GANs for Object Generation,Zheyuan Yang; Yibo Liu; Guile Wu; Tongtong Cao; Yuan Ren; Yang Liu; Bingbing Liu,,,neurreps2024.txt
+3,2024,paper,Modeling dynamic neural activity by combining naturalistic video stimuli and stimulus-independent latent factors,Finn Schmidt; Suhas Shrinivasan; Polina Turishcheva; Fabian Sinz,,,neurreps2024.txt
+3,2024,paper,Neural Representational Geometry of Concepts in Large Language Models,Linden Schrage; Kazuki Irie; Haim Sompolinsky,,,neurreps2024.txt
+3,2024,paper,Rethinking Message Passing for Algorithmic Alignment,Joël Mathys; Florian Grötschla; Kalyan Nadimpalli; Roger Wattenhofer,,,neurreps2024.txt
+3,2024,session,Talks and panels,,,,neurreps2024.txt
+3,2024,talk,Geometry of the Distribution of Natural Images,Eero Simoncelli,Talks and panels,,neurreps2024.txt
+3,2024,talk,The Cortical Topography of Visual Space Representation,Talia Konkle,Talks and panels,,neurreps2024.txt
+3,2024,talk,In-Context Symmetries,Stefanie Jegelka,Talks and panels,,neurreps2024.txt
+3,2024,talk,Reverse-engineering cognitive and neural representations with multilevel computational theories,Ilker Yildirim,Talks and panels,,neurreps2024.txt
+3,2024,talk,Simulating the brain and body of the fruit fly,Srini Turaga,Talks and panels,,neurreps2024.txt
+3,2024,talk,Dynamical symmetries in the fluctuation-driven regime: an application of Noether's theorem to noisy dynamical systems,John Vastola,Talks and panels,,neurreps2024.txt
+3,2024,talk,Geometric Machine Learning on EEG Signals,Ben Choi,Talks and panels,,neurreps2024.txt
+3,2024,session,Organizers,,,,neurreps2024.txt
+3,2024,talk,Organizing committee,Christian A Shewmake (organizer); Simone Azeglio (organizer); Bahareh Tolooshams (organizer); Sophia Sanborn (organizer); Nina Miolane (organizer),Organizers,,neurreps2024.txt
+4,2025,paper,Curvature Estimation on Data Manifolds via Diffusion-augmented Sampling,Jason Wang; Bobak Kiani; Melanie Weber,,,neurreps2025.txt
+4,2025,paper,A New Perspective for Graph Learning Architecture Design: Linearize Your Depth Away,Joël Mathys; Roger Wattenhofer,,,neurreps2025.txt
+4,2025,paper,Koopman Autoencoders Learn Neural Representation Dynamics,Nishant Suresh Aswani; Saif Eddin Jabari,,,neurreps2025.txt
+4,2025,paper,The Geometry of LLM Quantization: GPTQ as Babai's Nearest Plane Algorithm,Jiale Chen; Yalda Shabanzadeh; Torsten Hoefler; Dan Alistarh,,,neurreps2025.txt
+4,2025,paper,SRTD: A Symmetric Divergence for Interpretable Comparison of Representation Topology,Yan Wang; Yue Zhu; Tianyang Hu,,,neurreps2025.txt
+4,2025,paper,Quantifying information stored in synaptic connections rather than in firing activities of neural networks,Xinhao Fan; Shreesh Mysore,,,neurreps2025.txt
+4,2025,paper,The Representations of Deep Neural Networks Trained on Dihedral Group Multiplication,Gavin McCracken; Sihui Wei; Gabriela Moisescu-Pareja; Harley Wiltzer; Jonathan Love,,,neurreps2025.txt
+4,2025,paper,Learning from Frustration: Torsor CNNs on Graphs,Daiyuan Li; Shreya Arya; Robert Ghrist,,,neurreps2025.txt
+4,2025,paper,A Variational Manifold Embedding Framework for Nonlinear Dimensionality Reduction,John Vastola; Samuel J Gershman; Kanaka Rajan,,,neurreps2025.txt
+4,2025,paper,Sheaf Cohomology of Linear Predictive Coding Networks,Jeffrey Seely,,,neurreps2025.txt
+4,2025,paper,A Dendritic-Inspired Network Science Generative Model for Topological Initialization of Connectivity in Sparse Artificial Neural Networks,Diego Cerretti; Yingtao Zhang; Carlo Vittorio Cannistraci,,,neurreps2025.txt
+4,2025,paper,Gauge Fiber Bundle Geometry of Transformers,Hong Wang; Kelly Wang,,,neurreps2025.txt
+4,2025,paper,Persistent Homology Distances for Comparing Disease-Filtered Structural Connectomes,Hamza Chaudhry; Vineet Tiruvadi; Cengiz Pehlevan; Michael Fox; Kanaka Rajan,,,neurreps2025.txt
+4,2025,paper,"The Binding Problem in Vision Models: Geometric, Functional, and Behavioral Approaches",Huang; Yihao Li; Yingshan CHANG; Saeed Salehi; Konrad Kording,,,neurreps2025.txt
+4,2025,paper,Causal Geometry of Batch Size and Generalisation,Zhongtian Sun; Anoushka Harit; Pietro Liò,,,neurreps2025.txt
+4,2025,paper,Transformers Represent Causal Abstractions,Emiliano Altuzar; Julian Yocum; Cameron Allen,,,neurreps2025.txt
+4,2025,paper,K-theoretic Persistent Cohomology,Yoshihiro Maruyama; Arisa Yasuda,,,neurreps2025.txt
+4,2025,paper,Learning rate collapse prevents training recurrent neural networks at scale,Bariscan Kurtkaya; Mehmet Harmanli; Alperen Cimen; Andy Alexander; Nina Miolane; Fatih Dinc; Yucel Yemez,,,neurreps2025.txt
+4,2025,paper,On a Geometry of Interbrain Networks,Nicolás Hinrichs; Noah Guzmán; Melanie Weber,,,neurreps2025.txt
+4,2025,paper,Filter Equivariant Functions: A symmetric account of length-general extrapolation on lists,Owen Lewis; Neil Ghani; Andrew J Dudzik; Christos Perivolaropoulos; Razvan Pascanu; Petar Veličković,,,neurreps2025.txt
+4,2025,paper,Unifying Global Topology Manifolds and Local Persistent Homology for Data Pruning,Arjun Roy; Prajna Malettira; Manish Nagaraj; Kaushik Roy,,,neurreps2025.txt
+4,2025,paper,ECoNets: Rotation Equivariant Contrail Detection Neural Networks in Satellite Imagery,Edgar Mauricio Loza Ramirez; Davide Di Giusto; Vincent Meijer; Teodora Petrisor,,,neurreps2025.txt
+4,2025,paper,Slow Transition to Low-Dimensional Chaos in Heavy-Tailed Recurrent Neural Networks,Eva Xie; Stefan Mihalas; Łukasz Kuśmierz,,,neurreps2025.txt
+4,2025,paper,Model manifold analysis suggests the human visual brain is less like an optimal classifier and more like a feature bank,Colin Conwell; Mick Bonner,,,neurreps2025.txt
+4,2025,paper,Beyond Pixels: A Differentiable Pipeline for Probing Neuronal Selectivity in 3D,Pavithra Elumalai; Mohammad Bashiri; Goirik Chakrabarty; Suhas Shrinivasan; Fabian Sinz,,,neurreps2025.txt
+4,2025,paper,Sample Efficient Offline RL via T-symmetry Enforced Latent State-Stitching,Peng Cheng; zhihao wu; Jianxiong Li; Ziteng He; Haoran Xu; Wei Sun; Youfang Lin; Yunxin Liu; Xianyuan Zhan,,,neurreps2025.txt
+4,2025,paper,Brain network science modelling of sparse neural networks enables Transformers and LLMs to perform as fully connected,Yingtao Zhang; Diego Cerretti; Jialin Zhao; Wenjing Wu; Ziheng Liao; Carlo Vittorio Cannistraci,,,neurreps2025.txt
+4,2025,paper,Balancing Fairness and Accuracy in Graph Learning via Fairness-Constrained Rewiring,Jason Wang; Lukas Fesser; Melanie Weber,,,neurreps2025.txt
+4,2025,paper,Scalable GPU-Accelerated Euler Characteristic Curves: Optimization and Differentiable Learning for PyTorch,Udit Saxena,,,neurreps2025.txt
+4,2025,paper,Generalizable Representation Geometry for Grating Stimuli in Primary Visual Cortex and Artificial Neural Networks,Zeyuan Ye; Ralf Wessel,,,neurreps2025.txt
+4,2025,paper,A Comparative Empirical Study of Relative Embedding Alignment in Neural Dynamical System Forecasters,Deniz Kucukahmetler; Maximilian Jean Hemmann; Julian von Aehrenfeld; Maximilian Amthor; Christian Deubel; Nico Scherf; Diaaeldin Taha,,,neurreps2025.txt
+4,2025,paper,Do Masked Autoencoders Learn a Human-Like Geometry of Neural Representation? Divergence and Convergence Across Brains and Machines During Naturalistic Vision,Hamed Karimi; Stefano Anzellotti,,,neurreps2025.txt
+4,2025,paper,"REM3DI: Learning smooth, chiral 3D molecular representations from equivariant atomistic foundation models",Steffen Wedig; Rokas Elijošius; Christoph Schran; Lars Schaaf,,,neurreps2025.txt
+4,2025,paper,The Geometry and Topology of Modular Addition Representations,Gabriela Moisescu-Pareja; Gavin McCracken; Colin Daniels; Harley Wiltzer; Vincent Létourneau; Jonathan Love,,,neurreps2025.txt
+4,2025,paper,Far from the Shallow: Brain-Predictive Reasoning Embedding through Residual Disentanglement,Linyang He; Tianjun Zhong; Richard Antonello; Gavin Mischler; Micah Goldblum; Nima Mesgarani,,,neurreps2025.txt
+4,2025,paper,Geometry matters: insights from Ollivier Ricci Curvature and Ricci Flow into representational alignment,Nahid Torbati; Michael Gaebler; Simon M. Hofmann; Nico Scherf,,,neurreps2025.txt
+4,2025,paper,Context-Dependent Manifold Learning in Dynamical Systems: A Neuromodulated Constrained Autoencoder Approach,Jérôme Adriaens; Guillaume Drion; Pierre Sacré,,,neurreps2025.txt
+4,2025,paper,Group Convolutional Self-Attention for Roto-Translation Equivariance in ViTs,Sheir A. Zaheer; Alexander Holston; Chan Youn Park,,,neurreps2025.txt
+4,2025,paper,Exploring Learnability in Dynamical Stochastic Networks: A Field-Theoretic Approach,Yibo Jacky Zhang; Sanmi Koyejo,,,neurreps2025.txt
+4,2025,paper,Unified Generative Latent Representation for Functional Brain Graphs,Subati Abulikemu; Tiago Azevedo; Michail Mamalakis; John Suckling,,,neurreps2025.txt
+4,2025,paper,LFMA: Parameter-Efficient Fine-Tuning via Layerwise Fourier Masked Adapter with Top-k Frequency Selection,Junyoung Park; Soo Kim; Sang Lee; Jeonghwan Lee,,,neurreps2025.txt
+4,2025,paper,On the Impact of Topological Regularization on Geometrical and Topological Alignment in Autoencoders: An Empirical Study,Samuel Graepler; Nico Scherf; Anna Wienhard; Diaaeldin Taha,,,neurreps2025.txt
+4,2025,paper,"Saliency Thresholds in Neural Code and its Relation to the Power-Law, Gaussian, and Lambert W Function",Alex Alvarez; Jin Hyun Park; Yoonsuck Choe,,,neurreps2025.txt
+4,2025,paper,Deep neural network model of sound localization replicates “what” and “where” representations in auditory cortex,Chenggang Chen; Zhiyu Yang,,,neurreps2025.txt
+4,2025,paper,Affect2Act: Graph Attention Networks for Emotion-Informed Decision Making,Jash Vora; Yash Shah,,,neurreps2025.txt
+4,2025,paper,The Geometry of Cortical Computation: Manifold Disentanglement and Predictive Dynamics in VCNet,Brennen Hill; Zhang Xinyu; Timothy Prasetio,,,neurreps2025.txt
+4,2025,paper,Inferring dynamical features from neural data through joint learning of latents factors and weights,Anirudh Jamkhandi; Ali Korojy; Olivier Codol; Guillaume Lajoie; Matthew G Perich,,,neurreps2025.txt
+4,2025,paper,Beyond I-Con: A Roadmap for Representation Learning Loss Discovery,Jasmine L Shone; Zhening Li; Shaden Alshammari; Mark Hamilton; Bill Freeman,,,neurreps2025.txt
+4,2025,paper,Radial-VCReg: More Informative Representation Learning Through Radial Gaussianization,Yilun Kuang; Yash Dagade; Deep Chakraborty; Erik Learned-Miller; Randall Balestriero; Tim G. J. Rudner; Yann LeCun,,,neurreps2025.txt
+4,2025,paper,Flow Equivariant World Models: Structured Dynamics Outside the Field of View,Hansen Lillemark; Benhao Huang; Fangneng Zhan; Yilun Du; Andy Keller,,,neurreps2025.txt
+4,2025,paper,Symmetry-Regularized Learning of Continuous Attractor Dynamics,Arthur Liang; Ábel Ságodi; Piotr Sokol; Memming Park,,,neurreps2025.txt
+4,2025,paper,Learning representations on Lp hyperspheres: The equivalence of loss functions in a MAP approach,Nicolas MICHEL; Jean-François BERCHER; Toshihiko Yamasaki,,,neurreps2025.txt
+4,2025,paper,From Extrapolation to Generalization: How Conditioning Transforms Symmetry Learning in Diffusion Models,Sid Bharthulwar; Andy Keller; Manos Theodosis; Demba Ba,,,neurreps2025.txt
+4,2025,paper,Shape-Based Features Complement CLIP Features and Features Learned from Voxels in 3D Object Classification,Zhi Ji; Michael Guerzhoy,,,neurreps2025.txt
+4,2025,paper,Symmetry as Intervention; Causal Estimation with Data Augmentation,Uzair Akbar; Niki Kilbertus; Hao Shen; Krikamol Muandet; Bo Dai,,,neurreps2025.txt
+4,2025,paper,Activation Matching for Explanation Generation and Circuit Discovery,Pirzada Suhail; Amit Sethi,,,neurreps2025.txt
+4,2025,paper,Measuring and Controlling Solution Degeneracy across Task-Trained Recurrent Neural Networks,Ann Huang; Satpreet Harcharan Singh; Flavio Martinelli; Kanaka Rajan,,,neurreps2025.txt
+4,2025,paper,Any-Subgroup Equivariant Networks via Symmetry Breaking,Abhinav Goel; Derek Lim; Hannah Lawrence; Stefanie Jegelka; Ningyuan Huang,,,neurreps2025.txt
+4,2025,paper,"Causality $\neq$ Decodability, and Vice Versa: Lessons from Interpreting Counting ViTs",Huang; Yingshan CHANG,,,neurreps2025.txt
+4,2025,paper,Data Augmentation: A Fourier Analysis Perspective,Behrooz Tahmasebi; Melanie Weber; Stefanie Jegelka,,,neurreps2025.txt
+4,2025,paper,From Finite to Infinite Groups: A Polynomial-Time Algorithm for Learning with Exact Invariances,Ashkan Soleymani; Behrooz Tahmasebi; Patrick Jaillet; Stefanie Jegelka,,,neurreps2025.txt
+4,2025,paper,Factorized Prefrontal Geometry of Goal and Uncertainty Explains Flexible yet Stable Human Goal Pursuit,Yoondo Sung; Mattia Rigotti; Sang Wan Lee,,,neurreps2025.txt
+4,2025,paper,Exact Learning Dynamics of In-Context Learning in Linear Transformers and Its Application to Non-Linear Transformers,Nischal Mainali; Lucas Teixeira,,,neurreps2025.txt
+4,2025,paper,Logit-Based Losses Limit the Effectiveness of Feature Knowledge Distillation,Nicholas Cooper; Lijun Chen; Sailesh Dwivedy; Danna Gurari,,,neurreps2025.txt
+4,2025,paper,Hilbert geometry of the symmetric positive-definite bicone,Jacek Karwowski; Frank Nielsen,,,neurreps2025.txt
+4,2025,paper,Unifying Regression and Uncertainty Quantification with Contrastive Spectral Representation Learning,Daniel Ordonez; Vladimir Kostic; Alek Fröhlich; Karim Lounici; Massimiliano Pontil,,,neurreps2025.txt
+4,2025,paper,Beyond Parallelism: Synergistic Computational Graph Effects in Multi-Head Attention,Haitz Sáez de Ocáriz Borde,,,neurreps2025.txt
+4,2025,paper,Composed Program Induction with Latent Program Lattice,Jumyung Park; Jiwon Park; Jinseo Shim; Sejin Kim; Paulina Vennemann; Sundong Kim,,,neurreps2025.txt
+4,2025,paper,Topological Neural Data Analysis with Behavioral Constraint,Ren Wang; Dylan Le; Xue-Xin Wei,,,neurreps2025.txt
+4,2025,paper,Neural Manifold Geometry Encodes Feature Fields,Julian Yocum; Cameron Allen; Bruno Olshausen; Stuart J Russell,,,neurreps2025.txt
+4,2025,paper,Self-Supervised Learning from Structural Invariance,Yipeng Zhang; Hafez Ghaemi; Jungyoon Lee; Laurent Charlin,,,neurreps2025.txt
+4,2025,paper,Why all roads don’t lead to Rome: Representation geometry varies across the human visual cortical hierarchy,Arna Ghosh; Zahraa Chorghay; Shahab Bakhtiari; Blake Richards,,,neurreps2025.txt
+4,2025,paper,The Cue or not the Cue? A Mechanistic Study of Memory Mechanisms in RNNs,Mehmet Harmanli; Fatih Dinc; Peng Yuan; Yucel Yemez; Bariscan Kurtkaya,,,neurreps2025.txt
+4,2025,paper,Model Transferability Informed by Embedding’s Topology,Felipe Ivan Gutierrez Gonzalez; Hans Lobel,,,neurreps2025.txt
+4,2025,paper,Do traveling waves make good positional encodings?,Chase van de Geijn; Ayush Paliwal; Timo Lüddecke; Alexander Ecker,,,neurreps2025.txt
+4,2025,paper,MAPS: A Dataset for Controlled Probing of Representational Topology in Vision Models,Santiago Galella; Pamela Osuna-Vargas; Maren Wehrheim; Matthias Kaschube,,,neurreps2025.txt
+4,2025,paper,Complete Characterization of Gauge Symmetries in Transformer Architectures,Hong Wang; Kelly Wang,,,neurreps2025.txt
+4,2025,paper,Compositional Symmetry as Compression: Lie‑Pseudogroup Structure in Algorithmic Agents,Giulio Ruffini,,,neurreps2025.txt
+4,2025,paper,Emergent Riemannian geometry over learning discrete computations on continuous manifolds,Julian Brandon; Angus Chadwick; Arthur Pellegrino,,,neurreps2025.txt
+4,2025,paper,Towards the Identification of Latent Structures in Language Embeddings,Ryunosuke Abe; Takatomi Kubo; Kazushi Ikeda,,,neurreps2025.txt
+4,2025,paper,Dimensionality of population-level latent mechanisms encoding spatial representations,Nur Delikkaya; Alperen Cimen; Francisco Acosta; Adele Myers; Andy Alexander; Fatih Dinc; Nina Miolane,,,neurreps2025.txt
+4,2025,paper,Curvature Meets Bispectrum: A Correspondence Theory for Transformer Gauge Invariants,Hong Wang; Kelly Wang,,,neurreps2025.txt
+4,2025,paper,Neural Fields Meet Attention,Kalyan Cherukuri; Aarav Lala,,,neurreps2025.txt
+4,2025,paper,On neural circuits of working memory sequence permutation: optimizing circuit architectures via Cayley graphs,Kevin Bien; Junfeng Zuo; Wen-Hao Zhang,,,neurreps2025.txt
+4,2025,paper,Representational Homomorphism Error Predicts Compositional Generalization In Language Models,Zhiyu An; Wan Du,,,neurreps2025.txt
+4,2025,paper,An Analytical Framework for Multi-Area Balanced Networks,Josue Casco-Rodriguez; Mitra Javadzadeh,,,neurreps2025.txt
+4,2025,paper,Cannistraci-Hebb Training of Convolutional Neural Networks,Hanming Li; Yusong Wang; Yingtao Zhang; Carlo Vittorio Cannistraci,,,neurreps2025.txt
+4,2025,paper,Contrast inversion reveals hierarchical asymmetries of contrast processing in biological and artificial vision,Sohrab Najafian; Giordano Ramos-Traslosheros; Akshay Jagadeesh; Margaret Livingstone,,,neurreps2025.txt
+4,2025,paper,Event2Vec: A Geometric Approach to Learning Composable Representations of Event Sequences,Antonin Sulc,,,neurreps2025.txt
+4,2025,paper,How does training shape the Riemannian geometry of neural network representations?,Jacob Zavatone-Veth; Sheng Yang; Julian Rubinfien; Cengiz Pehlevan,,,neurreps2025.txt
+4,2025,paper,DIET-CP: Lightweight and Data Efficient Self Supervised Continued Pretraining,Bryan Rodas; Natalie Montesino; Jakob Ambsdorf; David Klindt; Randall Balestriero,,,neurreps2025.txt
+4,2025,paper,Homological Representation Learning for Molecular Graphs,Yoshihiro Maruyama; Arisa Yasuda,,,neurreps2025.txt
+4,2025,paper,Covering Relations in the Poset of Combinatorial Neural Codes,Trong-Thuc Trang; R. Jeffs,,,neurreps2025.txt
+4,2025,paper,Poisson-Algebraic Parallel Scan: A Fast Symplectic Framework for Neural Hamiltonians,Jiwoong Kim; Erdembileg Davaasuren; Youngsuk Lee; Sungwoo Park,,,neurreps2025.txt
+4,2025,paper,Response Patterns to Rotation Angle in a Rotation Pretext Task Vary Across Datasets and Architectures: An Observation and a Negative Result,Paul Yan; Amy Saranchuk; Michael Guerzhoy,,,neurreps2025.txt
+4,2025,paper,Mixed Monotonicity Reachability Analysis of Neural ODE: A Trade-Off Between Tightness and Efficiency,Abdelrahman Sayed Sayed; Pierre-Jean Meyer; Mohamed Ghazel,,,neurreps2025.txt
+4,2025,paper,Dual-Stream EEG Decoding for 3D Visual Perception,Ninon Lizé Masclef; Taisija Demcenko; Antonella Catanzaro; Nataliya Kosmyna,,,neurreps2025.txt
+4,2025,paper,Mapping neural representations of topologically non-trivial spaces,Maxim Beketov; Konstantin Sorokin; Pavel Snopov; Anton Ayzenberg; Konstantin Anokhin,,,neurreps2025.txt
+4,2025,paper,Meta-learning three-factor plasticity rules for structured credit assignment with sparse feedback,Dimitra Maoutsa,,,neurreps2025.txt
+4,2025,paper,Measure Before You Look: Grounding Embeddings Through Manifold Metrics,César Córdova; Matthew Scicluna; Shuang Ni; Smita Krishnaswamy; Simon Gravel; Guy Wolf,,,neurreps2025.txt
+4,2025,paper,Bispectral OT: Dataset Comparison using Symmetry-Aware Optimal Transport,Annabel Ma; Kaiying Hou; David Alvarez-Melis; Melanie Weber,,,neurreps2025.txt
+4,2025,paper,Provable Low-Frequency Bias of In-Context Learning of Representations,Yongyi Yang; Hidenori Tanaka; Wei Hu,,,neurreps2025.txt
+4,2025,paper,The Human Brain as a Combinatorial Complex,Valentina Sanchez Melchor; Çiçek Güven; Koen Haak; Theodore Papamarkou; Gonzalo Nápoles; Marie Postma,,,neurreps2025.txt
+4,2025,paper,Tracking Memorization Geometry throughout the Diffusion Model Generative Process,Jonathan Brokman; Itay Gershon; Omer Hofman; Guy Gilboa; Roman Vainshtein,,,neurreps2025.txt
+4,2025,paper,Theoretical Analysis of HyperCube Objective for Group Representation Learning,Dongsung Huh; Halyun Jeong,,,neurreps2025.txt
+4,2025,paper,Graph Mixing Additive Networks,Maya Bechler-Speicher; Andrea Zerio; Maor Huri; Marie Vestergaard; Ran Gilad-Bachrach; Tine Jess; Samir Bhatt; Aleksejs Sazonovs,,,neurreps2025.txt
+4,2025,paper,Shaping Latent Geometry with Noise-Injected Hopfield Dynamics,Wooyul Jung; Youngseok Joo; Dohyun Yu; Suhyung Choi; Byoung-Tak Zhang,,,neurreps2025.txt
+4,2025,paper,On Uncertainty Calibration for Invariant Functions,Edward Berman; Jacob Ginesin; Marco Pacini; Robin Walters,,,neurreps2025.txt
+4,2025,paper,Equivariance by Local Canonicalization: A Matter of Representation,Gerrit Gerhartz; Peter Lippmann; Fred Hamprecht,,,neurreps2025.txt
+4,2025,paper,Geometric Priors for Generalizable World Models via Vector Symbolic Architecture,William Chung; Calvin Yeung; Hansen Lillemark; Zhuowen Zou; Xiangjian Liu; Mohsen Imani,,,neurreps2025.txt
+4,2025,session,Talks and panels,,,,neurreps2025.txt
+4,2025,talk,Neural Oscillations in ML,Yue Song,Talks and panels,,neurreps2025.txt
+4,2025,talk,How Symmetry & Geometry Help Neural Representations Generalize,Max Tegmark,Talks and panels,,neurreps2025.txt
+4,2025,talk,Computation-Aware Representation Geometry Beyond Second-Order Statistics via Statistical Physics,SueYeon Chung,Talks and panels,,neurreps2025.txt
+4,2025,talk,New Mathematical Approaches to Interpretability and Robustness that Directly Confront the High Dimensionality and Nonlinearity of Neural Representations,Surya Ganguli,Talks and panels,,neurreps2025.txt
+4,2025,talk,When can ML models OOD generalize,Razvan Pascanu,Talks and panels,,neurreps2025.txt
+4,2025,talk,Interpreting the neural code of the visual system using deep learning,Katrin Franke,Talks and panels,,neurreps2025.txt
+4,2025,talk,An Information-Geometric View of the Platonic Hypothesis,Alexander Lobashev,Talks and panels,,neurreps2025.txt
+4,2025,talk,CAP$_{\mathcal{M}}$ : Curvature-Aware Pulling on Riemannian Manifolds,Nizar Benbouchta,Talks and panels,,neurreps2025.txt
+4,2025,talk,Curvature Dynamic Black-box Attack: revisiting adversarial robustness via dynamic curvature estimation,Peiran Sun,Talks and panels,,neurreps2025.txt
+4,2025,talk,Contrastive Learning with Latent Tension Regularization for Tight Orbits,Ritwik Ghosal,Talks and panels,,neurreps2025.txt
+4,2025,talk,Boundary Guidance for Efficient 3D CT Vision–Language Reasoning,Soo Kim,Talks and panels,,neurreps2025.txt
+4,2025,talk,On the geometry of recurrent spiking networks,Josue Casco-Rodriguez,Talks and panels,,neurreps2025.txt
+4,2025,talk,Topological Signatures of Altered Brain Network Centrality in ADHD: A TDA Mapper Study,Ali N Duman,Talks and panels,,neurreps2025.txt
+4,2025,talk,Neurosymbolic Rabbit Brain: Fractal Attractor Geometry for Neural Representations,Jhet Chan,Talks and panels,,neurreps2025.txt
+4,2025,talk,Time-Resolved Circuit Discovery in RNNs via Windowed Causal Interventions and Local Linearization,Aishwarya Balwani,Talks and panels,,neurreps2025.txt
+4,2025,talk,Modeling Human Vision with Differential Geometry,Ana Dodik,Talks and panels,,neurreps2025.txt
+4,2025,talk,"Local Predictions, Global Learning: Radial Basis Function Networks for Spatially-Aware Predictive Coding",Hou Hei Lam,Talks and panels,,neurreps2025.txt
+4,2025,panel,Panel Discussion,Christian A Shewmake,Talks and panels,,neurreps2025.txt
+4,2025,session,Organizers,,,,neurreps2025.txt
+4,2025,talk,Organizing committee,Francisco Acosta (organizer); Chase van de Geijn (organizer); Simone Azeglio (organizer); Christian A Shewmake (organizer); Sophia Sanborn (organizer); Nina Miolane (organizer),Organizers,,neurreps2025.txt
+5,2026,session,Organizers,,,,neurreps2026.txt
+5,2026,talk,Organizing committee,Francisco Acosta (organizer); David Klindt (organizer); Louisa Cornelis (organizer); Alison Pouplin (organizer); Nina Miolane (organizer); Fatih Dinc (organizer),Organizers,,neurreps2026.txt

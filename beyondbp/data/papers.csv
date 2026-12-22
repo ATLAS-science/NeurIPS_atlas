@@ -1,0 +1,26 @@
+edition,year,kind,title,people,session,track,programme
+1,2020,paper,Orals 1.1: Randomized Automatic Differentiation,Deniz Oktay; Nick McGreivy; Alex Beatson; Ryan Adams,,,beyondbp2020.txt
+1,2020,paper,Orals 1.2: ZORB: A Derivative-Free Backpropagation Algorithm for Neural Networks,Varun Ranganathan; Alex Lewandowski,,,beyondbp2020.txt
+1,2020,paper,Orals 2.2: Hardware Beyond Backpropagation: a Photonic Co-Processor for Direct Feedback Alignmen,Julien Launay; Iacopo Poli; Laurent Daudet; Florent Krzakala,,,beyondbp2020.txt
+1,2020,session,Talks and panels,,,,beyondbp2020.txt
+1,2020,invited,Bastiaan Veeling,Bas Veeling,Talks and panels,,beyondbp2020.txt
+1,2020,invited,Talk,Olivier Teytaud,Talks and panels,,beyondbp2020.txt
+1,2020,invited,Talk,Karl Friston,Talks and panels,,beyondbp2020.txt
+1,2020,invited,Talk,Yoshua Bengio,Talks and panels,,beyondbp2020.txt
+1,2020,invited,Danielle Bassett,Danielle S Bassett,Talks and panels,,beyondbp2020.txt
+1,2020,invited,Talk,David Duvenaud,Talks and panels,,beyondbp2020.txt
+1,2020,invited,Talk,Cristina Savin,Talks and panels,,beyondbp2020.txt
+1,2020,talk,Introduction: Bastiaan Veeling,Mateusz Malinowski,Talks and panels,,beyondbp2020.txt
+1,2020,talk,Introduction: Olivier Teytaud,Sindy Löwe,Talks and panels,,beyondbp2020.txt
+1,2020,talk,Introduction: Karl Friston,Mateusz Malinowski,Talks and panels,,beyondbp2020.txt
+1,2020,talk,Introduction: Yoshua Bengio,Anna Choromanska,Talks and panels,,beyondbp2020.txt
+1,2020,talk,Introduction: Danielle Bassett,Anna Choromanska,Talks and panels,,beyondbp2020.txt
+1,2020,talk,Introduction: Oral 1.1 and Oral 1.2,Viorica Patraucean,Talks and panels,,beyondbp2020.txt
+1,2020,talk,Introduction: Oral 2.1 and Oral 2.2,Viorica Patraucean,Talks and panels,,beyondbp2020.txt
+1,2020,talk,Orals 2.1: Policy Manifold Search for Improving Diversity-based Neuroevolution,Nemanja Rakicevic,Talks and panels,,beyondbp2020.txt
+1,2020,talk,Introduction: David Duvenaud,Yanping Huang,Talks and panels,,beyondbp2020.txt
+1,2020,talk,Introduction: Cristina Savin,Yanping Huang,Talks and panels,,beyondbp2020.txt
+1,2020,panel,Panel discussion 1,Bas Veeling; Olivier Teytaud; Karl Friston; Sindy Löwe; Mateusz Malinowski,Talks and panels,,beyondbp2020.txt
+1,2020,panel,Panel discussion 2,Danielle S Bassett; Yoshua Bengio; Cristina Savin; David Duvenaud; Anna Choromanska; Yanping Huang,Talks and panels,,beyondbp2020.txt
+1,2020,session,Organizers,,,,beyondbp2020.txt
+1,2020,talk,Organizing committee,Mateusz Malinowski (organizer); Grzegorz Swirszcz (organizer); Viorica Patraucean (organizer); Marco Gori (organizer); Yanping Huang (organizer); Sindy Löwe (organizer); Anna Choromanska (organizer),Organizers,,beyondbp2020.txt

@@ -1,0 +1,60 @@
+edition,year,kind,title,people,session,track,programme
+1,2020,session,Talks and panels,,,,mlph2020.txt
+1,2020,talk,Participatory Epidemiology and Machine Learning for Innovation in Public Health,Daniela Paolotti,Talks and panels,,mlph2020.txt
+1,2020,talk,Unsupervised Discovery of Subgroups with Anomalous Maternal and Neonatal Outcomes with WHO´s Safe Childbirth Checklist as Intervention,Girmaw Abebe Tadesse,Talks and panels,,mlph2020.txt
+1,2020,talk,Detection of Malaria Vector Breedding Habitats using Topographic Models,Aishwarya Jadhav,Talks and panels,,mlph2020.txt
+1,2020,talk,AutoODE: Bridging Physics-based and Data-driven modeling for COVID-19 Forecasting,Rui Wang,Talks and panels,,mlph2020.txt
+1,2020,talk,FireNet - Dense Forecasting of Wildfire Smoke Particulate Matter Using Sparsity Invariant CNNs,Renhao Wang,Talks and panels,,mlph2020.txt
+1,2020,talk,Predicting air pollution spatial variation with street-level imagery,Esra Suel,Talks and panels,,mlph2020.txt
+1,2020,talk,Automated Medical Assistance: Attention Based Consultation System - Raj Pranesh,Raj R Pranesh,Talks and panels,,mlph2020.txt
+1,2020,talk,A Expectation-Based Network Scan Statistic for a COVID-19 Early Warning System - Thorpe Woods,Edward Thorpe-Woods,Talks and panels,,mlph2020.txt
+1,2020,talk,Incorporating Healthcase Motivated Constraints in Restless Multi-Armed Bandit Based Resource Allocation,Aviva Prins,Talks and panels,,mlph2020.txt
+1,2020,talk,Temporal Graph Analysis for Outbreak Pattern Detection in Covid-19 Contact Tracing Networks,Dario Antweiler,Talks and panels,,mlph2020.txt
+1,2020,talk,"Public Health in Practice Panel: Matthew Biggerstaff (CDC), Brian DeRenzi (Dimagi), Roni Rosenfeld (CMU), Zainab Samad (AKU)",Rumi Chunara,Talks and panels,,mlph2020.txt
+1,2020,talk,Images and Audio Data as a Resource for Environmental Health,Scott Weichenthal,Talks and panels,,mlph2020.txt
+1,2020,talk,Understanding Big Data in Biomedicine and Public Health,Latifa Jackson,Talks and panels,,mlph2020.txt
+1,2020,talk,How the COVID-19 Community Vulnerability Index (CCVI) and machine learning can enable a precision public health response to the pandemic - Nicholas Stewart,Sema Sgaier,Talks and panels,,mlph2020.txt
+1,2020,talk,Addressing Public Health Literacy Disparities through Machine Learning: A Human in the Loop Augmented Intelligence based Tool for Public Health - Anjala Susarla,Anjana Susarla,Talks and panels,,mlph2020.txt
+1,2020,talk,Twitter Detects Who is Social Distancing During COVID-19,Paiheng Xu,Talks and panels,,mlph2020.txt
+1,2020,talk,Sequential Stochastic Network Structure Optimization With Applications to Addressing Canada's Obesity Epidemic,Nicholas Johnson,Talks and panels,,mlph2020.txt
+1,2020,talk,Detecting Individuals with Depressive Disorder From Personal Google Search and YouTube History Logs,Boyu Zhang,Talks and panels,,mlph2020.txt
+1,2020,talk,Scalable Gaussian Process Regression Via Median Posterior Inference for Estimating Multi-Pollutant Mixture Health Effects,Aaron Sonabend,Talks and panels,,mlph2020.txt
+1,2020,talk,Steering a Historical Disease Forecasting Model Under a Pandemic: A Case of Flu and COVID-19,Alexander Rodriguez,Talks and panels,,mlph2020.txt
+1,2020,talk,High Performance AI for Pandemic Prediction and Response,Madhav Marathe,Talks and panels,,mlph2020.txt
+1,2020,session,Organizers,,,,mlph2020.txt
+1,2020,talk,Organizing committee,Rumi Chunara (organizer); Abraham Flaxman (organizer); Daniel Lizotte (organizer); Chirag Patel (organizer); Laura Rosella (organizer),Organizers,,mlph2020.txt
+2,2021,paper,Deep Learning for Spatiotemporal Modeling of Urbanization,Tang Li; Jing Gao; Xi Peng,,,mlph2021.txt
+2,2021,paper,Reconciling Risk Allocation and Prevalence Estimation in Public Health Using Batched Bandits,Ben Chugg; Daniel E. Ho,,,mlph2021.txt
+2,2021,paper,Assisted Living in the United States: an Open Dataset,Anton Stengel; Jaan Altosaar; Noemie Elhadad,,,mlph2021.txt
+2,2021,paper,Kronecker Factorization for Preventing Catastrophic Forgetting,Denis McInerney; Luyang Kong; Byron Wallace; Parminder Bhatia,,,mlph2021.txt
+2,2021,paper,Learning after Deployment: The Missed Tale of Supervision,Aviral Chharia; Neeraj Kumar,,,mlph2021.txt
+2,2021,paper,Contrastive Learning for PM2.5 Prediction from Satellite Imagery,Ziyang Jiang; David Carlson,,,mlph2021.txt
+2,2021,paper,An mHealth Intervention for African American and Hispanic Adults: Preliminary Results from a One-Year Field Test,Christine Herlihy; John Dickerson,,,mlph2021.txt
+2,2021,paper,Exploring the Temporal Dynamics of County-Level Vulnerability Factors on COVID-19 Outcomes,Jing Zhang; Shivani Patel; Joyce Ho,,,mlph2021.txt
+2,2021,paper,Modelling Patient Journeys with Sharded Encoder Blocks and Federated Split Learning,Jonathan Passerat-Palmbach; Francesca Anna-Sophia Beer,,,mlph2021.txt
+2,2021,paper,Encoding Cardiopulmonary Exercise Testing Time Series as Images for Classification using Convolutional Neural Network,Yash Sharma; Nicholas Coronato; Donald Brown,,,mlph2021.txt
+2,2021,paper,Predicting Migraine Early from Fitbit Data with Deep Learning,Stephen Price; Raghu Kainkaryam; Arinbjörn Kolbeinsson; Luca Foschini,,,mlph2021.txt
+2,2021,paper,A Recommendation System to Enhance Midwives’ Capacities in Low-Income Countries,Anna Guitart Atienza; Africa Perianez,,,mlph2021.txt
+2,2021,paper,COVID-19 India Dataset: Parsing Detailed COVID-19 Data in Daily Health Bulletins from States in India,Mayank Agarwal; Tathagata Chakraborti; Sachin Grover,,,mlph2021.txt
+2,2021,paper,A Markov Chain Based Compartmental Model for COVID-19 in South Korea,Sujin Ahn; Minhae Kwon,,,mlph2021.txt
+2,2021,session,Talks and panels,,,,mlph2021.txt
+2,2021,invited,"Keynote #1 Dr. Subhrajit ""Subhro"" Guhathakurta",Subhrajit Guhathakurta,Talks and panels,,mlph2021.txt
+2,2021,invited,Keynote #2 Dr. Andrea Parker,Andrea G. Parker,Talks and panels,,mlph2021.txt
+2,2021,invited,Talk,Sanjay Basu,Talks and panels,,mlph2021.txt
+2,2021,talk,Restless Bandits in the Field: Real-World Study for Improving Maternal and Child Health Outcomes,Aditya Mate,Talks and panels,,mlph2021.txt
+2,2021,talk,Restless Bandits in the Field: Real-World Study for Improving Maternal and Child Health Outcomes,Aditya Mate,Talks and panels,,mlph2021.txt
+2,2021,talk,A Brief Summary on Covid-19 Pandemic & Machine Learning Approaches,Ezgi Korkmaz,Talks and panels,,mlph2021.txt
+2,2021,talk,A probabilistic approach to evaluating Cryptosporidium health risk in drinking water,Yirao Zhang,Talks and panels,,mlph2021.txt
+2,2021,talk,Demand prediction of mobile clinics using public data,Haipeng Chen,Talks and panels,,mlph2021.txt
+2,2021,talk,Role of Attachment Variables in Resilient Families,Tathagata Banerjee,Talks and panels,,mlph2021.txt
+2,2021,talk,Role of Attachment Variables in Resilient Families,Tathagata Banerjee,Talks and panels,,mlph2021.txt
+2,2021,talk,A Brief Summary on Covid-19 Pandemic & Machine Learning Approaches,Ezgi Korkmaz,Talks and panels,,mlph2021.txt
+2,2021,talk,A Brief Summary on Covid-19 Pandemic & Machine Learning Approaches,Ezgi Korkmaz,Talks and panels,,mlph2021.txt
+2,2021,talk,A probabilistic approach to evaluating Cryptosporidium health risk in drinking water,Yirao Zhang,Talks and panels,,mlph2021.txt
+2,2021,talk,A probabilistic approach to evaluating Cryptosporidium health risk in drinking water,Yirao Zhang,Talks and panels,,mlph2021.txt
+2,2021,talk,Discovering Alternative Food Proteins with Manifold Exploration and Spectral Clustering,Geoffroy Dubourg-Felonneau,Talks and panels,,mlph2021.txt
+2,2021,talk,Reaching out : Towards a sustainable allocation strategy between users and therapists,Prateek Chanda,Talks and panels,,mlph2021.txt
+2,2021,talk,"General Framework for Evaluating Outbreak Prediction, Detection and Annotation Algorithms",Stephane Ghozzi,Talks and panels,,mlph2021.txt
+2,2021,panel,ML in urban planning panel,Rumi Chunara,Talks and panels,,mlph2021.txt
+2,2021,session,Organizers,,,,mlph2021.txt
+2,2021,talk,Organizing committee,Rumi Chunara (organizer); Daniel Lizotte (organizer); Laura Rosella (organizer); Esra Suel (organizer); Marie Charpignon (organizer),Organizers,,mlph2021.txt

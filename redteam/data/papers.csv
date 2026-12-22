@@ -1,0 +1,47 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,iART - Imitation guided Automated Red Teaming,Sajad Mousavi; Desik Rengarajan; Ashwin Ramesh Babu; Vineet Gundecha; Avisek Naug; Sahand Ghorbanpour; Ricardo Luna Gutierrez; Antonio Guillen-Perez; Paolo Faraboschi; Soumyendu Sarkar,,,redteam2024.txt
+1,2024,paper,Failures to Find Transferable Image Jailbreaks Between Vision-Language Models,Rylan Schaeffer; Dan Valentine; Luke Bailey; James Chua; Zane Durante; Cristobal Eyzaguirre; Joe Benton; Brando Miranda; Henry Sleight; Tony Wang; John Hughes; Rajashree Agrawal; Mrinank Sharma; Scott Emmons; Sanmi Koyejo; Ethan Perez,,,redteam2024.txt
+1,2024,paper,LLM Defenses Are Not Robust to Multi-Turn Human Jailbreaks Yet,Nathaniel Li; Ziwen Han; Ian Steneker; Willow Primack; Riley Goodside; Hugh Zhang; Zifan Wang; Cristina Menghini; Summer Yue,,,redteam2024.txt
+1,2024,paper,Rethinking LLM Memorization through the Lens of Adversarial Compression,Avi Schwarzschild; Zhili Feng; Pratyush Maini; Zachary Lipton; J. Zico Kolter,,,redteam2024.txt
+1,2024,paper,A Realistic Threat Model for Large Language Model Jailbreaks,Valentyn Boreiko; Alexander Panfilov; Vaclav Voracek; Matthias Hein; Jonas Geiping,,,redteam2024.txt
+1,2024,paper,Infecting LLM Agents via Generalizable Adversarial Attack,Weichen Yu; Kai Hu; Tianyu Pang; Chao Du; Min Lin; Matt Fredrikson,,,redteam2024.txt
+1,2024,paper,Attack Atlas: A Practitioner's Perspective on Challenges and Pitfalls in Red Teaming GenAI,Ambrish Rawat; Stefan Schoepf; Giulio Zizzo; Giandomenico Cornacchia; Muhammad Zaid Hameed; Kieran Fraser; Erik Miehling; Beat Buesser; Elizabeth Daly; Mark Purcell; Prasanna Sattigeri; Pin-Yu Chen; Kush Varshney,,,redteam2024.txt
+1,2024,paper,Diverse and Effective Red Teaming with Auto-generated Rewards and Multi-step Reinforcement Learning,Alex Beutel; Kai Xiao; Johannes Heidecke; Lilian Weng,,,redteam2024.txt
+1,2024,paper,MedAIScout: Automated Retrieval of Known Machine Learning Vulnerabilities in Medical Applications,Athish Pranav Dharmalingam; Gargi Mitra,,,redteam2024.txt
+1,2024,paper,Text-Diffusion Red-Teaming of Large Language Models: Unveiling Harmful Behaviors with Proximity Constraints,Jonathan Noether; Adish Singla; Goran Radanovic,,,redteam2024.txt
+1,2024,paper,Keep on Swimming: Real Attackers Only Need Partial Knowledge of a Multi-Model System,Julian Collado; Kevin Stangl,,,redteam2024.txt
+1,2024,paper,Decoding Biases: An Analysis of Automated Methods and Metrics for Gender Bias Detection in Language Models,Shachi H. Kumar; Saurav Sahay; Sahisnu Mazumder; Eda Okur; Ramesh Manuvinakurike; Nicole Beckage; Hsuan Su; Hung-yi Lee; Lama Nachman,,,redteam2024.txt
+1,2024,paper,Interactive Semantic Interventions for VLMs: Breaking VLMs with Human Ingenuity,Lukas Klein; Kenza Amara; Carsten Lüth; Hendrik Strobelt; Mennatallah El-Assady; Paul Jaeger,,,redteam2024.txt
+1,2024,paper,Semantic Membership Inference Attack against Large Language Models,Hamid Mozaffari; Virendra Marathe,,,redteam2024.txt
+1,2024,paper,Learning Diverse Attacks on Large Language Models for Robust Red-Teaming and Safety Tuning,Seanie Lee; Minsu Kim; Lynn Cherif; David Dobre; Juho Lee; Sung Ju Hwang; Kenji Kawaguchi; Gauthier Gidel; Yoshua Bengio; Nikolay Malkin; Moksh Jain,,,redteam2024.txt
+1,2024,paper,Between the Bars: Gradient-based Jailbreaks are Bugs that induce Features,Kaivalya Hariharan; Uzay Girit,,,redteam2024.txt
+1,2024,paper,Large Language Model Detoxification: Data and Metric Solutions,SungJoo Byun; HYOPIL SHIN,,,redteam2024.txt
+1,2024,paper,SAGE-RT: Synthetic Alignment data Generation for Safety Evaluation and Red Teaming,Anurakt Kumar; Divyanshu Kumar; Jatan Loya; Nitin Aravind Birur; Tanay Baswa; Sahil Agarwal; Prashanth Harshangi,,,redteam2024.txt
+1,2024,paper,An Adversarial Perspective on Machine Unlearning for AI Safety,Jakub Łucki; Boyi Wei; Yangsibo Huang; Peter Henderson; Florian Tramer; Javier Rando,,,redteam2024.txt
+1,2024,paper,Stability Evaluation of Large Language Models via Distributional Perturbation Analysis,Jiashuo Liu; Jiajin Li; Peng Cui; Jose Blanchet,,,redteam2024.txt
+1,2024,paper,Lessons From Red Teaming 100 Generative AI Products,Blake Bullwinkel; Amanda Minnich; Shiven Chawla; Gary Lopez Munoz; Martin Pouliot; Whitney Maxwell; Joris de Gruyter; Katherine Pratt; Saphir Qi; Nina Chikanov; Roman Lutz; Raja Sekhar Rao Dheekonda; Bolor-Erdene Jagdagdorj; Rich Lundeen; Sam Vaughan; Victoria Westerhoff; Pete Bryan; Ram Shankar Siva Kumar; Yonatan Zunger; Mark Russinovich,,,redteam2024.txt
+1,2024,paper,Forget to Flourish: Leveraging Machine-Unlearning on Pretrained Language Models for Privacy Leakage,Rafi Rashid; Jing Liu; Toshiaki Koike-Akino; Shagufta Mehnaz; Ye Wang,,,redteam2024.txt
+1,2024,paper,Steganography in Large Language Models: Investigating Emergence and Mitigations,Yohan Mathew; Robert McCarthy; Ollie Matthews; Joan Velja; Nandi Schoots; Dylan Cope,,,redteam2024.txt
+1,2024,paper,"Decompose, Recompose, and Conquer: Multi-modal LLMs are Vulnerable to Compositional Adversarial Attacks in Multi-Image Queries",Julius Broomfield; George Ingebretsen; Reihaneh Iranmanesh; Sara Pieri; Ethan Kosak-Hine; Tom Gibbs; Reihaneh Rabbany; Kellin Pelrine,,,redteam2024.txt
+1,2024,paper,SkewAct: Red Teaming Large Language Models via Activation-Skewed Adversarial Prompt Optimization,Hanxi Guo; Siyuan Cheng; Guanhong Tao; Guangyu Shen; Zhuo Zhang; Shengwei An; Kaiyuan Zhang; Xiangyu Zhang,,,redteam2024.txt
+1,2024,paper,Alpaca against Vicuna: Using LLMs to Uncover Memorization of LLMs,Aly Kassem; Omar Mahmoud; Niloofar Mireshghallah; Hyunwoo Kim; Yulia Tsvetkov; Yejin Choi; Sherif Saad; Santu Rana,,,redteam2024.txt
+1,2024,paper,TOFU: A Task of Fictitious Unlearning for LLMs,Pratyush Maini; Zhili Feng; Avi Schwarzschild; Zachary Lipton; J. Zico Kolter,,,redteam2024.txt
+1,2024,paper,Does Refusal Training in LLMs Generalize to the Past Tense?,Maksym Andriushchenko; Nicolas Flammarion,,,redteam2024.txt
+1,2024,paper,Advancing Adversarial Suffix Transfer Learning on Aligned Large Language Models,Hongfu Liu; Yuxi Xie; Ye Wang; Michael Qizhe Shieh,,,redteam2024.txt
+1,2024,paper,CopyBench: Measuring Literal and Non-Literal Reproduction of Copyright-Protected Text in Language Model Generation,Tong Chen; Akari Asai; Niloofar Mireshghallah; Sewon Min; James Grimmelmann; Yejin Choi; Hannaneh Hajishirzi; Luke Zettlemoyer; Pang Wei Koh,,,redteam2024.txt
+1,2024,paper,Curiosity-driven Red teaming for Large Language Models,Zhang-Wei Hong; Idan Shenfeld; Tsun-Hsuan Johnson Wang; Yung-Sung Chuang; Aldo Pareja; Jim Glass; Akash Srivastava; Pulkit Agrawal,,,redteam2024.txt
+1,2024,paper,Adversarial Negotiation Dynamics in Generative Language Models,Arinbjörn Kolbeinsson; Benedikt Kolbeinsson,,,redteam2024.txt
+1,2024,paper,"LLM-Assisted Red Teaming of Diffusion Models through ""Failures Are Fated, But Can Be Faded",Som Sagar; Aditya Taparia; Ransalu Senanayake,,,redteam2024.txt
+1,2024,paper,Code-Switching Red-Teaming: LLM Evaluation for Safety and Multilingual Understanding,Haneul Yoo; Yongjin Yang; Hwaran Lee,,,redteam2024.txt
+1,2024,paper,What Features in Prompts Jailbreak LLMs? Investigating the Mechanisms Behind Attacks,Nathalie Kirch; Severin Field; Stephen Casper,,,redteam2024.txt
+1,2024,paper,Algorithmic Oversight for Deceptive Reasoning,Ege Onur Taga; Mingchen Li; Yongqi Chen; Samet Oymak,,,redteam2024.txt
+1,2024,paper,A Formal Framework for Assessing and Mitigating Emergent Security Risks in Generative AI Models: Bridging Theory and Dynamic Risk Mitigation,aviral srivastava; Sourav Panda,,,redteam2024.txt
+1,2024,session,Talks and panels,,,,redteam2024.txt
+1,2024,invited,on Uncovering Simple Failures in Generative Models and How to Fix Them,Danqi Chen,Talks and panels,,redteam2024.txt
+1,2024,invited,on A False Sense of Privacy: Semantic Leakage and Non-literal Copying in LLMs,Niloofar Mireshghallah,Talks and panels,,redteam2024.txt
+1,2024,invited,on When do adversarial attacks against language models matter?,Jonas Geiping,Talks and panels,,redteam2024.txt
+1,2024,invited,on Red-teaming AI systems in government,Max Kaufmann,Talks and panels,,redteam2024.txt
+1,2024,talk,Plentiful Jailbreaks with String Compositions,Brian Huang,Talks and panels,,redteam2024.txt
+1,2024,panel,Panel Discussion,Roei Schuster; Yaron Singer; Alex Tamkin; Bo Li,Talks and panels,,redteam2024.txt
+1,2024,session,Organizers,,,,redteam2024.txt
+1,2024,talk,Organizing committee,Valeriia Cherepanova (organizer); Bo Li (organizer); Niv Cohen (organizer); Yifei Wang (organizer); Yisen Wang (organizer); Avital Shafran (organizer); Nil-Jana Akpinar (organizer); James Zou (organizer),Organizers,,redteam2024.txt

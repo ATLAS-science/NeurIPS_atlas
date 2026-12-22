@@ -1,0 +1,29 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,"GlanceNets: Interpretable, Leak-proof Concept-based Models",Emanuele Marconato; Andrea Passerini; Stefano Teso,,,ncsi2022.txt
+1,2022,paper,Meaning without reference in large language models,Steven Piantadosi; Felix Hill,,,ncsi2022.txt
+1,2022,paper,Unlocking Slot Attention by Changing Optimal Transport Costs,Yan Zhang; David Zhang; Simon Lacoste-Julien; Gertjan Burghouts; Cees Snoek,,,ncsi2022.txt
+1,2022,paper,Interventional Causal Representation Learning,Kartik Ahuja; Yixin Wang; Divyat Mahajan; Yoshua Bengio,,,ncsi2022.txt
+1,2022,paper,Probabilities of Causation: Adequate Size of Experimental and Observational Samples,Ang Li; Ruirui Mao; Judea Pearl,,,ncsi2022.txt
+1,2022,paper,Discrete Learning Of DAGs Via Backpropagation,Andrew Wren; Pasquale Minervini; Luca Franceschi; Valentina Zantedeschi,,,ncsi2022.txt
+1,2022,paper,Symbolic Causal Inference via Operations on Probabilistic Circuits,Benjie Wang; Marta Kwiatkowska,,,ncsi2022.txt
+1,2022,paper,Benchmarking Counterfactual Reasoning Abilities about Implicit Physical Properties,Maitreya Patel; Tejas Gokhale; Chitta Baral; 'YZ' Yezhou Yang,,,ncsi2022.txt
+1,2022,paper,Hierarchical Abstraction for Combinatorial Generalization in Object Rearrangement,Michael Chang; Alyssa L Dayan; Franziska Meier; Tom Griffiths; Sergey Levine; Amy Zhang,,,ncsi2022.txt
+1,2022,paper,Enhancing Transfer of Reinforcement Learning Agents with Abstract Contextual Embeddings,Guy Azran; Mohamad Hosein Danesh; Stefano Albrecht; Sarah Keren,,,ncsi2022.txt
+1,2022,paper,Playgrounds for Abstraction and Reasoning,Subin Kim; Prin Phunyaphibarn; Donghyun Ahn; Sundong Kim,,,ncsi2022.txt
+1,2022,paper,Causal Discovery for Modular World Models,Anson Lei; Bernhard Schölkopf; Ingmar Posner,,,ncsi2022.txt
+1,2022,paper,Active Bayesian Causal Inference,Christian Toth; Lars Lorch; Christian Knoll; Andreas Krause; Franz Pernkopf; Robert Peharz; Julius von Kügelgen,,,ncsi2022.txt
+1,2022,paper,Learning Neuro-symbolic Programs for Language-Guided Robotic Manipulation,Namasivayam Kalithasan; Himanshu Singh; Vishal Bindal; Arnav Tuli; Vishwajeet Agrawal; Rahul Jain; Parag Singla; Rohan Paul,,,ncsi2022.txt
+1,2022,paper,Image Manipulation via Neuro-Symbolic Networks,Harman Singh; Poorva Garg; Mohit Gupta; Kevin Shah; Arnab Kumar Mondal; Dinesh Khandelwal; Parag Singla; Dinesh Garg,,,ncsi2022.txt
+1,2022,paper,Counterfactual reasoning: Do Language Models need world knowledge for causal inference?,Jiaxuan Li; Lang Yu; Allyson Ettinger,,,ncsi2022.txt
+1,2022,paper,"Graphs, Constraints, and Search for the Abstraction and Reasoning Corpus",Yudong Xu; Elias Khalil; Scott Sanner,,,ncsi2022.txt
+1,2022,paper,The Impact of Symbolic Representations on In-context Learning for Few-shot Reasoning,Hanlin Zhang; yifan zhang; Li Erran Li; Eric Xing,,,ncsi2022.txt
+1,2022,session,Talks and panels,,,,ncsi2022.txt
+1,2022,talk,Neural Models with Symbolic Representations for Perceptuo-Reasoning Tasks,- Mausam,Talks and panels,,ncsi2022.txt
+1,2022,talk,Causal Inference from Text,Dhanya Sridhar,Talks and panels,,ncsi2022.txt
+1,2022,talk,Representation Learning and Causality,Jovana Mitrovic,Talks and panels,,ncsi2022.txt
+1,2022,talk,A Counterfactual Simulation Model of Causal Judgment,Tobias Gerstenberg,Talks and panels,,ncsi2022.txt
+1,2022,talk,AI can learn from data. But can it learn to reason?,Guy Van den Broeck,Talks and panels,,ncsi2022.txt
+1,2022,talk,Synthesized Differentiable Programs,Lucas Saldyt,Talks and panels,,ncsi2022.txt
+1,2022,panel,"Panel Discussion: ""Heading for a Unifying View on nCSI",Tobias Gerstenberg; Sriraam Natarajan; - Mausam; Guy Van den Broeck; Devendra Dhami,Talks and panels,,ncsi2022.txt
+1,2022,session,Organizers,,,,ncsi2022.txt
+1,2022,talk,Organizing committee,Matej Zečević (organizer); Devendra Dhami (organizer); Christina Winkler (organizer); Thomas Kipf (organizer); Robert Peharz (organizer); Petar Veličković (organizer),Organizers,,ncsi2022.txt

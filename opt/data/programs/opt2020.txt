@@ -1,0 +1,37 @@
+# OPT 2020, held with NeurIPS 2020
+# source: https://neurips.cc/virtual/2020/workshop/16149 (read 2026-12-22)
+in Session 1 (Zoom) | Sebastian Stich {Sebastian Stich Dblpaexbafej}; Laurent Condat {Laurent Condat Dblpiixbddf}; Zhize Li {Zhize Li Dblpbhixdcdiyb}; Ohad Shamir {Ohad Shamir Dblpbcxfijh}; Tiffany Vlaar {Tiffany Vlaar Dblpceixcagc}; Mohammadi Zaki {Mohammadi Zaki Dblpbfdxahcc}
+in Session 2 (Zoom) | Martin Takac {Martin Takac Dblpecxdhfjyb}; Samuel Horváth {Samuel Horváth Dblpcdexigae}; Guan-Horng Liu {Guan-Horng Liu Dblpbedxgjah}; Nicolas Loizou {Nicolas Loizou Dblpbhdxejfi}; Sharan Vaswani {Sharan Vaswani Dblpbdgxfjbg}
+in Session 3 (Zoom) | Mark Schmidt {Mark Schmidt Dblpdfxcgdi}; Zhan Gao {Zhan Gao Dblpebxdjbh}; Wenjie Li; Preetum Nakkiran {Preetum Nakkiran Dblpbfbxgded}; Denny Wu {Denny Wu Dblpcbfxedga}; Chengrun Yang {Chengrun Yang Dblpccfxehcb}
+in Session 4 (Zoom) | Quanquan Gu {Quanquan Gu Dblpfaxefjh}; sanae lotfi {sanae lotfi Dblpcibxggch}; Charles Guille-Escuret {Charles Guille-Escuret Dblpcedxhadj}; Tolga Ergen {Tolga Ergen Dblpcacxhehh}; Dongruo Zhou {Dongruo Zhou Dblpcbfxdeab}
+@session Talks and panels |
+@invited The Convexity of Learning Infinite-width Deep Neural Networks | Tong Zhang {Tong Zhang Dblpahxecchyb}
+@invited Adaptation and universality in first-order methods | Volkan Cevher {Volkan Cevher Dblphaxfdab}
+@invited Adaptive Sampling for Stochastic Risk-Averse Learning | Andreas Krause {Andreas Krause Dblpihxbidbyb}
+@invited Practical Kronecker-factored BFGS and L-BFGS methods for training deep neural networks | Donald Goldfarb {Donald Goldfarb Dblpjfxggic}
+@invited SGD without replacement: optimal rate analysis and more | Suvrit Sra {Suvrit Sra Dblpjaxjda}
+@invited Stochastic Geodesic Optimization | Ashia Wilson {Ashia Wilson Dblpcfaxjbfd}
+@invited Concentration for matrix products, and convergence of Oja’s algorithm for streaming PCA | Rachel Ward {Rachel Ward Dblpbigxibjb}
+@invited Fast convergence of stochastic subgradient method under interpolation | Michael Friedlander {Michael Friedlander Dblpfbxfjda}
+@invited Online nonnegative matrix factorization for Markovian and other real data, Deanna Needell and Hanbaek Lyu | Hanbake Lyu; Deanna Needell {Deanna Needell Dblpadxcgjb}
+@talk Constraint-Based Regularization of Neural Networks | Tiffany Vlaar {Tiffany Vlaar Dblpceixcagc}
+@talk Can We Find Near-Approximately-Stationary Points of Nonsmooth Nonconvex Functions? | Ohad Shamir {Ohad Shamir Dblpbcxfijh}
+@talk Employing No Regret Learners for Pure Exploration in Linear Bandits | Mohammadi Zaki {Mohammadi Zaki Dblpbfdxahcc}
+@talk Distributed Proximal Splitting Algorithms with Rates and Acceleration | Laurent Condat {Laurent Condat Dblpiixbddf}
+@talk PAGE: A Simple and Optimal Probabilistic Gradient Estimator for Nonconvex Optimization | Zhize Li {Zhize Li Dblpbhixdcdiyb}
+@talk Adaptivity of Stochastic Gradient Methods for Nonconvex Optimization, Samuel Horvath | Samuel Horváth {Samuel Horváth Dblpcdexigae}
+@talk Stochastic Polyak Step-size for SGD: An Adaptive Learning Rate for Fast Convergence | Nicolas Loizou {Nicolas Loizou Dblpbhdxejfi}
+@talk DDPNOpt: Differential Dynamic Programming Neural Optimizer | Guan-Horng Liu {Guan-Horng Liu Dblpbedxgjah}
+@talk Adaptive Gradient Methods Converge Faster with Over-Parameterization (and you can do a line-search) | Sharan Vaswani {Sharan Vaswani Dblpbdgxfjbg}
+@talk How to make your optimizer generalize better | Sharan Vaswani {Sharan Vaswani Dblpbdgxfjbg}
+@talk Variance Reduction on Adaptive Stochastic Mirror Descent | Wenjie Li
+@talk Learning Rate Annealing Can Provably Help Generalization, Even for Convex Problems | Preetum Nakkiran {Preetum Nakkiran Dblpbfbxgded}
+@talk When Does Preconditioning Help or Hurt Generalization? | Denny Wu {Denny Wu Dblpcbfxedga}
+@talk Incremental Greedy BFGS: An Incremental Quasi-Newton Method with Explicit Superlinear Rate | Zhan Gao {Zhan Gao Dblpebxdjbh}
+@talk TenIPS: Inverse Propensity Sampling for Tensor Completion | Chengrun Yang {Chengrun Yang Dblpccfxehcb}
+@talk Stochastic Damped L-BFGS with controlled norm of the Hessian approximation | sanae lotfi {sanae lotfi Dblpcibxggch}
+@talk A Study of Condition Numbers for First-Order Optimization | Charles Guille-Escuret {Charles Guille-Escuret Dblpcedxhadj}
+@talk Convex Programs for Global Optimization of Convolutional Neural Networks in Polynomial-Time | Tolga Ergen {Tolga Ergen Dblpcacxhehh}
+@talk On the Convergence of Adaptive Gradient Methods for Nonconvex Optimization | Dongruo Zhou {Dongruo Zhou Dblpcbfxdeab}
+@session Organizers |
+@talk Organizing committee | Courtney Paquette {Courtney Paquette Dblpcbhxedca} [organizer]; Mark Schmidt {Mark Schmidt Dblpdfxcgdi} [organizer]; Sebastian Stich {Sebastian Stich Dblpaexbafej} [organizer]; Quanquan Gu {Quanquan Gu Dblpfaxefjh} [organizer]; Martin Takac {Martin Takac Dblpecxdhfjyb} [organizer]

@@ -1,0 +1,77 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,DziriBERT: a Pretrained Language Model for the Algerian Dialect,Amine Abdaoui; Mohamed Berrimi; Mourad Oussalah; Abdelouahab Moussaoui,,,africa2022.txt
+1,2022,session,Talks and panels,,,,africa2022.txt
+1,2022,talk,Frugal AI perspective for anomaly detection via CRISP Methodology,Mériem Jaïdane,Talks and panels,,africa2022.txt
+1,2022,talk,Design And Implementation of a Computer Vision-based Autopilot In a Simulation Environment,Omer Salih,Talks and panels,,africa2022.txt
+1,2022,session,Organizers,,,,africa2022.txt
+1,2022,talk,Organizing committee,Hicham Hammouchi (organizer); Nedjma OUSIDHOUM (organizer); Wafaa Mohammed (organizer),Organizers,,africa2022.txt
+2,2026,paper,Bridging the AI Hardware Gap in Resource Constrained Settings: Lightweight Architectures and Weight Optimization for 3D Medical Image Segmentation with nnU-Net,Willem Petrus Engelbrecht Boonzaier; Izak S Pretorius; Thandiwe T Zhanje; Aondona Iorumbur; Confidence Raymond; Udunna Anazodo,,,africa2026.txt
+2,2026,paper,FineQA: A Lightweight No-Reference Quality Assessment Model for AI-Generated Images via Self-Supervised Pretraining,Sreejita Roy; Anurag Roychowdhury,,,africa2026.txt
+2,2026,paper,Learning Ordinal Latent Representations for Subject-Independent Parkinsonian Rigidity Estimation,Okello Andrew Peters; Christopher L Pulliam,,,africa2026.txt
+2,2026,paper,When Scores Do Not Align: Diagnosing Calibration Failure in Large-Scale Open-Set Recognition,Sai Raghavendra Kunchala; Edwin Joseph Jayan,,,africa2026.txt
+2,2026,paper,How Much Swahili Data Is Enough? English-to-Swahili Transfer for Low-Resource Intent Classification,ABDULL-NASSIR SHAIB HASSAN; Saleh H Othman,,,africa2026.txt
+2,2026,paper,FPN-Mamba: Linear-Time Bidirectional State Space Feature Pyramids for Small-Lesion Brain MRI Classification,Simbiat Adetoro; Samuel A Adeniji; Moise Busogi,,,africa2026.txt
+2,2026,paper,Evaluating Contrast-Dependent Errors in Virtual Contrast-Enhanced Brain MRI,Vincess Dongmo; James K Ruffle; Samia Mohinta,,,africa2026.txt
+2,2026,paper,When Retrieval Hurts: Measuring and Explaining Retrieval-Induced Hallucination in Chest X-ray Report Generation,Emmanuel Idoko; Abdusshakur Olabisi; Shiloh Oni; Josiah Adesola,,,africa2026.txt
+2,2026,paper,Connectivity- and Security-Aware Edge Node Placement for Smart Cities: A Composite Scoring Framework for IXP-anchored Deployment in CDN-Desert Regions,Bisi Josh-Falade; Oladapo Adeduro; Ayobami E Mesioye; Ayodele Awokoya; Kayode Oladapo,,,africa2026.txt
+2,2026,paper,Vector-Free Salience versus Local Dense Retrieval for Grounded Longitudinal Clinical Summarisation,Isaiah E. Essien; Orpheus M Manga; Idara P Essien; Marvin Ogore; Blessed Guda,,,africa2026.txt
+2,2026,paper,Token Mixer Placement Matters: A Systematic Encoder–Decoder Ablation Study of Mamba for Brain Tumour Segmentation on BraTS-Africa,Abdulbasit Oyebamiji Oyetunji; Olamide Lawal; Kingsley Ibekwe; Grace A Ojemerenvhie; Confidence Raymond,,,africa2026.txt
+2,2026,paper,Preprocessing Filter Choice Affects Severity Calibration but Not Accuracy in Cardiac Murmur Classification,Nimat Sadiq; Brandone Fonya; Carine Mukamakuza,,,africa2026.txt
+2,2026,paper,Beyond Exact Match: Unmasking WER Inflation in Akan ASR through Variant-Aware Evaluation,Prince Mireku; MohamedElfatih MohamedKhair; Emmanuel Asiedu Brempong; Amr Helmy; Perry Nelson; Tavonga Siyavora; Abdoulaye Diack; Aisha Walcott-Bryant,,,africa2026.txt
+2,2026,paper,Show Your Work in Swahili: Reinforcement Learning for Native-Language Mathematical Reasoning,Jessica Lundin; Katherine A Rosenfeld; David Adelani; Geoffrey Mosoti Nyakiongora; Halfan Ngowo; Sloan Coffin; Ralph Abboud; Guillaume Chabot-Couture,,,africa2026.txt
+2,2026,paper,Tracing Sources of Brain Age Prediction Degradation in Low-Resource Clinical Settings,Tianyi Ren; Mehmet Kurt,,,africa2026.txt
+2,2026,paper,Cross-Dataset Evaluation of Compression Strategies for Fuel Efficiency Prediction,Given Kangwa; Kelvin Kimani,,,africa2026.txt
+2,2026,paper,How Many Labels Does a Language Need? Annotation Budgets and Cross-Lingual Pooling for African-Language Text Classification,Bhanu P Vangala; Sowmya Guda; Vangala Navya,,,africa2026.txt
+2,2026,paper,A Comparative Analysis of Few-Shot Learning Models for Text-Based Diagnosis of Crop Pests and Diseases in Ghana,Nana Benyin Essel-Biney; Isaac Aboah,,,africa2026.txt
+2,2026,paper,"Physics-Guided, Temperature-Coupled Universal Differential Equations for Grid-Connected Battery Energy Storage",DANIEL BAKUORU LUKI; Raj Dandekar; Rajat Dandekar; Prathamesh Dinesh Joshi; Sreedath Panat,,,africa2026.txt
+2,2026,paper,Safety Evaluation Does Not Transfer: Domain-Specific Failure Patterns in Patient-Facing LLM Triage,Mohamed Aly; Elsayed Mostafa,,,africa2026.txt
+2,2026,paper,Beyond Black Boxes: Interpretable AI for Academic Performance Prediction Using Advanced Tabular Neural Networks with Augmented Attention Mechanism,Adekunle K Ojo; Ayodele Awokoya; Bisi Josh-Falade; Marion Adebiyi,,,africa2026.txt
+2,2026,paper,Trust Before Compression: Towards a Trustworthy Compression Frontier for ECG Classification,Tushar Shinde; Sudhanshu Gaurhar,,,africa2026.txt
+2,2026,paper,A Geospatial and Machine Learning Approach to Identifying and Predicting High-Risk Segments along Major Highway Corridors in Northern Nigeria,Nwajiunor Edgar-Odurombi; Solomon Oluwole Akinola,,,africa2026.txt
+2,2026,paper,Health Equity Benchmark (HEB): A Synthetic Dataset for Responsible AI Education and Fairness Evaluation,Blessing Ogbuokiri; Chioma Kamalu; Victoria Udechukwu; Chinalu B Ujah-Ogbuagu; Collins Udanor; Laleh Seyyed-Kalantari,,,africa2026.txt
+2,2026,paper,Evaluating and Fine-Tuning Speech Technologies on Culturally Grounded Yorùbá Proverbs Using the Òwe-Voice Proverb Speech Corpus,Ayomide Fagoroye; Victor Odumuyiwa; Daud Abolade; Similoluwa Ola-obaado; Iyanda Taiwo,,,africa2026.txt
+2,2026,paper,Tight-Setting Alternatives for Long-Horizon Building Temperature Prediction: Bilinear Imputation and Multi-Scale Encoding under Sensor Uncertainty,Rohan Saha; Shambhavi Srivastava,,,africa2026.txt
+2,2026,paper,VARET: Decomposing Robustness for Multi-Site Phonocardiogram Classification under Missing Auscultation Sites and Cohort Shift,Yvette Tuyambaze; Brandone Fonya; Carine Mukamakuza,,,africa2026.txt
+2,2026,paper,Benchmarking Physics-Informed Unrolled Reconstruction for Accelerated Low-Field Brain MRI on a 47 mT Open-Source System,Glory Ejigah; Aondona Iorumbur; Henry A Sanni; Udunna Anazodo; Confidence Raymond,,,africa2026.txt
+2,2026,paper,"Lumora: Seeing the Farm from Above, A Locally-Built Intelligence Pipeline for Smallholder Crop-Stress Monitoring in Data-Scarce African Landscapes",Edwin Joseph Jayan; Sai Raghavendra Kunchala,,,africa2026.txt
+2,2026,paper,"Artificial Intelligence, Large Language Models, and Machine Learning in African Health Professions Education: A Systematic Review of Adoption, Literacy, Institutional Feasibility, and Ethical Perceptions",Promise Oladejo; Oserebameh A Beckley; Owoyemi J Oladiipo; Samuel G Fodop,,,africa2026.txt
+2,2026,paper,Evaluating Clinical Safety of Multimodal LLMs Across Text and Speech in Low-Resource Languages,Mardiyyah Oduwole; Tassallah Abdullahi; Tobi Olatunji; Gloria A Katuka; Macton Mgonzo; Chibuzor Okocha; Terry Oko-odion; Kelechi Ezema; Almene De Meran Meguimtsop; Lukman E. Ismaila,,,africa2026.txt
+2,2026,paper,"Rigorous Evaluation of Large Language Models for Malaria Drug Discovery: Trade-offs in Performance, Scale, and Resource Utility",Marvellous Ajala; Zainab Ashimiyu-Abdusalam; Comfort Adesina,,,africa2026.txt
+2,2026,paper,Mimic-Aware Tuberculosis Detection in Nigerian Chest X-rays via Disease-Specific Transfer Learning,Sufyan Z Sani; Alyasaa Anas; Ummulkhairi Ibrahim; Abdullahi Ismaila; Zulyadaini Muhammad Aminu; Dahiru Mohammed; Umar S Muhammad; Temitope A Yussuff; Muhammad Abba; Hauwa S Yusuf; Abdulrazaq A Zubair; Confidence Raymond; D. Zhang; Aondona Iorumbur; Maruf Adewole; Tigbee Isaac,,,africa2026.txt
+2,2026,paper,The African Microbiome Gap: A Missing Foundation for Reliable Clinical Artificial Intelligence,David de Gruijl; Samson Adegbe; Atharva Tyagi; Blessing O Taiwo; Arvid Ernst Gollwitzer,,,africa2026.txt
+2,2026,paper,NaijaFacts: A Framework for Disentangling Language from Knowledge in Facts about Nigeria,Zainab Afolabi; Nikita Kozodoi; Jack Butler; Babs Khalidson; Sabastine Dekaa Francis; Christiana I Ezeilo; Akinlolu Olosunde,,,africa2026.txt
+2,2026,paper,Evaluating Automatic Speech Recognition (ASR) Systems on Yorùbá STEM Educational Content,Daud Abolade; Victor Odumuyiwa; Sharon Alawode; Ayomide Fagoroye; Blessing Towoju; Blessing I Adetokunbo; Joseph Makinde,,,africa2026.txt
+2,2026,paper,EEG-Based Brain Age Modeling in African Populations: Quantifying Cross-Population Generalization Gap and Brain Age Gap in Healthy Nigerian Adults Using Low-Cost EEG,Oloruntoba Ajayi; Oluwapelumi Samuel Solagbade; Nimota Yusuf; Chijioke Ibe; Fodilullahi Abdulrasaq; Aondona Iorumbur; Confidence Raymond; Tolulope Olusuyi; Udunna Anazodo,,,africa2026.txt
+2,2026,paper,"Speech Emotion Recognition with Classical and DeepLearning Models: Speaker-Independent Evaluation,Mechanistic Analysis, and an Accuracy–EfficiencyFrontier",Yashash Yallapragada; Shambhavi Srivastava,,,africa2026.txt
+2,2026,paper,"Equivalent Text, Unequal Predictions: Auditing Unicode Robustness in African News Headline Classification",Adokiye D Okoro; Mayowa T AKINYELE,,,africa2026.txt
+2,2026,paper,N-grams vs. Neural Models for Low-Resource African Languages: When to Switch?,Nana Sam Yeboah; Cajetan Songwae; Dennis Asamoah Owusu,,,africa2026.txt
+2,2026,paper,Climate-Routed Low-Rank Adapters for Label- and Compute-Efficient Cross-Country Cropland Mapping in Africa,Moinul Hossain; Md Kishor Morol,,,africa2026.txt
+2,2026,session,Talks and panels,,,,africa2026.txt
+2,2026,invited,No Global AI Without Africa: Lessons from BraTS-Africa and Federated Learning in Healthcare,Ujjwal Baid,Talks and panels,,africa2026.txt
+2,2026,invited,Beyond Bigger Models: Rethinking AI Through Efficiency and Compression-First AI,Tushar Shinde,Talks and panels,,africa2026.txt
+2,2026,talk,"Differentiation at Scale: A Curriculum-Aligned, Offline-First Retrieval System for Overcrowded Classrooms in Rwanda",Gentille Uwera,Talks and panels,,africa2026.txt
+2,2026,talk,AHCR-238: A Large-Scale Dataset for Amharic Handwriting Deep Learning,Mohammed Ayalew Belay,Talks and panels,,africa2026.txt
+2,2026,talk,"Guidance, Not Adaptation: What Makes an Open Text-to-Music Model Sing isiZulu",Gideon Gyimah,Talks and panels,,africa2026.txt
+2,2026,talk,Resource-Efficient Anti-Money Laundering Detection: A Tabular Machine Learning Study for Compute-Constrained African Financial Systems,Rutvi Patel,Talks and panels,,africa2026.txt
+2,2026,talk,Decolonizing Digital Sovereignty: An Operational Framework and Policy Analysis of AI Governance in Sub-Saharan Africa,Teganmosibineba Jegede,Talks and panels,,africa2026.txt
+2,2026,talk,"Beyond Pilot Deployments: Why AI Imaging Diagnostics in Africa Needs Shared Data Infrastructure, Not More One-Off Models",Comfort Oyindamola Akanni,Talks and panels,,africa2026.txt
+2,2026,talk,SovereignRAG-Eval: Compute- and Sovereignty-Aware Offline-to-Online Retrieval Evaluation,Karthik Chandrasekaran,Talks and panels,,africa2026.txt
+2,2026,talk,PidginAirAlert: Domain NLP for Community Soot and Health Alerts in Nigerian Pidgin,Israel Odeajo,Talks and panels,,africa2026.txt
+2,2026,talk,When Confounds Explain the Eect: Auditing Genre and Artist Entanglement in a Multilingual Nigerian Song Corpus,Sakinat Folorunso,Talks and panels,,africa2026.txt
+2,2026,talk,Alignment Is Not Separation: Two Geometric Axes of Cross-Lingual Sentiment Representation in a Multilingual LLM,Sai Adith Prakash,Talks and panels,,africa2026.txt
+2,2026,talk,Comparing Scoring Signals for Gaussian Coreset Selection Across Visual Benchmarks,Aryaman R Midha,Talks and panels,,africa2026.txt
+2,2026,talk,MITIGATING ISSUES CAUSED BY DEVICE DROPOUT IN KNOWLEDGE DISTILLATION BASED FEDERATED LEARNING,Eyerusalem Bante,Talks and panels,,africa2026.txt
+2,2026,talk,Early Detection of Hypertensive Disorders of Pregnancy in Sub-Saharan African Women: A Multi-Model Machine Learning Approach,Grace Muthoni Kaimburi,Talks and panels,,africa2026.txt
+2,2026,talk,Modeling Outage Substitution for Robust Reinforcement Learning in Traffic Signal Control,Salim Oyinlola,Talks and panels,,africa2026.txt
+2,2026,talk,How Few Sensors Are Enough? Toward Efficient Sensor Selection for Remaining Useful Life Prediction,David Dada,Talks and panels,,africa2026.txt
+2,2026,talk,"LLMs as Instruments of Statecraft: Digital Silk Roads, Export Controls, and the Geopolitical Risks of AI for Africa",Soumya Banerjee,Talks and panels,,africa2026.txt
+2,2026,talk,Whose Right to Define? Machine-Assisted Framing Analysis of Epistemic Authority in Nigeria's 2025 Genocide Discourse,Mohammed A Taiye,Talks and panels,,africa2026.txt
+2,2026,talk,Beyond the Prompt: Re-examining the Determinants of Large Language Model Output Quality in 2026,Pearl Denedo,Talks and panels,,africa2026.txt
+2,2026,talk,Compute What the Task Needs: Operational Decision Frontiers Beyond Raw Scale,Ronald Katende,Talks and panels,,africa2026.txt
+2,2026,talk,Compact Amharic OCR: Evaluation on Unseen Writers in the Fidel Dataset,Boniface Chukwuemeka Godwin,Talks and panels,,africa2026.txt
+2,2026,talk,"What Drives Smallholder Yields in Tanzania? An Interpretable Machine Learning Analysis of Inputs, Climate Shocks, and the Gender Yield Gap",Milliam Rukanda,Talks and panels,,africa2026.txt
+2,2026,talk,"Guidance, Not Adaptation: What Makes an Open Text-to-Music Model Sing isiZulu",Gideon Gyimah,Talks and panels,,africa2026.txt
+2,2026,talk,SovereignRAG-Eval: Compute- and Sovereignty-Aware Offline-to-Online Retrieval Evaluation,Karthik Chandrasekaran,Talks and panels,,africa2026.txt
+2,2026,talk,"Differentiation at Scale: A Curriculum-Aligned, Offline-First Retrieval System for Overcrowded Classrooms in Rwanda",Gentille Uwera,Talks and panels,,africa2026.txt
+2,2026,session,Organizers,,,,africa2026.txt
+2,2026,talk,Organizing committee,Udunna Anazodo (organizer); Maruf Adewole (organizer); Lukman E. Ismaila (organizer),Organizers,,africa2026.txt

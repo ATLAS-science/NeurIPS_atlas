@@ -1,0 +1,23 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,Take 5: Interpretable Image Classification with a Handful of Features,Thomas Norrenbrock; Marco Rudolph; Bodo Rosenhahn,,,tea2022.txt
+1,2022,paper,Characterising the Robustness of Reinforcement Learning for Continuous Control using Disturbance Injection,Catherine Glossop; Jacopo Panerati; Amrit Krishnan; Zhaocong Yuan; Angela Schoellig,,,tea2022.txt
+1,2022,paper,MAFEA: Multimodal Attribution Framework for Embodied AI,Vidhi Jain; Jayant Sravan Tamarapalli; Sahiti Yerramilli; Yonatan Bisk,,,tea2022.txt
+1,2022,paper,Sim-to-Lab-to-Real: Safe Reinforcement Learning with Shielding and Generalization Guarantees,Kai-Chieh Hsu; Allen Z. Ren; Duy Nguyen; Anirudha Majumdar; Jaime Fisac,,,tea2022.txt
+1,2022,paper,Addressing Mistake Severity in Neural Networks with Semantic Knowledge,Victoria Helus; Nathan Vaska; Natalie Abreu,,,tea2022.txt
+1,2022,paper,To Explain or Not to Explain: A Study on the Necessity of Explanations for Autonomous Vehicles,Yuan Shen; Shanduojiao Jiang; Yanlin Chen; Katherine Driggs-Campbell,,,tea2022.txt
+1,2022,paper,Post-Hoc Attribute-Based Explanations for Recommender Systems,Sahil Verma; Anurag Beniwal; Narayanan Sadagopan; Arjun Seshadri,,,tea2022.txt
+1,2022,paper,Dynamic Efficient Adversarial Training Guided by Gradient Magnitude,Fu Wang; Yanghao Zhang; Wenjie Ruan; Yanbin Zheng,,,tea2022.txt
+1,2022,paper,A Theory of Learning with Competing Objectives and User Feedback,Pranjal Awasthi; Corinna Cortes; Yishay Mansour; Mehryar Mohri,,,tea2022.txt
+1,2022,paper,A Framework for Generating Dangerous Scenes for Testing Robustness,Shengjie Xu; Lan Mi; Leilani Gilpin,,,tea2022.txt
+1,2022,paper,What Makes a Good Explanation?: A Unified View of Properties of Interpretable ML,Varshini Subhash; Zixi Chen; Marton Havasi; Weiwei Pan; Finale Doshi-Velez,,,tea2022.txt
+1,2022,session,Talks and panels,,,,tea2022.txt
+1,2022,talk,Trustworthy Robots for Human-Robot Interaction,Harold Soh,Talks and panels,,tea2022.txt
+1,2022,talk,Towards Safe Model-based Reinforcement Learning,Felix Berkenkamp,Talks and panels,,tea2022.txt
+1,2022,talk,Scenario Generation via Quality Diversity for Trustworthy AI,Stefanos Nikolaidis,Talks and panels,,tea2022.txt
+1,2022,talk,Failure Identification for Semi- and Unstructured Robot Environments,Katherine Driggs-Campbell,Talks and panels,,tea2022.txt
+1,2022,talk,Progress and Challenges in Learning Control Certificates in Large-scale Autonomy,Chuchu Fan,Talks and panels,,tea2022.txt
+1,2022,talk,Explainable Interactive Learning for Human-Robot Teaming,Matthew Gombolay,Talks and panels,,tea2022.txt
+1,2022,talk,Providing Intelligible Explanations in Autonomous Driving,Daniel Omeiza,Talks and panels,,tea2022.txt
+1,2022,panel,Panel Discussion,Chuchu Fan; Stefanos Nikolaidis; Katherine Driggs-Campbell; Matthew Gombolay; Daniel Omeiza,Talks and panels,,tea2022.txt
+1,2022,session,Organizers,,,,tea2022.txt
+1,2022,talk,Organizing committee,Chen Tang (organizer); Karen Leung (organizer); Leilani Gilpin (organizer); Jiachen Li (organizer); Changliu Liu (organizer),Organizers,,tea2022.txt

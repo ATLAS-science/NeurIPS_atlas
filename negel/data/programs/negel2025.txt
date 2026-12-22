@@ -1,0 +1,37 @@
+# NEGEL 2025, held with NeurIPS 2025
+# source: https://neurips.cc/virtual/2025/workshop/109582 (read 2026-12-22)
+Extracting information from fine-tuned weights | Nan Chen {Nan Chen Dblpfhxgbae}; Hayden Helm {Hayden Helm Dblpedixbcii}; Youngser Park {Youngser Park Dblpjcxdadi}; Carey E Priebe {Carey E Priebe Dblpdcxcghh}; Soledad Villar {Soledad Villar Dblpbfaxgfcc}
+RL's Razor: Why On-Policy Reinforcement Learning Forgets Less | Idan Shenfeld {Idan Shenfeld Dblpdbjxeiea}; Jyo Pari; Pulkit Agrawal {Pulkit Agrawal Dblpbejxcghcyb}
+Differentiable Lifting for Topological Neural Networks | Jorge Franco {Jorge Franco Dblpdibxcijf}; Gabriel Duarte {Gabriel Duarte Dblpeeexhdfc}; Alexander Nikitin {Alexander Nikitin Dblpdcaxgjdh}; Moacir Ponti {Moacir Ponti Dblpgjxfidg}; Diego Mesquita {Diego Mesquita Dblpbgdxecjd}; Amauri Souza {Amauri Souza Dblpbdbxddfc}
+CAT: Curvature-Adaptive Transformers for Geometry-Aware Learning | Ryan Lin {Ryan Lin Dblpdijxddbg}; Siddhartha Ojha {Siddhartha Ojha Dblpdijxddaa}; Nicholas Bai {Nicholas Bai Dblpdhcxeacg}
+Any-Subgroup Equivariant Networks via Symmetry Breaking | Abhinav Goel {Abhinav Goel Dblpbcexcjbe}; Derek Lim {Derek Lim Dblpcghxfedd}; Hannah Lawrence {Hannah Lawrence Dblpcfbxfehe}; Stefanie Jegelka {Stefanie Jegelka Dblpdixhaad}; Teresa Huang {Teresa Huang Dblpchhxgdfg}
+Attentive Multi-Channel Molecular Representation in Drug–Target Affinity Prediction | Ming Shen; Yijingxiu Lu {Yijingxiu Lu Dblpdcbxbhie}; Boyu Feng {Boyu Feng Dblpbhbxabeg}; Irwin King {Irwin King Dblpkxirwinking}
+Memorization-Compression Cycles Improve Generalization | Fangyuan Yu {Fangyuan Yu Dblpjaxhhcg}
+CoPE: A Lightweight Complex Positional Encoding | Avinash Amballa {Avinash Amballa Dblpddexhgdg}
+HypBench: Hyperbolic Benchmark for Graph Neural Network Performance | Roya Aliakbarisani {Roya Aliakbarisani Dblpcdgxfjdg}; Robert Jankowski {Robert Jankowski Dblpaexebib}; M. Serrano {M. Serrano Dblpjcxbfhf}; Marian Boguña {Marian Boguña Dblpffxech}
+Towards Intrinsic Topology Search: Differentiable Isomap Application | Julia Borisova {Julia Borisova Dblpdgdxhgca}; Alexander Hvatov {Alexander Hvatov Dblpccixjcfh}
+ONG: Orthogonal Natural Gradient Descent | Yajat Yadav {Yajat Yadav Dblpebfxfabd}; Patrick Mendoza {Patrick Mendoza Dblpebfxadji}; Jathin Korrapati {Jathin Korrapati Dblpdfaxjejh}
+Geometry-Aware Backdoor Attacks: Leveraging Curvature in Hyperbolic Embeddings | Ali Baheri {Ali Baheri Dblpbggxdfjc}
+Hyperbolic Residual Quantization: Discrete Representations for Data with Latent Hierarchies | Piotr Piękos {Piotr Piękos Dblpbcdxacaf}; Subhradeep Kayal {Subhradeep Kayal Dblpbecxeccc}; Alexandros Karatzoglou {Alexandros Karatzoglou Dblpajxdjjg}
+Johnson-Lindenstrauss Lemma Beyond Euclidean Geometry | Chengyuan Deng {Chengyuan Deng Dblpcegxegeg}; Jie Gao {Jie Gao Dblpgxjiegao}; Kevin Lu {Kevin Lu Dblpbhxiibd}; Feng Luo {Feng Luo Dblplxfengluoc}; Cheng Xin {Cheng Xin Dblpbgixijhc}
+HyperHELM: Hyperbolic Hierarchy Encoding for mRNA Language Modeling | Max van Spengler {Max van Spengler Dblpdccxgfga}; Artem Moskalev {Artem Moskalev Dblpchaxiddg}; Tommaso Mansi {Tommaso Mansi Dblpghxdjf}; Mangal Prakash {Mangal Prakash Dblpbfgxaffj}; Rui Liao {Rui Liao Dblpcbxddcc}
+Biological Pathway Informed Models with Graph Attention Networks (GATs) | Gavin Wong {Gavin Wong Dblpcijxaajb}; Ping Ho {Ping Ho Dblpebhxbebb}; Ivan Yeung {Ivan Yeung Dblpebhxaijg}; Ka Chun Cheung {Ka Chun Cheung Dblpbgfxbaij}; Simon See {Simon See Dblpgcxgfeh}
+AQuaMaM: An Autoregressive, Quaternion Manifold Model for Rapidly Estimating Complex SO(3) Distributions | Michael A. Alcorn {Michael A. Alcorn Dblpcdaxiaea}
+Riemannian Fuzzy K-Means on Product Manifolds | Jinghui Yuan {Jinghui Yuan Dblpchixihib}; Zhuo Liu; Feiping Nie {Feiping Nie Dblpiaxfhff}
+A geometric framework for momentum-based optimizers for low-rank training | Steffen Schotthöfer {Steffen Schotthöfer Dblpcjfxigdj}; Timon Klein {Timon Klein Dblpebaxejji}; Jonas Kusch {Jonas Kusch Dblpcdgxaejd}
+SphereEdit: Geometric Control for Composable Diffusion-Based Image Editing | Salamata Konate {Salamata Konate Dblpcjdxhadh}; Hassan Hamidi {Hassan Hamidi Dblpebaxeifh}; Elham Dolatabadi {Elham Dolatabadi Dblpbiixdiag}; Frank Rudzicz {Frank Rudzicz Dblpdgxgfaf}; Laleh Seyyed-Kalantari {Laleh Seyyed-Kalantari Dblpcgaxafhg}
+@session Talks and panels |
+@invited Talk | Bo Xiong {Bo Xiong Dblpgexegecyb}
+@invited Talk | Smita Krishnaswamy {Smita Krishnaswamy Dblphexcefh}
+@invited Talk | Pascal Mettes {Pascal Mettes Dblpbehxeaai}
+@invited Prof. Philip S. Yu | Philip S Yu {Philip S Yu Dblpyxphilipsyu}
+@invited Talk | Lucas Vinh Tran {Lucas Vinh Tran Dblpcecxhiib}
+@talk When Curvature Beats Dimension: Euclidean Limits and Hyperbolic Design Rules for Trees | Sarwesh Rauniyar {Sarwesh Rauniyar Dblpecexfcad}
+@talk Contrastive MIM: A Contrastive Mutual Information Framework for Unified Generative and Discriminative Representation Learning | Micha Livne {Micha Livne Dblpacxifdf}
+@talk GLASS: A Differentiable Geometric Alignment Layer on Manifolds and Graphs via Learned Slices and Soft Optimal Transport | Nizar Benbouchta
+@talk Boundary Guidance for Efficient 3D CT Vision–Language Reasoning | Soo Kim
+@talk The Geometry of Thought | Kalyan Cherukuri {Kalyan Cherukuri Dblpeafxhfhe}
+@talk Quantum-Inspired Complex Transformers: Resolving the Fundamental Algebraic Ambiguity for Enhanced Neural Representations | Bhargav Patel {Bhargav Patel Dblpdaxbbfdc}
+@talk New Geometric Primitives for Machine Reasoning | Peihao Wang {Peihao Wang Dblpcdjxeahf}
+@session Organizers |
+@talk Organizing committee | Menglin Yang {Menglin Yang Dblpcejxifebyb} [organizer]; Neil He {Neil He Dblpdjfxacbh} [organizer]; Yifei Zhang {Yifei Zhang Dblpffxfcgg} [organizer]; Weikang Qiu {Weikang Qiu Dblpddgxbjdg} [organizer]; Ngoc Bui {Ngoc Bui Dblpdbcxgibb} [organizer]; Jiahong Liu {Jiahong Liu Dblpifxhcghyb} [organizer]; Melanie Weber {Melanie Weber Dblpbfdxffcd} [organizer]; Rex Ying {Rex Ying Dblpbhdxfcic} [organizer]

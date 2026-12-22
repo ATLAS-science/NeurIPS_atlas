@@ -1,0 +1,30 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,GPU-enabled large-scale optimization using randomized linear algebra,Pratik Rathore; Zachary Frangella; Parth Nobel; Xuning Hu; Madeleine Udell,,,scaleopt2025.txt
+1,2025,paper,PRIME-RL: Async & Decentralized RL Training at Scale,Mika Senghaas; Fares Obeid; sami jaghouar; William Brown; Jack Min Ong; Andrew Baker; Justus Mattern; Daniel Auras; Jannik Straube; Manveer Basra; Aiman Ismail; Johannes Hagemann,,,scaleopt2025.txt
+1,2025,paper,AlphaOPT: Formulating Optimization Programs with Self-Improving LLM Experience Library,Minwei Kong; Ao Qu; Xiaotong Guo; Wenbin Ouyang; Chonghe Jiang; Han Zheng; Yining Ma; Dingyi Zhuang; Yuhan Tang; Junyi Li; Hai Wang; Cathy Wu; Jinhua Zhao,,,scaleopt2025.txt
+1,2025,paper,Alternative Learning Architecture for Solving AC-OPF via Supervised Relaxation and Cross Encoder,Hien Thanh Doan; Keunju Song; Kibaek Kim; Hongseok Kim,,,scaleopt2025.txt
+1,2025,paper,Forking Sequences,Willa Potosnak; Malcolm Wolff; Boris Oreshkin; Mengfei Cao; Michael Mahoney; Dmitry Efimov; Kin Gutierrez,,,scaleopt2025.txt
+1,2025,paper,PEPFlow: A Python Library for the Workflow of Performance Estimation of Optimization Algorithms,Jaewook J. Suh; Bicheng Ying; Xin Jiang; Edward Duc Hien Nguyen,,,scaleopt2025.txt
+1,2025,paper,MPAX: Mathematical Programming in JAX,Haihao Lu; Zedong Peng; Jinwen Yang,,,scaleopt2025.txt
+1,2025,paper,MID-L: Matrix-Interpolated Dropout Layer with Layer-wise Neuron Selection,Pouya Shaeri; Ariane Middel,,,scaleopt2025.txt
+1,2025,paper,A Flow-Based Solver for Large-Scale Combinatorial Optimization,Alexander Souza; Lucien Kern; Tiago Matos; Kai Schärer; Tristan Koning,,,scaleopt2025.txt
+1,2025,paper,ZeroShotOpt: Towards Zero-Shot Pretrained Models for Efficient Black-Box Optimization,Jamison Meindl; Yunsheng Tian; Tony Cui; Veronika Thost; Zhang-Wei Hong; Johannes Peter Dürholt; Jie Chen; Wojciech Matusik; Mina Konakovic Lukovic,,,scaleopt2025.txt
+1,2025,paper,AdamHD: Decoupled Huber Decay Regularization for Language Model Pre-Training,Fuming Guo; Yingfang Fan,,,scaleopt2025.txt
+1,2025,paper,GPU-based Split algorithm for Large-Scale CVRPSD,Jingyi Zhao; Linxin Yang; Haohua ZHANG; Tian Ding,,,scaleopt2025.txt
+1,2025,paper,Learning to optimize over linearly convergent algorithms: gotta characterize 'em all,Andrea Martin; Ian Manchester; Luca Furieri,,,scaleopt2025.txt
+1,2025,paper,Deterministic Continuous Replacement: Fast and Stable Module Replacement in Pretrained Transformers,Rowan Bradbury; Aniket Srinivasan Ashok; Sai Kasanagottu; Gunmay Jhingran; Shuai Meng,,,scaleopt2025.txt
+1,2025,paper,GPU Implementation of Second-Order Linear and Nonlinear Programming Solvers,Alexis Montoison; François Pacaud; Sungho Shin; Mihai Anitescu,,,scaleopt2025.txt
+1,2025,paper,GPU-Accelerated Primal Heuristics for Mixed Integer Programming,Akif Çördük; Piotr Sielski; Alice Boucher; Kumar Aatish,,,scaleopt2025.txt
+1,2025,paper,Quantum-Inspired Tensor Network Methods for Quadratic Unconstrained Binary Optimization,Iago de Freitas; João Souza; David Bernal Neira,,,scaleopt2025.txt
+1,2025,paper,Entropy regularized subgame solving sequential Bayesian games with public actions,Sobhan Mohammadpour; Samuel Sokota; Brandon Kaplowitz; Zico Kolter; Noam Brown; Gabriele Farina,,,scaleopt2025.txt
+1,2025,paper,Quantum-Inspired Hamiltonian Descent for Mixed-Integer Quadratic Programming,Shreya Chaudhary; Jinglei Cheng; Samuel Kushnir; Jiaqi Leng; Pengyu Liu; Yuxiang Peng; Hanrui Wang; Xiaodi Wu,,,scaleopt2025.txt
+1,2025,paper,On the Expressivity of GNN for Solving Second Order Cone Programming,Ruizhe Li; Enming Liang; Minghua Chen,,,scaleopt2025.txt
+1,2025,paper,Nonlinear Optimization with GPU-Accelerated Neural Network Constraints,Robert Parker; Oscar Dowson; Nicole LoGiudice; Manuel Garcia; Russell Bent,,,scaleopt2025.txt
+1,2025,session,Talks and panels,,,,scaleopt2025.txt
+1,2025,talk,GPU-accelerated Quadratic Conic Solvers,Danny Tse,Talks and panels,,scaleopt2025.txt
+1,2025,talk,An Overview of GPU-Based First-Order Methods for Linear Programming and Beyond,Haihao Lu,Talks and panels,,scaleopt2025.txt
+1,2025,talk,On meta prompt optimization and coding agents,Brandon Amos,Talks and panels,,scaleopt2025.txt
+1,2025,talk,Accelerating Parametric Convex Optimization: Design and Verification of First-Order Methods,Bartolomeo Stellato,Talks and panels,,scaleopt2025.txt
+1,2025,talk,Automation in Optimization: Enhancing Decomposition for Proximal and CPU/GPU-Parallel Methods,Wotao Yin,Talks and panels,,scaleopt2025.txt
+1,2025,session,Organizers,,,,scaleopt2025.txt
+1,2025,talk,Organizing committee,Parth Nobel (organizer); Fangzhao Zhang (organizer); Maximilian Schaller (organizer); Alexandre Amice '' (organizer); Tobia Marcucci (organizer); Tetiana Parshakova (organizer); Stephen Boyd (organizer),Organizers,,scaleopt2025.txt

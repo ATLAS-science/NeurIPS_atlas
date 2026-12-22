@@ -1,0 +1,57 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,Achievements and Challenges Part 1/2,Dimitris Vlitas; Dino Oglic,,,synthdata2022.txt
+1,2022,paper,Achievements and Challenges Part 2/2,Zhaozhi Qian; Tucker Balch; Sergul Aydore,,,synthdata2022.txt
+1,2022,session,Talks and panels,,,,synthdata2022.txt
+1,2022,invited,", Differentially Private Learning with Margin Guarantees",Mehryar Mohri,Talks and panels,,synthdata2022.txt
+1,2022,invited,SDMetrics: Evaluating Synthetic Data,Kalyan Veeramachaneni,Talks and panels,,synthdata2022.txt
+1,2022,invited,", Synthetic medical data – needed to bring ML in medicine up to speed?",Carsten Utoft Niemann,Talks and panels,,synthdata2022.txt
+1,2022,invited,", The Fifth Paradigm of Scientific Discovery",Max Welling,Talks and panels,,synthdata2022.txt
+1,2022,invited,", Privacy-Preserving Data Synthesis for General Purposes",Bo Li,Talks and panels,,synthdata2022.txt
+1,2022,panel,Privacy Panel,Mario Fritz; Katrina Ligett; Vamsi Potluru; Shuai Tang,Talks and panels,,synthdata2022.txt
+1,2022,panel,Fairness Panel,Freedom Gumedze; Rachel Cummings; Bo Li; Robert Tillman; Edward Choi,Talks and panels,,synthdata2022.txt
+1,2022,session,Organizers,,,,synthdata2022.txt
+1,2022,talk,Organizing committee,Mihaela van der Schaar (organizer); Zhaozhi Qian (organizer); Sergul Aydore (organizer); Dimitris Vlitas (organizer); Dino Oglic (organizer); Tucker Balch (organizer),Organizers,,synthdata2022.txt
+2,2023,paper,Effective Data Augmentation With Diffusion Models,Brandon Trabucco; Kyle Doherty; Max Gurinas; Russ Salakhutdinov,,,synthdata2023.txt
+2,2023,paper,Improving fairness for spoken language understanding in atypical speech with Text-to-Speech,Helin Wang; Venkatesh Ravichandran; Milind Rao; Becky Lammers; Myra J. Sydnor; Nicholas Maragakis; Ankur Butala; Jayne Zhang; Lora Clawson; Victoria Chovaz; Laureano Moro-Velazquez,,,synthdata2023.txt
+2,2023,paper,Size Matters: Large Graph Generation with HiGGs,Alex O. Davies; Nirav Ajmeri; Telmo Silva Filho,,,synthdata2023.txt
+2,2023,paper,Generating Medical Instructions with Conditional Transformer,Samuel Belkadi; Nicolo Micheletti; Lifeng Han; Warren Del-Pinto; Goran Nenadic,,,synthdata2023.txt
+2,2023,paper,$\mathbb{S}$ci$\mathbb{F}$ix: Outperforming GPT3 on Scientific Factual Error Correction,Dhananjay Ashok; Atharva Kulkarni; Hai Pham; Barnabas Poczos,,,synthdata2023.txt
+2,2023,paper,Knowledge-based in silico models and dataset for the comparative evaluation of mammography AI,Elena Sizikova; Niloufar Saharkhiz; Diksha Sharma; Miguel Lago; Berkman Sahiner; Jana Delfino; Aldo Badano,,,synthdata2023.txt
+2,2023,paper,Knowledge-Infused Prompting Improves Clinical Text Generation with Large Language Models,Ran Xu; Hejie Cui; Yue Yu; Xuan Kan; Wenqi Shi; Yuchen Zhuang; Wei Jin; Joyce Ho; Carl Yang,,,synthdata2023.txt
+2,2023,paper,Improving Code Style for Accurate Code Generation,Naman Jain; Tianjun Zhang; Wei-Lin Chiang; Joseph Gonzalez; Koushik Sen; Ion Stoica,,,synthdata2023.txt
+2,2023,paper,GeMQuAD : Generating Multilingual Question Answering Datasets from Large Language Models using Few Shot Learning,Amani Namboori; Shivam Mangale; Andy Rosenbaum; Saleh Soltan,,,synthdata2023.txt
+2,2023,paper,EDGE++: Improved Training and Sampling of EDGE,Xiaohui Chen; Mingyang Wu; Liping Liu,,,synthdata2023.txt
+2,2023,paper,Conditional Generative Modeling for High-dimensional Marked Temporal Point Processes,Zheng Dong; Zekai Fan; Shixiang Zhu,,,synthdata2023.txt
+2,2023,paper,Synthetic Data Generation for Scarce Road Scene Detection Scenarios,Dipika Khullar; Yash Shah; Ninadkulamz; Negin Sokhandan,,,synthdata2023.txt
+2,2023,paper,Stable Diffusion For Aerial Object Detection,Yanan Jian; FUXUN YU; Simranjit Singh; Dimitrios Stamoulis,,,synthdata2023.txt
+2,2023,paper,INTAGS: Interactive Agent-Guided Simulation,Song Wei; Andrea Coletta; Svitlana Vyetrenko; Tucker Balch,,,synthdata2023.txt
+2,2023,paper,CALICO: Conversational Agent Localization via Synthetic Data Generation,Andy Rosenbaum; Ershad Banijamali; Christopher DiPersio; Pegah Kharazmi; Pan Wei; Lu Zeng; Gokmen Oz; Wael Hamza; Clement Chung; Karolina Owczarzak; Fabian Triefenbach,,,synthdata2023.txt
+2,2023,paper,AutoDiff: combining Auto-encoder and Diffusion model for tabular data synthesizing,Namjoon Suh; Xiaofeng Lin; Din-Yin Hsieh; Mehrdad Honarkhah; Guang Cheng,,,synthdata2023.txt
+2,2023,paper,Towards Effective Synthetic Data Sampling for Domain Adaptive Pose Estimation,Isha Dua; Arjun Sharma; Shuaib Ahmed; Rahul Tallamraju,,,synthdata2023.txt
+2,2023,paper,Fair Wasserstein Coresets,Zikai Xiong; Niccolo Dalmasso; Vamsi Potluru; Tucker Balch; Manuela Veloso,,,synthdata2023.txt
+2,2023,paper,Continuous Diffusion for Mixed-Type Tabular Data,Markus Mueller; Kathrin Gruber; Dennis Fok,,,synthdata2023.txt
+2,2023,paper,Balancing the Picture: Debiasing Vision-Language Datasets with Synthetic Contrast Sets,Brandon Smith; Miguel Farinha; Siobhan Mackenzie Hall; Hannah Rose Kirk; Aleksandar Shtedritski; Max Bain,,,synthdata2023.txt
+2,2023,paper,Harnessing Synthetic Datasets: The Role of Shape Bias in Deep Neural Network Generalization,Elior Benarous; Sotiris Anagnostidis; Luca Biggio; Thomas Hofmann,,,synthdata2023.txt
+2,2023,paper,Carpe Diem: On the Evaluation of World Knowledge in Lifelong Language Models,Yujin Kim; Jaehong Yoon; Seonghyeon Ye; Sung Ju Hwang; Se-Young Yun,,,synthdata2023.txt
+2,2023,paper,Learning to Place Objects into Scenes by Hallucinating Scenes around Objects,Lu Yuan; James Hong; Vishnu Sarukkai; Kayvon Fatahalian,,,synthdata2023.txt
+2,2023,paper,Evaluating VLMs for Property-Specific Annotation of 3D Objects,Rishabh Kabra; Loic Matthey; Alexander Lerchner; Niloy Mitra,,,synthdata2023.txt
+2,2023,paper,Strong statistical parity through fair synthetic data,Ivona Krchova; Michael Platzer; Paul Tiwald,,,synthdata2023.txt
+2,2023,paper,On the Limitation of Diffusion Models for Synthesizing Training Datasets,Shin'ya Yamaguchi; Takuma Fukuda,,,synthdata2023.txt
+2,2023,paper,STAR: Improving Low-Resource Information Extraction by Structure-to-Text Data Generation with Large Language Models,Mingyu Derek Ma; Xiaoxuan Wang; Po-Nien Kung; P. Jeffrey Brantingham; Nanyun Peng; Wei Wang,,,synthdata2023.txt
+2,2023,paper,Feedback-guided Data Synthesis for Imbalanced Classification,Reyhane Askari Hemmat; Mohammad Pezeshki; Florian Bordes; Michal Drozdzal; Adriana Romero,,,synthdata2023.txt
+2,2023,paper,Synthetic Imitation Edit Feedback for Factual Alignment in Clinical Summarization,Prakamya Mishra; Zonghai Yao; shuwei chen; Beining Wang; Rohan Mittal; Hong Yu,,,synthdata2023.txt
+2,2023,paper,Privacy Measurements in Tabular Synthetic Data: State of the Art and Future Research Directions,Alexander Boudewijn; Andrea Filippo Ferraris; Daniele Panfilo; Vanessa Cocca; Sabrina Zinutti; Karel De Schepper; Carlo Chauvenet,,,synthdata2023.txt
+2,2023,paper,On Consistent Bayesian Inference from Synthetic Data,Ossi Räisä; Joonas Jälkö; Antti Honkela,,,synthdata2023.txt
+2,2023,paper,Differentially Private Synthetic Data via Foundation Model APIs 1: Images,Zinan Lin; Sivakanth Gopi; Janardhan Kulkarni; Harsha Nori; Sergey Yekhanin,,,synthdata2023.txt
+2,2023,paper,Synthetic Health-related Longitudinal Data with Mixed-type Variables Generated using Diffusion Models,Nicholas Kuo; Louisa Jorm; Sebastiano Barbieri,,,synthdata2023.txt
+2,2023,paper,Diffusion-based Semantic-Discrepant Outlier Generation for Out-of-Distribution Detection,Suhee Yoon; Sanghyu Yoon; Hankook Lee; Sangjun Han; Ye Seul Sim; Kyungeun Lee; Hyeseung Cho; Woohyung Lim,,,synthdata2023.txt
+2,2023,session,Talks and panels,,,,synthdata2023.txt
+2,2023,talk,"Synthetic Data: Charting New Research Frontiers, Maximizing Impact, and Cultivating Collaborative Communities",Mihaela van der Schaar,Talks and panels,,synthdata2023.txt
+2,2023,talk,Generating health records,Edward Choi,Talks and panels,,synthdata2023.txt
+2,2023,talk,Privacy and Synthetic data,Antti Honkela,Talks and panels,,synthdata2023.txt
+2,2023,talk,Diversity and Synthetic data,Adji Bousso Dieng,Talks and panels,,synthdata2023.txt
+2,2023,talk,Generative Agents: Interactive Simulacra,Michael Bernstein,Talks and panels,,synthdata2023.txt
+2,2023,talk,Generating Privacy-Preserving Longitudinal Synthetic Data,Robin van Hoorn,Talks and panels,,synthdata2023.txt
+2,2023,panel,Panel Discussion,Danielle Belgrave; Cem Tekin; Robert Tillman; Megan Gibbs; Dino Oglic; Rudi Agius; Panagiota Konstantinou,Talks and panels,,synthdata2023.txt
+2,2023,session,Organizers,,,,synthdata2023.txt
+2,2023,talk,Organizing committee,Sergul Aydore (organizer); Zhaozhi Qian (organizer); Mihaela van der Schaar (organizer),Organizers,,synthdata2023.txt

@@ -1,0 +1,74 @@
+# PriML 2020, held with NeurIPS 2020
+# source: https://neurips.cc/virtual/2020/workshop/16150 (read 2026-12-22)
+Training Production Language Models without Memorizing User Data | Swaroop Ramaswamy {Swaroop Ramaswamy Dblpcecxjcji}; Om Thakkar {Om Thakkar Dblpbggxbhah}
+Towards General-purpose Infrastructure for Protecting Scientific Data Under Study | Andrew Trask {Andrew Trask Dblpbgexfhig}; Kritika Prakash {Kritika Prakash Dblpcgexiiab}
+Robust and Private Learning of Halfspaces | Badih Ghazi {Badih Ghazi Dblpbcfxcbde}; Ravi Kumar {Ravi Kumar Dblpkxravikumar}; Pasin Manurangsi {Pasin Manurangsi Dblpbddxcafj}; Thao Nguyen {Thao Nguyen Dblphhxcjcc}
+Generative Adversarial User Privacy in Lossy Single-Server Information Retrieval | Chung-Wei Weng {Chung-Wei Weng Dblpbfixchaf}; Yauhen Yakimenka {Yauhen Yakimenka Dblpbffxaade}; Hsuan-Yin Lin {Hsuan-Yin Lin Dblpbdexjhif}; Eirik Rosnes {Eirik Rosnes Dblpjgxgcgd}; Jörg Kliewer {Jörg Kliewer Dblpdjxehcb}
+Privacy Preserving Chatbot Conversations | Debmalya Biswas {Debmalya Biswas Dblpjdxbfed}
+Distributed Differentially Private Averaging with Improved Utility and Robustness to Malicious Parties | César Sabater {César Sabater Dblpcghxffgi}; Aurélien Bellet {Aurélien Bellet Dblpgbxiabh}; Jan Ramon {Jan Ramon Dblpdixjaa}
+Secure Medical Image Analysis with CrypTFlow | Javier Alvarez-Valle {Javier Alvarez-Valle Dblpcibxhadh}; Pratik Bhatu {Pratik Bhatu Dblpcbaxcfig}; Nishanth Chandran {Nishanth Chandran Dblphhxfgbg}; Divya Gupta {Divya Gupta Dblpggxbbehhyb}; Aditya V. Nori {Aditya V. Nori Dblpnxadityavnori}; Aseem Rastogi {Aseem Rastogi Dblpibxbaiaj}; Mayank Rathee {Mayank Rathee Dblpddxcbafyc}; Rahul Sharma {Rahul Sharma Dblpccxiegyb}; Shubham Ugare {Shubham Ugare Dblpcchxdabe}
+Individual Privacy Accounting via a Rényi Filter | Vitaly Feldman {Vitaly Feldman Dblpghxbbgc}; Tijana Zrnic {Tijana Zrnic Dblpbiixeedh}
+Hiding Among the Clones: A Simple and Nearly Optimal Analysis of Privacy Amplification by Shuffling | Vitaly Feldman {Vitaly Feldman Dblpghxbbgc}; Audra McMillan {Audra McMillan Dblpbhjxcgcg}; Kunal Talwar {Kunal Talwar Dblpagxdgjg}
+Local Differentially Private Regret Minimization in Reinforcement Learning | Evrard Garcelon {Evrard Garcelon Dblpccdxehgi}; Vianney Perchet {Vianney Perchet Dblpidxhdji}; Ciara Pike-Burke {Ciara Pike-Burke Dblpcacxbcgd}; Matteo Pirotta {Matteo Pirotta Dblpbdhxdcej}
+SWIFT: Super-fast and Robust Privacy-Preserving Machine Learning | Nishat Koti {Nishat Koti Dblpbgaxdicf}; Mahak Pancholi {Mahak Pancholi Dblpcgfxfjha}; Arpita Patra {Arpita Patra Dblpgexdbgj}; Ajith Suresh {Ajith Suresh Dblpbihxfgjb}
+Differentially Private Stochastic Coordinate Descent | Georgios Damaskinos {Georgios Damaskinos Dblpcaaxcefj}; Celestine Mendler-Dünner {Celestine Mendler-Dünner Dblpbhgxffbb}; Rachid Guerraoui {Rachid Guerraoui Dblpgxrachidguerraoui}; Nikolaos Papandreou {Nikolaos Papandreou Dblpgfxghed}; Thomas P. Parnell {Thomas P. Parnell Dblpjbxbhgi}
+MP2ML: A Mixed-Protocol Machine LearningFramework for Private Inference | Fabian Boemer {Fabian Boemer Dblpcbcxehih}; Rosario Cammarota {Rosario Cammarota Dblpbexjjch}; Daniel Demmler {Daniel Demmler Dblpbeixbffg}; Thomas Schneider {Thomas Schneider Dblpagxdihcyd}; Hossein Yalame {Hossein Yalame Dblpcgixfbfa}
+Dataset Inference: Ownership Resolution in Machine Learning | Pratyush Maini {Pratyush Maini Dblpceixiahb}; Mohammad Yaghini {Mohammad Yaghini Dblpbhfxbfff}; Nicolas Papernot {Nicolas Papernot Dblpbgcxbeaf}
+Asymmetric Private Set Intersection with Applications to Contact Tracing and Private Vertical Federated Machine Learning | Nick Angelou {Nick Angelou Dblpchjxdaif}; Ayoub Benaissa {Ayoub Benaissa Dblpchjxdagb}; Bogdan Cebere {Bogdan Cebere Dblpchjxcjhb}; William Clark {William Clark Dblpihxeehf}; Adam James Hall {Adam James Hall Dblpbdexiaib}; Michael A. Hoeh {Michael A. Hoeh Dblpbicxehhj}; Daniel Liu {Daniel Liu Dblpbhexccgb}; Pavlos Papadopoulos {Pavlos Papadopoulos Dblpdexihgb}; Robin Roehm {Robin Roehm Dblpchjxdcaa}; Robert Sandmann {Robert Sandmann Dblpchjxcjbh}; Phillipp Schoppmann {Phillipp Schoppmann Dblpbihxfgef}; Tom Titcombe {Tom Titcombe Dblpchjxdcia}
+Characterizing Private Clipped Gradient Descent on Convex Generalized Linear Problems | Shuang Song {Shuang Song Dblpigxecbbyb}; Om Thakkar {Om Thakkar Dblpbggxbhah}; Abhradeep Thakurta {Abhradeep Thakurta Dblpdbxidbf}
+Optimal Client Sampling for Federated Learning | Wenlin Chen {Wenlin Chen Dblpbbhxecff}; Samuel Horváth {Samuel Horváth Dblpcdexigae}; Peter Richtárik {Peter Richtárik Dblpgcxiaab}
+Data Appraisal Without Data Sharing | Mimee Xu {Mimee Xu Dblpdafxejbd}; Laurens van der Maaten {Laurens van der Maaten Dblpfdxcgfa}; Awni Y. Hannun {Awni Y. Hannun Dblpbehxfcgc}
+Mitigating Leakage in Federated Learning with Trusted Hardware | Javad Ghareh Chamani {Javad Ghareh Chamani Dblpcchxjbba}; Dimitrios Papadopoulos {Dimitrios Papadopoulos Dblpbixjaac}
+A Principled Approach to Learning Stochastic Representations for Privacy in Deep Neural Inference | Fatemehsadat Mireshghallah {Fatemehsadat Mireshghallah Dblpcebxjeda}; Mohammadkazem Taram {Mohammadkazem Taram Dblpbhexicib}; Ali Jalali {Ali Jalali Dblpcfxcecd}; Ahmed Taha Elthakeb {Ahmed Taha Elthakeb Dblpbggxdcfd}; Dean M. Tullsen {Dean M. Tullsen Dblptxdeanmtullsen}; Hadi Esmaeilzadeh {Hadi Esmaeilzadeh Dblpaaxiaj}
+Secure Single-Server Aggregation with (Poly)Logarithmic Overhead | James Bell {James Bell Dblpcdixaaed}; Kallista A. Bonawitz {Kallista A. Bonawitz Dblpcjxebfc}; Adrià Gascón {Adria Gascon Dblpjaxdcfg}; Tancrède Lepoint {Tancrède Lepoint Dblpaixbbbdg}; Mariana Raykova {Mariana Raykova Dblpahxffjayb}
+Effectiveness of MPC-friendly Softmax Replacement | Marcel Keller {Marcel Keller Dblpgjxidcd}; Ke Sun {Ke Sun Dblpgjxehgyb}
+Revisiting Membership Inference Under Realistic Assumptions | Bargav Jayaraman {Bargav Jayaraman Dblpbgfxicba}; Lingxiao Wang {Lingxiao Wang Dblpbeaxbccjyb}; Katherine Knipmeyer {Katherine Knipmeyer Dblpcjaxfbcf}; Quanquan Gu {Quanquan Gu Dblpfaxefjh}; David Evans {David Evans Dblpexdavidevans}
+DYSAN: Dynamically sanitizing motion sensor data against sensitive inferences through adversarial networks | Antoine Boutet {Antoine Boutet Dblpchxebec}; Carole Frindel {Carole Frindel Dblpdcxffef}; Sébastien Gambs {Sébastien Gambs Dblpajxcdhi}; Théo Jourdan {Théo Jourdan Dblpcdbxhgbh}; Rosin Claude Ngueveu {Rosin Claude Ngueveu Dblpcgbxdbfd}
+Fairness in the Eyes of the Data: Certifying Machine-Learning Models | Shahar Segal {Shahar Segal Dblpchbxbjbh}; Yossi Adi {Yossi Adi Dblpbhbxajfh}; Benny Pinkas {Benny Pinkas Dblpdbxbhdf}; Carsten Baum {Carsten Baum Dblpbecxbggh}; Chaya Ganesh {Chaya Ganesh Dblpbbfxedjb}; Joseph Keshet {Joseph Keshet Dblpefxeefb}
+Accuracy, Interpretability and Differential Privacy via Explainable Boosting | Harsha Nori {Harsha Nori Dblpcbhxceje}; Rich Caruana {Rich Caruana Dblpcxrichcaruana}; Zhiqi Bu {Zhiqi Bu Dblpcefxcfhd}; Judy Hanwen Shen {Judy Hanwen Shen Dblpcbhxcced}; Janardhan Kulkarni {Janardhan Kulkarni Dblpfexbjhi}
+Privacy Amplification by Decentralization | Edwige Cyffers {Edwige Cyffers Dblpcibxghde}; Aurélien Bellet {Aurélien Bellet Dblpgbxiabh}
+Quantifying Privacy Leakage in Graph Embedding | Vasisht Duddu {Vasisht Duddu Dblpcbhxdbja}; Antoine Boutet {Antoine Boutet Dblpchxebec}; Virat Shejwalkar {Virat Shejwalkar Dblpcedxdbbd}
+Understanding Unintended Memorization in Federated Learning | Om Thakkar {Om Thakkar Dblpbggxbhah}; Swaroop Ramaswamy {Swaroop Ramaswamy Dblpcecxjcji}; Rajiv Mathews {Rajiv Mathews Dblpcdaxdjab}; Françoise Beaufays {Françoise Beaufays Dblpbixgig}
+Network Generation with Differential Privacy | Xu Zheng {Xu Zheng Dblpbehxbfjb}; Nicholas McCarthy {Nicholas McCarthy Dblpbffxdahh}; Jer Hayes {Jer Hayes Dblpbdxfja}
+Privacy Regularization: Joint Privacy-Utility Optimization in Language Models | Fatemehsadat Mireshghallah {Fatemehsadat Mireshghallah Dblpcebxjeda}; Huseyin A. Inan {Huseyin A Inan Dblpebxbbbeb}; Marcello Hasegawa {Marcello Hasegawa Dblpcgexjhgg}; Victor Rühle {Victor Rühle Dblpchhxibaa}; Taylor Berg-Kirkpatrick {Taylor Berg-Kirkpatrick Dblpccxibga}; Robert Sim {Robert Sim Dblpehxbcdd}
+Tight Approximate Differential Privacy for Discrete-Valued Mechanisms Using FFT | Antti Koskela {Antti Koskela Dblpbcexjchd}; Joonas Jälkö {Joonas Jälkö Dblpbiixfjgd}; Lukas Prediger {Lukas Prediger Dblpcahxbccb}; Antti Honkela {Antti Honkela Dblphxanttihonkela}
+CrypTen: Secure Multi-Party Computation Meets Machine Learning | Brian Knott {Brian Knott Dblpbghxjdgc}; Shobha Venkataraman {Shobha Venkataraman Dblpadxcgac}; Awni Y. Hannun {Awni Y. Hannun Dblpbehxfcgc}; Shubho Sengupta {Shubho Sengupta Dblpbehxbcca}; Mark Ibrahim {Mark Ibrahim Dblpbiaxfgga}; Laurens van der Maaten {Laurens van der Maaten Dblpfdxcgfa}
+SOTERIA: In Search of Efficient Neural Networks for Private Inference | Anshul Aggarwal {Anshul Aggarwal Dblpcaaxidaf}; Trevor E. Carlson {Trevor E. Carlson Dblpdhxbaeeb}; Reza Shokri {Reza Shokri Dblpcaxdbab}; Shruti Tople {Shruti Tople Dblpbdgxieec}
+On the Sample Complexity of Privately Learning Unbounded High-Dimensional Gaussians | Ishaq Aden-Ali {Ishaq Aden-Ali Dblpcffxffff}; Hassan Ashtiani {Hassan Ashtiani Dblpbgexfhdd}; Gautam Kamath {Gautam Kamath Dblphdxbbbea}
+@session Talks and panels |
+@invited Talk | Reza Shokri {Reza Shokri Dblpcaxdbab}
+@invited Talk | Katrina Ligett {Katrina Ligett Dblphgxdihg}
+@invited Talk | Carmela Troncoso {Carmela Troncoso Dblpabxeicf}
+@invited Talk | Dan Boneh {Dan Boneh Dblpbxdanboneh}
+@talk POSEIDON: Privacy-Preserving Federated Neural Network Learning | Sinem Sav {Sinem Sav Dblpbjaxcgff}
+@talk On the (Im)Possibility of Private Machine Learning through Instance Encoding | Nicholas Carlini {Nicholas Carlini Dblpbefxbiag}
+@talk Poirot: Private Contact Summary Aggregation | Chenghong Wang {Chenghong Wang Dblphgxcedf}
+@talk Greenwoods: A Practical Random Forest Framework for Privacy Preserving Training and Prediction | Harsh Chaudhari {Harsh Chaudhari Dblpceaxiccc}
+@talk Shuffled Model of Federated Learning: Privacy, Accuracy, and Communication Trade-offs | Deepesh Data {Deepesh Data Dblpbdhxiabh}
+@talk Sample-efficient proper PAC learning with approximate differential privacy | Badih Ghazi {Badih Ghazi Dblpbcfxcbde}
+@talk Randomness Beyond Noise: Differentially Private Optimization Improvement through Mixup | Hanshen Xiao {Hanshen Xiao Dblpbiexehgg}
+@talk Twinify: A software package for differentially private data release | Joonas Jälkö {Joonas Jälkö Dblpbiixfjgd}
+@talk DAMS: Meta-estimation of private sketch data structures for differentially private contact tracing | Praneeth Vepakomma {Praneeth Vepakomma Dblpbdbxggje}
+@talk Multi-Headed Global Model for handling Non-IID data | Himanshu Arora {Himanshu Arora Dblpiixbabe}
+@talk Does Domain Generalization Provide Inherent Membership Privacy | Divyat Mahajan {Divyat Mahajan Dblpcecxijbb}
+@talk SparkFHE: Distributed Dataflow Framework with Fully Homomorphic Encryption | Peizhao Hu {Peizhao Hu Dblpbexecbe}
+@talk Enabling Fast Differentially Private SGD via Static Graph Compilation and Batch-Level Parallelism | Pranav Subramani {Pranav Subramani Dblpcdexhhbd}
+@talk Privacy-preserving XGBoost Inference | Xianrui Meng {Xianrui Meng Dblphfxeiii}
+@talk New Challenges for Fully Homomorphic Encryption | Marc Joye {Marc Joye Dblpjxmarcjoye}
+@talk Differentially Private Bayesian Inference For GLMs | Joonas Jälkö {Joonas Jälkö Dblpbiixfjgd}
+@talk Robustness Threats of Differential Privacy | Ivan Oseledets {Ivan Oseledets Dblpfgxhbhf}
+@talk Adversarial Attacks and Countermeasures on Private Training in MPC | Matthew Jagielski {Matthew Jagielski Dblpcbixfbfg}
+@talk Dynamic Channel Pruning for Privacy | Abhishek Singh {Abhishek Singh Dblpchxcdciyf}
+@talk Unifying Privacy Loss for Data Analytics | Ryan Rogers {Ryan Rogers Dblpbdhxieef}
+@talk Differentially Private Generative Models Through Optimal Transport | Karsten Kreis {Karsten Kreis Dblpcdixgide}
+@talk Challenges of Differentially Private Prediction in Healthcare Settings | Nicolas Papernot {Nicolas Papernot Dblpbgcxbeaf}
+@talk Machine Learning with Membership Privacy via Knowledge Transfer | Virat Shejwalkar {Virat Shejwalkar Dblpcedxdbbd}
+@talk PrivAttack: A Membership Inference AttackFramework Against Deep Reinforcement LearningAgents | Maziar Gomrokchi {Maziar Gomrokchi Dblpeexcjdj}
+@talk Privacy in Multi-armed Bandits: Fundamental Definitions and Lower Bounds on Regret | Debabrota Basu {Debabrota Basu Dblpbcgxccaj}
+@talk Privacy Risks in Embedded Deep Learning | Virat Shejwalkar {Virat Shejwalkar Dblpcedxdbbd}
+@talk Differentially private cross-silo federated learning | Mikko Heikkilä {Mikko Heikkilä Dblpjixbadag}
+@talk On Polynomial Approximations for Privacy-Preserving and Verifiable ReLU Networks | Salman Avestimehr {Salman Avestimehr Dblpgdxbjeg}
+@talk Data-oblivious training for XGBoost models | Chester Leung {Chester Leung Dblpcgexchec}
+@talk Privacy Attacks on Machine Unlearning | Ji Gao {Ji Gao Dblpdfxghba}
+@session Organizers |
+@talk Organizing committee | Borja Balle {Borja Balle Dblpagxiecb} [organizer]; James Bell {James Bell Dblpcdixaaed} [organizer]; Aurélien Bellet {Aurélien Bellet Dblpgbxiabh} [organizer]; Kamalika Chaudhuri {Kamalika Chaudhuri Dblpfgxgedf} [organizer]; Adria Gascon {Adria Gascon Dblpjaxdcfg} [organizer]; Antti Honkela {Antti Honkela Dblphxanttihonkela} [organizer]; Antti Koskela {Antti Koskela Dblpbcexjchd} [organizer]; Casey Meehan {Casey Meehan Dblpcffxffee} [organizer]; Olga Ohrimenko {Olga Ohrimenko Dblphaxehgf} [organizer]; Mi Jung Park {Mi Jung Park Dblpedixhejb} [organizer]; Mariana Raykova {Mariana Raykova Dblpahxffjayb} [organizer]; Mary Anne Smart {Mary Anne Smart Dblpcfjxchhh} [organizer]; Yu-Xiang Wang {Yu-Xiang Wang Dblpgcxbgdhyd} [organizer]; Adrian Weller {Adrian Weller Dblphdxidce} [organizer]

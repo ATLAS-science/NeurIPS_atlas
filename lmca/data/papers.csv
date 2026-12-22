@@ -1,0 +1,49 @@
+edition,year,kind,title,people,session,track,programme
+1,2020,session,Talks and panels,,,,lmca2020.txt
+1,2020,talk,A Framework For Differentiable Discovery Of Graph Algorithms,Hanjun Dai,Talks and panels,,lmca2020.txt
+1,2020,talk,Learning To Select Nodes In Bounded Suboptimal Conflict-Based Search For Multi-Agent Path Finding,Taoan Huang,Talks and panels,,lmca2020.txt
+1,2020,talk,Neural Algorithms For Graph Navigation,Aaron Zweig,Talks and panels,,lmca2020.txt
+1,2020,talk,Fit The Right Np-Hard Problem: End-To-End Learning Of Integer Programming Constraints,Anselm Paulus,Talks and panels,,lmca2020.txt
+1,2020,talk,Language Generation Via Combinatorial Constraint Satisfaction: A Tree Search Enhanced Monte-Carlo Approach,Nan Jiang,Talks and panels,,lmca2020.txt
+1,2020,talk,Neural Large Neighborhood Search,Ravichandra Addanki,Talks and panels,,lmca2020.txt
+1,2020,talk,Xlvin: Executed Latent Value Iteration Nets,Andreea-Ioana Deac,Talks and panels,,lmca2020.txt
+1,2020,talk,Differentiable Top-k With Optimal Transport,Yujia Xie,Talks and panels,,lmca2020.txt
+1,2020,talk,K-Plex Cover Pooling For Graph Neural Networks,Francesco Landolfi,Talks and panels,,lmca2020.txt
+1,2020,talk,Ecole: A Gym-Like Library For Machine Learning In Combinatorial Optimization Solvers,Antoine Prouvost,Talks and panels,,lmca2020.txt
+1,2020,talk,Investment Vs. Reward In A Competitive Knapsack Problem,Claudius Gros,Talks and panels,,lmca2020.txt
+1,2020,talk,Virtual Savant: Learning For Optimization,Renzo Massobrio,Talks and panels,,lmca2020.txt
+1,2020,talk,CoCo: Learning Strategies For Online Mixed-Integer Control,Abhishek Cauligi,Talks and panels,,lmca2020.txt
+1,2020,talk,Dreaming With ARC,Simon Alford,Talks and panels,,lmca2020.txt
+1,2020,talk,Learning Elimination Ordering For Tree Decomposition Problem,Taras Khakhulin,Talks and panels,,lmca2020.txt
+1,2020,talk,Neural Large Neighborhood Search,Ravichandra Addanki,Talks and panels,,lmca2020.txt
+1,2020,talk,A Framework For Differentiable Discovery Of Graph Algorithms,Hanjun Dai,Talks and panels,,lmca2020.txt
+1,2020,talk,Fragment Relation Networks For Geometric Shape Assembly,Jinhwi Lee,Talks and panels,,lmca2020.txt
+1,2020,talk,Fragment Relation Networks For Geometric Shape Assembly,Jungtaek Kim,Talks and panels,,lmca2020.txt
+1,2020,talk,Structure And Randomness In Planning And Reinforcement Learning,Piotr Januszewski,Talks and panels,,lmca2020.txt
+1,2020,talk,"Trust, But Verify: Model-Based Exploration In Sparse Reward Environments",Konrad Czechowski,Talks and panels,,lmca2020.txt
+1,2020,talk,Towards Transferring Algorithm Configurations Across Problems,Alberto Franzin,Talks and panels,,lmca2020.txt
+1,2020,talk,K-Plex Cover Pooling For Graph Neural Networks,Francesco Landolfi,Talks and panels,,lmca2020.txt
+1,2020,talk,A Step Towards Neural Genome Assembly,Lovro Vrček,Talks and panels,,lmca2020.txt
+1,2020,talk,Investment Vs. Reward In A Competitive Knapsack Problem,Oren Neumann,Talks and panels,,lmca2020.txt
+1,2020,talk,Matching Through Embedding In Dense Graphs,Nitish Kumar Panigrahy,Talks and panels,,lmca2020.txt
+1,2020,talk,Investment Vs. Reward In A Competitive Knapsack Problem,Claudius Gros,Talks and panels,,lmca2020.txt
+1,2020,talk,Neural-Driven Multi-Criteria Tree Search For Paraphrase Generation,Betty Fabre,Talks and panels,,lmca2020.txt
+1,2020,talk,Galaxytsp: A New Billion-Node Benchmark For Tsp,Brandon Kates,Talks and panels,,lmca2020.txt
+1,2020,talk,Learning Lower Bounds For Graph Exploration With Reinforcement Learning,Lukas Faber,Talks and panels,,lmca2020.txt
+1,2020,talk,Wasserstein Learning Of Determinantal Point Processes,Lucas Anquetil,Talks and panels,,lmca2020.txt
+1,2020,talk,Towards Transferring Algorithm Configurations Across Problems,Alberto Franzin,Talks and panels,,lmca2020.txt
+1,2020,talk,A Seq2Seq Approach To Symbolic Regression,Tommaso Bendinelli,Talks and panels,,lmca2020.txt
+1,2020,talk,Galaxytsp: A New Billion-Node Benchmark For TSP,Iddo Drori,Talks and panels,,lmca2020.txt
+1,2020,talk,Continuous Latent Search For Combinatorial Optimization,Sergey Bartunov,Talks and panels,,lmca2020.txt
+1,2020,talk,Learning To Select Nodes In Bounded Suboptimal Conflict-Based Search For Multi-Agent Path Finding,Taoan Huang,Talks and panels,,lmca2020.txt
+1,2020,talk,Learning For Integer-Constrained Optimization Through Neural Networks With Limited Training,Zhou Zhou,Talks and panels,,lmca2020.txt
+1,2020,talk,Discrete Planning With Neuro-Algorithmic Policies,Marin Vlastelica,Talks and panels,,lmca2020.txt
+1,2020,talk,Fit The Right Np-Hard Problem: End-To-End Learning Of Integer Programming Constraints,Anselm Paulus,Talks and panels,,lmca2020.txt
+1,2020,talk,Neural Algorithms For Graph Navigation,Aaron Zweig,Talks and panels,,lmca2020.txt
+1,2020,talk,Differentiable Programming For Piecewise Polynomial Functions,Minsu Cho,Talks and panels,,lmca2020.txt
+1,2020,talk,Reinforcement Learning With Efficient Active Feature Acquisition,Haiyan Yin,Talks and panels,,lmca2020.txt
+1,2020,talk,Evaluating Curriculum Learning Strategies In Neural Combinatorial Optimization,Michal Lisicki,Talks and panels,,lmca2020.txt
+1,2020,talk,Language Generation Via Combinatorial Constraint Satisfaction: A Tree Search Enhanced Monte-Carlo Approach,Nan Jiang,Talks and panels,,lmca2020.txt
+1,2020,talk,Improving Learning To Branch Via Reinforcement Learning,Haoran Sun,Talks and panels,,lmca2020.txt
+1,2020,session,Organizers,,,,lmca2020.txt
+1,2020,talk,Organizing committee,Marin Vlastelica (organizer); Jialin Song (organizer); Aaron Ferber (organizer); Brandon Amos (organizer); Georg Martius (organizer); Bistra Dilkina (organizer); Yisong Yue (organizer),Organizers,,lmca2020.txt

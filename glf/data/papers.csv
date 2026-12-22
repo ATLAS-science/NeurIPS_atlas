@@ -1,0 +1,152 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,Spectrum Guided Topology Augmentation for Graph Contrastive Learning,Lu Lin; Jinghui Chen; Hongning Wang,,,glf2022.txt
+1,2022,paper,Sketch-GNN: Scalable Graph Neural Networks with Sublinear Training Complexity,Mucong Ding; Tahseen Rabbani; Bang An; Evan Wang; Furong Huang,,,glf2022.txt
+1,2022,paper,Graph Neural Networks for Selection of Preconditioners and Krylov Solvers,Ziyuan Tang; Hong Zhang; Jie Chen,,,glf2022.txt
+1,2022,paper,Faster Hyperparameter Search on Graphs via Calibrated Dataset Condensation,Mucong Ding; Xiaoyu Liu; Tahseen Rabbani; Furong Huang,,,glf2022.txt
+1,2022,paper,Sequence-Graph Duality: Unifying User Modeling with Self-Attention for Sequential Recommendation,Zeren Shui; Ge Liu; Anoop Deoras; George Karypis,,,glf2022.txt
+1,2022,paper,How Powerful is Implicit Denoising in Graph Neural Networks,Songtao Liu; Rex Ying; Hanze Dong; Lu Lin; Jinghui Chen; Dinghao Wu,,,glf2022.txt
+1,2022,paper,PolarMOT: How far can geometric relations take us in 3D multi-object tracking?,Aleksandr Kim; Guillem Braso; Aljosa Osep; Laura Leal-Taixé,,,glf2022.txt
+1,2022,paper,Agent-based Graph Neural Networks,Karolis Martinkus; Pál András Papp; Benedikt Schesch; Roger Wattenhofer,,,glf2022.txt
+1,2022,paper,Dissimilar Nodes Improve Graph Active Learning,Zhicheng Ren; Yifu Yuan; Yuxin Wu; Xiaxuan Gao; Yewen Wang; Yizhou Sun,,,glf2022.txt
+1,2022,paper,Convolutional Neural Networks on Manifolds: From Graphs and Back,Zhiyang Wang; Luana Ruiz; Alejandro Ribeiro,,,glf2022.txt
+1,2022,paper,Hierarchical Abstraction for Combinatorial Generalization in Object Rearrangement,Michael Chang; Alyssa L Dayan; Franziska Meier; Tom Griffiths; Sergey Levine; Amy Zhang,,,glf2022.txt
+1,2022,paper,Diffusion Models for Graphs Benefit From Discrete State Spaces,Kilian Haefeli; Karolis Martinkus; Nathanael Perraudin; Roger Wattenhofer,,,glf2022.txt
+1,2022,paper,Multimodal Video Understanding using Graph Convolutional Network,Ayush Singh; Vikram Gupta,,,glf2022.txt
+1,2022,paper,Condensing Graphs via One-Step Gradient Matching,Wei Jin; Xianfeng Tang; Haoming Jiang; Zheng Li; Danqing Zhang; Jiliang Tang; Bing Yin,,,glf2022.txt
+1,2022,paper,From Local to Global: Spectral-Inspired Graph Neural Networks,Ningyuan Huang; Soledad Villar; Carey E Priebe; Da Zheng; Chengyue Huang; Lin Yang; Vladimir Braverman,,,glf2022.txt
+1,2022,paper,Provably expressive temporal graph networks,Amauri Souza; Diego Mesquita; Samuel Kaski; Vikas Garg,,,glf2022.txt
+1,2022,paper,pyGSL: A Graph Structure Learning Toolkit,Max Wasserman; Gonzalo Mateos,,,glf2022.txt
+1,2022,paper,Improving Graph Neural Networks at Scale: Combining Approximate PageRank and CoreRank,Ariel Ramos Vela; Johannes Lutzeyer; Anastasios Giovanidis; Michalis Vazirgiannis,,,glf2022.txt
+1,2022,paper,GraphWorld: Fake Graphs BringReal Insights for GNNs,John Palowitch; Anton Tsitsulin; Bryan Perozzi; Brandon Mayer,,,glf2022.txt
+1,2022,paper,GLINKX: A Unified Framework for Large-scale Homophilous and Heterophilous Graphs,Marios Papachristou; Rishab Goel; Frank Portman; Matthew Miller; Rong Jin,,,glf2022.txt
+1,2022,paper,Modular Flows: Differential Molecular Generation,Yogesh Verma; Samuel Kaski; Markus Heinonen; Vikas Garg,,,glf2022.txt
+1,2022,paper,GIST: Distributed Training for Large-Scale Graph Convolutional Networks,Cameron Wolfe; Jingkang Yang; Fangshuo Liao; Arindam Chowdhury; Chen Dun; Artun Bayer; Santiago Segarra; Anastasios Kyrillidis,,,glf2022.txt
+1,2022,paper,Neural Coarsening Process for Multi-level Graph Combinatorial Optimization,Hyeonah Kim; Minsu Kim; Changhyun Kwon; Jinkyoo Park,,,glf2022.txt
+1,2022,paper,Graph Contrastive Learning with Cross-view Reconstruction,Qianlong Wen; Zhongyu Ouyang; Chunhui Zhang; Yiyue Qian; Yanfang Ye; Chuxu Zhang,,,glf2022.txt
+1,2022,paper,Skeleton Clustering: Graph-Based Approach for Dimension-Free Density-Aided Clustering,Zeyu Wei; Yen-Chi Chen,,,glf2022.txt
+1,2022,paper,AutoTransfer: AutoML with Knowledge Transfer - An Application to Graph Neural Networks,Kaidi Cao; Jiaxuan You; Jiaju Liu; Jure Leskovec,,,glf2022.txt
+1,2022,paper,Individual Fairness in Dynamic Financial Networks,Zixing Song; Yueen Ma; Irwin King,,,glf2022.txt
+1,2022,paper,Complete the Missing Half: Augmenting Aggregation Filtering with Diversification for Graph Convolutional Networks,Sitao Luan; Mingde Zhao; Chenqing Hua; Xiao-Wen Chang; Doina Precup,,,glf2022.txt
+1,2022,paper,SPGP: Structure Prototype Guided Graph Pooling,Sangseon Lee; Dohoon Lee; Yinhua Piao; Sun Kim,,,glf2022.txt
+1,2022,paper,ACMP: Allen-Cahn Message Passing with Attractive and Repulsive Forces for Graph Neural Networks,Yuelin Wang; Kai Yi; Xinliang Liu; Yuguang Wang; Shi Jin,,,glf2022.txt
+1,2022,paper,Expander Graph Propagation,Andreea-Ioana Deac; Marc Lackenby; Petar Veličković,,,glf2022.txt
+1,2022,paper,Modeling Hierarchical Topological Structure in Scientific Images with Graph Neural Networks,Samuel Leventhal; Attila Gyulassy; Valerio Pascucci; Mark Heimann,,,glf2022.txt
+1,2022,paper,Variational Graph Auto-Encoders for Heterogeneous Information Network,Abhishek Dalvi; Ayan Acharya; Jing Gao; Vasant Honavar,,,glf2022.txt
+1,2022,paper,Contrastive Graph Few-Shot Learning,Chunhui Zhang; Hongfu Liu; Jundong Li; Yanfang Ye; Chuxu Zhang,,,glf2022.txt
+1,2022,paper,Shift-Robust Node Classification via Graph Clustering Co-training,Qi Zhu; Chao Zhang; Chanyoung Park; Carl Yang; Jiawei Han,,,glf2022.txt
+1,2022,paper,Diving into Unified Data-Model Sparsity for Class-Imbalanced Graph Representation Learning,Chunhui Zhang; Chao Huang; Yijun Tian; Qianlong Wen; Zhongyu Ouyang; Youhuan Li; Yanfang Ye; Chuxu Zhang,,,glf2022.txt
+1,2022,paper,Invertible Neural Networks for Graph Prediction,Chen Xu; Xiuyuan Cheng; Yao Xie,,,glf2022.txt
+1,2022,paper,Efficient Automatic Machine Learning via Design Graphs,Shirley Wu; Jiaxuan You; Jure Leskovec; Rex Ying,,,glf2022.txt
+1,2022,paper,Equivariant Graph Hierarchy-based Neural Networks,Jiaqi Han; Yu Rong; Tingyang Xu; Wenbing Huang,,,glf2022.txt
+1,2022,paper,NOSMOG: Learning Noise-robust and Structure-aware MLPs on Graphs,Yijun Tian; Chuxu Zhang; Zhichun Guo; Xiangliang Zhang; Nitesh Chawla,,,glf2022.txt
+1,2022,paper,A New Graph Node Classification Benchmark: Learning Structure from Histology Cell Graphs,Claudia Vanea; Jonathan Campbell; Omri Dodi; Liis Salumäe; Karen Meir; Drorith Hochner; Hagit Hochner; Triin Laisk; Linda Ernst; Cecilia Lindgren; Christoffer Nellaker,,,glf2022.txt
+1,2022,paper,GraphFramEx: Towards Systematic Evaluation of Explainability Methods for Graph Neural Networks,Kenza Amara; Rex Ying; Zitao Zhang; Zhihao Han; Yinan Shan; Ulrik Brandes; Sebastian Schemm,,,glf2022.txt
+1,2022,paper,Learning Heterogeneous Interaction Strengths by Trajectory Prediction with Graph Neural Network,Seungwoong Ha; Hawoong Jeong,,,glf2022.txt
+1,2022,paper,A Graph Is More Than Its Nodes: Towards Structured Uncertainty-Aware Learning on Graphs,Hans Hao-Hsun Hsu; Yuesong Shen; Daniel Cremers,,,glf2022.txt
+1,2022,paper,Expectation Complete Graph Representations using Graph Homomorphisms,Maximilian Thiessen; Pascal Welke; Thomas Gärtner,,,glf2022.txt
+1,2022,paper,antGLasso: An Efficient Tensor Graphical Lasso Algorithm,Bailey Andrew; David Westhead; Luisa Cutillo,,,glf2022.txt
+1,2022,paper,Certified Graph Unlearning,Eli Chien; Chao Pan; Olgica Milenkovic,,,glf2022.txt
+1,2022,paper,New Frontiers in Graph Autoencoders: Joint Community Detection and Link Prediction,Guillaume SALHA; Johannes Lutzeyer; George Dasoulas; Romain Hennequin; Michalis Vazirgiannis,,,glf2022.txt
+1,2022,paper,A Simple Hypergraph Kernel Convolution based on Discounted Markov Diffusion Process,Fuyang Li; Jiying Zhang; Xi Xiao; bin zhang; Dijun Luo,,,glf2022.txt
+1,2022,paper,GraphCG: Unsupervised Discovery of Steerable Factors in Graphs,Shengchao Liu; Chengpeng Wang; Weili Nie; Hanchen Wang; Jiarui Lu; Bolei Zhou; Jian Tang,,,glf2022.txt
+1,2022,paper,Differentially Private Graph Learning via Sensitivity-Bounded Personalized PageRank,Alessandro Epasto; Vahab Mirrokni; Bryan Perozzi; Anton Tsitsulin; Peilin Zhong,,,glf2022.txt
+1,2022,paper,A deep learning approach to recover conditional independence graphs,Harsh Shrivastava; Urszula Chajewska; Robin Abraham; Xinshi Chen,,,glf2022.txt
+1,2022,paper,On the Unreasonable Effectiveness of Feature Propagation in Learning on Graphs with Missing Node Features,Emanuele Rossi; Henry Kenlay; Maria Gorinova; Benjamin Chamberlain; Xiaowen Dong; Michael Bronstein,,,glf2022.txt
+1,2022,paper,Empowering Language Models with Knowledge Graph Reasoning for Question Answering,Ziniu Hu; Yichong Xu; Wenhao Yu; Shuohang Wang; Ziyi Yang; Chenguang Zhu; Kai-Wei Chang; Yizhou Sun,,,glf2022.txt
+1,2022,paper,COIN: Co-Cluster Infomax for Bipartite Graphs,Baoyu Jing; Yuchen Yan; Yada Zhu; Hanghang Tong,,,glf2022.txt
+1,2022,session,Talks and panels,,,,glf2022.txt
+1,2022,invited,Talk,Kelsey Allen,Talks and panels,,glf2022.txt
+1,2022,invited,Talk,Azalia Mirhoseini,Talks and panels,,glf2022.txt
+1,2022,invited,Talk,Francesco Di Giovanni,Talks and panels,,glf2022.txt
+1,2022,invited,Talk,Matej Balog,Talks and panels,,glf2022.txt
+1,2022,invited,Talk,Xavier Bresson,Talks and panels,,glf2022.txt
+1,2022,talk,Talk,Jiaxuan You,Talks and panels,,glf2022.txt
+1,2022,session,Organizers,,,,glf2022.txt
+1,2022,talk,Organizing committee,Jiaxuan You (organizer); Marinka Zitnik (organizer); Rex Ying (organizer); Yizhou Sun (organizer); Hanjun Dai (organizer); Stefanie Jegelka (organizer),Organizers,,glf2022.txt
+2,2023,paper,Learning Genomic Sequence Representations using Graph Neural Networks over De Bruijn Graphs,Kacper Kapusniak; Manuel Burger; Gunnar Rätsch; Amir Joudaki,,,glf2023.txt
+2,2023,paper,On the Adversarial Robustness of Graph Contrastive Learning Methods,Filippo Guerranti; Zinuo Yi; Anna Starovoit; Rafiq Kamel; Simon Geisler; Stephan Günnemann,,,glf2023.txt
+2,2023,paper,A Simple and Scalable Representation for Graph Generation,Yunhui Jang; Seul Lee; Sungsoo Ahn,,,glf2023.txt
+2,2023,paper,Double Equivariance for Inductive Link Prediction for Both New Nodes and New Relation Types,Jianfei Gao; Yangze Zhou; Jincheng Zhou; Bruno Ribeiro,,,glf2023.txt
+2,2023,paper,Local Differential Privacy in Graph Neural Networks: a Reconstruction Approach,Karuna Bhaila; Wen Huang; Yongkai Wu; Xintao Wu,,,glf2023.txt
+2,2023,paper,GenTKG: Generative Forecasting on Temporal Knowledge Graph,Ruotong Liao; Xu Jia; Yunpu Ma; Volker Tresp,,,glf2023.txt
+2,2023,paper,"The Graph Lottery Ticket Hypothesis: Finding Sparse, Informative Graph Structure",Anton Tsitsulin; Bryan Perozzi,,,glf2023.txt
+2,2023,paper,Node Mutual Information: Enhancing Graph Neural Networks for Heterophily,Seongjin Choi; Gahee Kim; Se-Young Yun,,,glf2023.txt
+2,2023,paper,Low-Width Approximations and Sparsification for Scaling Graph Transformers,Hamed Shirzad; Balaji Venkatachalam; Ameya Velingker; Danica J. Sutherland; David Woodruff,,,glf2023.txt
+2,2023,paper,Knowledge Graphs are not Created Equal: Exploring the Properties and Structure of Real KGs,Nedelina Teneva; Estevam Hruschka,,,glf2023.txt
+2,2023,paper,FedGKD: Unleashing the Power of Collaboration in Federated Graph Neural Networks,Qiying Pan; Ruofan Wu; Tengfei LIU; Tianyi Zhang; Yifei Zhu; Weiqiang Wang,,,glf2023.txt
+2,2023,paper,PAN: Expressiveness of GNNs with Paths,Caterina Graziani; Tamara Drucks; Monica Bianchini; Franco Scarselli; Thomas Gärtner,,,glf2023.txt
+2,2023,paper,Poisoning $\times$ Evasion: Symbiotic Adversarial Robustness for Graph Neural Networks,Ege Erdogan; Simon Geisler; Stephan Günnemann,,,glf2023.txt
+2,2023,paper,Order Agnostic Autoregressive Graph Generation,Edo Cohen-Karlik; Eyal Rozenberg; Daniel Freedman,,,glf2023.txt
+2,2023,paper,GraphRNN Revisited: An Ablation Study and Extensions for Directed Acyclic Graphs,Maya Ravichandran; Mark Koch; Taniya Das; Nikhil Khatri,,,glf2023.txt
+2,2023,paper,Knowledge Graph Prompting for Multi-Document Question Answering,Yu Wang; Nedim Lipka; Ryan Rossi; Alexa Siu; Ruiyi Zhang; Tyler Derr,,,glf2023.txt
+2,2023,paper,DiP-GNN: Discriminative Pre-Training of Graph Neural Networks,Simiao Zuo; Haoming Jiang; Qingyu Yin; Xianfeng Tang; Bing Yin; Tuo Zhao,,,glf2023.txt
+2,2023,paper,Coupling Graph Neural Networks with Non-Integer Order Dynamics: A Robustness Study,Qiyu Kang; Kai Zhao; Yang Song; Yihang Xie; Yanan Zhao; Sijie Wang; Rui She; Wee Peng Tay,,,glf2023.txt
+2,2023,paper,Graph Pooling Provably Improves Expressivity,Veronica Lachi; Alice Moallemy-Oureh; Andreas Roth; Pascal Welke,,,glf2023.txt
+2,2023,paper,Can LLMs Effectively Leverage Graph Structural Information: When and Why,Jin Huang; Xingjian Zhang; Qiaozhu Mei; Jiaqi Ma,,,glf2023.txt
+2,2023,paper,Semi-Supervised Graph Imbalanced Regression,Gang Liu; Tong Zhao; Eric Inae; Tengfei Luo; Meng Jiang,,,glf2023.txt
+2,2023,paper,Beyond Text: A Deep Dive into Large Language Models' Ability on Understanding Graph Data,Yuntong Hu; Zheng Zhang; Liang Zhao,,,glf2023.txt
+2,2023,paper,Its All Graph To Me: Single-Model Graph Representation Learning on Multiple Domains,Alex O. Davies; Riku Green; Nirav Ajmeri; Telmo Silva Filho,,,glf2023.txt
+2,2023,paper,Long-Range Neural Atom Learning for Molecular Graphs,Xuan Li; Zhanke Zhou; Jiangchao Yao; Yu Rong; Lu Zhang; Bo Han,,,glf2023.txt
+2,2023,paper,Maximally Expressive GNNs for Outerplanar Graphs,Franka Bause; Fabian Jogl; Patrick Indri; Tamara Drucks; David Penz; Nils M. Kriege; Thomas Gärtner; Pascal Welke; Maximilian Thiessen,,,glf2023.txt
+2,2023,paper,Privacy-Utility Trade-offs in Neural Networks for Medical Population Graphs: Insights from Differential Privacy and Graph Structure,Tamara Mueller; Maulik Chevli; Ameya Daigavane; Daniel Rueckert; Georgios Kaissis,,,glf2023.txt
+2,2023,paper,Unsupervised Representation Learning of Brain Activity via Bridging Voxel Activity and Functional Connectivity,Ali Behrouz; Parsa Delavari; Farnoosh Hashemi,,,glf2023.txt
+2,2023,paper,HoloNets: Spectral Convolutions do extend to Directed Graphs,Christian Koke; Daniel Cremers,,,glf2023.txt
+2,2023,paper,Subgraphormer: Subgraph GNNs meet Graph Transformers,Guy Bar Shalom; Beatrice Bevilacqua; Haggai Maron,,,glf2023.txt
+2,2023,paper,Everybody Needs a Little HELP: Explaining Graphs via Hierarchical Concepts,Jonas Jürß; Lucie Charlotte Magister; Pietro Barbiero; Pietro Lió; Nikola Simidjievski,,,glf2023.txt
+2,2023,paper,ProtoHG: Prototype-Enhanced Hypergraph Learning for Heterogeneous Information Networks,Shuai Wang; Jiayi Shen; Athanasios Efthymiou; Stevan Rudinac; Monika Kackovic; Nachoem Wijnberg; Marcel Worring,,,glf2023.txt
+2,2023,paper,Learning Multiplex Embeddings on Text-rich Networks with One Text Encoder,Bowen Jin; Wentao Zhang; Yu Zhang; Yu Meng; Han Zhao; Jiawei Han,,,glf2023.txt
+2,2023,paper,Non-backtracking Graph Neural Networks,Seonghyun Park; Narae Ryu; Gahee Kim; Dongyeop Woo; Se-Young Yun; Sungsoo Ahn,,,glf2023.txt
+2,2023,paper,Large Graph Models: A Perspective,Ziwei Zhang; Haoyang Li; Zeyang Zhang; Yijian Qin; Xin Wang; Wenwu Zhu,,,glf2023.txt
+2,2023,paper,Privacy-preserving design of graph neural networks with applications to vertical federated learning,Ruofan Wu; Mingyang Zhang; Lingjuan Lyu; Xiaolong Xu; Xiuquan Hao; xinyi fu; Tengfei LIU; Tianyi Zhang; Weiqiang Wang,,,glf2023.txt
+2,2023,paper,PowerGraph: A power grid benchmark dataset for graph neural networks,Anna Varbella; Kenza Amara; Blazhe Gjorgiev; Giovanni Sansavini,,,glf2023.txt
+2,2023,paper,Implicit Graph Neural Diffusion Based on Constrained Dirichlet Energy Minimization,Guoji Fu; Mohammed Haroon Dupty; Yanfei Dong; Wee Sun Lee,,,glf2023.txt
+2,2023,paper,RL4CO: a Unified Reinforcement Learning for Combinatorial Optimization Library,Federico Berto; Chuanbo Hua; Junyoung Park; Minsu Kim; Hyeonah Kim; Jiwoo SON; HAEYEON KIM; joungho kim; Jinkyoo Park,,,glf2023.txt
+2,2023,paper,Multimodal Graph Learning for Generative Tasks,Minji Yoon; Jing Yu Koh; Bryan Hooi; Ruslan Salakhutdinov,,,glf2023.txt
+2,2023,paper,CuriousWalk: Enhancing Multi-Hop Reasoning in Graphs with Random Network Distillation,Varun Kausika; Saurabh Jha; Adya Jha; Amy Zhang; Michael Sury,,,glf2023.txt
+2,2023,paper,Sparse but Strong: Crafting Adversarially Robust Graph Lottery Tickets,Subhajit Dutta Chowdhury; Zhiyu Ni; Qingyuan Peng; Souvik Kundu; Pierluigi Nuzzo,,,glf2023.txt
+2,2023,paper,ResolvNet: A Graph Convolutional Network with multi-scale Consistency,Christian Koke; Abhishek Saroha; Yuesong Shen; Marvin Eisenberger; Daniel Cremers,,,glf2023.txt
+2,2023,paper,On the modelling and impact of negative edges in graph convolutional networks for node classification,Thu Trang Dinh; Julia Handl; Luis Ospina-Forero,,,glf2023.txt
+2,2023,paper,VN-EGNN: Equivariant Graph Neural Networks with Virtual Nodes Enhance Protein Binding Site Identification,Florian Sestak; Lisa Schneckenreiter; Sepp Hochreiter; Andreas Mayr; Günter Klambauer,,,glf2023.txt
+2,2023,paper,Hierarchical Relationships: A New Perspective to Enhance Scene Graph Generation,Bowen Jiang; Camillo Taylor,,,glf2023.txt
+2,2023,paper,Exploring the Potential of Large Language Models (LLMs) in Learning on Graph,Zhikai Chen; Haitao Mao; Hang Li; Wei Jin; Hongzhi Wen; Xiaochi Wei; Shuaiqiang Wang; Dawei Yin; Wenqi Fan; Hui Liu; Jiliang Tang,,,glf2023.txt
+2,2023,paper,One Node Per User: Node-Level Federated Learning for Graph Neural Networks,zhidong gao; Yuanxiong Guo; Yanmin Gong,,,glf2023.txt
+2,2023,paper,GraphRAG: Reasoning on Graphs with Retrieval-Augmented LLMs,Zhen Han; Anand Muralidhar; Aditya Degala,,,glf2023.txt
+2,2023,paper,How does over-squashing affect the power of GNNs?,Francesco Di Giovanni; T. Konstantin Rusch; Michael Bronstein; Andreea-Ioana Deac; Marc Lackenby; Siddhartha Mishra; Petar Veličković,,,glf2023.txt
+2,2023,paper,Beyond Erdos-Renyi: Generalization in Algorithmic Reasoning on Graphs,Dobrik Georgiev; Pietro Lió; Jakub Bachurski; Junhua Chen; Tunan Shi,,,glf2023.txt
+2,2023,paper,Graph Neural Networks Go Forward-Forward,Daniele Paliotta; Mathieu Alain; Bálint Máté; François Fleuret,,,glf2023.txt
+2,2023,paper,Towards Particle Flow Event Reconstruction at the Future Circular Collider with GNNs,Dolores Garcia; Gregor Kržmanc; Philipp Zehetner; Jan Kieseler; Michele Selvaggi,,,glf2023.txt
+2,2023,paper,EDGE++: Improved Training and Sampling of EDGE,Xiaohui Chen; Mingyang Wu; Liping Liu,,,glf2023.txt
+2,2023,paper,On the Temperature of Bayesian Graph Neural Networks for Conformal Prediction,Seohyeon Cha; Honggu Kang; Joonhyuk Kang,,,glf2023.txt
+2,2023,paper,Shedding Light on Random Dropping and Oversmoothing,Han Xuanyuan; Tianxiang Zhao; Dongsheng Luo,,,glf2023.txt
+2,2023,paper,Towards Foundation Models for Knowledge Graph Reasoning,Michael Galkin; Xinyu Yuan; Hesham Mostafa; Jian Tang; Zhaocheng Zhu,,,glf2023.txt
+2,2023,paper,A Multi-Task Perspective for Link Prediction with New Relation Types and Nodes,Jincheng Zhou; Beatrice Bevilacqua; Bruno Ribeiro,,,glf2023.txt
+2,2023,paper,Prompt Learning Unlocked for App Promotion in the Wild,Zhongyu Ouyang; Shifu Hou; Shang Ma; Chaoran Chen; Chunhui Zhang; Toby Li; Xusheng Xiao; Xiangchi Yuan; Yanfang Ye,,,glf2023.txt
+2,2023,paper,Uncertainty-Aware Robust Learning on Noisy Graphs,Shuyi Chen; Kaize Ding; Shixiang Zhu,,,glf2023.txt
+2,2023,paper,GAD-EBM: Graph Anomaly Detection using Energy-Based Models,Amit Roy; Juan Shu; Olivier Elshocht; Jeroen Smeets; Ruqi Zhang; Pan Li,,,glf2023.txt
+2,2023,paper,Linear Complexity Framework for Feature-Aware Graph Coarsening via Hashing,Mohit Kataria; Aditi Khandelwal; ROCKTIM DAS; Sandeep Kumar; Jayadeva Dr,,,glf2023.txt
+2,2023,paper,SATG : Structure Aware Transformers on Graphs for Node Classification,Sumedh B G; Sanjay Patnala; Himil Vasava; Akshay Sethi; Sonia Gupta,,,glf2023.txt
+2,2023,paper,What Improves the Generalization of Graph Transformer? A Theoretical Dive into Self-attention and Positional Encoding,Hongkang Li; Meng Wang; Tengfei Ma; Sijia Liu; ZAIXI ZHANG; Pin-Yu Chen,,,glf2023.txt
+2,2023,paper,TOD-Flow: Modeling the Structure of Task-Oriented Dialogues,Sungryull Sohn; Yiwei Lyu; Anthony Liu; Lajanugen Logeswaran; Dong-Ki Kim; Dongsub Shim; Honglak Lee,,,glf2023.txt
+2,2023,paper,Networked Inequality: Preferential Attachment Bias in Graph Neural Network Link Prediction,Arjun Subramonian; Levent Sagun; Yizhou Sun,,,glf2023.txt
+2,2023,paper,"Bridging the Gap: Towards Flexible, Efficient, and Effective Tensor Product Networks",Nanxiang Wang; Chen Lin; Michael Bronstein; Philip Torr,,,glf2023.txt
+2,2023,paper,ChatPathway: Conversational Large Language Models for Biology Pathway Detection,Yanjing Li; Hannan Xu; Haiteng Zhao; Hongyu Guo; Shengchao Liu,,,glf2023.txt
+2,2023,paper,Talk like a Graph: Encoding Graphs for Large Language Models,Bahare Fatemi; Jonathan Halcrow; Bryan Perozzi,,,glf2023.txt
+2,2023,paper,Motif-aware Attribute Masking for Molecular Graph Pre-training,Eric Inae; Gang Liu; Meng Jiang,,,glf2023.txt
+2,2023,paper,Graph Neural Networks on Discriminative Graphs of Words,Yassine ABBAHADDOU; Johannes Lutzeyer; Michalis Vazirgiannis,,,glf2023.txt
+2,2023,paper,Estimating Epistemic Uncertainty of Graph Neural Networks using Stochastic Centering,Puja Trivedi; Mark Heimann; Rushil Anirudh; Danai Koutra; Jayaraman Thiagarajan,,,glf2023.txt
+2,2023,paper,On the Consistency of GNN Explainability Methods,Ehsan Hajiramezanali; Sepideh Maleki; Alex Tseng; Aicha BenTaieb; Gabriele Scalia; Tommaso Biancalani,,,glf2023.txt
+2,2023,paper,GRAPES: Learning to Sample Graphs for Scalable Graph Neural Networks,Taraneh Younesian; Thiviyan Thanapalasingam; Emile van Krieken; Daniel Daza; Peter Bloem,,,glf2023.txt
+2,2023,paper,HiKER-SGG: Hierarchical Knowledge Enhanced Robust Scene Graph Generation,Ce Zhang; Simon Stepputtis; Joseph Campbell; Katia Sycara; Yaqi Xie,,,glf2023.txt
+2,2023,paper,Higher-Order Expander Graph Propagation,Thomas Christie; Yu He,,,glf2023.txt
+2,2023,paper,MCGC: an MLP-based supervised Contrastive learning framework for Graph Classification,Xiao Yue; Bo Liu; Andrew Meng; Guangzhi Qu,,,glf2023.txt
+2,2023,session,Talks and panels,,,,glf2023.txt
+2,2023,invited,Retrieval Augmentation for LLMs,Mohammad Shoeybi,Talks and panels,,glf2023.txt
+2,2023,invited,Network Construction from Massive Text: Exploring the Power of Language Models,Jiawei Han,Talks and panels,,glf2023.txt
+2,2023,invited,Talk,Marinka Zitnik,Talks and panels,,glf2023.txt
+2,2023,invited,Towards Knowledge Foundation Models: Reasoning via Graph Schema Induction,Manling Li,Talks and panels,,glf2023.txt
+2,2023,talk,LLM Scaling: From Power Law to Sparsity,Yanqi Zhou,Talks and panels,,glf2023.txt
+2,2023,talk,Explaining Drug Repositioning: A Case-Based Reasoning Graph Neural Network Approach,Adriana Carolina Gonzalez Cavazos,Talks and panels,,glf2023.txt
+2,2023,talk,GNN Predictions on k-hop Egonets Boosts Adversarial Robustness,Jian Vora,Talks and panels,,glf2023.txt
+2,2023,panel,Panel Discussion: Graphs in the Era of Foundation Models,Jiawei Han; Marinka Zitnik; Manling Li; Yanqi Zhou; Bryan Perozzi; Jiaxuan You; Rex Ying; Hanjun Dai,Talks and panels,,glf2023.txt
+2,2023,session,Organizers,,,,glf2023.txt
+2,2023,talk,Organizing committee,Jiaxuan You (organizer); Rex Ying (organizer); Hanjun Dai (organizer); Ge Liu (organizer); Azalia Mirhoseini (organizer); Smita Krishnaswamy (organizer); Chaoran Cheng (organizer),Organizers,,glf2023.txt

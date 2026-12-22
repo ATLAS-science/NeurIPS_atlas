@@ -1,0 +1,68 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,Discrete Learning Of DAGs Via Backpropagation,Andrew Wren; Pasquale Minervini; Luca Franceschi; Valentina Zantedeschi,,,cml4impact2022.txt
+1,2022,paper,Local Causal Discovery for Estimating Causal Effects,Shantanu Gupta; David Childers; Zachary Lipton,,,cml4impact2022.txt
+1,2022,paper,Exploiting Neighborhood Interference with Low Order Interactions under Unit Randomized Design,Mayleen Cortez; Matthew Eichhorn; Christina Yu,,,cml4impact2022.txt
+1,2022,paper,Hydranet: A Neural Network for the estimation of Multi-valued Treatment Effects,Borja Velasco; Jesus Cerquides; Josep Arcos,,,cml4impact2022.txt
+1,2022,paper,Stable Discovery of Interpretable Subgroups via Calibration in Causal Studies,Raaz Dwivedi; Yan Shuo Tan; Briton Park; Mian Wei; Kevin Horgan; David Madigan; Bin Yu,,,cml4impact2022.txt
+1,2022,paper,A Design-Based Riesz Representation Framework For Randomized Experiments,Christopher Harshaw; Yitan Wang; Fredrik Sävje,,,cml4impact2022.txt
+1,2022,paper,Causal Analysis of the TOPCAT Trial: Spironolactone for Preserved Cardiac Function Heart Failure,Francesca Raimondi; Tadhg O'Keeffe; Hana Chockler; Andrew Lawrence; Tamara Stemberga; Andre Franca; Maksim Sipos; Javed Butler; Shlomo Ben-Haim,,,cml4impact2022.txt
+1,2022,paper,Evaluating the Impact of Geometric and Statistical Skews on Out-Of-Distribution Generalization Performance,Aengus Lynch; Jean Kaddour; Ricardo Silva,,,cml4impact2022.txt
+1,2022,paper,Targeted Causal Elicitation,Nazaal Ibrahim; ST John; Zhigao Guo; Samuel Kaski,,,cml4impact2022.txt
+1,2022,paper,Using Interventions to Improve Out-of-Distribution Generalization of Text-Matching Systems,Parikshit Bansal; Yashoteja Prabhu; Emre Kiciman; Amit Sharma,,,cml4impact2022.txt
+1,2022,paper,Exploiting Selection Bias on Underspecified Tasks in Large Language Models,Emily McMilin,,,cml4impact2022.txt
+1,2022,paper,"Making the World More Equal, One Ride at a Time: Studying Public Transportation Initiatives Using Interpretable Causal Inference",Gaurav Rajesh Parikh; Albert Sun; Jenny Huang; Lesia Semenova; Cynthia Rudin,,,cml4impact2022.txt
+1,2022,paper,Can Active Sampling Reduce Causal Confusion in Offline Reinforcement Learning?,Gunshi Gupta; Tim G. J. Rudner; Rowan McAllister; Adrien Gaidon; Yarin Gal,,,cml4impact2022.txt
+1,2022,paper,A Causal AI Suite for Decision-Making,Emre Kiciman; Eleanor Dillon; Darren Edge; Adam Foster; Joel Jennings; Chao Ma; Robert Ness; Nick Pawlowski; Amit Sharma; Cheng Zhang,,,cml4impact2022.txt
+1,2022,paper,Unit Selection: Learning Benefit Function from Finite Population Data,Ang Li; Song Jiang; Yizhou Sun; Judea Pearl,,,cml4impact2022.txt
+1,2022,paper,Neural Bayesian Network Understudy,Paloma Rabaey; Cedric De Boom; Thomas Demeester,,,cml4impact2022.txt
+1,2022,paper,Deep End-to-end Causal Inference,Tomas Geffner; Javier Antorán; Adam Foster; Wenbo Gong; Chao Ma; Emre Kiciman; Amit Sharma; Angus Lamb; Martin Kukla; Nick Pawlowski; Miltiadis Allamanis; Cheng Zhang,,,cml4impact2022.txt
+1,2022,paper,Contrastive Unsupervised Learning of World Model with Invariant Causal Features,Rudra PK Poudel; Harit Pandya; Roberto Cipolla,,,cml4impact2022.txt
+1,2022,paper,Toward Fair and Robust Optimal Treatment Regimes,Kwangho Kim; Jose Zubizarreta,,,cml4impact2022.txt
+1,2022,paper,Counterfactual Generation Under Confounding,Abbavaram Gowtham Reddy; Saloni Dash; Amit Sharma; Vineeth N Balasubramanian,,,cml4impact2022.txt
+1,2022,paper,A Causal Inference Framework for Network Interference with Panel Data,Sarah Cen; Anish Agarwal; Christina Yu; Devavrat Shah,,,cml4impact2022.txt
+1,2022,paper,Improving the Efficiency of the PC Algorithm by Using Model-Based Conditional Independence Tests,Erica Cai; Andrew McGregor; David Jensen,,,cml4impact2022.txt
+1,2022,paper,Identifying Causal Effects Of Exercise On Irregular Heart Rhythm Events Using Wearable Device Data,Lauren Hannah; Adam Bouyamourn,,,cml4impact2022.txt
+1,2022,paper,On Causal Rationalization,Wenbo Zhang; TONG WU; Yunlong Wang; Yong Cai; Hengrui Cai,,,cml4impact2022.txt
+1,2022,paper,The Counterfactual-Shapley Value: Attributing Change in System Metrics,Amit Sharma; Hua Li; Jian Jiao,,,cml4impact2022.txt
+1,2022,paper,Beyond Central Limit Theorem for Higher Order Inference in Batched Bandits,Yechan Park; Ruohan Zhan; Nakahiro Yoshida,,,cml4impact2022.txt
+1,2022,paper,Valid Inference after Causal Discovery,Paula Gradu; Tijana Zrnic; Yixin Wang; Michael Jordan,,,cml4impact2022.txt
+1,2022,paper,Can Large Language Models Build Causal Graphs?,Stephanie Long; Tibor Schuster; Alexandre Piche,,,cml4impact2022.txt
+1,2022,paper,Counterfactual Decision Support Under Treatment-Conditional Outcome Measurement Error,Luke Guerdan; Amanda Coston; Kenneth Holstein; Steven Wu,,,cml4impact2022.txt
+1,2022,paper,Causal Estimation for Text Data with (Apparent) Overlap Violations,Lin Gui; Victor Veitch,,,cml4impact2022.txt
+1,2022,paper,Initial Results for Pairwise Causal Discovery Using Quantitative Information Flow,Felipe Giori; Flavio Figueiredo,,,cml4impact2022.txt
+1,2022,paper,Do-Operation Guided Causal Representation Learning with Reduced Supervision Strength,Jiageng Zhu; Hanchen Xie; Wael Abd-Almageed,,,cml4impact2022.txt
+1,2022,paper,Mitigating input-causing confounding in multimodal learning via the backdoor adjustment,Taro Makino; Krzysztof Geras; Kyunghyun Cho,,,cml4impact2022.txt
+1,2022,paper,Generalized Synthetic Control Method with State-Space Model,Junzhe Shao; Mingzhang Yin; Xiaoxuan Cai; Linda Valeri,,,cml4impact2022.txt
+1,2022,paper,On counterfactual inference with unobserved confounding,Abhin Shah; Raaz Dwivedi; Devavrat Shah; Gregory Wornell,,,cml4impact2022.txt
+1,2022,paper,Identifying causes of Pyrocumulonimbus (PyroCb),Emiliano Diaz; Kenza Tazi; Ashwin Braude; Daniel Okoh; Kara Lamb; Duncan Watson-Parris; Paula Harder; Nis Meinert,,,cml4impact2022.txt
+1,2022,paper,Rhino: Deep Causal Temporal Relationship Learning with history-dependent noise,Wenbo Gong; Joel Jennings; Cheng Zhang; Nick Pawlowski,,,cml4impact2022.txt
+1,2022,paper,Conditional differential measurement error: partial identifiability and estimation,Pengrun Huang; Maggie Makar,,,cml4impact2022.txt
+1,2022,paper,Active Bayesian Causal inference,Christian Toth; Lars Lorch; Christian Knoll; Andreas Krause; Franz Pernkopf; Robert Peharz; Julius von Kügelgen,,,cml4impact2022.txt
+1,2022,paper,Bounding the Effects of Continuous Treatments for Hidden Confounders,Myrl Marmarelis; Greg Ver Steeg; Neda Jahanshad; Aram Galstyan,,,cml4impact2022.txt
+1,2022,paper,Partial identification without distributional assumptions,Kirtan Padh; Jakob Zeitler; David Watson; Matt Kusner; Ricardo Silva; Niki Kilbertus,,,cml4impact2022.txt
+1,2022,paper,Trust Your $\nabla$: Gradient-based Intervention Targeting for Causal Discovery,Mateusz Olko; Michał Zając; Aleksandra Nowak; Nino Scherrer; Yashas Annadani; Stefan Bauer; Łukasz Kuciński; Piotr Miłoś,,,cml4impact2022.txt
+1,2022,paper,A Novel Two-level Causal Inference Framework for On-road Vehicle Quality Issues Diagnosis,Qian Wang; Huanyi Shui; Thi Tu Trinh Tran; Milad nezhad; devesh upadhyay; Kamran Paynabar; Anqi He,,,cml4impact2022.txt
+1,2022,paper,A kernel balancing approach that scales to big data,Kwangho Kim; Bijan Niknam; Jose Zubizarreta,,,cml4impact2022.txt
+1,2022,paper,Causal Bandits: Online Decision-Making in Endogenous Settings,Jingwen Zhang; Yifang Chen; Amandeep Singh,,,cml4impact2022.txt
+1,2022,paper,Rethinking Neural Relational Inference for Granger Causal Discovery,Stefanos Bennett; Rose Yu,,,cml4impact2022.txt
+1,2022,paper,Machine learning reveals how personalized climate communication can both succeed and backfire,Totte Harinen; Alexandre Filipowicz; Shabnam Hakimi; Rumen Iliev; Matt Klenk; Emily Sumner,,,cml4impact2022.txt
+1,2022,paper,Causal Reasoning in the Presence of Latent Confounders via Neural ADMG Learning,Matthew Ashman; Chao Ma; Agrin Hilmkil; Joel Jennings; Cheng Zhang,,,cml4impact2022.txt
+1,2022,paper,Causal Discovery using Marginal Likelihood,Anish Dhir; Mark van der Wilk,,,cml4impact2022.txt
+1,2022,paper,Deep Structural Causal Modelling of the Clinical and Radiological Phenotype of Alzheimer’s Disease,Ahmed Abdulaal; Daniel C. Castro; Daniel Alexander,,,cml4impact2022.txt
+1,2022,paper,Learning Causal Representations of Single Cells via Sparse Mechanism Shift Modeling,Romain Lopez; Nataša Tagasovska; Stephen Ra; Kyunghyun Cho; Jonathan Pritchard; Aviv Regev,,,cml4impact2022.txt
+1,2022,paper,Amortized Inference for Causal Structure Learning,Lars Lorch; Scott Sussex; Jonas Rothfuss; Andreas Krause; Bernhard Schölkopf,,,cml4impact2022.txt
+1,2022,paper,Interventional Causal Representation Learning,Kartik Ahuja; Yixin Wang; Divyat Mahajan; Yoshua Bengio,,,cml4impact2022.txt
+1,2022,paper,Synthetic Principle Component Design: Fast Covariate Balancing with Synthetic Controls,Yiping Lu; Jiajin Li; Lexing Ying; Jose Blanchet,,,cml4impact2022.txt
+1,2022,paper,Investigating causal understanding in LLMs,Marius Hobbhahn; Tom Lieberum; David Seiler,,,cml4impact2022.txt
+1,2022,paper,A Large-Scale Observational Study of the Causal Effects of a Behavioral Health Nudge,Achille Nazaret; Guillermo Sapiro,,,cml4impact2022.txt
+1,2022,paper,Variational Causal Inference,Yulun Wu; Layne Price; Zichen Wang; Vassilis Ioannidis; Rob Barton; George Karypis,,,cml4impact2022.txt
+1,2022,session,Talks and panels,,,,cml4impact2022.txt
+1,2022,talk,Learning Causal Structures and Causal Representations from Data,Peter Spirtes,Talks and panels,,cml4impact2022.txt
+1,2022,talk,Causal Discovery for Real World Applications: A Case Study,Stefan Bauer,Talks and panels,,cml4impact2022.txt
+1,2022,talk,Learning Neural Causal Models,Nan Rosemary Ke,Talks and panels,,cml4impact2022.txt
+1,2022,talk,Causal ML for medicines R&D,Jim Weatherall,Talks and panels,,cml4impact2022.txt
+1,2022,talk,Planning and Learning from Interventions in the Context of Cancer Immunotherapy,Caroline Uhler,Talks and panels,,cml4impact2022.txt
+1,2022,talk,Non-Stationary Causal Bandits,REDA ALAMI,Talks and panels,,cml4impact2022.txt
+1,2022,panel,Panel Discussion,Cheng Zhang; Mihaela van der Schaar; Ilya Shpitser; Aapo Hyvarinen; Yoshua Bengio; Bernhard Schölkopf,Talks and panels,,cml4impact2022.txt
+1,2022,session,Organizers,,,,cml4impact2022.txt
+1,2022,talk,Organizing committee,Nick Pawlowski (organizer); Jeroen Berrevoets (organizer); Caroline Uhler (organizer); Kun Zhang (organizer); Mihaela van der Schaar (organizer); Cheng Zhang (organizer),Organizers,,cml4impact2022.txt

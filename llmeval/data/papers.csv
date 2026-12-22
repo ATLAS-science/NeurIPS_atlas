@@ -1,0 +1,193 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,LLMs as Judges for Domain-Specific Text: Evidence from Drilling Reports,abdallah benzine; Soumyadipta Sengupta; J.S. Buiting; Imane Khaouja; Yahia Salaheldin Shaaban; Amine KHAIR,,,llmeval2025.txt
+1,2025,paper,Beyond Steering: Evaluating Fine-Grained and Multi-Concept Control in LLMs,Arya Labroo; Ivaxi Sheth; Vyas Raina; Amaani Ahmed; Mario Fritz,,,llmeval2025.txt
+1,2025,paper,Talking with Oompa Loompas: A novel framework for evaluating linguistic acquisition of LLMs,Sankalp Tattwadarshi Swain; Anshika Krishnatray; Dhruv Kumar; Jagat Challa,,,llmeval2025.txt
+1,2025,paper,Detecting Foreign Content in Self-Generated Text: A Recognition Study of Large Language Models,Shengyu Zhu; Tamika Bassman; Dat Tran; Aryaman Arora,,,llmeval2025.txt
+1,2025,paper,Phase-Transitional Scaling,Kalyan Cherukuri; Aarav Lala,,,llmeval2025.txt
+1,2025,paper,OpenGovCorpus: Evaluating LLMs on Citizen Query Tasks,Neil Majithia; Rajat Shinde; Manil Maskey; Elena Simperl,,,llmeval2025.txt
+1,2025,paper,DHP Benchmark: Measuring Discernment Ability of LLM-as-a-Judge,Jiayi Yuan; Yicheng Wang; Yu-Neng Chuang; Zhuoer Wang; Mark Cusick; Param Kulkarni; Zhengping Ji; Xia Hu,,,llmeval2025.txt
+1,2025,paper,ChinaTravel: An Open-Ended Benchmark for Language Agents in Chinese Travel Planning,Jie-Jing Shao; Bowen Zhang; Xiao-Wen Yang; Baizhi Chen; Siyu Han; Wen-Da Wei; Guohao Cai; Zhenhua Dong; Lan-Zhe Guo; Yu-Feng Li,,,llmeval2025.txt
+1,2025,paper,OPTiCAL: An Abstract Positional Reasoning Benchmark for Vision Language Models,Christopher Driggers-Ellis; Gabriel Ayoubi; Christan Grant,,,llmeval2025.txt
+1,2025,paper,"Metrics for Holistic Evaluation of LLM Reasoning about Action, Change, and Planning",Anil B Murthy; Jaron Mink; Lindsay Sanneman,,,llmeval2025.txt
+1,2025,paper,ASCII-Bench: Evaluating Language-Model-Based Understanding of Visually-Oriented Text,Kerry Luo; Joshua Peguero; Anvay Patil; Megan Van Overborg; Ryan Sarmiento; Kevin Zhu,,,llmeval2025.txt
+1,2025,paper,Haystack Engineering: Context Engineering Meets the Long-Context Challenge in Large Language Models,Mufei Li; Dongqi Fu; Limei Wang; Si Zhang; Hanqing Zeng; Kaan Sancak; Ruizhong Qiu; Haoyu Wang; Xiaoxin He; Xavier Bresson; Yinglong Xia; Chonglin Sun; Pan Li,,,llmeval2025.txt
+1,2025,paper,Physics Supernova: AI Agent Matches Elite Gold Medalists at IPhO 2025,Jiahao Qiu; Jingzhe Shi; Xinzhe Juan; Zelin Zhao; Jiayi Geng; Shilong Liu; Hongru WANG; Sanfeng Wu; Mengdi Wang,,,llmeval2025.txt
+1,2025,paper,A Systematic Evaluation of Preference Aggregation in Federated RLHF for Pluralistic Alignment of LLMs,Mahmoud Srewa; Tianyu Zhao; Salma Elmalaki,,,llmeval2025.txt
+1,2025,paper,Sycophancy Claims about Language Models: The Missing Human-in-the-Loop,Jan Batzner; Volker Stocker; Stefan Schmid; Gjergji Kasneci,,,llmeval2025.txt
+1,2025,paper,LLMs vs. Traditional Sentiment Tools in Psychology: An Evaluation on Belgian-Dutch Narratives,Ratna Kandala; Katie Hoemann,,,llmeval2025.txt
+1,2025,paper,"Attention, Please: Single-Head Cross-Attention for Unified LLM Routing",Roshini Pulishetty; Mani Kishan Ghantasala; Keerthy Kaushik Dasoju; Niti Mangwani; Vishal Garimella; Aditya Mate; Somya Sharma; Yue Kang; Ehi Nosakhare; Sadid A. Hasan; Soundararajan Srinivasan,,,llmeval2025.txt
+1,2025,paper,"No Question, No Passage, No Problem: Investigating Artifact Exploitation and Reasoning in Multiple-Choice Reading Comprehension",Anthony Cui; Rohan R Butani; Theodore Oltean,,,llmeval2025.txt
+1,2025,paper,Adversarial Behavior in Research Settings: Conducting Control Evaluations with RE-Bench,Harini Rajakumar; Vanessa Nwauwa; Kevin Zhu; Ashwinee Panda; Sunishchal Dev,,,llmeval2025.txt
+1,2025,paper,In-Context Learning for Esoteric Programming Languages: Evaluating and Enhancing LLM Reasoning Without Fine-Tuning,Michael Wang; Saraswathy Amjith; Arul Kolla; Jayson Lynch; Neil Thompson,,,llmeval2025.txt
+1,2025,paper,GUARD: Guiding Unbiased Alignment through Reward Debiasing,Advay Samnerkar; Sagnik Bhattacharya; Kailash Ranganathan; Ashwinee Panda; Kevin Zhu,,,llmeval2025.txt
+1,2025,paper,Evaluation and Benchmarking Suite for Financial Large Language Models and Agents,Shengyuan Lin; Jaisal Patel; Qinchuan Zhang; Kaiwen He; Keyi Wang; Yan Wang; Matt White; Kairong Xiao; Xiaoyang Liu,,,llmeval2025.txt
+1,2025,paper,MORPHOGEN: A Multilingual Benchmark for Evaluating Gender-Aware Morphological Generation,Aditya Aggarwal; Mehul Agarwal; Arnav Goel; Medha Hira; Anubha Gupta,,,llmeval2025.txt
+1,2025,paper,YKSBench: Stress-Testing Multimodal Models with Exam-Style Questions,Egemen Sert; Seyda Ertekin,,,llmeval2025.txt
+1,2025,paper,Breaking the Mirror: Examining Self-Preference in LLM Evaluators through Activation-Based Representations,Dani Roytburg; Matthew Bozoukov; Hongyu Fu; Matthew Nguyen; Jou Barzdukas; Narmeen Oozeer,,,llmeval2025.txt
+1,2025,paper,Confident or Seek Stronger: Exploring Uncertainty-Based Small LM Routing,Yu-Neng Chuang; Leisheng Yu; Guanchu Wang; Lizhe Zhang; Ling Chang; Hongyi Liu; Zirui Liu; Xuanting Cai; Yang Sui; Vladimir Braverman; Xia Hu,,,llmeval2025.txt
+1,2025,paper,HypoTermInstruct: Instructing Large Language Models not to Hallucinate,CEM ULUOGLAKCI; Tugba Taskaya Temizel,,,llmeval2025.txt
+1,2025,paper,Progress over Points: Reframing LM Benchmarks Around Scientific Objectives,Alwin Jin; Sean Hendryx; Vaskar Nath,,,llmeval2025.txt
+1,2025,paper,MindVote: When AI Meets the Wild West of Social Media Opinion,Xutao Mao; Ezra Tao; Leyao Wang,,,llmeval2025.txt
+1,2025,paper,SAGE: A Realistic Benchmark for Semantic Understanding,Samarth Goel; Reagan Lee; Kannan Ramchandran,,,llmeval2025.txt
+1,2025,paper,Automatically Extracting Scientific Metrics with LLMs: A Case Study of ImageNet Papers,Mengli Duan; Michael Guerzhoy,,,llmeval2025.txt
+1,2025,paper,When LLM Meets Time Series: Can LLMs Perform Multistep Time Series Reasoning and Inference,Wen Ye; Jinbo Liu; Defu Cao; Wei Yang; Yan Liu,,,llmeval2025.txt
+1,2025,paper,No-Human in the Loop: Agentic Evaluation at Scale for Recommendation,Tao Zhang; Kehui Yao; Luyi Ma; Reza Yousefi Maragheh; Jiao Chen; Kai Zhao; Jianpeng Xu; Evren Korpeoglu; Sushant Kumar; Kannan Achan,,,llmeval2025.txt
+1,2025,paper,BEAR: Benchmarking Multimodal Language Models for Atomic Embodied Reasoning Abilities,Yu Qi; Haibo Zhao; Ziyu Guo; Siyuan Ma; Ziyan Chen; Yaokun Han; Renrui Zhang; Zitiantao Lin; Shiji Xin; Yijian Huang; Kai Cheng; Peiheng Wang; Jiazheng Liu; Jiayi Zhang; Yizhe Zhu; Wenqing Wang; Yiran Qin; Xupeng Zhu; Haojie Huang; Lawson Wong,,,llmeval2025.txt
+1,2025,paper,MonitorLLM: Real-Time Structural and Bias Evaluation of Generative AI through Knowledge Graphs,Mohd Ariful Haque; Kishor datta gupta; Roy George,,,llmeval2025.txt
+1,2025,paper,Automatic agent chaining for multimodal task support,Ramesh Manuvinakurike; Celal Savur; Emanuel Moss; Elizabeth Watkins; Saurav Sahay; Giuseppe Raffa,,,llmeval2025.txt
+1,2025,paper,Bias in the Picture: Benchmarking VLMs with Social-Cue News Images and LLM-as-Judge Assessment,Aravind Narayanan; Vahid Reza Khazaie; Shaina Raza,,,llmeval2025.txt
+1,2025,paper,"It Doesn’t Know Anything About my Work"": Participatory Benchmarking and AI Evaluation in Applied Settings",Elizabeth Watkins; Emanuel Moss; Ramesh Manuvinakurike; Christopher Persaud; Giuseppe Raffa; Lama Nachman,,,llmeval2025.txt
+1,2025,paper,RELIC: Evaluating Compositional Instruction Following via Language Recognition,Jackson Petty; Michael Hu; Wentao Wang; Shauli Ravfogel; Will Merrill; Tal Linzen,,,llmeval2025.txt
+1,2025,paper,Reference-Specific Unlearning Metrics Can Hide the Truth: A Reality Check,Sungjun Cho; Dasol Hwang; Frederic Sala; Sangheum Hwang; Kyunghyun Cho; Sungmin Cha,,,llmeval2025.txt
+1,2025,paper,RepliBench: Evaluating the Autonomous Replication Capabilities of Language Model Agents,Sidney Black; Asa Cooper Stickland; Jake Pencharz; Oliver Sourbut; Michael Schmatz; Jay Bailey; Ollie Matthews; Ben Millwood; Alex Remedios; Alan Cooney,,,llmeval2025.txt
+1,2025,paper,From Bias to Balance How Multilingual Dataset Composition Affects Tokenizer Performance Across Languages,Aishwarya Selvamurugan; Raj Dandekar; Rajat Dandekar; Sreedath Panat,,,llmeval2025.txt
+1,2025,paper,Carbon- and System-Aware LoRA Scaling for On-Device LLMs via Hierarchical Multi-Objective Reinforcement Learnin,Dongqi Zheng; Wenjin Fu,,,llmeval2025.txt
+1,2025,paper,Husky Hold'em Benchmark: Can LLMs Design Competitive Poker Bots?,Bhavesh Kumar; Hoang Nguyen; Roger Jin; Ryan Carlow; Jeffrey Quesnelle,,,llmeval2025.txt
+1,2025,paper,Justice in Judgment: Unveiling (Hidden) Bias in LLM-Assisted Peer Reviews,Sai Vasu; Ivaxi Sheth; Hui-Po Wang; Ruta Binkyte; Mario Fritz,,,llmeval2025.txt
+1,2025,paper,Generation-Time vs. Post-hoc Citation: A Holistic Evaluation of LLM Attribution,Yash Saxena; Raviteja Bommireddy; Ankur Padia; Manas Gaur,,,llmeval2025.txt
+1,2025,paper,Scaling Laws for Upcycling Mixture-of-Experts Language Models,Seng Pei Liew; Takuya Kato; Sho Takase,,,llmeval2025.txt
+1,2025,paper,Network Dynamics Reasoning: A Novel Benchmark for Evaluating Multi-Step Inference in Large Language Models,Andrew Bae; Saaketh Bhojanam; Laksh Patel,,,llmeval2025.txt
+1,2025,paper,ADCA: Artifact-Based Dataset Creativity Assessment,Harrison Sims; Gabriel Ganberg; Robert McCormack; Svitlana Volkova,,,llmeval2025.txt
+1,2025,paper,PEBBLE: A Pedagogical and SRL-Aware Benchmark for Evaluating LLM Tutors,Ishaan Gangwani; Harrish Ayyanar; Arjun Rawal,,,llmeval2025.txt
+1,2025,paper,Automated Capability Evaluation of Foundation Models,Arash Afkanpour; Omkar Dige; Fatemeh Tavakoli,,,llmeval2025.txt
+1,2025,paper,Detecting Data Contamination in LLMs via In-Context Learning,Michał Zawalski; Meriem Boubdir; Klaudia Bałazy; Besmira Nushi; Pablo Ribalta,,,llmeval2025.txt
+1,2025,paper,Reward Model Overoptimisation in Iterated RLHF,Lorenz Wolf; Robert Kirk; Mirco Musolesi,,,llmeval2025.txt
+1,2025,paper,Building More Accountable Multi-Modal LLMs Through Spatially-Informed Visual Reasoning,Jing Wu; Suiyao Chen; Alexander Gutfraind; Inseok Heo; Shengjie LIU; Chen Li; Jeremy Curuksu; Michael Sharps,,,llmeval2025.txt
+1,2025,paper,Narrow RL Induces Broad Behavior Changes in LLMs,Jo Jiao; Austin Kozlowski; James Evans,,,llmeval2025.txt
+1,2025,paper,MEAL: A Multi-dimensional Evaluation of Alignment Techniques for LLMs,Muneeza Azmat; Momin Abbas; Maysa Macedo; Marcelo Grave; Luan Soares de Souza; Tiago Lemos de Araujo Machado; Rogério de Paula; Raya Horesh; Yixin Chen; Heloisa Candello; Rebecka Nordenlöw; Aminat Adebiyi,,,llmeval2025.txt
+1,2025,paper,RADAR: Mechanistic Pathways for Detecting Data Contamination in LLM Evaluation,Ashish Kattamuri; Harshwardhan Fartale; Arpita Vats; Rahul Raja; Ishita Prasad,,,llmeval2025.txt
+1,2025,paper,Beyond the Singular: Revealing the Value of Multiple Generations in Benchmark Evaluation,Wenbo Zhang; Hengrui Cai; Wenyu Chen,,,llmeval2025.txt
+1,2025,paper,MermaidSeqBench: An Evaluation Benchmark for LLM-to-Mermaid Sequence Diagram Generation,Basel Shbita; Farhan Ahmed; Chad DeLuca,,,llmeval2025.txt
+1,2025,paper,"Evaluating LLM-as-a-Judge under Multilingual, Multimodal and Multi-domain Constraints",Shreyansh Padarha; Elizaveta Semenova; Bertie Vidgen; Adam Mahdi; Scott Hale,,,llmeval2025.txt
+1,2025,paper,"Schema Lineage Extraction at Scale: Multilingual Pipelines, Composite Evaluation, and Language-Model Benchmarks",Jiaqi Yin; Yi-Wei Chen; MENG-LUNG LEE; Xiya Liu,,,llmeval2025.txt
+1,2025,paper,"Precursors, Proxies, and Predictive Models for Long-Horizon Tasks",Samuel Brown; Jaco Du Toit; Leo Hyams; Daniil Anisimov,,,llmeval2025.txt
+1,2025,paper,Towards Real-World Evaluation of Agentic Work in Freelance Marketplaces,Mattie Terzolo; Darvin Yi; Teng Liu; Lance Hasson; Ayan Sinha; Pablo Mendes; Andrew Rabinovich,,,llmeval2025.txt
+1,2025,paper,Depth as a Scaling Vector: Simple Pruning and Evaluation of Emergent Abilities in Pruned LLMs,Chang Liu; Arjun Choudhry; Yifu Cai; Nina Żukowska; Mononito Goswami; Artur Dubrawski,,,llmeval2025.txt
+1,2025,paper,LLMs Show Surface-Form Brittleness Under Paraphrase Stress Tests,Juan Miguel Navarro Carranza,,,llmeval2025.txt
+1,2025,paper,MAGNET: Mathematical Assurance of Generative AI Network Evaluation Toolkit,Jon Crall; David Joy; Roderic Collins; Benjamin Fenelon; Anthony Hoogs; Brian Hu,,,llmeval2025.txt
+1,2025,paper,Detecting Training Data of Large Language Models via Expectation Maximization,Gyuwan Kim; Yang Li; Evangelia Spiliopoulou; Jie Ma; Miguel Ballesteros; William Yang Wang,,,llmeval2025.txt
+1,2025,paper,"RULERv2: Retrieval First, Solving Next, A Bottom-Up Approach for Long-Context Evaluation",Cheng-Ping Hsieh; Faisal Ladhak; Krishna Puvvada; Boris Ginsburg,,,llmeval2025.txt
+1,2025,paper,AgentCaster: Reasoning-Guided Tornado Forecasting,Michael Chen,,,llmeval2025.txt
+1,2025,paper,Learning from Generalization Patterns: An Evaluation-Driven Approach to Enhanced Data Augmentation for Fine-Tuning Small Language Models,Huan Song; Deeksha Razdan; Yiyue Qian; Arijit Chowdhury; Parth Patwa; Aman Chadha; Shinan Zhang; Sharlina Keshava; Hannah Marlowe,,,llmeval2025.txt
+1,2025,paper,An Evaluation Study of Hybrid Methods for Multilingual PII Detection,Harshit Rajgarhia; Suryam Gupta; Asif Shaik; Praveen Kumar Gulipalli; Y Santhoshraj; Sanka Nishitha; Abhishek Mukherji,,,llmeval2025.txt
+1,2025,paper,Knowledge Collapse in LLMs: When Fluency Survives but Facts Fail under Recursive Synthetic Training,Figarri Keisha; Zekun Wu; Ze Wang; Adriano Koshiyama; Philip Treleaven,,,llmeval2025.txt
+1,2025,paper,DyePack: Provably Flagging Test Set Contamination in LLMs Using Backdoors,Yize Cheng; Wenxiao Wang; Mazda Moayeri; Soheil Feizi,,,llmeval2025.txt
+1,2025,paper,Human-Centric Framework for Large Multimodal Models Evaluation,Shaina Raza; Aravind Narayanan; Vahid Reza Khazaie; Ashmal Vayani; Mukund Chettiar; Deval Pandya,,,llmeval2025.txt
+1,2025,paper,From Many Voices to One: Statistically Principled Aggregation of LLM Judges,Jitian Zhao; Changho Shin; Tzu-Heng (Brian) Huang; Satya Sai Srinath Namburi; Frederic Sala,,,llmeval2025.txt
+1,2025,paper,SWE-InfraBench: Evaluating Language Models on Cloud Infrastructure Code,Natalia Tarasova; Enrique Balp-Straffon; Aleksei Iancheruk; Yevhenii Sielskyi; Nikita Kozodoi; Liam Byrne; Jack Butler; Dayuan jiang; Marcin Czelej; Andrew Ang; Yash Shah; Roi Blanco; Sergey IVANOV,,,llmeval2025.txt
+1,2025,paper,R3: Robust Rubric-Agnostic Reward Models,David Anugraha; Zilu Tang; Lester James V. Miranda; HANYANG ZHAO; Shou-Yi Hung; Mohammad Farhansyah; Garry Kuwanto; Derry Wijaya; Genta Winata,,,llmeval2025.txt
+1,2025,paper,UQ: Assessing Language Models on Unsolved Questions,Fan Nie; Ken Liu; Zihao Wang; Rui Sun; Wei Liu; Weijia Shi; Huaxiu Yao; Linjun Zhang; Andrew Ng; James Zou; Sanmi Koyejo; Yejin Choi; Percy Liang; Niklas Muennighoff,,,llmeval2025.txt
+1,2025,paper,Probe-Rewrite-Evaluate: A Workflow for Reliable Benchmarks and Quantifying Evaluation Awareness,Lang Xiong; Nishant Bhargava; Jeremy Chang; Jianhang Hong; Haihao Liu; Vasu Sharma; Kevin Zhu,,,llmeval2025.txt
+1,2025,paper,"Time Waits for No Benchmark: Exploring the Temporal Misalignment between Static Benchmarks, Modern LLMs, and the Real World",Xunyi Jiang; Dingyi Chang; Xin Xu,,,llmeval2025.txt
+1,2025,paper,Extending AutoCompressors via Surprisal-Based Dynamic Segmentation,Srivishnu Ramamurthi; Richard Xu; Raine (Qirun) Ma; Dawson Park; David Guo; Charles Duong; Vasu Sharma; Sean O'Brien; Kevin Zhu,,,llmeval2025.txt
+1,2025,paper,Prompt Genotyping: Quantifying the Evaluation Gap Between Synthetic Benchmarks and Real LLM Performance,Sohum Mehta; Saaketh Bhojanam,,,llmeval2025.txt
+1,2025,paper,CCWise: Carbon–Cost Aware Regional LLM Orchestration for Next-Gen Sustainable AI,Ratul Saha; Dheeraj Chahal; Rekha Singhal; Manoj Nambiar,,,llmeval2025.txt
+1,2025,paper,"Small Changes, Large Consequences: Analyzing the Allocational Fairness of LLMs in Hiring Contexts",Preethi Seshadri; Hongyu Chen; Sameer Singh; Seraphina Goldfarb-Tarrant,,,llmeval2025.txt
+1,2025,paper,PULSE: Practical Evaluation Scenarios for Large Multimodal Model Unlearning,Tatsuki Kawakami; Kazuki Egashira; Atsuyuki Miyai; Go Irie; Kiyoharu Aizawa,,,llmeval2025.txt
+1,2025,paper,How Many Instructions Can LLMs Follow at Once?,Daniel Jaroslawicz; Brendan Whiting; Parth Shah; Karime Maamari,,,llmeval2025.txt
+1,2025,paper,Culturally-Aware Conversations: A Framework & Benchmark for LLMs,Shreya Havaldar; Young Min Cho; Sunny Rai; Lyle Ungar,,,llmeval2025.txt
+1,2025,paper,The Shepherd Test: How Will SuperIntelligent Agents Balance Care and Control in Asymmetric Relationships?,Djallel Bouneffouf; Matthew Riemer; Kush Varshney,,,llmeval2025.txt
+1,2025,paper,Rethinking MCQ Benchmarks: Mandatory Reasoning Evaluation Reveals Significant Performance Drops in Large Language Models,Yue Zhang; Nhan Nguyen,,,llmeval2025.txt
+1,2025,paper,Demystify the Potential of Large Language Models as General-Purpose Surrogate Code Executors,Bohan Lyu; Siqiao Huang; Zichen Liang; Wenjia Yang; Qian Sun; Jiaming Zhang,,,llmeval2025.txt
+1,2025,paper,PosterSum: A Multimodal Benchmark for Scientific Poster Summarization,Rohit Saxena; Pasquale Minervini; Frank Keller,,,llmeval2025.txt
+1,2025,paper,Personality as a Probe for LLM Evaluation: Method Trade-offs and Downstream Effects,Gunmay Handa; Zekun Wu; Adriano Koshiyama; Philip Treleaven,,,llmeval2025.txt
+1,2025,paper,SATBench: Benchmarking LLMs' Logical Reasoning via Automated Puzzle Generation from SAT Formulas,Anjiang Wei; Yuheng Wu; Yingjia (Alisa) Wan; Tarun Suresh; Huanmi Tan; Zhanke Zhou; Sanmi Koyejo; Ke Wang; Alex Aiken,,,llmeval2025.txt
+1,2025,paper,A Multi-Aspect Evaluation of Dialogue in Pythia,Zixun Chen; Petr Babkin; Akshat Gupta; Gopala Anumanchipalli; Xiaomo Liu,,,llmeval2025.txt
+1,2025,paper,Evaluating Cultural and Linguistic Alignment Across the LLMs,Yunxi Liu; Fuxiao Liu; Clara Fangfang,,,llmeval2025.txt
+1,2025,paper,Search-MM: Benchmarking Multimodal Agentic RAG with Structured Reasoning Chains,Xuying Ning; Dongqi Fu; Tianxin Wei; Mengting Ai; Jiaru Zou; Ting-Wei Li; Jingrui He,,,llmeval2025.txt
+1,2025,paper,Causally Quantifying the Effect of Test Set Contamination on Generative Benchmarks,Rylan Schaeffer; Brando Miranda; Joshua Kazdan; Ken Liu; Ahmed Ahmed; Niloofar Mireshghallah; Sanmi Koyejo,,,llmeval2025.txt
+1,2025,paper,"Know Me, Respond to Me: Benchmarking LLMs for Dynamic User Profiling and Personalized Responses at Scale",Bowen (Lauren) Jiang; Zoey Hao; Young Min Cho; Bryan Li; Yuan Yuan; Sihao Chen; Lyle Ungar; Camillo Taylor; Dan Roth,,,llmeval2025.txt
+1,2025,paper,Retrieval Capabilities of Large Language Models Scale with Pretraining FLOPs,Jacob Portes; Connor Jennings; Erica Yuen; Sasha Doubov; Michael Carbin,,,llmeval2025.txt
+1,2025,paper,Beyond Fertility: Analyzing STRR as a Metric for Multilingual Tokenization Evaluation,Mir Tafseer Nayeem; Sawsan Alqahtani; Md Tahmid Rahman Laskar; Tasnim Mohiuddin; M Saiful Bari,,,llmeval2025.txt
+1,2025,paper,Bayesian Evaluation of Blackbox LLM Behavior,Rachel Longjohn; Shang Wu; Catarina Belém; Saatvik Kher; Padhraic Smyth,,,llmeval2025.txt
+1,2025,paper,Improving Automated LLM Evaluation by Introducing Personas in LLM Red-Teaming,Wesley Deng; Sunnie S. Y. Kim; Akshita Jha; Kenneth Holstein; Motahhare Eslami; Lauren Wilcox; Leon Gatys,,,llmeval2025.txt
+1,2025,paper,In-Context Meta-Learning with Large Language Models for Automated Model and Hyperparameter Selection,Youssef Attia El Hili; Albert Thomas; Abdelhakim Benechehab; Corentin Léger; Corinne Ancourt; Balázs Kégl,,,llmeval2025.txt
+1,2025,paper,From Acceleration to Saturation: Scaling Behavior of Bootstrapped Language Model Pretraining,Seng Pei Liew; Takuya Kato,,,llmeval2025.txt
+1,2025,paper,Evaluation Under Imperfect Benchmarks and Ratings: A Case Study in Text Simplification,Joseph Liu; Yoonsoo Nam; Xinyue Cui; Swabha Swayamdipta,,,llmeval2025.txt
+1,2025,paper,Rethinking Kernel Program Repair: Benchmarking and Enhancing LLMs with RGym,Kareem Shehada; Yifan Wu; Wyatt Feng; Adithya Iyer; Gryphon Kumfert; Yangruibo Ding; Zhiyun Qian,,,llmeval2025.txt
+1,2025,paper,Precision Shapes Personality: The Hidden Cost of Quantization in Sub-Billion-LLMs,Soham Sen; Ishaan Gangwani,,,llmeval2025.txt
+1,2025,paper,Evaluating LLMs for Combinatorial Optimization: One-Phase and Two-Phase Heuristics for 2D Bin-Packing,Syed Mahbubul Huq; Daniel Brito-Pacheco; Daniel Sikar; RAJESH MOJUMDER; Chris Child; Tillman Weyde,,,llmeval2025.txt
+1,2025,paper,Why Do Multi-Agent LLM Systems Fail?,Mert Cemri; Melissa Z Pan; Shuyi Yang; Lakshya A Agrawal; Bhavya Chopra; Rishabh Tiwari; Kurt Keutzer; Aditya Parameswaran; Dan Klein; Kannan Ramchandran; Matei A Zaharia; Joseph Gonzalez; Ion Stoica,,,llmeval2025.txt
+1,2025,paper,Benchmarking Overton Pluralism in LLMs,Elinor Poole-Dayan; Jiayi Wu; Jiaxin Pei; Michiel Bakker,,,llmeval2025.txt
+1,2025,paper,AssertBench: A Benchmark for LLM Resistance to User-Induced Factual Bias,Jaeho Lee; Atharv Chowdhary,,,llmeval2025.txt
+1,2025,paper,DeepScholar-Bench: A Live Benchmark and Automated Evaluation for Generative Research Synthesis,Liana Patel; Negar Arabzadeh; Harshit Gupta; Ankita Sundar; Ion Stoica; Matei A Zaharia; Carlos Guestrin,,,llmeval2025.txt
+1,2025,paper,ChEmREF: Evaluating Language Model Readiness for Chemical Emergency Response Assistance,Risha Surana; Qinyuan Ye; Swabha Swayamdipta,,,llmeval2025.txt
+1,2025,paper,Beyond Western Politics: Cross-Cultural Benchmarks for Evaluating Partisan Associations in LLMs,Divyanshu Kumar; Ishita Gupta; Nitin Aravind Birur; Tanay Baswa; Sahil Agarwal; Prashanth Harshangi,,,llmeval2025.txt
+1,2025,paper,HORIZON: A Benchmark for In-the-wild User Behaviour Modeling,Arnav Goel; Pranjal Chitale; Bhawna Paliwal; Bishal Santra; Amit Sharma,,,llmeval2025.txt
+1,2025,paper,A Case for Centaur Evaluations,Andreas Haupt; Erik Brynjolfsson,,,llmeval2025.txt
+1,2025,paper,Benchmark Agreement Testing Done Right: A Guide for LLM Benchmark Evaluation,Yotam Perlitz; Ariel Gera; Ofir Arviv; Asaf Yehudai; Elron Bandel; Eyal Shnarch; Michal Shmueli-Scheuer; Leshem Choshen,,,llmeval2025.txt
+1,2025,paper,The Price of Progress,Hans Gundlach; Jayson Lynch; Matthias Mertens; Neil Thompson,,,llmeval2025.txt
+1,2025,paper,GermanPartiesQA: Benchmarking Commercial Large Language Models and AI Companions for Political Alignment and Sycophancy,Jan Batzner; Volker Stocker; Stefan Schmid; Gjergji Kasneci,,,llmeval2025.txt
+1,2025,paper,LinguaMark: Do Multimodal Models Speak Fairly? A Benchmark-Based Evaluation,Ananya Raval; Aravind Narayanan; Vahid Reza Khazaie; Shaina Raza,,,llmeval2025.txt
+1,2025,paper,Do LLMs Know What They Are Capable Of?,Casey Barkan; Sidney Black; Oliver Sourbut,,,llmeval2025.txt
+1,2025,paper,The Narcissus Hypothesis: Descending to the Rung of Illusion,Riccardo Cadei; Christian Internò,,,llmeval2025.txt
+1,2025,paper,The Measure of All Measures: Quantifying LLM Benchmark Quality,Jihan Yao; Peter Jin; Ke Bao; Qiaolin Yu; Khushi Bhardwaj; Chang Su; Jialei Wang; YIKAI ZHU; Sugam Devare; Damon Mosk-Aoyama; Zhen Dong; Venkat Krishna Srinivasan; Yineng Zhang; Oleksii Kuchaiev; Jiantao Jiao; Banghua Zhu,,,llmeval2025.txt
+1,2025,paper,"Uncertainty Quantification for Language Models: Standardizing and Evaluating Black-Box, White-Box, LLM Judge, and Ensemble Scorers",Dylan Bouchard; Mohit Singh Chauhan,,,llmeval2025.txt
+1,2025,paper,MiSCHiEF: A Benchmark in Minimal-Pairs of Safety and Culture for Holistic Evaluation of Fine-Grained Image-Caption Alignment,Sagarika Banerjee; Tangatar Madi; Advait Swaminathan; Anh Dao Minh Nguyen; Shivank Garg; Kevin Zhu; Vasu Sharma,,,llmeval2025.txt
+1,2025,paper,T-FIX: Text-Based Explanations with Features Interpretable to eXperts,Shreya Havaldar; Helen Jin; Chaehyeon Kim; Anton Xue; Weiqiu You; Gary Weissman; Rajat Deo; Sameed Khatana; Helen Qu; Marco Gatti; Daniel Hashimoto; Amin Madani; Masao Sako; Bhuvnesh Jain; Lyle Ungar; Eric Wong,,,llmeval2025.txt
+1,2025,paper,Train-before-Test Harmonizes Language Model Rankings,Guanhua Zhang; Ricardo Dominguez-Olmedo; Moritz Hardt,,,llmeval2025.txt
+1,2025,paper,A Protocol-Driven Platform for Agent-Agnostic Evaluation of LLM Agents,Cong Tran; Issam Falih; Hatim CHAHDI; Romain DE LA SOUCHERE,,,llmeval2025.txt
+1,2025,paper,Domain-Aware Scaling Laws Uncover Data Synergy,Kimia Hamidieh; Lester Mackey; David Alvarez-Melis,,,llmeval2025.txt
+1,2025,paper,JOINTMMSAFE: A Combinatorial Safety Benchmark for Multimodal Foundation Models,Shruti Palaskar; Leon Gatys; Mona Abdelrahman; Gunnar Lund; Yang Xu; Navid Shiee; Jeffrey Bigham; Charles Maalouf; Joseph Y. Cheng,,,llmeval2025.txt
+1,2025,paper,FEval-TTC: Fair Evaluation Protocol for Test-Time Compute,Pavel Rumiantsev; Soumyasundar Pal; Yingxue Zhang; Mark Coates,,,llmeval2025.txt
+1,2025,paper,Search-Time Data Contamination,Ziwen Han; Meher Mankikar; Julian Michael; Zifan Wang,,,llmeval2025.txt
+1,2025,paper,Predicting Emergent Software Engineering Capabilities by Fine-tuning,Jason Jackson; Terry Huang; Henry Velasquez; Kevin Zhu; Sunishchal Dev,,,llmeval2025.txt
+1,2025,paper,RefusalBench: Generative Evaluation of Selective Refusal in Grounded Language Models,Aashiq Muhamed; Leonardo Ribeiro; Markus Dreyer; Virginia Smith; Mona Diab,,,llmeval2025.txt
+1,2025,paper,Towards Transparent Reasoning: What Drives Faithfulness in Large Language Models?,Teague McMillan; Gabriele Dominici; Martin Gjoreski; Marc Langheinrich,,,llmeval2025.txt
+1,2025,paper,BloomXplain: A Framework and Benchmark Dataset for Pedagogically Sound LLM-Generated Explanations Based on Bloom’s Taxonomy,Maria-Eleni Zoumpoulidi; Eleni Batsi; Georgios Paraskevopoulos; Vassilis Katsouros; Alexandros Potamianos,,,llmeval2025.txt
+1,2025,paper,Who Routes the Router: Rethinking the Evaluation of LLM Routing Systems,Jiayi Yuan; Yifan Lu; Rixin Liu; Yu-Neng Chuang; Hongyi Liu; Shaochen (Henry) Zhong; Yang Sui; Guanchu Wang; Jiarong Xing; Xia Hu,,,llmeval2025.txt
+1,2025,paper,VLM-SlideEval: Evaluating VLMs on Structured Comprehension and Perturbation Sensitivity in PPT,Hyeonsu Kang; Emily Bao; Anjan Goswami,,,llmeval2025.txt
+1,2025,paper,Agentic Lean Auformalization (ALA): An LLM collaborative approach to autoformalization in LEAN,Patricio Gallardo; Maziar Raissi; Ke Zhang; Sudhir Murthy,,,llmeval2025.txt
+1,2025,paper,MedBrowseComp: Benchmarking Medical Deep Research and Computer Use,Shan Chen; Pedro Moreira; Yuxin Xiao; Samuel Schmidgall; Jeremy Warner; Hugo Aerts; Tom Hartvigsen; Jack Gallifant; Danielle Bitterman,,,llmeval2025.txt
+1,2025,paper,Whose Personae? Synthetic Persona Experiments in LLM Research and Pathways to Transparency,Jan Batzner; Volker Stocker; Bingjun Tang; Anusha Natarajan; Qinhao Chen; Stefan Schmid; Gjergji Kasneci,,,llmeval2025.txt
+1,2025,paper,Medical AI Consensus: A Multi-Agent Framework for Radiology Report Generation and Evaluation,Ahmed Elboardy; Ghada khoriba; Essam Rashed,,,llmeval2025.txt
+1,2025,paper,Mind the Gap: Evaluating Model- and Agentic-Level Vulnerabilities in LLMs with Action Graphs,Ilham Wicaksono; Zekun Wu; Rahul Patel; Theo King; Adriano Koshiyama; Philip Treleaven,,,llmeval2025.txt
+1,2025,paper,"LaTeXBench: Judge-Only Evaluation of LaTeX Generation, Minimal-Edit Compliance, and Blind Contrast Errors",Ishaan Gangwani; Soham Sen; Aayam Bansal,,,llmeval2025.txt
+1,2025,paper,The Contamination Paradox: Why Test Set Leakage Can Be Both Potent and Negligible,Rylan Schaeffer; Ken Liu; Brando Miranda; Ahmed Ahmed; Niloofar Mireshghallah; Sanmi Koyejo,,,llmeval2025.txt
+1,2025,paper,Evaluating LLMs' Language Confusion in Code-switching Context,Juhyun Oh; Haneul Yoo; Alice Oh,,,llmeval2025.txt
+1,2025,paper,Evaluating LLM Story Generation through Large-scale Network Analysis on Social Structures,Hiroshi Nonaka; K. E. Perry,,,llmeval2025.txt
+1,2025,paper,Self-Evaluating LLMs for Multi-Step Tasks: Stepwise Confidence Estimation for Failure Detection,Vaibhav Mavi; Shubh Jaroria; Weiqi Sun,,,llmeval2025.txt
+1,2025,paper,How to Get Your LLM to Generate Challenging Problems for Evaluation,Arkil Patel; Siva Reddy; Dzmitry Bahdanau,,,llmeval2025.txt
+1,2025,paper,Evaluating Evaluation Metrics – The Mirage of Hallucination Detection,Atharva Kulkarni; Yuan Zhang; Joel Ruben Antony Moniz; Xiou Ge; Bo-Hsiang Tseng; Dhivya Piraviperumal; Swabha Swayamdipta; Hong Yu,,,llmeval2025.txt
+1,2025,paper,"RIMO: An Easy-to-Evaluate, Hard-to-Solve Olympiad Benchmark for Advanced Mathematical Reasoning",Ziye Chen; Chengwei Qin; Yao SHU,,,llmeval2025.txt
+1,2025,paper,Evaluating Language Models' Evaluations of Games,Katie Collins; Cedegao (Ced) Zhang; Graham Todd; Lance Ying; Mauricio Barba; Ryan Liu; Adrian Weller; Ionatan Kuperwajs; Catherine Wong; Josh Tenenbaum; Tom Griffiths,,,llmeval2025.txt
+1,2025,paper,On Evaluating Methods vs. Evaluating Models,Olawale Salaudeen; Florian E. Dorner; Peter Hase,,,llmeval2025.txt
+1,2025,paper,A Benchmark for Description-Based Evaluation of Social Bias in LLMs,Jinhao Pan; Kyle Li; Bowen Wei; Ziwei Zhu,,,llmeval2025.txt
+1,2025,paper,Mitigating Self-Preference by Authorship Obfuscation,Taslim Mahbub; Shi Feng,,,llmeval2025.txt
+1,2025,paper,Recovery-Bench: Evaluating Agentic Recovery from Mistakes,Shangyin Tan; Kevin Lin; Koushik Sen; Matei A Zaharia,,,llmeval2025.txt
+1,2025,paper,Paraphrasing Away Malicious Tokens: Improving LLM Finetuning Safety by Filtering Spurious Correlation,Marcel Mateos Salles; Praney Goyal; Pradyut Sekhsaria; Hai Huang; Randall Balestriero,,,llmeval2025.txt
+1,2025,paper,Discovering Knowledge Deficiencies of Language Models on Massive Knowledge Base,Linxin Song; Xuwei Ding; Jieyu Zhang; Taiwei Shi; Ryotaro Shimizu; Rahul Gupta; Yang Liu; Jian Kang; Jieyu Zhao,,,llmeval2025.txt
+1,2025,paper,Born with a SilverSpoon? Investigating Socioeconomic Bias in LLMs,Smriti Singh; Shuvam Keshari; Vinija Jain; Aman Chadha,,,llmeval2025.txt
+1,2025,paper,The Social Laboratory: A Psychometric Framework for Multi-Agent LLM Evaluation,Zarreen Reza,,,llmeval2025.txt
+1,2025,paper,"Silent Tokens, Loud Effects: Padding in LLMs",Rom Himelstein; Amit LeVi; Yonatan Belinkov; Avi Mendelson,,,llmeval2025.txt
+1,2025,paper,Active Model Selection for Large Language Models,Yavuz Durmazkeser; Patrik Okanovic; Andreas Kirsch; Torsten Hoefler; Nezihe Merve Gürel,,,llmeval2025.txt
+1,2025,paper,CivicParse: A Benchmark and Pipeline for Structured Online Deliberation,Abhay Gupta; Mark Klein,,,llmeval2025.txt
+1,2025,paper,"Breaking Down Video LLM Benchmarks: Knowledge, Spatial Perception, or True Temporal Understanding?",Bo Feng; Zhengfeng Lai; Shiyu Li; Zizhen Wang; Simon Wang; Ping Huang; Meng Cao,,,llmeval2025.txt
+1,2025,paper,How Benchmark Prediction from Fewer Data Misses the Mark,Guanhua Zhang; Florian E. Dorner; Moritz Hardt,,,llmeval2025.txt
+1,2025,paper,CAVE: Detecting and Explaining Commonsense Anomalies in Visual Environments,Rishika Bhagwatkar; Syrielle Montariol; Angelika Romanou; Beatriz Borges; Irina Rish; Antoine Bosselut,,,llmeval2025.txt
+1,2025,paper,Smarter Sampling for LLM Judges: Reliable Evaluation on a Budget,Alyssa Unell; Natalie Dullerud; Nigam Shah; Sanmi Koyejo,,,llmeval2025.txt
+1,2025,paper,Beyond Accuracy: A Diagnostic Protocol for Fairly Evaluating Multimodal Reasoning,Shohreh Ghorbani; Chenyu Zhang; Minsol (Michelle) Kim; Jingyao Wu,,,llmeval2025.txt
+1,2025,paper,Analyzing Uncertainty of LLM-as-a-Judge: Interval Evaluations with Conformal Prediction,Huanxin Sheng; Xinyi Liu; Hangfeng He; Jieyu Zhao; Jian Kang,,,llmeval2025.txt
+1,2025,paper,Measurement to Meaning: A Validity-Centered Framework for AI Evaluation,Olawale Salaudeen; Anka Reuel-Lamparth; Ahmed Ahmed; Suhana Bedi; Zachary Robertson; Sudharsan Sundar; Benjamin Domingue; Angelina Wang; Sanmi Koyejo,,,llmeval2025.txt
+1,2025,paper,Editing as Unlearning: Are Knowledge Editing Methods Strong Baselines for Large Language Model Unlearning?,Zexi Li; Xiangzhu Wang; William Shen; Meghdad Kurmanji; Xinchi Qiu; Dongqi Cai; Chao Wu; Nicholas Lane,,,llmeval2025.txt
+1,2025,paper,CHEMSETS: How Capable Are Chemistry LLMs?,Christoph Bartmann; Mykyta Ielanskyi; Johannes Schimunek; Philipp Seidl; Günter Klambauer; Sohvi Luukkonen,,,llmeval2025.txt
+1,2025,paper,A Statistical Framework for Game-Based AI Evaluation,Felipe Maia Polo; Leshem Choshen; Yuekai Sun; Kristjan Greenewald,,,llmeval2025.txt
+1,2025,paper,The Ouroboros of Benchmarking: Reasoning Evaluation in an Era of Saturation,İbrahim Ethem Deveci; Duygu Ataman,,,llmeval2025.txt
+1,2025,paper,ChatChecker: A Framework for Dialogue System Testing Through Non-cooperative User Simulation,Roman Mayr; Michel Schimpf; Thomas Bohné,,,llmeval2025.txt
+1,2025,paper,Towards Dynamic KV-Cache Compression: Fine-Grained Evaluation of Key and Value Ranks in LLMs,Jian Chen; Zhuoran Wang; Jiayu Qin; Ming Li; Meng Wang; Changyou Chen; Yin Chen; Qizhen Weng; Yirui Liu,,,llmeval2025.txt
+1,2025,paper,Where Did It All Go Wrong? A Hierarchical Look into Multi-Agent Error Attribution,Adi Banerjee; Anirudh Nair; Tarik Borogovac,,,llmeval2025.txt
+1,2025,paper,GASLIGHTBENCH: Quantifying LLM Susceptibility to Social Prompting,Lening Cui; Sahil Ghosh; Gareth Lee; Xuanzhe Yao; Swarit Srivastava; William H. Logian; Michael Li; Kevin Zhu; Sunishchal Dev; Michael Saxon; Aaron Sandoval; Sean O'Brien; Ellie Podoshev,,,llmeval2025.txt
+1,2025,session,Talks and panels,,,,llmeval2025.txt
+1,2025,talk,Context-Masked Meta-Prompting for Privacy-Preserving LLM Adaptation in Finance,Sayash Raaj Hiraou,Talks and panels,,llmeval2025.txt
+1,2025,talk,Probing Reasoning Flaws and Safety Hierarchies with Chain-of-Thought Difference Amplification,Kamesh R,Talks and panels,,llmeval2025.txt
+1,2025,talk,Self-Correction Bench: Revealing the Self-Correction Blind Spot in LLMs,Ken Tsui,Talks and panels,,llmeval2025.txt
+1,2025,talk,Benchmarking and Standardization of Evaluation Protocols: A Feedback-Driven Framework Using LLM Judges to Gatekeep and Iteratively Improve Synthetic Benchmarks,Fadil Amiruddin,Talks and panels,,llmeval2025.txt
+1,2025,talk,Towards Multilingual Mechanistic Interpretability,Yanan Long,Talks and panels,,llmeval2025.txt
+1,2025,talk,Who’s the Impostor? Multi‑Agent Social Deduction for Evaluating LLM Social Reasoning,Xiang Fu,Talks and panels,,llmeval2025.txt
+1,2025,talk,The Impact of Post-training on Data Contamination,Muhammed Koçyiğit,Talks and panels,,llmeval2025.txt
+1,2025,talk,MiniCzechBenchmark: A Contamination-Resistant Framework for Rapid LLM Evaluation in Czech,Petr Simecek,Talks and panels,,llmeval2025.txt
+1,2025,talk,Data Centric Guard (DC-Guard) - A Framework for Trustworthy LLM Evaluation,Vishnu Vardhan Yadoji,Talks and panels,,llmeval2025.txt
+1,2025,talk,TrolleyBench: Evaluating Emergent Moral Reasoning and Consistency in LLMs,Andrew Zhu,Talks and panels,,llmeval2025.txt
+1,2025,talk,Evaluating AI Alignment Using Adapted Clinical Empathy Assessments,Cassandra Feilbach,Talks and panels,,llmeval2025.txt
+1,2025,session,Organizers,,,,llmeval2025.txt
+1,2025,talk,Organizing committee,Berivan Isik (organizer); Beyza Ermis (organizer); Nithya Attaluri (organizer); Rishi Bommasani (organizer); Marius Hobbhahn (organizer); Yangjun Ruan (organizer); Diyi Yang (organizer),Organizers,,llmeval2025.txt

@@ -1,0 +1,75 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,Improved Baselines with Visual Instruction Tuning,Haotian Liu; Chunyuan Li; Yuheng Li; Yong Jae Lee,,,itif2023.txt
+1,2023,paper,Can LLM-Generated Misinformation Be Detected?,Canyu Chen; Kai Shu,,,itif2023.txt
+1,2023,paper,Prometheus: Inducing Evaluation Capability in Language Models,Seungone Kim; Jamin Shin; Yejin Cho; Joel Jang; Shayne Longpre; Hwaran Lee; Sangdoo Yun; Seongjin Shin; Sungdong Kim; James Thorne; Minjoon Seo,,,itif2023.txt
+1,2023,paper,Instruction-tuned LLMs with World Knowledge are More Aligned to the Human Brain,Khai Loong Aw; Syrielle Montariol; Badr AlKhamissi; Martin Schrimpf; Antoine Bosselut,,,itif2023.txt
+1,2023,paper,Ring Attention with Blockwise Transformers for Near-Infinite Context,Hao Liu; Matei A Zaharia; Pieter Abbeel,,,itif2023.txt
+1,2023,paper,Reflection-Tuning: Recycling Data for Better Instruction-Tuning,Ming Li; Lichang Chen; Jiuhai Chen; Shwai He; Tianyi Zhou,,,itif2023.txt
+1,2023,paper,Supervised Fine-Tuning of Large Language Models on Human Demonstrations Through the Lens of Memorization,Yubin Ge; Devamanyu Hazarika; Yang Liu; Mahdi Namazifar,,,itif2023.txt
+1,2023,paper,Grounding Code Generation with Input-Output Specifications,Yeming Wen; Pengcheng Yin; Kensen Shi; Henryk Michalewski; Swarat Chaudhuri; Oleksandr Polozov,,,itif2023.txt
+1,2023,paper,​#InsTag: Instruction Tagging for Analyzing Supervised Fine-tuning of Large Language Models,Keming Lu; Hongyi Yuan; Zheng Yuan; Runji Lin; Junyang Lin; Chuanqi Tan; Chang Zhou; Jingren Zhou,,,itif2023.txt
+1,2023,paper,Training Speech Recognition Models to Follow Instructions,Cheng-I Jeff Lai; Zhiyun Lu; Liangliang Cao; Ruoming Pang,,,itif2023.txt
+1,2023,paper,Enhanced Visual Instruction Tuning for Text-Rich Image Understanding,Yanzhe Zhang; Ruiyi Zhang; Jiuxiang Gu; Yufan Zhou; Nedim Lipka; Diyi Yang; Tong Sun,,,itif2023.txt
+1,2023,paper,Cross-Modal Learning for Chemistry Property Prediction: Large Language Models Meet Graph Machine Learning,Sagar Srinivas Sakhinana; Venkataramana Runkana,,,itif2023.txt
+1,2023,paper,Use Your INSTINCT: INSTruction optimization usIng Neural bandits Coupled with Transformers,Xiaoqiang Lin; Zhaoxuan Wu; Zhongxiang Dai; Wenyang Hu; YAO SHU; See-Kiong Ng; Patrick Jaillet; Bryan Kian Hsiang Low,,,itif2023.txt
+1,2023,paper,Learning to Generate Instructions to Adapt Language Models to New Tasks,Nihal Nayak; Yiyang Nan; Avi Trost; Stephen Bach,,,itif2023.txt
+1,2023,paper,An Emulator for Fine-tuning Large Language Models using Small Language Models,Eric Mitchell; Rafael Rafailov; Archit Sharma; Chelsea Finn; Christopher D Manning,,,itif2023.txt
+1,2023,paper,Evaluating Large Language Models at Evaluating Instruction Following,Zhiyuan Zeng; Jiatong Yu; Tianyu Gao; Yu Meng; Tanya Goyal; Danqi Chen,,,itif2023.txt
+1,2023,paper,Instruction-following Evaluation through Verbalizer Manipulation,Shiyang Li; Jun Yan; Hai Wang; Zheng Tang; Xiang Ren; Vijay Srinivasan; Hongxia Jin,,,itif2023.txt
+1,2023,paper,Delve into PPO: Implementation Matters for Stable RLHF,Rui Zheng; Shihan Dou; Songyang Gao; Yuan Hua; Wei Shen; Binghai Wang; Yan Liu; Senjie Jin; Yuhao Zhou; Limao Xiong; Lu Chen; Zhiheng Xi; Nuo Xu; Wenbin Lai; Minghao Zhu; Haoran Huang; Tao Gui; Qi Zhang; Xuanjing Huang,,,itif2023.txt
+1,2023,paper,NLPBench: Evaluating Large Language Models on Solving NLP Problems,Linxin Song; Jieyu Zhang; Lechao Cheng; Pengyuan Zhou; Tianyi Zhou; Zihui Li,,,itif2023.txt
+1,2023,paper,Evoke: Evoking Critical Thinking Abilities in LLMs via Reviewer-Author Prompt Editing,Xinyu Hu; Pengfei Tang; Simiao Zuo; Zihan Wang; Bowen Song; Qiang Lou; Jian Jiao; Denis Charles,,,itif2023.txt
+1,2023,paper,URIAL: Tuning-Free Instruction Learning and Alignment for Untuned LLMs,Bill Yuchen Lin; Abhilasha Ravichander; Ximing Lu; Nouha Dziri; Melanie Sclar; Khyathi Chandu; Chandra Bhagavatula; Yejin Choi,,,itif2023.txt
+1,2023,paper,Verbosity Bias in Preference Labeling by Large Language Models,Keita Saito; Akifumi Wachi; Koki Wataoka; Youhei Akimoto,,,itif2023.txt
+1,2023,paper,Automatic Construction of a Korean Toxic Instruction Dataset for Ethical Tuning of Large Language Models,SungJoo Byun; Dongjun Jang; Hyemi Jo; HYOPIL SHIN,,,itif2023.txt
+1,2023,paper,Fine-tuning Language Models for Factuality,Katherine Tian; Eric Mitchell; Huaxiu Yao; Christopher D Manning; Chelsea Finn,,,itif2023.txt
+1,2023,paper,Self-RAG: Self-reflective Retrieval Augmented Generation,Akari Asai; Zeqiu Wu; Yizhong Wang; Avi Sil; Hannaneh Hajishirzi,,,itif2023.txt
+1,2023,paper,FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation,Sewon Min; Kalpesh Krishna; Xinxi Lyu; Mike Lewis; Scott Yih; Pang Wei Koh; Mohit Iyyer; Luke Zettlemoyer; Hannaneh Hajishirzi,,,itif2023.txt
+1,2023,paper,Hierarchical Network Fusion for Multi-Modal Electron Micrograph Representation Learning with Foundational Large Language Models,Sagar Srinivas Sakhinana; Sannidhi G N K Geethan; Venkataramana Runkana,,,itif2023.txt
+1,2023,paper,Exploring and Improving the Spatial Reasoning Abilities of Large Language Models,Manasi Sharma,,,itif2023.txt
+1,2023,paper,Investigating the Effects of Zero-Shot Chain-of-Thought on Empathetic Dialogue Generation,Young-Jun Lee; Dokyong Lee; Jihui Im; Joo Won Sung; Ho-Jin Choi,,,itif2023.txt
+1,2023,paper,Analyzing and Mitigating Object Hallucination in Large Vision-Language Models,Yiyang Zhou; Chenhang Cui; Jaehong Yoon; Linjun Zhang; Zhun Deng; Chelsea Finn; Mohit Bansal; Huaxiu Yao,,,itif2023.txt
+1,2023,paper,Chain of Natural Language Inference for Reducing Large Language Model Hallucinations,Deren Lei; Yaxi Li; Mengya Hu; Mingyu Wang; Xi Yun,,,itif2023.txt
+1,2023,paper,Chain-of-Thought Reasoning is a Policy Improvement Operator,Hugh Zhang; David Parkes,,,itif2023.txt
+1,2023,paper,Beyond Reverse KL: Generalizing Direct Preference Optimization with Diverse Divergence Constraints,Chaoqi Wang; Yibo Jiang; Chenghao Yang; Han Liu; Yuxin Chen,,,itif2023.txt
+1,2023,paper,Interactive Planning Using Large Language Models for Partially Observable Robotics Tasks,Lingfeng Sun; Devesh Jha; Chiori HORI; Siddarth Jain; Radu Corcodel; Xinghao Zhu; Masayoshi TOMIZUKA; Diego Romeres,,,itif2023.txt
+1,2023,paper,Tell Your Model Where to Attend: Post-hoc Attention Steering for LLMs,Qingru Zhang; Chandan Singh; Liyuan Liu; Xiaodong Liu; Bin Yu; Jianfeng Gao; Tuo Zhao,,,itif2023.txt
+1,2023,paper,Identifying and Mitigating Vulnerabilities in LLM-Integrated Applications,Fengqing Jiang; Zhangchen Xu; Luyao Niu; Boxin Wang; Jinyuan Jia; Bo Li; Radha Poovendran,,,itif2023.txt
+1,2023,paper,Tensor Trust: Interpretable Prompt Injection Attacks from an Online Game,Sam Toyer; Olivia Watkins; Ethan Mendes; Justin Svegliato; Luke Bailey; Tiffany Wang; Isaac Ong; Karim Elmaaroufi; Pieter Abbeel; Trevor Darrell; Alan Ritter; Stuart J Russell,,,itif2023.txt
+1,2023,paper,A Case Study of Instruction Tuning with Mixture of Parameter-Efficient Experts,Oleksiy Ostapenko; Lucas Page-Caccia; Zhan Su; Nicolas Le Roux; Laurent Charlin; Alessandro Sordoni,,,itif2023.txt
+1,2023,paper,Investigating the Catastrophic Forgetting in Multimodal Large Language Models,Simon Zhai; Shengbang Tong; Xiao Li; Mu Cai; Qing Qu; Yong Jae Lee; Yi Ma,,,itif2023.txt
+1,2023,paper,LIMIT: Less Is More for Instruction Tuning Across Evaluation Paradigms,Aditi Jha; Sam Havens; Jeremy Dohmann; Alexander Trott; Jacob Portes,,,itif2023.txt
+1,2023,paper,Let's Reinforce Step by Step,Sarah Pan; Vladislav Lialin; Sherin Muckatira; Anna Rumshisky,,,itif2023.txt
+1,2023,paper,DialogCC: An Automated Pipeline for Creating High-Quality Multi-modal Dialogue Datasets,Young-Jun Lee; Byung Soo Ko; Han-Gyu Kim; Jonghwan Hyeon; Ho-Jin Choi,,,itif2023.txt
+1,2023,paper,Knowledge Augmented Instruction Tuning for Zero-shot Animal Species Recognition,Zalan Fabian; Zhongqi Miao; Chunyuan Li; Yuanhan Zhang; Ziwei Liu; Andres Hernandez; Pablo Arbelaez; Andrés Link; Andrés Montes-Rojas; Rafael Escucha; Laura Siabatto; Rahul Dodhia; Juan Lavista Ferres,,,itif2023.txt
+1,2023,paper,Reward Model Ensembles Help Mitigate Overoptimization,Thomas Coste; Usman Anwar; Robert Kirk; David Krueger,,,itif2023.txt
+1,2023,paper,NexusRaven: a commercially-permissive Language Model for function calling,Venkat Krishna Srinivasan; Zhen Dong; Banghua Zhu; Brian Yu; Hanzi Mao; Damon Mosk-Aoyama; Kurt Keutzer; Jiantao Jiao; Jian Zhang,,,itif2023.txt
+1,2023,paper,How Long Can Context Length of Open-Source LLMs truly Promise?,Dacheng Li; Rulin Shao; Anze Xie; Ying Sheng; Lianmin Zheng; Joseph Gonzalez; Ion Stoica; Xuezhe Ma; Hao Zhang,,,itif2023.txt
+1,2023,paper,Learning to Generate Better Than Your LLM,Jonathan Chang; Kianté Brantley; Rajkumar Ramamurthy; Dipendra Misra; Wen Sun,,,itif2023.txt
+1,2023,paper,From Classification to Generation: Insights into Crosslingual Retrieval Augmented ICL,Xiaoqian Li; Ercong Nie; Sheng Liang,,,itif2023.txt
+1,2023,paper,Reward Model Aggregation,Zihao Wang; Chirag Nagpal; Alexander D'Amour; Victor Veitch; Sanmi Koyejo,,,itif2023.txt
+1,2023,paper,"Distort, Distract, Decode: Instruction-Tuned Model Can Refine its Response from Noisy Instructions",Taehyeon Kim; Joonkee Kim; Gihun Lee; Se-Young Yun,,,itif2023.txt
+1,2023,paper,Data-Efficient Alignment of Large Language Models with Human Feedback Through Natural Language,Di Jin; Shikib Mehri; Devamanyu Hazarika; Aishwarya Padmakumar; SUNGJIN LEE; Yang Liu; Mahdi Namazifar,,,itif2023.txt
+1,2023,paper,Releasing the CRaQAn (Coreference Resolution in Question-Answering): An open-source dataset and dataset creation methodology using instruction-following models,Rob Grzywinski; Joshua DArcy; Robert Naidoff; Ashish Shukla; Alex Browne; Ren Gibbons; Brinnae Bent,,,itif2023.txt
+1,2023,paper,CIEM: Contrastive Instruction Evaluation Method for Better Instruction Tuning,Hongyu Hu; Jiyuan Zhang; Minyi Zhao; Zhenbang Sun,,,itif2023.txt
+1,2023,paper,Understanding Hidden Context in Preference Learning: Consequences for RLHF,Anand Siththaranajn; Cassidy Laidlaw; Dylan Hadfield-Menell,,,itif2023.txt
+1,2023,paper,Past as a Guide: Leveraging Retrospective Learning for Python Code Completion,Seungyoun Shin; Seunggyu Chang; Sungjoon Choi,,,itif2023.txt
+1,2023,paper,FinGPT: Instruction Tuning Benchmark for Open-Source Large Language Models in Financial Datasets,Neng Wang; Hongyang Yang; Christina Wang,,,itif2023.txt
+1,2023,paper,Large Language Models are Zero Shot Hypothesis Proposers,Biqing Qi; kaiyan zhang; Haoxiang Li; Kai Tian; Sihang Zeng; Zhang-Ren Chen; Bowen Zhou,,,itif2023.txt
+1,2023,paper,OctoPack: Instruction Tuning Code Large Language Models,Niklas Muennighoff; Qian Liu; Armel Zebaze; Qinkai Zheng; Binyuan Hui; Terry Yue Zhuo; Swayam Singh; Xiangru Tang; Leandro Von Werra; Shayne Longpre,,,itif2023.txt
+1,2023,paper,Approximate Clustering for Extracting Task Relationships in Multi-Instruction Tuning,Dongyue Li; Jinhong Yu; Hongyang Zhang,,,itif2023.txt
+1,2023,paper,Understanding the Effects of RLHF on LLM Generalisation and Diversity,Robert Kirk; Ishita Mediratta; Christoforos Nalmpantis; Jelena Luketina; Eric Hambro; Edward Grefenstette; Roberta Raileanu,,,itif2023.txt
+1,2023,paper,Group Preference Optimization: Few-Shot Alignment of Large Language Models,Siyan Zhao; John Dang; Aditya Grover,,,itif2023.txt
+1,2023,paper,"Platypus: Quick, Cheap, and Powerful Refinement of LLMs",Ariel Lee; Cole Hunter; Nataniel Ruiz,,,itif2023.txt
+1,2023,paper,FLASK: Fine-grained Language Model Evaluation based on Alignment Skill Sets,Seonghyeon Ye; Doyoung Kim; Sungdong Kim; Hyeonbin Hwang; Seungone Kim; Yongrae Jo; James Thorne; Juho Kim; Minjoon Seo,,,itif2023.txt
+1,2023,paper,Learning Interactive Real-World Simulators,Sherry Yang; Yilun Du; Kamyar Ghasemipour; Jonathan Tompson; Dale Schuurmans; Pieter Abbeel,,,itif2023.txt
+1,2023,paper,FinGPT: Democratizing Internet-scale Data for Financial Large Language Models,Xiao-Yang Liu; Guoxuan Wang; Hongyang Yang; Daochen Zha,,,itif2023.txt
+1,2023,paper,Sight Beyond Text: Multi-Modal Training Enhances LLMs in Truthfulness and Ethics,Haoqin Tu; Bingchen Zhao; Chen Wei; Cihang Xie,,,itif2023.txt
+1,2023,paper,A Monte Carlo Language Model Pipeline for Zero-Shot Sociopolitical Event Extraction,Erica Cai; Brendan O'Connor,,,itif2023.txt
+1,2023,paper,An Empirical Study of Scaling Instruct-Tuned Large Multimodal Models,Yadong Lu; Chunyuan Li; Haotian Liu; Jianwei Yang; Jianfeng Gao; yelong shen,,,itif2023.txt
+1,2023,paper,"For Distillation, Tokens Are Not All You Need",Mrigank Raman; Pranav Mani; Davis Liang; Zachary Lipton,,,itif2023.txt
+1,2023,paper,Investigating the Effectiveness of Task-Agnostic Prefix Prompt for Instruction Following,Seonghyeon Ye; Hyeonbin Hwang; Sohee Yang; HyeonGu Yun; Yireun Kim; Minjoon Seo,,,itif2023.txt
+1,2023,paper,Simulating Iterative Human-AI Interaction in Programming with LLMs,Hussein Mozannar; Valerie Chen; Dennis Wei; Prasanna Sattigeri; Manish Nagireddy; Subhro Das; Ameet Talwalkar; David Sontag,,,itif2023.txt
+1,2023,paper,Balancing Multiple Objectives for Efficient Metaprompts for Data Labeling Tasks with Extensive Guidelines,Tobias Schnabel; Jennifer Neville,,,itif2023.txt
+1,2023,session,Organizers,,,,itif2023.txt
+1,2023,talk,Organizing committee,Qinyuan Ye (organizer); Yizhong Wang (organizer); Shayne Longpre (organizer); Yao Fu (organizer); Daniel Khashabi (organizer),Organizers,,itif2023.txt

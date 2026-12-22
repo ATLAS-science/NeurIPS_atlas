@@ -1,0 +1,45 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,GRASP: Graph Reasoning Agents for Systems Pharmacology with Human-in-the-Loop,Omid Bazgir; Mohammad Jafarnejad; Vineeth Manthapuri; Ilia Rattsev,,,aivc2025.txt
+1,2025,paper,Perturbation-aware representation learning for in vivo genetic screens,Florian Hugi; Tanmay Tanna; Randall Platt; Gunnar Rätsch,,,aivc2025.txt
+1,2025,paper,SigSpace: an LLM-based agent for drug response signature interpretation,Rohit Khurana; Ishita Mangla; Giovanni Palla; Siddhant Sanghi; Daniele Merico,,,aivc2025.txt
+1,2025,paper,Gene42: Long-Range Genomic Foundation Model With Dense Attention,Kirill Vishniakov; Boulbaba Ben Amor; Engin Tekin; Nance Elnaker; Karthik Viswanathan; Aleksandr Medvedev; Aahan Singh; Maryam Nadeem; Mohammad Amaan Sayeed; Praveenkumar Kanithi; Tiago Magalhaes; Natalia Vassilieva; Dwarikanath Mahapatra; Marco Pimentel; Shadab Khan,,,aivc2025.txt
+1,2025,paper,Early Prediction of Overall Survival in Oncology Trials Using Tumor Dynamic Neural-ODE,Gengbo Liu; Victor Poon; Omid Bazgir; Phyllis Chan; Kenta Yoshida; Chanu Pascal,,,aivc2025.txt
+1,2025,paper,Chem42∗: a Family of chemical Language Models for Target-aware Ligand Generation,Maryam Nadeem; Aahan Singh; Engin Tekin; Nance Elnaker; Mohammad Amaan Sayeed; Natalia Vassilieva; Boulbaba Ben Amor,,,aivc2025.txt
+1,2025,paper,Label-free biochemical imaging of neural organoids via deep learning-enhanced Raman microspectroscopy,Dimitar Georgiev; Ruoxiao Xie; Daniel Reumann; Xiaoyu Zhao; Álvaro Fernández-Galiana; Mauricio Barahona; Molly Stevens,,,aivc2025.txt
+1,2025,paper,"Refine Drugs, Don’t Complete Them: Uniform-Source Discrete Flows for Fragment-Based Drug Discovery",Benno Kaech; Luis Wyss; Karsten Borgwardt; Gianvito Grasso,,,aivc2025.txt
+1,2025,paper,Toward a Coherent Virtual Cell Model: Probing Biological World-Model Coherence in Transcriptomic Foundation Models,Noa Moriel; Yishai Shimoni; Michal Rosen-Zvi; Michael Danziger,,,aivc2025.txt
+1,2025,paper,Monte Carlo Tree Diffusion with Multiple Experts for Protein Design,Xuefeng Liu; Mingxuan Cao; Songhao Jiang; Xiao Luo; Xiaotian Duan; Mengdi Wang; Tobin Sosnick; Jinbo Xu; Rick Stevens,,,aivc2025.txt
+1,2025,paper,Smiles2Dock: a large-scale dataset for ML-based docking score prediction using AlphaFold structures,Thomas Le Menestrel; Manuel Cruz,,,aivc2025.txt
+1,2025,paper,PatchDNA: A Flexible and Biologically-Informed Alternative to Tokenization for DNA,Alice Del Vecchio; Chantriolnt-Andreas Kapourani; Abdullah Athar; Agnieszka Dobrowolska; Andrew Anighoro; Benjamin Tenmann; Lindsay Edwards; Cristian Regep,,,aivc2025.txt
+1,2025,paper,Why Pool When You Can Flow? Active Learning with GFlowNets,Renfei Zhang; Mohit Pandey; Artem Cherkasov; Martin Ester,,,aivc2025.txt
+1,2025,paper,Mol-SGCL: Molecular Substructure-Guided Contrastive Learning for Out-of-Distribution Generalization,Andrew Zhou; Yasha Ektefaie; Maha Farhat,,,aivc2025.txt
+1,2025,paper,rbio1 - training scientific reasoning LLMs with biological world models as soft verifiers,Ana-Maria Istrate; Fausto Milletari; Fabrizio Castrotorres; Jakub Tomczak; Michaela Torkar; Donghui Li; Theofanis Karaletsos,,,aivc2025.txt
+1,2025,paper,Active Causal Hypothesis Testing for AI-Guided Drug Target Discovery,David Lewis; Enrique Zueco,,,aivc2025.txt
+1,2025,paper,HyperDiffusionFields (HyDiF): Diffusion-Guided Hypernetworks for Learning Implicit Molecular Neural Fields,Sudarshan Babu; Phillip Lo; Xiao Zhang; Aadi Srivastava; Ali Davariashtiyani; Jason Perera; Michael Maire; Aly A. Khan,,,aivc2025.txt
+1,2025,paper,BEACON: Bayesian Contrastive Learning for Single-Cell Gene Regulatory Inference,Yunwei Zhao; Ankit Bhardwaj; Lakshminarayanan Subramanian,,,aivc2025.txt
+1,2025,paper,LLM-Integrated Representative Path Selection for Context-Aware Drug Repurposing on Biomedical Knowledge Graphs,HAERIN SONG; Dongmin Bang; Bonil Koo; Sun Kim; Sangseon Lee,,,aivc2025.txt
+1,2025,paper,Virtual Cells as Causal World Models: A Perspective on Evaluation,Tiffany Callahan; Zane Beckwith; Thomas Merth; Constantijn van der Poel; Adam Lewis; Pablo Lemos,,,aivc2025.txt
+1,2025,paper,Constrained Molecular Generation with Discrete Diffusion for Drug Discovery,Michael Cardei; Jacob K Christopher; Bhavya Kailkhura; Tom Hartvigsen; Ferdinando Fioretto,,,aivc2025.txt
+1,2025,paper,Patient-level prediction from single-cell data using attention-based multiple instance learning with regulatory priors,Kristin Tsui; Kameron Rodrigues; Xianghao Zhan; Yiyun Chen; Kelvin Mo; Crystal Mackall; David Miklos; Olivier Gevaert; Zinaida Good,,,aivc2025.txt
+1,2025,paper,FocusMR: An Attention-Based Single-Cell Mendelian Randomization Framework to Map Cellular Contexts at Candidate Genes,Martin Meinel; Jan Engelmann; Michael Menden; Theofanis Karaletsos; Francesco Paolo Casale,,,aivc2025.txt
+1,2025,paper,MoAgent: A Hypothesis-Driven Multi-Agent Framework for Drug Mechanism of Action Discovery,Jun Hyeong Kim; Seokhyun Moon; SEONGHWAN KIM; Junhyeok Jeon; Taein Kim; Jisu Seo; Songmi Kim; Woo Youn Kim,,,aivc2025.txt
+1,2025,paper,Cross-Species Graph Neural Network for Translating Animal Disease Resistance to Human Drug Targets,Deek Guruge; Michelle Li; Natalie DeForest; Phil McNamara; Manashvi Borad; Linda Goodman,,,aivc2025.txt
+1,2025,paper,Beyond Atoms: Evaluating Electron Density Representation for 3D Molecular Learning,Patricia Suriana; Joshua Rackers; Ewa Nowara; Pedro O. Pinheiro; Vishnu Sresht; John Nicoludis,,,aivc2025.txt
+1,2025,paper,LLMs as Virtual Instruments for Drug Formulation,Michael Craig; Gary Tom; Pauric Bannigan; Christine Allen; Riley Hickman,,,aivc2025.txt
+1,2025,paper,"FragmentGPT: A Unified GPT Model for Fragment Growing, Linking, and Merging in Molecular Design",Xuefeng Liu; Songhao Jiang; Qinan Huang; Tinson xu; Ian Foster; Mengdi Wang; Hening Lin; Rick Stevens,,,aivc2025.txt
+1,2025,paper,Predicting cellular responses to perturbation across diverse contexts with State,Abhinav Adduri; Dhruv Gautam; Beatrice Bevilacqua; Alishba Imran; Rohan Shah; Mohsen Naghipourfar; Noam Teyssier; Rajesh Ilango; Sanjay Nagaraj; Chiara Ricci-Tam; Chris Carpenter; Vishvak Subramanyam; Aidan Winters; Mingze Dong; Sravya Tirukkovalur; Jeremy Sullivan; Brian Plosky; Basak Eraslan; Nick Youngblut; Jure Leskovec; Luke Gilbert; Silvana Konermann; Patrick Hsu; Alexander Dobin; Dave Burke; Hani Goodarzi; Yusuf Roohani,,,aivc2025.txt
+1,2025,paper,OligoGym: Curated Datasets and Benchmarks for Oligonucleotide Drug Discovery,Rachapun Rotrattanadumrong; Carlo De Donno,,,aivc2025.txt
+1,2025,paper,A Scalable Latent Diffusion Model for Single-Cell Gene Expression Data,Giovanni Palla; Sudarshan Babu; Payam Dibaeinia; Donghui Li; Aly A. Khan; Theofanis Karaletsos; Jakub Tomczak,,,aivc2025.txt
+1,2025,paper,Improving Classification of Cell Types in Acute Myeloid Leukemia with Self-guided Masking Technique,Amirreza Naziri; Arash Asgari; Eleftherios Sachlos; Aijun An; Laleh Seyyed-Kalantari,,,aivc2025.txt
+1,2025,paper,Domain Knowledge Infused Conditional Generative Models for Accelerating Drug Discovery,Bing Hu; Jong-Hoon Park; Anita Layton; Young-Rae Cho; Sun Sun; Helen Chen,,,aivc2025.txt
+1,2025,paper,Probing Functional Plasticity in Peptide–Protein Interaction with Minimal Data,Pouriya Bayat; Spencer Perkins; Sebastian Clancy; Sahil Patel; Richard Yin; Krištof Bozovičar; Idorenyin IWE; Serena Singh; Sepehr Bayat; Vivian White; Matthew Xie; Sean Palter; Mohammad Simchi; Ilan Zeisler; Keith Pardee,,,aivc2025.txt
+1,2025,paper,Prot42 : a Novel Family of Protein Language Models for Target-aware Protein Binder Generation,Mohammad Amaan Sayeed; Engin Tekin; Maryam Nadeem; Nance Elnaker; Aahan Singh; Natalia Vassilieva; Boulbaba Ben Amor,,,aivc2025.txt
+1,2025,paper,Context-aware geometric deep learning for RNA sequence design,Parth Bibekar; Lucien Krapp; Matteo Dal Peraro,,,aivc2025.txt
+1,2025,paper,D-Flow: Multi-modality Flow Matching for D-peptide Design,Fang Wu; Shuting Jin; Robert Tang; Junlin Xu; James Zou; Mark Gerstein,,,aivc2025.txt
+1,2025,paper,High-Throughput Protein Perturbation Screens with AI-Designed Degraders,Lin Zhao; Aastha Pal; Tong Chen; Pranam Chatterjee,,,aivc2025.txt
+1,2025,paper,Learning from B Cell Evolution: Adaptive Multi-Expert Diffusion for Antibody Design via Online Optimization,Peng Qiu; Hanqi Feng; Yiran Tao; Mengchun Zhang; You Fan; Jingtao Xu; Barnabas Poczos,,,aivc2025.txt
+1,2025,session,Talks and panels,,,,aivc2025.txt
+1,2025,talk,DiffDAG: Diffusion DAG Models for modeling Gene Perturbations,Shiv Shankar,Talks and panels,,aivc2025.txt
+1,2025,talk,ImmuneNet: Composition-Aware Quantification of Adaptive Lymphocytes in High-Grade Serous Ovarian Cancer,Jaelyn Liang,Talks and panels,,aivc2025.txt
+1,2025,session,Organizers,,,,aivc2025.txt
+1,2025,talk,Organizing committee,Quanquan Gu (organizer); Michelle Li (organizer); Xuefeng Liu (organizer); Chong Liu (organizer); Abhishek Pandey (organizer); Ji Won Park (organizer); Nataša Tagasovska (organizer); Marinka Zitnik (organizer),Organizers,,aivc2025.txt

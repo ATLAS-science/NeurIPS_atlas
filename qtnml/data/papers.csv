@@ -1,0 +1,71 @@
+edition,year,kind,title,people,session,track,programme
+1,2020,session,Talks and panels,,,,qtnml2020.txt
+1,2020,invited,Tensor Networks as a Data Structure in Probabilistic Modeling and for Learning Dynamical Laws from Data,Jens Eisert,Talks and panels,,qtnml2020.txt
+1,2020,invited,Expressiveness in Deep Learning via Tensor Networks and Quantum Entanglement,Nadav Cohen,Talks and panels,,qtnml2020.txt
+1,2020,invited,Tensor Networks and Counting Problems on the Lattice,Frank Verstraete,Talks and panels,,qtnml2020.txt
+1,2020,invited,Quantum in ML and ML in Quantum,Ivan Oseledets,Talks and panels,,qtnml2020.txt
+1,2020,invited,Presentation of TensorLy,Anima Anandkumar; Jean Kossaifi,Talks and panels,,qtnml2020.txt
+1,2020,invited,A Century of the Tensor Network Formulation from the Ising Model,Tomotoshi Nishino,Talks and panels,,qtnml2020.txt
+1,2020,invited,cuTensor: High-Performance CUDA Tensor Primitives,Paul Springer,Talks and panels,,qtnml2020.txt
+1,2020,invited,TensorNetwork: A Python Package for Tensor Network Computations,Martin Ganahl,Talks and panels,,qtnml2020.txt
+1,2020,invited,Tensor Network Models for Structured Data,Guillaume Rabusseau,Talks and panels,,qtnml2020.txt
+1,2020,invited,Getting Started with Tensor Networks,Glen Evenbly,Talks and panels,,qtnml2020.txt
+1,2020,invited,Tensor Methods for Efficient and Interpretable Spatiotemporal Learning,Rose Yu,Talks and panels,,qtnml2020.txt
+1,2020,invited,Learning Quantum Channels with Tensor Networks,Giacomo Torlai,Talks and panels,,qtnml2020.txt
+1,2020,talk,Multi-Graph Tensor Networks,Yao Lei Xu,Talks and panels,,qtnml2020.txt
+1,2020,talk,High Performance Single-Site Finite DMRG on GPUs by Hao Hong,Hong Hao,Talks and panels,,qtnml2020.txt
+1,2020,talk,Variational Quantum Circuit Model for Knowledge Graph Embeddings,Yunpu Ma,Talks and panels,,qtnml2020.txt
+1,2020,talk,Hybrid quantum-classical classifier based on tensor network and variational quantum circuit by Samuel,Yen-Chi Chen,Talks and panels,,qtnml2020.txt
+1,2020,talk,A Neural Matching Model based on Quantum Interference and Quantum Many-body System,Hui Gao,Talks and panels,,qtnml2020.txt
+1,2020,talk,Tensor network approaches for data-driven identification of non-linear dynamical laws,Alex Goeßmann,Talks and panels,,qtnml2020.txt
+1,2020,talk,Anomaly Detections with Tensor Networks,Jinhui Wang,Talks and panels,,qtnml2020.txt
+1,2020,talk,High-order Learning Model via Fractional Tensor Network Decomposition,Chao Li,Talks and panels,,qtnml2020.txt
+1,2020,talk,Limitations of gradient-based Born Machine over tensornetworks on learning quantum nonlocality,Khadijeh Najafi,Talks and panels,,qtnml2020.txt
+1,2020,talk,Deep convolutional tensor network,Philip Blagoveschensky,Talks and panels,,qtnml2020.txt
+1,2020,talk,Quantum Tensor Networks for Variational Reinforcement Learning,Yiming Fang,Talks and panels,,qtnml2020.txt
+1,2020,talk,"Quantum Tensor Networks, Stochastic Processes, and Weighted Automata",Sandesh Adhikary,Talks and panels,,qtnml2020.txt
+1,2020,talk,"Modeling Natural Language via Quantum Many-body Wave Function and Tensor Network,",YITONG YAO,Talks and panels,,qtnml2020.txt
+1,2020,panel,"Panel Discussion 1: Theoretical, Algorithmic and Physical",Jacob Biamonte; Ivan Oseledets; Jens Eisert; Nadav Cohen; Guillaume Rabusseau; Xiao-Yang Liu,Talks and panels,,qtnml2020.txt
+1,2020,panel,Panel Discussion 2: Software and High Performance Implementation,Glen Evenbly; Martin Ganahl; Paul Springer; Xiao-Yang Liu,Talks and panels,,qtnml2020.txt
+1,2020,session,Organizers,,,,qtnml2020.txt
+1,2020,talk,Organizing committee,Xiao-Yang Liu (organizer); Qibin Zhao (organizer); Jacob Biamonte (organizer); Cesar F Caiafa (organizer); Paul Pu Liang (organizer); Nadav Cohen (organizer); Stefan Leichenauer (organizer),Organizers,,qtnml2020.txt
+2,2021,paper,High Performance Computation for Tensor Networks Learning,Anwar Walid; Xiao-Yang Liu,,,qtnml2021.txt
+2,2021,paper,Model based multi-agent reinforcement learning with tensor decompositions,Pascal van der Vaart; Anuj Mahajan; Shimon Whiteson,,,qtnml2021.txt
+2,2021,paper,Improvements to gradient descent methods for quantum tensor network machine learning,Fergus Barratt; James Dborin; Lewis Wright,,,qtnml2021.txt
+2,2021,paper,Tensor Rings for Learning Circular Hidden Markov Models,Mohammad Ali Javidian; Vaneet Aggarwal; Zubin Jacob,,,qtnml2021.txt
+2,2021,paper,ContracTN: A Tensor Network Library Designed for Machine Learning,Jacob Miller; Guillaume Rabusseau,,,qtnml2021.txt
+2,2021,paper,Tensor Ring Parametrized Variational Quantum Circuits for Large Scale Quantum Machine Learning,Dheeraj Peddireddy; Vipul Bansal; Zubin Jacob; Vaneet Aggarwal,,,qtnml2021.txt
+2,2021,paper,Nonparametric tensor estimation with unknown permutations,Chanwoo Lee; Miaoyan Wang,,,qtnml2021.txt
+2,2021,paper,Bayesian Tensor Networks,Kriton Konstantinidis; Yao Lei Xu; Qibin Zhao; Danilo Mandic,,,qtnml2021.txt
+2,2021,paper,A Tensorized Spectral Attention Mechanism for Efficient Natural Language Processing,Yao Lei Xu; Kriton Konstantinidis; Shengxi Li; Danilo Mandic,,,qtnml2021.txt
+2,2021,paper,Rademacher Random Projections with Tensor Networks,Beheshteh Rakhshan; Guillaume Rabusseau,,,qtnml2021.txt
+2,2021,paper,Reinforcement Learning in Factored Action Spaces using Tensor Decompositions,Anuj Mahajan; Mikayel Samvelyan; Lei Mao; Viktor Makoviichuk; Animesh Garg; Jean Kossaifi; Shimon Whiteson; Yuke Zhu; Anima Anandkumar,,,qtnml2021.txt
+2,2021,paper,Towards a Trace-Preserving Tensor Network Representation of Quantum Channels,Siddarth Srinivasan; Sandesh Adhikary; Jacob Miller; Guillaume Rabusseau; Byron Boots,,,qtnml2021.txt
+2,2021,paper,Distributive Pre-training of Generative Modeling Using Matrix Product States,Sheng-Hsuan Lin; Olivier Kuijpers; Sebastian Peterhansl; Frank Pollmann,,,qtnml2021.txt
+2,2021,paper,Discussion Pannel,Xiao-Yang Liu; Qibin Zhao; Chao Li; Guillaume Rabusseau,,,qtnml2021.txt
+2,2021,paper,Low-Rank Tensor Completion via Coupled Framelet Transform,Jian-Li Wang; Ting-Zhu Huang; Xi-Le Zhao; Tai-Xiang Jiang; Michael Ng,,,qtnml2021.txt
+2,2021,paper,Matrix product state for quantum-inspired feature extraction and compressed sensing,Wen-Jun Li; Zheng-Zhi Sun; Shi-Ju Ran; Gang Su,,,qtnml2021.txt
+2,2021,paper,Bayesian Latent Factor Model for Higher-order Data: an Extended Abstract,Zerui Tao; Xuyang ZHAO; Toshihisa Tanaka; Qibin Zhao,,,qtnml2021.txt
+2,2021,paper,Is Rank Minimization of the Essence to Learn Tensor Network Structure?,Chao Li; Qibin Zhao,,,qtnml2021.txt
+2,2021,paper,Born Machines for Periodic and Open XY Quantum Spin Chains,Abigail McClain Gomez; Susanne Yelin; Khadijeh Najafi,,,qtnml2021.txt
+2,2021,paper,Probabilistic Graphical Models and Tensor Networks: A Hybrid Framework,Jacob Miller; Geoffrey Roeder,,,qtnml2021.txt
+2,2021,paper,QTN-VQC: An End-to-End Learning Framework for Quantum Neural Networks,Jun Qi; Huck Yang; Pin-Yu Chen,,,qtnml2021.txt
+2,2021,paper,Multiway Spherical Clustering via Degree-Corrected Tensor Block Models,Jiaxin Hu; Miaoyan Wang,,,qtnml2021.txt
+2,2021,paper,Graph-Tensor Singular Value Decomposition for Data Recovery,Lei Deng; Haifeng Zheng; Xiao-Yang Liu,,,qtnml2021.txt
+2,2021,paper,DTAE: Deep Tensor Autoencoder for 3-D Seismic Data Interpolation,Feng Qian; Zhangbo Liu; Yan Wang; Songjie Liao; Shengli Pan; Guangmin Hu,,,qtnml2021.txt
+2,2021,paper,High Performance Hierarchical Tucker Tensor Learning Using GPU Tensor Cores,hao huang; Xiao-Yang Liu; Weiqin Tong; Tao Zhang; Anwar Walid,,,qtnml2021.txt
+2,2021,paper,Fully-Connected Tensor Network Decomposition,Yu-Bang Zheng; Ting-Zhu Huang; Xi-Le Zhao; Qibin Zhao; Tai-Xiang Jiang,,,qtnml2021.txt
+2,2021,paper,Codee: A Tensor Embedding Scheme for Binary Code Search,Jia Yang; Cai Fu; Xiao-Yang Liu,,,qtnml2021.txt
+2,2021,paper,Deep variational reinforcement learning by optimizing Hamiltonian equation,Zeliang Zhang; Xiao-Yang Liu,,,qtnml2021.txt
+2,2021,paper,Quantum Machine Learning for Earth Observation Images,Su Yeon Chang; Bertrand Le Saux; SOFIA VALLECORSA,,,qtnml2021.txt
+2,2021,paper,Spectral Tensor Layer for Model-Parallel Deep Neural Networks,Zhiyuan Wang; Xiao-Yang Liu,,,qtnml2021.txt
+2,2021,session,Talks and panels,,,,qtnml2021.txt
+2,2021,talk,Efficient Quantum Optimization via Multi-Basis Encodings and Tensor Rings,Anima Anandkumar,Talks and panels,,qtnml2021.txt
+2,2021,talk,Talk,Anwar Walid,Talks and panels,,qtnml2021.txt
+2,2021,talk,Multi-graph Tensor Networks: Big Data Analytics on Irregular Domains,Danilo Mandic,Talks and panels,,qtnml2021.txt
+2,2021,talk,Danilo P. Mandic,Danilo Mandic,Talks and panels,,qtnml2021.txt
+2,2021,talk,Implicit Regularization in Quantum Tensor Networks,Nadav Cohen,Talks and panels,,qtnml2021.txt
+2,2021,talk,Talk,Nadav Cohen,Talks and panels,,qtnml2021.txt
+2,2021,talk,Talk,Stefanos Kourtis,Talks and panels,,qtnml2021.txt
+2,2021,session,Organizers,,,,qtnml2021.txt
+2,2021,talk,Organizing committee,Xiao-Yang Liu (organizer); Qibin Zhao (organizer); Ivan Oseledets (organizer); Yufei Ding (organizer); Guillaume Rabusseau (organizer); Jean Kossaifi (organizer); Khadijeh Najafi (organizer); Anwar Walid (organizer); Andrzej Cichocki (organizer); Masashi Sugiyama (organizer),Organizers,,qtnml2021.txt

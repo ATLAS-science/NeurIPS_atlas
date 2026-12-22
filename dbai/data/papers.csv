@@ -1,0 +1,17 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,DRL-Clusters: Buffer Management with Clustering based Deep Reinforcement Learning,Kai Li; Qi Zhang; Lei Yu; Hong Min,,,dbai2021.txt
+1,2021,paper,RASL: Relational Algebra in Scikit-Learn Pipelines,Chirag Sahni; Kiran Kate; Avi Shinnar; Thanh Lam Hoang; Martin Hirzel,,,dbai2021.txt
+1,2021,paper,DP-KB: Data Programming with Knowledge Bases Improves Transformer Fine Tuning for Answer Sentence Selection,Nicolaas Jedema; Thuy Vu; Manish Gupta; Alessandro Moschitti,,,dbai2021.txt
+1,2021,paper,Compressing (Multidimensional) Learned Bloom Filters,Angjela Davitkova; Damjan Gjurovski; Sebastian Michel,,,dbai2021.txt
+1,2021,paper,Numerical Reasoning over Legal Contracts via Relational Database,Jiani Huang; Ziyang Li; Ilias Fountalis; Mayur Naik,,,dbai2021.txt
+1,2021,paper,AI workloads inside databases,Guy Van den Broeck; Alexander Ratner; Benjamin Moseley; Konstantinos Karanasos; Parisa Kordjamshidi; Molham Aref; Arun Kumar,,,dbai2021.txt
+1,2021,session,Talks and panels,,,,dbai2021.txt
+1,2021,talk,Machine Learning through Database Glasses,Dan Olteanu,Talks and panels,,dbai2021.txt
+1,2021,talk,Programmatic supervision for model centric AI,Paroma Varma,Talks and panels,,dbai2021.txt
+1,2021,talk,The New DBfication of ML/AI,Arun Kumar,Talks and panels,,dbai2021.txt
+1,2021,talk,Collective Grounding: Relational Learning Meets Relational Theory,Eriq Augustine,Talks and panels,,dbai2021.txt
+1,2021,talk,Two Ways of Thinking about Weighted Relations,David Chiang,Talks and panels,,dbai2021.txt
+1,2021,talk,Deep Learning with Relations,Molham Aref,Talks and panels,,dbai2021.txt
+1,2021,talk,Towards AI-Native Databases,Olga Papaemmanouil,Talks and panels,,dbai2021.txt
+1,2021,session,Organizers,,,,dbai2021.txt
+1,2021,talk,Organizing committee,Nikolaos Vasiloglou (organizer); Parisa Kordjamshidi (organizer); Zenna Tavares (organizer); Maximilian Schleich (organizer); Nantia Makrynioti (organizer); Kirk Pruhs (organizer),Organizers,,dbai2021.txt

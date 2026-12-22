@@ -1,0 +1,36 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,Spotlight Talk Introduction,Somil Bansal; Lukas Brunke,,,ddm2021.txt
+1,2021,paper,Learning for Agile Control in the Real World: Challenges and Opportunities,Yisong Yue; Ivan Dario D Jimenez Rodriguez,,,ddm2021.txt
+1,2021,paper,Safe Learning for Decision Making,Angela Schoellig; SiQi Zhou; Lukas Brunke; Animesh Garg; Melissa Greeff; Somil Bansal,,,ddm2021.txt
+1,2021,paper,Zero-Shot Uncertainty-Aware Deployment of Simulation Trained Policies on Real-World Robots,Krishan Rana; Vibhavari Dasagi; Michael Milford; Niko Suenderhauf,,,ddm2021.txt
+1,2021,paper,"Validate on Sim, Detect on Real - Model Selection for Domain Randomization",Guy Jacob; Gal Leibovich; Shadi Endrawis; Gal Novik; Aviv Tamar,,,ddm2021.txt
+1,2021,paper,Learning Vision-Guided Quadrupedal Locomotion End-to-End with Cross-Modal Transformers,Ruihan Yang; Minghao Zhang; Nicklas Hansen; Huazhe Xu; Xiaolong Wang,,,ddm2021.txt
+1,2021,paper,3D Neural Scene Representations for Visuomotor Control,Yunzhu Li; Shuang Li; Vincent Sitzmann; Pulkit Agrawal; Antonio Torralba,,,ddm2021.txt
+1,2021,paper,Safe Evaluation For Offline Learning: \\Are We Ready To Deploy?,Hager Radi; Josiah Hanna; Peter Stone; Matthew Taylor,,,ddm2021.txt
+1,2021,paper,Equidistant Hyperspherical Prototypes Improve Uncertainty Quantification,Gertjan Burghouts; Pascal Mettes,,,ddm2021.txt
+1,2021,paper,What Would the Expert $do(\cdot)$?: Causal Imitation Learning,Gokul Swamy; Sanjiban Choudhury; James Bagnell; Steven Wu,,,ddm2021.txt
+1,2021,paper,Conservative and Adaptive Penalty for Model-Based Safe Reinforcement Learning,Jason Yecheng Ma; Andrew Shen; Osbert Bastani; Dinesh Jayaraman,,,ddm2021.txt
+1,2021,paper,Vision-Guided Quadrupedal Locomotion in the Wild with Multi-Modal Delay Randomization,Chieko Imai; Minghao Zhang; Ruihan Yang; Yuzhe Qin; Xiaolong Wang,,,ddm2021.txt
+1,2021,paper,Towards Safe Global Optimality in Robot Learning with GoSafe,Bhavya Sukhija; Matteo Turchetta; Andreas Krause; Sebastian Trimpe; Dominik Baumann,,,ddm2021.txt
+1,2021,paper,Learning Impedance Actions for Safe Reinforcement Learning in Contact-Rich Tasks,Quantao Yang; Elin Topp; Todor Stoyanov; Johannes A. Stork,,,ddm2021.txt
+1,2021,paper,Extraneousness-Aware Imitation Learning,Ray Zheng; Kaizhe Hu; Boyuan Chen; Huazhe Xu,,,ddm2021.txt
+1,2021,paper,Reward-Based Environment States for Robot Manipulation Policy Learning,Isabelle Ferrane; Heriberto Cuayahuitl,,,ddm2021.txt
+1,2021,paper,Look Closer: Bridging Egocentric and Third-Person Views with Transformers for Robotic Manipulation,Rishabh Jangir; Nicklas Hansen; Mohit Jain; Xiaolong Wang,,,ddm2021.txt
+1,2021,paper,Deep Reinforcement Learning Policies for Underactuated Satellite Attitude Control,Matteo El Hariry; Andrea Cini; Giacomo Mellone; Alessandro Balossino,,,ddm2021.txt
+1,2021,paper,GRILC: Gradient-based Reprogrammable Iterative Learning Control for Autonomous Systems,Kuan-Yu Tseng; Jeff Shamma; Geir Dullerud,,,ddm2021.txt
+1,2021,paper,A Unified Approach to Obstacle Avoidance and Motion Learning,Lukas Huber; Aude G Billard; Jean-Jacques Slotine,,,ddm2021.txt
+1,2021,session,Talks and panels,,,,ddm2021.txt
+1,2021,talk,Reinforcement Learning in Real-World Control Systems,Martin Riedmiller,Talks and panels,,ddm2021.txt
+1,2021,talk,Deployable Robot Learning with Self-supervised Spatial Action Maps,Shuran Song,Talks and panels,,ddm2021.txt
+1,2021,talk,Learning Abstractions for Robust and Tractable Planning,Nick Roy,Talks and panels,,ddm2021.txt
+1,2021,talk,Learning Closed-form Control Law for Adaptive and Fast Decision,Aude G Billard,Talks and panels,,ddm2021.txt
+1,2021,talk,Evaluation as a Process for Engineering Responsibility in AI,Deborah Raji,Talks and panels,,ddm2021.txt
+1,2021,talk,Theme B Introduction,Animesh Garg,Talks and panels,,ddm2021.txt
+1,2021,talk,Robust Embedded Learned Models,Dragos Margineantu,Talks and panels,,ddm2021.txt
+1,2021,talk,Human-in-the-loop Bayesian Deep Learning,Yarin Gal,Talks and panels,,ddm2021.txt
+1,2021,talk,Enforcing Robustness for Neural Network Policies,J. Zico Kolter,Talks and panels,,ddm2021.txt
+1,2021,talk,ilpyt: Imitation Learning Research Code Base in PyTorch,Amanda Vu,Talks and panels,,ddm2021.txt
+1,2021,panel,Panel A: Deployable Learning Algorithms for Embodied Systems,Shuran Song; Martin Riedmiller; Nick Roy; Aude G Billard; Angela Schoellig; SiQi Zhou,Talks and panels,,ddm2021.txt
+1,2021,panel,Panel B: Safe Learning and Decision Making in Uncertain and Unstructured Environments,Yisong Yue; J. Zico Kolter; Ivan Dario D Jimenez Rodriguez; Dragos Margineantu; Animesh Garg; Melissa Greeff,Talks and panels,,ddm2021.txt
+1,2021,session,Organizers,,,,ddm2021.txt
+1,2021,talk,Organizing committee,Angela Schoellig (organizer); Animesh Garg (organizer); Somil Bansal (organizer); SiQi Zhou (organizer); Melissa Greeff (organizer); Lukas Brunke (organizer),Organizers,,ddm2021.txt

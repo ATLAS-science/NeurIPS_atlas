@@ -1,0 +1,159 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,The Oversight Game: Learning AI Control and Corrigibility in Markov Games,William Overman; Mohsen Bayati,,,mlxor2025.txt
+1,2025,paper,Neural Decision Rule for Constrained Contextual Stochastic Optimization,Zhangyi Liu; Zhongling Xu; Feng Liu; Rui Gao; Shuang Li,,,mlxor2025.txt
+1,2025,paper,Accelerating Diffusion via Compressed Sensing: Applications to Imaging and Finance,Zhengyi Guo; Jiatu Li; Wenpin Tang; David Yao,,,mlxor2025.txt
+1,2025,paper,MLxOR Theory-Geared Panel (Moderator: Assaf Zeevi),Peter W Glynn; Daniel Russo; Masashi Sugiyama; Renyuan Xu,,,mlxor2025.txt
+1,2025,paper,Achieving $\widetilde{\mathcal O}(1/N)$ Optimality Gap in Weakly-Coupled Markov Decision Processes through Gaussian Approximation,Chen YAN; Weina Wang; Lei Ying,,,mlxor2025.txt
+1,2025,paper,Fairness Is More Than Algorithms: Racial Disparities in Time-to-Recidivism,Jessy Xinyi Han; Kristjan Greenewald; Devavrat Shah,,,mlxor2025.txt
+1,2025,paper,Human-Centric Perishable Inventory Management with AI-Assistance,Yu Nu; Meng Qi; Karan Girotra; Elena Belavina,,,mlxor2025.txt
+1,2025,paper,Ensuring Fairness in Priority-Based Admissions with Uncertain Scores,Zhiqiang Zhang; Pengyi Shi; Amy Ward,,,mlxor2025.txt
+1,2025,paper,Scalable First-order Method for Certifying Optimal k-Sparse GLMs,Jiachang Liu; Soroosh Shafiee; Andrea Lodi,,,mlxor2025.txt
+1,2025,paper,Model-Free Assessment of Simulator Fidelity via Quantile Curves,Yu-Shiou Lin; Garud Iyengar; Kaizheng Wang,,,mlxor2025.txt
+1,2025,paper,Autoregressive Learning under Joint KL Analysis: Horizon-Free Approximation and Computational-Statistical Tradeoffs,Yunbei Xu; Yuzhe Yuan; Ruohan Zhan,,,mlxor2025.txt
+1,2025,paper,MLxOR Industry-Geared Panel (Moderator: Jose Blanchet),Hongseok Namkoong; Sanjay Shakkottai; Dawn Woodard; Kuang Xu,,,mlxor2025.txt
+1,2025,paper,Flow-based Conformal Prediction for Multi-dimensional Time Series,Junghwan Lee; Chen Xu; Yao Xie,,,mlxor2025.txt
+1,2025,paper,Heterogeneous Treatment Effects in Panel Data,Retsef Levi; Elisabeth Paulson; Georgia Perakis; Emily Zhang,,,mlxor2025.txt
+1,2025,paper,LISTEN to Your Preferences: An LLM Framework for Multi-Objective Selection,Adam Jovine; Tinghan Ye; David Shmoys; Peter Frazier,,,mlxor2025.txt
+1,2025,paper,Can Linear Probes Measure LLM Uncertainty ?,Ramzi Dakhmouche; Adrien Letellier; Hossein Gorji,,,mlxor2025.txt
+1,2025,paper,Structured Difference-of-Q via Orthogonal Learning,Defu Cao; Angela Zhou,,,mlxor2025.txt
+1,2025,paper,Distributionally Robust Optimization via Iterative Algorithms in Continuous Probability Spaces,Linglingzhi Zhu; Yunqin Zhu; Yao Xie,,,mlxor2025.txt
+1,2025,paper,Optimality of Linear Policies in Distributionally Robust Linear Quadratic Control,Bahar Taskesen; Dan Iancu; Çağıl Koçyiğit; Daniel Kuhn,,,mlxor2025.txt
+1,2025,paper,Training Deep-Parametric Policies Using Lagrangian Duality,Andrew ROSEMBERG; Alexandre Street; Davi Valladao; Pascal Van Hentenryck,,,mlxor2025.txt
+1,2025,paper,Plan for the Worst With Advice: Advice-Augmented Robust Markov Decision Processes,Tinashe Handina; Kishan Panaganti; Eric Mazumdar; Adam Wierman,,,mlxor2025.txt
+1,2025,paper,From Stacked Predictions to Decisions: A Contextual Optimization Approach,Yanru Guo; Ruiwei Jiang; Siqian Shen,,,mlxor2025.txt
+1,2025,paper,Uncertainty Estimation using Variance-Gated Distributions,H. Martin Gillis; Isaac Xu; Thomas Trappenberg,,,mlxor2025.txt
+1,2025,paper,Deep Learning-Driven Contextual Stochastic Optimization for Real-Time Order Fulfillment,Tinghan Ye; Shuaicheng Tong; Changkun Guan; Beste Basciftci; Pascal Van Hentenryck,,,mlxor2025.txt
+1,2025,paper,Landscape of Policy Optimization for Finite Horizon MDPs with General State and Action,Xin Chen; Yifan Hu; Minda Zhao,,,mlxor2025.txt
+1,2025,paper,Robust Strategic Classification under Decision-Dependent Cost Uncertainty,Sura Alhanouti; Guzin Bayraksan; Parinaz Naghizadeh,,,mlxor2025.txt
+1,2025,paper,Data to Dose: Efficient Synthetic Data Generation with Expert Guidance for Personalized Dosing,H. Satyam Verma; Holly Wiberg; Shixiang Zhu; Sridhar Tayur,,,mlxor2025.txt
+1,2025,paper,Statistical Properties of Robust Optimization under Distribution Shifts,Zhiyi Li; Xiaojie Mao; Yunbei Xu; Ruohan Zhan,,,mlxor2025.txt
+1,2025,paper,A Theoretical Framework for Auxiliary-Loss-Free Load-Balancing of Sparse Mixture-of-Experts in Large-Scale AI Models,X.Y. Han; Yuan Zhong,,,mlxor2025.txt
+1,2025,paper,Probabilistic Soundness Guarantees in LLM Reasoning Chains,Weiqiu You; Anton Xue; Shreya Havaldar; Delip Rao; Helen Jin; Chris Callison-Burch; Eric Wong,,,mlxor2025.txt
+1,2025,paper,Exploration via Feature Perturbation in Contextual Bandits,Seouh-won Yi; Min-hwan Oh,,,mlxor2025.txt
+1,2025,paper,Data-Driven Stochastic Modeling Using Autoregressive Sequence Models: Translating Event Tables to Queueing Dynamics,Daksh Mittal; Shunri Zheng; Jing Dong; Hongseok Namkoong,,,mlxor2025.txt
+1,2025,paper,Measuring Informativeness Gap of (Mis)Calibrated Predictors,Yiding Feng; Wei Tang,,,mlxor2025.txt
+1,2025,paper,Prediction-Driven Staffing for Emergency Departments: What to Predict and How to Predict,Lin (Franklin) Feng; Jing Dong,,,mlxor2025.txt
+1,2025,paper,Admissibility of Completely Randomized Trials: A Large-Deviation Approach,guido imbens; Chao Qin; Stefan Wager,,,mlxor2025.txt
+1,2025,paper,Lyapunov-Based Sample Complexity Analysis for Weakly-Coupled MDPs,Tianhao Wu; Matthew Zurek; Yudong Chen; Weina Wang; Qiaomin Xie,,,mlxor2025.txt
+1,2025,paper,Who Should Do What? Adaptive Delegation in Human-AI Collaboration,Wei Gu; Michael Lingzhi Li; Shixiang Zhu,,,mlxor2025.txt
+1,2025,paper,Mechanistic Interpretability for Neural TSP Solvers,Reuben Narad; Léonard Boussioux; Michael Wagner,,,mlxor2025.txt
+1,2025,paper,Geometric Data Valuation via Leverage Scores,Rodrigo Mendoza-Smith,,,mlxor2025.txt
+1,2025,paper,Pure Exploration via Frank--Wolfe Self-Play,Xinyu Liu; Chao Qin; Wei You,,,mlxor2025.txt
+1,2025,paper,Landmark-Based Node Representations for Shortest Path Distance Approximations in Random Graphs,My Le; Luana Ruiz; Souvik Dhara,,,mlxor2025.txt
+1,2025,paper,Achieving First-Order Statistical Improvements in Data-Driven Optimization,Henry Lam; Tianyu Wang,,,mlxor2025.txt
+1,2025,paper,Learning to Optimize at Scale: A Benders Decomposition-TransfORmers Framework for Stochastic Combinatorial Optimization,Seung Choi; Kimiya Jozani; Joshua Cooper; Esra Buyuktahtakin Toy,,,mlxor2025.txt
+1,2025,paper,DeepStock: Reinforcement Learning with Policy Regularizations for Inventory Management,Yaqi Xie; Xinru Hao; Jiaxi Liu; Will Ma; Linwei Xin; Lei Cao; Yidong Zhang,,,mlxor2025.txt
+1,2025,paper,Decision Focused Scenario Generation for Contextual Two-Stage Stochastic Linear Programming,Jonathan Hornewall; Solène Delannoy-Pavy; Vincent Leclere; Tito Homem-De-Mello,,,mlxor2025.txt
+1,2025,paper,Contextual Budget Bandit for Food Rescue Volunteer Engagement,Ariana Tang; Naveen Raman; Fei Fang; Ryan Shi,,,mlxor2025.txt
+1,2025,paper,Achieving Exponential Asymptotic Optimality in Average-Reward Restless Bandits without Global Attractor Assumption,Yige Hong; Qiaomin Xie; Yudong Chen; Weina Wang,,,mlxor2025.txt
+1,2025,paper,Almost Sure Convergence of Nonlinear Stochastic Approximation Under General Moment Conditions,Anh Duc Nguyen; Quang Nguyen; Hoang H Nguyen; Siva Theja Maguluri,,,mlxor2025.txt
+1,2025,paper,Perishable Online Inventory Control with Context-Aware Demand Distributions,Yuxiao Wen; Jingkai Huang; Weihua ZHOU; Zhengyuan Zhou,,,mlxor2025.txt
+1,2025,paper,Adaptive Resolving Methods for Reinforcement Learning with Function Approximations,Jiashuo Jiang; Yiming Zong; Yinyu Ye,,,mlxor2025.txt
+1,2025,paper,Overfitting in Adaptive Robust Optimization,Karl K Zhu; Dimitris Bertsimas,,,mlxor2025.txt
+1,2025,paper,Online Statistical Inference of Constrained Stochastic Optimization via Random Scaling,Xinchen Du; Wanrong Zhu; Wei Biao Wu; Sen Na,,,mlxor2025.txt
+1,2025,paper,Batch-Adaptive Annotations for Causal Inference with Text-Based Outcomes,Ezinne Nwankwo; Lauri Goldkind; Angela Zhou,,,mlxor2025.txt
+1,2025,paper,SOCRATES: Simulation Optimization with Correlated Replicas and Adaptive Trajectory Evaluations,Haoting Zhang; Haoxian Chen; Donglin Zhan; HANYANG ZHAO; Henry Lam; Wenpin Tang; David Yao; Zeyu Zheng,,,mlxor2025.txt
+1,2025,paper,Contextual Optimization Under Model Misspecification: A Tractable and Generalizable Approach,Omar Bennouna; Jiawei Zhang; Saurabh Amin; Asuman Ozdaglar,,,mlxor2025.txt
+1,2025,paper,FlowGINO: Continuous Reconstruction from Sparse Observations along with Aleatoric and Epistemic Uncertainty Estimation,Alif Bin Abdul Qayyum; Byung-Jun Yoon,,,mlxor2025.txt
+1,2025,paper,A Covering Framework for Offline POMDPs Learning using Belief Space Metric,Youheng Zhu; Yiping Lu,,,mlxor2025.txt
+1,2025,paper,Belief-Aware Inventory Control with Deep Mixture Models,Moritz Beck; Anh-Duy Pham,,,mlxor2025.txt
+1,2025,paper,Provable Reinforcement Learning from Human Feedback with an Unknown Link Function,Qining Zhang; Lei Ying,,,mlxor2025.txt
+1,2025,paper,SOLID: a Framework of Synergizing Optimization and LLMs for Intelligent Decision-Making,Yinsheng Wang; Tario You; Léonard Boussioux; Shan Liu,,,mlxor2025.txt
+1,2025,paper,Multi-Armed Bandits With Machine Learning-Generated Surrogate Rewards,Wenlong Ji; Yihan Pan; Ruihao Zhu; Lihua Lei,,,mlxor2025.txt
+1,2025,paper,Human-AI Interaction in Product Recommendation,Jing Dong; Prakirt Jhunjhunwala; Yashodhan Kanoria,,,mlxor2025.txt
+1,2025,paper,Deep Learning for Solving Linear Integral Equations Associated with Markov Chains,Yanlin Qu; Jose Blanchet; Peter W Glynn,,,mlxor2025.txt
+1,2025,paper,Decision-Focused Sequential Experimental Design: A Directional Uncertainty-Guided Approach,Beichen Wan; Mo Liu; Paul Grigas; Zuo-Jun Shen,,,mlxor2025.txt
+1,2025,paper,MINTS: Minimalist Thompson Sampling,Kaizheng Wang,,,mlxor2025.txt
+1,2025,paper,Understanding Scaling Laws via Neural Feature Learning Dynamics,Zihan Yao; Ruoyu Wu; Tianxiang Gao,,,mlxor2025.txt
+1,2025,paper,Structure-Informed Deep Reinforcement Learning for Inventory Management,Alvaro Maggiar; Sohrab Andaz; Akhil Bagaria; Carson Eisenach; Dean Foster; Omer Gottesman; Dominique Perrault-Joncas,,,mlxor2025.txt
+1,2025,paper,Rebalancing and Clearance Pricing of Near-Expiry Inventory in Online Grocery Retail,Ziyuan Zhou; LONG HE; Zhengling Qi; Guangrui Ma; Yuanbo Peng; Yushu Yao; Zha Zhongyi; Mingyong Zhao; Zhenyu Zhuo,,,mlxor2025.txt
+1,2025,paper,FairSVM: A Mixed-Integer Programming Framework for Fairness-Constrained Support Vector Machines,Gabriele Marchesi; Francesca Maggioni; Bismark Singh,,,mlxor2025.txt
+1,2025,paper,Data-driven generative simulation of SDEs using diffusion models,Xuefeng GAO; Jiale Zha; XUNYU ZHOU,,,mlxor2025.txt
+1,2025,paper,Follow-the-Perturbed-Leader for Decoupled Bandits: Best-of-Both-Worlds and Practicality,Chaiwon Kim; Jongyeong Lee; Min-hwan Oh,,,mlxor2025.txt
+1,2025,paper,Estimation of Treatment Effects under Nonstationarity via the Truncated Policy Gradient Estimator,Ramesh Johari; Tianyi Peng; Wenqian Xing,,,mlxor2025.txt
+1,2025,paper,Offline Dynamic Pricing under Covariate Shift and Local Differential Privacy via Twofold Pessimism,Jongmin Mun; Xiaocong Xu; Yingying Fan,,,mlxor2025.txt
+1,2025,paper,A Deep Proactive Exploration Policy Based on Asymptotic Statistics for Asynchronous Q-Learning,Xinbo Shi; Jinyang Jiang; Ruihan Zhou; Yijie Peng; Jing Dong,,,mlxor2025.txt
+1,2025,paper,A Near-Optimal Control Policy for Data-driven Assemble-to-order Systems,Lun Yu; Zhixuan Cai; Zhaoran Wang; Tianhu Deng,,,mlxor2025.txt
+1,2025,paper,Adaptive Frontier Exploration on Graphs with Applications to Network-Based Disease Testing,Davin Choo; Yuqi Pan; Tonghan Wang; Milind Tambe; Alastair van Heerden; Cheryl Johnson,,,mlxor2025.txt
+1,2025,paper,Non‑Asymptotic Guarantees for Average‑Reward Q‑Learning with Adaptive Stepsizes,Zaiwei Chen,,,mlxor2025.txt
+1,2025,paper,Q-learning with Posterior Sampling,Priyank Agrawal; Shipra Agrawal; Azmat Azati,,,mlxor2025.txt
+1,2025,paper,Contextual Value Iteration and Deep Approximation for Bayesian Contextual Bandits,Kevin Duijndam; Ger Koole; Rob van der Mei,,,mlxor2025.txt
+1,2025,paper,Everyone Contributes! Incentivizing Strategic Cooperation in Multi-LLM Systems via Sequential Public Goods Games,Yunhao Liang; Yuan Qu; Jingyuan Yang; Shaochong Lin; Zuo-Jun Shen,,,mlxor2025.txt
+1,2025,paper,Optimization-Driven XGBoost-PINN Framework for Building Temperature Prediction,Tushar Shinde; Rohan Saha,,,mlxor2025.txt
+1,2025,paper,Gala: Global LLM Agents for Text-to-Model Translation,Junyang Cai; Serdar Kadioglu; Bistra Dilkina,,,mlxor2025.txt
+1,2025,paper,Policy Gradient Optimization for Markov Decision Processes with Epistemic Uncertainty and General Loss Functions,Xiaoshuang Wang; Yifan Lin; Enlu Zhou,,,mlxor2025.txt
+1,2025,paper,Learning from a Biased Sample,Roshni Sahoo; Lihua Lei; Stefan Wager,,,mlxor2025.txt
+1,2025,paper,Preference-based Reinforcement Learning beyond Pairwise Comparisons: Benefits of Multiple Options,Joongkyu Lee; Seouh-won Yi; Min-hwan Oh,,,mlxor2025.txt
+1,2025,paper,DAOpt: Modeling and Evaluation of Data-Driven Optimization under Uncertainty with LLMs,WenZhuo Zhu; Zheng Cui; Wenhan Lu; Sheng Liu; Yue Zhao,,,mlxor2025.txt
+1,2025,paper,Online Learning for Dynamic Service Mode Control,Wenqian Xing; Yue Hu; Anand Kalvit; Vahid Sarhangian,,,mlxor2025.txt
+1,2025,paper,Finite-Time Minimax Bounds in Queueing Control,Yujie Liu; Vincent Tan; Yunbei Xu,,,mlxor2025.txt
+1,2025,paper,k-SVD with Gradient Descent,Yassir Jedra; Devavrat Shah,,,mlxor2025.txt
+1,2025,paper,Learning to Handle Constraints in Routing Problems via a Construct-and-Refine Framework,Jieyi Bi; Zhiguang Cao; Jianan Zhou; Wen Song; Yaoxin Wu; Jie Zhang; Yining Ma; Cathy Wu,,,mlxor2025.txt
+1,2025,paper,Learning Fair And Effective Points-Based Rewards Programs,Chamsi Hssaine; Yichun Hu; Ciara Pike-Burke,,,mlxor2025.txt
+1,2025,paper,A Behavioral Model for Exploration vs. Exploitation: Theoretical Framework and Experimental Evidence,Jingying Ding; Yifan Feng; Ying Rong,,,mlxor2025.txt
+1,2025,paper,Active Learning for Stochastic Contextual Linear Bandits,Emma Brunskill; Ishani Karmarkar; Zhaoqi Li,,,mlxor2025.txt
+1,2025,paper,Contextual Bandits for Large-Scale Structured Discrete Constrained Optimization Problems,Pavithra Harsha; Chitra Subramanian; Naoki Abe; Shivaram Subramanian; Amadou Ba; Kevin Roman; Mauricio Garrido; Miao Liu; Aurelie Lozano; Chandrasekhar Narayanaswami,,,mlxor2025.txt
+1,2025,paper,Dynamically Augmented CVaR for MDPs and Uncertainty Quantifications for Robust MDPs Characterizing Risk,Eugene Feinberg; Ray Ding,,,mlxor2025.txt
+1,2025,paper,Integrating qualitative data into transit service design: a stochastic estimate-then-optimize approach,Alexandre Jacquillat; Shriya Karam,,,mlxor2025.txt
+1,2025,paper,End-to-End Learning for Information Gathering,Rares Cristian; Pavithra Harsha; Georgia Perakis; Brian Quanz,,,mlxor2025.txt
+1,2025,paper,Robust Offline Reinforcement Learning with Linearly Structured f-Divergence Regularization,Cheng Tang; Zhishuai Liu; Pan Xu,,,mlxor2025.txt
+1,2025,paper,Joint Pricing and Resource Allocation: An Optimal Online-Learning Approach,Jianyu Xu; Xuan Wang; Yu-Xiang Wang; Jiashuo Jiang,,,mlxor2025.txt
+1,2025,paper,Conformal Tail Risk Control for Large Language Model Alignment,Catherine Chen; Jingyan Shen; Zhun Deng; Lihua Lei,,,mlxor2025.txt
+1,2025,paper,Optimizing LLM Inference: Fluid-Based Online Scheduling under Memory Constraints,Ruicheng Ao; Gan Luo; David Simchi-Levi; Zhaoran Wang,,,mlxor2025.txt
+1,2025,paper,Compound Poisson Limits in Weighted Bernoulli Congestion Games: Theory Meets Experiments,Ian Mac Kenney; Javiera Barrera; Roberto Cominetti,,,mlxor2025.txt
+1,2025,paper,Beyond First-Order: Training LLMs with Stochastic Conjugate Subgradient and AdamW,Di Zhang; Yihang Zhang; Suvrajeet Sen,,,mlxor2025.txt
+1,2025,paper,Distributionally Robust Multimodal Machine Learning,Peilin Yang; Yu Ma,,,mlxor2025.txt
+1,2025,paper,Efficient Rashomon Set Approximation for Decision Trees,Zakk Heile; Varun Babbar; Hayden McTavish; Cynthia Rudin,,,mlxor2025.txt
+1,2025,paper,Reusing Historical Trajectories in Natural Policy Gradient via Importance Sampling: Convergence and Convergence Rate,Yifan Lin; Yuhao Wang; Enlu Zhou,,,mlxor2025.txt
+1,2025,paper,Chance-constrained Flow Matching for High-Fidelity Constraint-aware Generation,JINHAO LIANG; Sandeep Madireddy; Ferdinando Fioretto,,,mlxor2025.txt
+1,2025,paper,Differentiable Optimization for Deep Learning-Enhanced DC Approximation of AC Optimal Power Flow,Andrew ROSEMBERG; Michael Klamkin; Pascal Van Hentenryck,,,mlxor2025.txt
+1,2025,paper,Contextual Pricing with Heterogeneous Buyers,Thodoris Lykouris; Sloan Nietert; Princewill Okoroafor; Chara Podimata; Julian Zimmert,,,mlxor2025.txt
+1,2025,paper,Conformalized Decision Risk Assessment,Wenbin Zhou; Agni Orfanoudaki; Shixiang Zhu,,,mlxor2025.txt
+1,2025,paper,Confounding-Robust Fitted-Q-Iteration under Observed Markovian Marginals,David Bruns-Smith; Angela Zhou,,,mlxor2025.txt
+1,2025,paper,Variational Generative Modeling of Stochastic Point Processes,Xinlong Du; Harsha Honnappa; Vinayak Rao,,,mlxor2025.txt
+1,2025,paper,Transformer-Based Next-Step Prediction for Queue Length Distribution,Jieqi Di; Jiecheng Lu; Runhua Wu; Yuwei Zhou,,,mlxor2025.txt
+1,2025,paper,Algorithmic Aspects of Strategic Trading,Michael Kearns; Mirah Shi,,,mlxor2025.txt
+1,2025,paper,Sample Complexity of Distributionally Robust Off-Dynamics Reinforcement Learning with Online Interaction,Yiting He; Zhishuai Liu; Weixin Wang; Pan Xu,,,mlxor2025.txt
+1,2025,paper,Distributionally Robust Regularization of Sparse Integer Programming Trained Learning Models,Sanjeeb Dash; Soumyadip Ghosh; Joao Goncalves; Mark Squillante,,,mlxor2025.txt
+1,2025,paper,Online Decision Making with Generative Action Sets,Jianyu Xu; Vidhi Jain; Bryan Wilder; Aarti Singh,,,mlxor2025.txt
+1,2025,paper,Bellman Optimality of Average-Reward Robust Markov Decision Processes with a Constant Gain,Shengbo Wang; Nian Si,,,mlxor2025.txt
+1,2025,paper,Near-Optimal Real-Time Personalization with Simple Transformers,Lin An; Andrew Li; Vaisnavi Nemala; Gabriel Visotsky,,,mlxor2025.txt
+1,2025,paper,Estimate to Decide: Matrix Completion driven Smoothed Online Quadratic Optimization,Neelkamal Bhuyan; Debankur Mukherjee; Adam Wierman,,,mlxor2025.txt
+1,2025,paper,Post-Estimation Adjustments in Data-Driven Decision-Making with Applications in Pricing,Michael Albert; Max Biggs; Ningyuan Chen; Guan Wang,,,mlxor2025.txt
+1,2025,paper,Learning to Select and Rank from Choice-Based Feedback: A Simple Nested Approach,Junwen Yang; Yifan Feng,,,mlxor2025.txt
+1,2025,paper,Self-Normalized Resets for Plasticity in Continual Learning,Adam Jozefiak; Vivek Farias,,,mlxor2025.txt
+1,2025,paper,A Sharp Comparison of Prescriptive Analytic Frameworks for The Big Data Newsvendor Problem,Zhen QIAO; Karthyek Murthy,,,mlxor2025.txt
+1,2025,paper,A Variance-Adaptive Lower Bound for Simulation Optimization in Continuous Space,Jianzhong Du; L. Hong,,,mlxor2025.txt
+1,2025,paper,Reinforcement Learning for Intensity Control: An Application to Choice-Based Network Revenue Management,Huiling Meng; Ningyuan Chen; Xuefeng GAO,,,mlxor2025.txt
+1,2025,paper,Federated Calculation of the Transportation Barycenter by a Dual Subgradient Method,ZHENGQI LIN; Andrzej Ruszczynski,,,mlxor2025.txt
+1,2025,paper,Reducing Contextual Stochastic Bilevel Optimization via Structured Function Approximation,Maxime Bouscary; Jiawei Zhang; Saurabh Amin,,,mlxor2025.txt
+1,2025,paper,RiskPO: Risk-based Policy Optimization with Verifiable Reward for LLM Post-Training,Tao Ren; Jinyang Jiang; Hui Yang; Wan Tian; Yijie Peng,,,mlxor2025.txt
+1,2025,paper,Mechanistic Modeling of Social Conditions in Disease-Prediction Simulations via Copula-Informed Probabilistic Graphical Models: HIV Case Study,Amir Khosheghbal; Peter Haas; Chaitra Gopalappa,,,mlxor2025.txt
+1,2025,paper,Safe Start: Configuring Optimization Algorithms for Decision-Making under Extreme Risks,Wasin Meesena; Henry Lam,,,mlxor2025.txt
+1,2025,paper,Revisiting Follow-the-Perturbed-Leader with Unbounded Perturbations in Bandit Problems,Jongyeong Lee; Junya Honda; Shinji Ito; Min-hwan Oh,,,mlxor2025.txt
+1,2025,paper,A Dual Perspective on Decision Focused Learning,Paula Rodriguez-Diaz; Kirk Bansak; Elisabeth Paulson,,,mlxor2025.txt
+1,2025,paper,Diffusion Generative Models meet Differential Privacy: A Theoretical Insight,Ziyu Huang; Wenpin Tang,,,mlxor2025.txt
+1,2025,paper,Quantifying policy uncertainty in generative flow networks with uncertain rewards,Ramón Nartallo-Kaluarachchi; Robert Manson-Sawko; Shashanka Ubaru; Dongsung Huh; Malgorzata Zimon; Lior Horesh,,,mlxor2025.txt
+1,2025,paper,Data-Driven Sequential Search,David Brown; Cagin Uru,,,mlxor2025.txt
+1,2025,paper,Bayesian Optimization using Partially Observable Gaussian Process Network,Saksham Kiroriwal; Julius Pfrommer; Jürgen Beyerer,,,mlxor2025.txt
+1,2025,paper,Bayesian Surrogates for Risk-Aware Pre-Assessment of Aging Bridge Portfolios,Sophia Kuhn; Rafael Bischof; Marius Weber; Antoine Binggeli; Michael Kraus; Walter Kaufmann; Fernando Perez-Cruz,,,mlxor2025.txt
+1,2025,paper,Fast Variability Approximation: Speeding up Divergence-Based Distributionally Robust Optimization via Directed Perturbation,Henry Lam; Mohamed Lakhnichi,,,mlxor2025.txt
+1,2025,paper,Diffusion Models for Adapted Sequential Data Generation,Haoyang Cao; Minshuo Chen; Yinbin Han; Renyuan Xu,,,mlxor2025.txt
+1,2025,paper,Fine-Grained Prototype-Based Interpretability for Operational Text Classification,Bowen Wei; Jinhao Pan; Ziwei Zhu,,,mlxor2025.txt
+1,2025,paper,Mixed Integer Programming for Change-point Detection,Apoorva Narula; Yao Xie; Santanu Dey,,,mlxor2025.txt
+1,2025,paper,Towards Efficient Foundation Model: A Novel Time Series Embedding,Jessy Xinyi Han; Arth Dharaskar; Nathaniel Lanier; Abdullah Alomar; Aditya Agrawal; Angela Yuan; Jocelyn Hsieh; Ishan Shah; Muhammad Amjad; Devavrat Shah,,,mlxor2025.txt
+1,2025,paper,Tail-Optimized Caching for LLM Inference,Wenxin Zhang; Yueying Li; Ciamac C Moallemi; Tianyi Peng,,,mlxor2025.txt
+1,2025,paper,Offline Contextual Bandits with Covariate Shift,Yingying Fan; Yuxuan Han; Jinchi Lv; Xiaocong Xu; Zhengyuan Zhou,,,mlxor2025.txt
+1,2025,paper,Blessings of many good arms in multi-objective linear bandits,Heesang Ann; Min-hwan Oh,,,mlxor2025.txt
+1,2025,session,Talks and panels,,,,mlxor2025.txt
+1,2025,invited,Can Large Language Models Make Decisions? Mathematical Formulations and Open Problems,R. Srikant,Talks and panels,,mlxor2025.txt
+1,2025,invited,The AI-XR Scientist that Sees and Works with Humans,Mengdi Wang,Talks and panels,,mlxor2025.txt
+1,2025,invited,Learning What to Optimize: ML Methods for Accessible Operations Research,Peter Frazier,Talks and panels,,mlxor2025.txt
+1,2025,invited,OR and ML in Amazon’s Middle Mile Freight Capacity Marketplace,Philip Kaminsky,Talks and panels,,mlxor2025.txt
+1,2025,talk,Hierarchical Implicit/Explicit Feedback Recommender System,Kody Law,Talks and panels,,mlxor2025.txt
+1,2025,talk,Selective Cost-Aware Random Forests for Unreliable Data,Sarwesh Rauniyar,Talks and panels,,mlxor2025.txt
+1,2025,talk,Instance-dependent Sample Complexity for Bilinear Saddle-Point Optimization with Noisy Feedback: An LP-Based Approach,Jiashuo Jiang,Talks and panels,,mlxor2025.txt
+1,2025,session,Organizers,,,,mlxor2025.txt
+1,2025,talk,Organizing committee,Jose Blanchet (organizer); Jing Dong (organizer); Henry Lam (organizer); Min-hwan Oh (organizer); Qiaomin Xie (organizer); Yao Xie (organizer); Assaf Zeevi (organizer); Enlu Zhou (organizer),Organizers,,mlxor2025.txt
+2,2026,session,Organizers,,,,mlxor2026.txt
+2,2026,talk,Organizing committee,Minshuo Chen (organizer); Jing Dong (organizer); Henry Lam (organizer); Karthyek Murthy (organizer); Min-hwan Oh (organizer); Devavrat Shah (organizer); Renyuan Xu (organizer); Enlu Zhou (organizer),Organizers,,mlxor2026.txt

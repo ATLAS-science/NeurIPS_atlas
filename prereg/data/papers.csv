@@ -1,0 +1,49 @@
+edition,year,kind,title,people,session,track,programme
+1,2020,paper,Towards a Unified Lifelong Learning Framework,Tanner A. Bohn; Xinyu Yun; Charles X. Ling,,,prereg2020.txt
+1,2020,paper,Domain Conditional Predictors for Domain Adaptation,João Monteiro; Xavier Gibert Serra; Jianqiao Feng; Vincent Dumoulin; Dar-Shyang Lee,,,prereg2020.txt
+1,2020,paper,Robustness May Be at Odds with Fairness: An Empirical Study on Class-wise Accuracy,Philipp Benz; Chaoning Zhang; Adil Karjauv; In So Kweon,,,prereg2020.txt
+1,2020,paper,Unsupervised Resource Allocation with Graph Neural Networks,Miles D. Cranmer; Peter Melchior; Brian Nord,,,prereg2020.txt
+1,2020,paper,Keypoints-aware Object Detection,Ayush Jaiswal; Simranjit Singh; Yue Wu; Pradeep Natarajan; Premkumar Natarajan,,,prereg2020.txt
+1,2020,paper,An Empirical Study of the Discreteness Prior in Low-Rank Matrix Completion,Rodrigo Alves; Antoine Ledent; Renato Assunção; Marius Kloft,,,prereg2020.txt
+1,2020,paper,Model-Agnostic Learning to Meta-Learn,Arnout Devos; Yatin Dandi,,,prereg2020.txt
+1,2020,paper,Contrastive Self-Supervised Learning for Skeleton Action Recognition,Xuehao Gao; Yang Yang; Shaoyi Du,,,prereg2020.txt
+1,2020,paper,Paying Attention to Video Generation,Rishika Bhagwatkar; Khurshed Fitter; Saketh Bachu; Akshay R. Kulkarni; Shital S. Chiddarwar,,,prereg2020.txt
+1,2020,paper,Testing the Genomic Bottleneck Hypothesis in Hebbian Meta-Learning,Rasmus Berg Palm; Elias Najarro; Sebastian Risi,,,prereg2020.txt
+1,2020,paper,Context-Adaptive Reinforcement Learning using Unsupervised Learning of Context Variables,Hamid Eghbal-zadeh; Florian Henkel; Gerhard Widmer,,,prereg2020.txt
+1,2020,paper,On the Low-density Latent Regions of VAE-based Language Models,Ruizhe Li; Xutan Peng; Chenghua Lin; Wenge Rong; Zhigang Chen,,,prereg2020.txt
+1,2020,paper,PCA Retargeting: Encoding Linear Shape Models as Convolutional Mesh Autoencoders,Eimear O' Sullivan; Stefanos Zafeiriou,,,prereg2020.txt
+1,2020,paper,Exploring self-supervised learning techniques for hand pose estimation,Aneesh Dahiya; Adrian Spurr; Otmar Hilliges,,,prereg2020.txt
+1,2020,paper,Evaluating Adversarial Robustness in Simulated Cerebellum,Liu Yuezhang; Bo Li; Qifeng Chen,,,prereg2020.txt
+1,2020,paper,Playing Atari with Hybrid Quantum-Classical Reinforcement Learning,Owen Lockwood; Mei Si,,,prereg2020.txt
+1,2020,paper,Point Cloud Overlapping Region Co-Segmentation Network,Kexue Fu; Xiaoyuan Luo; Manning Wang,,,prereg2020.txt
+1,2020,paper,Confronting Domain Shift in Trained Neural Networks,Carianne Martinez; David A. Najera-Flores; Adam R. Brink; D. Dane Quinn; Eleni N. Chatzi; Stephanie Forrest,,,prereg2020.txt
+1,2020,paper,On Initial Pools for Deep Active Learning,Akshay L. Chandra; Sai Vikas Desai; Chaitanya Devaguptapu; Vineeth N. Balasubramanian,,,prereg2020.txt
+1,2020,paper,Latent Neural Differential Equations for Video Generation,Cade Gordon; Natalie Parde,,,prereg2020.txt
+1,2020,paper,SFTrack++: A Fast Learnable Spectral Segmentation Approach for Space-Time Consistent Tracking,Elena Burceanu,,,prereg2020.txt
+1,2020,paper,Decomposing camera and object motion for an improved video sequence prediction,Meenakshi Sarkar; Debasish Ghose; Aniruddha Bala,,,prereg2020.txt
+1,2020,paper,FedPerf: A Practitioners' Guide to Performance of Federated Learning Algorithms,Ajinkya Mulay; Gaspard Baye; Rakshit Naidu; Santiago González-Toral; Vineeth S; Tushar Semwal; Ayush Manish Agrawal,,,prereg2020.txt
+1,2020,session,Talks and panels,,,,prereg2020.txt
+1,2020,talk,Where is Machine Learning Going?,Francis Bach,Talks and panels,,prereg2020.txt
+1,2020,talk,Incentives for Researchers,Yoshua Bengio,Talks and panels,,prereg2020.txt
+1,2020,talk,Contrastive Self-Supervised Learning for Skeleton Action Recognition,Shaoyi Du,Talks and panels,,prereg2020.txt
+1,2020,talk,PCA Retargeting: Encoding Linear Shape Models as Convolutional Mesh Autoencoders,Eimear O' Sullivan,Talks and panels,,prereg2020.txt
+1,2020,talk,Testing the Genomic Bottleneck Hypothesis in Hebbian Meta-Learning,Rasmus Berg Palm,Talks and panels,,prereg2020.txt
+1,2020,talk,Policy Convergence Under the Influence of Antagonistic Agents in Markov Games,Chase Dowling,Talks and panels,,prereg2020.txt
+1,2020,talk,Can pre-registration lead to better reproducibility in ML research?,Joelle Pineau,Talks and panels,,prereg2020.txt
+1,2020,talk,Confronting Domain Shift in Trained Neural Networks,Carianne Martinez,Talks and panels,,prereg2020.txt
+1,2020,talk,Unsupervised Resource Allocation with Graph Neural Networks,Miles D. Cranmer,Talks and panels,,prereg2020.txt
+1,2020,talk,FedPerf: A Practitioners' Guide to Performance of Federated Learning Algorithms,Tushar Semwal,Talks and panels,,prereg2020.txt
+1,2020,talk,On the low-density latent regions of VAE-based language models,Ruizhe Li,Talks and panels,,prereg2020.txt
+1,2020,talk,The Turing Way: Transparent research through the scientific lifecycle,Kirstie Whitaker,Talks and panels,,prereg2020.txt
+1,2020,session,Organizers,,,,prereg2020.txt
+1,2020,talk,Organizing committee,Luca Bertinetto (organizer); João Henriques (organizer); Samuel Albanie (organizer); Michela Paganini (organizer); Gul Varol (organizer),Organizers,,prereg2020.txt
+2,2021,paper,Elevating Perceptual Sample Quality in PCs through Differentiable Sampling,Steven Lang; Martin Mundt; Fabrizio Ventola; Robert Peharz; Kristian Kersting,,,prereg2021.txt
+2,2021,paper,On Challenges in Unsupervised Domain Generalization,Vaasudev Narayanan; Aniket Anand Deshmukh; Ürün Dogan; Vineeth N. Balasubramanian,,,prereg2021.txt
+2,2021,paper,Benchmarking Real-Time Reinforcement Learning,Pierre Thodoroff; Wenyu Li; Neil D. Lawrence,,,prereg2021.txt
+2,2021,session,Talks and panels,,,,prereg2021.txt
+2,2021,invited,Talk,Sarahanne Field,Talks and panels,,prereg2021.txt
+2,2021,invited,Talk,Dima Damen,Talks and panels,,prereg2021.txt
+2,2021,invited,Talk,Hugo Larochelle,Talks and panels,,prereg2021.txt
+2,2021,invited,Talk,Paul Smaldino,Talks and panels,,prereg2021.txt
+2,2021,session,Organizers,,,,prereg2021.txt
+2,2021,talk,Organizing committee,Samuel Albanie (organizer); João Henriques (organizer); Luca Bertinetto (organizer); Alex Hernandez-Garcia (organizer); Hazel Doughty (organizer); Gul Varol (organizer),Organizers,,prereg2021.txt

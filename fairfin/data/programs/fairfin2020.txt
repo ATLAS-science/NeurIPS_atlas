@@ -1,0 +1,26 @@
+# AI in Finance 2020, held with NeurIPS 2020
+# source: https://neurips.cc/virtual/2020/workshop/16118 (read 2026-12-22)
+Quantifying risk-fairness trade-off in regression | Nicolas Schreuder {Nicolas Schreuder Dblpcdixbfce}; Evgenii Chzhen {Evgenii Chzhen Dblpbjixbbfi}
+An Experiment on Leveraging SHAP Values to Investigate Racial Bias | Ramon Vilarino {Ramon Vilarino Dblpchjxcjbe}; Renato Vicente {Renato Vicente Dblpfjxfegh}
+Fairness, Welfare, and Equity in Personalized Pricing | Nathan Kallus {Nathan Kallus Dblpbecxcjaa}; Angela Zhou {Angela Zhou Dblpbjexcfed}
+Robust Welfare Guarantees for Decentralized Credit Organizations | Rediet Abebe {Rediet Abebe Dblpbjaxhffc}; Christian Ikeokwu {Christian Ikeokwu Dblpcjexbfbe}; Samuel Taggart {Samuel Taggart Dblpbccxgcih}
+Hidden Technical Debts for Fair Machine Learning in Financial Services | Chong Huang; Arash Nourian {Arash Nourian Dblpddxibjd}; Kevin Griest {Kevin Griest Dblpciixbeec}
+Insights into Fairness through Trust: Multi-scale Trust Quantification for Financial Deep Learning | Alexander Wong {Alexander Wong Dblpfcxeeab}; Andrew Hryniowski {Andrew Hryniowski Dblpcdaxdije}; Xiao Yu Wang
+Pareto Robustness for Fairness Beyond Demographics | Natalia Martinez {Natalia Martinez Dblpihxcfbf}; Martin Bertran {Martin Bertran Dblpbfexbjee}; Afroditi Papadaki {Afroditi Papadaki Dblpccaxfhab}; Miguel Rodrigues {Miguel Rodrigues Dblpcbxghgd}; Guillermo Sapiro {Guillermo Sapiro Dblpicxfbhf}
+Latent-CF: A Simple Baseline for Reverse Counterfactual Explanations | C. Bayan Bruss {C. Bayan Bruss Dblpceexccjd}; Rachana Balasubramanian {Rachana Balasubramanian Dblpcibxhcgf}; Brian Barr {Brian Barr Dblpchaxiegd}; Samuel Sharpe {Samuel Sharpe Dblpcfaxjbic}; Jason Wittenbach
+@session Talks and panels |
+@invited Modeling the Dynamics of Poverty | Rediet Abebe {Rediet Abebe Dblpbjaxhffc}
+@invited Unavoidable Tensions in Explaining Algorithmic Decisions | Solon Barocas {Solon Barocas Dblpjixbaadg}
+@invited Stories of Invisibility: Re-thinking Human in the Loop Design | Madeleine Elish
+@invited Actionable Recourse in Machine Learning | Berk Ustun {Berk Ustun Dblpbdixffif}
+@invited Navigating Value Trade-offs in ML for Consumer Finance - A Legal and Regulatory Perspective | Nikita Aggarwal {Nikita Aggarwal Dblpcfhxadhi}
+@invited Reconciling Legal and Technical Approaches to Algorithmic Bias | Alice Xiang {Alice Xiang Dblpceixjcca}
+@invited Fair Portfolio Design | Michael Kearns {Michael Kearns Dblphixgifi}
+@invited Fair AI in the securities industry, a review of methods and metrics | Jonathan Bryant
+@invited Building Compliant Models: Fair Feature Selection with Multiobjective Monte Carlo Tree Search | Jiahao Chen
+@talk Black Loans Matter: Distributionally Robust Fairness for Fighting Subgroup Discrimination | Mark Weber {Mark Weber Dblpjgxgcf}
+@talk Partially Aware: Some Challenges Around Uncertainty and Ambiguity in Fairness | Francois Buet-Golfouse {Francois Buet-Golfouse Dblpchhxjgbb}
+@talk Developing a Philosophical Framework for Fair Machine Learning: The Case of Algorithmic Collusion and Market Fairness | James Michelson {James Michelson Dblpdcdxidaa}
+@panel Panel Discussion: Building a Fair Future in Finance | Madeleine Elish; Alice Xiang {Alice Xiang Dblpceixjcca}; Ana-Andreea Stoica {Ana-Andreea Stoica Dblpcbhxedfi}; Cat Posey
+@session Organizers |
+@talk Organizing committee | Senthil Kumar {Senthil Kumar Dblpdexeeae} [organizer]; Cynthia Rudin {Cynthia Rudin Dblpgcxgjdg} [organizer]; John Paisley {John Paisley Dblpjhxhadf} [organizer]; Isabelle Moulinier {Isabelle Moulinier Dblpgcxgjcf} [organizer]; C. Bayan Bruss {C. Bayan Bruss Dblpceexccjd} [organizer]; Eren K [organizer]; Susan Tibbs [organizer]; Oluwatobi Olabiyi {Oluwatobi Olabiyi Dblpjexbabcg} [organizer]; Simona Gandrabur {Simona Gandrabur Dblpadxgdj} [organizer]; Svitlana Vyetrenko {Svitlana Vyetrenko Dblpcgxidjg} [organizer]; Kevin Compher {Kevin Compher Dblpdaexdedj} [organizer]

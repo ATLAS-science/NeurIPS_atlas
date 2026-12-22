@@ -1,0 +1,25 @@
+# Heavy Tails 2023, held with NeurIPS 2023
+# source: https://neurips.cc/virtual/2023/workshop/66530 (read 2026-12-22)
+Semi-Implicit Neural Ordinary Differential Equations for Learning Chaotic Systems | Hong Zhang; Ying Liu {Ying Liu Dblpjbxbbcyj}; Romit Maulik {Romit Maulik Dblpcacxjigc}
+From Mutual Information to Expected Dynamics: New Generalization Bounds for Heavy-Tailed SGD | Benjamin Bernard Louis DUPUIS {Benjamin Bernard Louis DUPUIS Dblpcjexjhea}; Paul Viallard {Paul Viallard Dblpcifxfjfe}
+Instance-Aware Repeat Factor Sampling for Long-Tailed Object Detection | Burhan Yaman {Burhan Yaman Dblpcaexgddj}; Tanvir Mahmud {Tanvir Mahmud Dblpcffxdaeb}; Chun-Hao Liu {Chun-Hao Liu Dblpfjxbbafc}
+Meta-Analysis of Randomized Experiments with Applications to Heavy-Tailed Response Data | Nilesh Tripuraneni {Nilesh Tripuraneni Dblpbgaxhfhd}; Dominique Perrault-Joncas {Dominique Perrault-Joncas Dblpdjexghjc}; Dhruv Madeka {Dhruv Madeka Dblpbjjxbiie}; Dean Foster {Dean Foster Dblpecjxbfbf}; Michael Jordan {Michael Jordan Dblpjxmichaelijordan}
+The Effects of Ensembling on Long-Tailed Data | Estefany Kelly Buchanan {Estefany Kelly Buchanan Dblpciaxbbji}; Geoff Pleiss {Geoff Pleiss Dblpbjjxbgjd}; John Cunningham
+High-dimensional robust regression under heavy-tailed data: Asymptotics and Universality | Urte Adomaityte {Urte Adomaityte Dblpdcjxhgbi}; Leonardo Defilippis {Leonardo Defilippis Dblpdfixdfcj}; Bruno Loureiro {Bruno Loureiro Dblpcahxbide}; Gabriele Sicuro {Gabriele Sicuro Dblpbefxheaf}
+Large Deviations and Metastability Analysis for Heavy-Tailed Dynamical Systems | Chang-Han Rhee {Chang-Han Rhee Dblpbcexgccc}; Xingyu Wang {Xingyu Wang Dblpfjxgjdj}
+Associative Memories with Heavy-Tailed Data | Vivien Cabannes {Vivien Cabannes Dblpcfaxjgge}; Elvis Dohmatob {Elvis Dohmatob Dblpbdexjhje}; Alberto Bietti {Alberto Bietti Dblpbggxgegb}
+Outliers with Opposing Signals Have an Outsized Effect on Neural Network Optimization | Elan Rosenfeld {Elan Rosenfeld Dblpcdgxefai}; Andrej Risteski {Andrej Risteski Dblpgdxbbbed}
+Deep neural networks with dependent weights: \\Gaussian Process mixture limit, heavy tails, sparsity and compressibility | Hoil Lee {Hoil Lee Dblpcjgxabjc}; Fadhel Ayed {Fadhel Ayed Dblpcdgxfjbc}; Paul Jung {Paul Jung Dblpcjgxachg}; Juho Lee {Juho Lee Dblpffxdebayb}; Hongseok Yang {Hongseok Yang Dblpicxfiai}; Francois Caron {Francois Caron Dblpagxdajb}
+Adaptive Gradient Methods at the Edge of Stability | Jeremy M Cohen; Behrooz Ghorbani {Behrooz Ghorbani Dblpbgcxabgg}; Shankar Krishnan {Shankar Krishnan Dblpdixfgeh}; Naman Agarwal {Naman Agarwal Dblphcxdjba}; Sourabh Medapati {Sourabh Medapati Dblpdcfxfdej}; Michal Badura {Michal Badura Dblpdcfxfdje}; Daniel Suo {Daniel Suo Dblpbigxiebj}; Zachary Nado {Zachary Nado Dblpccixhhif}; George Dahl {George Dahl Dblpbihxajfh}; Justin Gilmer {Justin Gilmer Dblpbdbxgfef}
+Online Student-$t$ Processes with an Overall-local Scale Structure for Modelling Non-stationary Data | Taole Sha {Taole Sha Dblpdgaxadif}; Michael Minyi Zhang {Michael Minyi Zhang Dblpccdxhedc}
+On the Varied Faces of Overparameterization in Supervised and Self-Supervised Learning | Matteo Gamba {Matteo Gamba Dblpcgaxddci}; Arna Ghosh {Arna Ghosh Dblpbjaxhccd}; Kumar Krishna Agrawal {Kumar Krishna Agrawal Dblpbjaxhbbb}; Blake Richards {Blake Richards Dblphaxbaifa}; Hossein Azizpour {Hossein Azizpour Dblpbbjxbdch}; Mårten Björkman {Mårten Björkman Dblpffxghib}
+Neural network compression with heavy-tailed SGD | Yijun Wan {Yijun Wan Dblpahxbagji}; Abdellatif Zaidi {Abdellatif Zaidi Dblpahxdbbd}; Umut Simsekli {Umut Simsekli Dblpbexigbf}
+Representation Learning for Extremes | Ali Hasan {Ali Hasan Dblpcaaxifac}; Yuting Ng {Yuting Ng Dblpcahxahdg}; Jose Blanchet; Vahid Tarokh {Vahid Tarokh Dblpbfxcacg}
+High Probability Guarantees for Random Reshuffling | Hengxu Yu {Hengxu Yu Dblpdgbxccgf}; Xiao Li {Xiao Li Dblpggxcagj}
+Towards Fully Adaptive Regret Minimization in Heavy-Tailed Bandits | Gianmarco Genalti {Gianmarco Genalti Dblpdcgxehfe}; Lupo Marsigli {Lupo Marsigli Dblpdfixfhij}; Nicola Gatti {Nicola Gatti Dblpgxnicolagatti}; Alberto Maria Metelli {Alberto Maria Metelli Dblpcajxejeb}
+Robust gradient estimation in the presence of heavy-tailed noise | Fabian Schaipp {Fabian Schaipp Dblpchgxcaig}; Umut Simsekli {Umut Simsekli Dblpbexigbf}; Robert Gower
+Generalised Hyperbolic State-space Models for Inference in Dynamic Systems | Yaman Kindap {Yaman Kindap Dblpcigxhajf}; Simon Godsill {Simon Godsill Dblpgxsimonjgodsill}
+Variational Inference for SDEs Driven by Fractional Noise | Rembert Daems {Rembert Daems Dblpdccxjbgh}; Manfred Opper {Manfred Opper Dblpaexechd}; Guillaume Crevecoeur {Guillaume Crevecoeur Dblpfhxjcaj}; Tolga Birdal {Tolga Birdal Dblpbedxhafg}
+Revisiting the noise Model of SGD | Barak Battash {Barak Battash Dblpcfbxfgia}; Ofir Lindenbaum {Ofir Lindenbaum Dblpbecxebea}
+@session Organizers |
+@talk Organizing committee | Mert Gurbuzbalaban {Mert Gurbuzbalaban Dblpajxjbif} [organizer]; Stefanie Jegelka {Stefanie Jegelka Dblpdixhaad} [organizer]; Michael Mahoney [organizer]; Umut Simsekli {Umut Simsekli Dblpbexigbf} [organizer]

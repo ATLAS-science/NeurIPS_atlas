@@ -1,0 +1,25 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,Talk,Stephen Wolfram; Danielle R Mayer,,,aieduc2021.txt
+1,2021,paper,Evaluation of mathematical questioning strategies using data collected through weak supervision,Debajyoti Datta; Maria Phillips; James P. Bywater; Jennifer L. Chiu; Ginger S. Watson; Laura E Barnes; Donald Brown,,,aieduc2021.txt
+1,2021,paper,An Empirical Study of Finding Similar Exercises,Tongwen Huang; Li Xihua,,,aieduc2021.txt
+1,2021,paper,MathBERT: A Pre-trained Language Model for General NLP Tasks in Mathematics Education,Tracy Jia Shen; Michiharu Yamashita; Ethan Prihar; Neil Heffernan; Xintao Wu; Ben Graff; Dongwon Lee,,,aieduc2021.txt
+1,2021,paper,Exploring Student Representation For Neural Cognitive Diagnosis,Hengyao Bao; Li Xihua,,,aieduc2021.txt
+1,2021,paper,Phygital Math Learning with Handwriting for Kids,Nrupatunga; Aashish Kumar; Anoop Kolar Rajagopal,,,aieduc2021.txt
+1,2021,paper,GeoRE: A Relation Extraction Dataset for Chinese Geometry Problems,Wei Yu; Shuyu Miao; Xun Zhou; Jingdong Liu; Yongfu Zha; Yongjian Zhang; Mengzhu Wang; Xiaodong Wang,,,aieduc2021.txt
+1,2021,paper,REAL2: An end-to-end memory-augmented solver for math word problems,Shifeng Huang; Jiawei Wang; Jiao Xu; Da Cao; Ming Yang,,,aieduc2021.txt
+1,2021,paper,Theorem-Aware Geometry Problem Solving with Symbolic Reasoning and Theorem Prediction,Pan Lu; Ran Gong; Shibiao Jiang; Liang Qiu; Siyuan Huang; Xiaodan Liang; Song-Chun Zhu,,,aieduc2021.txt
+1,2021,paper,Who Gets the Benefit of the Doubt? Racial Bias in Machine Learning Algorithms Applied to Secondary School Math Education,Haewon Jeong; Michael D. Wu; Nilanjana Dasgupta; Muriel Medard; Flavio Calmon,,,aieduc2021.txt
+1,2021,paper,Towards Grounded Natural Language Proof Generation,Sean Welleck; Jiacheng Liu; Yejin Choi,,,aieduc2021.txt
+1,2021,paper,Gamifying Math Education using Object Detection,Rohitkrishna Nambiar; Yueqiu Sun; Vivek Vidyasagaran,,,aieduc2021.txt
+1,2021,paper,Towards Diagram Understanding and Cognitive Reasoning in Icon Question Answering,Pan Lu; Liang Qiu; Jiaqi Chen; Tanglin Xia; Yizhou Zhao; Wei Zhang; Zhou Yu; Xiaodan Liang; Song-Chun Zhu,,,aieduc2021.txt
+1,2021,paper,Geometric Question Answering Towards Multimodal Numerical Reasoning,Jiaqi Chen; Jianheng Tang; Jinghui Qin; Xiaodan Liang; Lingbo Liu; Eric Xing; Liang Lin,,,aieduc2021.txt
+1,2021,session,Talks and panels,,,,aieduc2021.txt
+1,2021,talk,Solving Math Problems by Joint Parsing and Cognitive Reasoning,Song-Chun Zhu,Talks and panels,,aieduc2021.txt
+1,2021,talk,Natural Language Processing meets Educational Data Science,Mrinmaya Sachan,Talks and panels,,aieduc2021.txt
+1,2021,talk,Understanding and Knowledge Extraction from Mathematical and Scientific Text,Hanna Hajishirzi,Talks and panels,,aieduc2021.txt
+1,2021,talk,Free-form Grading of Math Assignments: A case study in collaboration with Art of Problem Solving,Yuri Burda,Talks and panels,,aieduc2021.txt
+1,2021,talk,FACT: An automated teaching assistant for middle school math classrooms,Kurt VanLehn,Talks and panels,,aieduc2021.txt
+1,2021,talk,Weaving AI Into Education,Sumeet Singh,Talks and panels,,aieduc2021.txt
+1,2021,panel,Panel Discussion,Jo Boaler; Yuri Burda; Chris Piech; Sumeet Singh; Kurt VanLehn,Talks and panels,,aieduc2021.txt
+1,2021,session,Organizers,,,,aieduc2021.txt
+1,2021,talk,Organizing committee,Pan Lu (organizer); Yuhuai Wu (organizer); Sean Welleck (organizer); Xiaodan Liang (organizer); Eric Xing (organizer); James McClelland (organizer),Organizers,,aieduc2021.txt

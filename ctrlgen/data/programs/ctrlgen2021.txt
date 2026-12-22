@@ -1,0 +1,28 @@
+# CtrlGen 2021, held with NeurIPS 2021
+# source: https://neurips.cc/virtual/2021/workshop/21886 (read 2026-12-22)
+Sound-Guided Semantic Image Manipulation | SEUNG HYUN LEE {SEUNG HYUN LEE Dblpcdxhhe}; Sang Ho Yoon {Sang Ho Yoon Dblpbdixabah}; Jinkyu Kim {Jinkyu Kim Dblpfcxedfeyb}; Sangpil Kim {Sangpil Kim Dblpbicxccdb}
+PPL-MCTS: Constrained Textual Generation Through Discriminator-Guided Decoding | Antoine Chaffin {Antoine Chaffin Dblpcjixjccf}; Vincent Claveau {Vincent Claveau Dblpdfxgdif}; Ewa Kijak {Ewa Kijak Dblpajxgded}
+Hamiltonian prior to Disentangle Content and Motion in Image Sequences | Asif Khan {Asif Khan Dblpbibxbchiyb}; Amos Storkey {Amos Storkey Dblpbdxeeeg}
+Controlled Cue Generation for Play Scripts | Alara Dirik {Alara Dirik Dblpdajxfhgj}; Hilal Dönmez {Hilal Dönmez Dblpchexbgfh}; Pinar Yanardag {Pinar Yanardag Dblpbdaxadee}
+Controlling Conditional Language Models with Distributional Policy Gradients | Tomasz Korbak {Tomasz Korbak Dblpcajxjhbd}; Hady Elsahar {Hady Elsahar Dblpbeexghdj}; Germán Kruszewski {Germán Kruszewski Dblpbbhxebbc}; Marc Dymetman {Marc Dymetman Dblphexbccb}
+Towards Unsupervised Content Disentanglement in Sentence Representations via Syntactic Roles | Ghazi FELHI {Ghazi FELHI Dblpcefxdebd}; Joseph Roux {Joseph Roux Dblpcfxfjjd}; Djame Seddah {Djame Seddah Dblpbjxbegh}
+Diamond in the rough: Improving image realism by traversing the GAN latent space | Jeffrey Wen {Jeffrey Wen Dblpcjaxbjeg}; Fabian Benitez-Quiroz {Fabian Benitez-Quiroz Dblpcjaxbfjh}; Qianli Feng {Qianli Feng Dblpbjixajea}; Aleix Martinez {Aleix Martinez Dblpmxaleixmmartinez}
+Sampling from Discrete Energy-Based Models with Quality/Efficiency Trade-offs | Bryan Eikema {Bryan Eikema Dblpccdxjigf}; Germán Kruszewski {Germán Kruszewski Dblpbbhxebbc}; Hady Elsahar {Hady Elsahar Dblpbeexghdj}; Marc Dymetman {Marc Dymetman Dblphexbccb}
+XCI-Sketch: Extraction of Color Information from Images for Generation of Colored Outlines and Sketches | V MANUSHREE {V MANUSHREE Dblpdaaxefda}; Sameer Saxena {Sameer Saxena Dblpcdaxfaei}; Parna Chowdhury {Parna Chowdhury Dblpdaaxebjj}; MANISIMHA VARMA MANTHENA {MANISIMHA VARMA MANTHENA Dblpdhixedec}; Harsh Rathod {Harsh Rathod Dblpchhxcafg}; Ankita Ghosh {Ankita Ghosh Dblpbghxghge}; Sahil Khose {Sahil Khose Dblpcjaxcaeb}
+Continuous Emotion Transfer Using Kernels | Alex Lambert {Alex Lambert Dblpbhhxefeg}; Sanjeel Parekh {Sanjeel Parekh Dblpbdaxdifg}; Zoltan Szabo; Florence d'Alché-Buc {Florence d'Alché-Buc Dblpjgxebae}
+Self-supervised Enhancement of Latent Discovery in GANs | ADARSH KAPPIYATH {ADARSH KAPPIYATH Dblpcffxfjai}; Silpa Vadakkeeveetil Sreelatha {Silpa Vadakkeeveetil Sreelatha Dblpcgixbdec}
+Learning to Compose Visual Relations | Nan Liu {Nan Liu Dblpigxegedyba}; Shuang Li {Shuang Li Dblpedxgcjeybd}; Yilun Du {Yilun Du Dblpcaexedhj}
+Learning Representations for Zero-Shot Image Generation without Text | Gautam Singh {Gautam Singh Dblpdfxcgec}; Fei Deng {Fei Deng Dblpegxbaadhyb}; Sungjin Ahn {Sungjin Ahn Dblpjbxidc}
+C^3: Contrastive Learning for Cross-domain Correspondence in Few-shot Image Generation | Hyukgi Lee {Hyukgi Lee Dblpeacxhdhf}; Gi-Cheon Kang {Gi-Cheon Kang Dblpcdgxgcfg}; Chang-Hoon Jeong {Chang-Hoon Jeong Dblpeejxjddi}; Hanwool Sul {Hanwool Sul Dblpeejxjjjc}; Byoung-Tak Zhang {Byoung-Tak Zhang Dblpajxfgic}
+MIDI-DDSP: Hierarchical Modeling of Music for Detailed Control | Yusong Wu {Yusong Wu Dblpcffxfgig}; Ethan Manilow {Ethan Manilow Dblpcbaxgbjh}; Kyle Kastner {Kyle Kastner Dblpbgdxbied}; Tim Cooijmans {Tim Cooijmans Dblpbfdxfhfg}; Aaron Courville {Aaron Courville Dblpfgxbgii}; Cheng-Zhi Anna Huang {Cheng-Zhi Anna Huang Dblpfjxjaag}; Jesse Engel {Jesse Engel Dblpbhdxfcji}
+Neural Abstructions: Abstractions that Support Construction for Grounded Language Learning | Kaylee Burns {Kaylee Burns Dblpcbhxdaac}; Christopher D Manning {Christopher D Manning Dblpmxchristopherdmanning}; Li Fei-Fei {Li Fei-Fei Dblphjxcfci}
+Fair Data Generation using Language Models with Hard Constraints | SK Mainul Islam {SK Mainul Islam Dblpdaaxefci}; Abhinav Nagpal {Abhinav Nagpal Dblpcebxffec}; Balaji Ganesan {Balaji Ganesan Dblpcafxadhh}; Pranay Lohia {Pranay Lohia Dblpbiixgdih}
+Robust Text Generation using Sequence-to-Sequence Pre-Training | Nishtha Madaan {Nishtha Madaan Dblpbfjxaegg}; Srikanta Bedathur {Srikanta Bedathur Dblpbxsrikantajbedathur}
+LUMINOUS: Indoor Scene Generation for Embodied AI Challenges | Yizhou Zhao {Yizhou Zhao Dblpcfdxhije}; Kaixiang Lin {Kaixiang Lin Dblpbfhxjdbf}; Zhiwei Jia {Zhiwei Jia Dblpcbbxhbag}; Qiaozi Gao {Qiaozi Gao Dblpbhdxbjig}; Govindarajan Thattai {Govindarajan Thattai Dblpchjxciia}; Jesse Thomason {Jesse Thomason Dblpbdaxcigd}; Gaurav Sukhatme {Gaurav Sukhatme Dblpsxgauravssukhatme}
+@session Talks and panels |
+@invited Disentanglement for Controllable Image Generation | Irina Higgins {Irina Higgins Dblpbffxhegb}
+@invited Generating and Editing Images Using StyleGAN and CLIP | Or Patashnik {Or Patashnik Dblpchbxicge}
+@invited Controllable Text Generation with Multiple Constraints | Yulia Tsvetkov {Yulia Tsvetkov Dblphfxibfh}
+@talk Controllable Paraphrase Generation with Multiple Types of Constraints | Gwénolé Lecorvé {Gwénolé Lecorvé Dblpchxhicf}
+@session Organizers |
+@talk Organizing committee | Steven Y. Feng {Steven Y. Feng Dblpceixhjfj} [organizer]; Dor Arad Hudson [organizer]; Tatsunori Hashimoto {Tatsunori Hashimoto Dblpggxhcdc} [organizer]; DONGYEOP Kang {DONGYEOP Kang Dblpgjxjafg} [organizer]; Varun Prashant Gangal {Varun Prashant Gangal Dblpbhixifhg} [organizer]; Anusha Balakrishnan {Anusha Balakrishnan Dblpbeixeeha} [organizer]; Joel Tetreault [organizer]

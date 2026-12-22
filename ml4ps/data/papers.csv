@@ -1,0 +1,1064 @@
+edition,year,kind,title,people,session,track,programme
+1,2017,session,Organizers,,,,ml4ps2017.txt
+1,2017,talk,Organizing committee,Atilim Gunes Baydin (organizer); Mr. Prabhat (organizer); Kyle Cranmer (organizer); Frank Wood (organizer),Organizers,,ml4ps2017.txt
+2,2019,paper,Towards physics-informed deep learning for turbulent flow prediction,Rui Wang; Karthik Kashinath; Mustafa Mustafa; Adrian Albert; Rose Yu,,,ml4ps2019.txt
+2,2019,paper,Hamiltonian Graph Networks with ODE Integrators,Alvaro Sanchez-Gonzalez; Victor Bapst; Kyle Cranmer; Peter W. Battaglia,,,ml4ps2019.txt
+2,2019,paper,Learning Symbolic Physics with Graph Networks,Miles Cranmer; Rui Xu; Peter W. Battaglia; Shirley Ho,,,ml4ps2019.txt
+2,2019,session,Organizers,,,,ml4ps2019.txt
+2,2019,talk,Organizing committee,Atilim Gunes Baydin (organizer); Juan Carrasquilla (organizer); Shirley Ho (organizer); Karthik Kashinath (organizer); Michela Paganini (organizer); Savannah Thais (organizer); Animashree Anandkumar (organizer); Kyle Cranmer (organizer); Roger Melko (organizer); Mr. Prabhat (organizer); Frank Wood (organizer),Organizers,,ml4ps2019.txt
+3,2020,paper,3D Milky Way Dust Map using a Scalable Gaussian Process,Lauren Anderson; Atilim Gunes Baydin,,,ml4ps2020.txt
+3,2020,paper,Geometric Deep Learning for Functional Protein Design,Michael Bronstein; Atilim Gunes Baydin,,,ml4ps2020.txt
+3,2020,paper,Variational Neural Annealing,Estelle Inack; Atilim Gunes Baydin,,,ml4ps2020.txt
+3,2020,paper,Generative Flow Models for Gauge Field Theory,Phiala Shanahan; Atilim Gunes Baydin,,,ml4ps2020.txt
+3,2020,paper,Physics-based Learning for Computational Microscopy,Laura Waller; Atilim Gunes Baydin,,,ml4ps2020.txt
+3,2020,session,Organizers,,,,ml4ps2020.txt
+3,2020,talk,Organizing committee,Animashree Anandkumar (organizer); Kyle Cranmer (organizer); Shirley Ho (organizer); Mr. Prabhat (organizer); Lenka Zdeborová (organizer); Atilim Gunes Baydin (organizer); Juan Carrasquilla (organizer); Adji Bousso Dieng (organizer); Karthik Kashinath (organizer); Gilles Louppe (organizer); Brian Nord (organizer); Michela Paganini (organizer); Savannah Thais (organizer),Organizers,,ml4ps2020.txt
+4,2021,paper,"Accelerating simulations of nature, both classical and quantum, with equivariant deep learning",Max Welling; Atilim Gunes Baydin,,,ml4ps2021.txt
+4,2021,paper,Predicting material properties with the help of machine learning,Bingqing Cheng; Atilim Gunes Baydin,,,ml4ps2021.txt
+4,2021,paper,Crystal Diffusion Variational Autoencoder for Periodic Material Generation,Tian Xie; Xiang Fu; Octavian Ganea; Regina Barzilay; Tommi Jaakkola,,,ml4ps2021.txt
+4,2021,paper,NASA's efforts & opportunities to support ML in the Physical Sciences,Megan Ansdell; Atilim Gunes Baydin,,,ml4ps2021.txt
+4,2021,paper,Self-supervised similarity search for large scientific datasets,George Stein; Peter Harrington; Jacqueline Blaum; Tomislav Medan; Zarija Lukic,,,ml4ps2021.txt
+4,2021,paper,From the geometry of high dimensional energy landscapes to optimal annealing in a dissipative many body quantum optimizer,Surya Ganguli; Atilim Gunes Baydin,,,ml4ps2021.txt
+4,2021,paper,The future of climate modeling in the age of machine learning,Laure Zanna; Atilim Gunes Baydin,,,ml4ps2021.txt
+4,2021,paper,Amortized Bayesian inference of gravitational waves with normalizing flows,Maximilian Dax; Stephen Green; Jakob Macke; Bernhard Schölkopf,,,ml4ps2021.txt
+4,2021,paper,Flood Segmentation on Sentinel-1 SAR Imagery with Semi-Supervised Learning,Siddha Ganju; Sayak Paul,,,ml4ps2021.txt
+4,2021,paper,A General Method for Calibrating Stochastic Radio Channel Models with Kernels,Ayush Bharti; Francois-Xavier Briol,,,ml4ps2021.txt
+4,2021,paper,A Multi-Survey Dataset and Benchmark for First Break Picking in Hard Rock Seismic Exploration,Pierre-Luc St-Charles; Joumana Ghosn,,,ml4ps2021.txt
+4,2021,paper,Using Mask R-CNN to detect and mask ghosting and scattered-light artifacts in astronomical images,Dimitrios Tanoglidis; Aleksandra Ciprijanovic,,,ml4ps2021.txt
+4,2021,paper,Neural density estimation and uncertainty quantification for laser induced breakdown spectroscopy spectra,Katiana Kontolati; Nishant Panda; Diane Oyen,,,ml4ps2021.txt
+4,2021,paper,Robustness of deep learning algorithms in astronomy - galaxy morphology studies,Aleksandra Ciprijanovic; Diana Kafkes; Gabriel Nathan Perdue; Sandeep Madireddy; Stefan Wild; Brian Nord,,,ml4ps2021.txt
+4,2021,paper,Uncertainty quantification for ptychography using normalizing flows,Agnimitra Dasgupta; Zichao Wendy Di,,,ml4ps2021.txt
+4,2021,paper,Model Inversion for Spatio-temporal Processes using the Fourier Neural Operator,Daniel MacKinlay; Daniel Pagendam; Petra Kuhnert,,,ml4ps2021.txt
+4,2021,paper,Amortized Variational Inference for Type Ia Supernova Light Curves,Alexis Sánchez; Pablo And Huijse; Francisco Förster; Guillermo Cabrera-Vives,,,ml4ps2021.txt
+4,2021,paper,Neural Symplectic Integrator with Hamiltonian Inductive Bias for the Gravitational N-body Problem,Maxwell Xu Cai; Simon Portegies Zwart; Damian Podareanu,,,ml4ps2021.txt
+4,2021,paper,Using neural networks to reduce communication in numerical solution of partial differential equations,Laurent White; Ganesh Dasika,,,ml4ps2021.txt
+4,2021,paper,Modeling Advection on Directed Graphs using Mat\'{e}rn Gaussian Processes for Traffic Flow,Nadim Saad; Danielle Maddix; Bernie Wang,,,ml4ps2021.txt
+4,2021,paper,Unsupervised Spectral Unmixing for Telluric Correction using a Neural Network Autoencoder,Rune Kjærsgaard; Line Clemmensen,,,ml4ps2021.txt
+4,2021,paper,S3RP: Self-Supervised Super-Resolution and Prediction for Advection-Diffusion Process,Chulin Wang; Kyongmin Yeo; Andres Codas; Xiao Jin; Bruce Elmegreen,,,ml4ps2021.txt
+4,2021,paper,Automatically detecting anomalous exoplanet transits,Christoph Hönes; Benjamin K Miller,,,ml4ps2021.txt
+4,2021,paper,DeepZipper: A Novel Deep Learning Architecture for Lensed Supernovae Identification,Robert Morgan; Brian Nord,,,ml4ps2021.txt
+4,2021,paper,Using physics-informed regularization to improve extrapolation capabilities of neural networks,Ganesh Dasika; Laurent White,,,ml4ps2021.txt
+4,2021,paper,Single Image Super-Resolution with Uncertainty Estimation for Lunar Satellite Images,Jose Delgado-Centeno; Paula Harder; Ben Moseley; Valentin T. Bickel; Siddha Ganju; Miguel Olivares; Freddie Kalaitzis,,,ml4ps2021.txt
+4,2021,paper,Deep learning reconstruction of the neutrino energy with a shallow Askaryan detector,Stephen McAleer; Christian Glaser; Pierre Baldi,,,ml4ps2021.txt
+4,2021,paper,Stochastic Adversarial Koopman Model for Dynamical Systems,Kaushik Balakrishnan; devesh upadhyay,,,ml4ps2021.txt
+4,2021,paper,Discovering PDEs from Multiple Experiments,Georges Tod; Gert-Jan Both; Remy Kusters,,,ml4ps2021.txt
+4,2021,paper,Nonlinear pile-up separation with LSTM neural networks for cryogenic particle detectors,Felix Wagner,,,ml4ps2021.txt
+4,2021,paper,Machine learning accelerated particle-in-cell plasma simulations,Ralph Kube; Randy Churchill,,,ml4ps2021.txt
+4,2021,paper,Re-calibrating Photometric Redshift Probability Distributions Using Feature-space Regression,Biprateep Dey; Ann Lee; Rafael Izbicki; David Zhao,,,ml4ps2021.txt
+4,2021,paper,Towards Improved Global River Discharge Prediction in Ungauged Basins Using Machine Learning and Satellite Observations,Aggrey Muhebwa; Jay Taneja,,,ml4ps2021.txt
+4,2021,paper,Visualization of nonlinear modal structures for three-dimensional unsteady fluid flows with customized decoder design,Kazuto Hasegawa; Kai Fukami; Koji Fukagata,,,ml4ps2021.txt
+4,2021,paper,Sharpness-Aware Minimization for Robust Molecular Dynamics Simulations,Hikaru Ibayashi; Ken-ichi Nomura; Pankaj Rajak; Aravind Krishnamoorthy; Aiichiro Nakano,,,ml4ps2021.txt
+4,2021,paper,A posteriori learning for quasi-geostrophic turbulence parametrization,Hugo Frezat; ronan fablet; Redouane Lguensat,,,ml4ps2021.txt
+4,2021,paper,Vision transformers and techniques for improving solar wind speed forecasts using solar EUV images,Filip Svoboda; Edward Brown,,,ml4ps2021.txt
+4,2021,paper,Deep-DFT: Physics-ML hybrid method to predict DFT energy using Transformer,Youngwoo Cho; Seunghoon Yi; Jaegul Choo; Joonseok Lee; Sookyung Kim,,,ml4ps2021.txt
+4,2021,paper,Fine-tuning Vision Transformers for the Prediction of State Variables in Ising Models,Onur Kara; Arijit Sehanobish; HECTOR CORZO,,,ml4ps2021.txt
+4,2021,paper,Physics-informed neural network for inversely predicting effective electric permittivities of metamaterials,Parama Pal; Prajith P,,,ml4ps2021.txt
+4,2021,paper,Learning Size and Shape of Calabi-Yau Spaces,Magdalena Larfors; André Lukas; Fabian Ruehle; Robin Schneider,,,ml4ps2021.txt
+4,2021,paper,Learning Full Configuration Interaction Electron Correlations with Deep Learning,HECTOR CORZO; Arijit Sehanobish; Onur Kara,,,ml4ps2021.txt
+4,2021,paper,Learning Discrete Neural Reaction Class to Improve Retrosynthesis Prediction,Théophile Gaudin; Animesh Garg; Alan Aspuru-Guzik,,,ml4ps2021.txt
+4,2021,paper,Classical variational simulation of the Quantum Approximate Optimization Algorithm,Matija Medvidović; Giuseppe Carleo,,,ml4ps2021.txt
+4,2021,paper,Deep Surrogate for Direct Time Fluid Dynamics,Lucas Meyer; Bruno Raffin,,,ml4ps2021.txt
+4,2021,paper,Machine Learning and Dynamical Models for Sub-seasonal Climate Forecasting,Sijie He; Xinyan Li; Laurie Trenary; Benjamin Cash; Timothy DelSole; Arindam Banerjee,,,ml4ps2021.txt
+4,2021,paper,Multiway Ensemble Kalman Filter,Yu Wang; Alfred Hero,,,ml4ps2021.txt
+4,2021,paper,A Quasi-Universal Neural Network to Model Structure Formation in the Universe,Neerav Kaushal; Elena Giusarma; Mauricio Reyes Hurtado,,,ml4ps2021.txt
+4,2021,paper,Marrying the benefits of Automatic and Numerical Differentiation in Physics-Informed Neural Network,Pao-Hsiung Chiu; Chin Chun Ooi; Yew Soon Ong,,,ml4ps2021.txt
+4,2021,paper,G-SpaNet: Generalized Permutationless Set Assignment for Particle Physics using Symmetry Preserving Attention,Alexander Shmakov; Shih-chieh Hsu; Pierre Baldi,,,ml4ps2021.txt
+4,2021,paper,Scaling Up Machine Learning For Quantum Field Theory with Equivariant Continuous Flows,Pim de Haan; Roberto Bondesan,,,ml4ps2021.txt
+4,2021,paper,Equivariant Transformers for Neural Network based Molecular Potentials,Philipp Thölke; Gianni De Fabritiis,,,ml4ps2021.txt
+4,2021,paper,3D Pre-training improves GNNs for Molecular Property Prediction,Hannes Stärk; Gabriele Corso; Christian Dallago; Stephan Günnemann; Pietro Lió,,,ml4ps2021.txt
+4,2021,paper,Learning the exchange-correlation functional from nature with differentiable density functional theory,Muhammad Firmansyah Kasim; Sam Vinko,,,ml4ps2021.txt
+4,2021,paper,RBSRICNN: Raw Burst Super-Resolution through Iterative Convolutional Neural Network,Rao Muhammad Umer; CHRISTIAN MICHELONI,,,ml4ps2021.txt
+4,2021,paper,Classifying Anomalies THrough Outer Density Estimation (CATHODE),Joshua Isaacson; Gregor Kasieczka; Benjamin Nachman; David Shih; Manuel Sommerhalder,,,ml4ps2021.txt
+4,2021,paper,Unsupervised topological learning approach of crystal nucleation in pure Tantalum,Emilie Devijver; Rémi Molinier,,,ml4ps2021.txt
+4,2021,paper,DeepBO: Deep Neural-Network Bayesian Optimization of Polaritonic Metasurfaces in Continuous Space,Zihan Zhang; Kehang Cui; Jintao Chen,,,ml4ps2021.txt
+4,2021,paper,Extending turbulence model uncertainty quantification using machine learning,Marcel Matha; Christian Morsbach,,,ml4ps2021.txt
+4,2021,paper,Arbitrary Marginal Neural Ratio Estimation for Simulation-based Inference,François Rozet; Gilles Louppe,,,ml4ps2021.txt
+4,2021,paper,Automatic differentiation approach for reconstructing spectral functions with neural networks,Lingxiao Wang; Kai Zhou,,,ml4ps2021.txt
+4,2021,paper,Characterizing γ-ray maps of the Galactic Center with neural density estimation,Siddharth Mishra-Sharma; Kyle Cranmer,,,ml4ps2021.txt
+4,2021,paper,Generative models for hadron shower simulation,Sascha Diefenbacher; Erik Buhmann; Engin Eren; Frank Gaede; Daniel C. Hundhausen; Gregor Kasieczka; William Korcari; Katja Krueger; Peter McKeown; Lennart Rustige,,,ml4ps2021.txt
+4,2021,paper,Detecting Spatiotemporal Lightning Patterns: An Unsupervised Graph-Based Approach,Emma Benjaminson; Juan Emmanuel Johnson; Milad Memarzadeh; Nadia Ahmed,,,ml4ps2021.txt
+4,2021,paper,Uncertainty Aware Learning for High Energy Physics With A Cautionary Tale,Aishik Ghosh; Benjamin Nachman,,,ml4ps2021.txt
+4,2021,paper,Error Analysis of Kilonova Surrogate Models,Kamile Lukosiute; Brian Nord,,,ml4ps2021.txt
+4,2021,paper,Can semi-supervised learning reduce the amount of manual labelling required for effective radio galaxy morphology classification?,Inigo Val Slijepcevic; Anna Scaife,,,ml4ps2021.txt
+4,2021,paper,A simple equivariant machine learning method for dynamics based on scalars,Weichi Yao; Kate Storey-Fisher; David W Hogg; Soledad Villar,,,ml4ps2021.txt
+4,2021,paper,Physics-enhanced Neural Networks in the Small Data Regime,Sebastian Kaltenbach; Phaedon S Koutsourelakis,,,ml4ps2021.txt
+4,2021,paper,Approximate Latent Force Model Inference,Jacob Moss; Felix Opolka; Pietro Lió,,,ml4ps2021.txt
+4,2021,paper,Rethinking the modeling of the instrumental response of telescopes with a differentiable optical model,Tobias Liaudat; Jean-Luc Starck,,,ml4ps2021.txt
+4,2021,paper,Quantum Machine Learning for Radio Astronomy,Mohammad Kordzanganeh; Anna Scaife,,,ml4ps2021.txt
+4,2021,paper,Proximal Biasing for Bayesian Optimization and Characterization of Physical Systems,Ryan Roussel; Auralee Edelen,,,ml4ps2021.txt
+4,2021,paper,Learning the solar latent space: sigma-variational autoencoders for multiple channel solar imaging,Edward Brown; Christopher Bridges; Bernard Benson; Atilim Gunes Baydin,,,ml4ps2021.txt
+4,2021,paper,Digital Twin Earth - Coasts: Developing a fast and physics-informed surrogate model for coastal floods via neural operators,Peishi Jiang; Constantin Weisser; Björn Lütjens; Dava Newman,,,ml4ps2021.txt
+4,2021,paper,Robust and Provably Monotonic Networks,Niklas S Nolte; Ouail Kitouni; Mike Williams,,,ml4ps2021.txt
+4,2021,paper,Predicting flux in Discrete Fracture Networks via Graph Informed Neural Networks,Stefano Berrone; Francesco Della Santa; Antonio Mastropietro; Sandra Pieraccini; Francesco Vaccarino,,,ml4ps2021.txt
+4,2021,paper,Stronger symbolic summary statistics for the LHC,Nathalie Soybelman; Anja Butter; Tilman Plehn; Johann Brehmer,,,ml4ps2021.txt
+4,2021,paper,Symmetries and self-supervision in particle physics,Barry M Dillon; Tilman Plehn; Gregor Kasieczka,,,ml4ps2021.txt
+4,2021,paper,Cooperative multi-agent reinforcement learning outperforms decentralized execution in high-dimensional nonequilibrium control for steady-state design,Shriram Chennakesavalu; Grant Rotskoff,,,ml4ps2021.txt
+4,2021,paper,Supplementing Recurrent Neural Network Wave Functions with Symmetry and Annealing to Improve Accuracy,Mohamed Hibat Allah; Juan Carrasquilla; Roger Melko,,,ml4ps2021.txt
+4,2021,paper,An Imperfect machine to search for New Physics: systematic uncertainties in a machine-learning based signal extraction,Gaia Grosso; Maurizio Pierini,,,ml4ps2021.txt
+4,2021,paper,Optimizing High-Dimensional Physics Simulations via Composite Bayesian Optimization,Wesley Maddox; Qing Feng; Maximilian Balandat,,,ml4ps2021.txt
+4,2021,paper,Out of equilibrium learning dynamics in physical allosteric resistor networks,Menachem Stern; Andrea Liu,,,ml4ps2021.txt
+4,2021,paper,A New sPHENIX Heavy Quark Trigger Algorithm Based on Graph Neutral Networks,Yimin Zhu; Tingting Xuan,,,ml4ps2021.txt
+4,2021,paper,"Particle Graph Autoencoders and Differentiable, Learned Energy Mover's Distance",Steven Tsan; Sukanya Krishna; Raghav Kansal; Anthony Aportela; Farouk Mokhtar; Daniel Diaz; Javier Duarte; Maurizio Pierini; jean-roch vlimant,,,ml4ps2021.txt
+4,2021,paper,Rethinking Neural Networks with Benford's Law,Surya Kant Sahu; Abhinav Java; Arshad Shaikh,,,ml4ps2021.txt
+4,2021,paper,A Convolutional Autoencoder-Based Pipeline For Anomaly Detection And Classification Of Periodic Variables,Ho-Sang Chan; Siu Hei Cheung; Shirley Ho,,,ml4ps2021.txt
+4,2021,paper,Partial-Attribution Instance Segmentation for Astronomical Source Detection and Deblending,Ryan Hausen; Brant Robertson,,,ml4ps2021.txt
+4,2021,paper,Cross-Modal Virtual Sensing for Combustion Instability Monitoring,Tryambak Gangopadhyay; Vikram Ramanan; Chakravarthy S.R; Soumik Sarkar,,,ml4ps2021.txt
+4,2021,paper,PlasmaNet: a framework to study and solve elliptic differential equations using neural networks in plasma fluid simulations,Lionel Cheng; Michaël Bauerheim,,,ml4ps2021.txt
+4,2021,paper,Equivariant and Modular DeepSets with Applications in Cluster Cosmology,Leander Thiele; Miles Cranmer; Shirley Ho; David Spergel,,,ml4ps2021.txt
+4,2021,paper,A debiasing framework for deep learning applied to the morphological classification of galaxies,Esteban Medina; Guillermo Cabrera-Vives,,,ml4ps2021.txt
+4,2021,paper,The Quantum Trellis: A classical algorithm for sampling the parton shower with interference effects,Sebastian Macaluso; Kyle Cranmer,,,ml4ps2021.txt
+4,2021,paper,Variational framework for partially-measured physical system control,Babak Rahmani; Demetri Psaltis,,,ml4ps2021.txt
+4,2021,paper,Analyzing High-Resolution Clouds and Convection using Multi-Channel VAEs,Harshini Mangipudi; Griffin Mooers; Mike Pritchard; Tom Beucler; Stephan Mandt,,,ml4ps2021.txt
+4,2021,paper,Implicit Quantile Neural Networks for Jet Simulation and Correction,Michelle Kuchera; Raghuram Ramanujan,,,ml4ps2021.txt
+4,2021,paper,Real-time Detection of Anomalies in Multivariate Time Series of Astronomical Data,Daniel Muthukrishna; Kaisey S. Mandel; Michelle Lochner; Sara Webb; Gautham Narayan,,,ml4ps2021.txt
+4,2021,paper,Neural network is heterogeneous: Phase matters more,Yuqi Nie; Hui Yuan,,,ml4ps2021.txt
+4,2021,paper,Simultaneous Multivariate Forecast of Space Weather Indices using Deep Neural Network Ensembles,Bernard Benson; Christopher Bridges; Atilim Gunes Baydin,,,ml4ps2021.txt
+4,2021,paper,Symmetry Discovery with Deep Learning,Krish Desai; Benjamin Nachman; Jesse Thaler,,,ml4ps2021.txt
+4,2021,paper,Approximate Bayesian Computation for Physical Inverse Modeling,Neel Chatterjee; Somya Sharma; Ansu Chatterjee,,,ml4ps2021.txt
+4,2021,paper,Noether Networks: Meta-Learning Useful Conserved Quantities,Ferran Alet; Dylan Doblar; Allan Zhou; Josh Tenenbaum; Kenji Kawaguchi; Chelsea Finn,,,ml4ps2021.txt
+4,2021,paper,Explaining machine-learned particle-flow reconstruction,Farouk Mokhtar; Raghav Kansal; Daniel Diaz; Javier Duarte; Maurizio Pierini; jean-roch vlimant,,,ml4ps2021.txt
+4,2021,paper,Physics Informed RNN-DCT Networks for Time-Dependent Partial Differential Equations,Benjamin Wu; Oliver Hennigh; Jan Kautz; Sanjay Choudhry; Wonmin Byeon,,,ml4ps2021.txt
+4,2021,paper,End-To-End Online sPHENIX Trigger Detection Pipeline,Tingting Xuan; Yimin Zhu,,,ml4ps2021.txt
+4,2021,paper,Geometric Priors for Scientific Generative Models in Inertial Confinement Fusion,Ankita Shukla; Rushil Anirudh; Eugene Kur; Jayaraman Thiagarajan; Timo Bremer; Brian K Spears; Tammy Ma; Pavan Turaga,,,ml4ps2021.txt
+4,2021,paper,Neural Tensor Contractions and the Expressive Power of Deep Neural Quantum States,Or Sharir; Amnon Shashua; Giuseppe Carleo,,,ml4ps2021.txt
+4,2021,paper,Embedding temporal error propagation on CNN for unsteady flow simulations,Ekhi Ajuria Illarramendi; Michaël Bauerheim,,,ml4ps2021.txt
+4,2021,paper,An Emulation Framework for Fire Front Spread,Andrew Bolt; Petra Kuhnert; Joel Dabrowski,,,ml4ps2021.txt
+4,2021,paper,Score-based Graph Generative Model for Neutrino Events Classification and Reconstruction,Yiming Sun; Zixing Song; Irwin King,,,ml4ps2021.txt
+4,2021,paper,E(2) Equivariant Self-Attention for Radio Astronomy,Micah Bowles; Matthew Bromley; Max Allen; Anna Scaife,,,ml4ps2021.txt
+4,2021,paper,Unbiased Monte Carlo Cluster Updates with Autoregressive Neural Networks,Dian Wu; Riccardo Rossi; Giuseppe Carleo,,,ml4ps2021.txt
+4,2021,paper,Crystal graph convolutional neural networks for per-site property prediction,Jessica Karaguesian; Jaclyn Lunger; Rafael Gomez-Bombarelli,,,ml4ps2021.txt
+4,2021,paper,Probing the Structure of String Theory Vacua with Genetic Algorithms and Reinforcement Learning,Andreas Schachner; Sven Krippendorf; Alex Cole; Gary Shiu,,,ml4ps2021.txt
+4,2021,paper,Deep-SWIM: A few-shot learning approach to classify Solar WInd Magnetic field structures,Sudeshna Boro Saikia; Hala LAMDOUAR; Sairam Sundaresan; Anna Jungbluth; Marcella Scoczynski Ribeiro Martins; Anthony Sarah; Andres Munoz-Jaramillo,,,ml4ps2021.txt
+4,2021,paper,Factorized Fourier Neural Operators,Alasdair Tran; Alexander Mathews; Lexing Xie; Cheng Soon Ong,,,ml4ps2021.txt
+4,2021,paper,Equivariant graph neural networks as surrogate for computational fluid dynamics in 3D artery models,Julian Suk; Phillip Lippe; Christoph Brune; Jelmer Wolterink,,,ml4ps2021.txt
+4,2021,paper,Probabilistic segmentation of overlapping galaxies for large cosmological surveys,Hubert Bretonniere; Marc Huertas-Company,,,ml4ps2021.txt
+4,2021,paper,Turbo-Sim: a generalised generative model with a physical latent space,Guillaume Quétant; Vitaliy Kinakh; Tobias Golling; Slava Voloshynovskiy,,,ml4ps2021.txt
+4,2021,paper,Deterministic particle flows for constraining SDEs,Dimitra Maoutsa; Manfred Opper,,,ml4ps2021.txt
+4,2021,paper,Graph Segmentation in Scientific Datasets,Rajat Sahay; Savannah Thais,,,ml4ps2021.txt
+4,2021,paper,CaloDVAE : Discrete Variational Autoencoders for Fast Calorimeter Shower Simulation,Abhishek Abhishek; Eric Drechsler; Wojciech Fedorko; Bernd Stelzer,,,ml4ps2021.txt
+4,2021,paper,Efficient kernel methods for model-independent new physics searches,Marco Letizia; Lorenzo Rosasco; Marco Rando,,,ml4ps2021.txt
+4,2021,paper,Analysis of ODE2VAE with Examples,Batuhan Koyuncu,,,ml4ps2021.txt
+4,2021,paper,Rethinking Graph Transformers with Spectral Attention,Devin Kreuzer; Will Hamilton; Vincent Létourneau,,,ml4ps2021.txt
+4,2021,session,Talks and panels,,,,ml4ps2021.txt
+4,2021,talk,Mixture-of-Experts Ensemble with Hierarchical Deep Metric Learning for Spectroscopic Identification,Masaki Adachi,Talks and panels,,ml4ps2021.txt
+4,2021,talk,Scalable Bayesian Optimization Accelerates Process Optimization of Penicillin Production,Qiaohao Liang,Talks and panels,,ml4ps2021.txt
+4,2021,talk,Deep learning techniques for a real-time neutrino classifier,Astrid Anker,Talks and panels,,ml4ps2021.txt
+4,2021,talk,Inferring dark matter substructure with global astrometry beyond the power spectrum,Siddharth Mishra-Sharma,Talks and panels,,ml4ps2021.txt
+4,2021,talk,Calibrating Electrons and Photons in the CMS ECAL using Graph Neural Networks,Simon Rothman,Talks and panels,,ml4ps2021.txt
+4,2021,talk,A deep ensemble approach to X-ray polarimetry,Abel Peirson,Talks and panels,,ml4ps2021.txt
+4,2021,talk,Normalizing Flows for Random Fields in Cosmology,Adam Rouhiainen,Talks and panels,,ml4ps2021.txt
+4,2021,talk,Neural quantum states for supersymmetric quantum gauge theories,Enrico Rinaldi,Talks and panels,,ml4ps2021.txt
+4,2021,talk,Learning governing equations of interacting particle systems using Gaussian process regression,Sui Tang,Talks and panels,,ml4ps2021.txt
+4,2021,talk,Critical parametric quantum sensing with machine learning,Enrico Rinaldi,Talks and panels,,ml4ps2021.txt
+4,2021,talk,Fast Approximate Model for the 3D Matter Power Spectrum,Arrykrishna Mootoovaloo,Talks and panels,,ml4ps2021.txt
+4,2021,talk,A data-driven wall model for the prediction of turbulent flow separation over periodic hills,Margaux Boxho,Talks and panels,,ml4ps2021.txt
+4,2021,talk,Missing Data Imputation for Galaxy Redshift Estimation,Kieran Luken,Talks and panels,,ml4ps2021.txt
+4,2021,talk,Weight Pruning and Uncertainty in Radio Galaxy Classification,Anna Scaife,Talks and panels,,ml4ps2021.txt
+4,2021,talk,Bayesian Stokes inversion with Normalizing flows,Carlos Díaz Baso,Talks and panels,,ml4ps2021.txt
+4,2021,talk,Inorganic Synthesis Reaction Condition Prediction with Generative Machine Learning,Christopher Karpovich,Talks and panels,,ml4ps2021.txt
+4,2021,talk,Probabilistic neural networks for predicting energy dissipation rates in geophysical turbulent flows,Sam Lewin,Talks and panels,,ml4ps2021.txt
+4,2021,talk,Photometric Redshifts for Cosmology: Improving Accuracy and Uncertainty Estimates Using Bayesian Neural Networks,Evan Jones,Talks and panels,,ml4ps2021.txt
+4,2021,talk,Simulation-Based Inference of Strong Gravitational Lensing Parameters,Ronan Legin,Talks and panels,,ml4ps2021.txt
+4,2021,talk,Electromagnetic Counterpart Identification of Gravitational-wave candidates using deep-learning,Deep Chatterjee,Talks and panels,,ml4ps2021.txt
+4,2021,talk,An ML Framework for Estimating Bayesian Posteriors of Galaxy Morphological Parameters,Aritra Ghosh,Talks and panels,,ml4ps2021.txt
+4,2021,talk,Detecting Low Surface Brightness Galaxies with Mask R-CNN,Caleb Levy,Talks and panels,,ml4ps2021.txt
+4,2021,talk,Online Bayesian Optimization for Beam Alignment in the SECAR Recoil Mass Separator,Sara Miskovich,Talks and panels,,ml4ps2021.txt
+4,2021,talk,A Granular Method for Finding Anomalous Light Curves and their Analogs,Kushal Tirumala,Talks and panels,,ml4ps2021.txt
+4,2021,talk,Galaxy Morphological Classification with Efficient Vision Transformer,Joshua Yao-Yu Lin,Talks and panels,,ml4ps2021.txt
+4,2021,talk,Accelerator Tuning with Deep Reinforcement Learning,Yuchen Wang,Talks and panels,,ml4ps2021.txt
+4,2021,talk,Fast synthesis and inversion of spectral lines in stellar chromospheres with graph networks,Andres Vicente Arevalo,Talks and panels,,ml4ps2021.txt
+4,2021,talk,Phenomenological classification of the Zwicky Transient Facility astronomical event alerts,Dmitry Duev,Talks and panels,,ml4ps2021.txt
+4,2021,talk,Using Deep Learning for estimation of river surface elevation from photogrammetric Digital Surface Models,Marcin Pietroń,Talks and panels,,ml4ps2021.txt
+4,2021,talk,Differentiable Strong Lensing for Complex Lens Modelling,Luca Biggio,Talks and panels,,ml4ps2021.txt
+4,2021,session,Organizers,,,,ml4ps2021.txt
+4,2021,talk,Organizing committee,Animashree Anandkumar (organizer); Kyle Cranmer (organizer); Mr. Prabhat (organizer); Lenka Zdeborová (organizer); Atilim Gunes Baydin (organizer); Juan Carrasquilla (organizer); Emine Kucukbenli (organizer); Gilles Louppe (organizer); Benjamin Nachman (organizer); Brian Nord (organizer); Savannah Thais (organizer),Organizers,,ml4ps2021.txt
+5,2022,paper,Characterizing information loss in a chaotic double pendulum with the Information Bottleneck,Kieran Murphy; Siddharth Mishra-Sharma,,,ml4ps2022.txt
+5,2022,paper,Physical Data Models in Machine Learning Imaging Pipelines,Marco Aversa; Luis Oala; Christoph Clausen; Roderick Murray-Smith; Bruno Sanguinetti,,,ml4ps2022.txt
+5,2022,paper,"Aurélien Dersy, ""Simplifying Polylogarithms with Machine Learning",Aurelien Dersy; Siddharth Mishra-Sharma,,,ml4ps2022.txt
+5,2022,paper,Posterior samples of source galaxies in strong gravitational lenses with score-based priors,Alexandre Adam; Adam Coogan; Nikolay Malkin; Ronan Legin; Laurence Perreault-Levasseur; Yashar Hezaveh; Yoshua Bengio,,,ml4ps2022.txt
+5,2022,paper,Leveraging the Stochastic Predictions of Bayesian Neural Networks for Fluid Simulations,Maximilian Mueller; Robin Greif; Frank Jenko; Nils Thuerey,,,ml4ps2022.txt
+5,2022,paper,Discovering Long-period Exoplanets using Deep Learning with Citizen Science Labels,Shreshth A Malik; Nora Eisner; Chris Lintott; Yarin Gal,,,ml4ps2022.txt
+5,2022,paper,HIGlow: Conditional Normalizing Flows for High-Fidelity HI Map Modeling,Roy Friedman; Sultan Hassan,,,ml4ps2022.txt
+5,2022,paper,Virgo: Scalable Unsupervised Classification of Cosmological Shock Waves,Max Lamparth; Ludwig Böss; Ulrich Steinwandel; Klaus Dolag,,,ml4ps2022.txt
+5,2022,paper,Learning Feynman Diagrams using Graph Neural Networks,Alexander Norcliffe; Harrison Mitchell; Pietro Lió,,,ml4ps2022.txt
+5,2022,paper,Certified data-driven physics-informed greedy auto-encoder simulator,Xiaolong He; Youngsoo Choi; William Fries; Jon Belof; Jiun-Shyan Chen,,,ml4ps2022.txt
+5,2022,paper,Physics-Informed Machine Learning of Dynamical Systems for Efficient Bayesian Inference,Som Dhulipala; Yifeng Che; Michael Shields,,,ml4ps2022.txt
+5,2022,paper,Offline Model-Based Reinforcement Learning for Tokamak Control,Ian Char; Joseph Abbate; Laszlo Bardoczi; Mark Boyer; Youngseog Chung; Rory Conlin; Keith Erickson; Viraj Mehta; Nathan Richner; Egemen Kolemen; Jeff Schneider,,,ml4ps2022.txt
+5,2022,paper,Decay-aware neural network for event classification in collider physics,Tomoe Kishimoto; Masahiro Morinaga; Masahiko Saito; Junichi Tanaka,,,ml4ps2022.txt
+5,2022,paper,Phase transitions and structure formation in learning local rules,Bojan Žunkovič; Enej Ilievski,,,ml4ps2022.txt
+5,2022,paper,Lyapunov Regularized Forecaster,Rong Zheng; Rose Yu,,,ml4ps2022.txt
+5,2022,paper,Learning Uncertainties the Frequentist Way: Calibration and Correlation in High Energy Physics,Rikab Gambhir; Jesse Thaler; Benjamin Nachman,,,ml4ps2022.txt
+5,2022,paper,Molecular Fingerprints for Robust and Efficient ML-Driven Molecular Generation,Ruslan Tazhigulov; Joshua Schiller; Jacob Oppenheim; Max Winston,,,ml4ps2022.txt
+5,2022,paper,Machine Learning for Chemical Reactions \\A Dance of Datasets and Models,Mathias Schreiner; Arghya Bhowmik; Tejs Vegge; Jonas Busk; Peter Bjørn Jørgensen; Ole Winther,,,ml4ps2022.txt
+5,2022,paper,ML4LM: Machine Learning for Safely Landing on Mars,David Wu; Wai Tong Chung; Matthias Ihme,,,ml4ps2022.txt
+5,2022,paper,Flexible learning of quantum states with generative query neural networks,Yan Zhu; Ya-Dong Wu; Ge Bai; Dong-Sheng Wang; Yuexuan Wang; Giulio Chiribella,,,ml4ps2022.txt
+5,2022,paper,Transfer Learning with Physics-Informed Neural Networks for Efficient Simulation of Branched Flows,Raphael Pellegrin; Blake Bullwinkel; Marios Mattheakis; Pavlos Protopapas,,,ml4ps2022.txt
+5,2022,paper,Decorrelation with Conditional Normalizing Flows,Samuel Klein; Tobias Golling,,,ml4ps2022.txt
+5,2022,paper,A New Task: Deriving Semantic Class Targets for the Physical Sciences,Micah Bowles; Hongming Tang; Eleni Vardoulaki; Emma L. Alexander; Yan Luo; Lawrence Rudnick; Mike Walmsley; Fiona Porter; Anna Scaife; Inigo Val Slijepcevic; Gary Segal,,,ml4ps2022.txt
+5,2022,paper,Machine-learned climate model corrections from a global storm-resolving model,Anna Kwa; Spencer K. Clark; Brian Henn; Noah D. Brenowitz; Jeremy McGibbon; W. Andre Perkins; Oliver Watt-Meyer; Lucas Harris; Christopher S. Bretherton,,,ml4ps2022.txt
+5,2022,paper,Scalable Bayesian Inference for Finding Strong Gravitational Lenses,Yash Patel; Jeffrey Regier,,,ml4ps2022.txt
+5,2022,paper,Training physical networks like neural networks: deep physical neural networks,Logan Wright; Tatsuhiro Onodera; Martin M Stein; Tianyu Wang; Darren Schachter; Zoey Hu; Peter McMahon,,,ml4ps2022.txt
+5,2022,paper,A Curriculum-Training-Based Strategy for Distributing Collocation Points during Physics-Informed Neural Network Training,Marcus Münzer; Christopher Bard,,,ml4ps2022.txt
+5,2022,paper,Learning latent variable evolution for the functional renormalization group,Matija Medvidović; Alessandro Toschi; Giorgio Sangiovanni; Cesare Franchini; Andy Millis; Anirvan Sengupta; Domenico Di Sante,,,ml4ps2022.txt
+5,2022,paper,Deformations of Boltzmann Distributions,Bálint Máté; François Fleuret,,,ml4ps2022.txt
+5,2022,paper,Neuro-Symbolic Partial Differential Equation Solver,Pouria Akbari Mistani; Samira Pakravan; Rajesh Ilango; Sanjay Choudhry; Frederic Gibou,,,ml4ps2022.txt
+5,2022,paper,Generating astronomical spectra from photometry with conditional diffusion models,Lars Doorenbos; Stefano Cavuoti; Giuseppe Longo; Massimo Brescia; Raphael Sznitman; Pablo Márquez Neila,,,ml4ps2022.txt
+5,2022,paper,Identifying AGN host galaxies with convolutional neural networks,Ziting Guo; John Wu; Chelsea Sharon,,,ml4ps2022.txt
+5,2022,paper,Efficiently Moving Instead of Reweighting Collider Events with Machine Learning,Radha Mastandrea; Benjamin Nachman,,,ml4ps2022.txt
+5,2022,paper,D-optimal neural exploration of nonlinear physical systems,Matthieu Blanke; Marc Lelarge,,,ml4ps2022.txt
+5,2022,paper,Machine learning for complete intersection Calabi-Yau manifolds,Harold Erbin; Mohamed Tamaazousti; Riccardo Finotello,,,ml4ps2022.txt
+5,2022,paper,SuNeRF: Validation of a 3D Global Reconstruction of the Solar Corona Using Simulated EUV Images,Kyriaki-Margarita Bintsi; Robert Jarolim; Benoit Tremblay; Miraflor Santos; Anna Jungbluth; James Mason; Sairam Sundaresan; Angelos Vourlidas; Cooper Downs; Ronald Caplan; Andres Munoz-Jaramillo,,,ml4ps2022.txt
+5,2022,paper,Generating Calorimeter Showers as Point Clouds,Simon Schnake; Dirk Krücker; Kerstin Borras,,,ml4ps2022.txt
+5,2022,paper,Physics solutions for privacy leaks in machine learning,Alejandro Pozas-Kerstjens; Senaida Hernandez-Santana; José Ramón Pareja Monturiol; Marco Castrillon Lopez; Giannicola Scarpa; Carlos E. Gonzalez-Guillen; David Perez-Garcia,,,ml4ps2022.txt
+5,2022,paper,Simplifying Polylogarithms with Machine Learning,Aurelien Dersy; Matthew Schwartz; Xiaoyuan Zhang,,,ml4ps2022.txt
+5,2022,paper,NLP Inspired Training Mechanics For Modeling Transient Dynamics,Lalit Ghule; Rishikesh Ranade; Jay Pathak,,,ml4ps2022.txt
+5,2022,paper,Learning dynamical systems: an example from open quantum system dynamics,Pietro Novelli,,,ml4ps2022.txt
+5,2022,paper,Reducing Down(stream)time: Pretraining Molecular GNNs using Heterogeneous AI Accelerators,Jenna A Bilbrey; Kristina Herman; Henry Sprueill; Sotiris Xantheas; Payel Das; Manuel Lopez Roldan; Mike Kraus; Hatem Helal; Sutanay Choudhury,,,ml4ps2022.txt
+5,2022,paper,Emulating Fast Processes in Climate Models,Noah Brenowitz; W. Andre Perkins; Jacqueline M. Nugent; Oliver Watt-Meyer; Spencer K. Clark; Anna Kwa; Brian Henn; Jeremy McGibbon; Christopher S. Bretherton,,,ml4ps2022.txt
+5,2022,paper,GAUCHE: A Library for Gaussian Processes in Chemistry,Ryan-Rhys Griffiths; Leo Klarner; Henry Moss; Aditya Ravuri; Sang Truong; Bojana Rankovic; Yuanqi Du; Arian Jamasb; Julius Schwartz; Austin Tripp; Gregory Kell; Anthony Bourached; Alex Chan; Jacob Moss; Chengzhi Guo; Alpha Lee; Philippe Schwaller; Jian Tang,,,ml4ps2022.txt
+5,2022,paper,One-shot learning for solution operators of partial differential equations,Lu Lu; Anran Jiao; Jay Pathak; Rishikesh Ranade; Haiyang He,,,ml4ps2022.txt
+5,2022,paper,Wavelets Beat Monkeys at Adversarial Robustness,Jingtong Su; Julia Kempe,,,ml4ps2022.txt
+5,2022,paper,Qubit seriation: Undoing data shuffling using spectral ordering,Atithi Acharya; Manuel Rudolph; Jing Chen; Jacob Miller; Alejandro Perdemo-Ortiz,,,ml4ps2022.txt
+5,2022,paper,First principles physics-informed neural network for quantum wavefunctions and eigenvalue surfaces,Marios Mattheakis; Gabriel R. Schleder; Daniel Larson; Efthimios Kaxiras,,,ml4ps2022.txt
+5,2022,paper,Clustering Behaviour of Physics-Informed Neural Networks: Inverse Modeling of An Idealized Ice Shelf,Yunona Iwasaki; Ching-Yao Lai,,,ml4ps2022.txt
+5,2022,paper,Renormalization in the neural network-quantum field theory correspondence,Harold Erbin; Vincent Lahoche; Dine Ousmane Samary,,,ml4ps2022.txt
+5,2022,paper,Applying Deep Reinforcement Learning to the HP Model for Protein Structure Prediction,Kaiyuan Yang; Houjing Huang; Olafs Vandans; Adithyavairavan Murali; Fujia Tian; Roland Yap; Liang Dai,,,ml4ps2022.txt
+5,2022,paper,Intra-Event Aware Imitation Game for Fast Detector Simulation,Hosein Hashemi; Nikolai Hartmann; Sahand Sharifzadeh; James Kahn; Thomas Kuhr,,,ml4ps2022.txt
+5,2022,paper,Deep Learning Modeling of Subgrid Physics in Cosmological N-body Simulations,Georgios Markos Chatziloizos; Francois Lanusse; Tristan Cazenave,,,ml4ps2022.txt
+5,2022,paper,Point Cloud Generation using Transformer Encoders and Normalising Flows,Benno Käch; Dirk Krücker; Isabell Melzer,,,ml4ps2022.txt
+5,2022,paper,Learning Similarity Metrics for Volumetric Simulations with Multiscale CNNs,Georg Kohl; Liwei Chen; Nils Thuerey,,,ml4ps2022.txt
+5,2022,paper,Stabilization and Acceleration of CFD Simulation by Controlling Relaxation Factor Based on Residues: An SNN Based Approach,Sounak Dey; Dighanchal Banerjee; Mithilesh Maurya; Dilshad Ahmad,,,ml4ps2022.txt
+5,2022,paper,Simulation-based inference of the 2D ex-situ stellar mass fraction distribution of galaxies using variational autoencoders,Eirini Angeloudi; Marc Huertas-Company; Jesús Falcón-Barroso; Regina Sarmiento; Daniel Walo-Martín; Annalisa Pillepich; Jesús Vega Ferrero,,,ml4ps2022.txt
+5,2022,paper,Uncertainty quantification methods for ML-based surrogate models of scientific applications,Kishore Basu; Yujia Hao; Delphine Hintz; Dev Shah; Aaron Palmer; Gurpreet Singh Hora; Darian Nwankwo; Laurent White,,,ml4ps2022.txt
+5,2022,paper,Contrasting random and learned features in deep Bayesian linear regression,Jacob Zavatone-Veth; William Tong; Cengiz Pehlevan,,,ml4ps2022.txt
+5,2022,paper,DS-GPS : A Deep Statistical Graph Poisson Solver (for faster CFD simulations),Matthieu Nastorg; Marc Schoenauer; Guillaume Charpiat; Thibault Faney; Jean-Marc Gratien; Michele Alessandro Bucci,,,ml4ps2022.txt
+5,2022,paper,Dynamical Mean Field Theory of Kernel Evolution in Wide Neural Networks,Blake Bordelon; Cengiz Pehlevan,,,ml4ps2022.txt
+5,2022,paper,Semi-Supervised Domain Adaptation for Cross-Survey Galaxy Morphology Classification and Anomaly Detection,Aleksandra Ciprijanovic; Ashia Lewis; Kevin Pedro; Sandeep Madireddy; Brian Nord; Gabriel Nathan Perdue; Stefan Wild,,,ml4ps2022.txt
+5,2022,paper,A Neural Network Subgrid Model of the Early Stages of Planet Formation,Thomas Pfeil; Miles Cranmer; Shirley Ho; Philip Armitage; Tilman Birnstiel; Hubert Klahr,,,ml4ps2022.txt
+5,2022,paper,Validation Diagnostics for SBI algorithms based on Normalizing Flows,Julia Linhart; Alexandre Gramfort; Pedro Rodrigues,,,ml4ps2022.txt
+5,2022,paper,One Network to Approximate Them All: Amortized Variational Inference of Ising Ground States,Sebastian Sanokowski; Wilhelm Berghammer; Johannes Kofler; Sepp Hochreiter; Sebastian Lehner,,,ml4ps2022.txt
+5,2022,paper,Hybrid integration of the gravitational N-body problem with Artificial Neural Networks,Veronica Saz Ulibarrena; Simon Portegies Zwart; Elena Sellentin; Barry Koren; Philipp Horn; Maxwell Xu Cai,,,ml4ps2022.txt
+5,2022,paper,CAPE: Channel-Attention-Based PDE Parameter Embeddings for SciML,Makoto Takamoto; Francesco Alesiani; Mathias Niepert,,,ml4ps2022.txt
+5,2022,paper,Real-time Health Monitoring of Heat Exchangers using Hypernetworks and PINNs,Ritam Majumdar; Vishal Jadhav; Anirudh Deodhar; Shirish Karande; Lovekesh Vig; Venkataramana Runkana,,,ml4ps2022.txt
+5,2022,paper,Physics-Informed CNNs for Super-Resolution of Sparse Observations on Dynamical Systems,Daniel Kelshaw; Georgios Rigas; Luca Magri,,,ml4ps2022.txt
+5,2022,paper,Neural Inference of Gaussian Processes for Time Series Data of Quasars,Egor Danilov; Aleksandra Ciprijanovic; Brian Nord,,,ml4ps2022.txt
+5,2022,paper,Deep Learning-Based Spatiotemporal Multi-Event Reconstruction for Delay-Line Detectors,Marco Knipfer; Sergei Gleyzer; Stefan Meier; Jonas Heimerl; Peter Hommelhoff,,,ml4ps2022.txt
+5,2022,paper,Tensor networks for active inference with discrete observation spaces,Samuel T. Wauthier; Bram Vanhecke; Tim Verbelen; Bart Dhoedt,,,ml4ps2022.txt
+5,2022,paper,Employing CycleGANs to Generate Realistic STEM Images for Machine Learning,Abid Khan; Chia-Hao Lee; Pinshane Y. Huang; Bryan Clark,,,ml4ps2022.txt
+5,2022,paper,HubbardNet: Efficient Predictions of the Bose-Hubbard Model Spectrum with Deep Neural Networks,Ziyan Zhu; Marios Mattheakis; Weiwei Pan; Efthimios Kaxiras,,,ml4ps2022.txt
+5,2022,paper,Strong-Lensing Source Reconstruction with Denoising Diffusion Restoration Models,Konstantin Karchev; Noemi Anau Montel; Adam Coogan; Christoph Weniger,,,ml4ps2022.txt
+5,2022,paper,Score-based Seismic Inverse Problems,Sriram Ravula; Dimitri Voytan; Elad Liebman; Ram Tuvi; Yash Gandhi; Hamza Ghani; Alex Ardel; Mrinal Sen; Alex Dimakis,,,ml4ps2022.txt
+5,2022,paper,Deep-pretrained-FWI: combining supervised learning with physics-informed neural network,ANA PAULA MULLER; Clecio Roque Bom; Jessé Carvalho Costa; Elisângela Lopes Faria; Marcelo Portes de Albuquerque; Marcio Portes de Albuquerque,,,ml4ps2022.txt
+5,2022,paper,Differentiable composition for model discovery,Omer Rochman Sharabi; Gilles Louppe,,,ml4ps2022.txt
+5,2022,paper,Improving Generalization with Physical Equations,Antoine Wehenkel; Jens Behrmann; Hsiang Hsu; Guillermo Sapiro; Gilles Louppe; Joern-Henrik Jacobsen,,,ml4ps2022.txt
+5,2022,paper,Neural Fields for Fast and Scalable Interpolation of Geophysical Ocean Variables,Juan Emmanuel Johnson; Redouane Lguensat; ronan fablet; Emmanuel Cosme; Julien Le Sommer,,,ml4ps2022.txt
+5,2022,paper,Interpretable Encoding of Galaxy Spectra,Yan Liang; Peter Melchior; Sicong Lu,,,ml4ps2022.txt
+5,2022,paper,Neural Network Prior Mean for Particle Accelerator Injector Tuning,Connie Xu; Ryan Roussel; Auralee Edelen,,,ml4ps2022.txt
+5,2022,paper,Applications of Differentiable Physics Simulations in Particle Accelerator Modeling,Ryan Roussel; Auralee Edelen,,,ml4ps2022.txt
+5,2022,paper,A robust estimator of mutual information for deep learning interpretability,Davide Piras; Hiranya Peiris; Andrew Pontzen; Luisa Lucie-Smith; Brian Nord; Ningyuan (Lillian) Guo,,,ml4ps2022.txt
+5,2022,paper,Finding NEEMo: Geometric Fitting using Neural Estimation of the Energy Mover’s Distance,Ouail Kitouni; Mike Williams; Niklas S Nolte,,,ml4ps2022.txt
+5,2022,paper,DIGS: Deep Inference of Galaxy Spectra with Neural Posterior Estimation,Gourav Khullar; Brian Nord; Aleksandra Ciprijanovic; Jason Poh; Fei Xu; Ashwin Samudre,,,ml4ps2022.txt
+5,2022,paper,Strong Lensing Parameter Estimation on Ground-Based Imaging Data Using Simulation-Based Inference,Jason Poh; Ashwin Samudre; Aleksandra Ciprijanovic; Brian Nord; Joshua Frieman; Gourav Khullar,,,ml4ps2022.txt
+5,2022,paper,Physics-Informed Convolutional Neural Networks for Corruption Removal on Dynamical Systems,Daniel Kelshaw; Luca Magri,,,ml4ps2022.txt
+5,2022,paper,Do graph neural networks learn jet substructure?,Farouk Mokhtar; Raghav Kansal; Javier Duarte,,,ml4ps2022.txt
+5,2022,paper,Thermophysical Change Detection on the Moon with the Lunar Reconnaissance Orbiter Diviner sensor,Jose Delgado-Centeno; Silvia Bucci; Ziyi Liang; Ben Gaffinet; Valentin T. Bickel; Ben Moseley; Miguel Olivares,,,ml4ps2022.txt
+5,2022,paper,Source Identification and Field Reconstruction of Advection-Diffusion Process from Sparse Sensor Measurements,Arka Daw; Kyongmin Yeo; Anuj Karpatne,,,ml4ps2022.txt
+5,2022,paper,Geometry-aware Autoregressive Models for Calorimeter Shower Simulations,Junze Liu; Aishik Ghosh; Dylan Smith; Pierre Baldi; Daniel Whiteson,,,ml4ps2022.txt
+5,2022,paper,Detecting structured signals in radio telescope data using RKHS,Russell Tsuchida; Suk Yee Yong,,,ml4ps2022.txt
+5,2022,paper,Statistical Inference for Coadded Astronomical Images,Mallory Wang; Ismael Mendoza; Jeffrey Regier; Camille Avestruz; Cheng Wang,,,ml4ps2022.txt
+5,2022,paper,Domain Adaptation for Simulation-Based Dark Matter Searches with Strong Gravitational Lensing,Pranath Reddy Kumbam; Sergei Gleyzer; Michael Toomey; Marcos Tidball,,,ml4ps2022.txt
+5,2022,paper,A hybrid Reduced Basis and Machine-Learning algorithm for building Surrogate Models: a first application to electromagnetism,Alejandro Ribes; Ruben Persicot; Lucas Meyer; Jean-Pierre Ducreux,,,ml4ps2022.txt
+5,2022,paper,Data-driven discovery of non-Newtonian astronomy via learning non-Euclidean Hamiltonian,Oswin So; Gongjie Li; Evangelos Theodorou; Molei Tao,,,ml4ps2022.txt
+5,2022,paper,Deconvolving Detector Effects for Distribution Moments,Krish Desai; Benjamin Nachman; Jesse Thaler,,,ml4ps2022.txt
+5,2022,paper,Multi-scale Digital Twin: Developing a fast and physics-infused surrogate model for groundwater contamination with uncertain climate models,Lijing Wang; Takuya Kurihana; Aurelien Meray; Ilijana Mastilovic; Satyarth Praveen; Zexuan Xu; Milad Memarzadeh; Alexander Lavin; Haruko Wainwright,,,ml4ps2022.txt
+5,2022,paper,Topological Jet Tagging,Dawson Thomas; Sarah Demers; Smita Krishnaswamy; Bastian Rieck,,,ml4ps2022.txt
+5,2022,paper,Physics-Driven Convolutional Autoencoder Approach for CFD Data Compressions,Alberto Olmo; Ahmed Zamzam; Andrew Glaws; Ryan King,,,ml4ps2022.txt
+5,2022,paper,Recovering Galaxy Cluster Convergence from Lensed CMB with Generative Adversarial Networks,Liam Parker; Dongwon Han; Shirley Ho; Pablo Lemos,,,ml4ps2022.txt
+5,2022,paper,"DiffDock: Diffusion Steps, Twists, and Turns for Molecular Docking",Gabriele Corso; Hannes Stärk; Bowen Jing; Regina Barzilay; Tommi Jaakkola,,,ml4ps2022.txt
+5,2022,paper,Normalizing Flows for Fragmentation and Hadronization,Ahmed Youssef; Philip Ilten; Tony Menzo; Jure Zupan; Manuel Szewc; Stephen Mrenna; Michael K. Wilkinson,,,ml4ps2022.txt
+5,2022,paper,Astronomical Image Coaddition with Bundle-Adjusting Radiance Fields,Harlan Hutton; Harshitha Palegar; Shirley Ho; Miles Cranmer; Peter Melchior; Jenna Eubank,,,ml4ps2022.txt
+5,2022,paper,Differentiable Physics-based Greenhouse Simulation,Nhat M. Nguyen; Hieu Tran; Minh Duong; Hanh Bui; Kenneth Tran,,,ml4ps2022.txt
+5,2022,paper,Plausible Adversarial Attacks on Direct Parameter Inference Models in Astrophysics,Benjamin Horowitz; Peter Melchior,,,ml4ps2022.txt
+5,2022,paper,GAN-Flow: A dimension-reduced variational framework for physics-based inverse problems,Agnimitra Dasgupta; Dhruv Patel; Deep Ray; Erik Johnson; Assad Oberai,,,ml4ps2022.txt
+5,2022,paper,Control and Calibration of GlueX Central Drift Chamber Using Gaussian Process Regression,Diana McSpadden; Torri Jeske; Naomi Jarvis; David Lawrence; Thomas Britton; nikhil kalra,,,ml4ps2022.txt
+5,2022,paper,Emulating cosmological growth functions with B-Splines,Ngai Pok Kwan; Chirag Modi; Yin Li; Shirley Ho,,,ml4ps2022.txt
+5,2022,paper,ClimFormer - a Spherical Transformer model for long-term climate projections,Salva Rühling Cachay; Peetak Mitra; Sookyung Kim; Subhashis Hazarika; Haruki Hirasawa; Dipti Hingmire; Hansi Singh; Kalai Ramea,,,ml4ps2022.txt
+5,2022,paper,Computing the Bayes-optimal classifier and exact maximum likelihood estimator with a semi-realistic generative model for jet physics,Kyle Cranmer; Matthew Drnevich; Lauren Greenspan; Sebastian Macaluso; Duccio Pappadopulo,,,ml4ps2022.txt
+5,2022,paper,The Senseiver: attention-based global field reconstruction from sparse observations,Javier E. Santos; Zachary Fox; Arvind Mohan; Hari Viswanathan; NIcholas Lubbers,,,ml4ps2022.txt
+5,2022,paper,SE(3)-equivariant self-attention via invariant features,Nan Chen; Soledad Villar,,,ml4ps2022.txt
+5,2022,paper,Skip Connections for High Precision Regressors,Ayan Paul; Fady Bishara; Jennifer Dy,,,ml4ps2022.txt
+5,2022,paper,Likelihood-Free Frequentist Inference for Calorimetric Muon Energy Measurement in High-Energy Physics,Luca Masserano; Ann Lee; Rafael Izbicki; Mikael Kuusela; tommaso dorigo,,,ml4ps2022.txt
+5,2022,paper,Uncertainty Aware Deep Learning for Particle Accelerators,Kishansingh Rajput; Malachi Schram; Karthik Somayaji NS,,,ml4ps2022.txt
+5,2022,paper,Graphical Models are All You Need: Per-interaction reconstruction uncertainties in a dark matter detection experiment,Christina Peters; Aaron Higuera; Shixiao Liang; Waheed Bajwa; Christopher Tunnell,,,ml4ps2022.txt
+5,2022,paper,PELICAN: Permutation Equivariant and Lorentz Invariant or Covariant Aggregator Network for Particle Physics,Jan Offermann; Alexander Bogatskiy; Timothy Hoffman; David W Miller,,,ml4ps2022.txt
+5,2022,paper,FO-PINNs: A First-Order formulation for Physics~Informed Neural Networks,Rini Jasmine Gladstone; Mohammad Amin Nabian; Hadi Meidani,,,ml4ps2022.txt
+5,2022,paper,Learning the nonlinear manifold of extreme aerodynamics,Kai Fukami; Kunihiko Taira,,,ml4ps2022.txt
+5,2022,paper,Geometric NeuralPDE (GNPnet) Models for Learning Dynamics,Oluwadamilola Fasina; Smita Krishnaswamy; Aditi Krishnapriyan,,,ml4ps2022.txt
+5,2022,paper,Can denoising diffusion probabilistic models generate realistic astrophysical fields?,Nayantara Mudur; Douglas P. Finkbeiner,,,ml4ps2022.txt
+5,2022,paper,PIPS: Path Integral Stochastic Optimal Control for Path Sampling in Molecular Dynamics,Lars Holdijk; Yuanqi Du; Ferry Hooft; Priyank Jaini; Berend Ensing; Max Welling,,,ml4ps2022.txt
+5,2022,paper,Predicting Full-Field Turbulent Flows Using Fourier Neural Operator,Peter Renn; Sahin Lale; Cong Wang; Zongyi Li; Animashree Anandkumar; Morteza Gharib,,,ml4ps2022.txt
+5,2022,paper,A Self-Supervised Approach to Reconstruction in Sparse X-Ray Computed Tomography,Rey Mendoza; Minh Nguyen; Judith Weng Zhu; Talita Perciano; Vincent Dumont; Juliane Mueller; Vidya Ganapati,,,ml4ps2022.txt
+5,2022,paper,Energy based models for tomography of quantum spin-lattice systems,Abhijith Jayakumar; Marc Vuffray; Andrey Lokhov,,,ml4ps2022.txt
+5,2022,paper,Elements of effective machine learning datasets in astronomy,Bernie Boscoe; Tuan Do,,,ml4ps2022.txt
+5,2022,paper,Towards a non-Gaussian Generative Model of large-scale Reionization Maps,Yu-Heng Lin; Sultan Hassan; Bruno Régaldo-Saint Blancard; Michael Eickenberg; Chirag Modi,,,ml4ps2022.txt
+5,2022,paper,Adversarial Noise Injection for Learned Turbulence Simulations,Jingtong Su; Julia Kempe; Drummond Fielding; Nikolaos Tsilivis; Miles Cranmer; Shirley Ho,,,ml4ps2022.txt
+5,2022,paper,Shining light on data,Akshat Kumar; Mohan Sarovar,,,ml4ps2022.txt
+5,2022,paper,A Novel Automatic Mixed Precision Approach For Physics Informed Training,Jinze Xue; Akshay Subramaniam; Mark Hoemmen,,,ml4ps2022.txt
+5,2022,paper,Atmospheric retrievals of exoplanets using learned parameterizations of pressure-temperature profiles,Timothy Gebhard; Daniel Angerhausen; Björn Konrad; Eleonora Alei; Sascha Quanz; Bernhard Schölkopf,,,ml4ps2022.txt
+5,2022,paper,Probabilistic Mixture Modeling For End-Member Extraction in Hyperspectral Data,Oliver Hoidn; Aashwin Mishra; Apurva Mehta,,,ml4ps2022.txt
+5,2022,paper,Particle-level Compression for New Physics Searches,Yifeng Huang; Jack Collins; Benjamin Nachman; Simon Knapen; Daniel Whiteson,,,ml4ps2022.txt
+5,2022,paper,CaloMan: Fast generation of calorimeter showers with density estimation on learned manifolds,Jesse Cresswell; Brendan Ross; Gabriel Loaiza-Ganem; Humberto Reyes-Gonzalez; Marco Letizia; Anthony Caterini,,,ml4ps2022.txt
+5,2022,paper,De-noising non-Gaussian fields in cosmology with normalizing flows,Adam Rouhiainen; Moritz Münchmeyer,,,ml4ps2022.txt
+5,2022,paper,Learning Integrable Dynamics with Action-Angle Networks,Ameya Daigavane; Arthur Kosmala; Miles Cranmer; Tess Smidt; Shirley Ho,,,ml4ps2022.txt
+5,2022,paper,Why are deep learning-based models of geophysical turbulence long-term unstable?,Ashesh Chattopadhyay; Pedram Hassanzadeh,,,ml4ps2022.txt
+5,2022,paper,Graph Structure from Point Clouds: Geometric Attention is All You Need,Daniel Murnane,,,ml4ps2022.txt
+5,2022,paper,One-Class Dense Networks for Anomaly Detection,Norman Karr; Benjamin Nachman; David Shih,,,ml4ps2022.txt
+5,2022,paper,Self-supervised detection of atmospheric phenomena from remotely sensed synthetic aperture radar imagery,Yannik Glaser; Peter Sadowski; Justin Stopa,,,ml4ps2022.txt
+5,2022,paper,Emulating cosmological multifields with generative adversarial networks,Sambatra Andrianomena; Sultan Hassan; Francisco Villaescusa-Navarro,,,ml4ps2022.txt
+5,2022,paper,Monte Carlo Techniques for Addressing Large Errors and Missing Data in Simulation-based Inference,Bingjie Wang; Joel Leja; Victoria Villar; Joshua Speagle,,,ml4ps2022.txt
+5,2022,paper,Towards Creating Benchmark Datasets of Universal Neural Network Potential for Material Discovery,So Takamoto; Chikashi Shinagawa; Nontawat Charoenphakdee,,,ml4ps2022.txt
+5,2022,paper,Physics-informed neural networks for modeling rate- and temperature-dependent plasticity,Rajat Arora; Pratik Kakkar; Amit Chakraborty; Biswadip Dey,,,ml4ps2022.txt
+5,2022,paper,A Trust Crisis In Simulation-Based Inference? Your Posterior Approximations Can Be Unfaithful,Joeri Hermans; Arnaud Delaunoy; François Rozet; Antoine Wehenkel; Volodimir Begy; Gilles Louppe,,,ml4ps2022.txt
+5,2022,paper,Learning-based solutions to nonlinear hyperbolic PDEs: Empirical insights on generalization errors,Bilal Thonnam Thodi; Sai Venkata Ramana Ambadipudi; Saif Eddin Jabari,,,ml4ps2022.txt
+5,2022,paper,Modeling halo and central galaxy orientations on the SO(3) manifold with score-based generative models,Yesukhei Jagvaral; Francois Lanusse; Rachel Mandelbaum,,,ml4ps2022.txt
+5,2022,paper,Improved Training of Physics-informed Neural Networks using Energy-Based priors: A Study on Electrical Impedance Tomography,Akarsh Pokkunuru; Pedram Rooshenas; Thilo Strauss; Anuj Abhishek; Taufiquar Khan,,,ml4ps2022.txt
+5,2022,paper,Geometric path augmentation for inference of sparsely observed stochastic nonlinear systems,Dimitra Maoutsa,,,ml4ps2022.txt
+5,2022,paper,How good is the Standard Model? Machine learning multivariate Goodness of Fit tests,Gaia Grosso; Marco Letizia; Andrea Wulzer; Maurizio Pierini,,,ml4ps2022.txt
+5,2022,paper,A probabilistic deep learning model to distinguish cusps and cores in dwarf galaxies,Julen Expósito Márquez; Marc Huertas-Company; Arianna Di Cintio; Chris Brook; Andrea Macciò; Rob Grant; Elena Arjona,,,ml4ps2022.txt
+5,2022,paper,Super-resolving Dark Matter Halos using Generative Deep Learning,David Schaurecker; Yin Li; Jeremy Tinker; Shirley Ho; Alexandre Refregier,,,ml4ps2022.txt
+5,2022,paper,Using Shadows to Learn Ground State Properties of Quantum Hamiltonians,Viet T. Tran; Laura Lewis; Johannes Kofler; Hsin-Yuan Huang; Richard Kueng; Sepp Hochreiter; Sebastian Lehner,,,ml4ps2022.txt
+5,2022,paper,Set-Conditional Set Generation for Particle Physics,Sanmay Ganguly; Lukas Heinrich; Nilotpal Kakati; Nathalie Soybelman,,,ml4ps2022.txt
+5,2022,paper,Score Matching via Differentiable Physics,Benjamin Holzschuh; Simona Vegetti; Nils Thuerey,,,ml4ps2022.txt
+5,2022,paper,Adaptive Selection of Atomic Fingerprints for High-Dimensional Neural Network Potentials,Johannes Sandberg; Emilie Devijver; Noel Jakse; Thomas Voigtmann,,,ml4ps2022.txt
+5,2022,paper,HyperFNO: Improving the Generalization Behavior of Fourier Neural Operators,Francesco Alesiani; Makoto Takamoto; Mathias Niepert,,,ml4ps2022.txt
+5,2022,paper,Normalizing Flows for Hierarchical Bayesian Analysis: A Gravitational Wave Population Study,David Ruhe; Kaze Wong; Miles Cranmer; Patrick Forré,,,ml4ps2022.txt
+5,2022,paper,Fast kinematics modeling for conjunction with lens image modeling,Matthew Gomer; Luca Biggio; Sebastian Ertl; Han Wang; Aymeric Galan; Lyne Van de Vyvere; Dominique Sluse; Georgios Vernardos; Sherry Suyu,,,ml4ps2022.txt
+5,2022,paper,Multi-Fidelity Transfer Learning for accurate database PDE approximation,Wenzhuo LIU; Mouadh Yagoubi; Marc Schoenauer; David Danan,,,ml4ps2022.txt
+5,2022,paper,Learning Electron Bunch Distribution along a FEL Beamline by Normalising Flows,Anna Willmann; Jurjen Pieter Couperus Cabadağ; Yen-Yu Chang; Richard Pausch; Amin Ghaith; Alexander Debus; Arie Irman; Michael Bussmann; Ulrich Schramm; Nico Hoffmann,,,ml4ps2022.txt
+5,2022,paper,Continual learning autoencoder training for a particle-in-cell simulation via streaming,Patrick Stiller; Varun Makdani; Franz Poeschel; Richard Pausch; Alexander Debus; Michael Bussmann; Nico Hoffmann,,,ml4ps2022.txt
+5,2022,paper,On Using Deep Learning Proxies as Forward Models in Optimization Problems,Fatima Albreiki; Nidhal Belayouni; Deepak Gupta,,,ml4ps2022.txt
+5,2022,paper,HGPflow: Particle reconstruction as hyperedge prediction,Etienne Dreyer; Nilotpal Kakati; Francesco Armando Di Bello,,,ml4ps2022.txt
+5,2022,paper,Anomaly Detection with Multiple Reference Datasets in High Energy Physics,Mayee Chen; Benjamin Nachman; Frederic Sala,,,ml4ps2022.txt
+5,2022,paper,Do Better QM9 Models Extrapolate as Better Quantum Chemical Property Predictors?,YUCHENG ZHANG; Nontawat Charoenphakdee; So Takamoto,,,ml4ps2022.txt
+5,2022,paper,Diversity Balancing Generative Adversarial Networks for fast simulation of the Zero Degree Calorimeter in the ALICE experiment at CERN,Jan Dubiński; Kamil Deja; Sandro Wenzel; Przemysław Rokita; Tomasz Trzcinski,,,ml4ps2022.txt
+5,2022,paper,Identifying Hamiltonian Manifold in Neural Networks,Yeongwoo Song; Hawoong Jeong,,,ml4ps2022.txt
+5,2022,paper,Physics-Informed Neural Networks as Solvers for the Time-Dependent Schrödinger Equation,Karan Shah; Patrick Stiller; Nico Hoffmann; Attila Cangi,,,ml4ps2022.txt
+5,2022,paper,Time-aware Bayesian optimization for adaptive particle accelerator tuning,Nikita Kuklev; Yine Sun; Hairong Shang; Michael Borland; Gregory Fystro,,,ml4ps2022.txt
+5,2022,paper,Inferring molecular complexity from mass spectrometry data using machine learning,Timothy Gebhard; Aaron C. Bell; Jian Gong; Jaden J. A. Hastings; George Fricke; Nathalie Cabrol; Scott Sandford; Michael Phillips; Kimberley Warren-Rhodes; Atilim Gunes Baydin,,,ml4ps2022.txt
+5,2022,paper,"A physics-informed search for metric solutions to Ricci flow, their embeddings, and visualisation",Aarjav Jain; Challenger Mishra; Pietro Lió,,,ml4ps2022.txt
+5,2022,paper,Detection is truncation: studying source populations with truncated marginal neural ratio estimation,Noemi Anau Montel; Christoph Weniger,,,ml4ps2022.txt
+5,2022,paper,Galaxy Morphological Classification with Deformable Attention Transformer,SEOKUN KANG; Min-Su Shin; Taehwan Kim,,,ml4ps2022.txt
+5,2022,paper,Towards solving model bias in cosmic shear forward modeling,Benjamin Remy; Francois Lanusse; Jean-Luc Starck,,,ml4ps2022.txt
+5,2022,paper,Amortized Bayesian Inference of GISAXS Data with Normalizing Flows,Maksim Zhdanov; Lisa Randolph; Thomas Kluge; Motoaki Nakatsutsumi; Christian Gutt; Marina Ganeva; Nico Hoffmann,,,ml4ps2022.txt
+5,2022,paper,Insight into cloud processes from unsupervised classification with a rotation-invariant autoencoder,Takuya Kurihana; James Franke; Ian Foster; Ziwei Wang; Elisabeth Moyer,,,ml4ps2022.txt
+5,2022,paper,Addressing out-of-distribution data for flow-based gravitational wave inference,Maximilian Dax; Stephen Green; Jonas Wildberger; Jonathan Gair; Michael Puerrer; Jakob Macke; Alessandra Buonanno; Bernhard Schölkopf,,,ml4ps2022.txt
+5,2022,paper,A fast and flexible machine learning approach to data quality monitoring,Marco Letizia; Gaia Grosso; Andrea Wulzer; Marco Zanetti; Jacopo Pazzini; Marco Rando; Nicolò Lai,,,ml4ps2022.txt
+5,2022,paper,Cosmology from Galaxy Redshift Surveys with PointNet,Sotiris Anagnostidis; Arne Thomsen; Alexandre Refregier; Tomasz Kacprzak; Luca Biggio; Thomas Hofmann; Tilman Tröster,,,ml4ps2022.txt
+5,2022,paper,Finding active galactic nuclei through Fink,Etienne Russeil; Emille Ishida; Julien Peloton; Anais Möller; Roman Le Montagner,,,ml4ps2022.txt
+5,2022,session,Talks and panels,,,,ml4ps2022.txt
+5,2022,invited,Deep Learning and Ab-Initio Quantum Chemistry and Materials,David Pfau; Siddharth Mishra-Sharma,Talks and panels,,ml4ps2022.txt
+5,2022,invited,Prospects for understanding the physics of the Universe,Hiranya Peiris; Siddharth Mishra-Sharma,Talks and panels,,ml4ps2022.txt
+5,2022,invited,"E. Doğuş Çubuk, ""Scaling up material discovery via deep learning",Ekin Dogus Cubuk; Siddharth Mishra-Sharma,Talks and panels,,ml4ps2022.txt
+5,2022,invited,Collider Physics Innovations Powered by Machine Learning,Vinicius Mikuni; Siddharth Mishra-Sharma,Talks and panels,,ml4ps2022.txt
+5,2022,invited,Magnetic control of tokamak plasmas through Deep Reinforcement Learning,Federico Felici; Siddharth Mishra-Sharma,Talks and panels,,ml4ps2022.txt
+5,2022,invited,Talk,Catherine Nakalembe; Hannah Kerner; Siddharth Mishra-Sharma,Talks and panels,,ml4ps2022.txt
+5,2022,talk,Ad-hoc Pulse Shape Simulation using Cyclic Positional U-Net,Aobo Li,Talks and panels,,ml4ps2022.txt
+5,2022,talk,Amortized Bayesian Inference for Supernovae in the Era of the Vera Rubin Observatory Using Normalizing Flows,Victoria Villar,Talks and panels,,ml4ps2022.txt
+5,2022,talk,From Particles to Fluids: Dimensionality Reduction for Non-Maxwellian Plasma Velocity Distributions Validated in the Fluid Context,Daniel da Silva,Talks and panels,,ml4ps2022.txt
+5,2022,talk,Neural Network-based Real-Time Parameter Estimation in Electrochemical Sensors with Unknown Confounding Factors,Sarthak Jariwala,Talks and panels,,ml4ps2022.txt
+5,2022,talk,Combinational-convolution for flow-based sampling algorithm,Akio Tomiya,Talks and panels,,ml4ps2022.txt
+5,2022,talk,Physics-informed Bayesian Optimization of an Electron Microscope,Desheng Ma,Talks and panels,,ml4ps2022.txt
+5,2022,session,Organizers,,,,ml4ps2022.txt
+5,2022,talk,Organizing committee,Atilim Gunes Baydin (organizer); Adji Bousso Dieng (organizer); Emine Kucukbenli (organizer); Gilles Louppe (organizer); Siddharth Mishra-Sharma (organizer); Benjamin Nachman (organizer); Brian Nord (organizer); Savannah Thais (organizer); Animashree Anandkumar (organizer); Kyle Cranmer (organizer); Lenka Zdeborová (organizer); Rianne van den Berg (organizer),Organizers,,ml4ps2022.txt
+6,2023,paper,Control-aware echo state networks (Ca-ESN) for the suppression of extreme events,Alberto Racca; Luca Magri,,,ml4ps2023.txt
+6,2023,paper,KeyCLD: Learning Constrained Lagrangian Dynamics in Keypoint Coordinates from Images,Rembert Daems; Francis Wyffels; Guillaume Crevecoeur,,,ml4ps2023.txt
+6,2023,paper,Incorporating Additive Separability into Hamiltonian Neural Networks for Regression and Interpretation,Zi-Yu Khoo; Jonathan Sze Choong Low; Stéphane Bressan,,,ml4ps2023.txt
+6,2023,paper,Extracting an Informative Latent Representation of High-Dimensional Galaxy Spectra,Daiki Iwasaki; Suchetha Cooray; Tsutomu Takeuchi,,,ml4ps2023.txt
+6,2023,paper,When Black-box PDE Solvers Meet Deep Learning: End-to-End Mesh Optimization for Efficient Fluid Flow Prediction,Shaocong Ma; James Diffenderfer; Bhavya Kailkhura; Yi Zhou,,,ml4ps2023.txt
+6,2023,paper,Pay Attention to Mean Fields for Point Cloud Generation,Benno Käch; Isabell Melzer; Dirk Krücker,,,ml4ps2023.txt
+6,2023,paper,Simulation-based Inference for Cardiovascular Models,Antoine Wehenkel; Jens Behrmann; Andy Miller; Guillermo Sapiro; Ozan Sener; Marco Cuturi; Joern-Henrik Jacobsen,,,ml4ps2023.txt
+6,2023,paper,Fast SoC thermal simulation with physics-aware U-Net,Yu-Sheng Lin; Li-Song Lin; Chin-Jui Chang; Ting-Yu Lin; Shih-Hong Pan; Ya-Wen Yu; Kai-En Yang; Wei Cheng Lee; Yi-Chen Lin; Tai-Yu Chen; Jason Yeh,,,ml4ps2023.txt
+6,2023,paper,Unsupervised segmentation of irradiation-induced order–disorder phase transitions in electron microscopy,Arman Ter-Petrosyan; Jenna A Bilbrey; Christina Doty; Bethany Matthews; Le Wang; Yingge Du; Eric Lang; Khalid Hattar; Steven Spurgeon,,,ml4ps2023.txt
+6,2023,paper,Attention-guided neural differential equations for physics-constrained deep learning of ion transport,Danyal Rehman; John Lienhard,,,ml4ps2023.txt
+6,2023,paper,Learning Closure Relations using Differentiable Programming: An Example in Radiation Transport,Aidan Crilly; Benjamin Duhig; Nacime Bouziani,,,ml4ps2023.txt
+6,2023,paper,DFT Hamiltonian Neural Network Training with Semi-supervised Learning,Yucheol Cho; Guenseok Choi; Gyeongdo Ham; Mincheol Shin; Dae-Shik Kim,,,ml4ps2023.txt
+6,2023,paper,CaloLatent: Score-based Generative Modelling in the Latent Space for Calorimeter Shower Generation,Thandikire Madula; Vinicius Mikuni,,,ml4ps2023.txt
+6,2023,paper,Predicting Galaxy Interloper Fraction with GNNs,Elena Massara; Francisco Villaescusa; Will Percival,,,ml4ps2023.txt
+6,2023,paper,ML-Enhanced Generalized Langevin Equation for Transient Anomalous Diffusion in Polymer Dynamics,Gian-Michele Cherchi; Alain Dequidt; Patrice Hauret; Arnaud Guillin; Vincent Barra; Nicolas Martzel,,,ml4ps2023.txt
+6,2023,paper,Ensemble models outperform single model uncertainties and predictions for operator-learning of hypersonic flows,Victor Leon; Noah Ford; Honest Mrema; Jeffrey Gilbert; Alexander New,,,ml4ps2023.txt
+6,2023,paper,A Multi-Grained Group Symmetric Framework for Learning Protein-Ligand Binding Dynamics,Shengchao Liu; weitao du; Yanjing Li; Nakul Rampal; Zhuoxinran Li; Vignesh Bhethanabotla; Omar Yaghi; Christian Borgs; Animashree Anandkumar; Hongyu Guo; Jennifer Chayes,,,ml4ps2023.txt
+6,2023,paper,Discovering Black Hole Mass Scaling Relations with Symbolic Regression,Zehao Jin; Benjamin Davis,,,ml4ps2023.txt
+6,2023,paper,Hydrogen Diffusion through Polymer using Deep Reinforcement Learning,Tian Sang; Ken-ichi Nomura; Aiichiro Nakano; Rajiv Kalia; Priya Vashishta,,,ml4ps2023.txt
+6,2023,paper,Nonlinear-manifold reduced order models with domain decomposition,Alejandro N. Diaz; Youngsoo Choi; Matthias Heinkenschloss,,,ml4ps2023.txt
+6,2023,paper,A Multimodal Dataset and Benchmark for Radio Galaxy and Infrared Host Detection,Nikhel Gupta; Zeeshan Hayder; Ray P. Norris; Minh Huynh; Lars Petersson,,,ml4ps2023.txt
+6,2023,paper,PINNs-TF2: Fast and User-Friendly Physics-Informed Neural Networks in TensorFlow V2,Reza Akbarian Bafghi; Maziar Raissi,,,ml4ps2023.txt
+6,2023,paper,Extending Explainable Boosting Machines to Scientific Image Data,Daniel Schug; Sai Yerramreddy; Rich Caruana; Craig Greenberg; Justyna Zwolak,,,ml4ps2023.txt
+6,2023,paper,Fast Detection of Phase Transitions with Multi-Task Learning-by-Confusion,Julian Arnold; Frank Schäfer; Niels Lörch,,,ml4ps2023.txt
+6,2023,paper,"A Data-Driven, Non-Linear, Parameterized Reduced Order Model of Metal 3D Printing",Aaron Brown; Eric Chin; Youngsoo Choi; Saad Khairallah; Joseph McKeown,,,ml4ps2023.txt
+6,2023,paper,Evaluating Physically Motivated Loss Functions for Photometric Redshift Estimation,Andrew Engel; Jan Strube,,,ml4ps2023.txt
+6,2023,paper,Variational quantum dynamics of two-dimensional rotor models,Matija Medvidović; Dries Sels,,,ml4ps2023.txt
+6,2023,paper,Pre-training strategy using real particle collision data for event classification in collider physics,Tomoe Kishimoto; Masahiro Morinaga; Masahiko Saito; Junichi Tanaka,,,ml4ps2023.txt
+6,2023,paper,Zephyr : Stitching Heterogeneous Training Data with Normalizing Flow for Photometric Redshift Inference,Zechang Sun; Joshua Speagle; Song Huang; Yuan-Sen Ting; Zheng Cai,,,ml4ps2023.txt
+6,2023,paper,Data-Driven Autoencoder Numerical Solver with Uncertainty Quantification for Fast Physical Simulations,Christophe Bonneville; Youngsoo Choi; Debojyoti Ghosh; Jon Belof,,,ml4ps2023.txt
+6,2023,paper,Uncovering Conformal Towers Using Deep Learning,Lior Oppenheim; Zohar Ringel; Snir Gazit; Maciej Koch-Janusz,,,ml4ps2023.txt
+6,2023,paper,Incremental learning for physics-informed neural networks,Aleksandr Dekhovich; Marcel Sluiter; David M.J. Tax; Miguel Bessa,,,ml4ps2023.txt
+6,2023,paper,"GAMMA: Galactic Attributes of Mass, Metallicity, and Age Dataset",Tobias Buck; Ufuk Çakır,,,ml4ps2023.txt
+6,2023,paper,Differential optimisation for task- and constraint-aware design of particle detectors,Giles Strong; Maxime Lagrange; Aitor Orio Alonso; Anna Bordignon; Florian Bury; tommaso dorigo; Andrea Giammanco; Mariam Safieldin; Jan Kieseler; Max Lamparth; Pablo Martinez; Federico Nardi; Pietro Vischia; Haitham Zaraket,,,ml4ps2023.txt
+6,2023,paper,Neural ODEs as a discovery tool to characterize the structure of the hot galactic wind of M82,Dustin Nguyen; Yuan-Sen Ting; Todd Thompson; Sebastian Lopez; Laura Lopez,,,ml4ps2023.txt
+6,2023,paper,Speeding up astrochemical reaction networks with autoencoders and neural ODEs,Tobias Buck; Immanuel Felix Sulzer,,,ml4ps2023.txt
+6,2023,paper,GalacticFlow: Learning a Generalized Representation of Galaxies with Normalizing Flows,Tobias Buck; Luca Wolf,,,ml4ps2023.txt
+6,2023,paper,PACuna: Automated Fine-Tuning of Language Models for Particle Accelerators,Antonin Sulc; Raimund Kammering; Annika Eichler; Tim Wilksen,,,ml4ps2023.txt
+6,2023,paper,Graph-Theoretical Approaches for AI-Driven Discovery in Quantum Optics,Xuemei Gu; Carlos Ruiz-Gonzalez; Sören Arlt; Tareq Jaouni; Jan Petermann; Sharareh Sayyad; Ebrahim Karimi; Nora Tischler; Mario Krenn,,,ml4ps2023.txt
+6,2023,paper,Direct Amortized Likelihood Ratio Estimation,Adam Cobb; Brian Matejek; Daniel Elenius; Anirban Roy; Susmit Jha,,,ml4ps2023.txt
+6,2023,paper,Physics-informed neural networks with unknown measurement noise,Philipp Pilar; Niklas Wahlström,,,ml4ps2023.txt
+6,2023,paper,Universal Semantic-less Texture Boundary Detection for Microscopy (and Metallography),Matan Rusanovsky; Ofer Beeri; Shai Avidan; Gal Oren,,,ml4ps2023.txt
+6,2023,paper,Information bottleneck learns dominant transfer operator eigenfunctions in dynamical systems,Matthew S. Schmitt; Maciej Koch-Janusz; Michel Fruchart; Daniel Seara; Vincenzo Vitelli,,,ml4ps2023.txt
+6,2023,paper,Causa prima: cosmology meets causal discovery for the first time,Mario Pasquato; Zehao Jin; Pablo Lemos; Benjamin Davis; Andrea Macciò,,,ml4ps2023.txt
+6,2023,paper,Unraveling the Mysteries of Galaxy Clusters: Recurrent Inference Deconvolution of X-ray Spectra,Carter Rhea; Julie Hlavacek-Larrondo; Ralph Kraft; Akos Bogdan; Laurence Perreault-Levasseur; Alexandre Adam; John Zuhone,,,ml4ps2023.txt
+6,2023,paper,Scalable physics-guided data-driven component model reduction for Stokes flow,Kevin Chung; Youngsoo Choi; Pratanu Roy; Thomas Moore; Thomas Roy; Tiras Y. Lin; Sarah Baker,,,ml4ps2023.txt
+6,2023,paper,Improving dispersive readout of a superconducting qubit by machine learning on path signature,Shuxiang Cao; Zhen Shao; Jian-Qing Zheng; Mustafa Bakr; Peter Leek; Terry Lyons,,,ml4ps2023.txt
+6,2023,paper,Optimizing Likelihood-free Inference using Self-supervised Neural Symmetry Embeddings,Deep Chatterjee; Philip Harris; Maanas Goel; Malina Desai; Michael Coughlin; Erik Katsavounidis,,,ml4ps2023.txt
+6,2023,paper,Removing Dust from CMB Observations with Diffusion Models,David Heurtel-Depeiges; Blakesly Burkhart; Ruben Ohana; Bruno Régaldo-Saint Blancard,,,ml4ps2023.txt
+6,2023,paper,$\rho$-Diffusion: A diffusion-based density estimation framework for computational physics,Maxwell Xu Cai; Kin Long Kelvin Lee,,,ml4ps2023.txt
+6,2023,paper,Transformers for Scattering Amplitudes,Garrett Merz; Francois Charton; Tianji Cai; Kyle Cranmer; Lance Dixon; Niklas S Nolte; Matthias Wilhelm,,,ml4ps2023.txt
+6,2023,paper,NeuralHMC: Accelerated Hamiltonian Monte Carlo with a Neural Network Surrogate Likelihood,Linnea Wolniewicz; Peter Sadowski; Claudio Corti,,,ml4ps2023.txt
+6,2023,paper,Discovering Galaxy Features via Dataset Distillation,Haowen Guan; Xuan Zhao; Zishi Wang; Zhiyang Li; Julia Kempe,,,ml4ps2023.txt
+6,2023,paper,Modeling Coupled 1D PDEs of Cardiovascular Flow with Spatial Neural ODEs,Hunor Csala; Arvind Mohan; Daniel Livescu; Amirhossein Arzani,,,ml4ps2023.txt
+6,2023,paper,Generating Multiphase Fluid Configurations in Fractures using Diffusion Models,Jaehong Chung; Agnese Marcato; Eric Guiltinan; Tapan Mukerji; Yen Ting Lin; Javier E. Santos,,,ml4ps2023.txt
+6,2023,paper,Redefining Super-Resolution:Fine-mesh PDE predictions without classical simulations,Rajat Sarkar; Ritam Majumdar; Vishal Jadhav; Sagar Srinivas Sakhinana; Venkataramana Runkana,,,ml4ps2023.txt
+6,2023,paper,Discovering Quantum Error Correcting Codes with Deep Reinforcement Learning,Jan Olle; Remmy Zen; Matteo Puviani; Florian Marquardt,,,ml4ps2023.txt
+6,2023,paper,Discovering Quantum Circuits for Logical State Preparation with Deep Reinforcement Learning,Remmy Zen; Jan Olle; Matteo Puviani; Florian Marquardt,,,ml4ps2023.txt
+6,2023,paper,Learning Hard Distributions with Quantum-enhanced Variational Autoencoders,Anantha Rao; Dhiraj Madan; Anupama Ray; Dhinakaran Vinayagamurthy; M S Santhanam,,,ml4ps2023.txt
+6,2023,paper,Revealing the Mechanism of Large-scale Gradient Systems Using a Neural Reduced Potential,Shunya Tsuji; Ryo Murakami; Hayaru Shouno; Yoh-ichi Mototake,,,ml4ps2023.txt
+6,2023,paper,Physical Symbolic Optimization,Wassim Tenachi; Rodrigo Ibata; Foivos Diakogiannis,,,ml4ps2023.txt
+6,2023,paper,Score-based Data Assimilation for a Two-Layer Quasi-Geostrophic Model,François Rozet; Gilles Louppe,,,ml4ps2023.txt
+6,2023,paper,Physics-Informed Tensor Basis Neural Network for Turbulence Closure Modeling,Leon Riccius; Atul Agrawal; Phaedon S Koutsourelakis,,,ml4ps2023.txt
+6,2023,paper,Relating Generalization in Deep Neural Networks to Sensitivity of Discrete Dynamical Systems,Jan Disselhoff; Michael Wand,,,ml4ps2023.txt
+6,2023,paper,Orbital-Free Density Functional Theory with Continuous Normalizing Flows,Rodrigo Vargas-Hernandez; Ricky T. Q. Chen; Alexandre de Camargo,,,ml4ps2023.txt
+6,2023,paper,DeepTreeGANv2: Iterative Pooling of Point Clouds,Moritz A.W. Scham; Dirk Krücker; Kerstin Borras,,,ml4ps2023.txt
+6,2023,paper,Robust Ocean Subgrid-Scale Parameterizations Using Fourier Neural Operators,Victor Mangeleer; Gilles Louppe,,,ml4ps2023.txt
+6,2023,paper,3D Localization of Microparticles from Holographic Images using Neural Networks,Ayush Paliwal; Oliver Schlenczek; Birte Thiede; Gholamhossein Bagheri; Alexander Ecker,,,ml4ps2023.txt
+6,2023,paper,Locating Hidden Exoplanets Using Machine Learning,Jason Terry; Sergei Gleyzer,,,ml4ps2023.txt
+6,2023,paper,Learning Optical Map in Liquid Xenon Detector with Poisson Likelihood Loss,Shixiao Liang; Christopher Tunnell,,,ml4ps2023.txt
+6,2023,paper,AstroYOLO: Learning Astronomy Multi-Tasks in a Single Unified Real-Time Framework,Nodirkhuja Khujaev; Roman Tsoy; Seungryul Baek,,,ml4ps2023.txt
+6,2023,paper,Coarse graining systems on inhomogeneous graphs using contrastive learning,Doruk Efe Gökmen; Maciej Koch-Janusz; Zohar Ringel; Sebastian Huber; Felix Flicker; Sounak Biswas,,,ml4ps2023.txt
+6,2023,paper,Understanding Pathologies of Deep Heteroskedastic Regression,Eliot Wong-Toi; Alex Boyd; Vincent Fortuin; Stephan Mandt,,,ml4ps2023.txt
+6,2023,paper,Advancing Generative Modelling of Calorimeter Showers on Three Frontiers,Erik Buhmann; Sascha Diefenbacher; Engin Eren; Frank Gaede; Gregor Kasieczka; William Korcari; Anatolii Korol; Claudius Krause; Katja Krueger; Peter McKeown; Imahn Shekhzadeh; David Shih,,,ml4ps2023.txt
+6,2023,paper,Multi-fidelity Constrained Optimization for Stochastic Black Box Simulators,Kislaya Ravi; Atul Agrawal; Phaedon S Koutsourelakis; Hans-Joachim Bungartz,,,ml4ps2023.txt
+6,2023,paper,Activation Functions in Non-Negative Neural Networks,Marlon Becker; Dominik Drees; Frank Brückerhoff-Plückelmann; Carsten Schuck; Wolfram Pernice; Benjamin Risse,,,ml4ps2023.txt
+6,2023,paper,Tree-Based Algorithms for Weakly Supervised Anomaly Detection,Thorben Finke; Marie Hein; Gregor Kasieczka; Michael Krämer; Alexander Mück; Parada Prangchaikul; Tobias Quadfasel; David Shih; Manuel Sommerhalder,,,ml4ps2023.txt
+6,2023,paper,HIDM: Emulating Large Scale HI Maps using Score-based Diffusion Models,Sultan Hassan; Sambatra Andrianomena,,,ml4ps2023.txt
+6,2023,paper,Probabilistic-Machine-Learning-based Turbulence Model Learning with a Differentiable Solver,Atul Agrawal; Phaedon S Koutsourelakis,,,ml4ps2023.txt
+6,2023,paper,"AI ensemble for signal detection of higher order gravitational wave modes of quasi-circular, spinning, non-precessing binary black hole mergers",Minyang Tian; Eliu Huerta,,,ml4ps2023.txt
+6,2023,paper,Latent space representations of cosmological fields,Sambatra Andrianomena; Sultan Hassan,,,ml4ps2023.txt
+6,2023,paper,Enhancing Data-Assimilation in CFD using Graph Neural Networks,Michele Quattromini; Michele Alessandro Bucci; Stefania Cherubini; Onofrio Semeraro,,,ml4ps2023.txt
+6,2023,paper,Gamma Ray AGNs: Estimating Redshifts and Blazar Classification using traditional Neural Networks with smart initialization and self-supervised learning,Sarvesh Gharat; Gopal Bhatta; ABHIMANYU BORTHAKUR,,,ml4ps2023.txt
+6,2023,paper,Enhancing the local expressivity of geometric graph neural networks,Sam Walton Norwood; Lars L Schaaf; Ilyes Batatia; Arghya Bhowmik; Gabor Csanyi,,,ml4ps2023.txt
+6,2023,paper,Domain Adaptation for Measurements of Strong Gravitational Lenses,Paxson Swierc; Yifan Zhao; Aleksandra Ciprijanovic; Brian Nord,,,ml4ps2023.txt
+6,2023,paper,QDC: Quantum Diffusion Convolution Kernels on Graphs,Thomas Markovich,,,ml4ps2023.txt
+6,2023,paper,Efficient and Robust Jet Tagging at the LHC with Knowledge Distillation,Ryan Liu; Abhijith Gandrakota; Jennifer Ngadiuba; jean-roch vlimant; Maria Spiropulu,,,ml4ps2023.txt
+6,2023,paper,Fast Particle-based Anomaly Detection Algorithm with Variational Autoencoder,Ryan Liu; Abhijith Gandrakota; Jennifer Ngadiuba; jean-roch vlimant; Maria Spiropulu,,,ml4ps2023.txt
+6,2023,paper,Preparing Spectral Data for Machine Learning: A Study of Geological Classification from Aerial Surveys,Jun Woo Chung; Alex Sim; Brian Quiter; Yuxin Wu; Weijie Zhao; Kesheng Wu,,,ml4ps2023.txt
+6,2023,paper,Loss-driven sampling within hard-to-learn areas for simulation-based neural network training,Sofya Dymchenko; Bruno Raffin,,,ml4ps2023.txt
+6,2023,paper,Long Time Series Data Release from Broadband Axion Dark Matter Experiment,Jessica Fry; Aobo Li,,,ml4ps2023.txt
+6,2023,paper,Physics - Informed Machine Learning for Reduced Space Chemical Kinetics,Anuj Kumar; Tarek Echekki,,,ml4ps2023.txt
+6,2023,paper,Smartpixels: Towards on-sensor inference of charged particle track parameters and uncertainties,Lindsey Gray; Jennet Dickinson; Rachel Kovach-Fuentes; Morris Swartz; Giuseppe Di Guglielmo; Alice Bean; Douglas Berry; Manuel Blanco Valentin; Karri DiPetrillo; Farah Fahim; Jim Hirschauer; Shruti Kulkarni; Ron Lipton; Petar Maksimovic; Corrinne Mills; Mark Neubauer; Benjamin Parpillon; Gauri Pradhan; Chinar Syal; Nhan Tran; Jieun Yoo; Aaron Young,,,ml4ps2023.txt
+6,2023,paper,On Representations of Mean-Field Variational Inference,Soumyadip Ghosh; Yingdong Lu; Tomasz Nowicki; Edith Zhang,,,ml4ps2023.txt
+6,2023,paper,Active learning meets fractal decision boundaries: a cautionary tale from the Sitnikov three body problem,Nicolas Payot; Mario Pasquato; Alessandro Alberto Trani; Yashar Hezaveh; Laurence Perreault-Levasseur,,,ml4ps2023.txt
+6,2023,paper,A deep learning framework for jointly extracting spectra and source-count distributions of count maps,Florian Wolf; Florian List; Nicholas Rodd; Oliver Hahn,,,ml4ps2023.txt
+6,2023,paper,Machine learning-based compression of quantum many body physics: PCA and autoencoder representation of the vertex function,Jiawei Zang; Matija Medvidović; Dominik Kiese; Domenico Di Sante; Anirvan Sengupta; Andy Millis,,,ml4ps2023.txt
+6,2023,paper,Domain Adaptive Graph Neural Networks for Constraining Cosmological Parameters Across Multiple Data Sets,Andrea Roncoli; Aleksandra Ciprijanovic; M Voetberg; Francisco Villaescusa; Brian Nord,,,ml4ps2023.txt
+6,2023,paper,Simulation Based Inference of BNS Kilonova Properties: A Case Study with AT2017gfo,Phelipe Darc; Clecio Roque Bom; Bernardo Fraga; Charles Kilpatrick,,,ml4ps2023.txt
+6,2023,paper,Physics-aware Modeling of an Accelerated Particle Cloud,Emmanuel Goutierre; Hayg Guler; Christelle Bruni; Johanne Cohen; Michele Sebag,,,ml4ps2023.txt
+6,2023,paper,Optimized Dry Cooling for Solar Power Plants,Hansley Narasiah; Ouail Kitouni; Andrea Scorsoglio; Bernd Sturdza; Shawn Hatcher; Dolores Garcia; Matt Kusner,,,ml4ps2023.txt
+6,2023,paper,A Physics-Constrained NeuralODE Approach for Robust Learning of Stiff Chemical Kinetics,Tadbhagya Kumar; Anuj Kumar; Pinaki Pal,,,ml4ps2023.txt
+6,2023,paper,Trick or treat? Evaluating stability strategies in graph network-based simulators,Omer Rochman Sharabi; Gilles Louppe,,,ml4ps2023.txt
+6,2023,paper,Super-Resolution Emulation of Large Cosmological Fields with a 3D Conditional Diffusion Model,Adam Rouhiainen; Michael Gira; Gary Shiu; Kangwook Lee; Moritz Münchmeyer,,,ml4ps2023.txt
+6,2023,paper,Equivariant Networks for Robust Galaxy Morphology Classification,Sneh Pandya; Purvik Patel; Franc O; Jonathan Blazek,,,ml4ps2023.txt
+6,2023,paper,Reduced-order modeling for parameterized PDEs via implicit neural representations,Tianshu Wen; Kookjin Lee; Youngsoo Choi,,,ml4ps2023.txt
+6,2023,paper,Simulation-Based Inference for Detecting Blending in Spectra,Declan McNamara; Jeffrey Regier,,,ml4ps2023.txt
+6,2023,paper,JETLOV: Enhancing Jet Tree Tagging through Neural Network Learning of Optimal LundNet Variables,Mauricio A. Diaz; Giorgio Cerro; Jacan Chaplais; Srinandan Dasmahapatra; Stefano Moretti,,,ml4ps2023.txt
+6,2023,paper,Surrogate Model Training Data for FIDVR-related Voltage Control in Large-scale Power Grids,Tianzhixi Yin; Renke Huang; Ramij Raja Hossain; Qiuhua Huang; Jie Tan; Wenhao Yu,,,ml4ps2023.txt
+6,2023,paper,Investigating the Ability of PINNs To Solve Burgers’ PDE Near Finite-Time BlowUp,Dibyakanti Kumar; Anirbit Mukherjee,,,ml4ps2023.txt
+6,2023,paper,Detection and Segmentation of Ice Blocks in Europa's Chaos Terrain Using Mask R-CNN,Marina Dunn; Conor Nixon; Alyssa Mills; Ahmed Awadallah; Ethan Duncan; John Santerre; Douglas Trent; Andrew Larsen,,,ml4ps2023.txt
+6,2023,paper,Neural Networks vs. Whittaker Smoothing: Advanced Techniques for Scattering Signal Removal in 3D Fluorescence spectra,Aleksandr Zakuskin; Ivan Krylov; Timur Labutin,,,ml4ps2023.txt
+6,2023,paper,A Physics-Informed Variational Autoencoder for Rapid Galaxy Inference and Anomaly Detection,Alex Gagliano; Victoria Villar,,,ml4ps2023.txt
+6,2023,paper,Pythia: A prototype artificial agent for designing optimal gravitational-wave follow-up campaigns,Niharika Sravan; Matthew Graham; Michael Coughlin; Shreya Anand; Tomas Ahumada,,,ml4ps2023.txt
+6,2023,paper,Probabilistic Reconstruction of Dark Matter fields from galaxies using diffusion models,Carolina Cuesta; Yueying Ni; Core Francisco Park; Nayantara Mudur; Victoria Ono,,,ml4ps2023.txt
+6,2023,paper,Predicting the Age of Astronomical Transients from Real-Time Multivariate Time Series,Hali Huang; Daniel Muthukrishna; Prajna Nair; Zimi Zhang; Michael Fausnaugh; Torsha Majumder; Ryan J. Foley; George R. Ricker,,,ml4ps2023.txt
+6,2023,paper,Multiscale Feature Attribution for Outliers,Jeff Shen; Peter Melchior,,,ml4ps2023.txt
+6,2023,paper,Learning Reionization History from Quasars with Simulation-Based Inference,Huanqing Chen; Joshua Speagle; Keir Rogers,,,ml4ps2023.txt
+6,2023,paper,Interpretable Joint Event-Particle Reconstruction at NOvA with Sparse CNNs and Transformers,Alexander Shmakov; Alejandro Yankelevich; Jianming Bian; Pierre Baldi,,,ml4ps2023.txt
+6,2023,paper,SimSIMS: Simulation-based Supernova Ia Model Selection with thousands of latent variables,Konstantin Karchev; Roberto Trotta; Christoph Weniger,,,ml4ps2023.txt
+6,2023,paper,Accelerating Kinetic Simulations of Electrostatic Plasmas with Reduced-Order Modeling,Ping-Hsuan Tsai; Seung Whan Chung; Debojyoti Ghosh; John Loffeld; Youngsoo Choi; Jon Belof,,,ml4ps2023.txt
+6,2023,paper,Sequential Monte Carlo for Detecting and Deblending Objects in Astronomical Images,Tim White; Jeffrey Regier,,,ml4ps2023.txt
+6,2023,paper,DeepSurveySim: Simulation Software and Benchmark Challenges for Astronomical Observation Scheduling,M Voetberg; Brian Nord,,,ml4ps2023.txt
+6,2023,paper,LoDIP: Low-dose phase retrieval with deep image prior,Raunak Manekar; Elisa Negrini; Minh Pham; Daniel Jacobs; Jaideep Srivastava; Stanley Osher; Jianwei Miao,,,ml4ps2023.txt
+6,2023,paper,Forward Gradients for Data-Driven CFD Wall Models,Jan Hueckelheim; Tadbhagya Kumar; Krishnan Raghavan; Pinaki Pal,,,ml4ps2023.txt
+6,2023,paper,Learning an Effective Evolution Equation for Particle-Mesh Simulations Across Cosmologies,Nicolas Payot; Pablo Lemos; Laurence Perreault-Levasseur; Carolina Cuesta; Chirag Modi; Yashar Hezaveh,,,ml4ps2023.txt
+6,2023,paper,Active Learning for Discovering Complex Phase Diagrams with Gaussian Processes,Max Zhu; Jian Yao; Marcus Mynatt; Hubert Pugzlys; Shuyi Li; Qingyuan Zhao; Chunjing Jia,,,ml4ps2023.txt
+6,2023,paper,RACER: Rational Artificial Intelligence Car-following-model Enhanced by Reality,Tianyi Li; Raphael Stern,,,ml4ps2023.txt
+6,2023,paper,Learned integration contour deformation for signal-to-noise improvement in Monte Carlo calculations,William Detmold; Gurtej Kanwar; Yin Lin; Phiala Shanahan; Michael Wagman,,,ml4ps2023.txt
+6,2023,paper,The search for the lost attractor,Mario Pasquato; Syphax Haddad; Pierfrancesco Di Cintio; Alexandre Adam; Noé Dia; Mircea Petrache; Ugo Niccolò Di Carlo; Alessandro Alberto Trani; Laurence Perreault-Levasseur; Yashar Hezaveh; Pablo Lemos,,,ml4ps2023.txt
+6,2023,paper,Field Emulation and Parameter Inference with Diffusion Models,Nayantara Mudur; Carolina Cuesta; Douglas P. Finkbeiner,,,ml4ps2023.txt
+6,2023,paper,Symbolic Machine Learning for High Energy Physics Calculations,Abdulhakim Alnuqaydan; Sergei Gleyzer; Harrison Prosper; Eric Reinhardt; Francois Charton; Neeraj Anand,,,ml4ps2023.txt
+6,2023,paper,"Autoencoding Labeled Interpolator, Inferring Parameters From Image And Image From Parameters",Ali SaraerToosi; Avery Broderick,,,ml4ps2023.txt
+6,2023,paper,Leveraging Deep Learning for Physical Model Bias of Global Air Quality Estimates,Kelsey Doerksen; Yarin Gal; Freddie Kalaitzis; Yuliya Marchetti; Steven Lu; James Montgomery; Kazuyuki Miyazaki; Kevin Bowman,,,ml4ps2023.txt
+6,2023,paper,Towards data-driven models of hadronization,Christian Bierlich; Philip Ilten; Tony Menzo; Stephen Mrenna; Manuel Szewc; Michael K. Wilkinson; Ahmed Youssef; Jure Zupan,,,ml4ps2023.txt
+6,2023,paper,From Plateaus to Progress: Unveiling Training Dynamics of PINNs,Daniel Lengyel; Panos Parpas; Rahil Pandya,,,ml4ps2023.txt
+6,2023,paper,Equivariant Neural Networks for Signatures of Dark Matter Morphology in Strong Lensing Data,Geo Jolly Cheeramvelil; Michael Toomey; Sergei Gleyzer,,,ml4ps2023.txt
+6,2023,paper,Echoes in the Noise: Posterior Samples of Faint Galaxy Surface Brightness Profiles with Score-Based Likelihoods and Priors,Alexandre Adam; Connor Stone; Connor Bottrell; Ronan Legin; Laurence Perreault-Levasseur; Yashar Hezaveh,,,ml4ps2023.txt
+6,2023,paper,Deep Learning Segmentation of Spiral Arms and Bars,Mike Walmsley; Ashley Spindler,,,ml4ps2023.txt
+6,2023,paper,Accelerating Flow Simulations using Online Dynamic Mode Decomposition,Seung Won Suh; Seung Whan Chung; Timo Bremer; Youngsoo Choi,,,ml4ps2023.txt
+6,2023,paper,Sparse 3D Images: Point Cloud or Image methods?,Fernando Torales Acosta; Vinicius Mikuni; Benjamin Nachman; Miguel Arratia; Bishnu Karki; Ryan Milton; Piyush Karande; Aaron Angerami,,,ml4ps2023.txt
+6,2023,paper,Classification under Prior Probability Shift in Simulator-Based Inference: Application to Atmospheric Cosmic-Ray Showers,Alexander Shen; Ann Lee; Luca Masserano; tommaso dorigo; Michele Doro; Rafael Izbicki,,,ml4ps2023.txt
+6,2023,paper,Rare Galaxy Classes Identified In Foundation Model Representations,Mike Walmsley; Anna Scaife,,,ml4ps2023.txt
+6,2023,paper,Understanding and Visualizing Droplet Distributions in Simulations of Shallow Clouds,Justus C. Will; Andrea Jenney; Kara Lamb; Mike Pritchard; Colleen Kaul; Po-Lun Ma; Jacob Shpund; Kyle Pressel; Marcus van Lier-Walqui; Stephan Mandt,,,ml4ps2023.txt
+6,2023,paper,Beyond PID Controllers: PPO with Neuralized PID Policy for Proton Beam Intensity Control in Mu2e,Jerry Yao-Chieh Hu; Chenwei Xu; Aakaash Narayanan; Mattson Thieme; Vladimir Nagaslaev; Mark Austin; Jeremy Arnold; Jose Berlioz; Pierrick Hanlet; Aisha Ibrahim; Dennis Nicklaus; Jovan Mitrevski; Gauri Pradhan; Andrea Saewert; Kiyomi Seiya; Brian Schupbach; Randy Thurman-Keup; Nhan Tran; Rui Shi; Seda Ogrenci; Alexis Maya-Isabelle Shuping; Kyle Hazelwood; Han Liu,,,ml4ps2023.txt
+6,2023,paper,Loss Functionals for Learning Likelihood Ratios,Shahzar Rizvi; Mariel Pettee; Benjamin Nachman,,,ml4ps2023.txt
+6,2023,paper,19 Parameters Is All You Need: Tiny Neural Networks for Particle Physics,Alexander Bogatskiy; Timothy Hoffman; Jan Offermann,,,ml4ps2023.txt
+6,2023,paper,CP-PINNs: Changepoints Detection in PDEs using Physics Informed Neural Networks with Total-Variation Penalty,Zhikang Dong; Pawel Polak,,,ml4ps2023.txt
+6,2023,paper,Self-Driving Telescopes: Autonomous Scheduling of Astronomical Observation Campaigns with Offline Reinforcement Learning,Franco Terranova; M Voetberg; Brian Nord; Amanda Pagul,,,ml4ps2023.txt
+6,2023,paper,High-dimensional and Permutation Invariant Anomaly Detection with Diffusion Generative Models,Vinicius Mikuni; Benjamin Nachman,,,ml4ps2023.txt
+6,2023,paper,Generative Diffusion Models for Lattice Field Theory,Lingxiao Wang; Gert Aarts; Kai Zhou,,,ml4ps2023.txt
+6,2023,paper,Reconstruction of Fields from Sparse Sensing: Differentiable Sensor Placement Enhances Generalization,Agnese Marcato; Daniel O'Malley; Hari Viswanathan; Eric Guiltinan; Javier E. Santos,,,ml4ps2023.txt
+6,2023,paper,Learning Dark Matter Representation from Strong Lensing Images through Self-Supervision,Yashwardhan Deshmukh; Kartik Sachdev; Michael Toomey; Sergei Gleyzer,,,ml4ps2023.txt
+6,2023,paper,Graph Neural Networks for Identifying Protein Reactive Compounds,Victor Hugo Cano Gil; Christopher Rowley,,,ml4ps2023.txt
+6,2023,paper,Towards out-of-distribution generalization: robust networks learn similar representations,Yash Gondhalekar; Sultan Hassan; Naomi Saphra; Sambatra Andrianomena,,,ml4ps2023.txt
+6,2023,paper,Induced Generative Adversarial Particle Transformers,Anni Li; Venkat Krishnamohan; Raghav Kansal; Javier Duarte; Rounak Sen; Steven Tsan; Zhaoyu Zhang,,,ml4ps2023.txt
+6,2023,paper,Lensformer: A Physics-Informed Vision Transformer for Gravitational Lensing,Lucas José Velôso de Souza; Michael Toomey; Sergei Gleyzer,,,ml4ps2023.txt
+6,2023,paper,Self-supervised learning for searching jellyfish galaxies in the ocean of data from upcoming surveys,Yash Gondhalekar; Rafael de Souza; Ana Chies Santos; Carolina Queiroz,,,ml4ps2023.txt
+6,2023,paper,deep-REMAP: Parameterization of Stellar Spectra Using Regularized Multi-Task Learning,Sankalp Gilda,,,ml4ps2023.txt
+6,2023,paper,Bayesian Simulation-based Inference for Cosmological Initial Conditions,Noemi Anau Montel; Florian List; Christoph Weniger,,,ml4ps2023.txt
+6,2023,paper,Autoregressive Transformers for Disruption Prediction in Nuclear Fusion Plasmas,Lucas Spangher; William Arnold; Alexander Spangher; Andrew Maris; Cristina Rea,,,ml4ps2023.txt
+6,2023,paper,CaloFFJORD: High Fidelity Calorimeter Simulation Using Continuous Normalizing Flows,Chirag Furia; Vinicius Mikuni,,,ml4ps2023.txt
+6,2023,paper,Machine learning-assisted nanoscale photoelectrical sensing,Ziyan Zhu; Zhurun (Judy) Ji; Houssam Yassin; Zhi-Xun Shen; Thomas Devereaux,,,ml4ps2023.txt
+6,2023,paper,Emulating deviations from Einstein's General Relativity using conditional GANs,Yash Gondhalekar; Sownak Bose,,,ml4ps2023.txt
+6,2023,paper,Operator SVD with Neural Networks via Nested Low-Rank Approximation,Jongha (Jon) Ryu; Xiangxiang Xu; Hasan Sabri Melihcan Erol; Yuheng Bu; Lizhong Zheng; Gregory Wornell,,,ml4ps2023.txt
+6,2023,paper,Gradient weighted physics-informed neural networks for capturing shocks in porous media flows,Somiya Kapoor; Abhishek Chandra; Taniya Kapoor; Mitrofan Curti,,,ml4ps2023.txt
+6,2023,paper,Physics-Informed Calibration of Aeromagnetic Compensation in Magnetic Navigation Systems using Liquid Time-Constant Networks,Favour Nerrise; Andrew Sosanya; Patrick Neary,,,ml4ps2023.txt
+6,2023,paper,The DL Advocate: Playing the devil’s advocate with hidden systematic uncertainties,Andrey Ustyuzhanin; Andrey Golutvin; Aleksandr Iniukhin; Patrick Owen; Andrea Mauri; Nicola Serra,,,ml4ps2023.txt
+6,2023,paper,MCMC to address model misspecification in Deep Learning classification of Radio Galaxies,Devina Mohan; Anna Scaife,,,ml4ps2023.txt
+6,2023,paper,Application of Zone Method based Physics-Informed Neural Networks in Reheating Furnaces,Ujjal Dutta; Aldo Lipani; Chuan Wang; Yukun Hu,,,ml4ps2023.txt
+6,2023,paper,LEO Satellite Orbit Prediction with Physics Informed Machine Learning,Francesco Alesiani; Makoto Takamoto; Toshio Kamiya; Daisuke Etou,,,ml4ps2023.txt
+6,2023,paper,Physically Accurate Fast Nanophotonic Simulations with Physics Informed Model and Training,Ahmet Onur Dasdemir; Can Dimici; Aykut Erdem; Emir Salih Magden,,,ml4ps2023.txt
+6,2023,paper,Bayesian Imaging for Radio Interferometry with Score-Based Priors,Noé Dia; M. J. Yantovski-Barth; Alexandre Adam; Micah Bowles; Pablo Lemos; Laurence Perreault-Levasseur; Yashar Hezaveh; Anna Scaife,,,ml4ps2023.txt
+6,2023,paper,Virtual EVE: a Deep Learning Model for Solar Irradiance Prediction,Manuel Indaco; Daniel Gass; William Fawcett; Richard Galvez; Paul Wright; Andres Munoz-Jaramillo,,,ml4ps2023.txt
+6,2023,paper,High-Cadence Thermospheric Density Estimation enabled by Machine Learning on Solar Imagery,Shreshth A Malik; James Edward Joseph Walsh; Giacomo Acciarini; Thomas Berger; Atilim Gunes Baydin,,,ml4ps2023.txt
+6,2023,paper,Ultra Fast Transformers on FPGAs for Particle Physics Experiments,Zhixing Jiang; Ziang Yin; Elham E Khoda; Vladimir Loncar; Ekaterina Govorkova; Eric Moreno; Philip Harris; Scott Hauck; Shih-chieh Hsu,,,ml4ps2023.txt
+6,2023,paper,Unleashing the Potential of Fractional Calculus in Graph Neural Networks,Qiyu Kang; Kai Zhao; Qinxu Ding; Feng Ji; Xuhao Li; WENFEI LIANG; Yang Song; Wee Peng Tay,,,ml4ps2023.txt
+6,2023,paper,Approximately-invariant neural networks for quantum many-body physics,Dominik Kufel; Jack Kemp; Norman Yao,,,ml4ps2023.txt
+6,2023,paper,Pseudotime Diffusion,Jacob Moss; Jeremy England; Pietro Lió,,,ml4ps2023.txt
+6,2023,paper,Reinforcement Learning for Ising Model,Yichen Lu; Xiao-Yang Liu,,,ml4ps2023.txt
+6,2023,paper,Reconstructing Free Energy Using Bayesian Thermodynamic Integration,Alexander Lobashev; Mikhail Tamm,,,ml4ps2023.txt
+6,2023,paper,ELUQuant: Event-Level Uncertainty Quantification using Physics-Informed Bayesian Neural Networks with Flow approximated Posteriors - A DIS Study,Cristiano Fanelli; James Giroux,,,ml4ps2023.txt
+6,2023,session,Talks and panels,,,,ml4ps2023.txt
+6,2023,talk,Benefits of Approximate and Partial Equivariance,Shubhendu Trivedi,Talks and panels,,ml4ps2023.txt
+6,2023,talk,Interpretable deep learning for protein modeling,Maria Rodriguez Martinez,Talks and panels,,ml4ps2023.txt
+6,2023,talk,What's missing? A speculative sketch of the future of machine learning and science,Alexander Alemi,Talks and panels,,ml4ps2023.txt
+6,2023,talk,Towards an Astronomical Foundation Model for Stars,Henry Leung,Talks and panels,,ml4ps2023.txt
+6,2023,talk,Physics-consistency of infinite neural networks,Sascha Ranftl,Talks and panels,,ml4ps2023.txt
+6,2023,talk,Differentiable Simulation of a Liquid Argon TPC for High-Dimensional Calibration,Pierre Granger,Talks and panels,,ml4ps2023.txt
+6,2023,talk,Multibasis Encodings in Recurrent Neural Network Wave Functions for Variational Optimization,Wirawat Kokaew,Talks and panels,,ml4ps2023.txt
+6,2023,talk,Hierarchical Cross-entropy Loss for Classification of Astrophysical Transients,V Villar,Talks and panels,,ml4ps2023.txt
+6,2023,talk,"Differentiable, End-to-End Forward Modeling for 21 cm Cosmology: Robust Systematics Error Budgeting and More",Nicholas Kern,Talks and panels,,ml4ps2023.txt
+6,2023,talk,Benchmarking of Fast and Interpretable UF Machine Learning Potentials,Pawan Prakash,Talks and panels,,ml4ps2023.txt
+6,2023,talk,Bayesian multi-band fitting of alerts for kilonovae detection,Biswajit Biswas,Talks and panels,,ml4ps2023.txt
+6,2023,talk,Towards an Astronomical Foundation Model for Stars,Henry Leung,Talks and panels,,ml4ps2023.txt
+6,2023,talk,Combining astrophysical datasets with CRUMB,Fiona Porter,Talks and panels,,ml4ps2023.txt
+6,2023,panel,Panel on inductive biases and interpretability,Shubhendu Trivedi; Anuj Karpatne; Joshua Speagle; Savannah Thais,Talks and panels,,ml4ps2023.txt
+6,2023,panel,Panel on institutional support and funding,Jesse Thaler; Max Welling; John Wu; Sara Hooker,Talks and panels,,ml4ps2023.txt
+6,2023,session,Organizers,,,,ml4ps2023.txt
+6,2023,talk,Organizing committee,Brian Nord (organizer); Atilim Gunes Baydin (organizer); Adji Bousso Dieng (organizer); Emine Kucukbenli (organizer); Siddharth Mishra-Sharma (organizer); Benjamin Nachman (organizer); Kyle Cranmer (organizer); Gilles Louppe (organizer); Savannah Thais (organizer),Organizers,,ml4ps2023.txt
+7,2024,paper,Neural Networks for Dissipative Physics Using Morse-Feshbach Lagrangian,Veera Sundararaghavan; Jeff Simmons; Megna Shah,,,ml4ps2024.txt
+7,2024,paper,OrbNet-Spin: Quantum Mechanics Informed Geometric Deep Learning For Open-shell Systems,Beom Seok Kang; Amin Tavakoli; Vignesh Bhethanabotla; William Goddard; Animashree Anandkumar,,,ml4ps2024.txt
+7,2024,paper,Enhancing Molecular Expressiveness through Multi-View Representations,Indra Priyadarsini S; Seiji Takeda; Lisa Hamada; Hajime Shinohara,,,ml4ps2024.txt
+7,2024,paper,Learning Conformal Field Theory with Symbolic Regression: Recovering the Symbolic Expressions for the Energy Spectrum,Haotian Cao; Garrett Merz; Kyle Cranmer; Gary Shiu,,,ml4ps2024.txt
+7,2024,paper,Physics-informed reduced order model with conditional neural fields,Minji Kim; Tianshu Wen; Kookjin Lee; Youngsoo Choi,,,ml4ps2024.txt
+7,2024,paper,Learning the Evolution of Physical Structure of Galaxies via Diffusion Models,Andrew Lizarraga; Eric Jiang; Jacob Nowack; Yunqi Li; Ying Nian Wu; Bernie Boscoe; Tuan Do,,,ml4ps2024.txt
+7,2024,paper,Simulation-based inference with scattering representations: scattering is all you need,Kiyam Lin; Benjamin Joachimi; Jason McEwen,,,ml4ps2024.txt
+7,2024,paper,"A Platform, Dataset, and Challenge for Uncertainty-Aware Machine Learning",David Rousseau; Wahid Bhimji; Ragansu Chakkappai; Steven Farrell; Aishik Ghosh; Isabelle Guyon; Chris Harris; Elham E Khoda; Benjamin Nachman; Ihsan Ullah; Sascha Diefenbacher; Yuan-Tang Chou; Paolo Calafiura; Yulei Zheng; Jordan Dudley,,,ml4ps2024.txt
+7,2024,paper,Scalable physics-guided data-driven component model reduction for steady Navier-Stokes flow,Seung Whan Chung; Youngsoo Choi; Pratanu Roy; Thomas Roy; Tiras Y. Lin; Du Nguyen; Christopher Hahn; Eric Duoss; Sarah Baker,,,ml4ps2024.txt
+7,2024,paper,Domain-Adaptive ML for Surface Roughness Predictions in Nuclear Fusion,Shashank Galla; Antonios Alexos; Jay Yoo; Junze Liu; Kshitij Bhardwaj; Sean Hayes; Monika Biener; Pierre Baldi; Satish Bukkapatnam; Suhas Bhandarkar,,,ml4ps2024.txt
+7,2024,paper,3D-PDR Orion dataset and NeuralPDR: Neural Ordinary Equations for Photodissociation regions,Gijs Vermariën; Serena Viti; Rahul Ravichandran; Thomas Bisbas,,,ml4ps2024.txt
+7,2024,paper,Tomographic SAR Reconstruction for Forest Height Estimation,Grace Colverd; Jumpei Takami; Laura Schade; Karol Bot; Joseph Alejandro Gallego Mejia,,,ml4ps2024.txt
+7,2024,paper,Similarity-Aware Relative Difference Learning for Improved Molecular Activity Prediction,Karina Zadorozhny; Kangway Chuang; Bharath Sathappan; Ewan Wallace; Vishnu Sresht; Colin Grambow,,,ml4ps2024.txt
+7,2024,paper,Neural network prediction of strong lensing systems with domain adaptation and uncertainty quantification,Shrihan Agarwal; Aleksandra Ciprijanovic; Brian Nord,,,ml4ps2024.txt
+7,2024,paper,Domain adaptation in application to gravitational lens finding,Hanna Parul; Michael Toomey; Pranath Reddy Kumbam; Sergei Gleyzer,,,ml4ps2024.txt
+7,2024,paper,Hybrid Summary Statistics,Lucas Makinen; Ce Sui; Benjamin Wandelt,,,ml4ps2024.txt
+7,2024,paper,The State of Julia for Scientific Machine Learning,Edward Berman; Jacob Ginesin,,,ml4ps2024.txt
+7,2024,paper,PCN: a deep learning approach to jet tagging utilizing novel graph construction methods and Chebyshev graph convolutions,Mihir Relan; Yash Semlani; Krithik Ramesh,,,ml4ps2024.txt
+7,2024,paper,Reinforcement Learning for Control of Non-Markovian Cellular Population Dynamics,Josiah Kratz; Jacob Adamczyk,,,ml4ps2024.txt
+7,2024,paper,Domain Adaptation of Drag Reduction Policy to Partial Measurements,Anton Plaksin; Georgios Rigas,,,ml4ps2024.txt
+7,2024,paper,Efficient Generation of Molecular Clusters with Dual-Scale Equivariant Flow Matching,Akshay Subramanian; Shuhui Qu; Cheol Woo Park; Sulin Liu; Janghwan Lee; Rafael Gomez-Bombarelli,,,ml4ps2024.txt
+7,2024,paper,Learning functional forms of fragmentation functions for hadron production using symbolic regression,Nour Makke; Sanjay Chawla,,,ml4ps2024.txt
+7,2024,paper,Estimating Dark Matter Halo Masses in Simulated Galaxy Clusters with Graph Neural Networks,Nikhil Garuda; John Wu; Dylan Nelson; Annalisa Pillepich,,,ml4ps2024.txt
+7,2024,paper,DiffLense: A Conditional Diffusion Model for Super-Resolution of Gravitational Lensing Data,Pranath Reddy Kumbam; Michael Toomey; Hanna Parul; Sergei Gleyzer,,,ml4ps2024.txt
+7,2024,paper,Flow Annealed Importance Sampling Bootstrap meets Differentiable Particle Physics,Annalena Kofler; Vincent Stimper; Mikhail Mikhasenko; Michael Kagan; Lukas Heinrich,,,ml4ps2024.txt
+7,2024,paper,Reconstruction of Continuous Cosmological Fields from Discrete Tracers with Graph Neural Networks,Yurii Kvasiuk; Jordan Krywonos; Matthew Johnson; Moritz Münchmeyer,,,ml4ps2024.txt
+7,2024,paper,Virtual Reality for Understanding Artificial-Intelligence-driven Scientific Discovery with an Application in Quantum Optics,Philipp Schmidt; Carlos Ruiz-Gonzalez; Sören Arlt; Xuemei Gu; Carla Rodríguez; Mario Krenn,,,ml4ps2024.txt
+7,2024,paper,Robust one-shot spectroscopic multi-component gas mixture detection via randomized smoothing,Mohamed Sy; Emad Al Ibrahim; Aamir Farooq,,,ml4ps2024.txt
+7,2024,paper,Galaxy Dust Maps with Conditional Score Models,Jared Siegel; Peter Melchior,,,ml4ps2024.txt
+7,2024,paper,Data-Driven Reweighting for Monte Carlo Simulations,Ahmed Youssef; Christian Bierlich; Philip Ilten; Tony Menzo; Stephen Mrenna; Manuel Szewc; Michael K. Wilkinson; Jure Zupan,,,ml4ps2024.txt
+7,2024,paper,Improving Flow Matching for Simulation-Based Inference,Janis Fluri; Thomas Hofmann,,,ml4ps2024.txt
+7,2024,paper,Equation-driven Neural Networks for Periodic Quantum Systems,Circe Hsu; Marios Mattheakis; Gabriel R. Schleder; Daniel Larson,,,ml4ps2024.txt
+7,2024,paper,Galaxy Morphology Classification with Counterfactual Explanation,Zhuo Cao; Lena Krieger; Hanno Scharr; Ira Assent,,,ml4ps2024.txt
+7,2024,paper,AP-SVM: Unsupervised Data Cleaning for the LEGEND Experiment,Esteban León; Julieta Gruszko; Aobo Li; Brady Bos; M.A. Schott; John Wilkerson; Reyco Henning; Matthew Busch; Eric Martin; Guadalupe Duran; Jason Chapman,,,ml4ps2024.txt
+7,2024,paper,Learning Physics From Video: Unsupervised Physical Parameter Estimation for Dynamical Systems,Alejandro Garcia; Jan van Gemert; Daan Brinks; Nergis Tomen,,,ml4ps2024.txt
+7,2024,paper,Towards a Reinforcement Learning framework for purely online 3D-molecular structure discovery,Bjarke Hastrup; François Cornet; Tejs Vegge; Arghya Bhowmik,,,ml4ps2024.txt
+7,2024,paper,A perspective on symbolic machine learning in physical sciences,Nour Makke; Sanjay Chawla,,,ml4ps2024.txt
+7,2024,paper,Semi-supervised Super-resolution for Gravitational Lenses with Estimated Degradation Model,Peimeng Guan; Michael Toomey; Sergei Gleyzer,,,ml4ps2024.txt
+7,2024,paper,Exact and approximate error bounds for physics-informed neural networks,Augusto Chantada; Pavlos Protopapas; Luca Gomez Bachar; Susana Landau; Claudia Scóccola,,,ml4ps2024.txt
+7,2024,paper,AI Meets Antimatter: Unveiling Antihydrogen Annihilations,Ashley Ferreira; Mahip Singh; Andrea Capra; Ina Carli; Daniel Quiceno; Wojciech Fedorko; Makoto Fujiwara; Muyan Li; Lars Martin; Yukiya Saito; Gareth Smith; Anqi Xu,,,ml4ps2024.txt
+7,2024,paper,S-KANformer: Enhancing Transformers for Symbolic Calculations in High Energy Physics,Ritesh Bhalerao; Eric Reinhardt; Sergei Gleyzer; Nobuchika Okada; Victor Baules,,,ml4ps2024.txt
+7,2024,paper,Uncertainty Quantification for Martian Surface Spectral Analysis using Bayesian Deep Learning,Mark Hinds; Michael Geyer; Natalie Klein,,,ml4ps2024.txt
+7,2024,paper,Reconstructing Quasar Spectra and Measuring the Ly$\alpha$ Forest with {\sc SpenderQ},ChangHoon Hahn; Satya Gontcho A Gontcho; Peter Melchior,,,ml4ps2024.txt
+7,2024,paper,Neural Posterior Unfolding,Jingjing Pan; Benjamin Nachman; Vinicius Mikuni; Jay Chan; Krish Desai; Fernando Torales Acosta,,,ml4ps2024.txt
+7,2024,paper,Harnessing Loss Decomposition for Long-Horizon Wave Predictions via Deep Neural Networks,Indu Kant Deo; Rajeev Jaiman,,,ml4ps2024.txt
+7,2024,paper,D3PU: Denoising Diffusion Detector Probabilistic Unfolding in High-Energy Physics,Camila Pazos; Shuchin Aeron; Pierre-Hugues Beauchemin; Vincent Croft; Martin Klassen; Taritree Wongjirad,,,ml4ps2024.txt
+7,2024,paper,Digital Discovery of interferometric Gravitational Wave Detectors,Mario Krenn; Yehonathan Drori; Rana Adhikari,,,ml4ps2024.txt
+7,2024,paper,Training Hamiltonian neural networks without backpropagation,Atamert Rahma; Chinmay Datar; Felix Dietrich,,,ml4ps2024.txt
+7,2024,paper,Using Variational Autoencoding to Infer the Masses of Exoplanets Embedded in the Disks of Gas and Dust Orbiting Young Stars,Sayed Mahmud; Ramit Dey; Sayantan Auddy; Neal Turner; Jeffrey Bary,,,ml4ps2024.txt
+7,2024,paper,Machine Learning for Reparameterization of Multi-scale Closures,Hilary Egan; peter ciecielski; hariswaram sitaraman; megan crowley,,,ml4ps2024.txt
+7,2024,paper,Learning Symmetry-Independent Jet Representations via Jet-Based Joint Embedding Predictive Architecture,Subash Katel; Haoyang Li; Zihan Zhao; Javier Duarte,,,ml4ps2024.txt
+7,2024,paper,Super-Resolution without High-Resolution label for Black Hole Simulations,Thomas Helfer; Thomas Edwards; Jessica Dafflon; Kaze W. K. Wong; Matthew Olson,,,ml4ps2024.txt
+7,2024,paper,Accelerated Bayesian parameter estimation and model selection for gravitational waves with normalizing flows,Alicja Polanska; Thibeau Wouters; Peter Pang; Kaze W. K. Wong; Jason McEwen,,,ml4ps2024.txt
+7,2024,paper,Machine learned reconstruction of tsunami waves from sparse observations,Edward McDugald; Darren Engwirda; Arvind Mohan; Agnese Marcato; Javier E. Santos,,,ml4ps2024.txt
+7,2024,paper,Robust Emulator for Compressible Navier-Stokes using Equivariant Geometric Convolutions,Wilson G. Gregory; David W Hogg; Kaze W. K. Wong; Soledad Villar,,,ml4ps2024.txt
+7,2024,paper,BNEM: A Boltzmann Sampler Based on Bootstrapped Noised Energy Matching,RuiKang OuYang; Bo Qiang; José Miguel Hernández-Lobato,,,ml4ps2024.txt
+7,2024,paper,PhysBERT: A Text Embedding Model for Physics Scientific Literature,Thorsten Hellert; Andrea Pollastro; João Montenegro,,,ml4ps2024.txt
+7,2024,paper,Enhancing Cosmological Simulations with Efficient and Interpretable Machine Learning in the Gabor Wavelet Basis,Cooper Jacobus; Leander Thiele; Peter Harrington; Jia Liu; Zarija Lukic,,,ml4ps2024.txt
+7,2024,paper,Diffusion models for lattice gauge field simulations,Qianteng Zhu; Gert Aarts; Wei Wang; Kai Zhou; Lingxiao Wang,,,ml4ps2024.txt
+7,2024,paper,3D Cloud reconstruction through geospatially-aware Masked Autoencoders,Stella Girtsou; Emiliano Diaz; Lilli Freischem; Joppe Massant; Kyriaki-Margarita Bintsi; Giuseppe Castiglione; William Jones; Michael Eisinger; J. Emmanuel Johnson; Anna Jungbluth,,,ml4ps2024.txt
+7,2024,paper,Uncertainty quantification for fast reconstruction methods using augmented equivariant bootstrap: Application to radio interferometry,Mostafa Cherif; Tobías I. Liaudat; Jonathan Kern; Christophe Kervazo; Bobin,,,ml4ps2024.txt
+7,2024,paper,GFlowNets for Hamiltonian decomposition in groups of compatible operators,Rodrigo Vargas-Hernandez; Isaac L. Huidobro-Meezs; Dai; Guillaume Rabusseau,,,ml4ps2024.txt
+7,2024,paper,Harnessing Machine Learning for Single-Shot Measurement of Free Electron Laser Pulse Power,Till Korten; Vladimir Rybnikov; Mathias Vogt; Juliane Roensch-Schulenburg; Peter Steinbach; Najmeh Mirian,,,ml4ps2024.txt
+7,2024,paper,Discovering How Ice Crystals Grow Using NODE's and Symbolic Regression,Kara Lamb; Jerry Harrington,,,ml4ps2024.txt
+7,2024,paper,Loss function to optimise signal significance in particle physics,Jai Bardhan; Cyrin Neeraj; Subhadip Mitra; Tanumoy Mandal,,,ml4ps2024.txt
+7,2024,paper,Sharing Space: A Survey-agnostic Variational Autoencoder for Supernova Science,Kaylee de Soto; Ana Sofia Uzsoy; V Villar,,,ml4ps2024.txt
+7,2024,paper,Two-Stage Coefficient Estimation in Symbolic Regression for Scientific Discovery,Masahiro Negishi; Yoshitomo Matsubara; Naoya Chiba; Ryo Igarashi; Yoshitaka Ushiku,,,ml4ps2024.txt
+7,2024,paper,Transforming Simulation to Data Without Pairing,Eli Gendreau-Distler; Luc Le Pottier; Haichen Wang,,,ml4ps2024.txt
+7,2024,paper,Correcting misspecified score-based priors for inverse problems: An application to strong gravitational lensing,Gabriel Missael Barco; Alexandre Adam; Connor Stone; Yashar Hezaveh; Laurence Perreault-Levasseur,,,ml4ps2024.txt
+7,2024,paper,Joint cosmological parameter inference and initial condition reconstruction with Stochastic Interpolants,Carolina Cuesta; Adrian Bayer; Michael Albergo; Siddharth Mishra-Sharma; Chirag Modi; Daniel Eisenstein,,,ml4ps2024.txt
+7,2024,paper,Reconstructing dissipative dynamical systems from spatially and temporally sparse sensors,Alex Guo; Galen Craven; Javier E. Santos; Charles Young,,,ml4ps2024.txt
+7,2024,paper,GraphNeT 2.0 - A Deep Learning Library for Neutrino Telescopes,Rasmus Ørsøe; Aske Rosted,,,ml4ps2024.txt
+7,2024,paper,"Data-Driven, Parameterized Reduced-order Models for Predicting Distortion in Metal 3D Printing",Indu Kant Deo; Youngsoo Choi; Saad Khairallah; Alexandre Reikher; Maria Strantza,,,ml4ps2024.txt
+7,2024,paper,Port-Hamiltonian Neural Networks for Learning Coupled Systems and Their Interactions,Razmik A. Khosrovian; Takaharu Yaguchi; Takashi Matsubara,,,ml4ps2024.txt
+7,2024,paper,Neural Embeddings Evolve as Interacting Particles,Rohan Mehta; Ziming Liu; Max Tegmark,,,ml4ps2024.txt
+7,2024,paper,Learning Fluid-Directed Rigid Body Control,Kārlis Freivalds; Oskars Teikmanis; Laura Leja; Saltanovs Rodions; Ralfs Āboliņš,,,ml4ps2024.txt
+7,2024,paper,Path-minimizing Latent ODEs as Inference Models,Matt Sampson; Peter Melchior,,,ml4ps2024.txt
+7,2024,paper,Dyson Brownian motion and random matrix dynamics of weight matrices during learning,Gert Aarts; Ouraman Hajizadeh; Biagio Lucini; Chanju Park,,,ml4ps2024.txt
+7,2024,paper,Bayesian Deconvolution of Astronomical Images with Diffusion Models: Quantifying Prior-Driven Features in Reconstructions,Alessio Spagnoletti; Marc Huertas-Company; Alexandre Boucaud; Wassim Kabalan; Biswajit Biswas,,,ml4ps2024.txt
+7,2024,paper,TELD: Trajectory-Level Langevin Dynamics for Versatile Constrained Sampling,Magnus Petersen; Gemma Roig; Roberto Covino,,,ml4ps2024.txt
+7,2024,paper,Point cloud diffusion models for the Electron-Ion Collider,Fernando Torales Acosta; Vinicius Mikuni; Felix Ringer; Nobuo Sato; Richard Whitehill,,,ml4ps2024.txt
+7,2024,paper,Generation and Human-Expert Evaluation of Interesting Research Ideas using Knowledge Graphs and Large Language Models,Xuemei Gu; Mario Krenn,,,ml4ps2024.txt
+7,2024,paper,Geometry-aware PINNs for Turbulent Flow Prediction,Shinjan Ghosh; Julian Busch; Georgia Olympia Brikis; Biswadip Dey,,,ml4ps2024.txt
+7,2024,paper,Real-time Position Reconstruction for the KamLAND-Zen Experiment using Hardware-AI Co-design,Alexander Migala; Eugene Ku; Zepeng Li; Aobo Li,,,ml4ps2024.txt
+7,2024,paper,fBm-Based Generative Inpainting for the Reconstruction of Chromosomal Distances,Alexander Lobashev; Dmitry Guskov; Kirill Polovnikov,,,ml4ps2024.txt
+7,2024,paper,"Automated discovery of large-scale, noise-robust experimental designs in super-resolution microscopy",Carla Rodríguez; Sören Arlt; Leonhard Möckl; Mario Krenn,,,ml4ps2024.txt
+7,2024,paper,Climate PAL: Climate Analysis through Conversational AI,Sonia Cromp; Behrad Rabiei; Maxwell Elling; Alexander J. Herron; Michael Hendrickson,,,ml4ps2024.txt
+7,2024,paper,MRI Parameters Mapping via Variational Inference,Moucheng Xu; Yukun Zhou; Tobias Goodwin-Allcock; Kimia Firoozabadi; Joseph Jacob; Daniel Alexander; Paddy Slator,,,ml4ps2024.txt
+7,2024,paper,Learning Pore-scale Multi-phase Flow from Experimental Data with Graph Neural Network,Yuxuan Gu; Catherine Spurin; Gege Wen,,,ml4ps2024.txt
+7,2024,paper,FB-HyDON: Parameter-Efficient Physics-Informed Operator Learning of Complex PDEs via Hypernetwork and Finite Basis Domain Decomposition,Milad Ramezankhani; Rishi Parekh; Anirudh Deodhar; Dagnachew Birru,,,ml4ps2024.txt
+7,2024,paper,CODES: Benchmarking Coupled ODE Surrogates,Robin Janssen; Immanuel Sulzer; Tobias Buck,,,ml4ps2024.txt
+7,2024,paper,First High-Resolution Galaxy Simulations Accelerated by a 3D Surrogate Model for Supernovae,Keiya Hirashima; Kana Moriwaki; Michiko Fujii; Yutaka Hirai; Takayuki Saitoh; Junichiro Makino; Ulrich Steinwandel; Shirley Ho,,,ml4ps2024.txt
+7,2024,paper,Multidimensional Deconvolution with Profiling,Huanbiao Zhu; Mikael Kuusela; Larry Wasserman; Benjamin Nachman; Krish Desai; Vinicius Mikuni,,,ml4ps2024.txt
+7,2024,paper,ChemLit-QA: A human evaluated dataset for chemistry RAG tasks,Geemi Wellawatte; Philippe Schwaller; Huixuan Guo; Marta Brucka; Anna Borisova; Matthew Hart; Magdalena Lederbauer,,,ml4ps2024.txt
+7,2024,paper,Embedding Theoretical Baselines For Satellite Force Estimations,Benjamin Y. J. Wong; Sai Ramesh; Boo Cheong Khoo,,,ml4ps2024.txt
+7,2024,paper,Evaluating Sparse Galaxy Simulations via Out-of-Distribution Detection and Amortized Bayesian Model Comparison,Lingyi Zhou; Stefan Radev; William H. Oliver; Aura Obreja; Zehao Jin; Tobias Buck,,,ml4ps2024.txt
+7,2024,paper,RoBo6: Standardized MMT Light Curve Dataset for Rocket Body Classification,Daniel Kyselica; Marek Suppa; Jiří Šilha; Roman Ďurikovič,,,ml4ps2024.txt
+7,2024,paper,CURIE: Evaluating LLMs on Multitask Scientific Long-Context Understanding and Reasoning,Hao Cui; Zahra Shamsi; Xuejian Ma; Gowoon Cheon; Shutong Li; Maria Tikhanovskaya; Nayantara Mudur; Martyna Plomecka; Peter Norgaard; Paul Raccuglia; Victor V. Albert; Yasaman Bahri; Pranesh Srinivasan; Haining Pan; Philippe Faist; Brian Rohr; Michael Statt; Dan Morris; Drew Purves; Elise Kleeman; Ruth Alcantara; Matthew Abraham; Muqthar Mohammad; Ean Phing VanLee; Chenfei Jiang; Elizabeth Dorfman; Eun-Ah Kim; Michael Brenner; Sameera Ponda; Subhashini Venugopalan,,,ml4ps2024.txt
+7,2024,paper,Neural 3D Reconstruction of 21-cm Tomographic Data,Nashwan Sabti; Ram Purandhar Reddy Sudha; Julian Muñoz; Siddharth Mishra-Sharma; Taewook Youn,,,ml4ps2024.txt
+7,2024,paper,Bumblebee: Foundational Model for Particle Physics Discovery,Andrew Wildridge; Jack Rodgers; Mia Liu; Yao Yao; Andreas Jung; Ethan Colbert,,,ml4ps2024.txt
+7,2024,paper,From particle clouds to tokens: building foundation models for particle physics,Joschka Birk; Anna Hallin; Gregor Kasieczka,,,ml4ps2024.txt
+7,2024,paper,A method for identifying causality in the response of nonlinear dynamical systems,Joseph Massingham; Ole Nielsen; Tore Butlin,,,ml4ps2024.txt
+7,2024,paper,LLM Enhanced Bayesian Optimization for Scientific Applications like Fusion,Sahand Ghorbanpour; Ricardo Luna Gutierrez; Vineet Gundecha; Desik Rengarajan; Ashwin Ramesh Babu; Soumyendu Sarkar,,,ml4ps2024.txt
+7,2024,paper,PolarBERT: A Foundation Model for IceCube,Inar Timiryasov; Jean-Loup Tastet; Oleg Ruchayskiy,,,ml4ps2024.txt
+7,2024,paper,Product Manifold Machine Learning for Physics,Nate Woodward; Sangeon Park; Gaia Grosso; Jeffrey Krupa; Philip Harris,,,ml4ps2024.txt
+7,2024,paper,Differentiable Conservative Radially Symmetric Fluid Simulations and Stellar Winds $\circ$ jf1uids,Leonard Storcks; Tobias Buck,,,ml4ps2024.txt
+7,2024,paper,DYffCast: Regional Precipitation Nowcasting Using IMERG Satellite Data. A case study over South America,Daniel Seal; Rossella Arcucci; Salva Rühling Cachay; César Quilodrán-Casas,,,ml4ps2024.txt
+7,2024,paper,Synax: A Differentiable and GPU-accelerated Synchrotron Simulation Package,Kangning Diao; Zequn Li; Richard Grumitt; Yi Mao,,,ml4ps2024.txt
+7,2024,paper,Transfer Learning in Materials Informatics: structure-property relationships through minimal but highly informative multimodal input,Dario Massa; Grzegorz Kaszuba; Stefanos Papanikolaou; Piotr Sankowski,,,ml4ps2024.txt
+7,2024,paper,Variational Loss Landscapes for Periodic Orbits,Leo Yao; Ziming Liu; Max Tegmark,,,ml4ps2024.txt
+7,2024,paper,Learning Locally Adaptive Metrics that Enhance Structural Representation with LAMINAR,Christian Kleiber; William H. Oliver; Tobias Buck,,,ml4ps2024.txt
+7,2024,paper,Explicit and data-Efficient Encoding via Gradient Flow,Kyriakos Flouris; Anna Volokitin; Gustav Bredell; Ender Konukoglu,,,ml4ps2024.txt
+7,2024,paper,Which bits went where? Past and future transfer entropy decomposition with the information bottleneck,Kieran Murphy; Zhuowen Yin; Danielle S Bassett,,,ml4ps2024.txt
+7,2024,paper,Fast GPU-Powered and Auto-Differentiable Forward Modeling of IFU Data Cubes,Ufuk Çakır; Anna Schaible; Tobias Buck,,,ml4ps2024.txt
+7,2024,paper,Cosmological super-resolution of the 21-cm signal,Simon Pochinda; Jiten Dhandha; Anastasia Fialkov; Eloy de Lera Acedo,,,ml4ps2024.txt
+7,2024,paper,Diffusion-Based Inpainting of Corrupted Spectrogram,Mahsa Massoud; Reyhane Askari Hemmat; Kai-Feng Chen; Jiakun Liu; Siamak Ravanbakhsh,,,ml4ps2024.txt
+7,2024,paper,Uncertainty-Penalized Bayesian Information Criterion for Parametric Partial Differential Equation Discovery,Pongpisit Thanasutives; Ken-ichi Fukui,,,ml4ps2024.txt
+7,2024,paper,Testing Uncertainty of Large Language Models for Physics Knowledge and Reasoning,Elizaveta Reganova; Peter Steinbach,,,ml4ps2024.txt
+7,2024,paper,Normalising Flow for Joint Cosmological Analysis,Arrykrishna Mootoovaloo; David Alonso; Jaime Ruiz-Zapatero; Carlos Garcia-Garcia,,,ml4ps2024.txt
+7,2024,paper,Dynamic Curriculum Regularization for Enhanced Training of Physics-Informed Neural Networks,Callum Duffy; Gergana V Velikova,,,ml4ps2024.txt
+7,2024,paper,Inferring Stability Properties of Chaotic Systems on Autoencoders’ Latent Spaces,Elise Özalp; Luca Magri,,,ml4ps2024.txt
+7,2024,paper,A neural surrogate solver for radiation transfer,Aleksei Sorokin; Xiaoyi Lu; Yi Wang,,,ml4ps2024.txt
+7,2024,paper,Meta-Learned Bayesian Optimization for Energy Yield in Inertial Confinement Fusion,Vineet Gundecha; Ricardo Luna Gutierrez; Sahand Ghorbanpour; Desik Rengarajan; Rahman Ejaz; Varchas Gopalaswamy; Riccardo Betti; Soumyendu Sarkar,,,ml4ps2024.txt
+7,2024,paper,Towards Commercialization of Tokamaks: Time Series Viewmakers for Robust Disruption Prediction,Dhruva Chayapathy; Tavis Siebert; Akshata Kishore Moharir; Lucas Spangher; Om Patil; Cristina Rea,,,ml4ps2024.txt
+7,2024,paper,Zephyr quantum-assisted hierarchical Calo4pQVAE for particle-calorimeter interactions,Ian Lu; Hao Jia; Sebastian Gonzalez; Deniz Sogutlu; J. Quetzalcoatl Toledo-Marin; Sehmimul Hoque; Abhishek Abhishek; Colin Gay; Roger Melko; Eric Paquet; Geoffrey Fox; Maximilian Swiatlowski; Wojciech Fedorko,,,ml4ps2024.txt
+7,2024,paper,CASBI – Chemical Abundance Simulation-Based Inference for Galactic Archeology,Giuseppe Viterbo; Tobias Buck,,,ml4ps2024.txt
+7,2024,paper,Symbolic regression for precision LHC physics,Manuel Morales Alvarado; Josh Bendavid; Daniel Conde; Veronica Sanz; Maria Ubiali,,,ml4ps2024.txt
+7,2024,paper,Explainable Deep Learning Framework for SERS Bio-quantification,Jihan K. Zaki; Jakub Tomasik; Sabine Bahn; Jade McCune; Pietro Lió; Oren Scherman,,,ml4ps2024.txt
+7,2024,paper,Topological data analysis of large swarming dynamics,Yoh-ichi Mototake; Shinichi Ishida; Norihiro Maruyama; Takashi Ikegami,,,ml4ps2024.txt
+7,2024,paper,Higher-order cumulants in diffusion models,Gert Aarts; Ntiaa Entin Habibi; Lingxiao Wang; Kai Zhou,,,ml4ps2024.txt
+7,2024,paper,Galaxy Formation and Evolution via Phase-temporal Clustering with FuzzyCat $\circ$ AstroLink,William H. Oliver; Tobias Buck,,,ml4ps2024.txt
+7,2024,paper,DeepUQ: A Systematic Comparison of Aleatoric Uncertainties from Deep Learning Methods,Becky Nevin; Brian Nord; Aleksandra Ciprijanovic,,,ml4ps2024.txt
+7,2024,paper,Fine-tuning Foundation Models for Molecular Dynamics: A Data-Efficient Approach with Random Features,Pietro Novelli; Luigi Bonati; Pedro J. Buigues; Giacomo Meanti; Lorenzo Rosasco; Michele Parrinello; Massimiliano Pontil,,,ml4ps2024.txt
+7,2024,paper,Deep Multimodal Representation Learning for Stellar Spectra,Tobias Buck; Christian Schwarz,,,ml4ps2024.txt
+7,2024,paper,WOTAN: Weakly-supervised Optimal Transport Attention-based Noise Mitigation,Nathan Suri; Vinicius Mikuni; Benjamin Nachman,,,ml4ps2024.txt
+7,2024,paper,Multi-Wavelength Analysis of Kilonova Associated with GRB 230307A: Accelerated Parameter Estimation and Model Selection Through Likelihood-Free Inference,P. Darc; Clecio Roque Bom; Gabriel Teixeira; Charles Kilpatrick; Nora Sherman; Marcelo Portes de Albuquerque; Paulo Russano,,,ml4ps2024.txt
+7,2024,paper,A Physics-Informed Autoencoder-NeuralODE Framework (Phy-ChemNODE) for Learning Complex Fuel Combustion Kinetics,Tadbhagya Kumar; Pinaki Pal; Anuj Kumar,,,ml4ps2024.txt
+7,2024,paper,Integrating Generative and Physics-Based Models for Ptychographic Imaging with Uncertainty Quantification,Canberk Ekmekci; Tekin Bicer; Zichao Wendy Di; Junjing Deng; Mujdat Cetin,,,ml4ps2024.txt
+7,2024,paper,History-Matching of Imbibition Flow in Multiscale Fractured Porous Media Using Physics-Informed Neural Networks (PINNs),Jassem Abbasi; Ben Moseley; Takeshi Kurotori; Ameya Jagtap; Anthony Kovscek; Aksel Hiorth; Pål Andersen,,,ml4ps2024.txt
+7,2024,paper,Reconstructing micro-magnetic vector fields based on topological charge distributions via generative neural network systems,Kyra Klos; Jan Disselhoff; Karin Everschor-Sitte; Friederike Schmid,,,ml4ps2024.txt
+7,2024,paper,Physics-informed Discovery of State Variables in Second-Order and Hamiltonian Systems,Félix Chavelli; Zi-Yu Khoo; Dawen Wu; Jonathan Sze Choong Low; Stéphane Bressan,,,ml4ps2024.txt
+7,2024,paper,Systematic Uncertainties and Data Complexity in Normalizing Flows,Sandip Roy; Yonatan Kahn; Jessie Shelton; Victoria Tiki,,,ml4ps2024.txt
+7,2024,paper,Fast probabilistic galaxy field generation with diffusion models,Tanner Sether; Elena Giusarma; Mauricio Reyes Hurtado,,,ml4ps2024.txt
+7,2024,paper,Using transfer learning to improve the generalization of machine learning models for photometric redshift estimation,Jonathan Soriano; Srinath Saikrishnan; Vikram Seenivasan; Bernie Boscoe; Jack Singal; Tuan Do,,,ml4ps2024.txt
+7,2024,paper,Multimodal multi-output ordinal regression for discovering gravitationally-lensed transients,Nicolò Oreste Pinciroli Vago; Piero Fraternali,,,ml4ps2024.txt
+7,2024,paper,Gaussian Processes for Probabilistic Estimates of Earthquake Ground Shaking: A 1-D Proof-of-Concept,Sam A. Scivier; Tarje Nissen-Meyer; Paula Koelemeijer; Atilim Gunes Baydin,,,ml4ps2024.txt
+7,2024,paper,Physics-based Differentiable X-ray Rendering Improves Unsupervised 3D CBCT Reconstruction,Mohammadhossein Momeni; Vivek Gopalakrishnan; Neel Dey; Polina Golland; Sarah Frisken,,,ml4ps2024.txt
+7,2024,paper,Towards Using Large Language Models and Deep Reinforcement Learning for Inertial Fusion Energy,Vadim Elisseev; Massimiliano Esposito; James Sexton,,,ml4ps2024.txt
+7,2024,paper,Shaping Flames with Differentiable Physics Simulations,Laura Leja; Kārlis Freivalds; Oskars Teikmanis,,,ml4ps2024.txt
+7,2024,paper,Jrystal: A JAX-based Differentiable Density Functional Theory Framework for Materials,Tianbo Li; Zekun Shi; Stephen Dale; Giovanni Vignale; Min Lin,,,ml4ps2024.txt
+7,2024,paper,Towards long rollout of neural operators with local attention and flow matching-inspired correction: An example in frontal polymerization PDEs,Pengfei Cai; Sulin Liu; Qibang Liu; Philippe Geubelle; Rafael Gomez-Bombarelli,,,ml4ps2024.txt
+7,2024,paper,LensPINN: Physics Informed Neural Network for Learning Dark Matter Morphology in Lensing,Ashutosh Ojha; Sergei Gleyzer; Michael Toomey; Pranath Reddy Kumbam,,,ml4ps2024.txt
+7,2024,paper,Diffusion-Based Inverse Solver on Function Spaces With Applications to PDEs,Abbas Mammadov; Julius Berner; Kamyar Azizzadenesheli; Jong Chul Ye; Animashree Anandkumar,,,ml4ps2024.txt
+7,2024,paper,Dissipativity-Informed Learning for Chaotic Dynamical Systems with Attractor Characterization,Sunbochen Tang; Themis Sapsis; Navid Azizan,,,ml4ps2024.txt
+7,2024,paper,Taylor Mode Neural Operators: Enhancing Computational Efficiency in Physics-Informed Neural Operators,Anas Jnini; Flavio Vella,,,ml4ps2024.txt
+7,2024,paper,GeoWavelets: Spherical Wavelets for Fair Implicit Representations of Earth Data,Daniel Cai; Randall Balestriero,,,ml4ps2024.txt
+7,2024,paper,Uncertainty Quantification From Scaling Laws in Deep Neural Networks,Ibrahim Elsharkawy; Yonatan Kahn; Benjamin Hooberman,,,ml4ps2024.txt
+7,2024,paper,SE(3) Equivariant Topologies for Structure-based Drug Discovery,Alvaro Prat; Roy Tal Dew; Hisham Aty; Aurimas Pabrinkis; Orestis Bastas; Tanya Paquet; Gintautas Kamuntavicius; Roy Tal,,,ml4ps2024.txt
+7,2024,paper,Learning dictionaries of New Physics with sparse local kernels,Gaia Grosso; Philip Harris; Ekaterina Govorkova; Eric Moreno; Ryan Raikman,,,ml4ps2024.txt
+7,2024,paper,Constrained Deep Learning Models Optimize Unmanned Underwater Vehicle Control Systems,Brian Zhou; Kamal Viswanath; Jason Geder,,,ml4ps2024.txt
+7,2024,paper,Mean-Field Simulation-Based Inference for Cosmological Initial Conditions,Oleg Savchenko; Florian List; Noemi Anau Montel; Christoph Weniger; Guillermo Franco Abellán,,,ml4ps2024.txt
+7,2024,paper,AICircuit: A Multi-Level Dataset and Benchmark for AI-Driven Analog Integrated Circuit Design,Asal Mehradfar; Xuzhe Zhao; Yue Niu; Sara Babakniya; Mahdi Alesheikh; Hamidreza Aghasi; Salman Avestimehr,,,ml4ps2024.txt
+7,2024,paper,Constrained Synthesis with Projected Diffusion Models,Jacob K Christopher; Stephen Baek; Nando Fioretto,,,ml4ps2024.txt
+7,2024,paper,MATEY: multiscale adaptive foundation models for spatiotemporal physical systems,Pei Zhang; M. Laiu; Matthew Norman; Doug Stefanski; John Gounley,,,ml4ps2024.txt
+7,2024,paper,Neural rendering enables dynamic tomography,Ivan Grega; Will Whitney; Vikram Deshpande,,,ml4ps2024.txt
+7,2024,paper,A machine learning approach to duality in statistical physics,Prateek Gupta; Andrea Ferrari; Nabil Iqbal,,,ml4ps2024.txt
+7,2024,paper,Interpreting Multi-band Galaxy Observations with Large Language Model-Based Agents,Zechang Sun; Yuan-Sen Ting; Yaobo Liang; Nan Duan; Song Huang; Zheng Cai,,,ml4ps2024.txt
+7,2024,paper,No Location Left Behind: Introducing the Fairness Assessment for Implicit Representations of Earth Data,Daniel Cai; Randall Balestriero,,,ml4ps2024.txt
+7,2024,paper,PICL: Learning to Incorporate Physical Information When Only Coarse-Grained Data is Available,Haodong Feng; Yue Wang; Dixia Fan,,,ml4ps2024.txt
+7,2024,paper,Quantum Wasserstein Compilation: Unitary Compilation using the Quantum Earth Mover's Distance,Marvin Richter; Abhishek Dubey; Axel Plinge; Christopher Mutschler; Daniel Scherer; Michael Hartmann,,,ml4ps2024.txt
+7,2024,paper,Randomized reward redistribution for HPGe waveform classification under weakly-supervised learning setup,Sonata Simonaitis-Boyd; Aobo Li,,,ml4ps2024.txt
+7,2024,paper,Unpaired Translation of Point Clouds for Modeling Detector Response,Mingyang Li; Curtis Hunt; Michelle Kuchera; Raghuram Ramanujan; Yassid Ayyad; Adam Anthony,,,ml4ps2024.txt
+7,2024,paper,Can KANs (re)discover predictive models for Direct-Drive Laser Fusion?,Rahman Ejaz; Varchas Gopalaswamy; Aarne Lees; Riccardo Betti; Christopher Kanan,,,ml4ps2024.txt
+7,2024,paper,Conditional Diffusion Models for Generating Images of SDSS-Like Galaxies,Mikaeel Yunus; John Wu; Timothy Heckman; Benne Holwerda,,,ml4ps2024.txt
+7,2024,paper,Driven Graph Network-Based Simulators,Franciszek Szewczyk; Gilles Louppe; Matthia Sabatelli,,,ml4ps2024.txt
+7,2024,paper,Uncertainty Quantification for Surface Ozone Emulators using Deep Learning,Kelsey Doerksen; Yuliya Marchetti; James Montgomery; Yarin Gal; Freddie Kalaitzis; Kazuyuki Miyazaki; Kevin Bowman; Steven Lu,,,ml4ps2024.txt
+7,2024,paper,Towards Agentic AI on Particle Accelerators,Antonin Sulc; Thorsten Hellert; Raimund Kammering; Hayden Hoschouer; Jason St. John,,,ml4ps2024.txt
+7,2024,paper,Hamiltonian Learning using Machine Learning Models Trained with Continuous Measurements,Amit Rege; Kristopher Tucker; Conor Smith; Claire Monteleoni,,,ml4ps2024.txt
+7,2024,paper,Efficient and Unbiased Sampling of Boltzmann Distributions via Consistency Models,Fengzhe Zhang; Jiajun He; Laurence Midgley; Javier Antorán; José Miguel Hernández-Lobato,,,ml4ps2024.txt
+7,2024,paper,Meta-Designing Quantum Experiments with Language Models,Sören Arlt; Haonan Duan; Felix Li; Sang Michael Xie; Yuhuai Wu; Mario Krenn,,,ml4ps2024.txt
+7,2024,paper,Amortizing intractable inference in diffusion models for Bayesian inverse problems,Siddarth Venkatraman; Moksh Jain; Luca Scimeca; Minsu Kim; Marcin Sendera; Mohsin Hasan; Luke Rowe; Sarthak Mittal; Pablo Lemos; Emmanuel Bengio; Alexandre Adam; Jarrid Rector-Brooks; Yashar Hezaveh; Laurence Perreault-Levasseur; Yoshua Bengio; Glen Berseth; Nikolay Malkin,,,ml4ps2024.txt
+7,2024,paper,Evidential deep learning for probabilistic modelling of extreme storm events,Ayush Khot; Xihaier Luo; Ai Kagawa; Shinjae Yoo,,,ml4ps2024.txt
+7,2024,paper,Score-based models for 1/f correlated noise correction in James Webb Space Telescope spectral data,Salma Salhi; Alexandre Adam; Loic Albert; Rene Doyon; Laurence Perreault-Levasseur,,,ml4ps2024.txt
+7,2024,paper,Physics-guided Optimization of Photonic Structures using Denoising Diffusion Probabilistic Models,Dongjin Seo; Soobin Um; Sangbin Lee; Jong Chul Ye; Haejun Chung,,,ml4ps2024.txt
+7,2024,paper,Generation of Air Shower Images for Imaging Air Cherenkov Telescopes using Diffusion Models,Christian Elflein; Stefan Funk; Jonas Glombitza; Vinicius Mikuni; Benjamin Nachman; Lark Wang,,,ml4ps2024.txt
+7,2024,paper,Clifford Flows,Francesco Alesiani; Takashi Maruyama,,,ml4ps2024.txt
+7,2024,paper,Scalable nonlinear manifold reduced order model for dynamical systems,Ivan Zanardi; Alejandro N. Diaz; Seung Whan Chung; Marco Panesi; Youngsoo Choi,,,ml4ps2024.txt
+7,2024,paper,ClariPhy: Physics-Informed Image Deblurring with Transformers for Hydrodynamic Instability Analysis,Shai Stamler-Grossman; Nadav Schneider; Gershon Hanoch; Gal Oren,,,ml4ps2024.txt
+7,2024,paper,Convolutional Vision Transformer for Cosmology Parameter Inference,Yash Gondhalekar; Kana Moriwaki,,,ml4ps2024.txt
+7,2024,paper,PINNfluence: Influence Functions for Physics-Informed Neural Networks,Jonas Naujoks; Aleksander Krasowski; Moritz Weckbecker; Thomas Wiegand; Sebastian Lapuschkin; Wojciech Samek; René P. Klausen,,,ml4ps2024.txt
+7,2024,paper,Speak so a physicist can understand you! TetrisCNN for detecting phase transitions and order parameters,Kacper Cybiński; James Enouen; Antoine Georges; Anna Dawid,,,ml4ps2024.txt
+7,2024,paper,Interpreting Transformers for Jet Tagging,Aaron Wang; Abhijith Gandrakota; Elham E Khoda; Vivekanand Gyanchand Sahu; Javier Duarte; Priyansh Bhatnagar; Jennifer Ngadiuba,,,ml4ps2024.txt
+7,2024,paper,Deep Learning Based Superconductivity Prediction and Experimental Tests,Daniel Kaplan; Adam Zheng; Joanna Blawat; Rongying Jin; Viktor Oudovenko; Gabriel Kotliar; Weiwei Xie; Anirvan Sengupta,,,ml4ps2024.txt
+7,2024,paper,Emulation and Assessment of Gradient-Based Samplers in Cosmology,Arrykrishna Mootoovaloo; David Alonso; Jaime Ruiz-Zapatero; Carlos Garcia-Garcia,,,ml4ps2024.txt
+7,2024,paper,Unsupervised Physics-Informed Super-Resolution of Strong Lensing Images for Sparse Datasets,Anirudh Shankar; Michael Toomey; Sergei Gleyzer,,,ml4ps2024.txt
+7,2024,paper,"A Poisson-process AutoDecoder for Astrophysical, Time-variable, X-ray Sources",Yanke Song; V Villar; Rafael Martínez-Galarza,,,ml4ps2024.txt
+7,2024,paper,Graph rewiring for long range-aware protein learning,Ali Hariri; Pierre Vandergheynst,,,ml4ps2024.txt
+7,2024,paper,Evolutionary and Transformer based methods for Symbolic Regression,Samyak Jha; Sergei Gleyzer; Eric Reinhardt; Victor Baules; Francois Charton; Nobuchika Okada,,,ml4ps2024.txt
+7,2024,paper,Open-Source Molecular Processing Pipeline for Generating Molecules,Shreyas V; Jose Siguenza; Karan Bania; Bharath Ramsundar,,,ml4ps2024.txt
+7,2024,paper,Hybrid Prior Wavelet Flow For Extragalactic Foreground Simulations,Matiwos Mebratu; W.L. Wu,,,ml4ps2024.txt
+7,2024,paper,Toward Model-Agnostic Detection of New Physics Using Data-Driven Signal Regions,Soheun Yi; John Alison; Mikael Kuusela,,,ml4ps2024.txt
+7,2024,session,Talks and panels,,,,ml4ps2024.txt
+7,2024,invited,data-driven vs inductive bias-driven methods in machine learning and the physical sciences,Lukas Heinrich,Talks and panels,,ml4ps2024.txt
+7,2024,invited,Pushing the limits of real-time ML: Nanosecond inference for Physics Discovery at the LHC,Thea Klaeboe Aarrestad,Talks and panels,,ml4ps2024.txt
+7,2024,invited,Valid scientific inference with neural density estimators and generative models,Ann Lee,Talks and panels,,ml4ps2024.txt
+7,2024,talk,Large language models & quantum many-body physics: a case study,Yasaman Bahri,Talks and panels,,ml4ps2024.txt
+7,2024,talk,Data-Driven High-Dimensional Inverse Problems: A Journey Through Strong Gravitational Lensing Data Analysis,Laurence Perreault-Levasseur,Talks and panels,,ml4ps2024.txt
+7,2024,talk,Neural Entropy,Akhil Premkumar,Talks and panels,,ml4ps2024.txt
+7,2024,talk,Neural Infalling Clouds: Increasing the Efficacy of Subgrid Models and Scientific Equation Discovery using Neural ODEs and Symbolic Regression,Brent Tan,Talks and panels,,ml4ps2024.txt
+7,2024,talk,An end-to-end generative model for heavy-ion collisions,Jing-An Sun,Talks and panels,,ml4ps2024.txt
+7,2024,talk,Unlocking Ion-Scale Coherent Structures in the Solar Wind with Machine Learning,Yufei Yang,Talks and panels,,ml4ps2024.txt
+7,2024,talk,Neural Network Simulation of Time-variant Waves on Arbitrary Grids with Applications in Active Sonar,Yash Ranjith,Talks and panels,,ml4ps2024.txt
+7,2024,panel,data-driven vs inductive bias-driven methods in machine learning and the physical sciences,Animashree Anandkumar; Naoya Takeishi; Johannes Brandstetter,Talks and panels,,ml4ps2024.txt
+7,2024,session,Organizers,,,,ml4ps2024.txt
+7,2024,talk,Organizing committee,Siddharth Mishra-Sharma (organizer); Nicole Hartman (organizer); Vinicius Mikuni (organizer); Mariel Pettee (organizer); Sebastian Wagner-Carena (organizer); Antoine Wehenkel (organizer); Kyle Cranmer (organizer); Savannah Thais (organizer); Benjamin Nachman (organizer); Brian Nord (organizer),Organizers,,ml4ps2024.txt
+8,2025,paper,Best of Both Worlds: Bridging Laplace and Fourier for Generalizable and Efficient Operator Learning,Jeongun Ha; Donghun Lee,,,ml4ps2025.txt
+8,2025,paper,High-resolution weak lensing mass mapping from DES-Y3 data using diffusion-based prior,Supranta Boruah; Michael Jacob; Riya Maiya; Raghav Venkataramanan; Bhuvnesh Jain,,,ml4ps2025.txt
+8,2025,paper,Physics-aware Discrete Reparameterization with Symmetry-aware Bayesian Fusion for Multimodal Radiography,Nga T Nguyen-Fotiadis; Bradley Wolfe; David P. Broughton; Zhehui Wang; Nathan Debardeleben; Earl Lawrence,,,ml4ps2025.txt
+8,2025,paper,Weight-sharing Transformer quantum states with Suzuki–Trotter decompositions,Kimihiro Yamazaki; Itsushi Sakata; Takuya Konishi; Yoshinobu Kawahara,,,ml4ps2025.txt
+8,2025,paper,Universal Spectral Tokenization via Self-Supervised Panchromatic Representation Learning,Jeff Shen; Francois Lanusse; Liam Parker; Ollie Liu; Tom Hehir; Leopoldo Sarra; Lucas Meyer; Micah Bowles; Sebastian Wagner-Carena; Helen Qu; Siavash Golkar; Alberto Bietti; Hatim Bourfoune; Pierre Cornette; Keiya Hirashima; Geraud Krawezik; Ruben Ohana; Nicholas Lourie; Michael McCabe; Rudy Morel; Payel Mukhopadhyay; Mariel Pettee; Kyunghyun Cho; Miles Cranmer; Shirley Ho,,,ml4ps2025.txt
+8,2025,paper,The Pareto frontier of resilient jet tagging,Rikab Gambhir; Matt LeBlanc; Yuanchen Zhou,,,ml4ps2025.txt
+8,2025,paper,Implicit Augmentation from Distributional Symmetry in Turbulence Super-Resolution,Julia Balla; Jeremiah Bailey; Ali Backour; Elyssa Hofgard; Tommi Jaakkola; Tess Smidt; Ryley McConkey,,,ml4ps2025.txt
+8,2025,paper,Principled Operator Learning in Ocean Dynamics: The Role of Temporal Structure,Vahidreza Jahanmard; Ali Ramezani-Kebrya; Robinson Hordoir,,,ml4ps2025.txt
+8,2025,paper,Symbolic Regression Is All You Need: From Simulations to Scaling Laws in Binary Neutron Star Mergers,P. Darc; Clecio Roque Bom; Charles Kilpatrick; Bernardo Fraga; Gabriel Teixeira,,,ml4ps2025.txt
+8,2025,paper,Active Learning for Machine Learning Driven Molecular Dynamics,Kevin Bachelor; Sanya Murdeshwar; Daniel Sabo; Razvan Marinescu,,,ml4ps2025.txt
+8,2025,paper,RINO: Renormalization Group Invariance with No Labels,Zichun Hao; Raghav Kansal; Abhijith Gandrakota; Chang Sun; Jennifer Ngadiuba; Javier Duarte; Maria Spiropulu,,,ml4ps2025.txt
+8,2025,paper,Data-efficient U-Net for Segmentation of Carbide Microstructures in SEM Images of Steel Alloys,Alinda Gerçek; Till Korten; Paul Chekhonin; Maleeha Hassan; Peter Steinbach,,,ml4ps2025.txt
+8,2025,paper,Algebraformer: A Neural Approach to Linear Systems,Pietro Sittoni; Francesco Tudisco,,,ml4ps2025.txt
+8,2025,paper,Moment Estimates and DeepRitz Methods on Learning Diffusion Systems with Non-gradient Drifts,Fanze Kong; Chen-Chih Lai; Yubin Lu,,,ml4ps2025.txt
+8,2025,paper,Double Descent and Overparametrization in Particle Physics Data,Matthias Vigl; Lukas Heinrich,,,ml4ps2025.txt
+8,2025,paper,Phy-SRBench: A Physics Benchmark for Scientific Equation Discovery with Symbolic Regression,Nour Makke; Sanjay Chawla,,,ml4ps2025.txt
+8,2025,paper,Developing Surrogates for Epidemic Agent-Based Models via Scientific Machine Learning,Sharv Murgai; Utkarsh Utkarsh; Kyle Nguyen; Alan Edelman; Erin Acquesta; Christopher Rackauckas,,,ml4ps2025.txt
+8,2025,paper,Surrogate-Assisted PINNs with Hard Constraints for Heterogeneous Catalytic Reactor Modeling,Felix Döppel; Mauro Bracconi; Matteo Maestri,,,ml4ps2025.txt
+8,2025,paper,Forecasting the Ionosphere from Sparse GNSS Data with Temporal-Fusion Transformers,Giacomo Acciarini; Simone Mestici; Halil S. Kelebek; Linnea Wolniewicz; Michael Vergalla; Madhulika Guhathakurta; Umaa Rebbapragada; Bala Poduval; Atilim Gunes Baydin; Frank Soboczenski,,,ml4ps2025.txt
+8,2025,paper,The Tokenization Bottleneck: How Vocabulary Extension Improves Chemistry Representation Learning in Pretrained Language Models,Prathamesh Kalamkar; Meissane Chami; Ned Letcher; Sahger Lad; Shayan Mohanty,,,ml4ps2025.txt
+8,2025,paper,Self-supervised Synthetic Pretraining for Inference of Stellar Mass Embedded in Dense Gas,Keiya Hirashima; Shingo Nozaki; Naoto Harada,,,ml4ps2025.txt
+8,2025,paper,Why Can't Neural Networks Master Extrapolation ? Insights from Physical Laws,Ramzi Dakhmouche; Hossein Gorji,,,ml4ps2025.txt
+8,2025,paper,From Simulation to Survey: Benchmarking Super-Resolution for LSST-like Lensing Data,Aleksandr Duplinskii; Pranath Reddy; Michael Toomey; Sergei Gleyzer,,,ml4ps2025.txt
+8,2025,paper,Governing Equation Discovery with Relaxed Symmetry Constraints,Andrew J Chen; Jianke Yang; Rose Yu,,,ml4ps2025.txt
+8,2025,paper,HEAL-PINN: Physics-Informed Swin Transformer for Dark Matter Studies for Sparse Lensing Data,Dhruv Srivastava; Pranath Reddy; Michael Toomey; Sergei Gleyzer,,,ml4ps2025.txt
+8,2025,paper,Inference of Star Formation and Metallicity Histories from Galaxy Spectra with Score-Based Models,Sacha Perry-Fagant; Connor Stone; Yashar Hezaveh; Laurence Perreault-Levasseur,,,ml4ps2025.txt
+8,2025,paper,Hybrid Physical-Neural Simulator for Fast Cosmological Hydrodynamics,Arne Thomsen; Tilman Tröster; Francois Lanusse,,,ml4ps2025.txt
+8,2025,paper,SAIR: Enabling Deep Learning for Protein-Ligand Interactions with a Synthetic Structural Dataset,Pablo Lemos; Zane Beckwith; Sasaank Bandi; Jordan Crivelli-Decker; Benjamin Shields; Thomas Merth; Punit Jha; Nicola De Mitri; Tiffany Callahan; Romelia Salomon-Ferrer; Martin Ganahl,,,ml4ps2025.txt
+8,2025,paper,Meta-Learning Fourier Neural Operators for Hessian Inversion and Enhanced Variational Data Assimilation,Hamidreza Moazzami; Asma Jamali; Nicholas Kevlahan; Rodrigo Vargas-Hernandez,,,ml4ps2025.txt
+8,2025,paper,Vision Transformers for Cosmological Fields: Application to Weak Lensing $\kappa$ Maps,Jash Kakadia; Shubh Agrawal; Kunhao Zhong; Bhuvnesh Jain,,,ml4ps2025.txt
+8,2025,paper,Real-Time Neuromorphic Spectrum Intelligence Simulator,Navaneetha Krishnan Kamalakannan,,,ml4ps2025.txt
+8,2025,paper,An Attention-Based Spatio-Temporal Neural Operator with Uncertainty Quantification for Dynamical Systems,Vispi Karkaria; Doksoo Lee; Yi-Ping Chen; Yue Yu; Wei Chen,,,ml4ps2025.txt
+8,2025,paper,Reinforcement Learning for Ising Models: Datasets and Benchmark,Levy Lin; Zhiyuan Wang; Holden C Mac Entee; Xingjian Zhao; Xiaoyang Liu,,,ml4ps2025.txt
+8,2025,paper,Differentiable Physics-Neural Models enable Learning of Non-Markovian Closures for Accelerated Coarse-Grained Physics Simulations,Tingkai Xue; Chin Chun Ooi; Zhengwei Ge; Fong Leong; LI Hongying; Chang Kang,,,ml4ps2025.txt
+8,2025,paper,Multimodal Generative Flows for LHC Jets,Darius Faroughy; César Ali Ojeda Marin; Manfred Opper,,,ml4ps2025.txt
+8,2025,paper,Heterogeneous Point Set Transformers for Segmentation of Multiple View Particle Detectors,Edgar Robles; Dikshant Sagar; Alejandro Yankelevich; Jianming Bian; Pierre Baldi,,,ml4ps2025.txt
+8,2025,paper,Physics-Informed Inverse Design of Optical Coatings using a Differentiable Transfer Matrix Method,Utsa Chattopadhyay; Florian Carstens; Morten Steinecke; Andreas Wienke; Ingmar Hartl; Nihat Ay; Christoph Heyl; Henrik Tünnermann,,,ml4ps2025.txt
+8,2025,paper,$\Delta$-ML Ensembles for Selecting Quantum Chemistry Methods to Compute Intermolecular Interactions,Austin Wallace; C. Sherrill; Giri Krishnan,,,ml4ps2025.txt
+8,2025,paper,Adaptive Neural Quantum States: A Recurrent Neural Network Perspective,Jake McNaughton; Mohamed Hibat Allah,,,ml4ps2025.txt
+8,2025,paper,Reconstructing the local density field with combined convolutional and point cloud architecture,Baptiste Barthe--Gold; Nhat-Minh Nguyen; Leander Thiele,,,ml4ps2025.txt
+8,2025,paper,Reversing The Lens: Using Explainable AI To Understand Human Expertise,Roussel Rahman; Aashwin Mishra; Wan-Lin Hu,,,ml4ps2025.txt
+8,2025,paper,Blind Strong Gravitational Lensing Inversion: Joint Inference of Source and Lens Mass with Score-Based Models,Gabriel Missael Barco; Ronan Legin; Connor Stone; Yashar Hezaveh; Laurence Perreault-Levasseur,,,ml4ps2025.txt
+8,2025,paper,Mind the Gap: Navigating Inference with Optimal Transport Maps,Malte Algren; Tobias Golling; Francesco Armando Di Bello; Chris Pollard,,,ml4ps2025.txt
+8,2025,paper,SR-Traffic: Discovering Macroscopic Traffic Flow Models with Symbolic Regression,Simone Manti; Saeed Mohammadian; Martin Treiber; Alessandro Lucantonio,,,ml4ps2025.txt
+8,2025,paper,The View From Space: Navigating Instrumentation Differences with EOFMs,Ryan DeMilt; Nicholas LaHaye; Karis Tenneson,,,ml4ps2025.txt
+8,2025,paper,Angular Sparsity Invariant Tilt Series Generation in Scanning/Transmission Electron Microscopy,Dikshant Sagar; Zhaoxu Li; Sherif Abdelkarim; Joseph Patterson; Pierre Baldi,,,ml4ps2025.txt
+8,2025,paper,Preparing stabilizer states via path-aware reinforcement learning,Krishna Agaram; Siddhant Midha; Vikas Garg,,,ml4ps2025.txt
+8,2025,paper,High-Fidelity Reconstructions of Strong Lenses in the Data-Driven Generative Modeling Era,Ronan Legin; Connor Stone; Alexandre Adam; Gabriel Missael Barco; Laurence Perreault-Levasseur; Yashar Hezaveh,,,ml4ps2025.txt
+8,2025,paper,Exoplanet formation inference using conditional invertible neural networks,Remo Burn; Hubert Klahr; Victor Ksoll,,,ml4ps2025.txt
+8,2025,paper,GLOW: A Unified Particle Flow Transformer,Dmitrii Kobylianskii; Samuel Van Stroud; Kwok Wong; Max Hart; Etienne Dreyer; Eilam Gross; Gabriel Facini; Tim Scanlon,,,ml4ps2025.txt
+8,2025,paper,Monte Carlo-Type Neural Operator for One-Dimensional Differential Equations,Salah Eddine Choutri; Prajwal Chauhan; Othmane Mazhar; Saif Eddin Jabari,,,ml4ps2025.txt
+8,2025,paper,Warping Away Nonstationarity: Benefits in Mineral Resource Estimation,Fabian Leal-Villaseca; Mark Lindsay; Edward Cripps; Mark Jessell,,,ml4ps2025.txt
+8,2025,paper,Manifold Learning for Cosmic Structures,Ana Sofia Uzsoy; Claire Lamman; Melanie Weber,,,ml4ps2025.txt
+8,2025,paper,From Black Hole to Galaxy: Neural Operator Framework for Accretion and Feedback Dynamics,Nihaal Bhojwani; Chuwei Wang; Hai-Yang Wang; Chang Sun; Elias Most; Animashree Anandkumar,,,ml4ps2025.txt
+8,2025,paper,Efficient optimization of COHERENT detector design parameters with the Rare Event Surrogate Model,Brian Z. Liu; Sonata Simonaitis-Boyd; Ann-Kathrin Schuetz; Aobo Li; Zepeng Li,,,ml4ps2025.txt
+8,2025,paper,MG-NECOLA: Fast Neural Emulators for Modified Gravity Cosmologies,John Bayron Orjuela-Quintana; César Toledo; Elena Giusarma; Mauricio Reyes Hurtado; Neerav Kaushal; Francisco Villaescusa,,,ml4ps2025.txt
+8,2025,paper,Towards Reliable Sea Ice Drift Estimation in the Arctic: Deep Learning Optical Flow on RADARSAT-2,Daniela Martin Vega; Joseph Alejandro Gallego Mejia,,,ml4ps2025.txt
+8,2025,paper,Scaling Laws and Pathologies of Single-Layer PINNs: Network Width and PDE Nonlinearity,Faris Chaudhry,,,ml4ps2025.txt
+8,2025,paper,Uncertainty Quantification for Reduced-Order Surrogate Models Applied to Cloud Microphysics,Jonas Katona; Emily de Jong; Nipun Gunawardena,,,ml4ps2025.txt
+8,2025,paper,Differentiable Interference Modeling for Cost-Effective Growth Estimation of Thin Films,Leonard Storcks; Gunnar Ehlers; Robin Janssen; Konrad Storcks; Tayebeh Ameri; Tobias Buck,,,ml4ps2025.txt
+8,2025,paper,Natural gradient descent for improving variational inference based classification of radio galaxies,Devina Mohan; Anna Scaife,,,ml4ps2025.txt
+8,2025,paper,Predicting symbolic ODEs from multiple trajectories,Yakup Şahin; Sören Becker; Niki Kilbertus,,,ml4ps2025.txt
+8,2025,paper,AutoHood3D: A Multi‑Modal Benchmark for Automotive Hood Design and Fluid–Structure Interaction,Vansh Sharma; Harish Ganesh; Maryam Akram; Wanjiao Liu; Venkat Raman,,,ml4ps2025.txt
+8,2025,paper,Fake It Till You Make It: Multi-Physics Synthesis Breaks the Data Barrier in Chemical Language Models,Naiyu Yin; Ning Liu; Jiuzhou Chen; Brian Lattimer; Jim Lua; Yue Yu,,,ml4ps2025.txt
+8,2025,paper,Benchmarking of Neural Operator for rigid-body fluid-structure interaction,WEIHENG ZHONG; Hadi Meidani,,,ml4ps2025.txt
+8,2025,paper,Power Ensemble Aggregation for Improved Extreme Event AI Prediction,Julien Collard; Pierre Gentine; Tian Zheng,,,ml4ps2025.txt
+8,2025,paper,Hybrid Attention State Space Models for Symbolic Calculation of Squared Amplitudes,Karaka Naidu; Eric Reinhardt; Victor Baules; Nobuchika Okada; Sergei Gleyzer,,,ml4ps2025.txt
+8,2025,paper,Neuromorphic Random Walk for Experimental Phosphate Adsorption Modeling,Rodrigo Ferreira; Rui Ding; Rapti Ghosh; Haihui Pu; Junhong Chen,,,ml4ps2025.txt
+8,2025,paper,Intrinsic dimension estimation for Radio Galaxy Zoo using diffusion models,Joan Font-Quer Roset; Devina Mohan; Anna Scaife,,,ml4ps2025.txt
+8,2025,paper,ASTROCO: Self-Supervised Conformer-Style Transformers for Light-Curve Embeddings,Antony Tan; Pavlos Protopapas; Martina Cádiz-Leyton; Guillermo Cabrera-Vives; Cristobal Donoso-Oliva; Ignacio Becker,,,ml4ps2025.txt
+8,2025,paper,IonCast: A Deep Learning Framework for Forecasting Ionospheric Dynamics,Halil S. Kelebek; Linnea Wolniewicz; Michael Vergalla; Simone Mestici; Giacomo Acciarini; Bala Poduval; Umaa Rebbapragada; Madhulika Guhathakurta; Frank Soboczenski; Atilim Gunes Baydin,,,ml4ps2025.txt
+8,2025,paper,Toward Complete Merger Identification at Cosmic Noon with Deep Learning,Aimee Schechter; Aleksandra Ciprijanovic; Becky Nevin; Laura Blecha; Julia Comerford; Aaron Stemo; Xuejian Shen,,,ml4ps2025.txt
+8,2025,paper,Distributed Element-Local Transformer for Scalable and Consistent Mesh-Based Modeling,Shyam Sankaran; Riccardo Balin; Bethany Lusch; Shivam Barwey,,,ml4ps2025.txt
+8,2025,paper,Multiscale stochastic parameterization with deep Mori-Zwanzig formalism,Juan Nathaniel; Carla Roesch; Jatan Buch; Kaitlyn Loftus; Daniel Giles; Derek DeSantis; Pierre Gentine,,,ml4ps2025.txt
+8,2025,paper,Latent Representation Learning in Heavy-Ion Collisions with MaskPoint Transformer,Jingzong Zhang; ShuangGuo; Lilin Zhu; Lingxiao Wang; Guo-Liang Ma,,,ml4ps2025.txt
+8,2025,paper,Data-driven particle dynamics: Structure-preserving coarse-graining for emergent behavior in non-equilibrium systems,Quercus Hernandez; Max Win; Thomas O'Connor; Paulo Arratia; Nathaniel Trask,,,ml4ps2025.txt
+8,2025,paper,Transformer Embeddings for Fast Microlensing Inference,Nolan Smyth; Laurence Perreault-Levasseur; Yashar Hezaveh,,,ml4ps2025.txt
+8,2025,paper,ComptonINR: Implicit Neural Representations for Fast Modeling of Compton Telescope Point Spread Functions,Anirudh Kotamraju; Andreas Zoglauer,,,ml4ps2025.txt
+8,2025,paper,Generative Neural Networks for Kerr Combs,Janet zhong; Eran Lustig; Shiye Su; Louise Schul; Jamison Sloan; Congyue Deng; Jelena Vuckovic; Shanhui Fan,,,ml4ps2025.txt
+8,2025,paper,GalaxyScore: Estimating Local Dark Matter Density in Galaxies with Score Matching,Sung Hak Lim; David Shih; Matthew Buckley; Eric Putney,,,ml4ps2025.txt
+8,2025,paper,In Search of the Unknown Unknowns: A Multi-Metric Distance Ensemble for Out of Distribution Anomaly Detection in Astronomical Surveys,Siddharth Chaini; Ashish Mahabal; federica bianco,,,ml4ps2025.txt
+8,2025,paper,Combining datasets with different ground truths using Low-Rank Adaptation to generalize image-based CNN models for photometric redshift prediction,Vikram Seenivasan; Srinath Saikrishnan; Andrew Lizarraga; Jonathan Soriano; Bernie Boscoe; Tuan Do,,,ml4ps2025.txt
+8,2025,paper,Beyond Precycles: Transformers for Deterministic Magnetic Field Control in Particle Accelerators,Anton LU; Verena Kain,,,ml4ps2025.txt
+8,2025,paper,PDRL: Post-hoc Descriptor-based Residual Learning for Uncertainty-Aware Machine Learning Potentials,Shih-Peng Huang; Nontawat Charoenphakdee; Yuta Tsuboi; Yong-Bin Zhuang; Wenwen Li,,,ml4ps2025.txt
+8,2025,paper,High-Accuracy Neural-Network Quantum States via Randomized Real-Time Dynamics,John Martyn; Di Luo,,,ml4ps2025.txt
+8,2025,paper,A Discrete-Continuous Curriculum Learning (DCCL) Framework for Stable Long-Horizon PDE Surrogates,Lalit Ghule; Akanksh Shetty; Morgane Bourgeois,,,ml4ps2025.txt
+8,2025,paper,Differentiable Ray-Tracing for Optical Particle Detector Simulation,Omar Alterkait; César Jesús-Valls,,,ml4ps2025.txt
+8,2025,paper,PhysiX: A Foundation Model for Physics Simulations,Tung Nguyen; Arsh Koneru; Shufan Li; Aditya Grover,,,ml4ps2025.txt
+8,2025,paper,Generalizing PDE Emulation with Equation-Aware Neural Operators,Qian-Ze Zhu; Paul Raccuglia; Michael Brenner,,,ml4ps2025.txt
+8,2025,paper,Symbolic Regression via Order-Invariant Embeddings and Sparse Decoding,Krish Malik; Eric Reinhardt; Victor Baules; Nobuchika Okada; Sergei Gleyzer,,,ml4ps2025.txt
+8,2025,paper,Anomaly Detection in Astrophysics – VAE Separates Interacting Binary Stars from Normal Red Giants,Abhigyan Acherjee; Jennifer Sokoloski; Savannah Thais,,,ml4ps2025.txt
+8,2025,paper,Test-time Scaling Techniques in Theoretical Physics - A Comparison of Methods on the TPBench Dataset,Zhiqi Gao; Tianyi Li; Yurii Kvasiuk; Sai Tadepalli; Daniel Chung; Maja Rudolph; Frederic Sala; Moritz Münchmeyer,,,ml4ps2025.txt
+8,2025,paper,Assimilation of Sparse Vehicle Trajectories with a Macroscopic Traffic Model,Julien Moreau; Marc Lelarge,,,ml4ps2025.txt
+8,2025,paper,Inverse Design with Fourier Neural Operators for Quantum System Control,Anastasia Pipi; Nivedha Gopinath; Valentin Duruisseaux; Myrl Marmarelis; Taylor Patti; Brucek Khailany; Prineha Narang; Animashree Anandkumar,,,ml4ps2025.txt
+8,2025,paper,OptICF: Sample-Efficient Optimization of Implosion Outcomes in Inertial Confinement Fusion,Ricardo Luna Gutierrez; Vineet Gundecha; Rahman Ejaz; Varchas Gopalaswamy; Riccardo Betti; Sahand Ghorbanpour; Aarne Lees; Soumyendu Sarkar,,,ml4ps2025.txt
+8,2025,paper,Sparse Methods for Vector Embeddings of TPC Data,Tyler Wheeler; Michelle Kuchera; Raghuram Ramanujan; Ryan Krupp; C Wrede; Saiprasad Ravishankar; Connor Cross; Hoi Heung; Andrew Jones; Benjamin Votaw,,,ml4ps2025.txt
+8,2025,paper,Physics-constrained Plane Wave Decomposition Network: Solving the Helmholtz Equation in Airborne Acoustics,James Hipperson; Trevor Cox; Jonathan Hargreaves,,,ml4ps2025.txt
+8,2025,paper,Embedding conservation structure in neural fields for reduced state dynamics modeling from sparse and noisy measurements,Aviral Prakash; Ben Southworth; Marc Klasky,,,ml4ps2025.txt
+8,2025,paper,An Empirical Investigation of Neural ODEs and Symbolic Regression for Dynamical Systems,Panagiotis Ioannou; Pietro Lió; Pietro Cicuta,,,ml4ps2025.txt
+8,2025,paper,Differentiable Models for Control of Complex Physical Systems: A Case Study in Laser Pulse Shaping,Denis Ilia; Nihat Ay; Ingmar Hartl; Wolfgang Hillert; Henrik Tünnermann,,,ml4ps2025.txt
+8,2025,paper,CIPHER: Scalable Time Series Analysis for Physical Sciences with Application to Solar Wind Phenomena,Jasmine Kobayashi; Daniela Martin Vega; Valmir Moraes Filho; Connor O'Brien; Jinsu Hong; Hala LAMDOUAR; Sairam Sundaresan; Anna Jungbluth; Sudeshna Boro Saikia; Andres Munoz-Jaramillo; Evangelia Samara; Joseph Alejandro Gallego Mejia,,,ml4ps2025.txt
+8,2025,paper,Scalable Machine Learning Analysis of Parker Solar Probe Solar Wind Data,Daniela Martin Vega; Connor O'Brien; Valmir Moraes Filho; Jinsu Hong; Jasmine Kobayashi; Evangelia Samara; Joseph Alejandro Gallego Mejia,,,ml4ps2025.txt
+8,2025,paper,WaveLiT: A Parameter-Efficient Architecture for Neural PDE Solvers,Shyam Sankaran; Hanwen Wang; Paris Perdikaris,,,ml4ps2025.txt
+8,2025,paper,Towards Universal Neural Operators through Multiphysics Pretraining,Mikhail Masliaev; Dmitry Gusarov; Ilya Markov; Alexander Hvatov,,,ml4ps2025.txt
+8,2025,paper,Why is Attention Sparse in Particle Transformer?,Aaron Wang; Timothy Legge; Jacob Ortiz; Victor Limouzi; Abhijith Gandrakota; Elham E Khoda; Zihan Zhao; Javier Duarte; Jennifer Ngadiuba; Richard Cavanaugh,,,ml4ps2025.txt
+8,2025,paper,DiffICF : Diffusion-Driven Inverse Modeling for Laser Pulse Design in Inertial Confinement Fusion (MLPS),Ricardo Luna Gutierrez; Vineet Gundecha; Rahman Ejaz; Varchas Gopalaswamy; Riccardo Betti; Sahand Ghorbanpour; Aarne Lees; Soumyendu Sarkar,,,ml4ps2025.txt
+8,2025,paper,Split-N-Fit: A Differentiable Maximum Likelihood Fit for training neural networks and performing anomaly detection on data,Philip Harris; Andrzej Novak,,,ml4ps2025.txt
+8,2025,paper,Neural Field Transformations for Hybrid Monte Carlo: Architectural Design and Scaling,Jinchen He; Xiao-Yong Jin; James Osborn; Yong Zhao,,,ml4ps2025.txt
+8,2025,paper,Reconstructing Conformal Field Theoretical Composition with Transformers,Haotian Cao; Garrett Merz; Kyle Cranmer; Gary Shiu,,,ml4ps2025.txt
+8,2025,paper,Learning IRC-Safe Jet Clustering with Geometric Algebra Transformers,Gregor Kržmanc; Roberto Seidita; Annapaola de Cosa,,,ml4ps2025.txt
+8,2025,paper,Galactification: painting galaxies onto dark matter only simulations using a transformer-based model,Shivam Pandey; Christopher Lovell; Chirag Modi; Benjamin Wandelt,,,ml4ps2025.txt
+8,2025,paper,Electron-Proton Scattering Event Generation using Structured Tokenization,Steven Goldenberg; Diana McSpadden; Nobuo Sato; Kostas Orginos; Robert Edwards,,,ml4ps2025.txt
+8,2025,paper,Encoding and Understanding Astrophysical Information in Large Language Model-Generated Summaries,Kiera McCormick; Rafael Martínez-Galarza,,,ml4ps2025.txt
+8,2025,paper,Appa: Bending Weather Dynamics with Latent Diffusion Models for Global Data Assimilation,Gerome Andry; Sacha Lewin; François Rozet; Omer Rochman Sharabi; Mangeleer Victor; Matthias Pirlet; Elise Faulx; Gilles Louppe,,,ml4ps2025.txt
+8,2025,paper,Foam-Agent: A Multi-Agent Framework for Automating OpenFOAM-based CFD Simulation,Ling YUE; Nithin Somasekharan; Tingwen Zhang; Yadi Cao; Shaowu Pan,,,ml4ps2025.txt
+8,2025,paper,"From Descriptions to Chemical Hazards: Predicting Persistence, Bioaccumulation, and Toxicity from Natural Language Using LLMs",Sarathkrishna Swaminathan; Nathaniel Park; Eduardo Soares; Emilio Vital Brazil,,,ml4ps2025.txt
+8,2025,paper,FlowLensing: Simulating Gravitational Lensing with Flow Matching,Hamees Sayed; Pranath Reddy; Michael Toomey; Sergei Gleyzer,,,ml4ps2025.txt
+8,2025,paper,Tensorization of neural networks for improved privacy and interpretability,José Ramón Pareja Monturiol; Alejandro Pozas-Kerstjens; David Perez-Garcia,,,ml4ps2025.txt
+8,2025,paper,Learning Data-Efficient and Generalizable Neural Operators via Fundamental Physics Knowledge,Siying Ma; Mehrdad Momeni Zadeh; Mauricio Soroco; Wuyang Chen; Jiguo Cao; Vijay Ganesh,,,ml4ps2025.txt
+8,2025,paper,Connecting the Dots: A Machine Learning Ready Dataset for Ionospheric Forecasting Models,Linnea Wolniewicz; Halil S. Kelebek; Simone Mestici; Michael Vergalla; Giacomo Acciarini; Bala Poduval; Umaa Rebbapragada; Madhulika Guhathakurta; Atilim Gunes Baydin; Frank Soboczenski,,,ml4ps2025.txt
+8,2025,paper,An LLM-driven framework for cosmological model-building and exploration,Nayantara Mudur; Carolina Cuesta; Michael Toomey; Douglas P. Finkbeiner,,,ml4ps2025.txt
+8,2025,paper,Accelerated Blind Denoising of GPR Data via Deep Random Projections,Viven Sharma; Raunak Manekar,,,ml4ps2025.txt
+8,2025,paper,Mechanism discovery with thermodynamically consistent and atom conserving chemical reaction neural networks,Felix Döppel; Mauro Bracconi; Matteo Maestri,,,ml4ps2025.txt
+8,2025,paper,Learning Pairwise Potentials via Differentiable Recurrent Dynamics,Kenji Komiya; Andrew Jin; Ryo Nishikimi; Kunio Kashino,,,ml4ps2025.txt
+8,2025,paper,Transfer Learning Beyond the Standard Model,Veena Krishnaraj; Adrian Bayer; Christian Kragh Jespersen; Peter Melchior,,,ml4ps2025.txt
+8,2025,paper,FlowTIE: Flow-based Transport of Intensity Equation for Phase Gradient Estimation from 4D-STEM Data,Maximilian Töllner; Arya Bangun; Xuan Zhao; Christian Kuebel; Hanno Scharr,,,ml4ps2025.txt
+8,2025,paper,Graph Neural Networks on One- and Two-Body Integrals for Molecular Energy Prediction,Juan Carrasquilla-Gomez; Rodrigo Vargas-Hernandez,,,ml4ps2025.txt
+8,2025,paper,One-Shot Transfer Learning for Nonlinear PDEs with Perturbative PINNs,Samuel Auroy; Pavlos Protopapas,,,ml4ps2025.txt
+8,2025,paper,Uncertainty Quantification of Seismic Imaging Using Neural Posterior Principal Components,Julia Gao; Annika Viswesh,,,ml4ps2025.txt
+8,2025,paper,Robustness by Design: Interface Contracts for AI Control in High-Stakes Physical Systems,Vacslav Glukhov; Georgy Subbotin; Maxim Nurgaliev,,,ml4ps2025.txt
+8,2025,paper,Selfish Evolution: Making Discoveries in Extreme Label Noise with the Help of Overfitting Dynamics,Nima Sedaghat; Tanawan Chatchadanoraset; Colin Chandler; Ashish Mahabal; Maryam Eslami,,,ml4ps2025.txt
+8,2025,paper,Multi-modal Foundation Model for Cosmological Simulation Data,Bin Xia; Nesar Ramachandra; Azton Wells; Salman Habib; John Wise,,,ml4ps2025.txt
+8,2025,paper,Reliable Parameter Inference for the Epoch of Reionization using Balanced Neural Ratio Estimation,Diego González-Hernández; Molly Wolfson; Joseph Hennawi,,,ml4ps2025.txt
+8,2025,paper,Radio Astronomy in the Era of Vision-Language Models: Prompt Sensitivity and Adaptation,Mariia Drozdova; Erica Lastufka; Vitaliy Kinakh; Taras Holotyak; Daniel Schaerer; Slava Voloshynovskiy,,,ml4ps2025.txt
+8,2025,paper,A Self-Supervised Framework for Robust Multi-Modal Molecular Representation Learning,Indra Priyadarsini S; Seiji Takeda; Lisa Hamada; Sina Klampt; Takao Moriyama,,,ml4ps2025.txt
+8,2025,paper,Machine Learning Reconstruction of High-dimensional Electronic Structure from Angle-resolved Photoemission Spectroscopy,Yu Zhang; Yong Zhong; Huy Tran; Shuyi Li; Kyuho Lee; Harold Hwang; Zhi-Xun Shen; Chunjing Jia,,,ml4ps2025.txt
+8,2025,paper,Learning Spatiotemporal Diffusion Models with Continuous-time PDE Guidance,Juho Latukka; Markus Heinonen; Harri Lähdesmäki,,,ml4ps2025.txt
+8,2025,paper,Smooth and Sparse Latent Dynamics in Operator Learning with Jerk Regularization,Xiaoyu Xie; Saviz Mowlavi; Mouhacine Benosman,,,ml4ps2025.txt
+8,2025,paper,Geometric Operator Learning with Optimal Transport,Xinyi Li; Zongyi Li; Nikola Kovachki; Animashree Anandkumar,,,ml4ps2025.txt
+8,2025,paper,"Latent Target Score Matching, with an application to Simulation-Based Inference",Joohwan Ko; Tomas Geffner,,,ml4ps2025.txt
+8,2025,paper,Biodiversity Change: A Spatiotemporal Machine Learning Approach to Detect Forest Canopy Height Changes across the U.S. West Coast,Steven Lu; Antonio Ferraz; Samuel-Hunter Berndt,,,ml4ps2025.txt
+8,2025,paper,Robust $\mathbf{M_h}$ using HaloFlow with Domain Adaptation,Nikhil Garuda; Khee-Gan Lee; ChangHoon Hahn; Connor Bottrell,,,ml4ps2025.txt
+8,2025,paper,Diffusion-Based Electromagnetic Inverse Design of Scattering Structured Media,Mikhail Tsukerman; Konstantin Grotov; Pavel Ginzburg,,,ml4ps2025.txt
+8,2025,paper,From Images to Physics: Probabilistic Inference of Galaxy Parameters and Emission Lines via VAE–Normalizing Flows,Adiba Siddiqa; Sayed Shafaat Mahmud; Rafael Martínez-Galarza,,,ml4ps2025.txt
+8,2025,paper,What Machine Learning Methods is Physics invested in?,Steve Schmerler; Peter Steinbach,,,ml4ps2025.txt
+8,2025,paper,Seeing the Forest Through the Trees: Knowledge Retrieval for Streamlining Particle Physics Analysis,James McGreivy; Blaise Delaney; Anja Beck; Mike Williams,,,ml4ps2025.txt
+8,2025,paper,Recovering Protoplanetary Disk Structure from Dirty Images via Score-Based Diffusion Models,Sayed Shafaat Mahmud; Adiba Siddiqa,,,ml4ps2025.txt
+8,2025,paper,Sparse Interpretable Deep Learning with LIES Networks for Symbolic Regression,Mansooreh Montazerin; Majd Al Aawar; Antonio Ortega; Ajitesh Srivastava,,,ml4ps2025.txt
+8,2025,paper,Caffarelli Regularity and Hierarchical Phase Boundaries in Diffusion Model Latent Space,Alexander Lobashev; Dmitry Guskov; Victor Kawasaki-Borruat; Maria Larchenko,,,ml4ps2025.txt
+8,2025,paper,A Preliminary Study into the Conceptual Design of Aircraft using Simulation-Based Inference,Aurelien Ghiglino; Daniel Elenius; Anirban Roy; Ramneet Kaur; Manoj Acharya; Colin Samplawski; Brian Matejek; Susmit Jha; Juan Alonso; Adam Cobb,,,ml4ps2025.txt
+8,2025,paper,Continual Learning for Particle Accelerators,Kishansingh Rajput; Malachi Schram; Willem Blokland; Alexander Zhukov; Sen Lin,,,ml4ps2025.txt
+8,2025,paper,EquiHGNN: Scalable Rotationally Equivariant Hypergraph Neural Networks,Tien Dang; Truong-Son Hy,,,ml4ps2025.txt
+8,2025,paper,Group Averaging for Physics Applications: Accuracy Improvements at Zero Training Cost,Valentino Foit; David W Hogg; Soledad Villar,,,ml4ps2025.txt
+8,2025,paper,SeasonCast: A Masked Latent Diffusion Model for Skillful Subseasonal-to-Seasonal Prediction,Tung Nguyen; Tuan Pham; Troy Arcomano; Rao Kotamarthi; Ian Foster; Sandeep Madireddy; Aditya Grover,,,ml4ps2025.txt
+8,2025,paper,"Uncovering Solar Wind Phenomena with iSAX, HDBScan, Human-in-the-loop and PSP Observations",Valmir Moraes Filho; Daniela Martin Vega; Jasmine Kobayashi; Connor O'Brien; Jinsu Hong; Evangelia Samara; Joseph Alejandro Gallego Mejia,,,ml4ps2025.txt
+8,2025,paper,Squeezed Diffusion Models,Jyotirmai Singh; Samar Khanna; James Burgess,,,ml4ps2025.txt
+8,2025,paper,Granularity Beyond Hardware: Super-Resolution for Enhanced Particle Reconstruction in Calorimeters,Nilotpal Kakati; Etienne Dreyer; Eilam Gross,,,ml4ps2025.txt
+8,2025,paper,SoDaDE: Solvent Data-Driven Embeddings with Small Transformer Models,Gabriel Gibberd; Jose Pablo Folch; Antonio del Rio Chanona,,,ml4ps2025.txt
+8,2025,paper,Automating High Energy Physics Data Analysis with LLM-Powered Agents,Eli Gendreau-Distler; Luc Le Pottier; Chengxi Yang; Dongwon Kim; Joshua Ho; Haichen Wang,,,ml4ps2025.txt
+8,2025,paper,LINKER: Learning Interactions Between Functional Groups and Residues With Chemical Knowledge-Enhanced Reasoning and Explainability,Phuc Pham; Viet Nguyen; Truong-Son Hy,,,ml4ps2025.txt
+8,2025,paper,Agentic AI at the Advanced Light Source,Thorsten Hellert; João Montenegro; Antonin Sulc,,,ml4ps2025.txt
+8,2025,paper,Investigating PDE Residual Attentions in Frequency Space for Diffusion Neural Operators,Medha Sawhney; Abhilash Neog; Mridul Khurana; Arka Daw; Anuj Karpatne,,,ml4ps2025.txt
+8,2025,paper,Lagrangian neural ODEs: Measuring the existence of a Lagrangian with Helmholtz metrics,Luca Wolf; Tobias Buck; Bjoern Malte Schaefer,,,ml4ps2025.txt
+8,2025,paper,Autonomous Pressure Control in MuVacAS via Deep Reinforcement Learning and Deep Learning Surrogate Models,Guillermo Rodriguez Llorente; Galo Gallardo; Rodrigo Morant Navascués; Nikita Kkhvatkin Petrovsky; Anderson S; Roberto Gómez-Espinosa Martín,,,ml4ps2025.txt
+8,2025,paper,Hierarchical Graph Networks for Forecasting Terrestrial Water Storage Anomalies,Viola Steidl; Xiaoxiang Zhu,,,ml4ps2025.txt
+8,2025,paper,Physics-Informed Neural Networks for Modeling Galactic Gravitational Potentials,Charlotte Myers; Nathaniel Starkman; Lina Necib,,,ml4ps2025.txt
+8,2025,paper,Hierarchical Simulation-Based Inference of Supernova Power Sources and their Physical Properties,Edgar Vidal; Alex Gagliano; Carolina Cuesta,,,ml4ps2025.txt
+8,2025,paper,Equivariant Flow Matching for Symmetry-Breaking Bifurcation Problems,Fleur Hendriks; Ondřej Rokoš; Martin Doškář; M.G.D. Geers; Vlado Menkovski,,,ml4ps2025.txt
+8,2025,paper,Optical Diffraction-based Convolution for Semiconductor Mask Optimization,Young-Han Son; Dong-Hee Shin; Deok-Joong Lee; Hyun Jung Lee; Hyeonyeong Nam; Tae-Eui Kam,,,ml4ps2025.txt
+8,2025,paper,Multi-Modal Masked Autoencoders for Learning Image-Spectrum Associations for Galaxy Evolution and Cosmology,Morgan Himes; Samiksha Krishnamurthy; Andrew Lizarraga; Srinath Saikrishnan; Vikram Seenivasan; Jonathan Soriano; Ying Nian Wu; Tuan Do,,,ml4ps2025.txt
+8,2025,paper,A Privacy-Preserving RAG Chatbot for Physics Collaborations,Abhishikth Mallampalli; Sridhara Dasu,,,ml4ps2025.txt
+8,2025,paper,DNN-based Signal Processing for Liquid Argon Time Projection Chambers,Mun Jung Jung; Gray Putnam; Haiwang Yu; Avinay Bhat,,,ml4ps2025.txt
+8,2025,paper,Towards Affordable Weather Forecasting in South Africa: Parameter-Efficient Fine-Tuning of an AI Weather Foundation Model,Koomi T. AMOUSSOUVI; Jan Ravnik; Ana Lucic,,,ml4ps2025.txt
+8,2025,paper,Generation-Based Multi-Modal Anomaly Detection for Nuclear Fusion Target Polishing,Sherif Abdelkarim; Antonios Alexos; Shashank Galla; Vikash Sunkara; Kshitij Bhardwaj; Sean Hayes; Monika Biener; Satish Bukkapatnam; Pierre Baldi; Suhas Bhandarkar,,,ml4ps2025.txt
+8,2025,paper,"Diffusion Autoencoders with Perceivers for Long, Irregular and Multimodal Astronomical Sequences",Yunyi Shen; Alex Gagliano,,,ml4ps2025.txt
+8,2025,paper,GeoGraph: Geometric and Graph-based Ensemble Descriptors for Intrinsically Disordered Proteins,Eoin Quinn; Marco Carobene; Jean QUENTIN; Sebastien Boyer; Miguel Arbesú; Oliver Bent,,,ml4ps2025.txt
+8,2025,paper,Reasoning With a Star: A Heliophysics Dataset and Benchmark for Agentic Scientific Reasoning,Kevin Lee; Russell Spiewak; James Walsh,,,ml4ps2025.txt
+8,2025,paper,Offline Maximizing Minimally Invasive Proper Orthogonal Decomposition for Reduced Order Modeling of $S_n$ Radiation Transport,Quincy Huhn; Jean Ragusa; Youngsoo Choi,,,ml4ps2025.txt
+8,2025,paper,An Evaluation of Representation Learning Methods in Particle Physics Foundation Models,Michael Chen; Raghav Kansal; Abhijith Gandrakota; Zichun Hao; Jennifer Ngadiuba; Maria Spiropulu,,,ml4ps2025.txt
+8,2025,paper,"Knowledge is Overrated: A zero-knowledge machine learning and cryptographic hashing-based framework for verifiable, low latency inference at the LHC",Pratik Jawahar; Maurizio Pierini; Caterina Doglioni,,,ml4ps2025.txt
+8,2025,paper,Quantum Boltzmann Machines for Sample-Efficient Reinforcement Learning,Thore Gerlach; Michael Schenk; Verena Kain,,,ml4ps2025.txt
+8,2025,paper,Locality-Sensitive Hashing-Based Efficient Point Transformer for Charged Particle Reconstruction,Shitij Govil; Jack Rodgers; Yuan-Tang Chou; Siqi Miao; Amit Saha; Advaith Anand; Kilian Lieret; Gage DeZoort; Mia Liu; Javier Duarte; Pan Li; Shih-chieh Hsu,,,ml4ps2025.txt
+8,2025,paper,Towards Methane Detection Onboard Satellites,Maggie Chen; Hala LAMDOUAR; Luca Marini; Laura Martínez-Ferrer; Christopher Bridges; Giacomo Acciarini,,,ml4ps2025.txt
+8,2025,paper,FALCON: An ML Framework for Fully Automated Layout-Constrained Analog Circuit Design,Asal Mehradfar; Xuzhe Zhao; Yilun Huang; Emir Ceyani; Yankai Yang; Shihao han; Hamidreza Aghasi; Salman Avestimehr,,,ml4ps2025.txt
+8,2025,paper,JaxWildfire - A GPU-Accelerated Wildfire Simulator for Reinforcement Learning,Ufuk Çakır; Victor-Alexandru Darvariu; Bruno Lacerda; Nick Hawes,,,ml4ps2025.txt
+8,2025,paper,Scalable Inference for LArTPC Signal Processing with MobileU-Net and Overlap–Tile Chunking,Dikshant Sagar; Edgar Robles; Sergey Martynenko; Yiwen Xiao; Jianming Bian; Pierre Baldi; Hokyeong Nam; Jay Hyun Jo; Wenqiang Gu; Brett Viren; Haiwang Yu,,,ml4ps2025.txt
+8,2025,paper,GT-IBTR-3D: Graph Transformer for 3D Ice-Bed Topography Reconstruction,Zesheng Liu; Maryam Rahnemoonfar,,,ml4ps2025.txt
+8,2025,paper,Evaluation of Novel Fast Machine Learning Algorithms for Knowledge-Distillation-Based Anomaly Detection at CMS,Lino Gerlach; Abhishikth Mallampalli; Elliott Kauffman,,,ml4ps2025.txt
+8,2025,paper,Direct Molecular Polarizability Prediction with $\boldsymbol{SO(3)}$ Equivariant Local Frame GNNs,Jean Philip Filling; Michael Wand; Denis Andrienko; Felix Post,,,ml4ps2025.txt
+8,2025,paper,Scheduled Temporal Loss Weighting for Neural Operators,Oluwaseun Coker; Peter Jimack; Amirul Khan; He Wang,,,ml4ps2025.txt
+8,2025,paper,Learning Drosophila ventral furrow formation with graph neural networks,Shaoxun Huang; Haiqian Yang; Hyuntae Jeong; Xinran O. Zhao; Ian Wong; Markus Buehler; Adam Martin; Ming Guo,,,ml4ps2025.txt
+8,2025,paper,From Simulations to Surveys: Domain Adaptation for Galaxy Observations,Kaley Brauer; Aditya Prasad Dash; Meet Vyas; Ahmed Salim,,,ml4ps2025.txt
+8,2025,paper,PIANO: Physics-informed Dual Neural Operator for Precipitation Nowcasting,Seokhyun Chin; Woojin Cho; Junghwan Park,,,ml4ps2025.txt
+8,2025,paper,Sub-microsecond Transformers for Jet Tagging on FPGAs,Lauri Laatu; Chang Sun; Arianna Cox; Abhijith Gandrakota; Benedikt Maier; Jennifer Ngadiuba; Zhiqiang Que; Wayne Luk; Maria Spiropulu; Alexander Tapper,,,ml4ps2025.txt
+8,2025,paper,Re-envisioning Euclid Galaxy Morphology: Identifying and Interpreting Features with Sparse Autoencoders,John Wu; Mike Walmsley,,,ml4ps2025.txt
+8,2025,paper,Variational Autoencoder with Normalizing flow for X-ray spectral fitting,Fiona Redmen; Ethan Tregidga; James Steiner; Cecilia Garraffo,,,ml4ps2025.txt
+8,2025,paper,Fourier Neural Operators for Fast Simulation and Inverse Design of Second-Harmonic Generation in Nanophotonics,Valentin Duruisseaux; Robert Gray; Siyuan Jiang; Selina Zhou; Robert Joseph George; Kamyar Azizzadenesheli; Alireza Marandi; Animashree Anandkumar,,,ml4ps2025.txt
+8,2025,paper,The Platonic Universe: Do Foundation Models See the Same Sky?,Kshitij Duraphe; Michael Smith; Shashwat Sourav; John Wu,,,ml4ps2025.txt
+8,2025,paper,Learning Dissipative Subgrid Physics in Relativistic Hydrodynamics with Neural Operators,Ansh Desai; Valentin Duruisseaux; Chuwei Wang; Hai-Yang Wang; Elias Most; Animashree Anandkumar,,,ml4ps2025.txt
+8,2025,paper,Fourier–Thermodynamic Latent Modeling for Temperature-Dependent Plasma Mixing,Jannik Eisenlohr; Youngsoo Choi; Michael Murillo,,,ml4ps2025.txt
+8,2025,paper,What We Don't C: Representations for scientific discovery beyond VAEs,Brian Rogers; Micah Bowles; Chris Lintott; Steve Croft,,,ml4ps2025.txt
+8,2025,paper,Mars-Bench: A Benchmark for Evaluating Foundation Models for Mars Science Tasks,Mirali Purohit; Bimal Gajera; Vatsal Malaviya; Irish Mehta; Kunal Kasodekar; Jacob Adler; Steven Lu; Umaa Rebbapragada; Hannah Kerner,,,ml4ps2025.txt
+8,2025,paper,PI-NAV: Physics-Informed Universal Differential Equations for Enhanced Nanorobot Navigation through Complex Bio-environments,Tarushri N. S; Prathamesh Dinesh Joshi; Raj Dandekar; Rajat Dandekar; Sreedath Panat,,,ml4ps2025.txt
+8,2025,paper,Scalable and accurate simulations of the Hubbard model with neural quantum states,Ao Chen; Christopher Roth; Zhou-Quan Wan; Anirvan Sengupta; Antoine Georges,,,ml4ps2025.txt
+8,2025,paper,Graph-based Neural Space Weather Forecasting,Daniel Holmberg; Ivan Zaitsev; Markku Alho; Ioanna Bouri; Fanni Franssila; Haewon Jeong; Minna Palmroth; Teemu Roos,,,ml4ps2025.txt
+8,2025,paper,FOXES: A Framework For Operational X-ray Emission Synthesis,Griffin Goodwin; Jayant Biradar; Alison March; Christoph Schirninger; Robert Jarolim; Angelos Vourlidas,,,ml4ps2025.txt
+8,2025,paper,Adaptive Online Emulation for Accelerating Complex Physical Simulations,Tara Tahseen; Nikos Nikolaou; Luís F. Simões; Kai Hou Yip; Joao M. Mendonca; Ingo Waldmann,,,ml4ps2025.txt
+8,2025,paper,Improving Posterior Inference of Galaxy Properties with Image-Based Conditional Flow Matching,Mikaeel Yunus; John Wu; Benne Holwerda,,,ml4ps2025.txt
+8,2025,paper,Amortizing Gravitational Wave Inference with Transformers,Annalena Kofler; Maximilian Dax; Stephen Green; Jonas Wildberger; Nihar Gupte; Jonathan Gair; Jakob Macke; Alessandra Buonanno; Bernhard Schölkopf,,,ml4ps2025.txt
+8,2025,paper,Deep vs. Shallow: Benchmarking Physics-Informed Neural Architectures on the Biharmonic Equation,Akshay Govind Srinivasan; Vikas Dwivedi; Balaji Srinivasan,,,ml4ps2025.txt
+8,2025,paper,Uncovering Physical Drivers of Dark Matter Halo Structures with Auxiliary‑Variable‑Guided Generative Models,Arkaprabha Ganguli; Anirban Samaddar; Florian Kéruzoré; Nesar Ramachandra; Julie Bessac; Sandeep Madireddy; Emil Constantinescu,,,ml4ps2025.txt
+8,2025,paper,Learning Quantum Data Distribution via Chaotic Quantum Diffusion Model,Hoan Tran; Koki Chinzei; Yasuhiro Endo; Hirotaka Oshima,,,ml4ps2025.txt
+8,2025,paper,AdaptFNO: Adaptive Fourier Neural Operator with Dynamic Spectral Modes and Multiscale Learning for Climate Modeling,Hiep Dang; Bach Nguyen; Phong Nguyen; Truong-Son Hy,,,ml4ps2025.txt
+8,2025,paper,Generating Calabi-Yau manifolds with transformers,Charles Arnal; Jacky H. T. Yip; Francois Charton; Gary Shiu,,,ml4ps2025.txt
+8,2025,paper,Learning at the Speed of Physics: Equilibrium Propagation on Oscillator Ising Machines,Alex Gower,,,ml4ps2025.txt
+8,2025,paper,FoamGPT: A Fine-Tuned Language Model for Automation of CFD Simulations with OpenFOAM,Ling YUE; Peijing Xu; Tingwen Zhang; Nithin Somasekharan; Shaowu Pan,,,ml4ps2025.txt
+8,2025,paper,Uncertainty based Online Ensemble on Non-Stationary Data for Fusion Science,Kishansingh Rajput; Sen Lin; Malachi Schram; Brian Sammuli,,,ml4ps2025.txt
+8,2025,paper,Modeling X-ray photon pile-up with a normalizing flow,Ole Koenig; Rafael Martínez-Galarza; Douglas P. Finkbeiner; Daniela Huppenkothen; Christian Kirsch; James Steiner; Joern Wilms; Justina Yang,,,ml4ps2025.txt
+8,2025,paper,Lens-JEPA: Physics Informed Joint Embedding Predictive Architecture for Gravitational Lensing,J Rishi; Pranath Reddy; Michael Toomey; Sergei Gleyzer,,,ml4ps2025.txt
+8,2025,paper,Lightweight Fourier Neural Operator for Time-Dependent Partial Differential Equations,Dawon Ahn; Satish Chandran; Daniel Leibovici; Nikola Kovachki; Vagelis Papalexakis; Jean Kossaifi,,,ml4ps2025.txt
+8,2025,paper,Improving and Assessing Astronomical Light Curve Classifiers with Classification Histories,Zhuoyang Zhou; Alex Malz; Chad Schafer,,,ml4ps2025.txt
+8,2025,paper,Spectroscopic Completeness and Photometric Redshift Performance in Astronomical Foundation Models,Andrew Engel; Hailey Widger; Annika Peter; Peter Taylor,,,ml4ps2025.txt
+8,2025,paper,Surrogate Neural Architecture Codesign Package (SNAC-Pack),Jason Weitz; Dmitri Demler; Benjamin Hawks; Nhan Tran; Javier Duarte,,,ml4ps2025.txt
+8,2025,paper,Neural Field Turing Machine: A Differentiable Spatial Computer,Akash Malhotra; Nacera seghouani,,,ml4ps2025.txt
+8,2025,paper,Sequential decoder training for improved latent space dynamics identification,William Anderson; Youngsoo Choi; Seung Whan Chung,,,ml4ps2025.txt
+8,2025,paper,Neural Deprojection of Galaxy Stellar Mass Profiles,Misha Yantovski-Barth; Hengyue Zhang; Nolan Smyth; Connor Stone; Yashar Hezaveh; Laurence Perreault-Levasseur; Martin Bureau,,,ml4ps2025.txt
+8,2025,paper,Extrapolating Phase-Field Simulations in Space and Time with Purely Convolutional Architectures,Christophe Bonneville; Nathan Bieberdorf; Pieterjan Robbe; Mark Asta; Habib Najm; Laurent Capolungo; Cosmin Safta,,,ml4ps2025.txt
+8,2025,paper,TeBaAb: Text-Based Antigen-Conditioned Antibody Redesign via Directed Evolution,Cuong Nguyen; Huy-Hoang Do-Huu; Viet Nguyen; Truong-Son Hy,,,ml4ps2025.txt
+8,2025,paper,Fast PINN Eigensolvers via Biconvex Reformulation,Akshay Sai Banderwaar; Abhishek Gupta,,,ml4ps2025.txt
+8,2025,paper,Simulation-based inference for neutrino interaction model parameter tuning,Karla Tame-Narvaez; Aleksandra Ciprijanovic; Steven Gardiner; Giuseppe Cerati,,,ml4ps2025.txt
+8,2025,paper,Geometry‑Aware Hemodynamics via a Transformer Encoder and Anisotropic RBF Decoder,Reza Akbarian Bafghi; Sukirt Thakur; Maziar Raissi,,,ml4ps2025.txt
+8,2025,paper,Clear Potential: Learning the Dust-Corrected Gravitational Potential of the Milky Way using Masked Autoregressive Flows,Eric Putney; David Shih; Matthew Buckley; Sung Hak Lim,,,ml4ps2025.txt
+8,2025,paper,Equivariant Compression of Quantum Operator Representations,Jigyasa Nigam; Utku Sirin; Tess Smidt; Stratos Idreos,,,ml4ps2025.txt
+8,2025,paper,Edge Machine Learning for Feature Extraction in Next-Generation Drift Chambers,Deniz Yilmaz; Liangyu Wu; Julia Gonski,,,ml4ps2025.txt
+8,2025,paper,Topology-Agnostic Event Reconstruction with Hierarchical Graph Neural Networks,Nathalie Soybelman; Francesco Armando Di Bello; Nilotpal Kakati; Eilam Gross,,,ml4ps2025.txt
+8,2025,paper,Spacier: A Dataset for Modeling Electrostatic Poisson–Boltzmann Atomic Solvation Potentials,Yongxian Wu; Ray Luo,,,ml4ps2025.txt
+8,2025,paper,Latent Nonlinear Wave Dynamics in Image Datasets and Autoencoder Reconstructions,Alexey Yermakov; Lillian Ratliff; Nathan Kutz,,,ml4ps2025.txt
+8,2025,paper,An end-to-end pipeline for uncertainty-aware validation of generative AI,Giada Chiara Badaracco; Sean Benevedes; Gaia Grosso; Christina Reissel; Thea Klaeboe Aarrestad; Philip Harris,,,ml4ps2025.txt
+8,2025,paper,Capturing Long-Range Intramolecular Interactions with TDiMS for Interpretable Property Prediction,Lisa Hamada; Akihiro Kishimoto; Junta Fuchiwaki; Kohei Miyaguchi; Indra Priyadarsini S; Hirose Masataka; Seiji Takeda; Sina Klampt; Takao Moriyama,,,ml4ps2025.txt
+8,2025,paper,Physics Guided Machine Learning For Uncertainty Quantification In Turbulence Models,Minghan Chu; Weicheng Qian,,,ml4ps2025.txt
+8,2025,paper,Physics-Informed Neural Controlled Differential Equations for Long Horizon Multi-Agent Motion Forecasting,Shounak Sural; Charles Kekeh; Wenliang Liu; Federico Pecora; Mouhacine Benosman,,,ml4ps2025.txt
+8,2025,paper,TGLF-SINN: Deep Learning Surrogate Model for Accelerating Turbulent Transport Modeling in Fusion,Yadi Cao; Futian Zhang; Wesley Liu; Tom Neiser; Lawson Fuller; Brian Sammuli; Rose Yu,,,ml4ps2025.txt
+8,2025,paper,Going with the Speed of Sound: Pushing Neural Surrogates into Transonic and Highly Turbulent Regimes,Léo Cotteleer; Richard Kurle; Fabian Paischer; Maurits Bleeker; Tobias Kronlachner; Johannes Brandstetter,,,ml4ps2025.txt
+8,2025,paper,Revisiting Conditional Whitney Forms: From Structure Preservation to Physics Recovery,Pavlos Kallinikidis; Paris Perdikaris; George J. Pappas,,,ml4ps2025.txt
+8,2025,paper,A Benchmarking Framework for AI models in Automotive Aerodynamics,Kaustubh Tangsali; Rishikesh Ranade; Mohammad Amin Nabian; Alexey Kamenev; Peter Sharpe; Neil Ashton; Ram Cherukuri; Sanjay Choudhry,,,ml4ps2025.txt
+8,2025,paper,Sampling 3D Molecular Conformers with Diffusion Transformers,J. Thorben Frank; Winfried Ripken; Gregor Lied; Klaus-Robert Müller; Oliver Unke; Stefan Chmiela,,,ml4ps2025.txt
+8,2025,paper,A Suitable and Interpretable Methodology for FTIR Spectral Classification,Thomas Hartigan; Tiago Azevedo; Pietro Lió,,,ml4ps2025.txt
+8,2025,paper,Predictions and Corrections: Neural Predictors with Solver-based Correction for ODEs and PDEs,Reza Akbarian Bafghi; Hasitha De Silva; Joseph Kocheemoolayil; John Davenport; Dawood; Nastaran Shahmansouri; Adrian Lew; Sarah Osentoski; Hardik Kabaria; Maziar Raissi,,,ml4ps2025.txt
+8,2025,paper,Continuous Representations of Baryonic Feedback for Robust Inference from Multiple Simulation Suites,Ming-Shau Liu; Carolina Cuesta,,,ml4ps2025.txt
+8,2025,paper,Enforcing governing equation constraints in neural PDE solvers via training-free projections,Omer Rochman Sharabi; Gilles Louppe,,,ml4ps2025.txt
+8,2025,paper,Inverse Autoregressive Flows for Zero Degree Calorimeter fast simulation,Emilia Majerz; Witold Dzwinel; Jacek Kitowski,,,ml4ps2025.txt
+8,2025,paper,Denoising weak lensing mass maps with diffusion model and generative adversarial network,Shohei Aoyama; Ken Osato; Masato Shirasaki,,,ml4ps2025.txt
+8,2025,paper,Rollout-LaSDI: Enhancing the long-term accuracy of Latent Space Dynamics,Robert Stephany; Youngsoo Choi,,,ml4ps2025.txt
+8,2025,paper,Large Language Model-based Bayesian Optimization for Tokamak Stabilization,Tejus Gupta; Rohit Sonker; Efe Mert Karagözlü; Alexandre Capone; Barnabas Poczos; Jeff Schneider,,,ml4ps2025.txt
+8,2025,session,Talks and panels,,,,ml4ps2025.txt
+8,2025,talk,Talk,Michael Albergo,Talks and panels,,ml4ps2025.txt
+8,2025,talk,Talk,Tess Smidt,Talks and panels,,ml4ps2025.txt
+8,2025,talk,Unsupervised Discovery of High-Redshift Galaxy Populations with Variational Autoencoders,Aayush Saxena,Talks and panels,,ml4ps2025.txt
+8,2025,talk,A Neural Universal Differential Equation (UDE) Approach for Modeling and Forecasting NIFTY 50 Index (Indian Stock Market Index) Prices and Drifts,Ishaan P Kulkarni,Talks and panels,,ml4ps2025.txt
+8,2025,talk,Physics–Preference Aligned Tool-Using Policies for Molecular Design with Gemma-3 270M,Daoyuan Li,Talks and panels,,ml4ps2025.txt
+8,2025,talk,Designing Optimal Computation Protocols from Fluctuation Response Relations,Jinghao Lyu,Talks and panels,,ml4ps2025.txt
+8,2025,talk,Evolving graph codes with improved error thresholds for Pauli channels,Sujeet Bhalerao,Talks and panels,,ml4ps2025.txt
+8,2025,talk,Real-Time Anomaly Detection System for Data Quality Monitoring in the CMS ECAL using Autoencoders,Abhirami Harilal,Talks and panels,,ml4ps2025.txt
+8,2025,talk,Neural Network for Simulating Radio Emission from Extensive Air Showers,Pranav Sampathkumar,Talks and panels,,ml4ps2025.txt
+8,2025,talk,Neural Reduced Potential via Persistent Homology,Yoh-ichi Mototake,Talks and panels,,ml4ps2025.txt
+8,2025,talk,Deep Learning for Classification of Low Surface Brightness Galaxies in Dark Energy Survey,Bilguun Batbayar,Talks and panels,,ml4ps2025.txt
+8,2025,talk,QCxAI: Parameter-Shift Saliency for Variational Quantum Classifiers,Sohum Mehta,Talks and panels,,ml4ps2025.txt
+8,2025,talk,ColliderML: A High-Luminosity Detector Simulation Dataset for Machine Learning Benchmarks,Daniel Murnane,Talks and panels,,ml4ps2025.txt
+8,2025,talk,A Bio-Inspired Hierarchical Temporal Defense for Securing Spiking Neural Networks Against Physical and Adversarial Perturbations,Sylvester Kaczmarek,Talks and panels,,ml4ps2025.txt
+8,2025,talk,Deceptron: Learned Local Inverses for Fast and Stable Physics Inversion,Aaditya Kachhadiya,Talks and panels,,ml4ps2025.txt
+8,2025,talk,Physics-Constrained Sinogram Inpainting for CT Metal Artifact Reduction,Junbo Peng,Talks and panels,,ml4ps2025.txt
+8,2025,talk,Embedding Jets with Maximum Manifold Capacity Representations,Sam Bright-Thonney,Talks and panels,,ml4ps2025.txt
+8,2025,talk,Power law attention biases for molecular transformers,Jay Shen,Talks and panels,,ml4ps2025.txt
+8,2025,panel,How should we translate ML advances between academia & industry?,Animashree Anandkumar; Peter Harrington; Laure Zanna,Talks and panels,,ml4ps2025.txt
+8,2025,panel,"What could the ""AlphaFold moment"" be for fundamental physics?",Auralee Edelen; Shirley Ho; Jascha Sohl-Dickstein; Daniel Whiteson,Talks and panels,,ml4ps2025.txt
+8,2025,session,Organizers,,,,ml4ps2025.txt
+8,2025,talk,Organizing committee,Nicole Hartman (organizer); Garrett Merz (organizer); Vinicius Mikuni (organizer); Mariel Pettee (organizer); Sebastian Wagner-Carena (organizer); Antoine Wehenkel (organizer); Atilim Gunes Baydin (organizer); Kyle Cranmer (organizer); Siddharth Mishra-Sharma (organizer); Benjamin Nachman (organizer); Brian Nord (organizer); Savannah Thais (organizer),Organizers,,ml4ps2025.txt

@@ -1,0 +1,85 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,Mitigating Subject Dependency in EEG Decoding with Subject-Specific Low-Rank Adapters,Timon Klein; Piotr Minakowski; Sebastian Sager,,,brainbody2025.txt
+1,2025,paper,A scalable self-supervised method for modeling human intracranial recordings during natural behavior,Shivashriganesh P. Mahato; Jingyun Xiao; Alexandre Andre; Geeling Chau; Wenrui Ma; Ian Knight; Duy Nguyen; Lawrence Jianqiao Hu; Bingni Brunton; Michael S. Beauchamp; Bijan Pesaran; Sergey Shuvaev; Eva L Dyer,,,brainbody2025.txt
+1,2025,paper,"EEG Foundation Challenge 2025 winner---Computational Neuroscience Lab, KU Leuven",Liuyin Yang; Ang Li; Qiang Sun; Marc Van Hulle,,,brainbody2025.txt
+1,2025,paper,Agentic AI Makes Real-Time Neural Data Conversational for Epilepsy Patients,Zack Goldblum; Haoer Shi; Brian Litt,,,brainbody2025.txt
+1,2025,paper,Meta Reality Labs neural wrist band,Alex Gramfort; Ta-Chu Kao; Reinmar Kobler; Sasha Salter,,,brainbody2025.txt
+1,2025,paper,Real-time visualization and inference of Kernel Flow TD-NIRS data using the NVIDIA Holoscan SDK and Jetson Thor,Ryan Field; Katherine Perdue; Gabe Lerner; Julien Dubois; Victor Szczepanski; Mimi Liao; Tom Birdsong; Julien Jomier,,,brainbody2025.txt
+1,2025,paper,Standardized XR Tools for Capturing Brain and Behavior Data in Context,Maryse Thomas; Tab Memmott; Ryan Hanson; Annabel Wing-Yan Fan; Kyla Alsbury-Nealy; Blake Richards; Benjamin Alsbury-Nealy,,,brainbody2025.txt
+1,2025,paper,Simple Temporal Attention Beats Complex Decoders for Neural-to-Visual Mapping from Primate Spiking Data,Matteo Ciferri; Matteo Ferrante; Nicola Toschi,,,brainbody2025.txt
+1,2025,paper,FireGNN: Neuro-Symbolic Graph Neural Networks with Trainable Fuzzy Rules for Interpretable Medical Image Classification,Prajit Sengupta; Islem Rekik,,,brainbody2025.txt
+1,2025,paper,A VQ-VAE framework for modeling physiological information in fMRI,Shiyu Wang; Yamin Li; Ziyuan Xu; Haatef Pourmotabbed; Chang Li; Roza Bayrak; Catie Chang,,,brainbody2025.txt
+1,2025,paper,The One Where They Brain-Tune for Social Cognition: Multi-Modal Brain-Tuning on Friends,Nico Policzer; Cameron Braunstein; Mariya Toneva,,,brainbody2025.txt
+1,2025,paper,Advancing Brainwave Modelling with a Codebook-Based Foundation Model,Konstantinos Barmpas; Na Lee; Yannis Panagakis; Dimitrios Adamos; N Laskaris; Stefanos Zafeiriou,,,brainbody2025.txt
+1,2025,paper,Leveraging Foundational Models and Simple Fusion for Multi-modal Physiological Signal Analysis,Youssef Ghallab; Omar Iraqy; Mohamed Kandil; Mohamed Ashraf; Saad El Dine Ahmed; Morougue Ghazal; Ayman Khalafallah; Nagwa El-Makky,,,brainbody2025.txt
+1,2025,paper,Learning the relative composition of EEG signals using pairwise relative shift pretraining,Christopher Sandino; Sayeri Lala; Geeling Chau; melika ayoughi; Juri Minxha; Ellen Zippi; Ali Moin; Behrooz Mahasseni; Erdrin Azemi; Hanlin Goh,,,brainbody2025.txt
+1,2025,paper,Brain2Model Learning: Training sensory and decision models with human neural activity as a teacher,Tomas Aquino; Qinwanxian Victoria Liu; Habiba Azab; Raissa Mathura; Andrew J Watrous; Eleonora Bartoli; Benjamin Y Hayden; Paul Sajda; Sameer A. Sheth; Nuttida Rungratsameetaweemana,,,brainbody2025.txt
+1,2025,paper,Adapting Neural Audio Codecs to EEG,Ard Kastrati; Luca Lanzendörfer; Riccardo Rigoni; John Staib Matilla; Roger Wattenhofer,,,brainbody2025.txt
+1,2025,paper,A foundation model with multi-variate parallel attention to generate neuronal activity,Francesco S. Carzaniga; Michael Hersche; Abu Sebastian; Kaspar Schindler; Abbas Rahimi,,,brainbody2025.txt
+1,2025,paper,Learning Time-Scale Invariant Population-Level Neural Representations,Eshani Patel; Yisong Yue; Geeling Chau,,,brainbody2025.txt
+1,2025,paper,Exploring RAG-driven Multimodal LLMs for Explainable ECG Interpretation,Minsol (Michelle) Kim; Du Liu; Ragasudha Botta; Kevin Han; Man Jiang; Jason Gusdorf; Patricia Maes; Paul Liang,,,brainbody2025.txt
+1,2025,paper,Representation-First Emotion Decoding from 7T fMRI,Joshua Lunger; Jurgen Germann,,,brainbody2025.txt
+1,2025,paper,Optimizing fMRI Data Acquisition for Decoding Natural Speech with Limited Participants,Louis Jalouzot; Alexis Thual; Yair Lakretz; Christophe Pallier; Bertrand Thirion,,,brainbody2025.txt
+1,2025,paper,Decoder-as-Policy: Head-Only PPO Fine-Tuning of a Spike-Transformer for Low-Error Kinematic Decoding,Fengge Liang; Cong Wang; Shiqian Shen,,,brainbody2025.txt
+1,2025,paper,Efficient Calibration in Motor Imagery BCIs Under Data Constraints via Subject Transfer,Tekin Gunasar; Virginia de Sa,,,brainbody2025.txt
+1,2025,paper,Towards Clinically Faithful ECG Reports via Quantization-Based Tokenization,Rohan Banerjee; Jacques Delfrate; Robert Avram,,,brainbody2025.txt
+1,2025,paper,EEG-Bench: A Benchmark for EEG Foundation Models in Clinical Applications,Ard Kastrati; Josua Bürki; Jonas Lauer; Cheng Xuan; Raffaele Iaquinto; Roger Wattenhofer,,,brainbody2025.txt
+1,2025,paper,PhysioJEPA: Joint Embedding Representations of Physiological Signals for Real Time Risk Estimation in the Intensive Care Unit,Benjamin Fox; Dung T. Hoang; ANKIT PAREKH; Girish N Nadkarni; Ankit Sakhuja,,,brainbody2025.txt
+1,2025,paper,EEG Foundation Models: A Critical Review of Current Progress and Future Directions,Gayal Kuruppu; Neeraj Wagh; Yogatheesan Varatharajah,,,brainbody2025.txt
+1,2025,paper,∆ DELTA: Language Diffusion-based EEG-to-Text Architecture,mingyu jeon; Hyobin Kim,,,brainbody2025.txt
+1,2025,paper,Resource-Efficient ECG Foundation Networks via Layer-wise Adaptive Compression,Sudhanshu Gaurhar; Tushar Shinde; Anil Kumar Tiwari,,,brainbody2025.txt
+1,2025,paper,Are foundation models useful feature extractors for electroencephalography analysis?,Özgün Turgut; Felix Bott; Markus Ploner; Daniel Rueckert,,,brainbody2025.txt
+1,2025,paper,CONFORM: A Project to Create Crowd-Sourced Open Neuroscience fMRI Foundation Models,Benjamin Lahner; Andrew Luo; Jacob Prince; Mayukh Deb; Maggie Henderson; John A. Pyles; Leila Wehbe; Aude Oliva; N Apurva Ratan Murty; Michael Tarr,,,brainbody2025.txt
+1,2025,paper,NeuroMamba: A State-Space Foundation Model for Functional MRI,Jubin Choi; David Park; Junbeom Kwon; Shinjae Yoo; Jiook Cha,,,brainbody2025.txt
+1,2025,paper,Processing fMRI Brain Signals Using Latents from Natural Image Autoencoders,Juhyeon Park; Peter Kim; Jungwoo Park; Jubin Choi; Jungwoo Seo; Jiook Cha; Taesup Moon,,,brainbody2025.txt
+1,2025,paper,CPEP: Contrastive Pose-EMG Pre-training Enhances Gesture Generalization on EMG signals,Wenhui Cui; Christopher Sandino; Hadi Pouransari; Ran Liu; Juri Minxha; Ellen Zippi; Aman Verma; Anna Sedlackova; Behrooz Mahasseni; Erdrin Azemi,,,brainbody2025.txt
+1,2025,paper,Unified Pretraining on Mixed Optophysiology and Electrophysiology Data Across Brain Regions,Ian Knight; Vinam Arora; Mehdi Azabou; Zihao Chen; Eva L Dyer,,,brainbody2025.txt
+1,2025,paper,A Sensing Whole Brain Zebrafish Foundation Model for Neuron Dynamics and Behavior,Sam Fatehmanesh Vegas; Matt Thomson; James Gornet; David Prober,,,brainbody2025.txt
+1,2025,paper,Human Sensory-Musculoskeletal Modeling and Control of Whole-Body Movements,Chenhui Zuo; Guohao Lin; Chen Zhang; Shanning Zhuang; Yanan Sui,,,brainbody2025.txt
+1,2025,paper,An Open-Source Ecosystem for Models of Multi-Modal Brain and Body Data,Mehdi Azabou; Vinam Arora; Laura Suarez; Nanda H Krishna; Avery Hee-Woon Ryoo; Ximeng Mao; Shivashriganesh P. Mahato; Alexandre Andre; Liam Paninski; Guillaume Lajoie; Blake Richards; Eva L Dyer,,,brainbody2025.txt
+1,2025,paper,cVEP-based brain-computer interface,Pierre Guetschel; Jordy Thielen; Michael Tangermann; Matthew Wilson; Martijn Schreuder,,,brainbody2025.txt
+1,2025,paper,Lab Smarter with PLASMA and MotionSenseHRV,Yuyi Chang; Fang Yu Chang; Xinyi Zoe Mao; Agatha Lenartowicz; Emre Ertin,,,brainbody2025.txt
+1,2025,paper,Neuro ID,Arnault CAILLET; Apolline Mellot; Thomas SEMAH,,,brainbody2025.txt
+1,2025,paper,PrimateFace: A Resource for Generalizable Cross-Species Facial Analysis,Felipe Parodi; Jordan Matelsky; Alessandro Lamacchia; Melanie Segado; Yaoguang Jiang; Alejandra Regla-Vargas; Liala Sofi; Clare Kimock; Bridget Waller; Michael Platt; Konrad Kording,,,brainbody2025.txt
+1,2025,paper,Interpretable-MTLNet: A Kolmogorov–Arnold Network for Multitask Mental Health Prediction,Mai Ali; Zhenghao Ni; Deepa Kundur,,,brainbody2025.txt
+1,2025,paper,Learning Structured Sleep Transitions with Sequential EEG Foundation Models,Koki Yoshida; Zheng Chen; Rikuto Kotoge; Yasuko Matsubara; Yasushi Sakurai,,,brainbody2025.txt
+1,2025,paper,MultiDiffNet: A Multi-Objective Diffusion Framework for Generalizable Brain Decoding,Mengchun Zhang; Kateryna Shapovalenko; Yucheng Shao; Yuzhi Guo; Parusha Pradhan,,,brainbody2025.txt
+1,2025,paper,GAN-Guided Diffusion Models for Generating Clinically Meaningful Multimodal Neuroimaging Data,Reihaneh Hassanzadeh; Anees Abrol; Hamid Hassanzadeh; Vince D. Calhoun,,,brainbody2025.txt
+1,2025,paper,HuiduRep: A Self-Supervised Learning Framework for More Robust Neural Representations from Extracellular Recordings,Feng Cao; Midsummra; Wei Shi; Jicong Zhang,,,brainbody2025.txt
+1,2025,paper,Imitation learning of dexterous hand control uncovers muscle-level representations in primate sensorimotor cortex,Alessandro Marin Vargas; Adriana Perez Rotondo; Alberto Silvio Chiappa; Mackenzie Mathis; Alexander Mathis,,,brainbody2025.txt
+1,2025,paper,Predictive Modeling of Brain-Body Association,Minkyu Choi; Xiaokai Wang; Zhongming Liu,,,brainbody2025.txt
+1,2025,paper,"Multi-modal, multi-species, and multi-task latent-space model for decoding level of consciousness",Julia H. Wang; Méliya El Fakiri; Jake Swann; Elena Gado; Scott Jia Xu Cheng; Jordy Tasserie; Rongchen Huang; Jongha Lee; Axoft; Jia Liu; Tianyang Ye; Paul Le Floch; Oliver Armitage,,,brainbody2025.txt
+1,2025,paper,"Towards a generalizable, unified framework for multimodal neural decoding",Nanda H Krishna; Mathys Loiselle; Avery Hee-Woon Ryoo; Matthew G Perich; Guillaume Lajoie,,,brainbody2025.txt
+1,2025,paper,MIRAGE: Robust multi-modal architectures translate fMRI-to-image models from vision to mental imagery,Reese Kneeland; Cesar Torrico; Tong Chen; Jordyn Antonio Ojeda; Shubh Khanna; Jonathan Xu; Paul Scotti; Thomas Naselaris,,,brainbody2025.txt
+1,2025,paper,Mouse-Guided Gaze: Semi-Supervised Learning of Intention-Aware Representations for Reading Detection,Seongsil Heo; Roberto Manduchi,,,brainbody2025.txt
+1,2025,paper,‘EEGReXferNet’ – A Lightweight Gen-AI Framework for EEG Subspace Reconstruction via Cross-Subject Transfer Learning and Channel-Aware Embedding,Shantanu Sarkar; Piotr Nabrzyski; Saurabh Prasad; Jose L Contreras-Vidal,,,brainbody2025.txt
+1,2025,paper,Towards Interpretable Visual Decoding with Attention to Brain Representations,Pinyuan Feng; Hossein Adeli; Wenxuan Guo; Ethan Hwang; Fan Cheng; Nikolaus Kriegeskorte,,,brainbody2025.txt
+1,2025,paper,The Neural Pile: 476 billion tokens of broad-coverage spiking neural activity data,Emin Orhan; Feiyi Wang,,,brainbody2025.txt
+1,2025,paper,Scaling Vision Transformers for Functional MRI with Flat Maps,Connor Lane; Daniel Z Kaplan; Tanishq Abraham; Paul Scotti,,,brainbody2025.txt
+1,2025,paper,Handwriting decoding as a challenging Motor Imagery task for EEG Foundation Models,Srinivas Ravishankar; Virginia de Sa,,,brainbody2025.txt
+1,2025,paper,ENIGMA: A Unified Lightweight EEG-to-Image Model for Multi-Subject Visual Decoding,Reese Kneeland; Wangshu Jiang; Ugo Bruzadin Nunes; Si Kai Lee; Paul Scotti; Arnaud Delorme; Jonathan Xu,,,brainbody2025.txt
+1,2025,paper,Not All Sessions Are Equal: Data Selection for Multi-Session Pretraining in Neural Data Transformers,Linxing Preston Jiang; Shirui Chen; Emmanuel Tanumihardja; Xiaochuang Han; Weijia Shi; Eric Todd SheaBrown; Rajesh PN Rao,,,brainbody2025.txt
+1,2025,paper,Scalable Diffusion Transformer for Conditional 4D fMRI Synthesis,Jungwoo Seo; David Park; Shinjae Yoo; Jiook Cha,,,brainbody2025.txt
+1,2025,paper,Latent Graph Learning in Generative Models of Neural Signals,Nathan Kodama; Kenneth A. Loparo,,,brainbody2025.txt
+1,2025,paper,Towards foundation models of naturalistic collective social‑neural dynamics,Asaf Benjamin; Sergey Anpilov; Omer Izhaki; Maya Sheffer; Tommaso Biagini; Yair Shemesh; Alon Rubin; Inbar Saraf-Sinik; Mackenzie Mathis; Alexander Mathis; Alon Chen; Ofer Yizhar,,,brainbody2025.txt
+1,2025,paper,Region-Aware Reconstruction Strategy for Pre-training fMRI Foundation Model,Ruthwik Reddy Doodipala; Pankaj Pandey; Carolina Torres Rojas; Manob Jyoti Saikia; Ranganatha Sitaram,,,brainbody2025.txt
+1,2025,paper,Decoding Predictive Inference in Visual Language Processing via Spatiotemporal Neural Coherence,Sean Borneman; Julia Krebs; Ronnie Wilbur; Evguenia Malaia,,,brainbody2025.txt
+1,2025,session,Talks and panels,,,,brainbody2025.txt
+1,2025,talk,Brain decoding with deep learning: From representation learning to cognitive task decoding,Hubert Banville,Talks and panels,,brainbody2025.txt
+1,2025,talk,Interpretable Brain Dynamics Foundation Models for vision decoding and behavioral outcome prediction,Juan Helen Zhou,Talks and panels,,brainbody2025.txt
+1,2025,talk,"Lightning Pose: improved animal pose estimation via semi-supervised learning, Bayesian ensembling",Matthew Whiteway,Talks and panels,,brainbody2025.txt
+1,2025,talk,NeuroStrip: A Direct‐to-Skin Wearable for Real-Time Neural Interface,Jeff Kitchen,Talks and panels,,brainbody2025.txt
+1,2025,talk,Real-time reconstruction of human visual perception from fMRI,Rishab Iyer,Talks and panels,,brainbody2025.txt
+1,2025,talk,Multimodal Physiological Foundation Models to Handle Arbitrary Missing Modalities,Cuntai Guan,Talks and panels,,brainbody2025.txt
+1,2025,talk,Are you aging healthy? Are you eating properly? Wearable-augmented foundations models have the answer,Guillermo Sapiro,Talks and panels,,brainbody2025.txt
+1,2025,talk,Embracing Complexity: Foundation Models and the Data-Driven Future of Neuroscience,Eva L Dyer,Talks and panels,,brainbody2025.txt
+1,2025,talk,Towards foundation models of human cognition through scalable brain computer interfaces,Thomas Oxley,Talks and panels,,brainbody2025.txt
+1,2025,talk,Eleuto : A non invasive computer interface for paralyzed users,George Geeve,Talks and panels,,brainbody2025.txt
+1,2025,talk,ezmsg and LSL: Prototyping an iBCI from modular components,Chadwick Boulay,Talks and panels,,brainbody2025.txt
+1,2025,talk,Real-time EEG Based Control of a 19 Degree of Freedom Prosthetic Hand,Soham Mehra,Talks and panels,,brainbody2025.txt
+1,2025,talk,WotNow: Multimodal AI Coach with Affective Computing,Sameer Yami,Talks and panels,,brainbody2025.txt
+1,2025,talk,Evaluating Foundation Models for the Brain: A Dynamical Systems Perspective,Maxinder S. Kanwal,Talks and panels,,brainbody2025.txt
+1,2025,session,Organizers,,,,brainbody2025.txt
+1,2025,talk,Organizing committee,Mehdi Azabou (organizer); Cole Hurwitz (organizer); Sophia Sanborn (organizer); Sana Tonekaboni (organizer); Paul Scotti (organizer); Nanda H Krishna (organizer); Pierre Guetschel (organizer),Organizers,,brainbody2025.txt
+2,2026,session,Organizers,,,,brainbody2026.txt
+2,2026,talk,Organizing committee,Mehdi Azabou (organizer); Nanda H Krishna (organizer); Pierre Guetschel (organizer); Jonathan McCart (organizer); Alexandre Andre (organizer); Melanie Segado (organizer),Organizers,,brainbody2026.txt

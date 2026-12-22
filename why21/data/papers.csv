@@ -1,0 +1,44 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,"Zaffalon, Antonucci, Cabañas - Causal Expectation-Maximisation",Marco Zaffalon; Alessandro Antonucci; Rafael Cabañas,,,why212021.txt
+1,2021,paper,"Dominguez Olmedo, Karimi, Schölkopf - On the Adversarial Robustness of Causal Algorithmic Recourse",Ricardo Dominguez-Olmedo; Amir Karimi; Bernhard Schölkopf,,,why212021.txt
+1,2021,paper,"Javidian, Pandey, Jamshidi - Scalable Causal Domain Adaptation",Mohammad Ali Javidian; Om Pandey; Pooyan Jamshidi,,,why212021.txt
+1,2021,paper,"Cundy, Grover, Ermon - BCD Nets: Scalable Variational Approaches for Bayesian Causal Discovery",Chris Cundy; Aditya Grover; Stefano Ermon,,,why212021.txt
+1,2021,paper,Unsupervised Causal Binary Concepts Discovery with VAE for Black-box Model Explanation,Thien Tran; Kazuto Fukuchi; Youhei Akimoto; Jun Sakuma,,,why212021.txt
+1,2021,paper,Amortized Causal Discovery: Learning to Infer Causal Graphs from Time-Series Data,Sindy Löwe; David Madras; Richard Zemel; Max Welling,,,why212021.txt
+1,2021,paper,Disentangling Causal Effects from Sets of Interventions in the Presence of Unobserved Confounders,Olivier Jeunen; Ciaran Gilligan-Lee; Rishabh Mehrotra; Mounia Lalmas,,,why212021.txt
+1,2021,paper,Typing assumptions improve identification in causal discovery,Philippe Brouillard; Perouz Taslakian; Alexandre Lacoste; Sébastien Lachapelle; Alexandre Drouin,,,why212021.txt
+1,2021,paper,Prequential MDL for Causal Structure Learning with Neural Networks,Jorg Bornschein; Silvia Chiappa; Alan Malek; Nan Rosemary Ke,,,why212021.txt
+1,2021,paper,MANM-CS: Data Generation for Benchmarking Causal Structure Learning from Mixed Discrete-Continuous and Nonlinear Data,Johannes Huegle; Christopher Hagedorn; Jonas Umland; Rainer Schlosser,,,why212021.txt
+1,2021,paper,DiBS: Differentiable Bayesian Structure Learning,Lars Lorch; Jonas Rothfuss; Bernhard Schölkopf; Andreas Krause,,,why212021.txt
+1,2021,paper,Learning Neural Causal Models with Active Interventions,Nino Scherrer; Olexa Bilaniuk; Yashas Annadani; Anirudh Goyal; Patrick Schwab; Bernhard Schölkopf; Michael Mozer; Yoshua Bengio; Stefan Bauer; Nan Rosemary Ke,,,why212021.txt
+1,2021,paper,Identification of Latent Graphs: A Quantum Entropic Approach,Mohammad Ali Javidian; Vaneet Aggarwal; Zubin Jacob,,,why212021.txt
+1,2021,paper,Reliable causal discovery based on mutual information supremum principle for finite datasets,Vincent Cabeli; Honghao Li; Marcel da Câmara Ribeiro Dantas; Herve Isambert,,,why212021.txt
+1,2021,paper,Scalable Causal Domain Adaptation,Mohammad Ali Javidian; Om Pandey; Pooyan Jamshidi,,,why212021.txt
+1,2021,paper,Building Object-based Causal Programs for Human-like Generalization,Bonan Zhao; Chris Lucas,,,why212021.txt
+1,2021,paper,On the Robustness of Causal Algorithmic Recourse,Ricardo Dominguez-Olmedo; Amir Karimi; Bernhard Schölkopf,,,why212021.txt
+1,2021,paper,Desiderata for Representation Learning: A Causal Perspective,Yixin Wang; Michael Jordan,,,why212021.txt
+1,2021,paper,Scalable Variational Approaches for Bayesian Causal Discovery,Chris Cundy; Aditya Grover; Stefano Ermon,,,why212021.txt
+1,2021,paper,Individual treatment effect estimation in the presence of unobserved confounding based on a fixed relative treatment effect,Wouter van Amsterdam; Rajesh Ranganath,,,why212021.txt
+1,2021,paper,A Tree-based Model Averaging Approach for Personalized Treatment Effect Estimation from Heterogeneous Data Sources,Xiaoqing Tan; Lu Tang,,,why212021.txt
+1,2021,paper,Multiple Environments Can Reduce Indeterminacy in VAEs,Quanhan (Johnny) Xi; Benjamin Bloem-Reddy,,,why212021.txt
+1,2021,paper,Using Embeddings to Estimate Peer Influence on Social Networks,Irina Cristali; Victor Veitch,,,why212021.txt
+1,2021,paper,Using Non-Linear Causal Models to StudyAerosol-Cloud Interactions in the Southeast Pacific,Andrew Jesson; Peter Manshausen; Alyson Douglas; Duncan Watson-Parris; Yarin Gal; Philip Stier,,,why212021.txt
+1,2021,paper,Synthesis of Reactive Programs with Structured Latent State,Ria Das; Zenna Tavares; Armando Solar-Lezama; Josh Tenenbaum,,,why212021.txt
+1,2021,paper,Causal Inference Using Tractable Circuits,Adnan Darwiche,,,why212021.txt
+1,2021,paper,Causal Expectation-Maximisation,Marco Zaffalon; Alessandro Antonucci; Rafael Cabañas,,,why212021.txt
+1,2021,session,Talks and panels,,,,why212021.txt
+1,2021,talk,"Calibration, out-of-distribution generalization and a path towards causal representations",Uri Shalit,Talks and panels,,why212021.txt
+1,2021,talk,"Independent mechanism analysis, a new concept?",Julius von Kügelgen,Talks and panels,,why212021.txt
+1,2021,talk,On the Assumptions of Synthetic Control Methods,David Blei,Talks and panels,,why212021.txt
+1,2021,talk,The Road to Causal Programming,Ricardo Silva,Talks and panels,,why212021.txt
+1,2021,talk,Causal discovery by generative modelling,Aapo Hyvarinen,Talks and panels,,why212021.txt
+1,2021,talk,Going beyond the here and now: Counterfactual simulation in human cognition,Tobias Gerstenberg,Talks and panels,,why212021.txt
+1,2021,talk,A (topo)logical perspective on causal inference,Thomas Icard,Talks and panels,,why212021.txt
+1,2021,talk,"Rosemary Ke - From ""What"" to ""Why"": towards causal learning",Nan Rosemary Ke,Talks and panels,,why212021.txt
+1,2021,talk,Casual Learning in Children and Computational Models,Alison Gopnik,Talks and panels,,why212021.txt
+1,2021,talk,Effect Identification in Cluster Causal Diagrams,Adèle Ribeiro,Talks and panels,,why212021.txt
+1,2021,talk,Omitted Confounder Bias Bounds for Machine Learned Causal Models,Victor Chernozhukov,Talks and panels,,why212021.txt
+1,2021,talk,Encoding Causal Macrovariables,Benedikt Höltgen,Talks and panels,,why212021.txt
+1,2021,talk,Learning preventative and generative causal structures from point events in continuous time,Tianwei Gong,Talks and panels,,why212021.txt
+1,2021,session,Organizers,,,,why212021.txt
+1,2021,talk,Organizing committee,Elias Bareinboim (organizer); Bernhard Schölkopf (organizer); Terrence Sejnowski (organizer); Yoshua Bengio (organizer); Judea Pearl (organizer),Organizers,,why212021.txt

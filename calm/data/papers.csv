@@ -1,0 +1,41 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,From Causal to Concept-Based Representation Learning,Goutham Rajendran; Simon Buchholz; Bryon Aragam; Bernhard Schölkopf; Pradeep Ravikumar,,,calm2024.txt
+1,2024,paper,Causal Order: The Key to Leveraging Imperfect Experts in Causal Inference,Aniket Vashishtha; Abbavaram Gowtham Reddy; Abhinav Kumar; Saketh Bachu; Vineeth N Balasubramanian; Amit Sharma,,,calm2024.txt
+1,2024,paper,Using Relational and Causality Context for Tasks with Specialized Vocabularies that are Challenging for LLMs,Ryosuke Nakanishi; Yan-Ying Chen; Francine Chen; Matt Klenk; Charlene C. Wu,,,calm2024.txt
+1,2024,paper,Causally Testing Gender Bias in LLMs: A Case Study on Occupational Bias,Yuen Chen; Vethavikashini Chithrra Raghuram; Justus Mattern; Rada Mihalcea; Zhijing Jin,,,calm2024.txt
+1,2024,paper,Hypothesis testing the circuit hypothesis in LLMs,Claudia Shi; Nicolas Beltran-Velez; Achille Nazaret; Carolina Zheng; Adrià Garriga-Alonso; Andrew Jesson; Maggie Makar; David M. Blei,,,calm2024.txt
+1,2024,paper,Causal Reasoning in Large Language Models: A Knowledge Graph Approach,Yejin Kim; Eojin Kang; Juae Kim; H. Howie Huang,,,calm2024.txt
+1,2024,paper,CausalGraph2LLM: Evaluating LLMs for Causal Queries,Ivaxi Sheth; Bahare Fatemi; Mario Fritz,,,calm2024.txt
+1,2024,paper,Teaching Transformers Causal Reasoning through Axiomatic Training,Aniket Vashishtha; Abhinav Kumar; Atharva Pandey; Abbavaram Gowtham Reddy; Vineeth N Balasubramanian; Amit Sharma,,,calm2024.txt
+1,2024,paper,Reasoning with a Few Good Cross-Questions Greatly Enhances Causal Event Attribution in LLMs,Sanyam Saxena; Sunita Sarawagi,,,calm2024.txt
+1,2024,paper,Evaluating Interventional Reasoning Capabilities of Large Language Models,Tejas Kasetty; Divyat Mahajan; Gintare Karolina Dziugaite; Alexandre Drouin; Dhanya Sridhar,,,calm2024.txt
+1,2024,paper,Counterfactual Causal Inference in Natural Language with Large Language Models,Gaël Gendron; Jože Rožanec; Michael Witbrock; Gillian Dobbie,,,calm2024.txt
+1,2024,paper,On Incorporating Prior Knowledge Extracted from Pre-trained Language Models into Causal Discovery,Chanhui Lee; Juhyeon Kim; YongJun Jeong; Yoonseok Yeom; Juhyun Lyu; Jung-Hee Kim; Sangmin Lee; Sangjun Han; Hyeokjun Choe; Soyeon Park; Woohyung Lim; Kyunghoon Bae; Sungbin Lim; Sanghack Lee,,,calm2024.txt
+1,2024,paper,Hypothesizing Missing Causal Variables with LLMs,Ivaxi Sheth; Sahar Abdelnabi; Mario Fritz,,,calm2024.txt
+1,2024,paper,Competence-Based Analysis of Language Models,Adam Davies; Jize Jiang; Cheng Xiang Zhai,,,calm2024.txt
+1,2024,paper,On LLM Augmented AB Experimentation,Shiv Shankar; Ritwik Sinha; Madalina Fiterau,,,calm2024.txt
+1,2024,paper,Can large language models reason about causal relationships in multimodal time series data?,Elizabeth Healey; Isaac S Kohane,,,calm2024.txt
+1,2024,paper,Are UFOs Driving Innovation? The Illusion of Causality in Large Language Models,Maria Vcitoria Carro; Francisca Selasco; Denise Alejandra Mester; Mario Leiva,,,calm2024.txt
+1,2024,paper,Interactive Semantic Interventions for VLMs: A Causality-Inspired Investigation of VLM Failures,Lukas Klein; Kenza Amara; Carsten Lüth; Hendrik Strobelt; Mennatallah El-Assady; Paul Jaeger,,,calm2024.txt
+1,2024,paper,Estimating Effects of Tokens in Preference Learning,Hsiao-Ru Pan; Maximilian Mordig; Bernhard Schölkopf,,,calm2024.txt
+1,2024,paper,Counterfactual Token Generation in Large Language Models,Ivi Chatzi; Nina Corvelo Benz; Eleni Straitouri; Stratis Tsirtsis; Manuel Rodriguez,,,calm2024.txt
+1,2024,paper,Causal World Representation in the GPT Model,Raanan Rohekar; Yaniv Gurwicz; Sungduk Yu; VASUDEV LAL,,,calm2024.txt
+1,2024,paper,CausalQuest: Collecting Natural Causal Questions for AI Agents,Roberto Ceraolo; Dmitrii Kharlapenko; Amélie Reymond; Rada Mihalcea; Bernhard Schölkopf; Mrinmaya Sachan; Zhijing Jin,,,calm2024.txt
+1,2024,paper,A Causal Perspective in Brainwave Foundation Models,Konstantinos Barmpas; Yannis Panagakis; Dimitrios Adamos; N Laskaris; Stefanos Zafeiriou,,,calm2024.txt
+1,2024,paper,Investigating Causal Reasoning in Large Language Models,Atul Rawal; Raglin; Qianlong Wang; Ziying Tang,,,calm2024.txt
+1,2024,paper,Leveraging LLM-Generated Structural Prior for Causal Inference with Concurrent Causes,Xingjian Zhang; Shixuan Liu; Yixin Wang; Qiaozhu Mei,,,calm2024.txt
+1,2024,paper,Causal Interventions on Causal Paths: Mapping GPT-2's Reasoning From Syntax to Semantics,Isabelle Lee; Joshua Lum; Ziyi Liu; Dani Yogatama,,,calm2024.txt
+1,2024,paper,CodeSCM: Causal Analysis for Multi-Modal Code Generation,Mukur Gupta; Noopur Bhatt; Suman Jana,,,calm2024.txt
+1,2024,paper,LLM-initialized Differentiable Causal Discovery,Shiv Kampani; David Hidary; Constantijn van der Poel; Martin Ganahl; Brenda Miao,,,calm2024.txt
+1,2024,session,Talks and panels,,,,calm2024.txt
+1,2024,talk,Teaching causal reasoning to language models,Amit Sharma,Talks and panels,,calm2024.txt
+1,2024,talk,Causal reasoning in foundation agents,Jane Wang,Talks and panels,,calm2024.txt
+1,2024,talk,Towards Causal Artificial Intelligence,Elias Bareinboim,Talks and panels,,calm2024.txt
+1,2024,talk,Musings on the Linear Representation Hypothesis,Victor Veitch,Talks and panels,,calm2024.txt
+1,2024,talk,Causal thinking in humans and machines,Tobias Gerstenberg,Talks and panels,,calm2024.txt
+1,2024,talk,From Correlation to Causation: Understanding Climate Change through ML and LLM Inquiries,Shan Shan,Talks and panels,,calm2024.txt
+1,2024,talk,CausalBench: A Comprehensive Benchmark for Evaluating Causal Reasoning Capabilities of Large Language Models,ZEYU WANG,Talks and panels,,calm2024.txt
+1,2024,talk,Are Police Biased? An NLP Approach,Jonathan Choi,Talks and panels,,calm2024.txt
+1,2024,panel,Panel Discussion,Atticus Geiger; Chelsea Finn; Zhijing Jin; Giambattista Parascandolo; Maria Antoniak; Elias Bareinboim,Talks and panels,,calm2024.txt
+1,2024,session,Organizers,,,,calm2024.txt
+1,2024,talk,Organizing committee,Felix Leeb (organizer); Ching Lam Choi (organizer); Luigi Gresele (organizer); Josef Valvoda (organizer); Andrei Nicolicioiu (organizer); Xiusi Li (organizer); Patrik Reizinger (organizer); Sophie Xhonneux (organizer); Haoxuan Li (organizer); Mengyue Yang (organizer); Bernhard Schölkopf (organizer); Dhanya Sridhar (organizer),Organizers,,calm2024.txt

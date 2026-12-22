@@ -1,0 +1,102 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,Efficiently Learning at Test-Time: Active Fine-Tuning of LLMs,Jonas Hübotter; Sascha Bongni; Ido Hakimi; Andreas Krause,,,fitml2024.txt
+1,2024,paper,Parameter-Efficient Fine-Tuning of State Space Models,Kevin Galim; Jungtaek Kim; Wonjun Kang; Yuchen Zeng; HYUNG IL KOO; Kangwook Lee,,,fitml2024.txt
+1,2024,paper,Entropic Distribution Matching for Supervised Fine-tuning of LLMs: Less Overfitting and Better Diversity,Ziniu Li; Congliang Chen; Tian Xu; Zeyu Qin; Jiancong Xiao; Ruoyu Sun; Zhiquan Luo,,,fitml2024.txt
+1,2024,paper,RoCoFT: Efficient Finetuning of Large Language Models with Row-Column Updates,Md Kowsher; Tara Esmaeilbeig; Chun Nam Yu; Mojtaba Soltanalian; Niloofar Yousefi,,,fitml2024.txt
+1,2024,paper,COMAL: A Convergent Meta-Algorithm for Aligning LLMs with General Preferences,Yixin Liu; Argyris Oikonomou; Weiqiang Zheng; Yang Cai; Arman Cohan,,,fitml2024.txt
+1,2024,paper,DistRL: An Asynchronous Distributed Reinforcement Learning Framework for On-Device Control Agent,Taiyi Wang; Zhihao Wu; Jianheng Liu; Derek Yuen; Jianye Hao; Jun Wang; Kun Shao,,,fitml2024.txt
+1,2024,paper,REACT: Residual-Adaptive Contextual Tuning for Fast Model Adaptation in Cybersecurity,Jiayun Zhang; Junshen Xu; Yi Fan,,,fitml2024.txt
+1,2024,paper,Efficient Fine-Tuning of Behavior Cloned Policies with Reinforcement Learning from Limited Demonstrations,Samyeul Noh; Seonghyun Kim; Ingook Jang,,,fitml2024.txt
+1,2024,paper,Semi-Supervised Fine-Tuning of Vision Foundation Models with Content-Style Decomposition,Mariia Drozdova; Vitaliy Kinakh; Yury Belousov; Erica Lastufka; Slava Voloshynovskiy,,,fitml2024.txt
+1,2024,paper,"Deep Reinforcement Learning Without Experience Replay, Target Networks, or Batch Updates",Mohamed Elsayed; Gautham Vasan; Rupam Mahmood,,,fitml2024.txt
+1,2024,paper,FourierKAN outperforms MLP on Text Classification Head Fine-tuning,Abdullah Al Imran; Md Farhan Ishmam,,,fitml2024.txt
+1,2024,paper,Enhancing Cross-Language Code Translation via Task-Specific Embedding Alignment in Retrieval-Augmented Generation,Manish Bhattarai; Javier E. Santos; Ismael Boureima; Daniel O'Malley,,,fitml2024.txt
+1,2024,paper,CRAFT Your Dataset: Task-Specific Synthetic Dataset Generation Through Corpus Retrieval and Augmentation,Ingo Ziegler; Abdullatif Köksal; Desmond Elliott; Hinrich Schuetze,,,fitml2024.txt
+1,2024,paper,Learning the Regularization Strength for Deep Fine-Tuning via a Data-Emphasized Variational Objective,Ethan Harvey; Mikhail Petrov; Michael Hughes,,,fitml2024.txt
+1,2024,paper,ImageNet-RIB Benchmark: Large Pre-Training Datasets Don't Guarantee Robustness after Fine-Tuning,Jaedong Hwang; Brian Cheung; Zhang-Wei Hong; Akhilan Boopathy; Pulkit Agrawal; Ila Fiete,,,fitml2024.txt
+1,2024,paper,Parasite Networks: Transfer Learning in Resource-Constrained Domains,Andrew Alini; Douglas E Sturim; Kevin Brady; Pooya Khorrami,,,fitml2024.txt
+1,2024,paper,PAL: Pluralistic Alignment Framework for Learning from Heterogeneous Preferences,Daiwei Chen; Yi Chen; Aniket Rege; Ramya Korlakai Vinayak,,,fitml2024.txt
+1,2024,paper,Unintentional Unalignment: Likelihood Displacement in Direct Preference Optimization,Noam Razin; Sadhika Malladi; Adithya Bhaskar; Danqi Chen; Sanjeev Arora; Boris Hanin,,,fitml2024.txt
+1,2024,paper,Adapting Language Models via Token Translation,Zhili Feng; Tanya Marwah; Lester Mackey; David Alvarez-Melis; Nicolo Fusi,,,fitml2024.txt
+1,2024,paper,Self-Stitching: Widely Applicable and Efficient Transfer Learning Using Stitching Layer,Tanachai Anakewat; Yusuke Mukuta; Thomas Westfechtel; Tatsuya Harada,,,fitml2024.txt
+1,2024,paper,FedEx-LoRA: Exact Aggregation for Federated Parameter-Efficient Fine-Tuning of Foundation Models,Raghav Singhal; Kaustubh Ponkshe; Praneeth Vepakomma,,,fitml2024.txt
+1,2024,paper,Mastering Task Arithmetic: $\tau$Jp as a Key Indicator for Weight Disentanglement,Kotaro Yoshida; Yuji Naraki; Takafumi Horie; Ryosuke Yamaki; Ryotaro Shimizu; Yuki Saito; Julian Mcauley; Hiroki Naganuma,,,fitml2024.txt
+1,2024,paper,Uncertainty-Penalized Direct Preference Optimization,Sam Houliston; Alizée Pace; Alexander Immer; Gunnar Rätsch,,,fitml2024.txt
+1,2024,paper,Learning Robust Representations for Transfer in Reinforcement Learning,Faisal Ahmed Abdelrahman Mohamed; Roger Creus Castanyer; Hongyao Tang; Zahra Sheikhbahaee; Glen Berseth,,,fitml2024.txt
+1,2024,paper,Effective Text-to-Image Alignment with Quality Aware Pair Ranking,Kunal Singh; Mukund Khanna; Pradeep Moturi,,,fitml2024.txt
+1,2024,paper,PLMFit: Benchmarking Transfer Learning with Protein Language Models for Protein Engineering,Thomas Bikias; Evangelos Stamkopoulos; Sai Reddy,,,fitml2024.txt
+1,2024,paper,Generalizing Alignment Paradigm of Text-to-Image Generation with Preferences through $f$-divergence Minimization,Haoyuan Sun; Bo Xia; Yongzhe Chang; Xueqian Wang,,,fitml2024.txt
+1,2024,paper,On the Transferability of Parameter-Efficient Continual Learning for Vision Transformers,Leon Ackermann; Van-Linh Nguyen,,,fitml2024.txt
+1,2024,paper,Ensembling Finetuned Language Models for Text Classification,Sebastian Pineda Arango; Maciej Janowski; Lennart Purucker; Arber Zela; Frank Hutter; Josif Grabocka,,,fitml2024.txt
+1,2024,paper,Variational Low-Rank Adaptation Using IVON,Bai Cong; Nico Daheim; Yuesong Shen; Daniel Cremers; Rio Yokota; Mohammad Emtiyaz Khan; Thomas Möllenhoff,,,fitml2024.txt
+1,2024,paper,UnoLoRA: Single Low-Rank Adaptation for Efficient Multitask Fine-tuning,Akash Kamalesh; Anirudh Lakhotia; Nischal S; Prerana Sanjay Kulkarni; Gowri Srinivasa,,,fitml2024.txt
+1,2024,paper,Online Fine-Tuning with Uncertainty Quantification for Offline Pre-Trained Agents,Ingook Jang; Seonghyun Kim; Samyeul Noh,,,fitml2024.txt
+1,2024,paper,Flat-LoRA: Low-Rank Adaption over a Flat Loss Landscape,Tao Li; Zhengbao He; Yujun Li; Yasheng Wang; Lifeng Shang; Xiaolin Huang,,,fitml2024.txt
+1,2024,paper,TOU: Truncated-factorized reduction for an efficient-parameter model fine-tuning,Phuong Thi-Mai Nguyen; Minh-Son Dao; Koji Zettsu,,,fitml2024.txt
+1,2024,paper,MPLoRA: Orthogonal Multi-Path Low-Rank Adaptation for Parameter Efficient Fine-Tuning,Junhan Shi; Fulin Wang; Qing Li; Yong Jiang,,,fitml2024.txt
+1,2024,paper,Towards Natural Machine Unlearning,Zhengbao He; Tao Li; Xinwen Cheng; Zhehao Huang; Xiaolin Huang,,,fitml2024.txt
+1,2024,paper,Balancing Cost and Effectiveness of Synthetic Data Generation Strategies for LLMs,Yung-Chieh Chan; George Pu; Apaar Shanker; Parth Suresh; Penn Jenks; John Heyer; Sam Denton,,,fitml2024.txt
+1,2024,paper,Investigating the Role of Fine-Tuning in Addressing the Gap Between Synthetic and Real Data in Generative Foundation Models,Leonhard Hennicke; Christian Medeiros Adriano; Holger Giese; Lukas Schott; Jan Koehler,,,fitml2024.txt
+1,2024,paper,Skip Transformers: Efficient Inference through Skip-Routing,Matthew Peroni; Dimitris Bertsimas,,,fitml2024.txt
+1,2024,paper,Evaluating Fine-Tuning Efficiency of Human-Inspired Learning Strategies in Medical Question Answering,Yushi Yang; Andrew M. Bean; Robert McCraith; Adam Mahdi,,,fitml2024.txt
+1,2024,paper,Optimizing Small Language Models for In-Vehicle Function-Calling,Yahya SOWTI KHIABANI; Farris Atif; Chieh Hsu; Sven Stahlmann; Tobias Michels; Sebastian Kramer; Benedikt Heidrich; M. Saquib Sarfraz; Julian Merten; Faezeh Tafazzoli,,,fitml2024.txt
+1,2024,paper,Accelerating Direct Preference Optimization with Prefix Sharing,Franklin Wang; Sumanth Hegde,,,fitml2024.txt
+1,2024,paper,E-Tamba: Efficient Transformer-Mamba Layer Transplantation,DAZHI PENG; Hangrui Cao,,,fitml2024.txt
+1,2024,paper,Characterizing the Training Dynamics of Private Fine-tuning with Langevin diffusion,Shuqi Ke; Charlie Hou; Sewoong Oh; Giulia Fanti,,,fitml2024.txt
+1,2024,paper,Understanding Visual Concepts Across Models,Brandon Trabucco; Max Gurinas; Kyle Doherty; Ruslan Salakhutdinov,,,fitml2024.txt
+1,2024,paper,Towards Long-Context Time Series Foundation Models With A Handful Of Additional Parameters,Nina Żukowska; Mononito Goswami; Michal Wilinski; Willa Potosnak; Artur Dubrawski,,,fitml2024.txt
+1,2024,paper,A Meta-Algorithm for Aligning LLMs with General Preferences,Yixin Liu; Argyris Oikonomou; Weiqiang Zheng; Yang Cai; Arman Cohan,,,fitml2024.txt
+1,2024,paper,Early Exiting in Deep Neural Networks via Dirichlet-based Uncertainty Quantification,Feng Xia; Jake Snell; Tom Griffiths,,,fitml2024.txt
+1,2024,paper,Sharp Analysis for KL-Regularized Contextual Bandits and RLHF,Heyang Zhao; Chenlu Ye; Quanquan Gu; Tong Zhang,,,fitml2024.txt
+1,2024,paper,Instruct-SkillMix: A Powerful Pipeline for LLM Instruction Tuning,Simran Kaur; Simon Park; Anirudh Goyal; Sanjeev Arora,,,fitml2024.txt
+1,2024,paper,One Initialization to Rule them All: Fine-tuning via Explained Variance Adaptation,Fabian Paischer; Lukas Hauzenberger; Thomas Schmied; Benedikt Alkin; Marc Deisenroth; Sepp Hochreiter,,,fitml2024.txt
+1,2024,paper,A Layer Selection Approach to Test Time Adaptation,Sabyasachi Sahoo; Mostafa ElAraby; JONAS NGNAWE; Yann Pequignot; Frederic Precioso; Christian Gagné,,,fitml2024.txt
+1,2024,paper,Scalability of memorization-based machine unlearning,KAIRAN ZHAO; Peter Triantafillou,,,fitml2024.txt
+1,2024,paper,Noise Stability Optimization for Finding Flat Minima: A Hessian-based Regularization Approach,Hongyang Zhang; Dongyue Li; Zhenshuo Zhang,,,fitml2024.txt
+1,2024,paper,Efficient Fine-Tuning of CNN-based Foundation Models for Segmentation in 3D Medical Images,Mees Hudepohl; Suraj Pai; Heysem Kaya; Hugo Aerts,,,fitml2024.txt
+1,2024,paper,TreeTop: Topology-Aware Fine-Tuning for LLM Conversation Tree Understanding,Jashn Arora; Rahul Madhavan; Karthikeyan Shanmugam; John Palowitch; Manish Jain,,,fitml2024.txt
+1,2024,paper,Hierarchical Unlearning Framework for Multi-Class Classification,Abraham Chan; Arpan Gujarati; Karthik Pattabiraman; Sathish Gopalakrishnan,,,fitml2024.txt
+1,2024,paper,Model Soup for Better RLHF: Weight Space Averaging to Improve Alignment in LLMs,Atoosa Chegini; Hamid Kazemi; Iman Mirzadeh; Dong Yin; Maxwell Horton; Moin Nabi; Mehrdad Farajtabar; Keivan Alizadeh vahid,,,fitml2024.txt
+1,2024,paper,"Improving LLM Generation with Inverse and Forward Alignment: Reward Modeling, Prompting, Fine-Tuning, and Inference-Time Optimization",Hao Sun; Thomas Pouplin; Nicolás Astorga; Tennison Liu; Mihaela van der Schaar,,,fitml2024.txt
+1,2024,paper,An empirical study of CLIP fine-tuning with similarity clusters,Shixuan Liu; Yiwei Lyu; Honglak Lee; Todd Hollon,,,fitml2024.txt
+1,2024,paper,ActNAS : Generating Efficient YOLO Models using Activation NAS,Sudhakar Sah; Ravish Kumar; Darshan Ganji; Ehsan Saboori,,,fitml2024.txt
+1,2024,paper,Memory retaining finetuning via distillation,Zitong Yang; Aonan Zhang; Sam Wiseman; Xiang Kong; Ke Ye; Dong Yin,,,fitml2024.txt
+1,2024,paper,"Faster, More Efficient RLHF through Off-Policy Asynchronous Learning",Michael Noukhovitch; Shengyi Huang; Sophie Xhonneux; Arian Hosseini; Rishabh Agarwal; Aaron Courville,,,fitml2024.txt
+1,2024,paper,Instant Transformer Adaption via HyperLoRA,Rujikorn Charakorn; Edoardo Cetin; Yujin Tang; Robert Lange,,,fitml2024.txt
+1,2024,paper,Estimating Effects of Tokens in Preference Learning,Hsiao-Ru Pan; Maximilian Mordig; Bernhard Schölkopf,,,fitml2024.txt
+1,2024,paper,HyperDPO: Hypernetwork-based Multi-Objective Fine-Tuning Framework,Yinuo Ren; Tesi Xiao; Michael Shavlovsky; Lexing Ying; Holakou Rahmanian,,,fitml2024.txt
+1,2024,paper,A Tensor-based Convolutional Neural Network for Small Dataset Classification,Zhenhua Chen; David Crandall,,,fitml2024.txt
+1,2024,paper,Flexora: Flexible Low-Rank Adaptation for Large Language Models,Chenxing Wei; Yao Shu; Ying He; Fei Yu,,,fitml2024.txt
+1,2024,paper,SVFT: Parameter-Efficient Fine-Tuning with Singular Vectors,Vijay Chandra Lingam; Atula Neerkaje; Aditya Vavre; Aneesh Shetty; Gautham Krishna Gudur; Joydeep Ghosh; Alex Dimakis; Eunsol Choi; Aleksandar Bojchevski; Sujay Sanghavi,,,fitml2024.txt
+1,2024,paper,Comparing Bad Apples to Good Oranges: Aligning Large Language Models via Joint Preference Optimization,Hritik Bansal; Ashima Suvarna; Gantavya Bhatt; Nanyun Peng; Kai-Wei Chang; Aditya Grover,,,fitml2024.txt
+1,2024,paper,FRACTAL: Fine-Grained Scoring from Aggregate Text Labels,Yukti Makhija; Priyanka Agrawal; Rishi Saket; Aravindan Raghuveer,,,fitml2024.txt
+1,2024,paper,Teaching LLMs How To Learn with Contextual Fine-Tuning,Younwoo Choi; Muhammad Adil Asif; Ziwen Han; John Willes; Rahul Krishnan,,,fitml2024.txt
+1,2024,paper,Learning Reward and Policy Jointly from Demonstration and Preference Improves Alignment,Chenliang Li; Siliang Zeng; Zeyi Liao; Jiaxiang Li; Dongyeop Kang; Alfredo Garcia; Mingyi Hong,,,fitml2024.txt
+1,2024,paper,On Efficient Distillation from LLMs to SLMs,Metod Jazbec; Menglin Xia; Ankur Mallick; Daniel Madrigal; Dongge Han; Samuel Kessler; Victor Ruehle,,,fitml2024.txt
+1,2024,paper,What Causes a Disparate Impact in a Quantized Model?,Abhimanyu Bellam; Jung-Eun Kim,,,fitml2024.txt
+1,2024,paper,Fitness Aware Human Motion Generation with Fine-Tuning,Kiril Bikov; Shiye Su; Deepro Choudhury; Zhilin Guo; Weihao Xia; Mehmet Çeliktenyıldız; Chenliang Zhou; Param Hanji; Cengiz Oztireli,,,fitml2024.txt
+1,2024,paper,Best Unpacking DPO and PPO: Disentangling Practices for Learning from Preference Feedback,Hamish Ivison; Yizhong Wang; Jiacheng Liu; Zeqiu Wu; Valentina Pyatkin; Nathan Lambert; Noah Smith; Yejin Choi; Hannaneh Hajishirzi,,,fitml2024.txt
+1,2024,paper,LLM Alignment Through Successive Policy Re-weighting (SPR),Xinnan Zhang; Siliang Zeng; Jiaxiang Li; Kaixiang Lin; Mingyi Hong,,,fitml2024.txt
+1,2024,paper,Inducing Semi-Structured Sparsity by Masking for Efficient Model Inference in Convolutional Networks,David A. Danhofer,,,fitml2024.txt
+1,2024,paper,Token Pruning using a Lightweight Background Aware Vision Transformer,Sudhakar Sah; Ravish Kumar; Honnesh Rohmetra; Ehsan Saboori,,,fitml2024.txt
+1,2024,paper,Simultaneous Weight and Architecture Optimization for Neural Networks,Zitong Huang; Mansooreh Montazerin; Ajitesh Srivastava,,,fitml2024.txt
+1,2024,paper,Addax: Resource-Efficient Fine-Tuning of Language Models with a Combination of Forward-Backward and Forward-Only Passes,Zeman Li; Xinwei Zhang; Peilin Zhong; Yuan Deng; Vahab Mirrokni; Meisam Razaviyayn,,,fitml2024.txt
+1,2024,paper,XoRA: Expander Adapted LoRA Finetuning,Amaljith EV; Arindam Biswas; Suryam Arnav Kalra; Pabitra Mitra; Biswajit Basu,,,fitml2024.txt
+1,2024,paper,GaLore-mini: Low Rank Gradient Learning with Fewer Learning Rates,WH Huang; Zhenyu Zhang; Yushun Zhang; Zhiquan Luo; Ruoyu Sun; Zhangyang &quot Atlas&quot Wang,,,fitml2024.txt
+1,2024,paper,Variational Best-of-N Alignment,Afra Amini; Tim Vieira; Elliott Ash; Ryan Cotterell,,,fitml2024.txt
+1,2024,paper,Fine-tuning Vision Classifiers On A Budget,Sunil Kumar; Ted Sandler; Paulina Varshavskaya,,,fitml2024.txt
+1,2024,paper,Inconsistencies In Consistency Models: Better ODE Solving Does Not Imply Better Samples,Noël Vouitsis; Rasa Hosseinzadeh; Brendan Ross; Valentin Villecroze; Satya Krishna Gorti; Jesse Cresswell; Gabriel Loaiza-Ganem,,,fitml2024.txt
+1,2024,paper,Towards Exploring Continual Fine-Tuning for Enhancing Language Ability in Large Language Model,Divyanshu Aggarwal; Sankarshan Damle; Navin Goyal; Satya Lokam; Sunayana Sitaram,,,fitml2024.txt
+1,2024,paper,Discrepancy-Guided Parameter Suppression for Robust Fine-tuning,Chang Liu; Jingyu Ma,,,fitml2024.txt
+1,2024,paper,Analysing Softmax Entropy Minimization for Adaptating Multitask Models at Test-time,Soumyajit Chatterjee; Abhirup Ghosh; Fahim Kawsar; Mohammad Malekzadeh,,,fitml2024.txt
+1,2024,session,Talks and panels,,,,fitml2024.txt
+1,2024,invited,Talk,Azalia Mirhoseini,Talks and panels,,fitml2024.txt
+1,2024,invited,Talk,Jason Lee,Talks and panels,,fitml2024.txt
+1,2024,invited,Talk,Yuandong Tian,Talks and panels,,fitml2024.txt
+1,2024,invited,Talk,Quanquan Gu,Talks and panels,,fitml2024.txt
+1,2024,talk,Improving Fine-Tuning with Latent Cluster Correction,Cédric Thanh,Talks and panels,,fitml2024.txt
+1,2024,talk,Navigating Parameter Space with Geodesic Interpolation: A New Approach to Efficient Fine-Tuning,Sophia Abraham,Talks and panels,,fitml2024.txt
+1,2024,talk,Fine tuning language models to align fidelity and efficiency of generative retrieval in multi-turn dialogues,Jeremy Curuksu,Talks and panels,,fitml2024.txt
+1,2024,panel,Panel discussion,Danqi Chen; Tri Dao; Taiji Suzuki; Yuandong Tian; Quanquan Gu; Leena Chennuru Vankadara,Talks and panels,,fitml2024.txt
+1,2024,session,Organizers,,,,fitml2024.txt
+1,2024,talk,Organizing committee,Fanghui Liu (organizer); Grigorios Chrysos (organizer); Beidi Chen (organizer); Rebekka Burkholz (organizer); Saleh Soltan (organizer); Angeliki Giannou (organizer); Masashi Sugiyama (organizer); Volkan Cevher (organizer),Organizers,,fitml2024.txt

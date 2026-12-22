@@ -1,0 +1,29 @@
+# AI+HADR 2021, held with NeurIPS 2021
+# source: https://neurips.cc/virtual/2021/workshop/21858 (read 2026-12-22)
+A Decentralized Reinforcement Learning Framework for Efficient Passage of Emergency Vehicles | Haoran Su {Haoran Su Dblpceixeddh}; Yaofeng Desmond Zhong {Yaofeng Desmond Zhong Dblpcbdxdaha}; Biswadip Dey {Biswadip Dey Dblpdfxibdh}; Amit Chakraborty {Amit Chakraborty Dblpacxdibf}
+Disaster Mapping From Satellites: Damage Detection with Crowdsourced Point Labels | Danil Kuzin {Danil Kuzin Dblpbgixdaaj}; Olga Isupova {Olga Isupova Dblpbgixdagi}; Brooke D. Simmons {Brooke D. Simmons Dblpbgexedbg}; Steven Reece {Steven Reece Dblpchxdibb}
+Damage Estimation and Localization from Sparse Aerial Imagery | Jeffrey Liu {Jeffrey Liu Dblpadxbfjd}; Rene A Garcia Franceschini
+NIDA-CLIFGAN: Natural Infrastructure Damage Assessment through Efficient Classification Combining Contrastive Learning, Information Fusion and Generative Adversarial Networks | Jie Wei {Jie Wei Dblpdfxdiaayba}; Zhigang Zhu {Zhigang Zhu Dblpbdxdhhbyb}; Erik Blasch {Erik Blasch Dblpabxejga}; Bilal Abdulrahman {Bilal Abdulrahman Dblpdaaxefie}; Billy Davila {Billy Davila Dblpdaexifbb}; Shuoxin Liu {Shuoxin Liu Dblpdaexihbh}; Jed Magracia {Jed Magracia Dblpdaexifac}; Ling Fang {Ling Fang Dblpicxbhaf}
+Unsupervised Change Detection of Extreme Events Using ML On-Board | Vít Ruzicka {Vít Ruzicka Dblpccdxebcf}; Anna Vaughan {Anna Vaughan Dblpcidxgabg}; Daniele De Martini {Daniele De Martini Dblpbexicbg}; James Fulton {James Fulton Dblpbhdxbcfd}; Valentina Salvatelli {Valentina Salvatelli Dblpcfexdahc}; Chris Bridges {Chris Bridges Dblpcibxhgce}; Gonzalo Mateo-Garcia {Gonzalo Mateo-Garcia Dblpcbbxcaic}; Valentina Zantedeschi {Valentina Zantedeschi Dblpbhjxcbih}
+Autonomous Debris Pile Estimation | William Basener {William Basener Dblpgfxdigj}; Robin Murphy
+Characterizing Human Explanation Strategies to Inform the Design of Explainable AI for Building Damage Assessment | Donghoon Shin {Donghoon Shin Dblpjjxbjh}; Sachin Grover {Sachin Grover Dblpbjfxfchf}; Kenneth Holstein {Kenneth Holstein Dblpbhgxaeeg}; Adam Perer {Adam Perer Dblpbexdiic}
+Deep Learning Methods for Daily Wildfire Danger Forecasting | Ioannis Prapas {Ioannis Prapas Dblpcccxgdac}; Spyros Kondylatos {Spyros Kondylatos Dblpdafxdgfg}; Ioannis Papoutsis {Ioannis Papoutsis Dblphgxjjac}; Gustau Camps-Valls {Gustau Camps-Valls Dblpdcxfcjd}; Michele Ronco {Michele Ronco Dblpcjcxgiah}; Miguel-Ángel Fernández-Torres {Miguel-Ángel Fernández-Torres Dblpbfixjehb}; Maria Piles Guillem {Maria Piles Guillem Dblpefxijfi}; Nuno Carvalhais {Nuno Carvalhais Dblpbjgxidde}
+Building Damage Mapping with Self-Positive Unlabeled Learning | Junshi Xia {Junshi Xia Dblpjhxijfi}; Naoto Yokoya {Naoto Yokoya Dblphjxijjd}; Bruno Adriano {Bruno Adriano Dblpbfdxjaia}
+On Pseudo-Absence Generation and Machine Learning for Locust Breeding Ground Prediction in Africa | Ibrahim Salihu Yusuf {Ibrahim Salihu Yusuf Dblpdafxiabe}; Kale-ab Abebe Tessera {Kale-ab Abebe Tessera Dblpdjexhcga}; Thomas Tumiel {Thomas Tumiel Dblpcijxbiah}; Sella Nevo {Sella Nevo Dblpcdexgbeb}; Arnu Pretorius {Arnu Pretorius Dblpbiixedgi}
+Fully Convolutional Siamese Neural Networks for Buildings Damage Assessment from Satellite Images | Eugene Khvedchenya {Eugene Khvedchenya Dblpcchxcjjg}; Tatiana Gabruseva {Tatiana Gabruseva Dblpceixjaga}
+@session Talks and panels |
+@talk Retrospectives on the Deployment of a Flood Segmentation Deep Learning Model Into a Near-Real-Time Monitoring Service | Edoardo Nemni {Edoardo Nemni Dblpcfhxdaei}
+@talk Automated Labeling of Civil Air Patrol Imagery for Hurricane Ida | Katherine Picchione {Katherine Picchione Dblpdhjxgbja}
+@talk Jonathan Stock - Director, United State Geological Survey Innovation Center | Jonathan D Stock
+@talk Director, Emergency Management and Homeland Security Program at FSU | David Merrick
+@talk Creating a Coefﬁcient of Change in the Built Environment After a Natural Disaster | Karla Saldana Ochoa {Karla Saldana Ochoa Dblpceexagfe}
+@talk Graduate Student Researcher, University of California, Berkeley | Emily Aiken {Emily Aiken Dblpcecxgjee}
+@talk Professor, Czech Technical University in Prague | Tomas Svoboda
+@talk Synthetic Weather Radar Using Hybrid Quantum-Classical Machine Learning | Graham Enos {Graham Enos Dblpbbjxaafe}
+@talk Small Unmanned Aerial Systems for Wildfire Response | Andrew Jong {Andrew Jong Dblpcbhxbhed}
+@talk Multi-Modal Data Fusion and Machine Learning for Disaster Response | Debraj De {Debraj De Dblpfhxdgjf}
+@talk Mapping Access to Water and Sanitation in Colombia using Publicly Accessible Satellite Imagery, Crowd-sourced Geospatial Information, and Random Forests | Niccolo C Dejito
+@talk Synthetic Weather Radar Using Hybrid Quantum-Classical Machine Learning | Graham Enos {Graham Enos Dblpbbjxaafe}
+@talk Creating a Coefﬁcient of Change in the Built Environment After a Natural Disaster | Karla Saldana Ochoa {Karla Saldana Ochoa Dblpceexagfe}
+@session Organizers |
+@talk Organizing committee | Ritwik Gupta {Ritwik Gupta Dblpcchxchdg} [organizer]; Esther Rolf {Esther Rolf Dblpbeexiffb} [organizer]; Robin Murphy [organizer]; Eric Heim {Eric Heim Dblpbdfxgabf} [organizer]

@@ -1,0 +1,39 @@
+# Causal Sequential 2021, held with NeurIPS 2021
+# source: https://neurips.cc/virtual/2021/workshop/21863 (read 2026-12-22)
+Bandits with Partially Observable Confounded Data | Guy Tennenholtz {Guy Tennenholtz Dblpcbaxbaji}; Uri Shalit {Uri Shalit Dblpihxhaej}; Shie Mannor {Shie Mannor Dblpcaxbggj}; Yonathan Efroni {Yonathan Efroni Dblpcbfxdehf}
+Deviation-Based Learning | Junpei Komiyama {Junpei Komiyama Dblpbdhxeccg}; Shunya Noda {Shunya Noda Dblpcgjxejai}
+MAGNET: Multi-Agent Graph Cooperative Bandits | Hengrui Cai {Hengrui Cai Dblpchhxfidb}; Rui Song {Rui Song Dblpabxchedyg}
+On Adaptivity and Confounding in Contextual Bandit Experiments | Chao Qin {Chao Qin Dblpggxddgd}; Daniel Russo {Daniel Russo Dblpbaxjjeg}
+Doubly robust confidence sequences | Ian Waudby-Smith {Ian Waudby-Smith Dblpciaxbbdg}; David Arbour {David Arbour Dblpihxhfhi}; Ritwik Sinha {Ritwik Sinha Dblpbchxdbgd}; Edward Kennedy {Edward Kennedy Dblpcccxdbdd}; Aaditya Ramdas {Aaditya Ramdas Dblpbbhxdfbi}
+Kernel Methods for Multistage Causal Inference: Mediation Analysis and Dynamic Treatment Effects | Rahul Singh {Rahul Singh Dblphexffja}; Ritsugen Jo; Arthur Gretton {Arthur Gretton Dblpfgxcfhe}
+Reinforcement Learning in Reward-Mixing MDPs | Jeongyeol Kwon {Jeongyeol Kwon Dblpccixjcce}; Yonathan Efroni {Yonathan Efroni Dblpcbfxdehf}; Constantine Caramanis {Constantine Caramanis Dblpjgxfhga}; Shie Mannor {Shie Mannor Dblpcaxbggj}
+Causal Multi-Agent Reinforcement Learning: Review and Open Problems | St John Grimbly {St John Grimbly Dblpcjgxdhbb}; Jonathan Shock {Jonathan Shock Dblpbgbxjjbh}; Arnu Pretorius {Arnu Pretorius Dblpbiixedgi}
+Covariate Shift of Latent Confounders in Imitation and Reinforcement Learning | Guy Tennenholtz {Guy Tennenholtz Dblpcbaxbaji}; Assaf Hallak {Assaf Hallak Dblpbbhxjbcg}; Gal Dalal {Gal Dalal Dblpbggxbgaf}; Shie Mannor {Shie Mannor Dblpcaxbggj}; Gal Chechik {Gal Chechik Dblpcxgalchechik}; Uri Shalit {Uri Shalit Dblpihxhaej}
+Multiple imputation via state space model for missing data in non-stationary multivariate time series | Xiaoxuan Cai {Xiaoxuan Cai Dblpeehxdfeg}; Linda Valeri
+Practical Policy Optimization with PersonalizedExperimentation | Mia Garrard {Mia Garrard Dblpdaexdbei}; Hanson Wang {Hanson Wang Dblpcffxgaea}; Ben Letham {Ben Letham Dblpegxbahic}; Zehui Wang {Zehui Wang Dblpghxiab}; Yin Huang {Yin Huang Dblpajxfdbb}; Yichun Hu {Yichun Hu Dblpceixijia}; Chad Zhou {Chad Zhou Dblpcifxfdhh}; Norm Zhou {Norm Zhou Dblpcifxfdgh}; Eytan Bakshy {Eytan Bakshy Dblpfixcccg}
+A Validation Tool for Designing Reinforcement Learning Environments | RUIYANG XU {RUIYANG XU Dblpbhcxffgj}; Zhengxing Chen {Zhengxing Chen Dblpbgexabfb}
+What Would the Expert $do(\cdot)$?: Causal Imitation Learning | Gokul Swamy {Gokul Swamy Dblpdbxbbfajyb}; Sanjiban Choudhury {Sanjiban Choudhury Dblpbdfxicah}; James Bagnell {James Bagnell Dblpgfxcacb}; Steven Wu {Steven Wu Dblpbdhxidfa}
+Learning Treatment Effects in Panels with General Intervention Patterns | Vivek Farias {Vivek Farias Dblpfixgbgh}; Andrew Li {Andrew Li Dblpceexbjhg}; Tianyi Peng {Tianyi Peng Dblpcedxgfbb}
+Partition-based Local Independence Discovery | Inwoo Hwang {Inwoo Hwang Dblpdbhxahdc}; Byoung-Tak Zhang {Byoung-Tak Zhang Dblpajxfgic}; Sanghack Lee {Sanghack Lee Dblpcaxbbdd}
+Understanding User Podcast Consumption Using Sequential Treatment Effect Estimation | Vishwali Mhasawade {Vishwali Mhasawade Dblpcchxchdf}; Praveen Chandar {Praveen Chandar Dblpgjxhfdg}; Ghazal Fazelnia {Ghazal Fazelnia Dblpbcaxhhej}; Benjamin Carterette {Benjamin Carterette Dblpgbxfcdi}
+A Variational Information Bottleneck Principle for Recurrent Neural Networks | ADRIAN TOVAR; Varun Jog {Varun Jog Dblpbbhxdfac}
+Off-Policy Evaluation with Embedded Spaces | Jaron Jia Rong Lee {Jaron Jia Rong Lee Dblpcgcxdehh}; David Arbour {David Arbour Dblpihxhfhi}; Georgios Theocharous {Georgios Theocharous Dblpjaxfai}
+Algorithms for Adaptive Experiments that Trade-off Statistical Analysis with Reward: Combining Uniform Random Assignment and Reward Maximization | Jacob Nogas {Jacob Nogas Dblpcchxccbf}; Arghavan Modiri {Arghavan Modiri Dblpbgixahif}; Sofia Villar; Audrey Durand {Audrey Durand Dblphaxjiae}; Anna Rafferty; Joseph Williams
+The Limits to Learning a Diffusion Model | Jackie Baek {Jackie Baek Dblpcecxjcge}; Vivek Farias {Vivek Farias Dblpfixgbgh}; ANDREEA GEORGESCU {ANDREEA GEORGESCU Dblpcghxbeea}; Retsef Levi {Retsef Levi Dblpedxfifb}; Tianyi Peng {Tianyi Peng Dblpcedxgfbb}; Joshua Wilde {Joshua Wilde Dblpcghxbdbg}; Andrew Zheng {Andrew Zheng Dblpcghxbebh}
+Beyond Ads: Sequential Decision-Making Algorithmsin Public Policy | Peter Henderson {Peter Henderson Dblphxpeterhendersonc}; Brandon Anderson {Brandon Anderson Dblpcdixchaa}; Daniel Ho {Daniel Ho Dblpffxbajic}
+Double/Debiased Machine Learning for Dynamic Treatment Effects via $g$-Estimation | Greg Lewis {Greg Lewis Dblpbjcxbdgc}; Vasilis Syrgkanis {Vasilis Syrgkanis Dblpdcxiica}
+Estimating the Long-Term Effects of Novel Treatments | Keith Battocchi {Keith Battocchi Dblpbcexfiih}; Maggie Hei {Maggie Hei Dblpcebxgjch}; Greg Lewis {Greg Lewis Dblpbjcxbdgc}; Miruna Oprescu {Miruna Oprescu Dblpcbixfdbh}; Vasilis Syrgkanis {Vasilis Syrgkanis Dblpdcxiica}
+@session Talks and panels |
+@talk Sequential Adaptive Designs for Learning Optimal Individualized Treatment Rules with Formal Inference | Mark van der Laan
+@talk Confident Off-Policy Evaluation and Selection through Self-Normalized Importance Weighting | Claire Vernade {Claire Vernade Dblpbgixihcb}
+@talk (un)fairness in sequential decision making as a challenge | Razieh Nabi {Razieh Nabi Dblpcbixgjej}
+@talk Off-Policy Confidence Interval Estimation with Confounded Markov Decision Process | Rui Song {Rui Song Dblpabxchedyg}
+@talk The Limits to Learning a Diffusion Model (Andy Zheng) | Andrew Zheng {Andrew Zheng Dblpcghxbebh}
+@talk Deviation-Based Learning (Komiyama Junpei) | Junpei Komiyama {Junpei Komiyama Dblpbdhxeccg}
+@talk A Causality-based Graphical Test to obtain an Optimal Blocking Set for Randomized Experiments | Abhishek Kumar Umrawal {Abhishek Kumar Umrawal Dblpchaxjiff}
+@talk Chronological Causal Bandit | Neil Dhir {Neil Dhir Dblpbjaxidgg}
+@talk Dynamic Causal Discovery in Imitation Learning | Wenchao Yu {Wenchao Yu Dblpahxiejb}
+@panel Panel Discussion | Elias Bareinboim {Elias Bareinboim Dblpifxjaaf}; Mark van der Laan; Claire Vernade {Claire Vernade Dblpbgixihcb}
+@panel Panel Discussion | Susan Athey {Susan Athey Dblpfjxgadc}; Rui Song {Rui Song Dblpabxchedyg}; Razieh Nabi {Razieh Nabi Dblpcbixgjej}
+@session Organizers |
+@talk Organizing committee | Aurelien Bibaut {Aurelien Bibaut Dblpbjjxbjbj} [organizer]; Maria Dimakopoulou {Maria Dimakopoulou Dblpbijxbcdc} [organizer]; Nathan Kallus {Nathan Kallus Dblpbecxcjaa} [organizer]; Xinkun Nie {Xinkun Nie Dblpbibxdjjf} [organizer]; Masatoshi Uehara {Masatoshi Uehara Dblpccfxgfbh} [organizer]; Kelly Zhang {Kelly Zhang Dblpcacxccha} [organizer]

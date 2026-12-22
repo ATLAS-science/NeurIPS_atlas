@@ -1,0 +1,398 @@
+{
+ "year": 1998,
+ "source": "https://mailman.srv.cs.cmu.edu/pipermail/connectionists/1998-October/018769.html",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Banquet Talk",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "The laws of the WEB",
+     "authors": [
+      "Bernardo A. Huberman {Bernardo A. Huberman Dblpijxcihi}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Oral Session 1",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Statistics of visual images: neural representation and synthesis",
+     "authors": [
+      "Eero P. Simoncelli {Eero P. Simoncelli Dblpdaxfgae}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Attentional modulation of human pattern discrimination psychophysics reproduced by a quantitative model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Orientation, scale, and discontinuity as emergent properties of illusory contour shape",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DTs: dynamic trees",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Modeling stationary and integrated time series with autoregressive neural networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Analog neural nets with Gaussian or other common noise distributions cannot recognize arbitrary regular languages",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Semiparametric support vector and linear programming machines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Blind separation of filtered source using state-space approach",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral Session 2",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The bias-variance tradeoff and the randomized GACV",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Kernel PCA and de-noising in feature spaces",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sparse code shrinkage: denoising by maximum likelihood estimation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral Session 3",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Temporally asymmetric Hebbian learning, spike timing and neuronal response variability",
+     "authors": [
+      "L. F. Abbott {L. F. Abbott Dblpabxgjbh}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Information maximization in single neurons",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multi-electrode spike sorting by clustering transfer functions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Distributional population codes and multiple motion models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Population coding with correlated noise",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bayesian modeling of human concept learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Mechanisms of generalization in perceptual learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An entropic estimator for structure discovery",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral Session 4",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The role of lateral cortical competition in ocular dominance development",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Evidence for learning of a forward dynamic model in human adaptive control",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral Session 5",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Computation by Cortical Modules",
+     "authors": [
+      "Haim Sompolinsky {Haim Sompolinsky Dblpddxffef}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Learning curves for Gaussian processes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Mean field methods for classification with Gaussian processes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamics of supervised learning with restricted training sets",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Finite-dimensional approximation of Gaussian processes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Inference in multilayer networks via large deviation bounds",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Gradient descent for general reinforcement learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Risk sensitive reinforcement learning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral Session 6",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "VLSI implementation of motion centroid localization for autonomous navigation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improved switching among temporally abstract actions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Finite-sample convergence rates for Q-learning and indirect algorithms",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral Session 7",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Statistical natural language processing: better living through floating-point numbers",
+     "authors": [
+      "Eugene Charniak {Eugene Charniak Dblpcxecharniak}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Markov processes on curves for automatic speech recognition",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Approximate learning of dynamic models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning nonlinear stochastic dynamics using the generalized EM algorithm",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reinforcement learning for trading systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bayesian modeling of facial similarity",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Computation of smooth optical flow in a feedback connected analog network",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Classification on pairwise proximity data",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral Session 8",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Learning from dyadic data",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Classification in non-metric spaces",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral Session 9",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Convergence of the wake-sleep algorithm",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning a continuous hidden variable model for binary data",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Direct optimization of margins improves generalization in combined classifiers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A polygonal line algorithm for constructing principal curves",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Oral Session 10",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Fast neural network emulation of physics-based models for computer animation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Graphical models for recognizing human interactions",
+     "authors": []
+    },
+    {
+     "kind": "invited",
+     "title": "Things that think",
+     "authors": [
+      "Neil Gershenfeld {Neil Gershenfeld Dblpgxneilgershenfeld}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: Do We Understand the Neural Code?",
+     "authors": [
+      "William Bialek {William Bialek Dblphfxfdig}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Independent Component Analysis and Blind Separation of Signals",
+     "authors": [
+      "Jean-Francois Cardoso {Jean-François Cardoso Dblpjdxgbjg}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Neocortical Synapses",
+     "authors": [
+      "Henry Markram {Henry Markram Dblpfbxgee}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Learning Theory and Generalization for Neural Networks and Other Supervised Learning Techniques",
+     "authors": [
+      "Peter L. Bartlett {Peter L. Bartlett Dblpgixeaca}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Computational Vision: Principles of Perceptual Inference",
+     "authors": [
+      "Daniel Kersten {Daniel J. Kersten Dblpghxbgjg}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Exploratory Data Analysis and Data Visualization",
+     "authors": [
+      "Joachim M. Buhmann {Joachim M. Buhmann Dblpbxjmbuhmann}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpabxgjbh": "01/6917",
+  "Dblpbxjmbuhmann": "b/JMBuhmann",
+  "Dblpcxecharniak": "c/ECharniak",
+  "Dblpdaxfgae": "30/5604",
+  "Dblpddxffef": "33/5545",
+  "Dblpfbxgee": "51/644",
+  "Dblpghxbgjg": "67/1696",
+  "Dblpgixeaca": "68/4020",
+  "Dblpgxneilgershenfeld": "g/NeilGershenfeld",
+  "Dblphfxfdig": "75/5386",
+  "Dblpijxcihi": "89/2878",
+  "Dblpjdxgbjg": "93/6196"
+ }
+}

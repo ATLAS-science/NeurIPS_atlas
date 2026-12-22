@@ -1,0 +1,44 @@
+# Meta-Learning 2021, held with NeurIPS 2021
+# source: https://neurips.cc/virtual/2021/workshop/21867 (read 2026-12-22)
+Meta-Learning Reliable Priors in the Function Space | Jonas Rothfuss {Jonas Rothfuss Dblpcbdxhdbj}; Dominique Heyn {Dominique Heyn Dblpcjexfbej}; jinfan Chen {jinfan Chen Dblpcjexfcjh}; Andreas Krause {Andreas Krause Dblpihxbidbyb}
+Bootstrapped Meta-Learning | Sebastian Flennerhag {Sebastian Flennerhag Dblpccaxdjbe}; Yannick Schroecker {Yannick Schroecker Dblpbiaxbede}; Tom Zahavy {Tom Zahavy Dblpbejxabec}; Hado van Hasselt {Hado van Hasselt Dblpbgxhged}; David Silver {David Silver Dblpdexdgab}; Satinder Singh {Satinder Singh Dblpajxdafi}
+Offline Meta-Reinforcement Learning with Online Self-Supervision | Vitchyr Pong {Vitchyr Pong Dblpbibxecdf}; Ashvin Nair {Ashvin Nair Dblpbicxcedg}; Laura Smith {Laura Smith Dblpfexbbaceyb}; Catherine Huang {Catherine Huang Dblpbecxecae}; Sergey Levine {Sergey Levine Dblpiaxhfje}
+Meta-learning from sparse recovery | Beicheng Lou {Beicheng Lou Dblpcehxgadc}; Nathan Zhao {Nathan Zhao Dblpcfbxcaej}; Jiahui Wang
+Open-Ended Learning Strategies for Learning Complex Locomotion Skills | Fangqin Zhou {Fangqin Zhou Dblpciaxbfbg}; Joaquin Vanschoren {Joaquin Vanschoren Dblpifxfaef}
+Neural Processes with Stochastic Attention: Paying more attention to the context dataset | Mingyu Kim {Mingyu Kim Dblpgexbagceyc}; KyeongRyeol Go {KyeongRyeol Go Dblpcjgxedea}; Se-Young Yun {Se-Young Yun Dblpcdxiigc}
+Transformers Can Do Bayesian-Inference By Meta-Learning on Prior-Data | Samuel Müller {Samuel Müller Dblpciexjgff}; Noah Hollmann {Noah Hollmann Dblpcaexchff}; Sebastian Pineda Arango {Sebastian Pineda Arango Dblpchbxecfh}; Josif Grabocka {Josif Grabocka Dblpbbhxejdg}; Frank Hutter {Frank Hutter Dblpijxfdid}
+On the Practical Consistency of Meta-Reinforcement Learning Algorithms | Zheng Xiong {Zheng Xiong Dblpcbhxbeid}; Luisa Zintgraf {Luisa Zintgraf Dblpbhhxjdga}; Jacob Beck {Jacob Beck Dblphcxgdbi}; Risto Vuorio {Risto Vuorio Dblpcccxcgbe}; Shimon Whiteson {Shimon Whiteson Dblpecxcfei}
+Understanding Catastrophic Forgetting and Remembering in Continual Learning with Optimal Relevance Mapping | prakhar kaushik {prakhar kaushik Dblpcaexfcbj}; Adam Kortylewski {Adam Kortylewski Dblpbgbxahhc}; Alex Gain {Alex Gain Dblpcebxjfdd}; Alan Yuille {Alan Yuille Dblpyxalanlyuille}
+Few Shot Image Generation via Implicit Autoencoding of Support Sets | Shenyang Huang {Shenyang Huang Dblpcejxccaj}; Kuan-Chieh Wang {Kuan-Chieh Wang Dblpebhxjdic}; Guillaume Rabusseau {Guillaume Rabusseau Dblpbedxhdch}; Alireza Makhzani {Alireza Makhzani Dblpbccxfbcg}
+Meta-learning inductive biases of learning systems with Gaussian processes | Michael Li {Michael Li Dblpeaxcadc}; Erin Grant {Erin Grant Dblpbgjxdbhf}; Tom Griffiths {Thomas L. Griffiths Dblpdexeehc}
+DARTS without a Validation Set: Optimizing the Marginal Likelihood | Miroslav Fil {Miroslav Fil Dblpchfxijed}; Robin Ru {Robin Ru Dblpcgcxdibe}; Clare Lyle {Clare Lyle Dblpbjcxbjba}; Yarin Gal {Yarin Gal Dblpghxjahg}
+Curriculum Meta-Learning for Few-shot Classification | Emmanouil Stergiadis {Emmanouil Stergiadis Dblpbifxaecf}; Priyanka Agrawal {Priyanka Agrawal Dblpehxbcdg}; Oliver Squire {Oliver Squire Dblpdaixcgeg}
+Transfer Learning for Bayesian HPO with End-to-End Landmark Meta-Features | Hadi Jomaa {Hadi Jomaa Dblpbghxbbgi}; Sebastian Pineda Arango {Sebastian Pineda Arango Dblpchbxecfh}; Lars Schmidt-Thieme {Lars Schmidt-Thieme Dblpsxlarsschmidtthieme}; Josif Grabocka {Josif Grabocka Dblpbbhxejdg}
+Successor Feature Neural Episodic Control | David Emukpere {David Emukpere Dblpdafxhiig}; Xavier Alameda-Pineda {Xavier Alameda-Pineda Dblpccxbaeig}; Chris Reinke {Chris Reinke Dblpcaixehch}
+FedMix: A Simple and Communication-Efficient Alternative to Local Methods in Federated Learning | Elnur Gasanov {Elnur Gasanov Dblpcdbxhgfb}; Ahmed Khaled Ragab Bayoumi; Samuel Horváth {Samuel Horváth Dblpcdexigae}; Peter Richtarik {Peter Richtarik Dblpgcxiaab}
+Studying BatchNorm Learning Rate Decay on Meta-Learning Inner-Loop Adaptation | Alexander Wang {Alexander Wang Dblpeaxdcib}; Sasha (Alexandre) Doubov {Sasha (Alexandre) Doubov Dblpcibxjiei}; Gary Leung {Gary Leung Dblpcfcxfdhc}
+Effect of diversity in Meta-Learning | Ramnath Kumar {Ramnath Kumar Dblpcffxbjcg}; Tristan Deleu {Tristan Deleu Dblpbjcxbijg}; Yoshua Bengio {Yoshua Bengio Dblpfgxjfd}
+How to distribute data across tasks for meta-learning? | Alexandru Cioba {Alexandru Cioba Dblpciixaajb}; Michael Bromberg {Michael Bromberg Dblpcibxgiej}; Qian Wang {Qian Wang Dblphfxfhcd}; RITWIK NIYOGI {RITWIK NIYOGI Dblpciixaaha}; Georgios Batzolis {Georgios Batzolis Dblpcihxijie}; Jezabel Garcia {Jezabel Garcia Dblpcibxggcg}; Da-shan Shiu {Da-shan Shiu Dblpjfxcdff}; Alberto Bernacchia {Alberto Bernacchia Dblpgixjggj}
+Unsupervised Meta-Learning via Latent Space Energy-based Model of Symbol Vector Coupling | Bo Pang {Bo Pang Dblpbgxgdeeye}; Deqian Kong {Deqian Kong Dblpbjjxhbdb}; Ying Nian Wu {Ying Nian Wu Dblpbixfgi}
+A Nested Bi-level Optimization Framework for Robust Few Shot Learning | Krishnateja Killamsetty {Krishnateja Killamsetty Dblpchdxdjhc}; Changbin Li {Changbin Li Dblpbcfxjdac}; Chen Zhao {Chen Zhao Dblpibxdyba}; Rishabh Iyer {Rishabh Iyer Dblpdhxbafee}; Feng Chen {Feng Chen Dblpcbxdaehyb}
+Introducing Symmetries to Black Box Meta Reinforcement Learning | Louis Kirsch {Louis Kirsch Dblpcacxcdhj}; Sebastian Flennerhag {Sebastian Flennerhag Dblpccaxdjbe}; Hado van Hasselt {Hado van Hasselt Dblpbgxhged}; Abram Friesen {Abram Friesen Dblpehxbbbah}; Junhyuk Oh {Junhyuk Oh Dblpbghxeicf}; Yutian Chen {Yutian Chen Dblpjfxheebyb}
+A Meta-Gradient Approach to Learning Cooperative Multi-Agent Communication Topology | Qi Zhang; Dingyang Chen
+Task Attended Meta-Learning for Few-Shot Learning | AROOF AIMEN {AROOF AIMEN Dblpchgxiibf}; Bharat Ladrecha {Bharat Ladrecha Dblpdchxhjbg}; Narayanan C Krishnan {Narayanan C Krishnan Dblpfixdhed}
+One Step at a Time: Pros and Cons of Multi-Step Meta-Gradient Reinforcement Learning | Clément Bonnet {Clément Bonnet Dblpdafxdfce}; Paul Caron {Paul Caron Dblpdafxeafi}; Thomas D Barrett {Thomas D Barrett Dblpceixicgd}; Ian Davies {Ian Davies Dblpdhxbcbh}; Alexandre Laterre {Alexandre Laterre Dblpccdxecaa}
+Skill-based Meta-Reinforcement Learning | Taewook Nam {Taewook Nam Dblpcebxjhgf}; Shao-Hua Sun {Shao-Hua Sun Dblpbfixjgia}; Karl Pertsch {Karl Pertsch Dblpcbbxhbdh}; Sung Ju Hwang {Sung Ju Hwang Dblpfcxigfd}; Joseph Lim {Joseph Lim Dblpaixdaig}
+Efficient Automated Online Experimentation with Multi-Fidelity | Steven Kleinegesse {Steven Kleinegesse Dblpccixjdeb}; Zhenwen Dai {Zhenwen Dai Dblphcxdjfe}; Andreas Damianou {Andreas Damianou Dblpbgxjiig}; Kamil Ciosek {Kamil Ciosek Dblpicxbc}; Federico Tomasi {Federico Tomasi Dblpbjexgehf}
+Sign-MAML: Efficient Model-Agnostic Meta-Learning by SignSGD | Chen Fan {Chen Fan Dblpdfxfgda}; Parikshit Ram {Parikshit Ram Dblpjjxidbe}; Sijia Liu {Sijia Liu Dblpbcixgjhcyb}
+A Preliminary Study on the Feature Representations of Transfer Learning and Gradient-Based Meta-Learning Techniques | Mike Huisman {Mike Huisman Dblpchgxbeeh}; Jan van Rijn; Aske Plaat {Aske Plaat Dblpfdxfgah}
+On the Role of Pre-training for Meta Few-Shot Learning | Chia-You Chen; Hsuan-Tien Lin {Hsuan-Tien Lin Dblpbaxdhbi}; Masashi Sugiyama {Masashi Sugiyama Dblpdfxbcci}; Gang Niu {Gang Niu Dblpcgxddghyb}
+Contrastive Embedding of Structured Space for Bayesian Optimization | Josh Tingey; Ciarán Lee {Ciarán Lee Dblpfdxfie}; Zhenwen Dai {Zhenwen Dai Dblphcxdjfe}
+Hierarchical Few-Shot Generative Models | Giorgio Giannone {Giorgio Giannone Dblpcdcxbibj}; Ole Winther {Ole Winther Dblpdgxbfgi}
+@session Talks and panels |
+@talk Talk | Ying Wei
+@talk Talk | Carlo Ciliberto {Carlo Ciliberto Dblpiixbaddc}
+@talk Talk | Mihaela van der Schaar {Mihaela van der Schaar Dblpsxmihaelavanderschaar}
+@talk Talk | Nan Rosemary Ke {Nan Rosemary Ke Dblpbcaxfcjb}
+@talk Talk | Luke Metz {Luke Metz Dblpbhcxbddc}
+@talk Talk | Eleni Triantafillou {Eleni Triantafillou Dblpbidxieda}
+@talk Variational Task Encoders for Model-Agnostic Meta-Learning | Joaquin Vanschoren {Joaquin Vanschoren Dblpifxfaef}
+@session Organizers |
+@talk Organizing committee | Erin Grant {Erin Grant Dblpbgjxdbhf} [organizer]; Fábio Ferreira {Fabio Ferreira Dblpchjxaahg} [organizer]; Frank Hutter {Frank Hutter Dblpijxfdid} [organizer]; Jonathan Richard Schwarz {Jonathan Richard Schwarz Dblpcbbxhghd} [organizer]; Joaquin Vanschoren {Joaquin Vanschoren Dblpifxfaef} [organizer]; Huaxiu Yao {Huaxiu Yao Dblpbjhxbgdf} [organizer]

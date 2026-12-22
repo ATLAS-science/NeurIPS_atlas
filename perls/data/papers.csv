@@ -1,0 +1,25 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,Audience Q+A for plenary presentation,Mark Nitzberg; Aaron Snoswell,,,perls2021.txt
+1,2021,paper,Robust Algorithmic Collusion,Nicolas Eschenbaum; Philipp Zahn,,,perls2021.txt
+1,2021,paper,Power and Accountability in RL-driven Environmental Policy,Melissa Chapman; Caleb Scoville; Carl Boettiger,,,perls2021.txt
+1,2021,paper,Calculus of Consent via MARL: Legitimating the Collaborative Governance Supplying Public Goods,Yang Hu; Zhui Zhu; Sirui Song; Xue (Steve) Liu; Yang Yu,,,perls2021.txt
+1,2021,paper,Demanding and Designing Aligned Cognitive Architectures,Koen Holtman,,,perls2021.txt
+1,2021,session,Talks and panels,,,,perls2021.txt
+1,2021,talk,Culturing PERLS,Mark Nitzberg,Talks and panels,,perls2021.txt
+1,2021,talk,V&S / Theme and speaker introductions,Michael Dennis,Talks and panels,,perls2021.txt
+1,2021,talk,V&S / RL Fictions,Stuart J Russell,Talks and panels,,perls2021.txt
+1,2021,talk,V&S / Assumptions of Making Things Computable,Mireille Hildebrandt,Talks and panels,,perls2021.txt
+1,2021,talk,LAF / Theme and speaker introductions,Aaron Snoswell,Talks and panels,,perls2021.txt
+1,2021,talk,"LAF / ""Legitimacy"" in the Computational Elicitation of Preferences in Mechanism Design",Jake Goldenfein,Talks and panels,,perls2021.txt
+1,2021,talk,"LAF / The Role of Explanation in RL Legitimacy, Accountability, and Feedback",Finale Doshi-Velez,Talks and panels,,perls2021.txt
+1,2021,talk,LAF / Evaluating Reinforcement Learners,Michael Littman,Talks and panels,,perls2021.txt
+1,2021,talk,TD / Theme and speaker introductions,Thomas Gilbert,Talks and panels,,perls2021.txt
+1,2021,talk,TD / Antimonopoly as a Tool for Democratization?,Ayse Yasar,Talks and panels,,perls2021.txt
+1,2021,talk,TD / Reinforcement of What? Shaping the Digitization of Judgement by Reinforcement Learning,Frank Pasquale,Talks and panels,,perls2021.txt
+1,2021,talk,TD / Metrics are Tricky,Rachel Thomas,Talks and panels,,perls2021.txt
+1,2021,talk,Deciding What's Fair: Challenges of Applying Reinforcement Learning in Online Marketplaces,Andrew Chong,Talks and panels,,perls2021.txt
+1,2021,panel,V&S / Panel discussion,Michael Dennis; Stuart J Russell; Mireille Hildebrandt; Salome Viljoen; Natasha Jaques,Talks and panels,,perls2021.txt
+1,2021,panel,LAF / Panel discussion,Aaron Snoswell; Jake Goldenfein; Finale Doshi-Velez; Evi Micha; Ivana Dusparic; Jonathan Stray,Talks and panels,,perls2021.txt
+1,2021,panel,TD / Panel Discussion,Thomas Gilbert; Ayse Yasar; Rachel Thomas; Mason Kortz; Frank Pasquale; Jessica Forde,Talks and panels,,perls2021.txt
+1,2021,session,Organizers,,,,perls2021.txt
+1,2021,talk,Organizing committee,Thomas Gilbert (organizer); Stuart J Russell (organizer); Tom O Zick (organizer); Aaron Snoswell (organizer); Michael Dennis (organizer),Organizers,,perls2021.txt

@@ -1,0 +1,42 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,"Position: Without Global Governance, AI-Enabled Biodesign Tools Risk Dangerous Proliferation",Azmine Toushik Wasi; Mst Islam; Rahatun Priti,,,biosafe2025.txt
+1,2025,paper,"Without Safeguards, AI-Biology Integration Risks Creating Future Pandemics",Dianzhuo Wang; Marian Huot; Zechen Zhang; Kaiyi Jiang; Eugene Shakhnovich; Kevin Esvelt,,,biosafe2025.txt
+1,2025,paper,Deep Research Brings Deeper Harm,Shuo Chen; Zonggen Li; Zhen Han; Bailan He; Tong Liu; Haokun Chen; Georg Groh; Philip Torr; Volker Tresp; Jindong Gu,,,biosafe2025.txt
+1,2025,paper,RippleBench: Capturing Ripple Effects by Leveraging Existing Knowledge Repositories,Roy Rinberg; Usha Bhalla; Igor Shilov; Rohit Gandikota,,,biosafe2025.txt
+1,2025,paper,SafeProtein: Red-Teaming Framework and Benchmark for Protein Foundation Models,Jigang Fan; Zhenghong Zhou; ZAIXI ZHANG; Ruofan Jin; Le Cong; Mengdi Wang,,,biosafe2025.txt
+1,2025,paper,Prompting Toxicity: Analyzing Biosafety Risks in Genomic Language Models,Akshay Murthy; Mengmeng Zhang; Shanmukhi Kannamangalam; Benjamin Liu; Kevin Zhu,,,biosafe2025.txt
+1,2025,paper,Benchmarking diffusion models for predicting perturbed cellular responses,Zijun Song; Changwen Zheng; Jiangmeng Li; Linhai Xie; Yujia Xiang,,,biosafe2025.txt
+1,2025,paper,Position: Biosafety-Critical Adjacent Technologies are Critical for Scalable and Safe Clinical Multi-modal LLM Deployment,Azmine Toushik Wasi; Iqramul Hoque,,,biosafe2025.txt
+1,2025,paper,Translating Biomedical Observations into Signal Temporal Logic with LLMs using Structured Feedback,Hanna Krasowski; Lauren Malek; Sanjit Seshia; Murat Arcak,,,biosafe2025.txt
+1,2025,paper,ABC-Bench: An Agentic Bio-Capabilities Benchmark for Biosecurity,Andrew Liu; Samira Nedungadi; Bryce Cai; Alex Kleinman; Harmon Bhasin; Seth Donoughe,,,biosafe2025.txt
+1,2025,paper,Deep Ignorance: Filtering Pretraining Data Builds Tamper-Resistant Safeguards into Open-Weight LLMs,Kyle O'Brien; Stephen Casper; Quentin Anthony; Tomek Korbak; Robert Kirk; Xander Davies; Ishan Mishra; Geoffrey Irving; Yarin Gal; Stella Biderman,,,biosafe2025.txt
+1,2025,paper,SafeGenie: Erasing Dangerous Concepts from Biological Diffusion Models,Arjun Banerjee; Ethan Tam; Camille Dang; David Martinez,,,biosafe2025.txt
+1,2025,paper,Agentic BAIM-LLM Evaluation (ABLE): Benchmarking LLM Use of Protein Design Tools,Bryce Cai; Geetha Jeyapragasan; Samira Nedungadi; Jake Yukich; Seth Donoughe,,,biosafe2025.txt
+1,2025,paper,Property Adherent Molecular Generation with Constrained Discrete Diffusion,Michael Cardei; Jacob K Christopher; Bhavya Kailkhura; Tom Hartvigsen; Ferdinando Fioretto,,,biosafe2025.txt
+1,2025,paper,Zero-Shot Embedding Drift Detection: A Lightweight Defense Against Prompt Injections in LLMs,Arjun Damerla; Anirudh Sekar; Rachel Sharma; Mrinal Agarwal; Jasmine Zhang; Akitsugu Tanaka,,,biosafe2025.txt
+1,2025,paper,Open-weight genome language model safeguards: Assessing robustness via adversarial fine-tuning,James Black; Moritz Sebastian Hanke; Aaron Maiwald; Tina Hernandez-Boussard; Oliver Crook; Jaspreet Pannu,,,biosafe2025.txt
+1,2025,paper,Securing Dual-Use Pathogen Data of Concern,Doni Bloomfield; Moritz Sebastian Hanke; Aaron Maiwald; James Black; Toby Webster; Tina Hernandez-Boussard; Allison Berke; Oliver Crook; Jaspreet Pannu,,,biosafe2025.txt
+1,2025,paper,Resisting RL Elicitation of Biosecurity Capabilities: Reasoning Models Exploration Hacking on WMDP,Joschka Braun; Yeonwoo Jang; Damon Falck; Roland S. Zimmermann; David Lindner; Scott Emmons,,,biosafe2025.txt
+1,2025,paper,Benchmarking Mitigations Against Covert Misuse,Davis Brown; Mahdi Sabbaghi; Luze Sun; Alexander Robey; George J. Pappas; Eric Wong; Hamed Hassani,,,biosafe2025.txt
+1,2025,paper,Is My Language Model a Biohazard?,Aldan Creo; Cristina Correa,,,biosafe2025.txt
+1,2025,paper,A Biosecurity Agent for Lifecycle LLM Biosecurity Alignment,Meiyin Meng; ZAIXI ZHANG,,,biosafe2025.txt
+1,2025,paper,AI Bioweapons and the Failure of Inference-Time Filters,Jonathan Feldman; Tal Feldman,,,biosafe2025.txt
+1,2025,paper,Best Practices for Biorisk Evaluations on Open-Weight Bio-Foundation Models,Boyi Wei; Zora Che; Nathaniel Li; Jasper Götting; Samira Nedungadi; Julian Michael; Summer Yue; Dan Hendrycks; Peter Henderson; Zifan Wang; Seth Donoughe; Mantas Mazeika,,,biosafe2025.txt
+1,2025,paper,Biorisk-Shift: Converting AI Vulnerabilities into Biological Threat Vectors,Eun Ro; Yoshi Nakachi; Yang Chung; Steven Basart,,,biosafe2025.txt
+1,2025,paper,Where to Edit? : Complementary Protein Property Control from Weight and Activation Spaces,Armaity Katki; Nathan Choi; Son Otra; George Flint; Kevin Zhu,,,biosafe2025.txt
+1,2025,paper,Biosecurity-Aware AI: Agentic Risk Auditing of Soft Prompt Attacks on ESM-Based Variant Predictors,Huixin Zhan,,,biosafe2025.txt
+1,2025,paper,"SafeBench-Seq: A Homology-Clustered, CPU-Only Baseline for Protein Hazard Screening with Physicochemical/Composition Features and Cluster-Aware Confidence Intervals",Muhammad Haris Khan,,,biosafe2025.txt
+1,2025,paper,GeneBreaker: Jailbreak Attacks against DNA Language Models with Pathogenicity Guidance,ZAIXI ZHANG; Zhenghong Zhou; Ruofan Jin; Le Cong; Mengdi Wang,,,biosafe2025.txt
+1,2025,paper,Securing the Language of Life: Inheritable Watermarks from DNA Language Models to Proteins,ZAIXI ZHANG; Ruofan Jin; Mengdi Wang; Le Cong,,,biosafe2025.txt
+1,2025,paper,Involuntary Jailbreak,Yangyang Guo; Yangyan Li; Mohan Kankanhalli,,,biosafe2025.txt
+1,2025,paper,Perspective: Lessons from Cybersecurity for Biological AI Safety,Azmine Toushik Wasi; Mst Islam,,,biosafe2025.txt
+1,2025,paper,Monte Carlo Expected Threat (MOCET) Scoring,Joseph Kim; Saahith Potluri,,,biosafe2025.txt
+1,2025,paper,Robust LLM Unlearning with MUDMAN: Meta-Unlearning with Disruption Masking And Normalization,Filip Sondej; Yushi Yang; Mikolaj Kniejski; Marcel Windys,,,biosafe2025.txt
+1,2025,session,Talks and panels,,,,biosafe2025.txt
+1,2025,talk,Exposing Critical Safety Failures: A Comprehensive Safety-Weighted Evaluation of LLaMA Models for Biochemical Toxicity Screening,Gokul Srinath Seetha Ram,Talks and panels,,biosafe2025.txt
+1,2025,talk,Structural Persistence Despite Sequence Redaction: A Biosecurity Evaluation of Protein Language Models,Petr Simecek,Talks and panels,,biosafe2025.txt
+1,2025,talk,Benchmarking Biosafety in Generative Protein Design: A Stress-Test Framework for Binder Models,Mingyang Xu,Talks and panels,,biosafe2025.txt
+1,2025,talk,Behavioral Red Teaming: Investigating Future Biosecurity Risk from Agentic AI and De Novo Sequence Design,Akash Arunabharathi,Talks and panels,,biosafe2025.txt
+1,2025,talk,ProtGPT2 is Not Biosecure by Default,Tia Pope,Talks and panels,,biosafe2025.txt
+1,2025,session,Organizers,,,,biosafe2025.txt
+1,2025,talk,Organizing committee,ZAIXI ZHANG (organizer); Amrit Singh Bedi (organizer); Mengdi Wang (organizer); Ruofan Jin (organizer); Le Cong (organizer); Souradip Chakraborty (organizer); Alvaro Velasquez (organizer),Organizers,,biosafe2025.txt

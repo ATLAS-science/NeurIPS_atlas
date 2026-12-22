@@ -1,0 +1,42 @@
+# OTML 2021, held with NeurIPS 2021
+# source: https://neurips.cc/virtual/2021/workshop/21833 (read 2026-12-22)
+Implicit Riemannian Concave Potential Maps | Danilo Jimenez Rezende {Danilo Jimenez Rezende Dblpdbxbbbah}; Sébastien Racanière {Sébastien Racanière Dblpacxjjjg}
+Entropic estimation of optimal transport maps | Aram-Alexandre Pooladian {Aram-Alexandre Pooladian Dblpcdixafdc}; Jonathan Niles-Weed {Jonathan Niles-Weed Dblpbgaxijjc}
+Discrete Schrödinger Bridges with Applications to Two-Sample Homogeneity Testing | Zaid Harchaoui {Zaid Harchaoui Dblpdjxchjd}; Lang Liu {Lang Liu Dblpbfaxcgeb}; Soumik Pal {Soumik Pal Dblpbccxgcca}
+Faster Unbalanced Optimal Transport: Translation invariant Sinkhorn and 1-D Frank-Wolfe | Thibault Sejourne {Thibault Sejourne Dblpcbaxccih}; Francois-Xavier Vialard {Francois-Xavier Vialard Dblpajxicia}; Gabriel Peyré {Gabriel Peyré Dblpgfxbhfj}
+Linear Convergence of Batch Greenkhorn for Regularized Multimarginal Optimal Transport | Vladimir Kostic {Vladimir Kostic Dblpjexihj}; Saverio Salzo {Saverio Salzo Dblpgaxjdgh}; Massimiliano Pontil {Massimiliano Pontil Dblpghxffh}
+Gradient flows on graphons: existence, convergence, continuity equations | Sewoong Oh {Sewoong Oh Dblpiaxedgg}; Soumik Pal {Soumik Pal Dblpbccxgcca}; Raghav Somani {Raghav Somani Dblpcdaxdfdd}; Raghav Tripathi {Raghav Tripathi Dblpdagxidbb}
+Linear-Time Gromov Wasserstein Distances using Low Rank Couplings and Costs | Meyer Scetbon {Meyer Scetbon Dblpcejxiafe}; Gabriel Peyré {Gabriel Peyré Dblpgfxbhfj}; Marco Cuturi {Marco Cuturi Dblpifxfbac}
+Cross-Domain Lossy Compression as Optimal Transport with an Entropy Bottleneck | Huan Liu; George Zhang {George Zhang Dblpdbfxaiai}; Jun Chen {Jun Chen Dblpifxfjabyf}; Ashish Khisti {Ashish Khisti Dblpiexfghj}
+Learning Single-Cell Perturbation Responses using Neural Optimal Transport | Charlotte Bunne {Charlotte Bunne Dblpcbhxcdei}; Stefan Stark {Stefan Stark Dblpbgbxjjfd}; Gabriele Gut {Gabriele Gut Dblpddaxcefi}; Andreas Krause {Andreas Krause Dblpihxbidbyb}; Gunnar Rätsch {Gunnar Rätsch Dblpddxdhjg}; Lucas Pelkmans {Lucas Pelkmans Dblpiaxhfjc}; Kjong Lehmann
+Input Convex Gradient Networks | Jack Richter-Powell {Jack Richter-Powell Dblpdahxcjgc}; Jonathan Lorraine {Jonathan Lorraine Dblpcbfxfccj}; Brandon Amos {Brandon Amos Dblpbddxeiab}
+On the complexity of the optimal transport problem with graph-structured cost | Jiaojiao Fan {Jiaojiao Fan Dblphixbabhg}; Isabel Haasler {Isabel Haasler Dblpcdbxcehi}; Johan Karlsson {Johan Karlsson Dblphaxcija}; Yongxin Chen {Yongxin Chen Dblpbedxfihfyc}
+Subspace Detours Meet Gromov-Wasserstein | Clément Bonet {Clément Bonet Dblpdaexicca}; Nicolas Courty {Nicolas Courty Dblphexecbj}; François Septier {François Septier Dblpbfxihah}; Lucas Drumetz {Lucas Drumetz Dblpbiaxgcgg}
+Sinkhorn EM: An Expectation-Maximization algorithm based on entropic optimal transport | Gonzalo Mena {Gonzalo Mena Dblpbfhxihab}; Amin Nejatbakhsh {Amin Nejatbakhsh Dblpcecxjabh}; Erdem Varol {Erdem Varol Dblpbbhxafbb}; Jonathan Niles-Weed {Jonathan Niles-Weed Dblpbgaxijjc}
+Factored couplings in multi-marginal optimal transport via difference of convex programming | Quang Huy TRAN {Quang Huy TRAN Dblpdacxdeaa}; Hicham Janati {Hicham Janati Dblpccaxfffe}; Ievgen Redko {Ievgen Redko Dblpbfaxdjia}; Rémi Flamary {Rémi Flamary Dblpaaxidbi}; Nicolas Courty {Nicolas Courty Dblphexecbj}
+Learning Revenue-Maximizing Auctions With Differentiable Matching | Michael Curry {Michael Curry Dblpcffxehbj}; Uro Lyi {Uro Lyi Dblpcdfxeecj}; Tom Goldstein {Tom Goldstein Dblpcfxibie}; John P Dickerson {John Dickerson Dblphfxiehj}
+A Central Limit Theorems for Multidimensional Wasserstein Distances | Alberto Gonzalez Sanz {Alberto Gonzalez Sanz Dblpcghxcdgj}; Loubes Jean-Michel; Eustasio Barrio
+Variational Wasserstein gradient flow | Jiaojiao Fan {Jiaojiao Fan Dblphixbabhg}; Amirhossein Taghvaei {Amirhossein Taghvaei Dblpbfixejcg}; Yongxin Chen {Yongxin Chen Dblpbedxfihf}
+Towards an FFT for measures | Paul Catala {Paul Catala Dblpcbbxiaga}; Mathias Hockmann {Mathias Hockmann Dblpdaaxegde}; Stefan Kunis {Stefan Kunis Dblpfjxbig}; Markus Wageringel {Markus Wageringel Dblpcgdxiijg}
+On Combining Expert Demonstrations in Imitation Learning via Optimal Transport | ilana sebag {ilana sebag Dblpdfcxfigc}; Samuel Cohen {Samuel Cohen Dblpbhixhdcg}; Marc Deisenroth {Marc Deisenroth Dblphgxfaed}
+Sliced Multi-Marginal Optimal Transport | Samuel Cohen {Samuel Cohen Dblpbhixhdcg}; Alexander Terenin {Alexander Terenin Dblpbifxbaea}; Yannik Pitcan; Brandon Amos {Brandon Amos Dblpbddxeiab}; Marc Deisenroth {Marc Deisenroth Dblphgxfaed}; Senanayak Sesh Kumar Karri {Senanayak Sesh Kumar Karri Dblpdjxbbcgd}
+Multistage Monge Kantorovich Problem applied to optimal ecological transition | Clara Lage {Clara Lage Dblpcegxggec}; Emmanuel Gobet {Emmanuel Gobet Dblpdfxibig}
+Wasserstein Adversarially Regularized Graph Autoencoder | Huidong Liang {Huidong Liang Dblpdadxafgd}; Junbin Gao {Junbin Gao Dblpdaxdjid}
+Likelihood Training of Schrödinger Bridges using Forward-Backward SDEs Theory | Tianrong Chen {Tianrong Chen Dblpcchxhcjf}; Guan-Horng Liu {Guan-Horng Liu Dblpbedxgjah}; Evangelos Theodorou {Evangelos Theodorou Dblpbffxjjge}
+Efficient estimates of optimal transport via low-dimensional embeddings | Patric Fulop {Patric Fulop Dblpdafxhfab}; Vincent Danos {Vincent Danos Dblpdbxgfjj}
+Optimal Transport losses and Sinkhorn algorithm with general convex regularization | Augusto Gerolin {Augusto Gerolin Dblpcefxfbgb}; Simone Di Marino {Simone Di Marino Dblpcdjxccji}
+Towards interpretable contrastive word mover's embedding | ruijie jiang {ruijie jiang Dblpchjxgggf}; Julia Gouvea {Julia Gouvea Dblpddxbagdf}; Eric L Miller {Eric L Miller Dblpdaxdcaj}; David Hammer {David Hammer Dblpfaxbagdd}; Shuchin Aeron {Shuchin Aeron Dblpbexgdhe}
+Optimizing Functionals on the Space of Probabilities with Input Convex Neural Network | David Alvarez-Melis {David Alvarez-Melis Dblpbgixicff}; Yair Schiff {Yair Schiff Dblpchgxhghi}; Youssef Mroueh {Youssef Mroueh Dblpbbjxeihd}
+Dual Regularized Optimal Transport | Rishi Sonthalia {Rishi Sonthalia Dblpccdxfhfi}; Anna Gilbert {Anna Gilbert Dblpabxfgfh}
+@session Talks and panels |
+@talk Optimal Transport in the Biomedical Sciences: Challenges and Opportunities | Caroline Uhler {Caroline Uhler Dblpggxbaibd}
+@talk Regularity theory of optimal transport maps | Alessio Figalli {Alessio Figalli Dblpfjxjdhf}
+@talk Generative adversarial learning with adapted distances | Beatrice Acciaio {Beatrice Acciaio Dblpbbixgbbh}
+@talk Entropic Regularization of Optimal Transport as a Statistical Regularization | Lénaïc Chizat {Lénaïc Chizat Dblpbjcxbeii}
+@talk Optimal transport and probability flows | Chin-Wei Huang {Chin-Wei Huang Dblpihxhedb}
+@talk Graphical Optimal Transport and its applications | Yongxin Chen
+@talk Enabling integrated analysis of single-cell multi-omic datasets with optimal transport | Pinar Demetci {Pinar Demetci Dblpbjdxbcic}
+@talk Benefits of using optimal transport in computational learning and inversion | Yunan Yang {Yunan Yang Dblpcahxjagd}
+@talk Measuring association with Wasserstein distances | Johannes Wiesel {Johannes Wiesel Dblpcffxgfhd}
+@session Organizers |
+@talk Organizing committee | Jason Altschuler {Jason Altschuler Dblpbiaxfdgg} [organizer]; Charlotte Bunne {Charlotte Bunne Dblpcbhxcdei} [organizer]; Laetitia Chapel {Laetitia Chapel Dblpcixjbie} [organizer]; Marco Cuturi {Marco Cuturi Dblpifxfbac} [organizer]; Rémi Flamary {Rémi Flamary Dblpaaxidbi} [organizer]; Gabriel Peyré {Gabriel Peyré Dblpgfxbhfj} [organizer]; Alexandra Suvorikova [organizer]

@@ -1,0 +1,219 @@
+{
+ "year": 1988,
+ "source": "https://mailman.srv.cs.cmu.edu/pipermail/connectionists/1988-September/011436.html",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Plenary Talk",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Neural Architecture and Function",
+     "authors": [
+      "Valentino Braitenberg {Valentino Braitenberg Dblpjixcdfa}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Learning and Generalization",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Birdsong Learning",
+     "authors": [
+      "Mark Konishi {Masakazu Konishi Dblpbfjxhbag}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Comparing Generalization by Humans and Adaptive Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Optimality Principle for Unsupervised Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning by Example with Hints",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Associative Learning Via Inhibitory Search",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Speedy Alternatives to Back Propagation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Applications I",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Speech Recognition",
+     "authors": [
+      "John Bridle {John S. Bridle Dblpifxbedc}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Modularity in Neural Networks for Speech Recognition",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Applications of Error Back-propagation to Phonetic Classification",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Neural Network Recognizer for Hand-Written Zip Code Digits: Representations, Algorithms, and Hardware",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ALVINN: An Autonomous Land Vehicle in a Neural Network",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Combined Multiple Neural Network Learning System for the Classification of Mortgage Insurance Applications and Prediction of Loan Performance",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Neurobiology",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Cricket Wind Detection",
+     "authors": [
+      "John Miller {John P. Miller Dblpibxghba}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "A Passive, Shared Element Analog Electronic Cochlea",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Neuronal Maps for Sensory-motor Control in the Barn Owl",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Simulating Cat Visual Cortex: Circuitry Underlying Orientation Selectivity",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Model of Ocular Dominance Column Formation: Analytical and Computational Results",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Modeling a Central Pattern Generator in Software and Hardware: Tritonia in Sea Moss",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Computational Structures",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Symbol Processing in the Brain",
+     "authors": [
+      "Geoffrey Hinton {Geoffrey E. Hinton Dblpbaxdcei}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Towards a Fractal Basis for Artificial Intelligence",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Sequential Structure In Simple Recurrent Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Short-Term Memory as a Metastable State 'Neurolocator,' A Model of Attention",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Heterogeneous Neural Networks for Adaptive Behavior in Dynamic Environments",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Link Between Markov Models and Multilayer Perceptrons",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Applications II",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Robotics, Modularity, and Learning",
+     "authors": [
+      "Rodney Brooks {Rodney A. Brooks Dblpbxrodneyabrooks}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "The Local Nonlinear Inhibition Circuit",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Analog Self-Organizing Neural Network Chip",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Performance of a Stochastic Learning Microchip",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Fast, New Synaptic Matrix For Optically Programmed Neural Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Programmable Analog Pulse-Firing Neural Networks",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbaxdcei": "10/3248",
+  "Dblpbfjxhbag": "159/7106",
+  "Dblpbxrodneyabrooks": "b/RodneyABrooks",
+  "Dblpibxghba": "81/6710",
+  "Dblpifxbedc": "85/1432",
+  "Dblpjixcdfa": "98/2350"
+ }
+}

@@ -1,0 +1,32 @@
+edition,year,kind,title,people,session,track,programme
+1,2020,paper,Sparse-input neural network augmentations for differentiable simulators,Eric Heiden; David Millard,,,diffcvgp2020.txt
+1,2020,paper,End-to-end differentiable 6DoF object pose estimation with local and global constraints,Anshul Gupta; Joydeep Medhi; Aratrik Chattopadhyay; Vikram Gupta,,,diffcvgp2020.txt
+1,2020,session,Talks and panels,,,,diffcvgp2020.txt
+1,2020,talk,Talk,Sanja Fidler,Talks and panels,,diffcvgp2020.txt
+1,2020,talk,Talk,Andrea Tagliasacchi,Talks and panels,,diffcvgp2020.txt
+1,2020,talk,Talk,Peter Battaglia,Talks and panels,,diffcvgp2020.txt
+1,2020,talk,Camillo Jose Taylor,Camillo Taylor,Talks and panels,,diffcvgp2020.txt
+1,2020,talk,phiflow - A differentiable PDE solving framework for deep learning via physical simulations,Nils Thuerey,Talks and panels,,diffcvgp2020.txt
+1,2020,talk,Differentiable HDR image synthesis using multi-exposure images,Jung Hee Kim,Talks and panels,,diffcvgp2020.txt
+1,2020,talk,"DELUCA - Differentiable control library - environments, methods, and benchmarking",Paula Gradu,Talks and panels,,diffcvgp2020.txt
+1,2020,talk,Blendshape-augmented facial action units detection,Zijun Cui,Talks and panels,,diffcvgp2020.txt
+1,2020,talk,Inverse articulated-body dynamics from video via variational sequential Monte-Carlo,Dan Biderman,Talks and panels,,diffcvgp2020.txt
+1,2020,talk,Talk,Bethany Lusch,Talks and panels,,diffcvgp2020.txt
+1,2020,talk,Talk,Yuanming Hu,Talks and panels,,diffcvgp2020.txt
+1,2020,talk,Talk,Georgia Gkioxari,Talks and panels,,diffcvgp2020.txt
+1,2020,talk,Talk,Ming Lin,Talks and panels,,diffcvgp2020.txt
+1,2020,talk,Using differentiable physics for self-supervised assimilation of chaotic dynamical systems,John McCabe,Talks and panels,,diffcvgp2020.txt
+1,2020,talk,Learned equivariant rendering without transformation supervision,Cinjon Resnick,Talks and panels,,diffcvgp2020.txt
+1,2020,talk,Differentiable data augmentation with Kornia,Jian Shi,Talks and panels,,diffcvgp2020.txt
+1,2020,talk,Semantic adversarial robustness with differentiable ray-tracing,Rahul Venkatesh,Talks and panels,,diffcvgp2020.txt
+1,2020,talk,Inverse graphics GAN,Sebastian Lunz,Talks and panels,,diffcvgp2020.txt
+1,2020,talk,Instance-wise depth and motion learning from monocular videos,Seokju Lee,Talks and panels,,diffcvgp2020.txt
+1,2020,talk,System level differentiable simulation of radio access networks,Dmitriy Rivkin,Talks and panels,,diffcvgp2020.txt
+1,2020,talk,Solving physics puzzles by reasoning about paths,Augustin Harter,Talks and panels,,diffcvgp2020.txt
+1,2020,talk,Tractable loss function and color image generation of multinary restricted Boltzmann machine,Juno Hwang,Talks and panels,,diffcvgp2020.txt
+1,2020,talk,Differentiable path tracing by regularizing discontinuities,Peter Quinn,Talks and panels,,diffcvgp2020.txt
+1,2020,talk,Spring-Rod system identification via differentiable physics engine,Kun Wang,Talks and panels,,diffcvgp2020.txt
+1,2020,talk,MSR-Net: Multi-scale relighting network for one-to-one relighting,Nisarg Shah,Talks and panels,,diffcvgp2020.txt
+1,2020,talk,Towards end-to-end training of proposal-based 3D human pose estimation,Daniel Ajisafe,Talks and panels,,diffcvgp2020.txt
+1,2020,session,Organizers,,,,diffcvgp2020.txt
+1,2020,talk,Organizing committee,Krishna Murthy Jatavallabhula (organizer); Kelsey Allen (organizer); Victoria Dean (organizer); Johanna Hansen (organizer); Shuran Song (organizer); Florian Shkurti (organizer); Liam Paull (organizer); Derek Nowrouzezahrai (organizer); Josh Tenenbaum (organizer),Organizers,,diffcvgp2020.txt

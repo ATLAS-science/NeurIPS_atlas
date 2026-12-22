@@ -1,0 +1,57 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,CLAM: Causal Spatial Disaggregation to Infer Local Effects From Coarse Data,Gerrit Großmann; Sumantrak Mukherjee; Sebastian Vollmer,,,causcien2025.txt
+1,2025,paper,How reliable are treatment effects in clinical trials with dropout?,Yuxin Wang; Dennis Frauen; Jonas Schweisthal; Stefan Feuerriegel,,,causcien2025.txt
+1,2025,paper,One-Shot Multi-Label Causal Discovery in High-Dimensional Event Sequences,Hugo Math; Robin Schön; Rainer Lienhart,,,causcien2025.txt
+1,2025,paper,Inductive Biases for Disentangled Representation Learning with Correlated Treatment--Nuisance Factors,Luka Kovacevic; Sara Jane Dunn; Hagen Triendl; Lindsay Edwards; Sach Mukherjee; John Whittaker; Thomas Gaudelet,,,causcien2025.txt
+1,2025,paper,Causal Scissor: root cause discovery via the measure of edge cuts in graphs,Jingi Ju; Mincheol Shin; Minwoo Kim; Giwoong Lee; Jiseung Ahn; Jeongyeol Choe,,,causcien2025.txt
+1,2025,paper,MIIC-SR: From Complex Data to Structural Causal Models,Nadir Sella; Adam Perbost; Louis VERNY,,,causcien2025.txt
+1,2025,paper,Transformer Is Inherently a Causal Learner,Xinyue Wang; Zhiguang Wang; Biwei Huang,,,causcien2025.txt
+1,2025,paper,CUVET: A Partitioning Approach for Continuous Treatment Assignment At Scale,Artem Betlei; Mariia Vladimirova; Victor Girou; Thibaud Rahier,,,causcien2025.txt
+1,2025,paper,Domain-Adapted Granger Causality for Real-Time Cross-Slice Attack Attribution in 6G Networks,Kien Minh Quan; Pubudu Pathirana,,,causcien2025.txt
+1,2025,paper,From Prediction to Scientific Discovery: A Case Study in Causal Inference for Financial Economics,Peilin Rao; Randall Rojas,,,causcien2025.txt
+1,2025,paper,Structure learning without context-specific ground truths: a case study in chronic low-dose radiation exposure in human cells,Ashka Shah; Rick Stevens,,,causcien2025.txt
+1,2025,paper,Applying Time-Series Causal Discovery to Understand Algal Bloom Mechanisms,Ayush Prasad; Snehal Verma; Mohammad Aatish Khan,,,causcien2025.txt
+1,2025,paper,Instrumental Variable Representation Learning under Confounded Covariates,Jungsoo Kim; Kwonho Kim; Inwoo Hwang; Sanghack Lee,,,causcien2025.txt
+1,2025,paper,Using causal abstractions to accelerate decision-making in complex bandit problems,Joel Dyer; Nicholas Bishop; Anisoara Calinescu; Michael Wooldridge; Fabio Massimo Zennaro,,,causcien2025.txt
+1,2025,paper,Confounding is a Pervasive Problem in Real World Recommender Systems,Alexander Merkov; David Rohde; Benjamin Heymann; Alexandre Gilotte,,,causcien2025.txt
+1,2025,paper,Uncovering Hidden Correctness in LLM Causal Reasoning via Symbolic Verification,Paul He; Yinya Huang; Mrinmaya Sachan; Zhijing Jin,,,causcien2025.txt
+1,2025,paper,On Double Robustness in Double Machine Learning,Simon Valentin; Gianluca Detommaso; Yikuan Li; Manfred Opper; Michael Brueckner,,,causcien2025.txt
+1,2025,paper,CausalDynamics: A large-scale benchmark for structural discovery of dynamical causal models,Benjamin Herdeanu; Juan Nathaniel; Carla Roesch; Jatan Buch; Gregor Ramien; Johannes Haux; Pierre Gentine,,,causcien2025.txt
+1,2025,paper,Dynamic causal discovery in Alzheimer’s disease through latent pseudotime modelling,Natalia Glazman; Jyoti Mangal; Pedro Borges; M. Jorge Cardoso,,,causcien2025.txt
+1,2025,paper,CAST: Causal Modeling of Time-Varying Treatment Effects on Head and Neck Cancer,Everest Yang; Ria Vasishtha; Luqman Dad; Lisa Kachnic; Andrew Hope; Eric Wang; Xiao Wu; Yading Yuan; David Brenner; Igor Shuryak,,,causcien2025.txt
+1,2025,paper,Carryover detection in switchback experimentation,Paul Missault; Lorenzo Masoero,,,causcien2025.txt
+1,2025,paper,Data Decomposition beyond Splitting for Causal Estimation,Xuelin Yang; Dhruv Singal; Rina Friedberg; Niloy Biswas,,,causcien2025.txt
+1,2025,paper,Learning General Causal Structures with Hidden Dynamic Process for Climate Analysis,Minghao Fu; Biwei Huang; Zijian Li; Yujia Zheng; Ignavier Ng; Guangyi Chen; Yingyao Hu; Kun Zhang,,,causcien2025.txt
+1,2025,paper,A Causal Formulation of Spike-Wave Duality,Kasra Jalaldoust; Erfan Zabeh,,,causcien2025.txt
+1,2025,paper,"Realizing LLMs’ Causal Potential Requires Science-Grounded, Novel Benchmarks",Ashutosh Srivastava; Lokesh N; Gautam Jajoo; Aniket Vashishtha; Parameswari Krishnamurthy; Amit Sharma,,,causcien2025.txt
+1,2025,paper,Improving precision of A/B experiments using trigger intensity,Tanmoy Das; Dohyeon Lee; Arnab Sinha,,,causcien2025.txt
+1,2025,paper,Bayesian Sensitivity of Causal Inference Estimators under Evidence-Based Priors,Nikita Dhawan; Daniel Shen; Leonardo Cotta; Chris Maddison,,,causcien2025.txt
+1,2025,paper,Can LLMs Propose Instrumental Variables for Causal Reasoning?,Ivaxi Sheth; Zhijing Jin; Bryan Wilder; Dominik Janzing; Mario Fritz,,,causcien2025.txt
+1,2025,paper,Causal Representation Meets Stochastic Modeling under Generic Geometry,Jiaxu Ren; Yixin Wang; Biwei Huang,,,causcien2025.txt
+1,2025,paper,How Effective is Your Rebuttal? Identifying Causal Models from the OpenReview System,Longkang Li; Ibrahim Aldarmaki; Minghao Fu; Wong Kang; Yunlong Deng; Qiang Huang; Jing Yang; Jin Tian; Guangyi Chen; Kun Zhang,,,causcien2025.txt
+1,2025,paper,Searching for actual causes: Approximate algorithms with adjustable precision,Samuel Reyd; Ada Diaconescu; Jean-Louis Dessalles,,,causcien2025.txt
+1,2025,paper,CauSciBench: Assessing LLM Causal Reasoning for Scientific Research,Sawal Acharya; Terry Jingchen Zhang; Andrew Kim; Anahita Haghighat; Xianlin Sun; Rahul Babu Shrestha; Maximilian Mordig; Furkan Danisman; Clijo Jose; Yahang Qi; Pepijn Cobben; Bernhard Schölkopf; Mrinmaya Sachan; Zhijing Jin,,,causcien2025.txt
+1,2025,paper,Causal AI Scientist: Facilitating Causal Data Science with Large Language Models,Vishal Verma; Sawal Acharya; Devansh Bhardwaj; Samuel Simko; Yongjin Yang; Anahita Haghighat; Dominik Janzing; Mrinmaya Sachan; Bernhard Schölkopf; Zhijing Jin,,,causcien2025.txt
+1,2025,paper,Causal Machine Learning for Sustainable Agriculture,Vasileios Sitokonstantinou; Emiliano Diaz; Jordi Cerda-Bautista; Maria Piles Guillem; Ioannis Athanasiadis; Ilias Tsoumas; Gustau Camps-Valls,,,causcien2025.txt
+1,2025,paper,Aligning Language Models with Observational Data: Opportunities and Risks from a Causal Perspective,Erfan Loghmani,,,causcien2025.txt
+1,2025,paper,Dual-Latent Generative Causal Structure Learning with Causal Annealing,Soma Bandyopadhyay; Sudeshna Sarkar,,,causcien2025.txt
+1,2025,paper,Not All Splits Are Equal: Rethinking Attribute Generalization Across Unrelated Categories,Firca Nicolae; Elena Burceanu; Antonio Barbalau; Dan Oneata,,,causcien2025.txt
+1,2025,paper,Efficient Greedy Equivalence Search for Non-Score-Equivalent Criteria using Sampling,Rafailia Chatzianastasiou; Osman Mian; Jilles Vreeken,,,causcien2025.txt
+1,2025,paper,Learning Causal Gene Relationships in Biological Pathways with Graph Attention Networks (GATs),Gavin Wong; Ping Ho; Ivan Yeung; Ka Chun Cheung; Simon See,,,causcien2025.txt
+1,2025,paper,LongSurv: Bridging Short-Term Data and Causal Priors for Longitudinal Survival Modeling,Shivaram Velayutham; Anuva Kapoor; Kangan Maria; Preetha Balasubramanian; Bhanu Duggal; Mona Duggal; Balaraman Ravindran; Lakshminarayanan Subramanian,,,causcien2025.txt
+1,2025,paper,Estimating Misreporting in the Presence of Genuine Modification: A Causal Perspective,Dylan Zapzalka; Trenton Chang; Lindsay Warrenburg; Sae-Hwan Park; Daniel Shenfeld; Ravi Parikh; Jenna Wiens; Maggie Makar,,,causcien2025.txt
+1,2025,paper,Towards Causal Understanding of Urban Air Pollution: Mechanistic Models under Sparse Sensing,Ankit Bhardwaj; Lakshminarayanan Subramanian,,,causcien2025.txt
+1,2025,paper,Recovering Causal Features for Instrumental Variable Regression with Contrastive Learning,Gabin Agbalé; Stefan Harmeling; Alexander Marx,,,causcien2025.txt
+1,2025,session,Talks and panels,,,,causcien2025.txt
+1,2025,talk,Artificial Causal Inference in Scientific Experiments,Riccardo Cadei,Talks and panels,,causcien2025.txt
+1,2025,talk,Dissecting the Causal Anatomy of a Virtual Cell,Jason Hartford,Talks and panels,,causcien2025.txt
+1,2025,talk,Empowering Biomedical Discovery with AI Scientists,Marinka Zitnik,Talks and panels,,causcien2025.txt
+1,2025,talk,Target-Driven Stochastic Interventions under Treatment-Specific Costs,Johan de Aguas,Talks and panels,,causcien2025.txt
+1,2025,talk,Causal Representation Learning from Multimodal EHRs under Non-Random Modality Missingness,Ruoxuan Xiong,Talks and panels,,causcien2025.txt
+1,2025,talk,Counterfactual NMR: Benchmarking Minimal Spectral Interventions for Interpretable Structure Elucidation,Susanna Di Vita,Talks and panels,,causcien2025.txt
+1,2025,talk,The Evidence Gap: How Causal Inference Can Better Serve Policymakers,Elizabeth Tipton,Talks and panels,,causcien2025.txt
+1,2025,talk,Learning Surrogate Indices from Historical A/Bs: Adversarial ML for Debiased Inference on Functionals of Ill-Posed Inverses,Nathan Kallus,Talks and panels,,causcien2025.txt
+1,2025,talk,Next Frontier in Causal Inference: Interpretable Modeling of Treatment Effects over Time,Mihaela van der Schaar,Talks and panels,,causcien2025.txt
+1,2025,panel,Panel Discussion,Jason Hartford; Nathan Kallus; Mihaela van der Schaar; Riccardo Cadei; Elizabeth Tipton,Talks and panels,,causcien2025.txt
+1,2025,session,Organizers,,,,causcien2025.txt
+1,2025,talk,Organizing committee,Dingling Yao (organizer); Jiaqi Zhang (organizer); Piersilvio De Bartolomeis (organizer); Ying Jin (organizer); Alexander D'Amour (organizer); Caroline Uhler (organizer); Kun Zhang (organizer); Francesco Locatello (organizer),Organizers,,causcien2025.txt

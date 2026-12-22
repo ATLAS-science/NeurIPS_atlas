@@ -1,0 +1,18 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,session,Organizers,,,,barl2019.txt
+1,2019,talk,Organizing committee,Raymond Chua (organizer); Sara Zannone (organizer); Feryal Behbahani (organizer); Rui Ponte Costa (organizer); Claudia Clopath (organizer); Blake Richards (organizer); Doina Precup (organizer),Organizers,,barl2019.txt
+2,2020,paper,Organizers Opening Remarks,Raymond Chua; Feryal Behbahani; Julie J Lee; Ida Momennejad; Rui Ponte Costa; Blake Richards; Doina Precup,,,barl2020.txt
+2,2020,paper,Learning multi-dimensional rules with probabilistic feedback via value-based serial hypothesis testing,Mingyu Song; Ming Bo Cai; Yael Niv,,,barl2020.txt
+2,2020,paper,Evaluating Agents Without Rewards,Brendon Matusch; Danijar Hafner; Jimmy Ba,,,barl2020.txt
+2,2020,paper,Contrastive Behavioral Similarity Embeddings for Generalization in Reinforcement Learning,Rishabh Agarwal; Marlos C. Machado; Pablo Samuel Castro; Marc Bellemare,,,barl2020.txt
+2,2020,session,Talks and panels,,,,barl2020.txt
+2,2020,invited,Pain and Machine Learning,Shakir Mohamed,Talks and panels,,barl2020.txt
+2,2020,invited,Continual learning with different timescales,Claudia Clopath,Talks and panels,,barl2020.txt
+2,2020,invited,Kim Stachenfeld : Structure Learning and the Hippocampal-Entorhinal Circuit,Kimberly Stachenfeld,Talks and panels,,barl2020.txt
+2,2020,invited,Signal to Symbol (via Skills),George Konidaris,Talks and panels,,barl2020.txt
+2,2020,invited,Embedding structure in data: Progress and challenges for the meta-learning approach,Ishita Dasgupta,Talks and panels,,barl2020.txt
+2,2020,invited,Developmental tuning of action selection,Catherine Hartley,Talks and panels,,barl2020.txt
+2,2020,invited,"Latent causes, prediction errors and the organization of memory",Yael Niv,Talks and panels,,barl2020.txt
+2,2020,panel,Panel Discussions,Grace Lindsay; George Konidaris; Shakir Mohamed; Kimberly Stachenfeld; Peter Dayan; Yael Niv; Doina Precup; Catherine Hartley; Ishita Dasgupta,Talks and panels,,barl2020.txt
+2,2020,session,Organizers,,,,barl2020.txt
+2,2020,talk,Organizing committee,Raymond Chua (organizer); Feryal Behbahani (organizer); Julie J Lee (organizer); Sara Zannone (organizer); Rui Ponte Costa (organizer); Blake Richards (organizer); Ida Momennejad (organizer); Doina Precup (organizer),Organizers,,barl2020.txt

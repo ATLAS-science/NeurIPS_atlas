@@ -1,0 +1,72 @@
+edition,year,kind,title,people,session,track,programme
+1,2013,session,Organizers,,,,ml4h2013.txt
+1,2013,talk,Organizing committee,Jenna Wiens (organizer); Finale P Doshi-Velez (organizer); Can Ye (organizer); Madalina Fiterau (organizer); Shipeng Yu (organizer); Le Lu (organizer); Balaji R Krishnapuram (organizer),Organizers,,ml4h2013.txt
+2,2014,session,Organizers,,,,ml4h2014.txt
+2,2014,talk,Organizing committee,Gunnar Rätsch (organizer); Madalina Fiterau (organizer); Julia Vogt (organizer),Organizers,,ml4h2014.txt
+3,2015,session,Organizers,,,,ml4h2015.txt
+3,2015,talk,Organizing committee,Theofanis Karaletsos (organizer); Rajesh Ranganath (organizer); Suchi Saria (organizer); David Sontag (organizer),Organizers,,ml4h2015.txt
+4,2016,session,Organizers,,,,ml4h2016.txt
+4,2016,talk,Organizing committee,Uri Shalit (organizer); Marzyeh Ghassemi (organizer); Jason Fries (organizer); Rajesh Ranganath (organizer); Theofanis Karaletsos (organizer); David Kale (organizer); Peter Schulam (organizer); Madalina Fiterau (organizer),Organizers,,ml4h2016.txt
+5,2017,session,Organizers,,,,ml4h2017.txt
+5,2017,talk,Organizing committee,Jason Fries (organizer); Alex Wiltschko (organizer); Andrew Beam (organizer); Isaac S Kohane (organizer); Jasper Snoek (organizer); Peter Schulam (organizer); Madalina Fiterau (organizer); David Kale (organizer); Rajesh Ranganath (organizer); Bruno Jedynak (organizer); Michael Hughes (organizer); Tristan Naumann (organizer); Natalia Antropova (organizer); Adrian Dalca (organizer); SHUBHI ASTHANA (organizer); Prateek Tandon (organizer); Jaz Kandola (organizer); Uri Shalit (organizer); Marzyeh Ghassemi (organizer); Tim Althoff (organizer); Alexander Ratner (organizer); Jumana Dakka (organizer),Organizers,,ml4h2017.txt
+6,2018,session,Organizers,,,,ml4h2018.txt
+6,2018,talk,Organizing committee,Andrew Beam (organizer); Tristan Naumann (organizer); Marzyeh Ghassemi (organizer); Matthew B. A. McDermott (organizer); Madalina Fiterau (organizer); Irene Y Chen (organizer); Brett Beaulieu-Jones (organizer); Michael Hughes (organizer); Farah Shamout (organizer); Corey Chivers (organizer); Jaz Kandola (organizer); Alexandre Yahi (organizer); Samuel Finlayson (organizer); Bruno Jedynak (organizer); Peter Schulam (organizer); Natalia Antropova (organizer); Jason Fries (organizer); Adrian Dalca (organizer); Irene Chen (organizer),Organizers,,ml4h2018.txt
+7,2019,paper,Pain Evaluation in Video using Extended Multitask Learning from Multidimensional Measurements,Xiaojing Xu; Jeannie S. Huang; Virginia R. de Sa,,,ml4h2019.txt
+7,2019,paper,Pi-PE: A Pipeline for Pulmonary Embolism Detection using Sparsely Annotated 3D CT Images,Deepta Rajan; David Beymer; Shafiqul Abedin; Ehsan Dehghan,,,ml4h2019.txt
+7,2019,paper,Non-Invasive Silent Speech Recognition in Multiple Sclerosis with Dysphonia,Arnav Kapur; Utkarsh Sarawgi; Eric Wadkins; Matthew Wu; Nora Hollenstein; Pattie Maes,,,ml4h2019.txt
+7,2019,paper,Training without training data: Improving the generalizability of automated medical abbreviation disambiguation,Marta Skreta; Aryan Arbabi; Jixuan Wang; Michael Brudno,,,ml4h2019.txt
+7,2019,paper,Cross-Language Aphasia Detection using Optimal Transport Domain Adaptation,Aparna Balagopalan; Jekaterina Novikova; Matthew B. A. McDermott; Bret Nestor; Tristan Naumann; Marzyeh Ghassemi,,,ml4h2019.txt
+7,2019,paper,Baselines for Chest X-Ray Report Generation,William Boag; Tzu-Ming Harry Hsu; Matthew B. A. McDermott; Gabriela Berner; Emily Alsentzer; Peter Szolovits,,,ml4h2019.txt
+7,2019,paper,Privacy Preserving Human Fall Detection using Video Data,Umar Asif; Benjamin S. Mashford; Stefan von Cavallar; Shivanthan A. C. Yohanandan; Subhrajit Roy; Jianbin Tang; Stefan Harrer,,,ml4h2019.txt
+7,2019,paper,Medical Concept Normalization by Encoding Target Knowledge,Nikhil Pattisapu; Sangameshwar Patil; Girish K. Palshikar; Vasudeva Varma,,,ml4h2019.txt
+7,2019,paper,Retina U-Net: Embarrassingly Simple Exploitation of Segmentation Supervision for Medical Object Detection,Paul F. Jaeger; Simon A. A. Kohl; Sebastian Bickelhaupt; Fabian Isensee; Tristan Anselm Kuder; Heinz-Peter Schlemmer; Klaus H. Maier-Hein,,,ml4h2019.txt
+7,2019,paper,On the design of convolutional neural networks for automatic detection of Alzheimer's disease,Sheng Liu; Chhavi Yadav; Carlos Fernandez-Granda; Narges Razavian,,,ml4h2019.txt
+7,2019,paper,Minimax Classifier with Box Constraint on the Priors,Cyprien Gilet; Susana Barbosa; Lionel Fillatre,,,ml4h2019.txt
+7,2019,paper,Generative Smoke Removal,Oleksii Sidorov; Congcong Wang; Faouzi Alaya Cheikh,,,ml4h2019.txt
+7,2019,paper,Localization with Limited Annotation for Chest X-rays,Eyal Rozenberg; Daniel Freedman; Alex M. Bronstein,,,ml4h2019.txt
+7,2019,paper,Generative Image Translation for Data Augmentation in Colorectal Histopathology Images,Jerry W. Wei; Arief A. Suriawinata; Louis J. Vaickus; Bing Ren; Xiaoying Liu; Jason Wei; Saeed Hassanpour,,,ml4h2019.txt
+7,2019,paper,Predicting utilization of healthcare services from individual disease trajectories using RNNs with multi-headed attention,Yogesh Kumar; Henri Salo; Tuomo Nieminen; Kristian Vepsalainen; Sangita Kulathinal; Pekka Marttinen,,,ml4h2019.txt
+7,2019,paper,Machine Learning for Health ( ML4H ) 2019 : What Makes Machine Learning in Medicine Different?,Adrian Dalca; Matthew B. A. McDermott; Emily Alsentzer; Samuel Finlayson; Michael Oberst; Fabian Falck; Corey Chivers; Andrew Beam; Tristan Naumann; Brett K. Beaulieu-Jones,,,ml4h2019.txt
+7,2019,paper,DermGAN: Synthetic Generation of Clinical Skin Images with Pathology,Amirata Ghorbani; Vivek Natarajan; David Coz; Yuan Liu,,,ml4h2019.txt
+7,2019,paper,Sensor Fusion using Backward Shortcut Connections for Sleep Apnea Detection in Multi-Modal Data,Tom Van Steenkiste; Dirk Deschrijver; Tom Dhaene,,,ml4h2019.txt
+7,2019,session,Organizers,,,,ml4h2019.txt
+7,2019,talk,Organizing committee,Andrew Beam (organizer); Tristan Naumann (organizer); Brett Beaulieu-Jones (organizer); Irene Y Chen (organizer); Madalina Fiterau (organizer); Samuel Finlayson (organizer); Emily Alsentzer (organizer); Adrian Dalca (organizer); Matthew B. A. McDermott (organizer),Organizers,,ml4h2019.txt
+8,2020,paper,3D Photography Based Neural Network Craniosynostosis Triaging System,Pouria Mashouri; Marta Skreta; John Phillips; Dianna McAllister; Melissa Roy; Senthujan Senkaiahliyan; Michael Brudno; Devin Singh,,,ml4h2020.txt
+8,2020,paper,Attend and Decode: 4D fMRI Task State Decoding Using Attention Models,Sam Nguyen; Brenda Ng; Alan David Kaplan; Priyadip Ray,,,ml4h2020.txt
+8,2020,paper,Improved Clinical Abbreviation Expansion via Non-Sense-Based Approaches,Juyong Kim; Linyuan Gong; Justin Khim; Jeremy C. Weiss; Pradeep Ravikumar,,,ml4h2020.txt
+8,2020,paper,Addressing the Real-world Class Imbalance Problem in Dermatology,Wei-Hung Weng; Jonathan Deaton; Vivek Natarajan; Gamaleldin F. Elsayed; Yuan Liu,,,ml4h2020.txt
+8,2020,paper,DeepHeartBeat: Latent trajectory learning of cardiac cycles using cardiac ultrasounds,Fabian Laumer; Gabriel Fringeli; Alina Dubatovka; Laura Manduchi; Joachim M. Buhmann,,,ml4h2020.txt
+8,2020,paper,Quantifying Common Support between Multiple Treatment Groups Using a Contrastive-VAE,Wangzhi Dai; Collin M. Stultz,,,ml4h2020.txt
+8,2020,paper,EEG-GCNN: Augmenting Electroencephalogram-based Neurological Disease Diagnosis using a Domain-guided Graph Convolutional Neural Network,Neeraj Wagh; Yogatheesan Varatharajah,,,ml4h2020.txt
+8,2020,paper,Machine Learning for Health (ML4H) 2020: Advancing Healthcare for All,Suproteem K. Sarkar; Subhrajit Roy; Emily Alsentzer; Matthew B. A. McDermott; Fabian Falck; Ioana Bica; Griffin Adams; Stephen Pfohl; Stephanie L. Hyland,,,ml4h2020.txt
+8,2020,paper,Spectral discontinuity design: Interrupted time series with spectral mixture kernels,David Leeftink; Max Hinne,,,ml4h2020.txt
+8,2020,paper,ML4H Auditing: From Paper to Practice,Luis Oala; Jana Fehr; Luca Gilli; Pradeep Balachandran; Alixandro Werneck Leite; Saúl Calderón Ramírez; Danny Xie Li; Gabriel Nobis; Erick Alejandro Muñoz Alvarado; Giovanna Jaramillo-Gutierrez; Christian Matek; Arun Shroff; Ferath Kherif; Bruno Sanguinetti; Thomas Wiegand,,,ml4h2020.txt
+8,2020,paper,Neural Temporal Point Processes For Modelling Electronic Health Records,Joseph Enguehard; Dan Busbridge; Adam Bozson; Claire Woodcock; Nils Hammerla,,,ml4h2020.txt
+8,2020,paper,TL-Lite: Temporal Visualization and Learning for Clinical Forecasting,Jeremy C. Weiss,,,ml4h2020.txt
+8,2020,paper,Contrastive Representation Learning for Electroencephalogram Classification,Mostafa Neo Mohsenvand; Mohammad Rasool Izadi; Pattie Maes,,,ml4h2020.txt
+8,2020,paper,A {B,Claire Donnat; Nina Miolane; Freddy Bunbury; Jack Kreindler,,,ml4h2020.txt
+8,2020,paper,"CheXphoto: 10, 000+ Photos and Transformations of Chest X-rays for Benchmarking Deep Learning Robustness",Nick A. Phillips; Pranav Rajpurkar; Mark Sabini; Rayan Krishnan; Sharon Zhou; Anuj Pareek; Nguyet Minh Phu; Chris Wang; Mudit Jain; Du Nguyen Duong; Steven Q. H. Truong; Andrew Y. Ng; Matthew P. Lungren,,,ml4h2020.txt
+8,2020,paper,An Empirical Study of Representation Learning for Reinforcement Learning in Healthcare,Taylor W. Killian; Haoran Zhang; Jayakumar Subramanian; Mehdi Fatemi; Marzyeh Ghassemi,,,ml4h2020.txt
+8,2020,paper,Zero-Shot Clinical Acronym Expansion via Latent Meaning Cells,Griffin Adams; Mert Ketenci; Shreyas Bhave; Adler J. Perotte; Noemie Elhadad,,,ml4h2020.txt
+8,2020,paper,"Interpretable Epilepsy Detection in Routine, Interictal EEG Data using Deep Learning",Thomas Uyttenhove; Aren Maes; Tom Van Steenkiste; Dirk Deschrijver; Tom Dhaene,,,ml4h2020.txt
+8,2020,paper,Trust Issues: Uncertainty Estimation Does Not Enable Reliable OOD Detection On Medical Tabular Data,Dennis Ulmer; Lotta Meijerink; Giovanni Cinà,,,ml4h2020.txt
+8,2020,paper,Parkinsonian {C,Hao Fang; Chen Gong; Chen Zhang; Yanan Sui; Luming Li,,,ml4h2020.txt
+8,2020,paper,sEMG Gesture Recognition with a Simple Model of Attention,David Josephs; Carson Drake; Andy Heroy; John Santerre,,,ml4h2020.txt
+8,2020,paper,Evaluation of Contrastive Predictive Coding for Histopathology Applications,Karin Stacke; Claes Lundström; Gabriel Eilertsen,,,ml4h2020.txt
+8,2020,paper,A Neural SIR Model for Global Forecasting,Philip Nadler; Rossella Arcucci; Yike Guo,,,ml4h2020.txt
+8,2020,paper,Appropriate Evaluation of Diagnostic Utility of Machine Learning Algorithm Generated Images,Young Joon Kwon; Danielle Toussie; Lea Azour; Jose Concepcion; Corey Eber; G. Anthony Reina; Ping Tak Peter Tang; Amish H. Doshi; Eric K. Oermann; Anthony B. Costa,,,ml4h2020.txt
+8,2020,paper,Confounding Feature Acquisition for Causal Effect Estimation,Shirly Wang; Seung Eun Yi; Shalmali Joshi; Marzyeh Ghassemi,,,ml4h2020.txt
+8,2020,session,Talks and panels,,,,ml4h2020.txt
+8,2020,talk,Noémie Elhadad: Large scale characterization for health equity assessment,Noemie Elhadad,Talks and panels,,ml4h2020.txt
+8,2020,talk,Reducing Health Disparities in the Future of Medicine,Mark Dredze,Talks and panels,,ml4h2020.txt
+8,2020,talk,"Spotlight A-1: ""ML4H Auditing: From Paper to Practice",Luis Oala,Talks and panels,,ml4h2020.txt
+8,2020,talk,"Spotlight A-2: ""The unreasonable effectiveness of Batch-Norm statistics in addressing catastrophic forgetting across medical institutions",Sharut Gupta,Talks and panels,,ml4h2020.txt
+8,2020,talk,"Spotlight A-3: ""DeepHeartBeat: Latent trajectory learning of cardiac cycles using cardiac ultrasounds",Fabian Laumer,Talks and panels,,ml4h2020.txt
+8,2020,talk,Operationalising Fairness in Medical Algorithms: A grand challenge,Judy Gichoya,Talks and panels,,ml4h2020.txt
+8,2020,talk,Explaining Pain Disparities,Ziad Obermeyer,Talks and panels,,ml4h2020.txt
+8,2020,talk,"Spotlight B-1: ""A Bayesian Hierarchical Network for Combining Heterogeneous Data Sources in Medical Diagnoses",Claire Donnat,Talks and panels,,ml4h2020.txt
+8,2020,talk,"Spotlight B-2: ""Assessing racial inequality in COVID-19 testing with Bayesian threshold tests",Emma Pierson,Talks and panels,,ml4h2020.txt
+8,2020,talk,"Spotlight B-3: ""EEG-GCNN: Augmenting Electroencephalogram-based Neurological Disease Diagnosis using a Domain-guided Graph Convolutional Neural Network",Neeraj Wagh,Talks and panels,,ml4h2020.txt
+8,2020,talk,Practical limitations of today's deep learning in healthcare,Andrew Ng,Talks and panels,,ml4h2020.txt
+8,2020,session,Organizers,,,,ml4h2020.txt
+8,2020,talk,Organizing committee,Stephanie L. Hyland (organizer); Allen Schmaltz (organizer); Charles Onu (organizer); Ehi Nosakhare (organizer); Emily Alsentzer (organizer); Irene Y Chen (organizer); Matthew B. A. McDermott (organizer); Subhrajit Roy (organizer); Benjamin Akera (organizer); Dani Kiyasseh (organizer); Fabian Falck (organizer); Griffin Adams (organizer); Ioana Bica (organizer); Oliver J Bear Don't Walk IV (organizer); Suproteem Sarkar (organizer); Stephen Pfohl (organizer); Andrew Beam (organizer); Brett Beaulieu-Jones (organizer); Danielle Belgrave (organizer); Tristan Naumann (organizer),Organizers,,ml4h2020.txt

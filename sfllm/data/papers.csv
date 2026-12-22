@@ -1,0 +1,98 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,Data-Adaptive Tradeoffs among Multiple Risks in Distribution-Free Prediction,Drew Nguyen; Reese Pathak; Anastasios Angelopoulos; Stephen Bates; Michael Jordan,,,sfllm2024.txt
+1,2024,paper,Enhancing Semantic Clustering for Uncertainty Quantification & Conformal Prediction by LLMs,Ramneet Kaur; Colin Samplawski; Adam Cobb; Anirban Roy; Brian Matejek; Manoj Acharya; Daniel Elenius; Alexander Berenbeim; John Pavlik; Nathaniel Bastian; Susmit Jha,,,sfllm2024.txt
+1,2024,paper,UniGen: A Unified Framework for Textual Dataset Generation Using Large Language Models,Siyuan Wu; Yue Huang; Gao Chujie; Dongping Chen; Qihui Zhang; Yao Wan; Tianyi Zhou; Xiangliang Zhang; Jianfeng Gao; Chaowei Xiao; Lichao Sun,,,sfllm2024.txt
+1,2024,paper,Infilling Score: A Pretraining Data Detection Algorithm for Large Language Models,Negin Raoof; Litu Rout; Giannis Daras; Sujay Sanghavi; Constantine Caramanis; Sanjay Shakkottai; Alex Dimakis,,,sfllm2024.txt
+1,2024,paper,Harnessing Large Language Models for Market Research: A Data-augumentation Approach,Mengxin Wang; Dennis Zhang; Heng Zhang,,,sfllm2024.txt
+1,2024,paper,CPP-UT-Bench: Can LLMs Write Complex Unit Tests in C++?,Vaishnavi Bhargava; Rajat Ghosh; Debojyoti Dutta,,,sfllm2024.txt
+1,2024,paper,Mind the Gap: A Surgical Study on the Self-improvement Capabilities of LLMs,Yuda Song; Hanlin Zhang; Udaya Ghai; Carson Eisenach; Sham Kakade; Dean Foster,,,sfllm2024.txt
+1,2024,paper,Protected Test-Time Adaptation via Online Entropy Matching,Yarin Bar; Yaniv Romano; Shalev Shaer,,,sfllm2024.txt
+1,2024,paper,Weak-to-Strong Confidence Prediction,Yukai Yang; Tracy Zhu; Marco Morucci; Tim G. J. Rudner,,,sfllm2024.txt
+1,2024,paper,Just rephrase it! Uncertainty estimation in closed-source language models via multiple rephrased queries,Adam Yang; CHEN CHEN; Konstantinos Pitas,,,sfllm2024.txt
+1,2024,paper,Automated Social Science: Language Models as Scientist and Subjects,Kehang Zhu; John Horton; Benjamin Manning,,,sfllm2024.txt
+1,2024,paper,Scheduling in LLM Inference with Blowed-up Memory Constraints,Zijie Zhou; Jiashuo Jiang,,,sfllm2024.txt
+1,2024,paper,CLUE: Concept-Level Uncertainty Estimation for Large Language Models,Yu-Hsiang Wang; Andrew Bai; Che-Ping Tsai; Cho-Jui Hsieh,,,sfllm2024.txt
+1,2024,paper,AutoBench-V: Can Large Vision-Language Models Benchmark Themselves?,Han Bao; Yanbo Wang; Jiayi Ye; Yue Huang; Xiangqi Wang; Xiangliang Zhang,,,sfllm2024.txt
+1,2024,paper,MMMT-IF: A Challenging Multimodal Multi-Turn Instruction Following Benchmark,Elliot Epstein; Kaisheng Yao; Jing Li; Xinyi Bai; Hamid Palangi,,,sfllm2024.txt
+1,2024,paper,Cannot or Should Not? Automatic Analysis of Refusal Composition in IFT/RLHF Datasets and Refusal Behavior of Black-Box LLMs,Alexander von Recum; Christoph Schnabl; Gabor Hollbeck; Marvin von Hagen; Silas Alberti; Philip Blinde,,,sfllm2024.txt
+1,2024,paper,A Statistical Approach to Quantifying LLM Human Alignment,Harbin Hong; Liu Leqi; Sebastian Caldas,,,sfllm2024.txt
+1,2024,paper,H-POPE: Hierarchical Polling-based Probing Evaluation of Hallucinations in Large Vision-Language Models,Nhi Pham; Michael Schott,,,sfllm2024.txt
+1,2024,paper,CriticAL: Model Criticism Automation with Language Models,Michael Li; Noah Goodman; Emily Fox,,,sfllm2024.txt
+1,2024,paper,Robust Conformal Prediction Using Privileged Information,Shai Feldman; Yaniv Romano,,,sfllm2024.txt
+1,2024,paper,LLMs as Emotion Analyzers for Causal Models: Partial Identification with Fuzzy Interval Data,Huidi Ma; Wendao Xue; Yifan Yu,,,sfllm2024.txt
+1,2024,paper,Detecting Watermark Spoofing Attacks,Eliot Cowan; Max Daniels,,,sfllm2024.txt
+1,2024,paper,MisMo: More is More in Alignment,Benjamin Feuer; Micah Goldblum; Teresa Datta; Raz Besaleli; Samuel Dooley; Max Cembalest; John Dickerson,,,sfllm2024.txt
+1,2024,paper,Learning to Generate Verbalized Confidences,Sophia Hager; Nicholas Andrews,,,sfllm2024.txt
+1,2024,paper,Black-box Uncertainty Quantification Method for LLM-as-a-Judge,Nico Wagner; Michael Desmond; Rahul Nair; Zahra Ashktorab; Elizabeth Daly; Qian Pan; Martín Santillán Cooper; J Johnson; Werner Geyer,,,sfllm2024.txt
+1,2024,paper,Mitigate the Gap: Investigating Approaches for Improving Cross-Modal Alignment in CLIP,Sedigheh (Sarah) Eslami; Gerard de Melo,,,sfllm2024.txt
+1,2024,paper,FEET: A Framework for Evaluating Embedding Techniques,Simon Lee; John Lee,,,sfllm2024.txt
+1,2024,paper,"Advancing Conversational Psychotherapy: Integrating Privacy, Dual-Memory, and Domain Expertise with Large Language Models",XiuYu Zhang; Zening Luo,,,sfllm2024.txt
+1,2024,paper,Distribution-based sensitivity analysis for large language models,Paulius Rauba; Qiyao Wei; Mihaela van der Schaar,,,sfllm2024.txt
+1,2024,paper,To Believe or Not to Believe Your LLM,Yasin Abbasi Yadkori; Ilja Kuzborskij; András György; Csaba Szepesvari,,,sfllm2024.txt
+1,2024,paper,SureMap: Simultaneous mean estimation for single-task and multi-task disaggregated evaluation,Misha Khodak; Lester Mackey; Miro Dudik; Alexandra Chouldechova,,,sfllm2024.txt
+1,2024,paper,LLM-RankFusion: Mitigating Intrinsic Inconsistency in LLM-based Ranking,Yifan Zeng; Ojas Tendolkar; Raymond Baartmans; Qingyun Wu; Lizhong Chen; Huazheng Wang,,,sfllm2024.txt
+1,2024,paper,Learning to Localize: Practical Algorithms for Online Weighted Conformal Prediction,Tiffany Ding; Anastasios Angelopoulos; Michael Jordan; Ryan Tibshirani,,,sfllm2024.txt
+1,2024,paper,Towards Probabilistically-Sound Beam Search with Masked Language Models,Anna Sappington; Robert Calef; Creston Brooks; Charlie Cowen-Breen,,,sfllm2024.txt
+1,2024,paper,A STEP TOWARDS MIXTURE OF GRADER: STATISTICAL ANALYSIS OF EXISTING AUTOMATIC EVALUATION METRICS,Yun Joon Soh; Jishen Zhao,,,sfllm2024.txt
+1,2024,paper,Towards the Effect of Examples on In-Context Learning: A Theoretical Case Study,Pengfei He; Yingqian Cui; Han Xu; Hui Liu; Makoto Yamada; Jiliang Tang; Yue XING,,,sfllm2024.txt
+1,2024,paper,Uncertainty-Penalized Directed Preference Optimization,Sam Houliston; Alexander Immer; Alizée Pace; Gunnar Rätsch,,,sfllm2024.txt
+1,2024,paper,Pearls from Pebbles: Improved Confidence Functions for Auto-labeling,Harit Vishwakarma; Yi Chen; Sui Jiet Tay; Satya Sai Srinath Namburi; Frederic Sala; Ramya Korlakai Vinayak,,,sfllm2024.txt
+1,2024,paper,Consistency-based Black-box Uncertainty Quantification for Text-to-SQL,Debarun Bhattacharjya; Balaji Ganesan; Michael Glass; Junkyu Lee; Radu Marinescu; Katya Mirylenka; Xiao Shou,,,sfllm2024.txt
+1,2024,paper,Statistically Valid Information Bottleneck via Multiple Hypothesis Testing,Amirmohammad Farzaneh; Osvaldo Simeone,,,sfllm2024.txt
+1,2024,paper,Skilling laws: scaling laws for LLM benchmark performance,Felipe Maia Polo; Seamus Somerstep; Leshem Choshen; Yuekai Sun; Mikhail Yurochkin,,,sfllm2024.txt
+1,2024,paper,Monty Hall and Score Optimization in Conformal Prediction to Improve LLMs for MCQs,Harit Vishwakarma; Alan Mishler; Thomas Cook; Niccolo Dalmasso; Natraj Raman; Sumitra Ganesh,,,sfllm2024.txt
+1,2024,paper,A teacher-teacher framework for clinical language representation learning,Feiqing Huang; Shenghan Zhang; Sara Sweet; Tianxi Cai,,,sfllm2024.txt
+1,2024,paper,Hessian-Free Laplace in Bayesian Deep Learning,James McInerney; Nathan Kallus,,,sfllm2024.txt
+1,2024,paper,When is Differentially Private Finetuning Actually Private?,Roy Rinberg; Martin Pawelczyk,,,sfllm2024.txt
+1,2024,paper,Conformal Alignment: Knowing When to Trust Foundation Models with Guarantees,Yu Gui; Ying Jin; Zhimei Ren,,,sfllm2024.txt
+1,2024,paper,Towards Optimal Statistical Watermarking,Baihe Huang; Hanlin Zhu; Banghua Zhu; Kannan Ramchandran; Michael Jordan; Jason Lee; Jiantao Jiao,,,sfllm2024.txt
+1,2024,paper,Optimizing Adversarial Samples for Tighter Privacy Auditing in Final Model-Only Settings,Sangyeon Yoon; Wonje Jeung; Albert No,,,sfllm2024.txt
+1,2024,paper,ICScore: Metrics for Evaluating Interestingness and Creativity of Stories,Junha Lee; Jaeshin Cho; Youngjin Cho; Hyewon Jin; Hyemin Lee; Min Song,,,sfllm2024.txt
+1,2024,paper,Conformal Reasoning: Uncertainty Estimation in Interactive Environments,Eric Frankel; Stella Li; Lillian Ratliff; Yulia Tsvetkov; Sewoong Oh; Pang Wei Koh,,,sfllm2024.txt
+1,2024,paper,Adaptive and Robust Watermark for Generative Tabular Data,Dung Ngo; Daniel Scott; Saheed Obitayo; Vamsi Potluru; Manuela Veloso,,,sfllm2024.txt
+1,2024,paper,Functional-level Uncertainty Quantification for Calibrated Fine-tuning on LLMs,Ruijia Niu; Dongxia Wu; Rose Yu; Yian Ma,,,sfllm2024.txt
+1,2024,paper,An empirical study of in-context uncertainty quantification with conformal prediction,Zhe Huang; Simone Rossi; Rui Yuan; Thomas Hannagan,,,sfllm2024.txt
+1,2024,paper,Evaluating language models as risk scores,André F. Cruz; Moritz Hardt; Celestine Mendler-Dünner,,,sfllm2024.txt
+1,2024,paper,A Watermark for Black-Box Language Models,Dara Bahri; John Wieting; Dana Alon; Donald Metzler,,,sfllm2024.txt
+1,2024,paper,Mitigating Hallucination in Large Language Models with Explanatory Prompting,Alexander Braverman; Weitong Zhang; Quanquan Gu,,,sfllm2024.txt
+1,2024,paper,Source Attribution for Large Language Model-Generated Data,Xinyang Lu; Jingtan Wang; Zitong Zhao; Zhongxiang Dai; Chuan Sheng Foo; See-Kiong Ng; Bryan Kian Hsiang Low,,,sfllm2024.txt
+1,2024,paper,Mitigating LLM Hallucinations via ConformalAbstention,Yasin Abbasi Yadkori; Ilja Kuzborskij; David Stutz; András György; Adam Fisch; Arnaud Doucet; Iuliya Beloshapka; Wei-Hung Weng; Yao-Yuan Yang; Csaba Szepesvari; Taylan Cemgil; Nenad Tomasev,,,sfllm2024.txt
+1,2024,paper,SCIURus: Shared Circuits for Interpretable Uncertainty Representations in Language Models,Carter Teplica; Yixin Liu; Arman Cohan; Tim G. J. Rudner,,,sfllm2024.txt
+1,2024,paper,Taming False Positives in Out-of-Distribution Detection with Human Feedback,Harit Vishwakarma; Heguang Lin; Ramya Korlakai Vinayak,,,sfllm2024.txt
+1,2024,paper,Length Optimization in Conformal Prediction,Shayan Kiyani; George J. Pappas; Hamed Hassani,,,sfllm2024.txt
+1,2024,paper,Conformal Prediction Adaptive to Unknown Subpopulation Shifts,Nien-Shao Wang; Sai Praneeth Karimireddy,,,sfllm2024.txt
+1,2024,paper,Bayesian Concept Bottleneck Models with LLM Priors,Jean Feng; Avni Kothari; Lucas Zier; Chandan Singh; Yan Shuo Tan,,,sfllm2024.txt
+1,2024,paper,Statistical Uncertainty Quantification for Aggregate Performance Metrics in Machine Learning Benchmarks,Rachel Longjohn; Giri Gopalan; Emily Casleton,,,sfllm2024.txt
+1,2024,paper,A Framework for Evaluating LLMs Under Task Indeterminacy,Luke Guerdan; Hanna Wallach; Solon Barocas; Alexandra Chouldechova,,,sfllm2024.txt
+1,2024,paper,Evaluating Generative AI Systems is a Social Science Measurement Challenge,Hanna Wallach; Meera Desai; Nicholas Pangakis; A. Feder Cooper; Angelina Wang; Solon Barocas; Alexandra Chouldechova; Chad Atalla; Su Lin Blodgett; Emily Corvi; Alex Dow; Jean Garcia-Gathright; Alexandra Olteanu; Stefanie Reed; Emily Sheng; Dan Vann; Jennifer Wortman Vaughan; Matthew Vogel; Hannah Washington; Abigail Jacobs,,,sfllm2024.txt
+1,2024,paper,Privately Learning from Graphs with Applications in Fine-tuning Large Pretrained Models,Haoteng YIN; Rongzhe Wei; Eli Chien; Pan Li,,,sfllm2024.txt
+1,2024,paper,Quantifying Uncertainty in Large Language Models: Applications in Molecular Chemistry Tasks,Zizhang Chen; Pengyu Hong; Sandeep Madireddy,,,sfllm2024.txt
+1,2024,paper,Predictive Inference in Multi-environment Scenarios,John Duchi; Suyash Gupta; Kuanhao Jiang; Pragya Sur,,,sfllm2024.txt
+1,2024,paper,Back-to-Basics Revisited: Benchmarking an Expanded Set of RLHF Algorithms,Lucas Spangher; Rama Kumar Pasumarthi; Nick Masiewicki; Peter Grabowski; Eugene Ie; William Arnold; Daniele Calandriello; Bilal Piot,,,sfllm2024.txt
+1,2024,paper,Conformal Language Model Reasoning with Coherent Factuality,Maya Gambhir; Maxon Rubin-Toles; Keshav Ramji; Aaron Roth; Surbhi Goel,,,sfllm2024.txt
+1,2024,paper,ReFeR: A Hierarchical Framework of Models as Evaluative and Reasoning Agents,Yaswanth Narsupalli; Abhranil Chandra; Sreevatsa Muppirala; Manish Gupta; Pawan Goyal,,,sfllm2024.txt
+1,2024,paper,Interactive Semantic Interventions for VLMs: A Human-in-the-Loop Approach to Interpretability,Lukas Klein; Kenza Amara; Carsten Lüth; Hendrik Strobelt; Mennatallah El-Assady; Paul Jaeger,,,sfllm2024.txt
+1,2024,paper,MarkMyWords: Analyzing and Evaluating Language Model Watermarks,Julien Piet; Chawin Sitawarin; Vivian Fang; Norman Mu; David Wagner,,,sfllm2024.txt
+1,2024,paper,Deep Limit Model-free Prediction in Regression,Kejin Wu; Dimitris Politis,,,sfllm2024.txt
+1,2024,paper,Fast yet Safe: Early-Exiting with Risk Control,Metod Jazbec; Alexander Timans; Tin Hadži Veljković; Kaspar Sakmann; Dan Zhang; Christian Andersson Naesseth; Eric Nalisnick,,,sfllm2024.txt
+1,2024,paper,Conversational Question-Answering for process task guidance in manufacturing,Ramesh Manuvinakurike; Elizabeth Watkins; Celal Savur; Anthony Rhodes; Sovan Biswas; Richard Beckwith; Gesem Mejia; Saurav Sahay; Giuseppe Raffa; Lama Nachman,,,sfllm2024.txt
+1,2024,paper,Towards LLM-guided Efficient and Interpretable Multi-linear Tensor Network Rank Selection,Giorgos Iacovides; Wuyang Zhou; Danilo Mandic,,,sfllm2024.txt
+1,2024,paper,Auto-Evaluation with Few Labels through Post-hoc Regression,Benjamin Eyre; David Madras,,,sfllm2024.txt
+1,2024,paper,vTune: Verifiable fine-tuning Through Backdooring,Eva Zhang; Akilesh Potti; Micah Goldblum,,,sfllm2024.txt
+1,2024,paper,Diffusion-Powered Image Super-Resolution That You Can Actually Trust,Daniel Csillag; Eduardo Adame; Guilherme Tegoni Goedert,,,sfllm2024.txt
+1,2024,paper,A Peek into Token Bias: Large Language Models Are Not Yet Genuine Reasoners,Bowen Jiang; Yangxinyu Xie; Zhuoqun Hao; Xiaomeng Wang; Tanwi Mallick; Weijie Su; Camillo Taylor; Dan Roth,,,sfllm2024.txt
+1,2024,paper,Scalable Subsampling Inference for Deep Neural Networks,Kejin Wu; Dimitris Politis,,,sfllm2024.txt
+1,2024,paper,HuLLMI: HUMAN VS. LLM IDENTIFICATION WITH EXPLAINABILITY,Prathamesh Dinesh Joshi; Sahil Pocker; Raj Dandekar; Rajat Dandekar; Sreedath Panat,,,sfllm2024.txt
+1,2024,paper,"A shared standard for valid measurement of generative AI systems' capabilities, risks, and impacts",Alexandra Chouldechova; Chad Atalla; Solon Barocas; A. Feder Cooper; Emily Corvi; Alex Dow; Jean Garcia-Gathright; Nicholas Pangakis; Stefanie Reed; Emily Sheng; Dan Vann; Matthew Vogel; Hannah Washington; Hanna Wallach,,,sfllm2024.txt
+1,2024,paper,Benchmark Self-Evolving: A Multi-Agent Framework for Dynamic LLM Evaluation,Siyuan Wang; Zhuohan Long; Zhihao Fan; Xuanjing Huang; zhongyu wei,,,sfllm2024.txt
+1,2024,session,Talks and panels,,,,sfllm2024.txt
+1,2024,talk,Adversarial Robust Deep Reinforcement Learning is Neither Robust Nor Safe,Ezgi Korkmaz,Talks and panels,,sfllm2024.txt
+1,2024,talk,Formal Analysis and Unification of Generalization in Deep Reinforcement Learning,Ezgi Korkmaz,Talks and panels,,sfllm2024.txt
+1,2024,talk,Obtaining Conformal Prediction-like guarantees by standard concentration: an observation,Emmanouil Seferis,Talks and panels,,sfllm2024.txt
+1,2024,talk,Reexpress: Similarity-Distance-Magnitude Calibration,Allen Schmaltz,Talks and panels,,sfllm2024.txt
+1,2024,talk,LLMs for Causal Inference,Jonathan Choi,Talks and panels,,sfllm2024.txt
+1,2024,talk,Uncertainty Quantification for Inverse Problems with Generative Priors under Distribution Shift,Sara Fridovich-Keil,Talks and panels,,sfllm2024.txt
+1,2024,talk,Estimating and Correcting for Misclassification Error in Empirical Textual Research,Jonathan Choi,Talks and panels,,sfllm2024.txt
+1,2024,talk,Are Police Biased? An NLP Approach,Jonathan Choi,Talks and panels,,sfllm2024.txt
+1,2024,session,Organizers,,,,sfllm2024.txt
+1,2024,talk,Organizing committee,Anastasios Angelopoulos (organizer); Stephen Bates (organizer); Alexander D'Amour (organizer); Jessica Hullman (organizer); Fanny Yang (organizer); Sophia Sun (organizer); Tatsunori Hashimoto (organizer),Organizers,,sfllm2024.txt

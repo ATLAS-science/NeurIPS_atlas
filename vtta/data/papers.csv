@@ -1,0 +1,19 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,CLUDA : Contrastive Learning in Unsupervised Domain Adaptation for Semantic Segmentation,Midhun Vayyat; Kasi Jaswin; Anuraag Bhattacharya; Shuaib Ahmed; Rahul Tallamraju,,,vtta2022.txt
+1,2022,paper,PatchBlender: A Motion Prior for Video Transformers,Gabriele Prato; Yale Song; Janarthanan Rajendran; R Devon Hjelm; Neel Joshi; Sarath Chandar,,,vtta2022.txt
+1,2022,paper,Bi-Directional Self-Attention for Vision Transformers,George Stoica; Taylor Hearn; Bhavika Devnani; Judy Hoffman,,,vtta2022.txt
+1,2022,paper,Video based Object 6D Pose Estimation using Transformers,Apoorva Beedu; Huda Alamri; Irfan Essa,,,vtta2022.txt
+1,2022,paper,End-to-end Multimodal Representation Learning for Video Dialog,Huda Alamri; Apoorva Beedu; Irfan Essa; Anthony Bilic; Michael Hu,,,vtta2022.txt
+1,2022,paper,Continual Transformers: Redundancy-Free Attention for Online Inference,Lukas Hedegaard; Arian Bakhtiarnia; Alexandros Iosifidis,,,vtta2022.txt
+1,2022,paper,On the Surprising Effectiveness of Transformers in Low-Labeled Video Recognition,Farrukh Rahman; Ömer Mubarek; Zsolt Kira,,,vtta2022.txt
+1,2022,paper,Fully-attentive and interpretable: vision and video vision transformers for pain detection,Giacomo Fiorentini; Itir Onal Ertugrul; Albert Ali Salah,,,vtta2022.txt
+1,2022,paper,DynamicViT: Making Vision Transformer faster through layer skipping,Amanuel Mersha; Samuel Assefa,,,vtta2022.txt
+1,2022,paper,FQDet: Fast-converging Query-based Detector,Cédric Picron; Punarjay Chakravarty; Tinne Tuytelaars,,,vtta2022.txt
+1,2022,paper,Matryoshka Representations for Adaptive Deployment,Aniket Rege; Aditya Kusupati; Gantavya Bhatt; Matthew Wallingford; Aditya Sinha; Vivek Ramanujan; William Howard-Snyder; Kaifeng Chen; Sham Kakade; Prateek Jain; Ali Farhadi,,,vtta2022.txt
+1,2022,paper,TPFNet: A Novel Text In-painting Transformer for Text Removal,Onkar Susladkar; Dhruv Makwana; Gayatri Deshmukh; Sparsh Mittal; Sai Chandra Teja R; Rekha Singhal,,,vtta2022.txt
+1,2022,paper,PatchRot: A Self-Supervised Technique for Training Vision Transformers,Sachin Chhabra; Prabal Bijoy Dutta; Hemanth Venkateswara; baoxin Li,,,vtta2022.txt
+1,2022,paper,Multimodal Transformer for Parallel Concatenated Variational Autoencoders,Stephen Liang; Jerry Mendel,,,vtta2022.txt
+1,2022,paper,Explicitly Increasing Input Information Density for Vision Transformers on Small Datasets,Xiangyu Chen; Ying Qin; Wenju Xu; Andrés Bur; Cuncong Zhong; Guanghui Wang,,,vtta2022.txt
+1,2022,paper,Learning Explicit Object-Centric Representations with Vision Transformers,Oscar Vikström; Alexander Ilin,,,vtta2022.txt
+1,2022,session,Organizers,,,,vtta2022.txt
+1,2022,talk,Organizing committee,Fahad Shahbaz Khan (organizer); Gul Varol (organizer); Salman Khan (organizer); Ping Luo (organizer); Rao Anwer (organizer); Ashish Vaswani (organizer); Hisham Cholakkal (organizer); Niki Parmar (organizer); Joost van de Weijer (organizer); Mubarak Shah (organizer),Organizers,,vtta2022.txt

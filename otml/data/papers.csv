@@ -1,0 +1,91 @@
+edition,year,kind,title,people,session,track,programme
+1,2014,session,Organizers,,,,otml2014.txt
+1,2014,talk,Organizing committee,Marco Cuturi (organizer); Gabriel Peyré (organizer); Justin Solomon (organizer); Alexander Barvinok (organizer); Piotr Indyk (organizer); Robert McCann (organizer); Adam Oberman (organizer),Organizers,,otml2014.txt
+2,2017,session,Organizers,,,,otml2017.txt
+2,2017,talk,Organizing committee,Olivier Bousquet (organizer); Marco Cuturi (organizer); Gabriel Peyré (organizer); Fei Sha (organizer); Justin Solomon (organizer),Organizers,,otml2017.txt
+3,2019,session,Organizers,,,,otml2019.txt
+3,2019,talk,Organizing committee,Marco Cuturi (organizer); Gabriel Peyré (organizer); Rémi Flamary (organizer); Alexandra Suvorikova (organizer),Organizers,,otml2019.txt
+4,2021,paper,Implicit Riemannian Concave Potential Maps,Danilo Jimenez Rezende; Sébastien Racanière,,,otml2021.txt
+4,2021,paper,Entropic estimation of optimal transport maps,Aram-Alexandre Pooladian; Jonathan Niles-Weed,,,otml2021.txt
+4,2021,paper,Discrete Schrödinger Bridges with Applications to Two-Sample Homogeneity Testing,Zaid Harchaoui; Lang Liu; Soumik Pal,,,otml2021.txt
+4,2021,paper,Faster Unbalanced Optimal Transport: Translation invariant Sinkhorn and 1-D Frank-Wolfe,Thibault Sejourne; Francois-Xavier Vialard; Gabriel Peyré,,,otml2021.txt
+4,2021,paper,Linear Convergence of Batch Greenkhorn for Regularized Multimarginal Optimal Transport,Vladimir Kostic; Saverio Salzo; Massimiliano Pontil,,,otml2021.txt
+4,2021,paper,"Gradient flows on graphons: existence, convergence, continuity equations",Sewoong Oh; Soumik Pal; Raghav Somani; Raghav Tripathi,,,otml2021.txt
+4,2021,paper,Linear-Time Gromov Wasserstein Distances using Low Rank Couplings and Costs,Meyer Scetbon; Gabriel Peyré; Marco Cuturi,,,otml2021.txt
+4,2021,paper,Cross-Domain Lossy Compression as Optimal Transport with an Entropy Bottleneck,Huan Liu; George Zhang; Jun Chen; Ashish Khisti,,,otml2021.txt
+4,2021,paper,Learning Single-Cell Perturbation Responses using Neural Optimal Transport,Charlotte Bunne; Stefan Stark; Gabriele Gut; Andreas Krause; Gunnar Rätsch; Lucas Pelkmans; Kjong Lehmann,,,otml2021.txt
+4,2021,paper,Input Convex Gradient Networks,Jack Richter-Powell; Jonathan Lorraine; Brandon Amos,,,otml2021.txt
+4,2021,paper,On the complexity of the optimal transport problem with graph-structured cost,Jiaojiao Fan; Isabel Haasler; Johan Karlsson; Yongxin Chen,,,otml2021.txt
+4,2021,paper,Subspace Detours Meet Gromov-Wasserstein,Clément Bonet; Nicolas Courty; François Septier; Lucas Drumetz,,,otml2021.txt
+4,2021,paper,Sinkhorn EM: An Expectation-Maximization algorithm based on entropic optimal transport,Gonzalo Mena; Amin Nejatbakhsh; Erdem Varol; Jonathan Niles-Weed,,,otml2021.txt
+4,2021,paper,Factored couplings in multi-marginal optimal transport via difference of convex programming,Quang Huy TRAN; Hicham Janati; Ievgen Redko; Rémi Flamary; Nicolas Courty,,,otml2021.txt
+4,2021,paper,Learning Revenue-Maximizing Auctions With Differentiable Matching,Michael Curry; Uro Lyi; Tom Goldstein; John P Dickerson,,,otml2021.txt
+4,2021,paper,A Central Limit Theorems for Multidimensional Wasserstein Distances,Alberto Gonzalez Sanz; Loubes Jean-Michel; Eustasio Barrio,,,otml2021.txt
+4,2021,paper,Variational Wasserstein gradient flow,Jiaojiao Fan; Amirhossein Taghvaei; Yongxin Chen,,,otml2021.txt
+4,2021,paper,Towards an FFT for measures,Paul Catala; Mathias Hockmann; Stefan Kunis; Markus Wageringel,,,otml2021.txt
+4,2021,paper,On Combining Expert Demonstrations in Imitation Learning via Optimal Transport,ilana sebag; Samuel Cohen; Marc Deisenroth,,,otml2021.txt
+4,2021,paper,Sliced Multi-Marginal Optimal Transport,Samuel Cohen; Alexander Terenin; Yannik Pitcan; Brandon Amos; Marc Deisenroth; Senanayak Sesh Kumar Karri,,,otml2021.txt
+4,2021,paper,Multistage Monge Kantorovich Problem applied to optimal ecological transition,Clara Lage; Emmanuel Gobet,,,otml2021.txt
+4,2021,paper,Wasserstein Adversarially Regularized Graph Autoencoder,Huidong Liang; Junbin Gao,,,otml2021.txt
+4,2021,paper,Likelihood Training of Schrödinger Bridges using Forward-Backward SDEs Theory,Tianrong Chen; Guan-Horng Liu; Evangelos Theodorou,,,otml2021.txt
+4,2021,paper,Efficient estimates of optimal transport via low-dimensional embeddings,Patric Fulop; Vincent Danos,,,otml2021.txt
+4,2021,paper,Optimal Transport losses and Sinkhorn algorithm with general convex regularization,Augusto Gerolin; Simone Di Marino,,,otml2021.txt
+4,2021,paper,Towards interpretable contrastive word mover's embedding,ruijie jiang; Julia Gouvea; Eric L Miller; David Hammer; Shuchin Aeron,,,otml2021.txt
+4,2021,paper,Optimizing Functionals on the Space of Probabilities with Input Convex Neural Network,David Alvarez-Melis; Yair Schiff; Youssef Mroueh,,,otml2021.txt
+4,2021,paper,Dual Regularized Optimal Transport,Rishi Sonthalia; Anna Gilbert,,,otml2021.txt
+4,2021,session,Talks and panels,,,,otml2021.txt
+4,2021,talk,Optimal Transport in the Biomedical Sciences: Challenges and Opportunities,Caroline Uhler,Talks and panels,,otml2021.txt
+4,2021,talk,Regularity theory of optimal transport maps,Alessio Figalli,Talks and panels,,otml2021.txt
+4,2021,talk,Generative adversarial learning with adapted distances,Beatrice Acciaio,Talks and panels,,otml2021.txt
+4,2021,talk,Entropic Regularization of Optimal Transport as a Statistical Regularization,Lénaïc Chizat,Talks and panels,,otml2021.txt
+4,2021,talk,Optimal transport and probability flows,Chin-Wei Huang,Talks and panels,,otml2021.txt
+4,2021,talk,Graphical Optimal Transport and its applications,Yongxin Chen,Talks and panels,,otml2021.txt
+4,2021,talk,Enabling integrated analysis of single-cell multi-omic datasets with optimal transport,Pinar Demetci,Talks and panels,,otml2021.txt
+4,2021,talk,Benefits of using optimal transport in computational learning and inversion,Yunan Yang,Talks and panels,,otml2021.txt
+4,2021,talk,Measuring association with Wasserstein distances,Johannes Wiesel,Talks and panels,,otml2021.txt
+4,2021,session,Organizers,,,,otml2021.txt
+4,2021,talk,Organizing committee,Jason Altschuler (organizer); Charlotte Bunne (organizer); Laetitia Chapel (organizer); Marco Cuturi (organizer); Rémi Flamary (organizer); Gabriel Peyré (organizer); Alexandra Suvorikova (organizer),Organizers,,otml2021.txt
+5,2023,paper,Accelerating Motion Planning via Optimal Transport,An T. Le; Georgia Chalvatzaki; Armin Biess; Jan Peters,,,otml2023.txt
+5,2023,paper,Provably Fast Finite Particle Variants of SVGD via Virtual Particle Stochastic Approximation,Aniket Das; Dheeraj Nagaraj,,,otml2023.txt
+5,2023,paper,Network Regression with Wasserstein Distances,Alexander Zalles; Cesar Uribe; Kai M. Hung; Ann Finneran; Lydia Beaudrot,,,otml2023.txt
+5,2023,paper,Learning via Wasserstein-Based High Probability Generalisation Bounds,Paul Viallard; Maxime Haddouche; Umut Simsekli; Benjamin Guedj,,,otml2023.txt
+5,2023,paper,Improved Stein Variational Gradient Descent with Importance Weights,Lukang Sun; Peter Richtarik,,,otml2023.txt
+5,2023,paper,On the explainable properties of 1-Lipschitz Neural Networks: An Optimal Transport Perspective,Mathieu Serrurier; Franck Mamalet; Thomas FEL; Louis Béthune; Thibaut Boissin,,,otml2023.txt
+5,2023,paper,Entropic Gromov-Wasserstein Distances: Stability and Algorithms,Gabriel Rioux; Ziv Goldfeld; Kengo Kato,,,otml2023.txt
+5,2023,paper,SpecTr++: Improved transport plans for speculative decoding of large language models,Kwangjun Ahn; Ahmad Beirami; Ziteng Sun; Ananda Theertha Suresh,,,otml2023.txt
+5,2023,paper,Offline Imitation from Observation via Primal Wasserstein State Occupancy Matching,Kai Yan; Alex Schwing; Yu-Xiong Wang,,,otml2023.txt
+5,2023,paper,Semi-discrete Gromov-Wasserstein distances: Existence of Gromov-Monge Maps and Statistical Theory,Gabriel Rioux; Ziv Goldfeld; Kengo Kato,,,otml2023.txt
+5,2023,paper,Sliced Wasserstein Estimation with Control Variates,Khai Nguyen; Nhat Ho,,,otml2023.txt
+5,2023,paper,Zero-shot Cross-task Preference Alignment for Offline RL via Optimal Transport,Runze Liu; Yali Du; Fengshuo Bai; Jiafei Lyu; Xiu Li,,,otml2023.txt
+5,2023,paper,Outlier-Robust Wasserstein DRO,Sloan Nietert; Ziv Goldfeld; Soroosh Shafiee,,,otml2023.txt
+5,2023,paper,Estimating Fréchet bounds for validating programmatic weak supervision,Felipe Maia Polo; Mikhail Yurochkin; Moulinath Banerjee; Subha Maity; Yuekai Sun,,,otml2023.txt
+5,2023,paper,Semidefinite Relaxations of the Gromov-Wasserstein Distance,Junyu Chen; Binh T. Nguyen; Yong Sheng Soh,,,otml2023.txt
+5,2023,paper,Invertible normalizing flow neural networks by JKO scheme,Chen Xu; Xiuyuan Cheng; Yao Xie,,,otml2023.txt
+5,2023,paper,SyMOT-Flow: Learning optimal transport flow for two arbitrary distributions with maximum mean discrepancy,Zhe Xiong; Qiaoqiao Ding; Xiaoqun Zhang,,,otml2023.txt
+5,2023,paper,Computing high-dimensional optimal transport by flow neural networks,Chen Xu; Xiuyuan Cheng; Yao Xie,,,otml2023.txt
+5,2023,paper,Duality and Sample Complexity for the Gromov-Wasserstein Distance,Zhengxin Zhang; Ziv Goldfeld; Youssef Mroueh; Bharath Sriperumbudur,,,otml2023.txt
+5,2023,paper,PTLP: Partial Transport $L^p$ Distances,Xinran Liu; Yikun Bai; Huy Tran; Zhanqi Zhu; Matthew Thorpe; Soheil Kolouri,,,otml2023.txt
+5,2023,paper,Optimal Transport for Measures with Noisy Tree Metric,Tam Le; Truyen Nguyen; Kenji Fukumizu,,,otml2023.txt
+5,2023,paper,Repairing Regressors for Fair Binary Classification at Any Decision Threshold,Kweku Kwegyir-Aggrey; Jessica Dai; A. Feder Cooper; John P Dickerson; Keegan Hines; Suresh Venkatasubramanian,,,otml2023.txt
+5,2023,paper,Causal Discovery via Monotone Triangular Transport Maps,Sina Akbari; Luca Ganassali; Negar Kiyavash,,,otml2023.txt
+5,2023,paper,Applications of Optimal Transport Distances in Unsupervised AutoML,prabhant singh; Joaquin Vanschoren,,,otml2023.txt
+5,2023,paper,Data-Conditional Diffusion Bridges,Ella Tamir; Martin Trapp; Arno Solin,,,otml2023.txt
+5,2023,paper,Characterizing Out-of-Distribution Error via Optimal Transport,Yuzhe Lu; Yilong Qin; Runtian Zhai; Andrew Shen; Ketong Chen; Zhenlin Wang; Soheil Kolouri; Simon Stepputtis; Joseph Campbell; Katia Sycara,,,otml2023.txt
+5,2023,paper,A generative flow model for conditional sampling via optimal transport,Jason Alfonso; Ricardo Baptista; Anupam Bhakta; Noam Gal; Alfin Hou; Vasilisa Lyubimova; Daniel Pocklington; Josef Sajonz; Giulio Trigila; Ryan Tsai,,,otml2023.txt
+5,2023,paper,Understanding Reward Ambiguity Through Optimal Transport Theory in Inverse Reinforcement Learning,Ali Baheri,,,otml2023.txt
+5,2023,paper,Optimal Transport with Adaptive Regularisation,Hugues Van Assel; Titouan Vayer; Rémi Flamary; Nicolas Courty,,,otml2023.txt
+5,2023,paper,SpecTr: Fast Speculative Decoding via Optimal Transport,Ziteng Sun; Ananda Theertha Suresh; Jae Hun Ro; Ahmad Beirami; Himanshu Jain; Felix Yu,,,otml2023.txt
+5,2023,paper,Quantum Theory and Application of Contextual Optimal Transport,Nicola Mariella; Jannis Born; Albert Akhriev; Francesco Tacchino; Christa Zoufal; Eugene Koskin; Ivano Tavernelli; Stefan Woerner; Maria Anna Rapsomaniki; Sergiy Zhuk,,,otml2023.txt
+5,2023,paper,Interpolating between Clustering and Dimensionality Reduction with Gromov-Wasserstein,Hugues Van Assel; Cédric Vincent-Cuaz; Titouan Vayer; Rémi Flamary; Nicolas Courty,,,otml2023.txt
+5,2023,paper,On Schrödinger Bridge Matching and Expectation Maximization,Rob Brekelmans; Kirill Neklyudov,,,otml2023.txt
+5,2023,paper,Optimal transport for vector Gaussian mixture models,Jiening Zhu; Kaiming Xu; Allen Tannenbaum,,,otml2023.txt
+5,2023,paper,Learning TSP Algorithmic Prior using Gumbel-Sinkhorn Operator,Yimeng Min; Carla Gomes,,,otml2023.txt
+5,2023,paper,Adaptive Algorithms for Continuous-Time Transport: Homotopy-Driven Sampling and a New Interacting Particle System,Aimee Maurais; Youssef Marzouk,,,otml2023.txt
+5,2023,paper,Fast and Accurate Cost-Scaling Algorithm for the Semi-Discrete Optimal Transport,Pankaj Agarwal; Sharath Raghvendra; Pouyan Shirzadian; Keegan Yao,,,otml2023.txt
+5,2023,paper,A Computational Framework for Solving Wasserstein Lagrangian Flows,Kirill Neklyudov; Rob Brekelmans; Alexander Tong; Lazar Atanackovic; Qiang Liu; Alireza Makhzani,,,otml2023.txt
+5,2023,paper,Fourier-Based Bounds for Wasserstein Distances and Their Implications in Computational Inversion,Wanli Hong; Vlad Kobzar; Kui Ren,,,otml2023.txt
+5,2023,session,Talks and panels,,,,otml2023.txt
+5,2023,talk,Towards a Statistical Theory of Learning to Learn In-context with Transformers,Youssef Mroueh,Talks and panels,,otml2023.txt
+5,2023,talk,Towards a Statistical Theory of Learning to Learn In-context with Transformers,Youssef Mroueh,Talks and panels,,otml2023.txt
+5,2023,session,Organizers,,,,otml2023.txt
+5,2023,talk,Organizing committee,Anna Korba (organizer); Aram-Alexandre Pooladian (organizer); Charlotte Bunne (organizer); David Alvarez-Melis (organizer); Marco Cuturi (organizer); Ziv Goldfeld (organizer),Organizers,,otml2023.txt

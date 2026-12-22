@@ -1,0 +1,188 @@
+edition,year,kind,title,people,session,track,programme
+1,2016,session,Organizers,,,,gpsmdms2016.txt
+1,2016,talk,Organizing committee,Florin Popescu (organizer); Sergio Escalera (organizer); Xavier Baró (organizer); Stephane Ayache (organizer); Isabelle Guyon (organizer),Organizers,,gpsmdms2016.txt
+2,2018,paper,"Modeling Rape Reporting Delays Using Spatial, Temporal and Social Features",Konstantin Klemmer; Daniel B. Neill; Stephen A. Jarvis,,,gpsmdms2018.txt
+2,2018,session,Organizers,,,,gpsmdms2018.txt
+2,2018,talk,Organizing committee,Ransalu Senanayake (organizer); Neal Jean (organizer); Fabio Ramos (organizer); Girish Chowdhary (organizer),Organizers,,gpsmdms2018.txt
+3,2022,paper,Spatiotemporal modeling of European paleoclimate using doubly sparse Gaussian processes,Seth Axen; Alexandra Gessner; Christian Sommer; Nils Weitzel; Álvaro Tejero-Cantero,,,gpsmdms2022.txt
+3,2022,paper,Identifying latent climate signals using sparse hierarchical Gaussian processes,Matt Amos; Thomas Pinder; Paul Young,,,gpsmdms2022.txt
+3,2022,paper,c-TPE: Generalizing Tree-structured Parzen Estimator with Inequality Constraints for Continuous and Categorical Hyperparameter Optimization,Shuhei Watanabe; Frank Hutter,,,gpsmdms2022.txt
+3,2022,paper,Preferential Bayesian Optimization with Hallucination Believer,Shion Takeno; Masahiro Nomura; Masayuki Karasuyama,,,gpsmdms2022.txt
+3,2022,paper,Symbolic-Model-Based Reinforcement Learning,Pierre-alexandre Kamienny; Sylvain Lamprier,,,gpsmdms2022.txt
+3,2022,paper,An Active Learning Reliability Method for Systems with Partially Defined Performance Functions,Jonathan Sadeghi; Romain Mueller; John Redford,,,gpsmdms2022.txt
+3,2022,paper,Multi-fidelity Bayesian experimental design using power posteriors,Andrew Jones; Diana Cai; Barbara Engelhardt,,,gpsmdms2022.txt
+3,2022,paper,Fantasizing with Dual GPs in Bayesian Optimization and Active Learning,Paul Chang; Prakhar Verma; ST John; Victor Picheny; Henry Moss; Arno Solin,,,gpsmdms2022.txt
+3,2022,paper,Deep Gaussian Process-based Multi-fidelity Bayesian Optimization for Simulated Chemical Reactors,Tom Savage; Nausheen Basha; Omar Matar; Antonio del Rio Chanona,,,gpsmdms2022.txt
+3,2022,paper,Ice Core Dating using Probabilistic Programming,Aditya Ravuri; Tom Andersson; Ieva Kazlauskaite; William Tebbutt; Richard Turner; Scott Hosking; Neil Lawrence; Markus Kaiser,,,gpsmdms2022.txt
+3,2022,paper,Scalable Gaussian Process Hyperparameter Optimization via Coverage Regularization,Killian Wood; Alec Dunton; Amanda Muyskens; Benjamin Priest,,,gpsmdms2022.txt
+3,2022,paper,Provably Reliable Large-Scale Sampling from Gaussian Processes,Anthony Stephenson; Robert Allison,,,gpsmdms2022.txt
+3,2022,paper,Uncovering the short-time dynamics of electricity day-ahead markets,Antonio Malpica-Morales; S KALLIADASIS; Miguel Durán Olivencia,,,gpsmdms2022.txt
+3,2022,paper,Distributionally Robust Bayesian Optimization with φ-divergences,Hisham Husain; Vu Nguyen; Anton van den Hengel,,,gpsmdms2022.txt
+3,2022,paper,Towards Improved Learning in Gaussian Processes: The Best of Two Worlds,Rui Li; ST John; Arno Solin,,,gpsmdms2022.txt
+3,2022,paper,HyperBO+: Pre-training a universal hierarchical Gaussian process prior for Bayesian optimization,Zhou Fan; Xinran Han; Zi Wang,,,gpsmdms2022.txt
+3,2022,paper,Sequential Gaussian Processes for Online Learning of Nonstationary Functions,Michael Minyi Zhang; Bianca Dumitrascu; Sinead Williamson; Barbara Engelhardt,,,gpsmdms2022.txt
+3,2022,paper,Gaussian Process Thompson sampling for Bayesian optimization of dynamic masking-based language model pre-training,Iñigo Urteaga; Moulay Zaidane Draidia; Tomer Lancewicki; Shahram Khadivi,,,gpsmdms2022.txt
+3,2022,paper,Gaussian Process Regression for In-vehicle Disconnect Clutch Transfer Function Development,Huanyi Shui; Yijing Zhang; Deepthi Antony; devesh upadhyay; James McCallum; Yuji Fujii; Edward Dai,,,gpsmdms2022.txt
+3,2022,paper,Variational Inference for Extreme Spatio-Temporal Matrix Completion,Charul Charul; Pravesh Biyani,,,gpsmdms2022.txt
+3,2022,paper,Preprocessing Data of Varying Trial Duration with Linear Time Warping to Extend on the Applicability of SNP-GPFA,Arjan Dhesi; Arno Onken,,,gpsmdms2022.txt
+3,2022,paper,Are All Training Data Useful? A Empirical Revisit of Subset Selection in Bayesian Optimization,Peili Mao; Ke Li,,,gpsmdms2022.txt
+3,2022,paper,Non-Gaussian Process Regression,Yaman Kindap; Simon Godsill,,,gpsmdms2022.txt
+3,2022,paper,Bayesian Spatial Clustered Regression for Count Value Data,Peng Zhao; Hou-Cheng Yang; Dipak Dey; Guanyu Hu,,,gpsmdms2022.txt
+3,2022,paper,Efficient Variational Gaussian Processes Initialization via Kernel-based Least Squares Fitting,Xinran Zhu; David Bindel; Jacob Gardner,,,gpsmdms2022.txt
+3,2022,paper,Variational Bayesian Inference and Learning for Continuous Switching Linear Dynamical Systems,Jack Goffinet; David Carlson,,,gpsmdms2022.txt
+3,2022,paper,Adaptive Experimentation at Scale,Ethan Che; Hongseok Namkoong,,,gpsmdms2022.txt
+3,2022,paper,Preference-Aware Constrained Multi-Objective Bayesian Optimization,Alaleh Ahmadianshalchi; Syrine Belakaria; Janardhan Rao Doppa,,,gpsmdms2022.txt
+3,2022,paper,Imputation and forecasting for Multi-Output Gaussian Process in Smart Grid,JIANGJIAO XU; Ke Li,,,gpsmdms2022.txt
+3,2022,paper,Shaping of Magnetic Field Coils in Fusion Reactors using Bayesian Optimisation,Timothy Nunn; Vignesh Gopakumar; Sebastien Kahn,,,gpsmdms2022.txt
+3,2022,paper,Joint Point Process Model for Counterfactual Treatment--Outcome Trajectories Under Policy Interventions,Çağlar Hızlı; ST John; Anne Juuti; Tuure Saarinen; Kirsi Pietiläinen; Pekka Marttinen,,,gpsmdms2022.txt
+3,2022,paper,PI is back! Switching Acquisition Functions in Bayesian Optimization,Carolin Benjamins; Elena Raponi; Anja Jankovic; Koen van der Blom; Maria Laura Santoni; Marius Lindauer; Carola Doerr,,,gpsmdms2022.txt
+3,2022,paper,Actually Sparse Variational Gaussian Processes,Jake Cunningham; So Takao; Mark van der Wilk; Marc Deisenroth,,,gpsmdms2022.txt
+3,2022,paper,Predicting Spatiotemporal Counts of Opioid-related Fatal Overdoses via Zero-Inflated Gaussian Processes,Kyle Heuton; Shikhar Shrestha; Thomas Stopka; Jennifer Pustz; Michael Hughes,,,gpsmdms2022.txt
+3,2022,paper,Expert Selection in Distributed Gaussian Processes: A Multi-label Classification Approach,Hamed Jalali; Gjergji Kasneci,,,gpsmdms2022.txt
+3,2022,paper,Statistical Downscaling of Sea Surface Temperature Projections with a Multivariate Gaussian Process Model,Ayesha Ekanayaka; Emily Kang; Peter Kalmus; Amy Braverman,,,gpsmdms2022.txt
+3,2022,paper,Multi-Mean Gaussian Processes: A novel probabilistic framework for multi-correlated longitudinal data,Arthur Leroy; Mauricio A Álvarez,,,gpsmdms2022.txt
+3,2022,paper,Spatiotemporal Residual Regularization with Kronecker Product Structure for Traffic Forecasting,Seongjin Choi; Nicolas Saunier; Martin Trepanier; Lijun Sun,,,gpsmdms2022.txt
+3,2022,paper,Uncertainty Disentanglement with Non-stationary Heteroscedastic Gaussian Processes for Active Learning,Zeel B Patel; Nipun Batra; Kevin Murphy,,,gpsmdms2022.txt
+3,2022,paper,Active Learning with Convolutional Gaussian Neural Processes for Environmental Sensor Placement,Tom Andersson; Wessel Bruinsma; Efstratios Markou; Daniel C. Jones; Scott Hosking; James Requeima; Anna Vaughan; Anna-Louise Ellis; Matthew Lazzara; Richard Turner,,,gpsmdms2022.txt
+3,2022,paper,Random Features Approximation for Fast Data-Driven Control,Kimia Kazemian; Sarah Dean,,,gpsmdms2022.txt
+3,2022,paper,Deep Mahalanobis Gaussian Process,Daniel Augusto de Souza; Diego Mesquita; César Lincoln Mattos; João Paulo Gomes,,,gpsmdms2022.txt
+3,2022,paper,An Empirical Analysis of the Advantages of Finite vs.~Infinite Width Bayesian Neural Networks,Jiayu Yao; Yaniv Yacoby; Beau Coker; Weiwei Pan; Finale Doshi-Velez,,,gpsmdms2022.txt
+3,2022,paper,Non-exchangeability in Infinite Switching Linear Dynamical Systems,Victor Geadah; Jonathan Pillow,,,gpsmdms2022.txt
+3,2022,paper,Posterior Consistency for Gaussian Process Surrogate Models with Generalized Observations,Rujian Chen; John Fisher III,,,gpsmdms2022.txt
+3,2022,paper,Recommendations for Baselines and Benchmarking Approximate Gaussian Processes,Sebastian Ober; David Burt; Artem Artemev; Mark van der Wilk,,,gpsmdms2022.txt
+3,2022,paper,Challenges in Gaussian Processes for Non Intrusive Load Monitoring,Aadesh Desai; Gautam Vashishtha; Zeel B Patel; Nipun Batra,,,gpsmdms2022.txt
+3,2022,paper,Multi-fidelity experimental design for ice-sheet simulation,Pierre Thodoroff; Markus Kaiser; Rosie Williams; Robert Arthern; Scott Hosking; Neil Lawrence; Ieva Kazlauskaite,,,gpsmdms2022.txt
+3,2022,paper,Sparse Bayesian Optimization,Sulin Liu; Qing Feng; David Eriksson; Ben Letham; Eytan Bakshy,,,gpsmdms2022.txt
+3,2022,paper,Gaussian processes at the Helm(holtz): A better way to model ocean currents,Renato Berlinghieri; Tamara Broderick; Ryan Giordano; Tamay Ozgokmen; Kaushik Srinivasan; Brian Trippe; Junfei Xia,,,gpsmdms2022.txt
+3,2022,paper,Surrogate-Assisted Evolutionary Multi-Objective Optimization for Hardware Design Space Exploration,Renzhi Chen; Ke Li,,,gpsmdms2022.txt
+3,2022,paper,Constraining Gaussian Processes to Systems of Linear Ordinary Differential Equations,Andreas Besginow; Markus Lange-Hegermann,,,gpsmdms2022.txt
+3,2022,session,Talks and panels,,,,gpsmdms2022.txt
+3,2022,invited,Talk,Willie Neiswanger,Talks and panels,,gpsmdms2022.txt
+3,2022,invited,Talk,Marta Blangiardo,Talks and panels,,gpsmdms2022.txt
+3,2022,invited,Talk,Viacheslav Borovitskiy,Talks and panels,,gpsmdms2022.txt
+3,2022,invited,Talk,Jasper Snoek,Talks and panels,,gpsmdms2022.txt
+3,2022,invited,Talk,Paula Moraga,Talks and panels,,gpsmdms2022.txt
+3,2022,invited,Talk,Carolina Osorio,Talks and panels,,gpsmdms2022.txt
+3,2022,talk,Bayesian Sequential Experimental Design for a Partially Linear Model with a Gaussian Process Prior,Shunsuke Horii,Talks and panels,,gpsmdms2022.txt
+3,2022,talk,Integrated Fourier Features for Fast Sparse Variational Gaussian Process Regression,Talay Cheema,Talks and panels,,gpsmdms2022.txt
+3,2022,panel,Panel Discussion,Jacob Gardner; Marta Blangiardo; Viacheslav Borovitskiy; Jasper Snoek; Paula Moraga; Carolina Osorio,Talks and panels,,gpsmdms2022.txt
+3,2022,session,Organizers,,,,gpsmdms2022.txt
+3,2022,talk,Organizing committee,Alexander Terenin (organizer); Elizaveta Semenova (organizer); Geoff Pleiss (organizer); Zi Wang (organizer),Organizers,,gpsmdms2022.txt
+4,2024,paper,Introduction and Opening Remarks: Andreas Krause,Andreas Krause; Alexander Terenin; Natalie Maus; Renato Berlinghieri; Zi Wang,,,gpsmdms2024.txt
+4,2024,paper,Graph Classification Gaussian Processes via Hodgelet Spectral Features,Mathieu Alain; So Takao; Bastian Rieck; Xiaowen Dong; Emmanuel Noutahi,,,gpsmdms2024.txt
+4,2024,paper,Bayesian Optimization over Bounded Domains with Beta Product Kernels,Huy Hoang Nguyen; Han Zhou; Matthew Blaschko; Aleksei Tiulpin,,,gpsmdms2024.txt
+4,2024,paper,Integration-free kernels for equivariant Gaussian fields with application in dipole moment prediction,Tim Steinert; David Ginsbourger; August Lykke-Møller; Ove Christiansen; Henry Moss,,,gpsmdms2024.txt
+4,2024,paper,Distributionally Robust Optimisation with Bayesian Ambiguity Sets,Harita Dellaporta; Patrick O& x27 Hara; Theodoros Damoulas,,,gpsmdms2024.txt
+4,2024,paper,Preference-based Multi-Objective Bayesian Optimization with Gradients,Joshua Hang Sai Ip; Ankush Chakrabarty; Ali Mesbah; Diego Romeres,,,gpsmdms2024.txt
+4,2024,paper,Uncertainty Modeling in Graph Neural Networks via Stochastic Differential Equations,Richard Bergna; Sergio Calvo Ordoñez; Felix Opolka; Pietro Lió; José Miguel Hernández-Lobato,,,gpsmdms2024.txt
+4,2024,paper,Information Directed Tree Search: Reasoning and Planning with Language Agents,Yash Chandak; Alex Nam; Allen Nie; Jonathan Lee; Emma Brunskill,,,gpsmdms2024.txt
+4,2024,paper,Convergence Rates of Bayesian Network Policy Gradient for Cooperative Multi-Agent Reinforcement Learning,Dingyang Chen; Zhenyu Zhang; Xiaolong Kuang; Xinyang Shen; Ozalp Ozer; Qi Zhang,,,gpsmdms2024.txt
+4,2024,paper,Bayesian Outcome Weighted Learning,Nikki Freeman; Sophia Yazzourh,,,gpsmdms2024.txt
+4,2024,paper,NODE-GAMLSS: Interpretable Uncertainty Modelling via Deep Distributional Regression,Ananyapam De; Anton Thielmann; Benjamin Säfken,,,gpsmdms2024.txt
+4,2024,paper,Probabilistic Active Few-Shot Learning in Vision-Language Models,Anton Baumann; Marcus Klasson; Rui Li; Arno Solin; Martin Trapp,,,gpsmdms2024.txt
+4,2024,paper,Variational Inference for Interacting Particle Systems with Discrete Latent States,Giosue Migliorini; Padhraic Smyth,,,gpsmdms2024.txt
+4,2024,paper,BALLAST: Bayesian Active Learning with Look-ahead Amendment for Sea-drifter Trajectories,Rui-Yang Zhang; Henry Moss; Lachlan Astfalck; Edward Cripps; David Leslie,,,gpsmdms2024.txt
+4,2024,paper,GLEAM-AI: Neural Surrogate for Accelerated Epidemic Analytics and Forecasting,Mohammadmehdi Zahedi; Dongxia Wu; Jessica Davis; Yian Ma; Alessandro Vespignani; Rose Yu; Matteo Chinazzi,,,gpsmdms2024.txt
+4,2024,paper,Active Learning for Affinity Prediction of Antibodies,Alexandra Gessner; Sebastian Ober; Owen Vickery; Dino Oglic; Talip Ucar,,,gpsmdms2024.txt
+4,2024,paper,Gradient-free variational learning with conditional mixture networks,Conor Heins; Hao Wu; Dimitrije Markovic; Alexander Tschantz; Jeff Beck; Christopher L Buckley,,,gpsmdms2024.txt
+4,2024,paper,Active Inverse Reinforcement Learning with Full Trajectories,Ondrej Bajgar; Dewi Gould; Jonathon Liu; Oliver Newcombe; Rohan Mitta; Jack Golden,,,gpsmdms2024.txt
+4,2024,paper,Posterior Sampling via Autoregressive Generation,Kelly Zhang; Tianhui Cai; Hongseok Namkoong; Daniel Russo,,,gpsmdms2024.txt
+4,2024,paper,The Importance of Being Bayesian in Online Conformal Prediction,Zhiyu Zhang; Zhou Lu; Heng Yang,,,gpsmdms2024.txt
+4,2024,paper,Amortized Bayesian Workflow (Extended Abstract),Marvin Schmitt; Chengkun Li; Aki Vehtari; Luigi Acerbi; Paul-Christian Bürkner; Stefan Radev,,,gpsmdms2024.txt
+4,2024,paper,Efficient Experimentation for Estimation of Continuous and Discrete Conditional Treatment Effects,Muhammed Razzak; Panagiotis Tigas; Andrew Jesson; Yarin Gal; Uri Shalit,,,gpsmdms2024.txt
+4,2024,paper,Probabilistic predictions with Fourier neural operators,Christopher Bülte; Philipp Scholl; Gitta Kutyniok,,,gpsmdms2024.txt
+4,2024,paper,A Bayesian Approach Towards Crowdsourcing the Truths from LLMs,Peiran Yao; Jerin George Mathew; Shehraj Singh; Donatella Firmani; Denilson Barbosa,,,gpsmdms2024.txt
+4,2024,paper,Inverse-Free Sparse Variational Gaussian Processes,Stefano Cortinovis; Stefanos Eleftheriadis; Laurence Aitchison; James Hensman; Mark van der Wilk,,,gpsmdms2024.txt
+4,2024,paper,How Big is Big Enough?'' Adjusting Model Size in Continual Gaussian Processes,Guiomar Pescador-Barrios; Sarah Filippi; Mark van der Wilk,,,gpsmdms2024.txt
+4,2024,paper,Variational Last Layers for Bayesian Optimization,Paul Brunzema; Mikkel Jordahn; John Willes; Sebastian Trimpe; Jasper Snoek; James Harrison,,,gpsmdms2024.txt
+4,2024,paper,"A Fast, Robust Elliptical Slice Sampling Method for Truncated Multivariate Normal Distributions",Kaiwen Wu; Jacob Gardner,,,gpsmdms2024.txt
+4,2024,paper,Out-of-Distribution Detection & Applications With Ablated Learned Temperature Energy,Will LeVine; Benjamin Pikus; Jacob Phillips; Sean Hendryx; Berk Norman; Fernando Amat Gil,,,gpsmdms2024.txt
+4,2024,paper,Constrained Multi-objective Bayesian Optimization,Diantong Li; Fengxue Zhang; Chong Liu; Yuxin Chen,,,gpsmdms2024.txt
+4,2024,paper,MHP-DDP: Multivariate Hawkes Process with Dependent Dirichlet Process,Alex Jiang; Abel Rodriguez,,,gpsmdms2024.txt
+4,2024,paper,Finding Interior Optimum of Black-box Constrained Objective with Bayesian Optimization,Fengxue Zhang; Zejie Zhu; Yuxin Chen,,,gpsmdms2024.txt
+4,2024,paper,Incremental Uncertainty-aware Performance Monitoring with Labeling Intervention,Alexander Koebler; Thomas Decker; Ingo Thon; Volker Tresp; Florian Buettner,,,gpsmdms2024.txt
+4,2024,paper,(Implicit) Ensembles of Ensembles: Epistemic Uncertainty Collapse in Large Models,Andreas Kirsch,,,gpsmdms2024.txt
+4,2024,paper,BOTS: Batch Bayesian Optimization of Extended Thompson Sampling for Severely Episode-Limited RL Settings,Karine Karine; Susan Murphy; Benjamin Marlin,,,gpsmdms2024.txt
+4,2024,paper,Two Students: Enabling Uncertainty Quantification in Federated Learning Clients,Cristovão Freitas Iglesias Jr; Sidney Alves de Outeiro; Claudio de Farias; Miodrag Bolic,,,gpsmdms2024.txt
+4,2024,paper,Uncertainty Quantification and Calibration for Audio-driven Disease Diagnosis,Shubham Kulkarni; Hideaki Watanabe; Fuminori Homma,,,gpsmdms2024.txt
+4,2024,paper,Hi-fi functional priors by learning activations,Marcin Sendera; Amin Sorkhei; Tomasz Kuśmierczyk,,,gpsmdms2024.txt
+4,2024,paper,Amortized Decision-Aware Bayesian Experimental Design,Daolang Huang; Yujia Guo; Luigi Acerbi; Samuel Kaski,,,gpsmdms2024.txt
+4,2024,paper,"Posterior Inferred, Now What? Streamlining Prediction in Bayesian Deep Learning",Rui Li; Marcus Klasson; Arno Solin; Martin Trapp,,,gpsmdms2024.txt
+4,2024,paper,Bayesian Nonparametric Learning using the Maximum Mean Discrepancy Measure for Synthetic Data Generation,Forough Fazeli-Asl; Michael Minyi Zhang; Lizhen Lin,,,gpsmdms2024.txt
+4,2024,paper,Lightspeed Black-box Bayesian Optimization via Local Score Matching,Yakun Wang; Sherman Khoo; Song Liu,,,gpsmdms2024.txt
+4,2024,paper,The role of tail dependence in estimating posterior expectations,Nicola Branchini; Víctor Elvira,,,gpsmdms2024.txt
+4,2024,paper,Universal Functional Regression with Neural Operator Flows,Yaozhong Shi; Angela Gao; Zachary Ross; Kamyar Azizzadenesheli,,,gpsmdms2024.txt
+4,2024,paper,Variational Bayes Gaussian Splatting,Toon Van de Maele; Ozan Catal; Alexander Tschantz; Christopher L Buckley; Tim Verbelen,,,gpsmdms2024.txt
+4,2024,paper,Efficient Bayesian Additive Regression Models For Microbiome and Gene Expression Studies,Tinghua Chen; Michelle Nixon; Justin Silverman,,,gpsmdms2024.txt
+4,2024,paper,Rethinking Aleatoric and Epistemic Uncertainty,Freddie Bickford Smith; Jannik Kossen; Eleanor Trollope; Mark van der Wilk; Adam Foster; Thomas Rainforth,,,gpsmdms2024.txt
+4,2024,paper,Big Batch Bayesian Active Learning by Considering Predictive Probabilities,Sebastian Ober; Sam Power; Tom Diethe; Henry Moss,,,gpsmdms2024.txt
+4,2024,paper,Variational Inference in Similarity Spaces: A Bayesian Approach to Personalized Federated Learning,Pedro Henrique Barros; Fabricio Murai; Amir Houmansadr; Alejandro C. Frery; Heitor Filho,,,gpsmdms2024.txt
+4,2024,paper,Variational Search Distributions,Daniel Steinberg; Rafael Oliveira; Cheng Soon Ong; Edwin Bonilla,,,gpsmdms2024.txt
+4,2024,paper,Computation-Aware Robust Gaussian Processes,Marshal Sinaga; Julien Martinelli; Samuel Kaski,,,gpsmdms2024.txt
+4,2024,paper,Learning to Defer with an Uncertain Rejector via Conformal Prediction,Yizirui Fang; Eric Nalisnick,,,gpsmdms2024.txt
+4,2024,paper,Post-Calibration Techniques: Balancing Calibration and Score Distribution Alignment,Agathe Fernandes Machado; Arthur Charpentier; Emmanuel Flachaire; Ewen Gallic; Francois HU,,,gpsmdms2024.txt
+4,2024,paper,Atomic Layed Deposition Optimization via Targeted Adaptive Design,Marieme Ngom; Carlo Graziani; Noah Paulson,,,gpsmdms2024.txt
+4,2024,paper,"Fast, Precise Thompson Sampling for Bayesian Optimization",David Sweet,,,gpsmdms2024.txt
+4,2024,paper,Scalable Permutation Invariant Multi-Output Gaussian Processes for Cancer Drug Response,Leiv Rønneberg; Vidhi Lalchand,,,gpsmdms2024.txt
+4,2024,paper,Bayesian Optimal Experimental Design of Streaming Data Incorporating Machine Learning Generated Synthetic Data,Kentaro Hoffman; Tyler H. McCormick,,,gpsmdms2024.txt
+4,2024,paper,An Information-Theoretic Analysis of Thompson Sampling for Logistic Bandits,Amaury Gouverneur; Borja Rodríguez Gálvez; Tobias Oechtering; Mikael Skoglund,,,gpsmdms2024.txt
+4,2024,paper,Decision-Driven Calibration for Cost-Sensitive Uncertainty Quantification,Gregory Canal; Vladimir Leung; John Guerrerio; Philip Sage; I-Jeng Wang,,,gpsmdms2024.txt
+4,2024,paper,Data-Efficient Variational Mutual Information Estimation via Bayesian Self-Consistency,Desi R Ivanova; Marvin Schmitt; Stefan Radev,,,gpsmdms2024.txt
+4,2024,paper,Riemannian Black Box Variational Inference,Mykola Lukashchuk; Wouter Nuijten; Dmitry Bagaev; Ismail Senoz; Bert de Vries,,,gpsmdms2024.txt
+4,2024,paper,Bayesian Optimization for High-dimensional Urban Mobility Problems,Seongjin Choi; Sergio Rodriguez; Carolina Osorio,,,gpsmdms2024.txt
+4,2024,paper,Optimizing Detection Time and Specificity: Early Classification of Time Series with Sensitivity Constraint,Jiaming Qiu; Ying-Qi Zhao; Yingye Zheng,,,gpsmdms2024.txt
+4,2024,paper,Direct Acquisition Optimization for Low-Budget Active Learning,Zhuokai Zhao; Yibo Jiang; Yuxin Chen,,,gpsmdms2024.txt
+4,2024,paper,ROSA: An Optimization Algorithm for Multi-Modal Derivative-Free Functions in High Dimensions,Ilija Ilievski; Wenyu Wang; Christine Shoemaker,,,gpsmdms2024.txt
+4,2024,paper,A scalable Bayesian continual learning framework for online and sequential decision making,Hanwen Xing; Christopher Yau,,,gpsmdms2024.txt
+4,2024,paper,Failure Prediction from Few Expert Demonstrations,Anjali Parashar; Kunal Garg; Joseph Zhang; Chuchu Fan,,,gpsmdms2024.txt
+4,2024,paper,Spectral structure learning for clinical time series,Ivan Lerner; Francis Bach; Anita Burgun,,,gpsmdms2024.txt
+4,2024,paper,Higher Uncertainty Leads to Less Exploration in a Combinatorial Discovery Game,Bonan Zhao; Natalia Vélez; Tom Griffiths,,,gpsmdms2024.txt
+4,2024,paper,Computationally Efficient Laplace Approximations for Neural Networks,Swarnali Raha; Kshitij Khare; Rohit Patra,,,gpsmdms2024.txt
+4,2024,paper,Diff-BBO: Diffusion-Based Inverse Modeling for Black-Box Optimization,Dongxia Wu; Nikki Lijing Kuang; Ruijia Niu; Yian Ma; Rose Yu,,,gpsmdms2024.txt
+4,2024,paper,Efficient Modeling of Irregular Time-Series with Stochastic Optimal Control,Byoungwoo Park; Hyungi Lee; Juho Lee,,,gpsmdms2024.txt
+4,2024,paper,Scaling Gaussian Processes for Learning Curve Prediction via Latent Kronecker Structure,Jihao Andreas Lin; Sebastian Ament; Maximilian Balandat; Eytan Bakshy,,,gpsmdms2024.txt
+4,2024,paper,Gaussian Process Thompson Sampling via Rootfinding,Taiwo Adebiyi; Bach Do; Ruda Zhang,,,gpsmdms2024.txt
+4,2024,paper,Gaussian Randomized Exploration for Semi-bandits with Sleeping Arms,Zhiming Huang; Bingshan Hu; jianping pan,,,gpsmdms2024.txt
+4,2024,paper,Efficient Local Unlearning for Gaussian Processes with Out-of-Distribution Data,Juliusz Ziomek; Ilija Bogunovic,,,gpsmdms2024.txt
+4,2024,paper,Latent Spatial Dirichlet Allocation,Junsouk Choi; Veerabhadran Baladandayuthapani; Jian Kang,,,gpsmdms2024.txt
+4,2024,paper,Robust Multi-fidelity Bayesian Optimization with Deep Kernel and Partition,Fengxue Zhang; Thomas A Desautels; Yuxin Chen,,,gpsmdms2024.txt
+4,2024,paper,Learning from Less: Bayesian Neural Networks for Optimization Proxy using Limited Labeled Data,Parikshit Pareek; Kaarthik Sundar; Deep Deka; Sidhant Misra,,,gpsmdms2024.txt
+4,2024,paper,Gaussian Process Conjoint Analysis for Adaptive Marginal Effect Estimation,Yehu Chen; Jacob Montgomery; Roman Garnett,,,gpsmdms2024.txt
+4,2024,paper,Recursive Nested Filtering for Efficient Amortized Bayesian Experimental Design,Sahel Mohammad Iqbal; Hany Abdulsamad; Sara Perez-Vieites; Simo Sarkka; Adrien Corenflos,,,gpsmdms2024.txt
+4,2024,paper,Bayesian Rashomon Sets for Model Uncertainty: A critical comparison,Aparajithan Venkateswaran; Tyler H. McCormick,,,gpsmdms2024.txt
+4,2024,paper,Cold Posterior Effect towards Adversarial Robustness,Bruce Rushing; Antonios Alexos; Harrison Espino; Nicholas Cohen; Pierre Baldi,,,gpsmdms2024.txt
+4,2024,paper,Mode Collapse in Variational Deep Gaussian Processes,Francisco Sáez-Maldonado; Juan Maroñas; Daniel Hernández-Lobato,,,gpsmdms2024.txt
+4,2024,paper,TR-BEACON: Shedding Light on Efficient Behavior Discovery in High-Dimensional Spaces with Bayesian Novelty Search over Trust Regions,Wei-Ting Tang; Ankush Chakrabarty; Joel Paulson,,,gpsmdms2024.txt
+4,2024,paper,Order-Optimal Regret in Distributed Kernel Bandits using Uniform Sampling with Shared Randomness,Nikola Pavlovic; Sudeep Salgia; Qing Zhao,,,gpsmdms2024.txt
+4,2024,paper,Stochastic Gradient MCMC for Gaussian Process Inference on Massive Geostatistical Data,Mohamed Abba; Brian Reich; Reetam Majumder; Brandon Feng,,,gpsmdms2024.txt
+4,2024,paper,TP$^2$DP$^2$: A Bayesian Mixture Model of Temporal Point Processes with Determinantal Point Process Prior,Yiwei Dong; Shaoxin Ye; Yuwen Cao; Qiyu Han; Hongteng Xu; Hanfang Yang,,,gpsmdms2024.txt
+4,2024,paper,Cost-effective Reduced-Order Modeling via Bayesian Active Learning,Amir Hossein Rahmati; Nathan Urban; Byung-Jun Yoon; Xiaoning Qian,,,gpsmdms2024.txt
+4,2024,paper,Improved Depth Estimation of Bayesian Neural Networks,Bart van Erp; Bert de Vries,,,gpsmdms2024.txt
+4,2024,paper,Trieste: Efficiently Exploring The Depths of Black-box Functions with TensorFlow,Henry Moss; Victor Picheny; Hrvoje Stojic; Sebastian Ober; Artem Artemev; Andrei Paleyes; Sattar Vakili; Stratis Markou; Jixiang Qing; Nasrulloh Loka; Ivo Couckuyt,,,gpsmdms2024.txt
+4,2024,paper,Conformalised Conditional Normalising Flows for Joint Prediction Regions in time series,Eshant English; Christoph Lippert,,,gpsmdms2024.txt
+4,2024,paper,Had enough of experts? Elicitation and evaluation of Bayesian priors from large language models,David Antony Selby; Kai Spriestersbach; Yuichiro Iwashita; Dennis Bappert; Archana Warrier; Sumantrak Mukherjee; Muhammad Asim; Koichi Kise; Sebastian Vollmer,,,gpsmdms2024.txt
+4,2024,paper,Preconditioned Crank-Nicolson Algorithms for Wide Bayesian Neural Networks,Lucia Pezzetti; Stefano Favaro; Stefano Peluchetti,,,gpsmdms2024.txt
+4,2024,paper,Exploring and Addressing Reward Confusion in Offline Preference Learning,Xin Cynthia Chen; Sam Toyer; Florian Shkurti,,,gpsmdms2024.txt
+4,2024,paper,Graph Agnostic Causal Bayesian Optimisation,Sumantrak Mukherjee; Mengyan Zhang; Seth Flaxman; Sebastian Vollmer,,,gpsmdms2024.txt
+4,2024,paper,Incentivized Exploration in Two-sided Matching Markets,Dung Ngo; Vamsi Potluru; Manuela Veloso,,,gpsmdms2024.txt
+4,2024,paper,Bayesian Optimization of High-dimensional Outputs with Human Feedback,Qing Feng; Zhiyuan Jerry Lin; Yujia Zhang; Ben Letham; Jelena Markovic-Voronov; Ryan-Rhys Griffiths; Peter Frazier; Eytan Bakshy,,,gpsmdms2024.txt
+4,2024,paper,An Active Learning Performance Model for Parallel Bayesian Calibration of Expensive Simulations,Özge Sürer; Stefan M. Wild,,,gpsmdms2024.txt
+4,2024,paper,Practical Bayesian Algorithm Execution via Posterior Sampling,Chu Xin Cheng; Raul Astudillo; Thomas A Desautels; Yisong Yue,,,gpsmdms2024.txt
+4,2024,paper,Using Rashomon Sets for Robust Active Learning,Simon Nguyen; Tyler H. McCormick,,,gpsmdms2024.txt
+4,2024,paper,Capturing Extreme Events in Turbulence using an Extreme Variational Autoencoder,Likun Zhang; Christopher Wikle; Kiran Bhaganagar,,,gpsmdms2024.txt
+4,2024,paper,Lithium-Ion Battery System Health Monitoring and Resistance-Based Fault Analysis from Field Data Using Recursive Spatiotemporal Gaussian Processes,Joachim Schaeffer; Eric Lenz; Duncan Gulla; Martin Z. Bazant; Richard Braatz; Rolf Findeisen,,,gpsmdms2024.txt
+4,2024,paper,Ensemble Mashups: A Simple Recipe For Better Bayesian Optimization,Anand Ravishankar; Fernando Llorente; Yuanqing Song; Petar Djuric,,,gpsmdms2024.txt
+4,2024,paper,Active Learning for Optimal Minimization of Experimental Characterization Uncertainty,Marcus Schwarting; Nathan Seifert; Logan Ward; Ben Blaiszik; Ian Foster; Yuxin Chen; Kirill Prozument,,,gpsmdms2024.txt
+4,2024,session,Talks and panels,,,,gpsmdms2024.txt
+4,2024,invited,Open Problems in Gaussian Process Approximation and Benchmarking,Mark van der Wilk,Talks and panels,,gpsmdms2024.txt
+4,2024,invited,We need to talk (more) about uncertainty in geospatial machine learning,Esther Rolf,Talks and panels,,gpsmdms2024.txt
+4,2024,invited,What I learned while writing the BayesOpt book,Roman Garnett,Talks and panels,,gpsmdms2024.txt
+4,2024,invited,Jacob R. Garnder - Bayesian optimization needs better deep learning,Jacob Gardner,Talks and panels,,gpsmdms2024.txt
+4,2024,invited,FunBO: Discovering Acquisition Functions for Bayesian Optimization with FunSearch,Virginia Aglietti,Talks and panels,,gpsmdms2024.txt
+4,2024,talk,Patrick O’Hara - Distributionally Robust Optimisation with Bayesian Ambiguity Sets,Patrick O& x27 Hara,Talks and panels,,gpsmdms2024.txt
+4,2024,talk,Uncertainty as a criterion for SOTIF evaluation of deep learning models in autonomous driving systems,Ho Suk,Talks and panels,,gpsmdms2024.txt
+4,2024,talk,Adaptive Transductive Inference via Sequential Experimental Design with Contextual Retention,Tareq Si Salem,Talks and panels,,gpsmdms2024.txt
+4,2024,talk,Probabilistic Fusion Approach for Robust Battery Prognostics,Jokin Alcibar,Talks and panels,,gpsmdms2024.txt
+4,2024,panel,Panel Discussion,Alexander Terenin; Natalie Maus; Renato Berlinghieri; Zi Wang; Esther Rolf; Jacob Gardner; Roman Garnett,Talks and panels,,gpsmdms2024.txt
+4,2024,session,Organizers,,,,gpsmdms2024.txt
+4,2024,talk,Organizing committee,Alexander Terenin (organizer); Natalie Maus (organizer); Renato Berlinghieri (organizer); Zi Wang (organizer),Organizers,,gpsmdms2024.txt

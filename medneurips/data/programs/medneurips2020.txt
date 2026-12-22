@@ -1,0 +1,65 @@
+# Med-NeurIPS 2020, held with NeurIPS 2020
+# source: https://neurips.cc/virtual/2020/workshop/16140 (read 2026-12-22)
+Representing Ambiguity in Registration Problems with Conditional Invertible Neural Networks | Darya Trofimova {Darya Trofimova Dblpcbbxbida}; Tim Adler {Tim Adler Dblpcdgxaaga}; Lisa Kausch {Lisa Kausch Dblpbicxbbhg}; Lynton Ardizzone {Lynton Ardizzone Dblpccfxfcda}; Klaus H. Maier-Hein {Klaus H. Maier-Hein Dblpbddxabid}; Ullrich Köthe {Ullrich Köthe Dblpbfxiaj}; Carsten Rother {Carsten Rother Dblprxcarstenrother}; Lena Maier-Hein {Lena Maier-Hein Dblpdfxdedf}
+Using StyleGAN for Visual Interpretability of Deep Learning Models on Medical Images | Kathryn Schutte {Kathryn Schutte Dblpcidxhhfd}; Olivier Moindrot {Olivier Moindrot Dblpciaxcjec}; Paul Hérent {Paul Hérent Dblpcidxhhhh}; Jean-Baptiste Schiratti {Jean-Baptiste Schiratti Dblpbgexagji}; Simon Jégou {Simon Jégou Dblpbjaxhccc}
+Context-aware Self-supervised Learning for Medical Images Using Graph Neural Network | Li Sun {Li Sun Dblpfhxceafyba}; Ke Yu {Ke Yu Dblpcdxcaijyc}; Kayhan Batmanghelich {Kayhan Batmanghelich Dblpdixbjd}
+Privacy-preserving medical image analysis | Alexander Ziller {Alexander Ziller Dblpbhjxbcej}; Jonathan Passerat-Palmbach {Jonathan Passerat-Palmbach Dblphaxbbcah}; Théo Ryffel {Théo Ryffel Dblpcdaxdiei}; Dmitrii Usynin {Dmitrii Usynin Dblpcibxhbaf}; Andrew Trask {Andrew Trask Dblpbgexfhig}; Ionésio Da Lima Costa Junior {Ionésio Da Lima Costa Junior Dblpcibxgghj}; Jason Mancuso {Jason Mancuso Dblpccixhiee}; Marcus R. Makowski {Marcus R. Makowski Dblpciexbaeb}; Daniel Rueckert {Daniel Rueckert Dblpgjxcehi}; Rickmer Braren {Rickmer Braren Dblpbjfxgccb}; Georgios Kaissis {Georgios Kaissis Dblpbjfxffei}
+RATCHET: Medical Transformer for Chest X-ray Diagnosis and Reporting | Benjamin Hou {Benjamin Hou Dblpbjfxfhbe}; Georgios Kaissis {Georgios Kaissis Dblpbjfxffei}; Ronald M. Summers {Ronald Summers Dblpcfxchba}; Bernhard Kainz {Bernhard Kainz Dblphgxffgc}
+Encoding Clinical Priori in 3D Convolutional Neural Networks for Prostate Cancer Detection in bpMRI | Anindo Saha {Anindo Saha Dblpcfaxfdid}; Matin Hosseinzadeh {Matin Hosseinzadeh Dblpcdaxdebi}; Henkjan J. Huisman {Henkjan Huisman Dblpcccxdagh}
+Adversarial cycle-consistent synthesis of cerebral microbleeds for data augmentation | Khrystyna Faryna {Khrystyna Faryna Dblpchhxjeeg}; Kevin Koschmieder {Kevin Koschmieder Dblpcidxhdfj}; Marcella M. Paul {Marcella M. Paul Dblpcidxhhci}; Thomas L. A. van den Heuvel {Thomas L. A. van den Heuvel Dblpcadxhaic}; Anke W. van der Eerden {Anke W. van der Eerden Dblpcbfxjjfa}; Rashindra Manniesing {Rashindra Manniesing Dblpecxbfgj}; Bram van Ginneken {Bram van Ginneken Dblpafxff}
+Hierarchical Amortized Training for Memory-efficient High Resolution 3D GAN | Li Sun {Li Sun Dblpfhxceafyba}; Junxiang Chen {Junxiang Chen Dblpbhdxegbb}; Yanwu Xu {Yanwu Xu Dblpfjxjbiayd}; Mingming Gong {Mingming Gong Dblpjixiehj}; Ke Yu {Ke Yu Dblpcdxcaijyc}; Kayhan Batmanghelich {Kayhan Batmanghelich Dblpdixbjd}
+Learning to estimate a surrogate respiratory signal from cardiac motion by signal-to-signal translation | Akshay Iyer {Akshay Iyer Dblpceexccad}; Clifford Lindsay {Clifford Lindsay Dblpehxdcea}; P. Hendrik Pretorius {P. Hendrik Pretorius Dblpeaxda}; Michael A. King {Michael A. King Dblpdhxdib}
+Embracing the Disharmony in Heterogeneous Medical Data | Rongguang Wang {Rongguang Wang Dblpchexdccf}; Pratik Chaudhari {Pratik Chaudhari Dblpcbxjdcc}; Christos Davatzikos {Christos Davatzikos Dblpdxchristosdavatzikos}
+Biomechanical modelling of brain atrophy through deep learning | Mariana da Silva {Mariana da Silva Dblpcghxfdeh}; Kara Garcia {Kara Garcia Dblpcbgxegbd}; Carole H. Sudre {Carole H. Sudre Dblpbfaxcijj}; Cher Bass {Cher Bass Dblpcedxjbfj}; M. Jorge Cardoso {M. Jorge Cardoso Dblpbhxhecg}; Emma C. Robinson {Emma C. Robinson Dblpcbxed}
+Ultrasound Diagnosis of COVID-19: Robustness and Explainability | Jay Roberts {Jay Roberts Dblpcgdxjaeb}; Theodoros Tsiligkaridis {Theodoros Tsiligkaridis Dblpgexbaebc}
+RANDGAN: Randomized Generative Adversarial Network for Detection of COVID-19 in Chest X-ray | Saman Motamed {Saman Motamed Dblpcejxcfhi}; Patrik Rogalla {Patrik Rogalla Dblpbhexhccd}; Farzad Khalvati {Farzad Khalvati Dblpaaxfjfj}
+Self-supervised out-of-distribution detection in brain CT scans | Abinav Ravi Venkatakrishnan {Abinav Ravi Venkatakrishnan Dblpcfaxijah}; Seong Tae Kim {Seong Tae Kim Dblphaxehjjyb}; Rami Eisawy {Rami Eisawy Dblpcgbxdagi}; Franz Pfister {Franz Pfister Dblpcgbxddgg}; Nassir Navab {Nassir Navab Dblpnxnassirnavab}
+Improving Interpretability in Medical Imaging Diagnosis using Adversarial Training | Andrei Margeloiu {Andrei Margeloiu Dblpciaxacgf}; Nikola Simidjievski {Nikola Simidjievski Dblpbgixjbfb}; Mateja Jamnik {Mateja Jamnik Dblpebxbdjc}; Adrian Weller {Adrian Weller Dblphdxidce}
+Harmonization and the Worst Scanner Syndrome | Daniel Moyer {Daniel Moyer Dblpbihxgcab}; Polina Golland {Polina Golland Dblpgxpolinagolland}
+LVHNet: Detecting Cardiac Structural Abnormalities with Chest X-Rays | Shreyas Bhave {Shreyas Bhave Dblpcijxeiai}; Pierre A. Elias {Pierre A. Elias Dblpdgdxedfc}; Victor Alfonso Rodriguez {Victor Alfonso Rodriguez Dblpcfdxaeha}; Timothy Poterucha {Timothy Poterucha Dblpdcaxahif}; Simi Mutasa {Simi Mutasa Dblpddjxbbif}; Jay Leb {Jay Leb Dblpddjxbfdf}; Nir Uriel {Nir Uriel Dblpccfxjdge}; Adler J. Perotte {Adler J. Perotte Dblpggxcejb}
+Retrospective Motion Correction of MR Images using Prior-Assisted Deep Learning | Soumick Chatterjee {Soumick Chatterjee Dblpcebxhbcf}; Alessandro Sciarra {Alessandro Sciarra Dblpcfixeaif}; Max Dünnwald {Max Dünnwald Dblpcdfxcgdi}; Steffen Oeltze-Jafra {Steffen Oeltze-Jafra Dblpigxgceg}; Andreas Nürnberger {Andreas Nürnberger Dblpaexbcdh}; Oliver Speck {Oliver Speck Dblpecxdjfe}
+Towards disease-aware image editing of chest X-rays | Aakash Saboo {Aakash Saboo Dblpdacxaihi}; Sai Niranjan Ramachandran {Sai Niranjan Ramachandran Dblpdabxjjfc}; Kai Dierkes {Kai Dierkes Dblpccaxgihi}; Hacer Yalim Keles {Hacer Yalim Keles Dblpbfxeec}
+@session Talks and panels |
+@invited Keynote by Lena Maier-Hein: Addressing the Data Bottleneck in Biomedical Image Analysis | Lena Maier-Hein {Lena Maier-Hein Dblpdfxdedf}
+@invited Keynote by Nathan Silberman: Real-world Insights from Patient-facing Machine Learning Models | Nathan Silberman {Nathan Silberman Dblphfxbaedc}
+@invited Keynote by Spyridon Bakas: The Federated Tumor Segmentation (FeTS) Initiative: Towards a paradigm-shift in multi-institutional collaborations | Spyridon Bakas {Spyridon Bakas Dblpbbhxhade}
+@invited Keynote by Jerry Prince: New Approaches for Magnetic Resonance Image Harmonization | Jerry L Prince {Jerry L Prince Dblppxjerrylprince}
+@invited FastMRI keynote Yvonne Lui: Fast(er) MRI: a radiologist's perspective | Yvonne Lui
+@talk Deep learning to assist radiologists in breast cancer diagnosis with ultrasound imaging | Yiqiu Shen {Yiqiu Shen Dblpcajxjjjf}
+@talk Brain2Word: Improving Brain Decoding Methods and Evaluation | Damian Pascual Ortiz {Damian Pascual Ortiz Dblpdjhxeihb}
+@talk 3D Infant Pose Estimation Using Transfer Learning | Simon Ellershaw {Simon Ellershaw Dblpcjcxdggc}
+@talk FastMRI Introduction | Matthew J Muckley {Matthew J Muckley Dblpbfixiccg}
+@talk FastMRI Talk 1 | Mahmoud Mostapha {Mahmoud Mostapha Dblpbejxhfbg}
+@talk FastMRI Talk 2 | Zaccharie Ramzi {Zaccharie Ramzi Dblpcggxhcbc}
+@talk FastMRI Talk 3 | Sunwoo Kim {Sunwoo Kim Dblpbgxfgijyg}
+@talk COVIDNet-S: SARS-CoV-2 lung disease severity grading of chest X-rays using deep convolutional neural networks | Alexander Wong {Alexander Wong Dblpfcxeeab}
+@talk A Critic Evaluation Of Covid-19 Automatic Detection From X-Ray Images | Gianluca Maguolo {Gianluca Maguolo Dblpcebxfcge}
+@talk Decoding Brain States: Clustering fMRI Dynamic Functional Connectivity Timeseries with Deep Autoencoders | Arthur Spencer
+@talk Community Detection in Medical Image Datasets: Using Wavelets and Spectral Clustering | Roozbeh Yousefzadeh {Roozbeh Yousefzadeh Dblpcdixafgd}
+@talk Diffusion MRI-based structural connectivity robustly predicts "brain-age'' | Guruprasath Gurusamy
+@talk A Deep Learning Model to Detect Anemia from Echocardiography | John Hughes
+@talk Semi-Supervised Learning of MR Image Synthesis without Fully-Sampled Ground-Truth Acquisitions | Mahmut Yurt {Mahmut Yurt Dblpcbfxdhbe}
+@talk Zero-dose PET Reconstruction with Missing Input by U-Net with Attention Modules | Jiahong Ouyang {Jiahong Ouyang Dblpcbdxiggh}
+@talk Unsupervised detection of Hypoplastic Left Heart Syndrome in fetal screening | Elisa Chotzoglou {Elisa Chotzoglou Dblpceixhfij}
+@talk Comparing Sparse and Deep Neural Network(NN)s: Using AI to Detect Cancer | Charles Strauss
+@talk Autoencoder Image Compression Algorithm for Reduction of Resource Requirements | Young Joon Kwon {Young Joon Kwon Dblpdbgxjdbg}
+@talk Clinical Validation of Machine Learning Algorithm Generated Images | Young Joon Kwon {Young Joon Kwon Dblpdbgxjdbg}
+@talk Can We Learn to Explain Chest X-Rays?: A Cardiomegaly Use Case | Neil Jethani {Neil Jethani Dblpcigxihdc}
+@talk MVD-Fuse: Detection of White Matter Degeneration via Multi-View Learning of Diffusion Microstructure | Shreyas Fadnavis {Shreyas Fadnavis Dblpcejxjeed}
+@talk Joint Hierarchical Bayesian Learning of Full-structure Noise for Brain Source Imaging | Ali Hashemi {Ali Hashemi Dblpcixhihcyc}
+@talk Semantic Video Segmentation for Intracytoplasmic Sperm Injection Procedures | Peter He
+@talk Annotation-Efficient Deep Semi-Supervised Learning for Automatic Knee Osteoarthritis Severity Diagnosis from Plain Radiographs | Huy Hoang Nguyen
+@talk AI system for predicting the deterioration of COVID-19 patients in the emergency department | Farah Shamout {Farah Shamout Dblpcdaxecgf}
+@talk 3D UNet with GAN discriminator for robust localisation of the fetal brain and trunk in MRI with partial coverage of the fetal body | Alena Uus {Alena Uus Dblpcdfxcejf}
+@talk Scalable solutions for MR image classification of Alzheimer's disease | Sarah Brueningk
+@talk Quantification of task similarity for efficient knowledge transfer in biomedical image analysis | Patrick Scholz
+@talk Deep Learning extracts novel MRI biomarkers for Alzheimer’s disease progression | Yi Li
+@talk Multi-Label Incremental Few-Shot Learning for Medical Image Pathology classifiers | Laleh Seyyed-Kalantari {Laleh Seyyed-Kalantari Dblpcgaxafhg}
+@talk Attention Transfer Outperforms Transfer Learning in Medical Image Disease Classifiers | Sina Akbarian {Sina Akbarian Dblpcedxbehi}
+@talk Modified VGG16 Network for Medical Image Analysis | Amulya Vatsavai
+@talk Hip Fracture Risk Modeling Using DXA and Deep Learning | Peter Sadowski {Peter Sadowski Dblpbdjxbdaf}
+@talk Predicting the Need for Intensive Care for COVID-19 Patients using Deep Learning on Chest Radiography | Qiyuan Hu {Qiyuan Hu Dblpcdjxbibj}
+@talk Probabilistic Recovery of Missing Phase Images in Contrast-Enhanced CT | Dhruv Patel {Dhruv Patel Dblpdbfxaice}
+@talk Classification with a domain shift in medical imaging | Alessandro Fontanella {Alessandro Fontanella Dblpcbixgefb}
+@session Organizers |
+@talk Organizing committee | Jonas Teuwen {Jonas Teuwen Dblpcbdxhidf} [organizer]; Qi Dou {Qi Dou Dblpbgfxhieg} [organizer]; Ben Glocker {Ben Glocker Dblpigxcija} [organizer]; Ipek Oguz {Ipek Oguz Dblpadxdbf} [organizer]; Aasa Feragen {Aasa Feragen Dblpgcxigbg} [organizer]; Hervé Lombaert {Hervé Lombaert Dblpjcxbcdd} [organizer]; Ender Konukoglu {Ender Konukoglu Dblpefxhaeb} [organizer]; Marleen de Bruijne {Marleen de Bruijne Dblpefxdaia} [organizer]

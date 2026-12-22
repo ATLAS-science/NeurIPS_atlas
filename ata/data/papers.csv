@@ -1,0 +1,31 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,Foundations of Attention Mechanisms in Deep Neural Network Architectures,Pierre Baldi; Roman Vershynin,,,ata2022.txt
+1,2022,paper,Is Attention Interpretation? A Quantitative Assessment On Sets,Jonathan D. Haab; Nicolas Deutschmann; Maria Rodriguez Martinez,,,ata2022.txt
+1,2022,paper,Wide Attention Is The Way Forward For Transformers,Jason Brown; Yiren Zhao; I Shumailov; Robert Mullins,,,ata2022.txt
+1,2022,paper,Fine-tuning hierarchical circuits through learned stochastic co-modulation,Caroline Haimerl; Eero Simoncelli; Cristina Savin,,,ata2022.txt
+1,2022,paper,Hierarchical Abstraction for Combinatorial Generalization in Object Rearrangement,Michael Chang; Alyssa L Dayan; Franziska Meier; Tom Griffiths; Sergey Levine; Amy Zhang,,,ata2022.txt
+1,2022,paper,Bounded logit attention: Learning to explain image classifiers,Thomas Baumhauer; Djordje Slijepcevic; Matthias Zeppelzauer,,,ata2022.txt
+1,2022,paper,TDLR: Top Semantic-Down Syntactic Language Representation,Vipula Rawte; Megha Chakraborty; Kaushik Roy; Manas Gaur; Keyur Faldu; Prashant Kikani; Amit Sheth,,,ata2022.txt
+1,2022,paper,Attention for Compositional Modularity,Oleksiy Ostapenko; Pau Rodriguez; Alexandre Lacoste; Laurent Charlin,,,ata2022.txt
+1,2022,paper,Systematic Generalization and Emergent Structures in Transformers Trained on Structured Tasks,Yuxuan Li; James McClelland,,,ata2022.txt
+1,2022,paper,The Paradox of Choice: On the Role of Attention in Hierarchical Reinforcement Learning,Andrei Nica; Khimya Khetarpal; Doina Precup,,,ata2022.txt
+1,2022,paper,FuzzyNet: A Fuzzy Attention Module for Polyp Segmentation,Krushi Patel; Guanghui Wang; Fengjun Li,,,ata2022.txt
+1,2022,paper,Attention as inference with third-order interactions,Yicheng Fei; Xaq Pitkow,,,ata2022.txt
+1,2022,paper,Improving cross-modal attention via object detection,Yongil Kim; Yerin Hwang; Seunghyun Yoon; HyeonGu Yun; Kyomin Jung,,,ata2022.txt
+1,2022,paper,Graph Attention for Spatial Prediction,Corban Rivera; Ryan Gardner,,,ata2022.txt
+1,2022,paper,Faster Attention Is What You Need: A Fast Self-Attention Neural Network Backbone Architecture for the Edge via Double-Condensing Attention Condensers,Alexander Wong; Mohammad Javad Shafiee; Saad Abbasi; Saeejith Nair; Mahmoud Famouri,,,ata2022.txt
+1,2022,paper,First De-Trend then Attend: Rethinking Attention for Time-Series Forecasting,Xiyuan Zhang; Xiaoyong Jin; Karthick Gopalswamy; Gaurav Gupta; Youngsuk Park; Xingjian Shi; Hao Wang; Danielle Maddix; Yuyang (Bernie) Wang,,,ata2022.txt
+1,2022,paper,Quantifying attention via dwell time and engagement in a social media browsing environment,Ziv Epstein; Hause Lin; Gordon Pennycook; David Rand,,,ata2022.txt
+1,2022,paper,Revisiting Attention Weights as Explanations from an Information Theoretic Perspective,Bingyang Wen; Koduvayur (Suba) Subbalakshmi; Fan Yang,,,ata2022.txt
+1,2022,paper,Unlocking Slot Attention by Changing Optimal Transport Costs,Yan Zhang; David Zhang; Simon Lacoste-Julien; Gertjan Burghouts; Cees Snoek,,,ata2022.txt
+1,2022,session,Talks and panels,,,,ata2022.txt
+1,2022,talk,"Attention in Task-sets, Planning, and the Prefrontal Cortex",Ida Momennejad,Talks and panels,,ata2022.txt
+1,2022,talk,Relating transformers to models and neural representations of the hippocampal formation,James Whittington,Talks and panels,,ata2022.txt
+1,2022,talk,Eye Gaze in Human-Robot Collaboration,Henny Admoni,Talks and panels,,ata2022.txt
+1,2022,talk,Attending to What's Not There,Tobias Gerstenberg,Talks and panels,,ata2022.txt
+1,2022,talk,Exploiting Human Interactions to Learn Human Attention,Shalini De Mello,Talks and panels,,ata2022.txt
+1,2022,talk,BrainProp: How Attentional Processes in the Brain Solve the Credit Assignment Problem,Pieter Roelfsema,Talks and panels,,ata2022.txt
+1,2022,talk,Attention as Interpretable Information Processing in Machine Learning Systems,Erin Grant,Talks and panels,,ata2022.txt
+1,2022,talk,Accelerating human attention research via ML applied to smartphones,Vidhya Navalpakkam,Talks and panels,,ata2022.txt
+1,2022,session,Organizers,,,,ata2022.txt
+1,2022,talk,Organizing committee,Abhijat Biswas (organizer); Akanksha Saran (organizer); Khimya Khetarpal (organizer); Reuben Aronson (organizer); Ruohan Zhang (organizer); Grace Lindsay (organizer); Scott Niekum (organizer),Organizers,,ata2022.txt

@@ -1,0 +1,38 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,Bandits with Partially Observable Confounded Data,Guy Tennenholtz; Uri Shalit; Shie Mannor; Yonathan Efroni,,,cisdm2021.txt
+1,2021,paper,Deviation-Based Learning,Junpei Komiyama; Shunya Noda,,,cisdm2021.txt
+1,2021,paper,MAGNET: Multi-Agent Graph Cooperative Bandits,Hengrui Cai; Rui Song,,,cisdm2021.txt
+1,2021,paper,On Adaptivity and Confounding in Contextual Bandit Experiments,Chao Qin; Daniel Russo,,,cisdm2021.txt
+1,2021,paper,Doubly robust confidence sequences,Ian Waudby-Smith; David Arbour; Ritwik Sinha; Edward Kennedy; Aaditya Ramdas,,,cisdm2021.txt
+1,2021,paper,Kernel Methods for Multistage Causal Inference: Mediation Analysis and Dynamic Treatment Effects,Rahul Singh; Ritsugen Jo; Arthur Gretton,,,cisdm2021.txt
+1,2021,paper,Reinforcement Learning in Reward-Mixing MDPs,Jeongyeol Kwon; Yonathan Efroni; Constantine Caramanis; Shie Mannor,,,cisdm2021.txt
+1,2021,paper,Causal Multi-Agent Reinforcement Learning: Review and Open Problems,St John Grimbly; Jonathan Shock; Arnu Pretorius,,,cisdm2021.txt
+1,2021,paper,Covariate Shift of Latent Confounders in Imitation and Reinforcement Learning,Guy Tennenholtz; Assaf Hallak; Gal Dalal; Shie Mannor; Gal Chechik; Uri Shalit,,,cisdm2021.txt
+1,2021,paper,Multiple imputation via state space model for missing data in non-stationary multivariate time series,Xiaoxuan Cai; Linda Valeri,,,cisdm2021.txt
+1,2021,paper,Practical Policy Optimization with PersonalizedExperimentation,Mia Garrard; Hanson Wang; Ben Letham; Zehui Wang; Yin Huang; Yichun Hu; Chad Zhou; Norm Zhou; Eytan Bakshy,,,cisdm2021.txt
+1,2021,paper,A Validation Tool for Designing Reinforcement Learning Environments,RUIYANG XU; Zhengxing Chen,,,cisdm2021.txt
+1,2021,paper,What Would the Expert $do(\cdot)$?: Causal Imitation Learning,Gokul Swamy; Sanjiban Choudhury; James Bagnell; Steven Wu,,,cisdm2021.txt
+1,2021,paper,Learning Treatment Effects in Panels with General Intervention Patterns,Vivek Farias; Andrew Li; Tianyi Peng,,,cisdm2021.txt
+1,2021,paper,Partition-based Local Independence Discovery,Inwoo Hwang; Byoung-Tak Zhang; Sanghack Lee,,,cisdm2021.txt
+1,2021,paper,Understanding User Podcast Consumption Using Sequential Treatment Effect Estimation,Vishwali Mhasawade; Praveen Chandar; Ghazal Fazelnia; Benjamin Carterette,,,cisdm2021.txt
+1,2021,paper,A Variational Information Bottleneck Principle for Recurrent Neural Networks,ADRIAN TOVAR; Varun Jog,,,cisdm2021.txt
+1,2021,paper,Off-Policy Evaluation with Embedded Spaces,Jaron Jia Rong Lee; David Arbour; Georgios Theocharous,,,cisdm2021.txt
+1,2021,paper,Algorithms for Adaptive Experiments that Trade-off Statistical Analysis with Reward: Combining Uniform Random Assignment and Reward Maximization,Jacob Nogas; Arghavan Modiri; Sofia Villar; Audrey Durand; Anna Rafferty; Joseph Williams,,,cisdm2021.txt
+1,2021,paper,The Limits to Learning a Diffusion Model,Jackie Baek; Vivek Farias; ANDREEA GEORGESCU; Retsef Levi; Tianyi Peng; Joshua Wilde; Andrew Zheng,,,cisdm2021.txt
+1,2021,paper,Beyond Ads: Sequential Decision-Making Algorithmsin Public Policy,Peter Henderson; Brandon Anderson; Daniel Ho,,,cisdm2021.txt
+1,2021,paper,Double/Debiased Machine Learning for Dynamic Treatment Effects via $g$-Estimation,Greg Lewis; Vasilis Syrgkanis,,,cisdm2021.txt
+1,2021,paper,Estimating the Long-Term Effects of Novel Treatments,Keith Battocchi; Maggie Hei; Greg Lewis; Miruna Oprescu; Vasilis Syrgkanis,,,cisdm2021.txt
+1,2021,session,Talks and panels,,,,cisdm2021.txt
+1,2021,talk,Sequential Adaptive Designs for Learning Optimal Individualized Treatment Rules with Formal Inference,Mark van der Laan,Talks and panels,,cisdm2021.txt
+1,2021,talk,Confident Off-Policy Evaluation and Selection through Self-Normalized Importance Weighting,Claire Vernade,Talks and panels,,cisdm2021.txt
+1,2021,talk,(un)fairness in sequential decision making as a challenge,Razieh Nabi,Talks and panels,,cisdm2021.txt
+1,2021,talk,Off-Policy Confidence Interval Estimation with Confounded Markov Decision Process,Rui Song,Talks and panels,,cisdm2021.txt
+1,2021,talk,The Limits to Learning a Diffusion Model (Andy Zheng),Andrew Zheng,Talks and panels,,cisdm2021.txt
+1,2021,talk,Deviation-Based Learning (Komiyama Junpei),Junpei Komiyama,Talks and panels,,cisdm2021.txt
+1,2021,talk,A Causality-based Graphical Test to obtain an Optimal Blocking Set for Randomized Experiments,Abhishek Kumar Umrawal,Talks and panels,,cisdm2021.txt
+1,2021,talk,Chronological Causal Bandit,Neil Dhir,Talks and panels,,cisdm2021.txt
+1,2021,talk,Dynamic Causal Discovery in Imitation Learning,Wenchao Yu,Talks and panels,,cisdm2021.txt
+1,2021,panel,Panel Discussion,Elias Bareinboim; Mark van der Laan; Claire Vernade,Talks and panels,,cisdm2021.txt
+1,2021,panel,Panel Discussion,Susan Athey; Rui Song; Razieh Nabi,Talks and panels,,cisdm2021.txt
+1,2021,session,Organizers,,,,cisdm2021.txt
+1,2021,talk,Organizing committee,Aurelien Bibaut (organizer); Maria Dimakopoulou (organizer); Nathan Kallus (organizer); Xinkun Nie (organizer); Masatoshi Uehara (organizer); Kelly Zhang (organizer),Organizers,,cisdm2021.txt

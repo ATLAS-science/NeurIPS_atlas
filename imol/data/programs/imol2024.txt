@@ -1,0 +1,58 @@
+# IMOL 2024, held with NeurIPS 2024
+# source: https://neurips.cc/virtual/2024/workshop/84726 (read 2026-12-22)
+Unlocking New Strategies: Intrinsic Exploration for Evolving Macro and Micro Actions | Sourav Panda {Sourav Panda Dblpcgbxcacc}; aviral srivastava {aviral srivastava Dblpdgbxieab}; Jonathan Dodge {Jonathan Dodge Dblpfaxgiga}
+Dreaming Learning | Alessandro Londei {Alessandro Londei Dblpfdxhbga}; Matteo Benati {Matteo Benati Dblpdjbxecfh}; Denise Lanzieri {Denise Lanzieri Dblpdcexcjci}; Vittorio Loreto {Vittorio Loreto Dblpajxdhee}
+Quality-Diversity Self-Play: Open-Ended Strategy Innovation via Foundation Models | Aaron Dharna {Aaron Dharna Dblpchaxdcfd}; Cong Lu {Cong Lu Dblpdbxbahgi}; Jeff Clune {Jeff Clune Dblpejxchjj}
+CONCLAD: COntinuous Novel CLAss Detector | Amanda Rios {Amanda Rios Dblpcdaxdgeb}; Ibrahima Ndiour {Ibrahima Ndiour Dblpdcxibag}; Parual Datta {Parual Datta Dblpcafxchij}; Omesh Tickoo {Omesh Tickoo Dblpicxcbhd}; Nilesh Ahuja {Nilesh Ahuja Dblpggxbbdc}
+Local Ridge Regression Resets Mitigate Plasticity Loss | Nitin Jain {Nitin Jain Dblpbgxejeb}; Georg Martius {Georg Martius Dblpehxchag}; Marin Vlastelica Pogančić {Marin Vlastelica Pogančić Dblpccgxjhch}
+InfiniteKitchen: Cross-environment Cooperation for Zero-shot Multi-agent Coordination | Kunal Jha {Kunal Jha Dblpbjaxhfia}; Natasha Jaques {Natasha Jaques Dblpbefxhhdc}; Max Kleiman-Weiner {Max Kleiman-Weiner Dblpbgaxhfjf}
+Self-Efficacy Update in Reinforcement Learning: Impact on Goal Selection for Q-learning Agents | Jing Li; Angela Radulescu {Angela Radulescu Dblpbffxdicf}
+Diversity Progress for Goal Selection in Discriminability-Motivated RL | Erik M. Lintunen {Erik M. Lintunen Dblpdjcxebhb}; Nadia Ady {Nadia Ady Dblpcebxhhib}; Christian Guckelsberger {Christian Guckelsberger Dblpbeixcggd}
+Implementing Human Information-Seeking Behaviour with Action-Agnostic Bayesian Surprise | Emmanuel Daucé {Emmanuel Daucé Dblpeaxgfc}; Hamza Hallaoui; Andrea Brovelli {Andrea Brovelli Dblpbdxbbdha}
+Autotelic LLM-based exploration for goal-conditioned RL | Guillaume Pourcel {Guillaume Pourcel Dblpcgexaafe}; Thomas Carta {Thomas Carta Dblpchhxfcdf}; Grgur Kovac {Grgur Kovac Dblpchcxebii}; Pierre-Yves Oudeyer {Pierre-Yves Oudeyer Dblpddxffbd}
+SAC-GLAM: Improving Online RL for LLM agents with Soft Actor-Critic and Hindsight Relabeling | Loris Gaven {Loris Gaven Dblpdjaxggdh}; Thomas Carta {Thomas Carta Dblpchhxfcdf}; Clément ROMAC {Clément ROMAC Dblpcdhxjhfd}; Olivier Sigaud {Olivier Sigaud Dblpfaxffcc}; Sylvain Lamprier {Sylvain Lamprier Dblpcixeajf}; Pierre-Yves Oudeyer {Pierre-Yves Oudeyer Dblpddxffbd}
+Episodic Novelty Through Temporal Distance | Yuhua Jiang {Yuhua Jiang Dblpbigxcfgf}; Qihan Liu {Qihan Liu Dblpcghxdiea}; Yiqin Yang {Yiqin Yang Dblpbiaxhhcf}; Xiaoteng Ma {Xiaoteng Ma Dblpcdixdcej}; Dianyu Zhong {Dianyu Zhong Dblpdgdxjhij}; Bo Xu {Bo Xu Dblpcgxbbjeyc}; Jun Yang {Jun Yang Dblpbibxchjjyci}; Bin Liang {Bin Liang Dblphbxgafdyb}; Chongjie Zhang {Chongjie Zhang Dblpcjxggjd}; Qianchuan Zhao {Qianchuan Zhao Dblpicxdech}
+Enhancing Memory Retention in Continual Model-Based Reinforcement Learning | Haotian Fu {Haotian Fu Dblpcdhxjgib}; Yixiang Sun {Yixiang Sun Dblpcfgxdjdj}; Michael Littman {Michael Littman Dblplxmllittman}; George Konidaris {George Konidaris Dblpfgxghgc}
+Can a MISL Fly? Analysis and Ingredients for Mutual Information Skill Learning | Chongyi Zheng {Chongyi Zheng Dblpcfaxjcgh}; Jens Tuyls {Jens Tuyls Dblpcejxcgjb}; Joanne Peng {Joanne Peng Dblpdjfxbdcb}; Benjamin Eysenbach {Benjamin Eysenbach Dblpbjcxbigd}
+Empathic Coupling of Homeostatic States for Intrinsic Prosociality | Naoto Yoshida {Naoto Yoshida Dblpbecxdbcj}; Kingson Man {Kingson Man Dblpcdcxiehj}
+Does Infantile Attachment Require Intrinsic Reward? | XI JIA Zhou {XI JIA Zhou Dblpecxfhafyb}; Logan Cross {Logan Cross Dblpdhexbjhf}; Wanqiao Xu {Wanqiao Xu Dblpdaexiech}; Nick Haber {Nick Haber Dblpbhjxejid}
+Empowerment and Causal Learning | Annya Dahmani {Annya Dahmani Dblpedgxjhdb}; Alyssa L Dayan {Alyssa L Dayan Dblpdecxjdga}; Alison Gopnik {Alison Gopnik Dblpejxcaii}
+Safe Multi-Agent Navigation guided by Goal-Conditioned Safe Reinforcement Learning | Meng Feng {Meng Feng Dblpdbxhhhf}; Viraj Parimi {Viraj Parimi Dblpcjcxbhcg}; Brian Williams {Brian Williams Dblpddxcbfdyb}
+Regulating augmentations during open-ended learning via phasic serotonergic signalling | Caroline Haimerl {Caroline Haimerl Dblpcffxhaae}; Daniel McNamee {Daniel McNamee Dblpeaixcjhb}
+Testing causal hypotheses through Hierarchical Reinforcement Learning | Anthony GX-Chen {Anthony GX-Chen Dblpdbaxbgib}; Dongyan Lin {Dongyan Lin Dblpdibxaece}; Mandana Samiei {Mandana Samiei Dblpcejxcbii}
+First-Explore, then Exploit: Meta-Learning to Solve Hard Exploration-Exploitation Trade-Offs | Ben Norman {Ben Norman Dblpdfbxbebj}; Jeff Clune {Jeff Clune Dblpejxchjj}
+Representing Positional Information in Generative World Models for Object Manipulation | Stefano Ferraro {Stefano Ferraro Dblpbddxajgg}; Pietro Mazzaglia {Pietro Mazzaglia Dblpcggxgaie}; Tim Verbelen {Tim Verbelen Dblphbxiifd}; Bart Dhoedt {Bart Dhoedt Dblpdjxcbb}; Sai Rajeswar Mudumba {Sai Rajeswar Mudumba Dblpbfjxcbbg}
+Fostering Intrinsic Motivation in Reinforcement Learning with Pre-trained Foundation Models | Alain Andres {Alain Andres Dblpdacxhicd}; Javier Del Ser {Javier Del Ser Dblpjexbbch}
+A meta unit for co-constructing a computational scaffold model to guide human motor learning | Alexandra Moringen {Alexandra Moringen Dblpbhjxdghb}; Sascha Fleer {Sascha Fleer Dblpcahxehfb}; Kristina Yordanova {Kristina Yordanova Dblpdexbadhd}
+Emergent Playful and Exploratory Behavior from the Maximum Occupancy Principle | Chiara Mastrogiuseppe {Chiara Mastrogiuseppe Dblpcjaxbiab}; Ruben Moreno Bote {Ruben Moreno Bote Dblpghxjai}
+Bayesian Online Non-Stationary Detection for Robust Reinforcement Learning | Alexander Shmakov {Alexander Shmakov Dblpccaxebea}; Pankaj Rajak {Pankaj Rajak Dblpbjbxccce}; Yuhao Feng {Yuhao Feng Dblpcdjxcjad}; Wojciech Kowalinski {Wojciech Kowalinski Dblpedjxgdji}; Fei Wang
+Variational Learned Priors for Intrinsic Motivation | Jessica Nicholson; Joseph Goodier; Akshil Patel; Özgür Şimşek {Özgür Şimşek Dblpgexfbie}
+Emergence of Implicit World Models from Mortal Agents | Kazuya Horibe {Kazuya Horibe Dblpciexicbc}; Naoto Yoshida {Naoto Yoshida Dblpbecxdbcj}
+Hierarchical Orchestra of Policies | Tom Cannon {Tom Cannon Dblpdjdxbbfj}; Özgür Şimşek {Özgür Şimşek Dblpgexfbie}
+Connecting Frameworks for Unsupervised Learning of Temporal Distance-Based Representations | John L Zhou {John L Zhou Dblpfjxbadad}; Shreyas Kaasyap {Shreyas Kaasyap Dblpebcxfdii}; Jonathan Kao {Jonathan Kao Dblpecgxhgee}
+PreND: Enhancing Intrinsic Motivation in Reinforcement Learning through Pre-trained Network Distillation | Amin Davoodabadi; Negin Hashemi Dijujin {Negin Hashemi Dijujin Dblpdcjxghec}; Mahdieh Soleymani {Mahdieh Soleymani Dblpcbxehd}
+Incentivizing Exploration With Causal Curiosity as Intrinsic Motivation | Elias DURAND; Mehdi Khamassi {Mehdi Khamassi Dblpecxbjbg}
+Skill Disentanglement in Reproducing Kernel Hilbert Space | Vedant Dave {Vedant Dave Dblpdafxadbh}; Elmar Rueckert {Elmar Rueckert Dblpbcixfdeb}
+A Single Goal is All You Need | Grace Liu {Grace Liu Dblpbgdxdhgc}; Michael Tang {Michael Tang Dblpgjxehf}; Benjamin Eysenbach {Benjamin Eysenbach Dblpbjcxbigd}
+OMNI-EPIC: Open-endedness via Models of human Notions of Interestingness with Environments Programmed in Code | Maxence Faldor {Maxence Faldor Dblpdecxcjef}; Jenny Zhang {Jenny Zhang Dblpdccxigfa}; Antoine Cully {Antoine Cully Dblpbcgxfaji}; Jeff Clune {Jeff Clune Dblpejxchjj}
+Bridging Natural Language and Emergent Representation in Hierarchical Reinforcement Learning | Zihe Ji {Zihe Ji Dblpebaxeafg}; Sao Mai Nguyen {Sao Mai Nguyen Dblpecxbafeg}; Mehdi Zadem {Mehdi Zadem Dblpdfgxijcg}
+Modeling Goal Selection with Program Synthesis | J. Byers; Bonan Zhao {Bonan Zhao Dblpcdjxafdiyb}; Yael Niv {Yael Niv Dblpajxgbch}
+Toward Universal and Interpretable World Models for Open-ended Learning Agents | Lancelot Da Costa {Lancelot Da Costa Dblpcghxbedh}
+From Laws to Motivation: Guiding Exploration through Law-Based Intrinsic Reasoning and Rewards | Ziyu Chen {Ziyu Chen Dblpghxhaij}; Zhiqing Xiao {Zhiqing Xiao Dblpbfgxfcic}; Xinbei Jiang {Xinbei Jiang Dblpcghxcaij}; Junbo Zhao {Junbo Zhao Dblpbcixicggyc}
+Modeling Cognitive Strategies in Teaching | Sevan Harootonian; Yael Niv {Yael Niv Dblpajxgbch}; Tom Griffiths {Tom Griffiths Dblpdexeehc}; Mark Ho {Mark Ho Dblpbjbxggic}
+Using adaptive intrinsic motivation in RL to model learning across development | Kai Sandbrink {Kai Sandbrink Dblpdhexdajf}; Brian Christian {Brian Christian Dblpdifxhfie}; Linas Nasvytis {Linas Nasvytis Dblpdhexdcdj}; Christian Schroeder de Witt {Christian Schroeder de Witt Dblpbeexhide}; Patrick Butlin {Patrick Butlin Dblpchexajfj}
+SENSEI: Semantic Exploration Guided by Foundation Models to Learn Versatile World Models | Cansu Sancaktar {Cansu Sancaktar Dblpcfgxfdef}; Christian Gumbsch {Christian Gumbsch Dblpcbcxecbh}; Andrii Zadaianchuk {Andrii Zadaianchuk Dblpchexjeeb}; Pavel Kolev {Pavel Kolev Dblpbfdxfibi}; Georg Martius {Georg Martius Dblpehxchag}
+Prioritizing Compression Explains Human Perceptual Preferences | Francisco López; Bertram Shi {Bertram Shi Dblpdhxfgca}; Jochen Triesch {Jochen Triesch Dblpcexcjbi}
+@session Talks and panels |
+@talk Art of decision, science of nondoing | Anna Harutyunyan {Anna Harutyunyan Dblpbcbxdjjh}
+@talk Empowerment as causal learning, causal learning as empowerment: A bridge between Bayesian causal hypothesis testing and reinforcement learning | Alison Gopnik {Alison Gopnik Dblpejxcaii}
+@talk Agent Learning in Open-Endedness | Mikayel Samvelyan {Mikayel Samvelyan Dblpbhaxabab}
+@talk Knowledge as a sustainable source of internal rewards: How curiosity transforms into enduring interest | Kou Murayama {Kou Murayama Dblpbcjxdjag}
+@talk Hidden knobs: Mechanisms of flexible, goal-directed decision-making | Romy Froemer
+@talk A Multi-agent Reinforcement Learning Study of Evolution of Communication and Teaching under Libertarian and Utilitarian Governing Systems | Aslan Satary Dizaji
+@talk The Agent-Environment Boundary | Dhawal Gupta {Dhawal Gupta Dblpcdbxagbi}
+@talk Model-Agnostic Meta-Learning with Open-Ended R | Aya Shabbar {Aya Shabbar Dblpdbexicch}
+@talk The Creative Act: Effective Exploration by Seeking Surprise | Julia Minarik
+@talk We Urgently Need Intrinsically Kind Machines | Joshua Hewson
+@session Organizers |
+@talk Organizing committee | Cédric Colas {Cédric Colas Dblpcbfxdihc} [organizer]; Nadia Ady {Nadia Ady Dblpcebxhhib} [organizer]; Junyi Chu {Junyi Chu Dblpbhgxacdj} [organizer]; Cansu Sancaktar {Cansu Sancaktar Dblpcfgxfdef} [organizer]; Laetitia Teodorescu {Laetitia Teodorescu Dblpcgbxdddd} [organizer]; Guy Davidson {Guy Davidson Dblpcebxjgfa} [organizer]; Gaia Molinaro {Gaia Molinaro Dblpdhexbihc} [organizer]

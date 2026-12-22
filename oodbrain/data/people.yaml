@@ -1,0 +1,39 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:anima-anandkumar-dblpcfxbfcj, dblp: "25/1529"}
+  - {id: name:brenden-lake-dblpehxjfgh, dblp: "47/9567"}
+  - {id: name:celeste-kidd-dblpbhgxaccb, dblp: "176/0221"}
+  - {id: name:chelsea-finn-dblpbdbxbhid, dblp: "131/1783"}
+  - {id: name:doug-burger-dblpbxdougburger, dblp: "b/DougBurger"}
+  - {id: name:emre-kiciman-dblpijxbcgd, dblp: "89/1263"}
+  - {id: name:florian-engert-dblpcdbxhgfd, dblp: "231/7653"}
+  - {id: name:jane-wang-dblpiixbahfh, dblp: "88/10757"}
+  - {id: name:johnathan-flowers-dblpdbjxjfde, dblp: "319/9534"}
+  - {id: name:josh-tenenbaum-dblptxjoshuabtenenbaum, dblp: "t/JoshuaBTenenbaum"}
+  - {id: name:joshua-t-vogelstein-dblpaexhaa, dblp: "04/700"}
+  - {id: name:judith-fan-dblpbeixiief, dblp: "148/8845"}
+  - {id: name:kevin-ellis-dblpbfaxfjfb, dblp: "150/5951"}
+  - {id: name:konrad-kording-dblpjdxchce, dblp: "93/2724"}
+  - {id: name:leyla-isik-dblpbehxejgb, dblp: "147/4961"}
+  - {id: name:max-welling-dblpbgxccig, dblp: "16/2286"}
+  - {id: name:onyema-osuagwu-dblpdbbxfdfd, dblp: "311/5353"}
+  - {id: name:ralph-etienne-cummings-dblpexralphetiennecummings, dblp: "e/RalphEtienneCummings"}
+  - {id: name:soledad-villar-dblpbfaxgfcc, dblp: "150/6522"}
+  - {id: name:sujeeth-bharadwaj-dblpbdgxfdbf, dblp: "136/5315"}
+  - {id: name:susan-athey-dblpfjxgadc, dblp: "59/6032"}
+  - {id: name:teresa-huang-dblpchdxdjhj, dblp: "273/3979"}
+  - {id: name:terry-sejnowski-dblpcgxcbjh, dblp: "26/2197"}
+  - {id: name:weishung-liu-dblpdgcxcbib, dblp: "362/2181"}
+  - {id: name:weiwei-yang-dblpajxghed, dblp: "09/6743"}
+  - {id: name:yoshua-bengio-dblpfgxjfd, dblp: "56/953"}
+  - {id: name:zenna-tavares-dblpccjxifee, dblp: "229/8544"}
