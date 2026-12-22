@@ -1,7 +1,7 @@
 """Build the authors atlas of one conference from its programme files.
 
 Input:  data/atlas.yaml, data/workshops.yaml, data/programs/*.txt, data/people.yaml, data/layout.json
-Output: docs/atlas.js        data for the viewer (window.ATLAS = {...})
+Output: docs/atlas.js        data for the viewer (window.ATLAS = {...}); a very big atlas: also docs/parts/ (atlas_parts.py)
         docs/exchange.json   the same data in the shared format of all conference atlases
                              (CONFERENCE-ATLAS.md); a combined atlas reads it
         data/authors.csv     one line per person: name, papers, co-authors...
@@ -40,6 +40,7 @@ import sys
 
 from atlas_lib import (CONFIDENCE, DATA, DOCS, PROGRAMS, ROLE_KINDS, ROOT, TALK_KINDS, WORK_KINDS, config, fold, load_yaml, name_key,
                        name_parts, parse_program, title_key, workshops, write_json)
+from atlas_parts import MANY, write_parts
 
 
 OTHER_WORK = tuple(k for k in WORK_KINDS if k not in ("paper", "poster"))      # industry, demo, journal
@@ -425,9 +426,11 @@ def main():
         "groups": [n for _, n in sorted(comp.items(), key=lambda x: (-x[1], x[0]))],
     }
     stamp_page(DOCS, f"{cfg['short']} Authors Atlas", f"Who wrote with whom at the {cfg['name']} ({cfg['short']}).")
-    out = DOCS / "atlas.js"
-    out.write_text("window.ATLAS = " + json.dumps(atlas, ensure_ascii=False, separators=(",", ":")) + ";\n",
-                   encoding="utf-8")
+    if len(order) > MANY:                    # a very big atlas: a small index + parts, loaded when needed
+        write_parts(DOCS, atlas)
+    else:
+        (DOCS / "atlas.js").write_text("window.ATLAS = " + json.dumps(atlas, ensure_ascii=False, separators=(",", ":")) + ";\n",
+                                       encoding="utf-8")
 
     with open(DATA / "authors.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)

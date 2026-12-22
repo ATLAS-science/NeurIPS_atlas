@@ -3,3 +3,4 @@ pyyaml>=6
 networkx>=3
 scipy>=1.10
 igraph>=1            # --layout of a group of more than 20,000 people
+pillow==13.0.0         # the far pictures of a very big atlas (tools/atlas_parts.py)

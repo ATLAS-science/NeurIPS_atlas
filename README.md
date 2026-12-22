@@ -57,7 +57,7 @@ Do you know something that is missing or wrong? Press "Suggestions & corrections
 
 | File | What it is |
 |---|---|
-| `docs/` | the web page |
+| `docs/` | the web page; `docs/parts/`: its data in small parts, loaded when you come closer or choose a person (`tools/atlas_parts.py`) |
 | `data/programs/neurips<year>.txt` | the papers and the programme of one conference, one line each ([format](data/programs/README.md)) |
 | `data/workshops.yaml` | the list of conferences: number, dates, place |
 | `data/sources/extra-nips.tsv`, `tracks.tsv` | the works dblp lacks; the track of a paper |
