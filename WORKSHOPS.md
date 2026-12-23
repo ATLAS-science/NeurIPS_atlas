@@ -55,7 +55,6 @@ Every workshop has a folder here with its data and a page of its own. Made by to
 | [Crowd Science](https://atlas-science.github.io/NeurIPS_atlas/crowdsci/) | Crowd Science Workshop: Remoteness, Fairness, and Mechanisms as Challenges of Data Supply by Humans for Automation | 2020 | 11 |
 | [CtrlGen](https://atlas-science.github.io/NeurIPS_atlas/ctrlgen/) | Controllable Generative Modeling in Language and Vision | 2021 | 19 |
 | [D3S3](https://atlas-science.github.io/NeurIPS_atlas/d3s3/) | Data-driven and Differentiable Simulations, Surrogates, and Solvers | 2024 | 36 |
-| [Data Centric AI](https://atlas-science.github.io/NeurIPS_atlas/dcai/) | Data Centric AI | 2021 | 3 |
 | [Data on the Brain & Mind](https://atlas-science.github.io/NeurIPS_atlas/dbm/) | Data on the Brain and Mind | 2025 | 45 |
 | [Dataset Curation](https://atlas-science.github.io/NeurIPS_atlas/dcs/) | Workshop on Dataset Curation and Security | 2020 | 0 |
 | [DBAI](https://atlas-science.github.io/NeurIPS_atlas/dbai/) | Databases and AI | 2021 | 6 |
@@ -77,7 +76,6 @@ Every workshop has a folder here with its data and a page of its own. Made by to
 | [ENLSP](https://atlas-science.github.io/NeurIPS_atlas/enlsp/) | Efficient Natural Language and Speech Processing | 2021-2024 | 234 |
 | [EvalEval](https://atlas-science.github.io/NeurIPS_atlas/evaleval/) | Evaluating Evaluations: Examining Best Practices for Measuring Broader Impacts of Generative AI | 2024 | 27 |
 | [EWM](https://atlas-science.github.io/NeurIPS_atlas/ewm/) | Embodied World Models for Decision Making | 2025 | 48 |
-| [Extreme Classification](https://atlas-science.github.io/NeurIPS_atlas/xc/) | Extreme Classification: Multi-class and Multi-label Learning in Extremely Large Label Spaces | 2013, 2015-2017 | 7 |
 | [Feature Extraction](https://atlas-science.github.io/NeurIPS_atlas/fe/) | International Workshop "Feature Extraction: Modern Questions and Challenges" | 2015 | 19 |
 | [FITML](https://atlas-science.github.io/NeurIPS_atlas/fitml/) | Fine-Tuning in Modern Machine Learning: Principles and Scalability | 2024 | 90 |
 | [FL-NeurIPS](https://atlas-science.github.io/NeurIPS_atlas/flnew/) | Federated Learning: Recent Advances and New Challenges | 2022 | 74 |
@@ -116,7 +114,6 @@ Every workshop has a folder here with its data and a page of its own. Made by to
 | [KR2ML](https://atlas-science.github.io/NeurIPS_atlas/kr2ml/) | Knowledge Representation and Reasoning Meets Machine Learning | 2019-2020 | 1 |
 | [L2S](https://atlas-science.github.io/NeurIPS_atlas/l2s/) | Learning to Sense | 2025 | 11 |
 | [Language Gamification](https://atlas-science.github.io/NeurIPS_atlas/langgame/) | Language Gamification | 2024 | 38 |
-| [LaReL](https://atlas-science.github.io/NeurIPS_atlas/larel/) | Language and Reinforcement Learning | 2022 | 17 |
 | [LAW](https://atlas-science.github.io/NeurIPS_atlas/law/) | Bridging Language, Agent, and World Models for Reasoning and Planning | 2025 | 108 |
 | [LLM Evaluation](https://atlas-science.github.io/NeurIPS_atlas/llmeval/) | Evaluating the Evolving LLM Lifecycle: Benchmarks, Emergent Abilities, and Scaling | 2025 | 178 |
 | [LLM Persona](https://atlas-science.github.io/NeurIPS_atlas/persona/) | Workshop on LLM Persona Modeling | 2025 | 41 |
@@ -133,8 +130,6 @@ Every workshop has a folder here with its data and a page of its own. Made by to
 | [Metacognition](https://atlas-science.github.io/NeurIPS_atlas/metacog/) | Metacognition in the Age of AI: Challenges and Opportunities | 2021 | 5 |
 | [MIC](https://atlas-science.github.io/NeurIPS_atlas/micprag/) | Meaning in Context: Pragmatic Communication in Humans and Machines | 2021 | 12 |
 | [MINT](https://atlas-science.github.io/NeurIPS_atlas/mint/) | Foundation Model Interventions | 2024 | 32 |
-| [ML and Compression](https://atlas-science.github.io/NeurIPS_atlas/compression/) | Workshop on Machine Learning and Compression | 2024 | 92 |
-| [ML Retrospectives](https://atlas-science.github.io/NeurIPS_atlas/mlretro/) | ML Retrospectives, Surveys and Meta-Analyses | 2019-2020 | 0 |
 | [ML Safety](https://atlas-science.github.io/NeurIPS_atlas/mlsafety/) | Workshop on Machine Learning Safety | 2022 | 124 |
 | [ML to Clinical Practice](https://atlas-science.github.io/NeurIPS_atlas/clinical/) | Bridging the Gap: from Machine Learning Research to Clinical Practice | 2021 | 17 |
 | [ML4CD](https://atlas-science.github.io/NeurIPS_atlas/ml4cd/) | Machine Learning for Creativity and Design | 2017-2023 | 78 |

@@ -23,7 +23,7 @@ Every NeurIPS from the first one in 1987 to 2026. The exact numbers of the curre
   card names the track).
 - **Demos, journal papers, competitions, Creative AI**: shown with a label and counted apart from the papers.
 - **Programmes**: sessions, session chairs, invited talks, tutorials and panels, where a programme was found (see below).
-- **Workshops**: 205 workshops that were held only together with NeurIPS are atlases of their own, because they have
+- **Workshops**: 200 workshops that were held only together with NeurIPS are atlases of their own, because they have
   their own organizers and programme committees. Each has a folder here with its data and a page of its own: see the list in
   [WORKSHOPS.md](WORKSHOPS.md). Their papers are not counted as NeurIPS papers. Workshops that were also held with other
   conferences are in [ML-Workshops_atlas](https://github.com/ATLAS-science/ML-Workshops_atlas) and
