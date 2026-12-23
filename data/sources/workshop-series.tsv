@@ -34,7 +34,6 @@ mlsb	MLSB	Machine Learning in Structural Biology	the shapes of proteins and othe
 ml4d	ML4D	Machine Learning for the Developing World	learning from data where money, data and networks are short
 medneurips	Med-NeurIPS	Medical Imaging Meets NeurIPS	X-rays, scans and other medical pictures
 metalearn	Meta-Learning	Workshop on Meta-Learning	learning how to learn
-mlretro	ML Retrospectives	ML Retrospectives, Surveys and Meta-Analyses	researchers look back at their own papers
 bias	Broader Impacts	Navigating the Broader Impacts of AI Research	what research on artificial intelligence does to society
 coopai	Cooperative AI	Cooperative AI	machines and people that work together instead of against each other
 ssltp	SSL-TP	Self-Supervised Learning: Theory and Practice	learning from data that nobody has labelled
@@ -71,7 +70,6 @@ stratml	StratML	Learning and Decision-Making with Strategic Feedback	learning fr
 xai4debug	XAI4Debugging	eXplainable AI Approaches for Debugging and Diagnosis	explanations that help to find errors of a model
 elections	AI for Elections	AI for Credible Elections: A Call to Action	artificial intelligence for honest elections
 distshift	DistShift	Workshop on Distribution Shifts	models that must work on other data than they were trained on
-dcai	Data Centric AI	Data Centric AI	better data instead of bigger models
 cisdm	Causal Sequential	Causal Inference Challenges in Sequential Decision Making: Bridging Theory and Practice	causes and effects in long chains of decisions
 perls	PERLS	Political Economy of Reinforcement Learning Systems	learning machines, markets and politics
 ecorl	EcoRL	Ecological Theory of Reinforcement Learning	how the task shapes the learner
@@ -94,7 +92,6 @@ neurreps	NeurReps	Symmetry and Geometry in Neural Representations	shapes and sym
 sbm	Score-Based Methods	Workshop on Score-Based Methods	making pictures out of noise, step by step
 infocog	InfoCog	Information-Theoretic Principles in Cognitive Systems	how much information a mind can handle
 hegm	HEGM	Human Evaluation of Generative Models	people judge texts and pictures made by machines
-larel	LaReL	Language and Reinforcement Learning	learning to act with the help of words
 mental	AI for Mental Health	Empowering Communities: A Participatory Approach to AI for Mental Health	artificial intelligence for mental health, made with the people concerned
 interpolate	INTERPOLATE	Workshop on Interpolation Regularizers and Beyond	learning from mixtures of two examples
 mlsafety	ML Safety	Workshop on Machine Learning Safety	learning machines that do no harm
@@ -157,7 +154,6 @@ fmassess	FM-Assess	Workshop on Large Foundation Models for Educational Assessmen
 afm	AFM	Adaptive Foundation Models: Evolving AI for Personalized and Efficient Learning	big models that adapt to one user
 safeagents	Safe Agents	Towards Safe and Trustworthy Agents	programs that act for us, without harm
 sys2	System-2 Reasoning	System-2 Reasoning at Scale	slow, careful thinking of big models
-compression	ML and Compression	Workshop on Machine Learning and Compression	smaller files and smaller models
 redteam	Red Teaming GenAI	Red Teaming GenAI: What Can We Learn from Adversaries?	friendly attacks that show weak places
 ewm	EWM	Embodied World Models for Decision Making	robots with a model of the world in the head
 constopt	COML	Constrained Optimization for Machine Learning	the best answer under strict limits
@@ -204,4 +200,3 @@ coa	Causality 2008	Causality: Objectives and Assessment	how to find causes in da
 mscts	Causality in Time Series	Mini-Symposium on Causality in Time Series	what causes what in data over time
 hns	Hybrid Neural Systems	Workshop on Hybrid Neural Systems	joining networks and rules
 causlearn	Causal Learning	Causal Learning	learning causes, not only coincidences
-xc	Extreme Classification	Extreme Classification: Multi-class and Multi-label Learning in Extremely Large Label Spaces	choosing among millions of labels
