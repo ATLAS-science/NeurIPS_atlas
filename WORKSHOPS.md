@@ -12,7 +12,6 @@ Every workshop has a folder here with its data and a page of its own. Made by to
 | [AI for Mental Health](https://atlas-science.github.io/NeurIPS_atlas/mental/) | Empowering Communities: A Participatory Approach to AI for Mental Health | 2022 | 15 |
 | [AI in Finance](https://atlas-science.github.io/NeurIPS_atlas/fairfin/) | Workshops on Fair and Robust AI in Financial Services | 2018-2020 | 8 |
 | [AI Virtual Cells](https://atlas-science.github.io/NeurIPS_atlas/aivc/) | AI Virtual Cells and Instruments: A New Era in Drug Discovery and Development | 2025 | 39 |
-| [AI+HADR](https://atlas-science.github.io/NeurIPS_atlas/hadr/) | Artificial Intelligence for Humanitarian Assistance and Disaster Response | 2019-2023 | 23 |
 | [AI4D3](https://atlas-science.github.io/NeurIPS_atlas/ai4d3/) | New Frontiers of AI for Drug Discovery and Development | 2023 | 57 |
 | [AI4Music](https://atlas-science.github.io/NeurIPS_atlas/aimusic/) | Artificial Intelligence for Music: Where Creativity Meets Computation | 2025 | 68 |
 | [AIDrugX](https://atlas-science.github.io/NeurIPS_atlas/aidrug/) | AI for New Drug Modalities | 2024 | 113 |
@@ -161,7 +160,6 @@ Every workshop has a folder here with its data and a page of its own. Made by to
 | [OWA](https://atlas-science.github.io/NeurIPS_atlas/owa/) | Workshop on Open-World Agents | 2024 | 95 |
 | [PERLS](https://atlas-science.github.io/NeurIPS_atlas/perls/) | Political Economy of Reinforcement Learning Systems | 2021 | 5 |
 | [Physical Reasoning](https://atlas-science.github.io/NeurIPS_atlas/physreason/) | Physical Reasoning and Inductive Biases for the Real World | 2021 | 12 |
-| [Pre-registration](https://atlas-science.github.io/NeurIPS_atlas/prereg/) | The Pre-registration Workshop: an Alternative Publication Model for Machine Learning Research | 2020-2021 | 26 |
 | [PriML](https://atlas-science.github.io/NeurIPS_atlas/priml/) | Privacy in Machine Learning (Privacy Preserving Machine Learning) | 2016, 2018-2021 | 75 |
 | [QTNML](https://atlas-science.github.io/NeurIPS_atlas/qtnml/) | Workshop on Quantum Tensor Networks in Machine Learning | 2020-2021 | 30 |
 | [R0-FoMo](https://atlas-science.github.io/NeurIPS_atlas/r0fomo/) | Workshop on Robustness of Few-shot and Zero-shot Learning in Foundation Models | 2023 | 92 |
