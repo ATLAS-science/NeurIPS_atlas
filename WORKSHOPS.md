@@ -73,7 +73,6 @@ Every workshop has a folder here with its data and a page of its own. Made by to
 | [EcoRL](https://atlas-science.github.io/NeurIPS_atlas/ecorl/) | Ecological Theory of Reinforcement Learning | 2021 | 6 |
 | [Efficient Reasoning](https://atlas-science.github.io/NeurIPS_atlas/effreason/) | Workshop on Efficient Reasoning | 2025 | 213 |
 | [ENLSP](https://atlas-science.github.io/NeurIPS_atlas/enlsp/) | Efficient Natural Language and Speech Processing | 2021-2024 | 234 |
-| [EvalEval](https://atlas-science.github.io/NeurIPS_atlas/evaleval/) | Evaluating Evaluations: Examining Best Practices for Measuring Broader Impacts of Generative AI | 2024 | 27 |
 | [EWM](https://atlas-science.github.io/NeurIPS_atlas/ewm/) | Embodied World Models for Decision Making | 2025 | 48 |
 | [Feature Extraction](https://atlas-science.github.io/NeurIPS_atlas/fe/) | International Workshop "Feature Extraction: Modern Questions and Challenges" | 2015 | 19 |
 | [FITML](https://atlas-science.github.io/NeurIPS_atlas/fitml/) | Fine-Tuning in Modern Machine Learning: Principles and Scalability | 2024 | 90 |
@@ -107,7 +106,6 @@ Every workshop has a folder here with its data and a page of its own. Made by to
 | [Industrial Graphs](https://atlas-science.github.io/NeurIPS_atlas/glindu/) | Graph Learning for Industrial Applications: Finance, Crime Detection, Medicine and Social Media | 2022 | 9 |
 | [InfoCog](https://atlas-science.github.io/NeurIPS_atlas/infocog/) | Information-Theoretic Principles in Cognitive Systems | 2022-2023 | 63 |
 | [Instruction](https://atlas-science.github.io/NeurIPS_atlas/itif/) | Workshop on Instruction Tuning and Instruction Following | 2023 | 72 |
-| [InterNLP](https://atlas-science.github.io/NeurIPS_atlas/internlp/) | Workshop on Interactive Learning for Natural Language Processing | 2022 | 3 |
 | [INTERPOLATE](https://atlas-science.github.io/NeurIPS_atlas/interpolate/) | Workshop on Interpolation Regularizers and Beyond | 2022 | 19 |
 | [Interpretable AI](https://atlas-science.github.io/NeurIPS_atlas/intai/) | Interpretable AI: Past, Present and Future | 2024 | 44 |
 | [KR2ML](https://atlas-science.github.io/NeurIPS_atlas/kr2ml/) | Knowledge Representation and Reasoning Meets Machine Learning | 2019-2020 | 1 |
